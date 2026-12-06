@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1962, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1962.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1962.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile1962.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1962, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1962, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -188,6 +240,56 @@
         "http://www.rsssfbrasil.com/tablessz/sp1962.htm"
       ],
       "notes": "R-887: 16 clubs, 240 rows (8 Jul to 16 Dec 1962); Santos champions; Taubate relegated. RSSSF and pt Wikipedia tables differ from the rows for several clubs (exception filed)."
+    },
+    {
+      "id": "chilean-primera-division-1962",
+      "competition": "chilean-primera-division",
+      "name": "1962 Chilean Primera Division",
+      "participants": [
+        "universidad-de-chile",
+        "universidad-catolica",
+        "colo-colo",
+        "deportes-la-serena",
+        "union-espanola",
+        "santiago-morning",
+        "santiago-wanderers",
+        "everton-vina-del-mar",
+        "union-san-felipe",
+        "audax-italiano",
+        "cd-ohiggins",
+        "union-la-calera",
+        "club-deportivo-ferrobadminton",
+        "magallanes",
+        "rangers-talca",
+        "palestino",
+        "san-luis-quillota",
+        "green-cross-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile62.html"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1962_chile-pro.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "peruvian-primera-division-1962",
+      "competition": "peruvian-primera-division",
+      "name": "1962 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "sporting-cristal",
+        "universitario-de-deportes",
+        "centro-iqueno-lima",
+        "deportivo-municipal-lima",
+        "ciclista-lima",
+        "defensor-lima",
+        "kdt-nacional-lima",
+        "sport-boys",
+        "atletico-chalaco"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1962_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
     }
   ]
 }

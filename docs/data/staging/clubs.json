@@ -85735,5 +85735,39 @@
       "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
     ],
     "notes": "R-888: runner-up of the Campeonato Profesional Paceno 1956 and 1957, champion 1958 and 1960 (es Wikipedia, Competiciones oficiales del futbol paceno). Founding date and ground not printed. Not merged with any other La Paz club on name alone."
+  },
+  {
+    "id": "kdt-nacional-lima",
+    "name": "KDT Nacional",
+    "fullName": "KDT Nacional",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962"
+    ],
+    "notes": "R-889: printed \"KDT Nacional\" in the Peruvian Primera Division 1962 (8th), 1963 (7th) and 1964 (last in the first stage and in the relegation liguilla, relegated to the Segunda Division 1965). Founding date, city and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Not merged with deportivo-nacional-lima on name alone."
+  },
+  {
+    "id": "defensor-arica-lima",
+    "name": "Defensor Arica",
+    "fullName": "Defensor Arica",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
+    ],
+    "notes": "R-889: printed \"Defensor Arica\" in the Peruvian Primera Division 1965 (5th in the first stage, 3rd in the title liguilla); the page says it was promoted as first of the Segunda Division 1964. City and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Printed separately from \"Defensor Lima\" in the same 1965 table, so not merged with defensor-lima."
+  },
+  {
+    "id": "green-cross-temuco",
+    "name": "Green Cross-Temuco",
+    "fullName": "Green Cross-Temuco",
+    "country": "chile",
+    "origin": "merger",
+    "founded": 1965,
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile65.html"
+    ],
+    "notes": "R-889: RSSSF chile65 prints \"Green Cross-Temuco\" (Temuco) in the 1965 table (6th, 35 points), with the note that Green Cross and Deportes Temuco (Second Division) merged into Green Cross-Temuco on February 22, 1965; the round lists of the same page print \"Green Cross\". Staged as the merged club under its own id; the earlier green-cross-santiago and deportes-temuco ids are untouched and not merged on name alone."
   }
 ]

@@ -5087,5 +5087,96 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "palestino",
+      "club-deportivo-ferrobadminton",
+      "san-luis-quillota"
+    ],
+    "reason": "Printed table differs from the staged rows: Palestino 47 goals for (rows 49), Ferrobadminton 52 against (rows 53), San Luis 58 against (rows 59); played, won, drawn, lost and points equal the rows for all 14 clubs. The lines of the three clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile61.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "santiago-wanderers",
+      "palestino"
+    ],
+    "reason": "Printed table differs from the staged rows: Santiago Wanderers 49 for and 50 against (rows 50 and 51), Palestino 44 for and 59 against (rows 45 and 60); wins, draws, losses and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile62.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "deportes-la-serena",
+      "cd-ohiggins"
+    ],
+    "reason": "Printed table differs from the staged rows: La Serena 64 for and 54 against (rows 63 and 53), O'Higgins 41 for and 58 against (rows 40 and 57); wins, draws, losses and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile63.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1964",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "colo-colo",
+      "union-san-felipe"
+    ],
+    "reason": "Printed table differs from the staged rows: Colo Colo 52 against (rows 51), Union San Felipe 51 for (rows 50); played, won, drawn, lost and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile64.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "union-espanola",
+      "san-luis-quillota"
+    ],
+    "reason": "Printed table differs from the staged rows: Union Espanola 73 for and 65 against (rows 74 and 66), San Luis 45 for and 66 against (rows 46 and 67); wins, draws, losses and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile65.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "alianza-lima",
+      "centro-iqueno-lima"
+    ],
+    "reason": "Printed table differs from the grid rows: Alianza Lima 16 goals against (rows 15), Centro Iqueno 35 goals for (rows 34); played, won, drawn, lost and points equal the rows for all 10 clubs. The grid cells of both clubs were read twice and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1961"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "deportivo-municipal-lima"
+    ],
+    "reason": "Printed table differs from the grid rows: Deportivo Municipal 20 goals for and 30 against (rows 21 and 29); played, won, drawn, lost and points equal the rows for all 10 clubs. The 18 grid cells of the club were read twice and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963"
+    ]
   }
 ]

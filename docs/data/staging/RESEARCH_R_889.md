@@ -25,3 +25,8 @@ Source: es Wikipedia season pages, results grid with no round or date. The print
 
 ## Files
 `results_<Y>_chile-pro.csv`, `league_table_<Y>_chile-pro.csv` (1961-1965), `results_1961_chile-pro_playoff.csv`, `results_1962_chile-pro_playoff.csv`; `results_<Y>_peru.csv`, `league_table_<Y>_peru.csv` (1961-1965), `results_1961_peru_playoff.csv`; `seasons/1961..1965/season.json` (all existing editions, countries and calendars kept; Chile and Peru added with placeholder calendar bounds); `table_exceptions_R-889.json` (Chile 1961-1965, Peru 1961 and 1963).
+
+## Fold (R-889, 2026-12-06)
+- `incoming/R-889/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1961, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1961.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1961.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile1961.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1961, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1961",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1961",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1961"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1961, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -188,6 +240,52 @@
         "http://www.rsssfbrasil.com/tablessz/sp1961.htm"
       ],
       "notes": "R-887: 16 clubs, 240 rows (2 Jul to 17 Dec 1961); Santos champions; Portuguesa Santista relegated. Table equals the rows for all 16."
+    },
+    {
+      "id": "chilean-primera-division-1961",
+      "competition": "chilean-primera-division",
+      "name": "1961 Chilean Primera Division",
+      "participants": [
+        "universidad-catolica",
+        "universidad-de-chile",
+        "colo-colo",
+        "santiago-morning",
+        "everton-vina-del-mar",
+        "santiago-wanderers",
+        "cd-ohiggins",
+        "union-espanola",
+        "palestino",
+        "club-deportivo-ferrobadminton",
+        "audax-italiano",
+        "green-cross-santiago",
+        "san-luis-quillota",
+        "rangers-talca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile61.html"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1961_chile-pro.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "peruvian-primera-division-1961",
+      "competition": "peruvian-primera-division",
+      "name": "1961 Peruvian Primera Division",
+      "participants": [
+        "sporting-cristal",
+        "alianza-lima",
+        "centro-iqueno-lima",
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "defensor-lima",
+        "atletico-chalaco",
+        "sport-boys",
+        "ciclista-lima",
+        "mariscal-sucre-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1961"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1961_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
     }
   ]
 }

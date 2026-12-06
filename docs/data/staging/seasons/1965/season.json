@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -87,6 +89,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1965.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1965.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile1965.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -158,6 +210,56 @@
         "http://www.rsssfbrasil.com/tablesr/rj1965.htm"
       ],
       "notes": "R-887: 8 clubs, 14 games each, 56 rows; Flamengo champions. Table equals the rows for all 8."
+    },
+    {
+      "id": "chilean-primera-division-1965",
+      "competition": "chilean-primera-division",
+      "name": "1965 Chilean Primera Division",
+      "participants": [
+        "universidad-de-chile",
+        "universidad-catolica",
+        "rangers-talca",
+        "palestino",
+        "everton-vina-del-mar",
+        "green-cross-temuco",
+        "colo-colo",
+        "audax-italiano",
+        "deportes-la-serena",
+        "santiago-wanderers",
+        "cd-ohiggins",
+        "union-espanola",
+        "magallanes",
+        "union-san-felipe",
+        "santiago-morning",
+        "san-luis-quillota",
+        "union-la-calera",
+        "coquimbo-unido"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile65.html"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1965_chile-pro.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "peruvian-primera-division-1965",
+      "competition": "peruvian-primera-division",
+      "name": "1965 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "defensor-arica-lima",
+        "sporting-cristal",
+        "sport-boys",
+        "centro-iqueno-lima",
+        "carlos-concha-lima",
+        "ciclista-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1965_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
     }
   ]
 }
