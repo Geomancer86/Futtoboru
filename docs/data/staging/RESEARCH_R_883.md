@@ -19,3 +19,12 @@ Table check (rows vs printed table, every club, played/W/D/GF/GA and points = 2W
 - 1965: 10 clubs (Colon in, Defensor out), 90 rows, 1 without goals (Nacional v Cerro, printed 1-1, points awarded to Nacional because Cerro left the pitch at 83 minutes); Penarol champions; Colon marked out. The printed table counts the match: exception for Nacional and Cerro. New this run.
 
 No page printed the same club on both sides of a match. The es Wikipedia 1963-1965 pages were read through the fetch tool's summary, not copied; every row was verified by the table check above.
+
+## Fold (R-883, 2026-12-06)
+- `incoming/R-883/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1961/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1962/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1963/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1964/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
