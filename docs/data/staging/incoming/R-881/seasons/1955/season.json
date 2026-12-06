@@ -321,13 +321,20 @@
       "competition": "guayaquil-professional-championship",
       "name": "1955 Campeonato de Futbol del Guayas",
       "participants": [
+        "emelec",
         "barcelona-sc",
-        "emelec"
+        "valdez-sporting-club",
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "norteamerica-guayaquil",
+        "everest-guayaquil",
+        "ferroviarios-guayaquil",
+        "espanol-guayaquil"
       ],
       "sources": [
-        "https://es.wikipedia.org/wiki/Campeonato_de_Guayaquil"
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1955"
       ],
-      "notes": "R-881: champion Barcelona, runner-up Emelec (es Wikipedia \"Campeonato de Guayaquil\" list). The season page, table, participants and results were not read in this batch."
+      "notes": "R-884: 9 clubs, first stage of 18 fechas of 4 matches (71 rows, table = first stage; the Patria v Norte America line of round 16 is not staged because Norte America is printed twice in that round, see exception), then a final cuadrangular of the best four (6 matches in the playoff csv, one fecha line each of 2 matches). First-stage top four Emelec, Barcelona, Valdez, Patria qualified. Cumulative table after the cuadrangular as printed: Barcelona 19 played 14-0-5 gf 52 ga 23 28 points (champions, first title in this competition), Emelec 12-2-5 52-30 26 (runners-up), Valdez 9-6-4 33-19 24, Patria 7-6-6 34-39 20. Espanol (9th) relegated to the Serie B (the infobox also names Ferroviarios; the table does not mark it). No match dates printed. Espanol staged as the existing espanol-guayaquil (same city and top division, the 1937 amateur club of that name) - not merged on the name alone. Points 2-1-0. Table and rows disagree for 5 clubs (exception filed)."
     },
     {
       "id": "la-paz-football-association-championship-1955",

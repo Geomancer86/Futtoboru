@@ -22,7 +22,7 @@
       "universidad-nacional-bogota",
       "huracan-medellin"
     ],
-    "reason": "The printed table and the 306 staged rows differ for 17 of 18 clubs differences are mostly 1 to 5 goals and 1 to 2 results per club (e.g. Cucuta Deportivo 21-6-7 printed v 19-7-8 rows, Boca Juniors de Cali gf 110 v 107, Millonarios 28-4-2 v 28-5-1, Universidad Nacional 5-4-25 v 7-3-24). The page prints no walkover or award. The page was read through the fetch tool summary (no raw text), so a transcription slip is possible; rows kept as printed in the fecha lists.",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table and the page own 34 fecha lists disagree for 17 of 18 clubs (e.g. Cucuta 21-6-7 gf 93 printed v 19-7-8 gf 88 in the fechas, Millonarios 28-4-2 ga 29 v 28-5-1 ga 28, Universidad Nacional 5-4-25 v 7-3-24): the inconsistency is on the page (table says Fuente: Rsssf; RSSSF kol51 was not reachable, 404), not a transcription slip.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
     ]
@@ -45,7 +45,7 @@
       "sporting-colombia",
       "atletico-bucaramanga"
     ],
-    "reason": "The printed table and the 210 staged rows differ for 12 of 15 clubs. The round-10 \"rests\" labels name Deportivo Manizales although it plays: the rows give Manizales 30 games and Atletico Nacional 26 against 28 printed for both, so the fecha lists carry a mis-keyed fixture. Bucaramanga lost its walkover at Samarios (awarded, no goals).",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table and the 210 rows differ for 12 of 15 clubs. In fecha 10 of both rounds the page labels Deportivo Manizales as resting although it plays; the club missing from those fecha lists is Atletico Nacional, so the fecha lists give Manizales 30 games and Nacional 26 v 28 printed for both (page error, fixture not invented). Bucaramanga lost its walkover at Samarios (awarded, no goals).",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952"
     ]
@@ -66,7 +66,7 @@
       "deportivo-pereira",
       "atletico-bucaramanga"
     ],
-    "reason": "The printed table and the 132 staged rows differ by one goal or one result for 10 of 12 clubs: the table counts the printed walkover scores as goals (e.g. Bucaramanga GA 45 v 36 in rows, 9 games awarded 0-1/1-0) and credits Quindio with the win printed 1-0 although DIMAYOR awarded the game to Santa Fe (Quindio 14 W in table v 13, Santa Fe 12 W v 13). Awards staged without goals.",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table counts the printed walkover scores as goals and played games (Bucaramanga 22 played, 11 gf, 45 ga v 13 games in rows, 9 games awarded and staged without goals) and credits Quindio with the 1-0 printed for Quindio v Santa Fe although the page footnote says DIMAYOR decreed the walkover win for Santa Fe. 10 of 12 clubs differ by one goal or one result for that reason.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953"
     ]
@@ -92,10 +92,13 @@
       "rio-guayas-guayaquil",
       "patria-guayaquil",
       "barcelona-sc",
+      "everest-guayaquil",
       "emelec",
+      "reed-club-guayaquil",
+      "9-de-octubre-guayaquil",
       "norteamerica-guayaquil"
     ],
-    "reason": "Goals agree with the rows for all clubs but wins/draws/losses differ for Rio Guayas (8-3-3 printed v 8-5-1 rows), Patria (7-2-5 v 7-3-4), Barcelona (7-2-5 v 8-1-5), Emelec (5-5-4 v 5-4-5) and Norte America (2-2-10 v 3-2-9). Round 14 is printed identically to round 7; the printed points do not follow the rows.",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. Round 14 is printed identically to round 7 (same four matches and scores; two separate fetches agree), which cannot be a real round 14 (Barcelona v Reed at home twice), so its 4 rows were removed (52 rows). The printed table (14 games each) agrees on goals with the rows only if the duplicate round is counted, so all 8 clubs differ now (13 played in rows). The true round-14 results are not printed.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
     ]
@@ -112,7 +115,7 @@
       "valdez-sporting-club",
       "emelec"
     ],
-    "reason": "The printed table and the 56 staged rows differ for Norte America (9-2-3 v 9-4-1), Everest (8-1-5 v 8-2-4), Barcelona gf 26 v 27, 9 de Octubre (5-2-7 gf 23 ga 27 v 2-6-6 ga 31), Valdez gf 25 v 26, Emelec ga 38 v 39. The page itself flags the Norte America row. Page read through the fetch tool summary.",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table and the 56 rows differ for Norte America (9-2-3 v 9-4-1), Everest (8-1-5 v 8-2-4), Barcelona gf 26 v 27, 9 de Octubre (5-2-7 gf 23 ga 27 v 2-6-6 ga 31), Valdez gf 25 v 26, Emelec ga 38 v 39: page-internal.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952"
     ]
@@ -129,7 +132,7 @@
       "norteamerica-guayaquil",
       "chacarita-guayaquil"
     ],
-    "reason": "First-stage table v the 72 first-stage rows: Valdez (10-2-4 gf 25 ga 20 v 9-3-4 27-19), Barcelona (9-1-6 ga 21 v 9-2-5 ga 22), Everest (6-5-5 v 6-6-4 gf 27), Patria (5-5-6 v 5-6-5), Norte America (4-6-6 v 4-7-5) and Chacarita (14 played, ga 40 v 16 played, ga 39).",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. First-stage table v the 72 first-stage rows: Valdez (10-2-4 gf 25 ga 20 v 9-3-4 27-19), Barcelona (9-1-6 ga 21 v 9-2-5 ga 22), Everest (6-5-5 v 6-6-4 gf 27), Patria (5-5-6 v 5-6-5), Norte America (4-6-6 v 4-7-5) and Chacarita (14 played, ga 40 v 16 played, ga 39). Page-internal.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953"
     ]
@@ -145,9 +148,25 @@
       "norteamerica-guayaquil",
       "panama-sporting-guayaquil"
     ],
-    "reason": "First-stage table v the 72 rows: Valdez gf 33 ga 18 v 34-19, Emelec ga 26 v 25, Patria ga 29 v 31, Norte America ga 33 v 32, Panama 4-2-10 v 5-2-9. The printed points do not follow 2 per win for Valdez either.",
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. First-stage table v the 72 rows: Valdez gf 33 ga 18 v 34-19, Emelec ga 26 v 25, Patria ga 29 v 31, Norte America ga 33 v 32, Panama 4-2-10 v 5-2-9. The printed points do not follow 2 per win for Valdez either. Page-internal.",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "barcelona-sc",
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil",
+      "ferroviarios-guayaquil"
+    ],
+    "reason": "First-stage table v the 71 staged rows: Emelec gf 46 printed v 47, Barcelona ga 20 v 21, Ferroviarios gf 23 v 22, Patria 16 played ga 31 v 15 played 31-29 and 9 de Octubre 16 played 23-23 v 15 played 22-22. Round 16 is printed with Norte America twice (Patria 1-1 Norte America and Espanol 1-2 Norte America) and 9 de Octubre missing; the table fits only if the Patria line is Patria 1-1 9 de Octubre, but the page prints Norte America, so that one line is not staged (71 rows, not 72) and no side is credited from the table.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1955"
     ]
   }
 ]
