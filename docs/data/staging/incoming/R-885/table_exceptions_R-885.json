@@ -1,0 +1,47 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sport-boys",
+      "deportivo-municipal-lima",
+      "alianza-lima"
+    ],
+    "reason": "The printed first-stage table gives Sport Boys 22 goals against (results grid rows 23), Deportivo Municipal 28 goals for (rows 27) and Alianza Lima 32 for and 25 against (rows 33 and 24); every other column equals the rows. The grid cells were read twice and kept as printed; the table is kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "centro-iqueno-lima",
+      "sport-boys",
+      "mariscal-castilla"
+    ],
+    "reason": "The printed first-stage table gives Centro Iqueno 34 goals for (results grid rows 32), Sport Boys 18 against (rows 17) and Mariscal Castilla 34 against (rows 33); every other column equals the rows. The grid cells were read twice and kept as printed; the table is kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "deportivo-municipal-lima",
+      "centro-iqueno-lima",
+      "alianza-lima",
+      "atletico-chalaco",
+      "ciclista-lima"
+    ],
+    "reason": "The printed table differs from the results grid rows: Universitario 26 goals against (rows 25), Deportivo Municipal 47 for and 33 against (rows 46 and 34), Centro Iqueno 35 for (rows 34), Alianza Lima 27 for (rows 29), Atletico Chalaco 29 for (rows 27), Ciclista Lima 24 for and 40 against (rows 28 and 39); wins, draws, losses and points equal the rows for all ten clubs. The grid rows of Ciclista Lima, Alianza Lima, Atletico Chalaco and Deportivo Municipal were read twice and kept as printed; the table is kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+    ]
+  }
+]
