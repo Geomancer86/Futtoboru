@@ -1699,3 +1699,5 @@
 
 - 2026-12-06 · CLAIM · FIX-RED486 · DEV #486/#487 red since PACK-89 (B3, 145fd213): 19 league-less Scottish clubs lack 1888-89 kits and ground places/descriptors (GroundHistory, VenueDisplay, GroundPitches, CastShadow, GroundStandsAll). B3 asleep; WS lands the fix instead of reverting (D57 owner-landing-fix hold)
 - 2026-12-06 · NOTE · ARG-PLAYTEST VM run 3 (c0b09ee67): Lomas 1893 starts, pesos/£ line/gold/marron block OK; GAME-BREAKING: English FA Cup draw blocks time on 1 Jan 1893; Authorities shows FL/FA/IFAB + 1893-94; Candidates 'Lancashire'; Competitions Scottish League; contracts on one career calendar (Irish clubs end 31 Dec) · lanes FIX-ARG-WORLD (Opus) + FIX-CAL-COUNTRY (Opus) started; harness fixes 415a339/c0b09ee pushed
+
+- 2026-12-06 · DONE · FIX-RED486 · merged (PACK-89 gaps: kits, ground views, towns/fog, capacities for 19 Scottish clubs; 13 kits placeholder). **B3 note:** a lane adding clubs to the start world must add kits (tools/art/match/kits.json), ground_locations/pitches/stands, GroundPlaces town + fog_climate, and capacities
