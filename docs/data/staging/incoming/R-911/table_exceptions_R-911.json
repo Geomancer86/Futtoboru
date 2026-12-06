@@ -1,0 +1,54 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1973-74",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "necaxa-mexico-city",
+      "atlante-mexico-city"
+    ],
+    "reason": "The 34 round lines of each club (re-read once, every line the same) compute Atletico Espanol 14-13-7 (GF 66, GA 47, 41 points) and Atlante 6-12-16 (GF 44, GA 67, 24 points); the printed group rows are Atletico Espanol 15-11-8 and Atlante 5-14-15 with the same goals and points. Rows kept as printed in the results; the staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex74.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportivo-cali",
+      "deportivo-pereira"
+    ],
+    "reason": "Apertura fecha 12 (22/04/1973) the fecha list prints Pereira 0-0 Cali while the results matrix of the page prints Pereira-Cali 0:1; the printed Apertura table (Cali 13-10-3, GF 41; Pereira 7-9-10, GA 38) fits the matrix. The fecha-list row is kept; the staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-nacional",
+      "santa-fe"
+    ],
+    "reason": "Apertura fecha 16 (20/05/1973) the fecha list prints Santa Fe 2-0 Nacional while the results matrix prints Santa Fe-Nacional 2:1; the printed Apertura table (Nacional GF 35, Santa Fe GA 35) fits the matrix. The fecha-list row is kept; the staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "independiente-medellin",
+      "atletico-bucaramanga"
+    ],
+    "reason": "Finalizacion fecha 19 (01/11/1973) the fecha list prints Medellin 0-0 Bucaramanga while the results matrix prints Medellin-Bucaramanga 1:0; the printed Finalizacion table (Medellin 12-7-5, GF 28; Bucaramanga 7-4-13, GA 38) fits the matrix. The fecha-list row is kept; the staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+    ]
+  }
+]

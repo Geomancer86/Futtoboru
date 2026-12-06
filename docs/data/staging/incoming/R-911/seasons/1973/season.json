@@ -1,0 +1,301 @@
+{
+  "id": "1973",
+  "name": "1973 Season",
+  "description": "Staged pack for the 1973 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships the Chilean Primera Division and the Colombian Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1973-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1973.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1973.htm",
+    "https://www.rsssf.org/tablesc/chile73.html",
+    "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+  ],
+  "countries": [
+    "brazil",
+    "chile",
+    "peru",
+    "uruguay",
+    "colombia"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-10",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1973.htm",
+          "notes": "First match printed 1973-03-10 (earliest of the editions, Rio 1st turno). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1973.htm",
+          "notes": "Last match printed 1973-09-04 within the year (latest of the editions, Sao Paulo 2nd turno). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1973.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1973.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile73.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile73.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile73.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+          "notes": "Season start 15 April 1973 as printed on the page; ended 13 January 1974."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1973",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1973",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1973"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973",
+          "notes": "First match printed 11/02/1973 (Apertura fecha 1). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973",
+          "notes": "Last match printed 07/12/1973 (Finalizacion fecha 26) within the year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1973",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1973 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "olaria-rio",
+        "bangu-athletic-club",
+        "madureira-esporte-clube",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1973.htm"
+      ],
+      "notes": "R-907: 12 clubs, 114 rows (10 Mar to 22 Aug 1973). 1st turno (Taca Guanabara, 12 clubs, 66), 2nd turno (Taca Francisco Laport, 8, 28), 3rd turno (16 matches between the groups A and B), two tie-break matches and the final phase (Flamengo 0-0 Vasco, final Fluminense 4-2 Flamengo). The printed final classification counts all of them (TPG, games); the table equals the rows for all 12 and each stage table equals the rows. Olaria v America (15 Aug) was not played (staged without a score, not counted). Fluminense champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1973",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1973 Campeonato Paulista (Divisao Especial)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "america-fc-sao-jose-do-rio-preto",
+        "sao-paulo-futebol-clube",
+        "juventus-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1973.htm"
+      ],
+      "notes": "R-907: 12 clubs, 132 rows (11 Mar to 4 Sep 1973): 1st and 2nd turno, each a single round robin of 66 (the turn tables equal the rows, goal columns are GF then GA in the data although the header says GA GF). The 12-club Preliminary Qualifying Competition (points only) is not staged. The final Portuguesa 0-0 Santos (26 Aug) is in the playoff file; both clubs declared champions by the FPF. No relegation. No combined table is printed: the staged table is the sum of the two turn tables."
+    },
+    {
+      "id": "chilean-primera-division-1973",
+      "competition": "chilean-primera-division",
+      "name": "1973 Chilean Primera Division",
+      "participants": [
+        "union-espanola",
+        "colo-colo",
+        "huachipato-talcahuano",
+        "cd-ohiggins",
+        "deportes-concepcion",
+        "magallanes",
+        "green-cross-temuco",
+        "deportes-la-serena",
+        "cd-antofagasta",
+        "union-la-calera",
+        "rangers-talca",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "club-de-deportes-lota-schwager",
+        "palestino",
+        "deportes-naval",
+        "union-san-felipe",
+        "universidad-catolica"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile73.html"
+      ],
+      "notes": "R-907: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points. Union Espanola champions (55); Universidad Catolica relegated, Aviacion promoted. Table equals the rows for 9 clubs; for the other 9 the printed goal columns differ from the rows by 3 goals in all (exception)."
+    },
+    {
+      "id": "peruvian-primera-division-1973",
+      "competition": "peruvian-primera-division",
+      "name": "1973 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "sporting-cristal",
+        "universitario-de-deportes",
+        "foot-ball-club-melgar",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "alianza-lima",
+        "atletico-chalaco",
+        "sportivo-huracan-peru",
+        "club-cienciano-cusco",
+        "union-tuman",
+        "club-atletico-grau",
+        "leon-de-huanuco",
+        "sport-boys",
+        "juan-aurich",
+        "cni-peru",
+        "atletico-torino",
+        "jose-galvez-chimbote",
+        "deportivo-sima-peru"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973"
+      ],
+      "notes": "R-909. Descentralizado 1973, 15 April 1973 to 13 January 1974, 18 clubs. Primera Etapa (34 matches each, 2-1-0 fits every printed row, goals 767 for and against): the staged table; top six to the Grupo Final, Jose Galvez and Deportivo SIMA relegated to Copa Peru 1974, clubs 8-16 to the Reclasificatorio Regional 1974 (Melgar beat Sportivo Huracan 2-0 in the Region 9 play-off: playoff file; Sport Boys beat Deportivo Helvetico, not a participant, 6-3 on aggregate in the Revalidacion Metropolitana: not staged). Grupo Final (six clubs, 39 matches each, points cumulative with the first stage, table only): Defensor Lima 51, Sporting Cristal 50, Universitario 49, Alianza Lima 47, Municipal 46, Melgar 44; Defensor Lima champions (first title). Triangular de Permanencia: Juan Aurich 2, Melgar 2, Torino 0 (relegated), no scores printed. The page prints no match result of the Primera Etapa or Grupo Final, so the staged table has no row check. CNI printed with the note 'Ley presidencial'. RSSSF peru73.html is 404. No points deduction printed."
+    },
+    {
+      "id": "uruguayan-primera-division-1973",
+      "competition": "uruguayan-primera-division",
+      "name": "1973 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "club-atletico-rentistas",
+        "liverpool-montevideo",
+        "cerro-montevideo",
+        "montevideo-wanderers-uruguay",
+        "river-plate-fc-montevideo",
+        "club-huracan-buceo",
+        "central-espanol-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1973"
+      ],
+      "notes": "R-909: 12 clubs, one stage of 22 rounds of 6 (132 rows, undated), 2-1-0, table equals rows for all 12 clubs. Penarol champions (35 points) ending Nacional's four titles, Penarol and Nacional to the Copa Libertadores 1974. Montevideo Wanderers promoted from the Segunda; their 1973 points are doubled in the accumulated table (the page's total 42). The bottom two of the accumulated 1972+1973 table (Central Espanol, Bella Vista) played a Repechaje with Colon and Rampla Juniors (Segunda): Bella Vista 5, Central Espanol 4, Colon 3, Rampla 0; Central Espanol relegated. Only the Bella Vista v Central Espanol match (1-1) is staged in the playoff file (the others involve Colon and Rampla, not participants). Sud America relegated after 1972 (no longer in the table). Several pairings appear twice in the same home/away order with different scores (page layout, as in R-905): kept as printed, each pairing exactly twice. Home side = the side printed first. No points deduction printed. RSSSF uru73.html is 404."
+    },
+    {
+      "id": "colombian-primera-division-1973",
+      "competition": "colombian-primera-division",
+      "name": "1973 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "atletico-nacional",
+        "deportivo-cali",
+        "independiente-medellin",
+        "junior-barranquilla",
+        "santa-fe",
+        "deportes-quindio",
+        "deportivo-pereira",
+        "once-caldas",
+        "atletico-bucaramanga",
+        "union-magdalena",
+        "deportes-tolima",
+        "america-de-cali",
+        "cucuta-deportivo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+      ],
+      "notes": "R-911: 14 clubs in the Apertura (26 fechas, 182 matches, 11/02 to 15/07/1973), 13 in the Finalizacion (Cucuta did not take part; 26 fechas with one club resting, 156 matches, 29/07 to 07/12/1973), all with dates from the per-fecha lists; the Apertura fecha 4 and 5 dates are printed out of order and are not staged. Table = club-by-club sum of the two printed tournament tables (no aggregate printed). Triangular final (Nacional, Millonarios, Cali; 6 matches, no dates): Atletico Nacional champions on 6 points; desempate for second place (2 matches): Millonarios beat Cali on points (3-1). Computed rows equal the printed rows for 24 of 27 tournament rows (4 Apertura and 2 Finalizacion rows differ); the page results matrix prints different scores than the fecha lists for 3 matches (Pereira v Cali 0-1, Santa Fe v Nacional 2-1, Medellin v Bucaramanga 1-0); exception filed, fecha lists kept. No promotion or relegation printed."
+    }
+  ]
+}
