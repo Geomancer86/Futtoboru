@@ -85,6 +85,10 @@ class StartSeason1890ScotlandTests extends BaseTest {
     static final Set<Long> aiScotApproaches = new HashSet<>();
     static final Set<Long> aiPleas = new HashSet<>();
     static String save;
+    static String aiResult;
+    static String aiStatus;
+    static boolean aiAnswered;
+    static boolean aiLetter;
 
     @BeforeAll
     static void start() {
@@ -169,6 +173,30 @@ class StartSeason1890ScotlandTests extends BaseTest {
         letterBody = letter != null ? letter.getPlainTextMessage() : null;
         ScotchProfessors.plead(game, mine);
         pleaKept = mine.isPlea();
+        // D31: an AI Scottish club faces the same approach (Everton's man after Celtic's best) and answers by itself
+        Club everton = null;
+        Club celtic = null;
+        for (Club c : game.getAllClubs()) {
+            if ("everton".equals(c.getDataId())) {
+                everton = c;
+            } else if ("celtic".equals(c.getDataId())) {
+                celtic = c;
+            }
+        }
+        Player theirs = null;
+        for (Player p : celtic.getPlayers()) {
+            if (theirs == null || com.rndmodgames.futtoboru.engine.contracts.ContractTerms.ability(p)
+                    > com.rndmodgames.futtoboru.engine.contracts.ContractTerms.ability(theirs)) {
+                theirs = p;
+            }
+        }
+        everton.setClubBalance(everton.getClubBalance().add(java.math.BigDecimal.valueOf(100)));
+        aiResult = ScotchProfessors.approach(game, everton, theirs, celtic, game.getGameDate(), Futtoboru.randomOf(app));
+        ScotchApproach ai = ScotchProfessors.openFor(game, theirs);
+        assertNotNull(ai, "the AI approach is open: " + aiResult);
+        for (Message m : game.getAllMessages()) {
+            aiLetter |= m != null && ScotchProfessors.MSG_NOTICE.equals(m.getMessageType()) && m != letter;
+        }
 
         FuttoboruGameEngine engine = app.getGameEngine();
         for (int step = 0; step < 400 && game.getGameDate().toLocalDate().isBefore(STOP); step++) {
@@ -194,6 +222,9 @@ class StartSeason1890ScotlandTests extends BaseTest {
             }
         }
         pleaStatus = mine.getStatus();
+        aiStatus = ai.getStatus();
+        aiAnswered = ai.isPlea() || ScotchApproach.KEPT.equals(aiStatus) || ScotchApproach.SIGNED.equals(aiStatus)
+                || ScotchApproach.REFUSED.equals(aiStatus);
         League scottish = null;
         for (League l : game.getMainAuthority().getLeagues()) {
             if ("scottish-league".equals(l.getDataId())) {
@@ -294,7 +325,10 @@ class StartSeason1890ScotlandTests extends BaseTest {
         assertTrue(letterBody.contains("expenses"), "its why line says we can pay expenses only: " + letterBody);
         assertTrue(pleaKept, "the secretary pleaded his loyalty");
         assertFalse(ScotchApproach.OPEN.equals(pleaStatus), "he answered on the day: " + pleaStatus);
-        assertFalse(aiScotApproaches.isEmpty(), "English AI clubs approached AI Scottish clubs too (D31)");
+        assertEquals(ScotchProfessors.SENT, aiResult, "Everton's man goes north for a Celtic man (D31)");
+        assertFalse(aiLetter, "an AI club's approach writes no letter to the secretary");
+        assertFalse(ScotchApproach.OPEN.equals(aiStatus), "the Celtic man answered on the day: " + aiStatus);
+        assertTrue(aiAnswered, "Celtic answered as an amateur club: a job, a plea, or he went: " + aiStatus);
     }
 
     @Test
