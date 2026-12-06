@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| TRF-03 (D73, TRANSFERS_ABROAD): bars on a man | WORKSTATION | `ws/TRF-03` | 2026-12-06 |
+| SUB-06 (D73, SUBSTITUTES): words and records | WORKSTATION | `ws/SUB-06` | 2026-12-06 |
 | FIX-ECORATE (D31): book money follows dated FxRates (Argentine books fixed 11.45 vs ~480 m$n/£ in 1965); GateBook.forecast reads ECO-12 tables | WORKSTATION | `ws/FIX-ECORATE` | 2026-12-06 |
 | ECO-13 (D73, ECONOMY_1965): LeagueDistributions (pools 1959-60, TV 1964-65) | WORKSTATION | `ws/ECO-13` | 2026-12-06 |
 | C2-07 (D73, COMPETITIONS_V2): generic PyramidSeason step (auto, assign); ThirdDivision as adapter | WORKSTATION | `ws/C2-07` | 2026-12-06 |
