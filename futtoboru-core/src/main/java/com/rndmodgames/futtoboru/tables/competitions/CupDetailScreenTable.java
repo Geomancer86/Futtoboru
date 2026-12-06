@@ -99,7 +99,7 @@ public class CupDetailScreenTable extends VisTable {
      * SCO-CUP: the "why" line of a club that is not in the cup's edition: the Scottish Cup is for Scottish FA members
      * only; else no eleven or ground; else cut from a full entry. Null when the club is in (or there is no edition).
      */
-    static String whyNotEntered(Competition cup, CompetitionEdition edition, Club club) {
+    public static String whyNotEntered(Competition cup, CompetitionEdition edition, Club club) {
         if (cup == null || club == null) {
             return null;
         }

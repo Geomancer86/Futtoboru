@@ -138,10 +138,13 @@ public final class CupEntry {
         int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
         League league = national ? NationalCups.leagueOf(game, cup) : Leagues.footballLeague(game);
         Set<Long> countries = national ? Set.of() : countries(game, last, league);
+        // SCO-CUP: a club whose country plays its own cup (a Scot) enters that cup only, never the FA Cup
+        Set<Long> ownCup = national ? Set.of() : NationalCups.countriesWithOwnCup(game);
         List<Club> eligible = new ArrayList<>();
         Set<Long> seen = new HashSet<>();
         for (Club c : game.getAllClubs()) {
-            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c) : inCountries(c, countries))) {
+            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c)
+                    : inCountries(c, countries) && !(c.getCountry() != null && ownCup.contains(c.getCountry().getId())))) {
                 eligible.add(c);
             }
         }

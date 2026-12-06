@@ -113,6 +113,19 @@ public final class NationalCups {
         return best;
     }
 
+    /** The countries (runtime ids) whose own cup is in the game: their clubs enter that cup, not another country's */
+    public static java.util.Set<Long> countriesWithOwnCup(SaveGame game) {
+        java.util.Set<Long> out = new java.util.HashSet<>();
+        if (game != null && game.getAllCups() != null) {
+            for (Competition c : game.getAllCups()) {
+                if (c != null && c.getCountryId() != null && ownCalendar(c)) {
+                    out.add(c.getCountryId());
+                }
+            }
+        }
+        return out;
+    }
+
     /** True when the game has at least {@code n} clubs that may enter the cup */
     public static boolean hasMembers(SaveGame game, Competition cup, int n) {
         int found = 0;

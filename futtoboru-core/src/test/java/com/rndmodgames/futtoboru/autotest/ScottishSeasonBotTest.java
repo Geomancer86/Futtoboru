@@ -51,6 +51,8 @@ class ScottishSeasonBotTest extends BaseTest {
     static final String ENGLAND_FIXTURES_1890 = "fb350ad15cb33c32/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     static final String ENGLAND_TO_1891 = "ca3b9ae18f857fb1/1776";
+    /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
+    static final String SCOTTISH_CUP_1891 = "pin-me";
 
     @AfterAll
     static void finish() {
@@ -132,13 +134,77 @@ class ScottishSeasonBotTest extends BaseTest {
                 scottishCupPlayed |= scots;
             }
         }
-        assertTrue(scottishCupPlayed, "a Scottish charity cup was held in May 1891");
+        assertTrue(scottishCupPlayed, "a Scottish cup was held (the Scottish Cup, the charity cups of May 1891)");
+
+        // SCO-CUP: the 1890-91 Scottish Cup, AI only, on Scotland's calendar: drawn, replayed, won
+        Competition sc = null;
+        for (Competition cup : g.getAllCups()) {
+            sc = "scottish-cup".equals(cup.getDataId()) ? cup : sc;
+        }
+        assertNotNull(sc, "the Scottish Cup joined the game");
+        CompetitionEdition sc90 = null;
+        for (CompetitionEdition e : sc.getEditions()) {
+            sc90 = "Scottish Cup 1890-91".equals(e.getName()) ? e : sc90;
+        }
+        assertNotNull(sc90, "the 1890-91 Scottish Cup");
+        assertTrue(sc90.getParticipantClubsIds().size() >= 28, "Scotland's clubs enter: " + sc90.getParticipantClubsIds().size());
+        assertNotNull(sc90.getChampionsId(), "a winner");
+        assertNotNull(sc90.getRunnersUpId(), "a runner-up");
+        java.util.Map<Long, Match> ties = new java.util.TreeMap<>();
+        for (Club c : g.getAllClubs()) {
+            for (Match m : c.getPlayedMatches()) {
+                if (sc90.getId().equals(m.getCompetitionEditionId())) {
+                    ties.put(m.getId(), m);
+                }
+            }
+        }
+        int finalRound = 0;
+        for (Match m : ties.values()) {
+            finalRound = Math.max(finalRound, m.getRound());
+            assertTrue(m.getHomeGoals() != null && m.getAwayGoals() != null, "played");
+            assertFalse(m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1890, 11, 15)), "not before round 1");
+        }
+        int replays = 0;
+        for (Match m : ties.values()) {
+            boolean replay = m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+            replays += replay ? 1 : 0;
+            if (m.getHomeGoals().equals(m.getAwayGoals()) && !replay) {
+                boolean replayed = false;
+                for (Match r : ties.values()) {
+                    replayed |= m.getId().equals(r.getParentMatch1Id());
+                }
+                assertTrue(replayed, "a drawn tie is replayed: " + m.getBracketPath());
+            }
+        }
+        LocalDate finalDay = null;
+        for (Match m : ties.values()) {
+            if (m.getRound() == finalRound && !(m.getBracketPath() != null && m.getBracketPath().endsWith("R"))) {
+                finalDay = m.getMatchDateTime().toLocalDate();
+            }
+        }
+        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final on Scotland's calendar day");
+        String scottishCup = EnglandDigest.sha(scottishCupLines(g, ties.values()));
+        Log.info(Log.ENGINE_GAME, "SCO-CUP 1890-91: " + ties.size() + " ties, " + replays + " replays, won by "
+                + g.getClubById(sc90.getChampionsId()).getName() + "; digest " + scottishCup);
         CompetitionEdition fl90 = edition(Leagues.footballLeague(g), "1890-91");
         assertNotNull(fl90);
         assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");
 
         assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical");
         assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same");
+        assertEquals(SCOTTISH_CUP_1891, scottishCup, "the seeded 1890-91 Scottish Cup (England to 30 Apr 1891: " + to1891 + ")");
+    }
+
+    /** SCO-CUP: the played ties of an edition, one line each (date, clubs by data id, score, round, path) */
+    static java.util.List<String> scottishCupLines(SaveGame g, java.util.Collection<Match> ties) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        for (Match m : ties) {
+            out.add(m.getMatchDateTime() + " " + g.getClubById(m.getHomeClubId()).getDataId() + " "
+                    + g.getClubById(m.getAwayClubId()).getDataId() + " " + m.getHomeGoals() + "-" + m.getAwayGoals()
+                    + " R" + m.getRound() + " " + m.getBracketPath());
+        }
+        java.util.Collections.sort(out);
+        return out;
     }
 
     static CompetitionEdition edition(League league, String label) {
