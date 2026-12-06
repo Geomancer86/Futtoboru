@@ -273,6 +273,9 @@ and serves the 1888-1939 Argentine packs before the 1965 pack exists. Research C
 
 ## 10. Open questions for the producer (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all nine as recommended.
+
+
 1. **Which cups are playable in the first 1965 build?** *Recommended: EC, CWC, Fairs, Libertadores, Intercontinental
    playable; Mitropa `ai`; African and CONCACAF `news`.* Alternative: EC + Libertadores first, the rest `ai`.
 2. **Historical AI-vs-AI ties: real results or simulated?** *Recommended: simulated from the start season (D17,

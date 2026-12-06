@@ -224,6 +224,9 @@ man, the honours of each side (World Cup, Home Championship shared titles, Copa 
 
 ## 9. Open questions (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all seven as recommended.
+
+
 1. **When is NAT-06 (internationals played) in the build?** Recommended: with the 1965 engine generalisation (D72
    Q6), before the national-manager career; call-ups alone stay for 1.0 (D44).
 2. **Does a T4 side need named men?** Recommended: yes, generated names (D65) for a 22-man standing squad, sourced

@@ -299,6 +299,9 @@ before any Argentine start later than 1931; TRF-10 before any T2 league goes liv
 
 ## 12. Open questions for the producer (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all as recommended except **Q3: all three holding systems now** (PASE, STATE and LIFE_CONTRACT fully modelled).
+
+
 1. **1961 now.** Ship the maximum-wage abolition event (TRF-01) before the rest, even with 1946-58 steps as labelled
    placeholders? *Recommended: yes* (a 1965 career is wrong without it). Alternative: wait for the full 1946-66 list.
 2. **Contract length.** Multi-season engagements from 1946 for every country? *Recommended: yes, 1-3 years from data*.

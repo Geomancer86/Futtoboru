@@ -300,6 +300,9 @@ evidence 1961-66 (PFA, club accounts, press); admission prices 1946-66; pools an
 installation dates and costs; Argentine socio counts and dues 1960s; Bundesliga cap figures.
 
 ## 8. Open questions (recommended answer first, marked A)
+
+**Decided (D73, producer 2026-12-06):** all as recommended except **Q4: every cross-border fee is recorded in US$**, converted to each club's money on the day.
+
 | # | Question | A (recommended) | B | C |
 |---|---|---|---|---|
 | 1 | Storage of amounts | `BigDecimal` + currency id, minor-unit rounding at entry | `long` minor units now (refactor + migration) | keep £ inside (that was Q4 B, rejected) |

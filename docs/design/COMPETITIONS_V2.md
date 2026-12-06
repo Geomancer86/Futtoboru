@@ -272,6 +272,9 @@ C2-05 and C2-07 touch the same files as Alliance/Scotland work: one lane at a ti
 
 ## 6. Open questions (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all seven as recommended (A).
+
+
 - **Q1 Pyramid owner: body or country?** A: body (rival Argentine bodies, Scottish Alliance, Irish split 1921
   *(verify)*), with `country` as a field. B: country (simpler, wrong for 1912-14 and 1931-34 Argentina).
 - **Q2 Where do formats live?** A: inside `competitions.json` records with dated blocks, era keys only for rules that

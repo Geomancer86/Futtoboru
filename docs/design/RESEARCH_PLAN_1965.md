@@ -263,6 +263,9 @@ playable England 1965-66 career at L1 before a single new squad is researched; e
 
 ## 9. Open questions (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all seven as recommended.
+
+
 | # | Question | Recommended | Alternatives |
 |---|---|---|---|
 | Q1 | May 1965-66 results set the **band of generated men and AI team level** (club strength, §4)? | **A** yes: calibration use of D17, never applied to a man with c >= 0.5, never scripts a match | B: generated men stay flat RAT-02 bands per league (Real Madrid's generated reserves = Malta's) |

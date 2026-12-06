@@ -224,6 +224,9 @@ Each research card ends with dated rows in `docs/data/staging/` (roles), sourced
 
 ## 9. Open questions (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all as recommended except **Q6: all five staff posts at once** (coach, assistant, physio, scouts, youth coach) and **Q7: both**: seeded Argentine board elections and confidence-only, as a selectable setting.
+
+
 1. **When the step arrives, is the handover a letter he can refuse?** *Recommended: yes, a letter with accept as the
    default* (a career man chooses). Alternative: automatic, no choice.
 2. **May a refused secretary carry on as an administrator under a manager?** *Recommended: no for 1.x; refusing means

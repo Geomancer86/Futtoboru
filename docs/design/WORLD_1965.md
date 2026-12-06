@@ -305,6 +305,9 @@ calendar cards.
 
 ## 8. Open questions for the producer (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all as recommended except **Q1 B**: a new `west-germany` id 1949-1990, merged back into `germany` in 1990; and **Q5 replaced** by a new direction: the detail each league level runs at, per country, is a New Game parameter (later changeable in a running game), so a player can run e.g. the Primera at full detail and the Primera B as AI-only/low detail; tiers become default presets (Q7 L1 default, Q8 pack defaults overridable in New Game). Design in LEAGUE_DETAIL.md.
+
+
 1. **West Germany.** Keep the id `germany` with the dated name "West Germany" 1949-1990? *Recommended: yes* (FIFA and
    DFB continuity, no save change). Alternative: a new `west-germany` id, merged back in 1990.
 2. **USSR, Yugoslavia, Czechoslovakia.** New historical ids with `successors`, clubs belonging to the 1965 state and
