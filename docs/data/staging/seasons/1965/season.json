@@ -12,7 +12,10 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "colombia",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -139,6 +142,81 @@
         "notes": "No round or date per match on the page."
       },
       "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965",
+          "notes": "First fecha printed 1965-01-31. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965",
+          "notes": "Last match printed within 1965: 1965-12-19. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -288,6 +366,56 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1965"
       ],
       "notes": "R-890: 16 clubs, 240 rows (4 Jul to 16 Dec 1965); Santos champions; XV de Piracicaba and Ferroviaria relegated. Table equals the rows for all 16; pt Wikipedia identical."
+    },
+    {
+      "id": "colombian-primera-division-1965",
+      "competition": "colombian-primera-division",
+      "name": "1965 Colombian Primera Division",
+      "participants": [
+        "deportivo-cali",
+        "atletico-nacional",
+        "millonarios",
+        "deportivo-pereira",
+        "santa-fe",
+        "america-de-cali",
+        "once-caldas",
+        "independiente-medellin",
+        "atletico-bucaramanga",
+        "union-magdalena",
+        "deportes-tolima",
+        "deportes-quindio",
+        "cucuta-deportivo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965"
+      ],
+      "notes": "R-892: 13 clubs, 52 fechas of 6 matches among 13 clubs (312 rows), fecha dates printed (1965-01-31 to 1965-12-19). Deportivo Cali (first title) champions, Atletico Nacional runners-up. The page text says 48 fechas but lists 52 (each club plays 48 matches, one bye per fecha). Table equals the rows for all 13 clubs. Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1965",
+      "competition": "la-paz-football-association-championship",
+      "name": "1965 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "municipal-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-892: champion Municipal, runner-up The Strongest (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1965",
+      "competition": "venezuelan-primera-division",
+      "name": "1965 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "lara-fc-venezuela",
+        "deportivo-italia-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-892: champion Lara F.C., runner-up Deportivo Italia, third place Tiquire Flores, 8 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
     }
   ]
 }

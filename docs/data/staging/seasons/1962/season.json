@@ -12,7 +12,10 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "colombia",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -140,6 +143,81 @@
         "notes": "No round or date per match on the page."
       },
       "notes": "Calendar-year season: label 1962, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1962",
+          "notes": "First fecha printed 1962-02-04. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1962",
+          "notes": "Last match printed within 1962: 1962-12-09. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1962"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -290,6 +368,55 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962"
       ],
       "notes": "PM 2026-12-06: edition restored from league_table_1962_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "colombian-primera-division-1962",
+      "competition": "colombian-primera-division",
+      "name": "1962 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "deportivo-cali",
+        "deportivo-pereira",
+        "once-caldas",
+        "america-de-cali",
+        "independiente-medellin",
+        "atletico-bucaramanga",
+        "cucuta-deportivo",
+        "santa-fe",
+        "atletico-nacional",
+        "deportes-tolima",
+        "deportes-quindio"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1962"
+      ],
+      "notes": "R-892: 12 clubs, 44 fechas of 6 matches (264 rows), fecha dates printed (1962-02-04 to 1962-12-09). Millonarios (Copa de Campeones de America 1963) champions, Deportivo Cali runners-up. Table equals the rows for 10 of 12 clubs; Millonarios and Deportes Quindio differ (exception filed; their lines were re-read verbatim and match the rows). The fecha 44 date is printed \"9 of December de 1962\" (read as 9 December). Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1962",
+      "competition": "la-paz-football-association-championship",
+      "name": "1962 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "chaco-petrolero",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-892: champion Chaco Petrolero, runner-up The Strongest (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1962",
+      "competition": "venezuelan-primera-division",
+      "name": "1962 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-portugues-venezuela",
+        "universidad-central-de-venezuela-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-892: champion Deportivo Portugues, runner-up Universidad Central, third place Dos Caminos, 6 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
     }
   ]
 }

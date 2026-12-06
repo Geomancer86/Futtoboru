@@ -12,7 +12,10 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "colombia",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -139,6 +142,81 @@
         "notes": "No round or date per match on the page."
       },
       "notes": "Calendar-year season: label 1964, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1964",
+          "notes": "First fecha printed 1964-03-01. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-23",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1964",
+          "notes": "Last match printed within 1964: 1964-12-23. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1964"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -291,6 +369,56 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1964"
       ],
       "notes": "R-890: 16 clubs, 240 rows (4 Jul to 16 Dec 1964); Santos champions (title match 13 Dec, 3-2 v Portuguesa, an ordinary league row); Esportiva relegated. Table equals the rows for all 16; pt Wikipedia identical."
+    },
+    {
+      "id": "colombian-primera-division-1964",
+      "competition": "colombian-primera-division",
+      "name": "1964 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "cucuta-deportivo",
+        "independiente-medellin",
+        "deportes-quindio",
+        "deportivo-cali",
+        "deportivo-pereira",
+        "santa-fe",
+        "america-de-cali",
+        "atletico-nacional",
+        "union-magdalena",
+        "deportes-tolima",
+        "once-caldas",
+        "atletico-bucaramanga"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1964"
+      ],
+      "notes": "R-892: 13 clubs, 52 fechas among 13 clubs (311 rows; the page prints 5 matches in fecha 52 and no fourth Quindio v Cali match), fecha dates printed (1964-03-01 to 1964-12-23). Millonarios champions, Cucuta Deportivo runners-up. Fecha 11 prints the date 1 May 1964 with \"partidos complementarios el 14 de mayo\" without saying which matches; the 6 rows carry no date and the printed text is in the source note. Fechas 19 and 20 both print 5 June 1964 (kept as printed). Deportes Quindio and Deportivo Cali meet only 3 times in the printed fechas (13, 26, 39) and the table counts a fourth meeting that is not printed (fits a 3-3 draw); no score is staged from the table; exception filed for both clubs. Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1964",
+      "competition": "la-paz-football-association-championship",
+      "name": "1964 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "the-strongest",
+        "municipal-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-892: champion The Strongest, runner-up Municipal (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1964",
+      "competition": "venezuelan-primera-division",
+      "name": "1964 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-galicia",
+        "tiquire-flores"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-892: champion Deportivo Galicia, runner-up Tiquire Flores, third place U.D. Canarias, 6 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
     }
   ]
 }

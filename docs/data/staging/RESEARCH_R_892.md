@@ -27,3 +27,8 @@ Sources: es Wikipedia "Campeonato colombiano 1961..1965"; "Competiciones oficial
 
 ## Left
 Ecuador (Guayaquil and any national championship) 1956-1965 still not started. Bolivia and Venezuela 1966 onward and Colombia 1966 onward not started.
+
+## Fold (R-892, 2026-12-06)
+- `incoming/R-892/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -85827,5 +85827,38 @@
       "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960"
     ],
     "notes": "R-891: printed \"Sociedad Deportiva Espana\" (Quito), runner-up of the AFNA professional championship 1958 and 1959, 3rd of the Copa Interandina 1960; played the national championship 1960. Not merged with any other Espana club."
+  },
+  {
+    "id": "banco-agricola-y-pecuario-venezuela",
+    "name": "Banco Agricola y Pecuario",
+    "fullName": "Banco Agricola y Pecuario",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-892: Venezuelan runner-up 1961 (Anexo: Historial de la Primera Division de Venezuela); its player Antonio Ravelo was top scorer that year. Founding date, city and ground not printed. Not merged with banco-obrero-caracas."
+  },
+  {
+    "id": "tiquire-flores",
+    "name": "Tiquire Flores",
+    "fullName": "Tiquire Flores",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-892: Venezuelan Primera Division third place 1963, runner-up 1964, third place 1965 (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed."
+  },
+  {
+    "id": "lara-fc-venezuela",
+    "name": "Lara F.C.",
+    "fullName": "Lara F.C.",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-892: Venezuelan champion 1965, its first title, coach Gaetano Pinton (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed. Not merged with deportivo-lara (a club founded in 2009) on name similarity."
   }
 ]
