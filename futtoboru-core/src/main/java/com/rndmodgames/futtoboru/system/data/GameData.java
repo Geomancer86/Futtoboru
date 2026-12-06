@@ -945,7 +945,8 @@ public class GameData {
         for (DataRecord c : all(COMPETITION)) {
             if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
                     && !playsCountry(season, c.ref("country")) // FOUND-DIV3: see playsCountry
-                    && !calendarYearCountry(c.ref("country"))) { // ARG-PLAY-7: founded only in its own careers
+                    && com.rndmodgames.futtoboru.system.newgame.LeagueDetail.atBuild(this, c.id(), c.ref("country"),
+                            competitionLevel(c.id())).builds()) { // ARG-PLAY-7, LD-03: founded only where it builds
                 java.util.Set<String> entering = new java.util.LinkedHashSet<>(c.refs("founders"));
                 entering.addAll(c.refs("leaguelessClubs")); // PACK-89
                 for (String club : entering) {

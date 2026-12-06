@@ -169,11 +169,15 @@ public final class ForeignLeagues {
     }
 
     /**
-     * @return true when this game shows {@code league} as background: its first year has come and the game has no
-     *         league of that id of its own (a career in that country plays it for real)
+     * @return true when this game shows {@code league} as background: its first year has come, the game has no
+     *         league of that id of its own (a career in that country plays it for real) and its league detail
+     *         (LD-03, {@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail}) is above Names
      */
     public static boolean runs(SaveGame game, String league) {
         if (game == null || game.getGameDate() == null || game.getGameDate().getYear() < entry(league).firstYear()) {
+            return false;
+        }
+        if (!com.rndmodgames.futtoboru.system.newgame.LeagueDetail.of(game, league).background()) {
             return false;
         }
         for (League l : Leagues.all(game)) {
