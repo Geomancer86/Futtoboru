@@ -78,3 +78,32 @@ def test_bad_calendar_and_name_entry_are_errors(pack):
     out = errors(pack)
     assert "one of ['AM', 'CY', 'SJ']" in out
     assert "missing field `from`" in out
+
+
+def set_club_states(pack, spans):
+    """W65-15: makes the last club of core/clubs.json German and puts the stateHistory on it."""
+    edit(pack / "core" / "clubs.json", lambda d: d[-1].update({"country": "germany", "stateHistory": spans}))
+
+
+def test_club_state_history_is_accepted(pack):
+    set_club_states(pack, [{"from": "1949-10-07", "until": "1990-10-02", "country": "east-germany"},
+                           {"from": "1990-10-03", "country": "germany"}])
+    assert errors(pack) == ""
+
+
+def test_club_state_spells_out_of_order_or_backwards_are_errors(pack):
+    set_club_states(pack, [{"from": "1960", "country": "east-germany"},
+                           {"from": "1955", "until": "1950", "country": "east-germany"}])
+    out = errors(pack)
+    assert "`from` 1955 is after `until` 1950" in out
+    assert "spells run oldest first" in out
+
+
+def test_club_state_must_stand_for_the_clubs_country(pack):
+    set_club_states(pack, [{"from": "1949-10-07", "until": "1990-10-02", "country": "soviet-union"}])
+    assert "`soviet-union` does not list `germany` among its successors" in errors(pack)
+
+
+def test_club_state_needs_a_known_country(pack):
+    set_club_states(pack, [{"country": "atlantis"}])
+    assert "unknown country `atlantis`" in errors(pack)

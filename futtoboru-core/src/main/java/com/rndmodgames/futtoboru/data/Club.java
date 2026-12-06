@@ -49,7 +49,9 @@ public class Club implements Serializable {
     private State state;
     private City city;
     private Place place;
-    
+    /** W65-15 (Q2): the states the club played for by date when its successor rule is ambiguous (null = none) */
+    private List<StateSpan> stateHistory;
+
     /**
      * Club Ground
      */
@@ -392,6 +394,15 @@ public class Club implements Serializable {
 
     public void setPlace(Place place) {
         this.place = place;
+    }
+
+    /** W65-15: the club's state spells (never null) */
+    public List<StateSpan> getStateHistory() {
+        return stateHistory == null ? java.util.Collections.<StateSpan>emptyList() : stateHistory;
+    }
+
+    public void setStateHistory(List<StateSpan> stateHistory) {
+        this.stateHistory = stateHistory == null || stateHistory.isEmpty() ? null : stateHistory;
     }
 
     public Stadium getStadium() {

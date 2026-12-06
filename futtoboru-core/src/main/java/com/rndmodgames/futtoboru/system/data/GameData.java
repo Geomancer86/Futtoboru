@@ -479,7 +479,10 @@ public class GameData {
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
                 "rivals", "refs:club", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
-                "place", "ref:place");
+                "place", "ref:place",
+                // W65-15 (WORLD_1965 Q2): the states the club played for by date, when its successors are ambiguous
+                "stateHistory", "list:club_state");
+        spec("club_state", "from", "date", "until", "date", "country", "ref:country!");
         // PLACE-01 (D61 F7): a town or city with its population by year (docs/DATA_MODEL.md "Places"); same as validate.py
         spec("place", "id", "str!", "name", "str!", "kind", "enum:place_kind!", "area", "ref:area", "country",
                 "ref:country!", "aliases", "strs", "population", "list:place_population", "lat", "num", "lon", "num",
@@ -2405,6 +2408,9 @@ public class GameData {
         case "country":
             checkCountryDates(v, where);
             break;
+        case "club":
+            checkClubStates(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -2446,6 +2452,33 @@ public class GameData {
      */
     private static String dated(JsonValue v) {
         return v != null && v.isString() && DATE_RE.matcher(v.asString()).matches() ? v.asString() : null;
+    }
+
+    /**
+     * W65-15: a club's {@code stateHistory} spells run oldest first without overlap, each {@code until} not before its
+     * {@code from} (dates compare as text, as a country's; same as validate.py check_club_states).
+     */
+    private void checkClubStates(JsonValue v, String where) {
+        JsonValue spans = v.get("stateHistory");
+        String lastUntil = null;
+        boolean open = false;
+        int i = 0;
+        for (JsonValue s = spans != null && spans.isArray() ? spans.child : null; s != null; s = s.next, i++) {
+            if (!s.isObject()) {
+                continue;
+            }
+            String w = where + ".stateHistory[" + i + "]";
+            String f = dated(s.get("from"));
+            String u = dated(s.get("until"));
+            if (f != null && u != null && f.compareTo(u) > 0) {
+                report.error(w, "`from` " + f + " is after `until` " + u);
+            }
+            if (i > 0 && (open || f == null || lastUntil != null && f.compareTo(lastUntil) <= 0)) {
+                report.error(w + ".from", "overlaps the spell before: spells run oldest first");
+            }
+            open = u == null;
+            lastUntil = u;
+        }
     }
 
     /** W65-01: a dated state runs forwards, never succeeds itself, and its names by date are in order (validate.py). */
