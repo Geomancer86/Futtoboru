@@ -410,7 +410,7 @@ public class GameData {
                 "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
-                "startSeasons", "strs", "files", "strs!");
+                "startSeasons", "strs", "files", "strs!", "level", "str", "sources", "strs", "notes", "str");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
         spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",
@@ -445,13 +445,13 @@ public class GameData {
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        // NP-04: a regional paper (its voice and its look); no region = the fallback paper
+        // NP-04: a regional paper (its voice and its look); no region = the fallback paper; ARG-PLAY-5: a country = that country's own press
         spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs:pool-region!", "tone",
                 "enum:paper_tone!", "palette", "enum:paper_palette!", "rule", "enum:paper_rule!", "mastheadScale",
                 "enum:paper_masthead_scale!", "mastheadAlign", "enum:paper_align!", "columns", "int!", "headings",
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
                 "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
-                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "confidence",
+                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -811,7 +811,8 @@ public class GameData {
         }
         for (DataRecord c : all(COMPETITION)) {
             if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
-                    && !playsCountry(season, c.ref("country"))) { // FOUND-DIV3: see playsCountry
+                    && !playsCountry(season, c.ref("country")) // FOUND-DIV3: see playsCountry
+                    && !calendarYearCountry(c.ref("country"))) { // ARG-PLAY-7: founded only in its own careers
                 java.util.Set<String> entering = new java.util.LinkedHashSet<>(c.refs("founders"));
                 entering.addAll(c.refs("leaguelessClubs")); // PACK-89
                 for (String club : entering) {
@@ -822,6 +823,23 @@ public class GameData {
             }
         }
         return out;
+    }
+
+    /**
+     * ARG-PLAY-7: true when a data season of the country is a calendar-year season (its id a plain year, "1893",
+     * DATA_MODEL MC-03): a league it founds is founded only in a career on its calendar (DatabaseLoader
+     * foundsInThisCareer), so its founders are never later clubs of another country's start.
+     */
+    public boolean calendarYearCountry(String country) {
+        if (country == null) {
+            return false;
+        }
+        for (DataRecord s : all(SEASON)) {
+            if (s.id().matches("\\d{4}") && s.refs("countries").contains(country)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**

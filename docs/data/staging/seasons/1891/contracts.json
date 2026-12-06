@@ -1,0 +1,61 @@
+[
+  {
+    "standing": "league",
+    "professionalShare": 0.85,
+    "seasonWageMin": 20,
+    "seasonWageMax": 100,
+    "summerWageMin": 10,
+    "summerWageMax": 20,
+    "summerPayShare": 0.5,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://spartacus-educational.com/Fwages.htm"
+    ],
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds."
+  },
+  {
+    "standing": "other",
+    "professionalShare": 0.5,
+    "seasonWageMin": 5,
+    "seasonWageMax": 25,
+    "summerWageMin": 2,
+    "summerWageMax": 10,
+    "summerPayShare": 0.25,
+    "amateurExpenses": 2,
+    "minimumSquad": 12,
+    "squadSize": 16,
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+    ],
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds."
+  },
+  {
+    "standing": "amateur",
+    "clubs": [
+      "st-andrews-athletic-ar",
+      "old-caledonians",
+      "buenos-aires-and-rosario-railway",
+      "buenos-aires-football-club",
+      "belgrano-football-club"
+    ],
+    "professionalShare": 0,
+    "seasonWageMin": 0,
+    "seasonWageMax": 0,
+    "summerWageMin": 0,
+    "summerWageMax": 0,
+    "summerPayShare": 0,
+    "amateurExpenses": 2,
+    "minimumSquad": 16,
+    "squadSize": 20,
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. The 1891 league was amateur (its body, authorities.json argentine-association-football-league-1891): its five clubs pay no wage. Squad sizes are placeholders (D30): sixteen men at least."
+  }
+]

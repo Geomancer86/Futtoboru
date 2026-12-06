@@ -437,7 +437,7 @@ public final class Hazards {
                 banned.setFaBanUntil(today.plusDays((long) k.num("banDays", 90)).atStartOfDay());
                 v.append(";who=").append(who(banned));
             }
-            Official ref = banReferee(game, k, today, rng);
+            Official ref = banReferee(game, club, k, today, rng);
             if (ref != null) {
                 v.append(";official=").append(ref.name().replaceAll("[;=]", " "));
             }
@@ -498,13 +498,13 @@ public final class Hazards {
     }
 
     /** W-10b: bans a referee of the pool for {@code officialBanDays}; null when the kind sets none or all are banned. */
-    private static Official banReferee(SaveGame game, Kind k, LocalDate today, RandomSource rng) {
+    private static Official banReferee(SaveGame game, Club club, Kind k, LocalDate today, RandomSource rng) {
         int days = (int) k.num("officialBanDays", 0);
         if (days <= 0) {
             return null;
         }
         List<Official> free = new ArrayList<>();
-        for (Official o : OfficialsPool.standard().referees()) {
+        for (Official o : OfficialsPool.forClub(club).referees()) { // ARG-PLAY-5: the club's country's referees
             String until = game.getBannedOfficials().get(o.id());
             if (until == null || LocalDate.parse(until).isBefore(today)) {
                 free.add(o);

@@ -60,7 +60,9 @@ public final class BackNumbers {
 
     /** @return every paper the player can open: his own place's first, then the others in file order */
     public static List<Press.Paper> papers(SaveGame game, Press press) {
-        return papers(press, WeeklyPaper.paperOf(game, press));
+        // ARG-PLAY-5: the papers of the club's country only (The Standard and the Herald in Buenos Aires)
+        return papers(WeeklyPaper.pressOf(game == null ? null : game.getCurrentClub(), press),
+                WeeklyPaper.paperOf(game, press));
     }
 
     /** @return every paper, {@code own} first, then the others in file order */

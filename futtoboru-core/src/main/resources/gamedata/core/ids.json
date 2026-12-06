@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1956,
+  "next": 1958,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1683,7 +1683,9 @@
       "mill-towns-pioneer": 1164,
       "mersey-sporting-herald": 1165,
       "midland-football-argus": 1166,
-      "metropolitan-football-review": 1167
+      "metropolitan-football-review": 1167,
+      "the-standard-buenos-aires": 1956,
+      "buenos-aires-herald": 1957
     },
     "training-activity": {
       "walking": 1036,

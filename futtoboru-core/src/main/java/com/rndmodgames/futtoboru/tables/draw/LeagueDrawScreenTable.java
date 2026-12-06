@@ -117,7 +117,7 @@ public class LeagueDrawScreenTable extends VisTable {
                 
                 if (messageType != null && 
                     (messageType.equals("LEAGUE_DRAW") || messageType.equals("FIXTURE_DRAW")) &&
-                    !isMandatory && isRead) {
+                    !isMandatory && isRead && isForSelectedLeague(message)) {
                     // Draw has been completed
                     return true;
                 }
@@ -127,6 +127,18 @@ public class LeagueDrawScreenTable extends VisTable {
         return false;
     }
     
+    /**
+     * ARG-PLAYTEST: a draw letter belongs to this league when its action data names it (letters without a league id
+     * keep the old any-draw meaning); another country's read draw (the Scottish League's in an Argentine career) must
+     * not mark this league's draw as made
+     */
+    private boolean isForSelectedLeague(com.rndmodgames.futtoboru.data.Message message) {
+        if (!(message.getActionData() instanceof Long) || selectedLeague == null || selectedLeague.getId() == null) {
+            return true;
+        }
+        return selectedLeague.getId().equals(message.getActionData());
+    }
+
     /**
      * Collect all fixtures for the league
      */

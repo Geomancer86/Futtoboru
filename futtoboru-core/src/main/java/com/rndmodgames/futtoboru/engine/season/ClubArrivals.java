@@ -136,7 +136,7 @@ public final class ClubArrivals {
             for (DataRecord sq : data.records("squad", s.id())) {
                 DataRecord club = data.get(GameData.CLUB, sq.ref("club"));
                 if (club == null || !seen.add(club.id()) || !countries.contains(club.ref("country"))
-                        || db.entersLater(club.id())) {
+                        || db.entersLater(club.id()) || db.entersWithItsLeague(club.id())) { // ARG-PLAY-7
                     continue;
                 }
                 LocalDate day = handover;

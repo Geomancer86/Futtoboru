@@ -528,7 +528,7 @@ SPECS = {
                     "favours": ("refs:club", True), "needles": ("refs:club", True), "rumourAppetite": ("int", True),
                     "phrasesWin": ("strs", True), "phrasesDraw": ("strs", True), "phrasesLoss": ("strs", True),
                     "phrasesNeedleWin": ("strs", True), "phrasesNeedleLoss": ("strs", True),
-                    "founded": ("int", False), "closed": ("int", False),
+                    "founded": ("int", False), "closed": ("int", False), "country": ("ref:country", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
               "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),
@@ -640,7 +640,9 @@ SPECS = {
                     "kind": ("enum:source_kind", True), "playsFor": ("str", True), "position": ("enum:position", False),
                     "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "pack": {"id": ("str", True), "name": ("str", True), "version": ("int", True), "dataVersion": ("int", True),
-             "seasons": ("strs", True), "startSeasons": ("strs", False), "files": ("strs", True)},
+             "seasons": ("strs", True), "startSeasons": ("strs", False), "files": ("strs", True),
+             # ARG-PLAY-6: the pack level reached (D61 L1..L3), the pack's own sources and a one-line note
+             "level": ("str", False), "sources": ("strs", False), "notes": ("str", False)},
 }
 # pack-level file -> (record spec, id kind or None)
 PACK_FILES = {
@@ -1596,16 +1598,24 @@ def check_newspapers(data, where: str, rep: Report):
 
 def check_press_papers(data, where: str, rep: Report):
     """NP-04 papers: one or two columns, gossip 0..3, one fallback paper with no region, a region in one paper only,
-    every phrase set non-empty and every phrase a template of {0}..{3} only; sourced unless a placeholder."""
-    seen, fallbacks = {}, 0
+    every phrase set non-empty and every phrase a template of {0}..{3} only; sourced unless a placeholder.
+    ARG-PLAY-5: a paper with a `country` belongs to that country's own press (The Standard for Argentina): each such
+    country needs at least one paper with no `regions` (its first one is the paper its careers read)."""
+    seen, fallbacks, own = {}, 0, {}
     for r, w in recs(data, where):
         check_sourced(r, w, rep)
         if is_int(r.get("columns")) and r["columns"] not in (1, 2):
             rep.error(f"{w}.columns", "must be 1 or 2")
         if is_int(r.get("rumourAppetite")) and not 0 <= r["rumourAppetite"] <= 3:
             rep.error(f"{w}.rumourAppetite", "must be 0..3")
-        if isinstance(r.get("regions"), list):
+        country = r.get("country")
+        if isinstance(country, str) and country:
+            own.setdefault(country, 0)
+            if isinstance(r.get("regions"), list) and not r["regions"]:
+                own[country] += 1
+        elif isinstance(r.get("regions"), list):
             fallbacks += 0 if r["regions"] else 1
+        if isinstance(r.get("regions"), list):
             for x in r["regions"]:
                 if x in seen:
                     rep.error(f"{w}.regions", f"`{x}` is already covered by `{seen[x]}`")
@@ -1620,6 +1630,9 @@ def check_press_papers(data, where: str, rep: Report):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
     if isinstance(data, list) and data and fallbacks != 1:
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
+    for country, n in own.items():
+        if n < 1:
+            rep.error(where, f"the press of `{country}` needs a paper with no `regions` (its own paper)")
 
 
 def check_agents(data, where: str, rep: Report):
