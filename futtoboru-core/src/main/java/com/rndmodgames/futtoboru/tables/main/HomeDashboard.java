@@ -196,7 +196,7 @@ public final class HomeDashboard {
     }
 
     /** The club's next match not yet played, from today on (null when there is none); shared by the fixture widgets. */
-    static Match nextMatch(Club club, LocalDateTime today) {
+    public static Match nextMatch(Club club, LocalDateTime today) {
         Match next = null;
         for (Match match : nonNull(club.getScheduledMatches())) {
             if (match == null || match.getMatchDateTime() == null || Boolean.TRUE.equals(match.getIsPlayed())) {

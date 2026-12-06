@@ -19,7 +19,7 @@ import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason;
 
 /**
  * SUB-01: the bench of a match sheet on made-up squads: sized by the caller (the era), never a man of the eleven or an
- * unfit one, a keeper first when only the keeper may be replaced, copied with the sheet, empty in today's eras.
+ * unfit one, only a keeper when only the keeper may be replaced (SUB-02), copied with the sheet, empty in today's eras.
  */
 class BenchTests {
 
@@ -54,14 +54,14 @@ class BenchTests {
     }
 
     @Test
-    void onlyTheKeeperMayBeReplacedSoAKeeperIsNamedFirst() {
+    void onlyTheKeeperMayBeReplacedSoOnlyAKeeperIsNamed() {
         Club club = TeamSheetTests.squad(1);
         TeamSheet sheet = eleven(club);
         sheet.setBench(List.of(114L));
         Bench.name(sheet, club, 2, SubstituteReason.GOALKEEPER_INJURY);
-        assertEquals(List.of(114L, 111L), sheet.getBench(), "the man already named stays, the reserve keeper next");
+        assertEquals(List.of(111L), sheet.getBench(), "SUB-02: keepers only; the outfield man named leaves the bench");
         Bench.name(sheet, club, 1, SubstituteReason.ANY);
-        assertEquals(List.of(114L), sheet.getBench());
+        assertEquals(List.of(111L), sheet.getBench(), "the keeper named may stay under any rule");
     }
 
     @Test
