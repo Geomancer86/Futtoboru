@@ -131,6 +131,14 @@ public class ClubDetailScreenTable extends VisTable {
                             }
                         }
 
+                        // LD-05 (D73): a club of an AI-only level takes no application from the player: the why line
+                        String aiOnly = com.rndmodgames.futtoboru.system.newgame.LeagueDetail.whyNotPlayable(currentGame, club);
+                        if (!alreadyApplied && !aiOnly.isEmpty()) {
+                            WrapLabel why = new WrapLabel(aiOnly);
+                            why.setName("club-ai-only-why");
+                            details.add(why).left();
+                            continue;
+                        }
                         VisTextButton applyButton;
                         if (alreadyApplied) {
                             // Show status instead of Apply button

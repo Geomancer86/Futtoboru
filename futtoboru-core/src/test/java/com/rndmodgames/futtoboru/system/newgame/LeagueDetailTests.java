@@ -41,7 +41,7 @@ class LeagueDetailTests {
         assertTrue(england.playable());
         Value scotland = historical("england", "scottish-league", "scotland", 1);
         assertEquals(Detail.FULL, scotland.detail());
-        assertFalse(scotland.playable(), "Scotland stays AI only");
+        assertTrue(scotland.playable(), "Scotland is playable, as before LD-05 (FIX-LDSTART)");
         assertEquals(Source.COUNTRY, scotland.source());
         assertTrue(scotland.builds());
         Value argentina = historical("england", ForeignLeagues.ARGENTINA, "argentina", 1);
@@ -49,9 +49,13 @@ class LeagueDetailTests {
         assertFalse(argentina.builds());
         assertTrue(argentina.background());
         Value irish = historical("england", "irish-league", "ireland", 1);
-        assertEquals(Detail.FULL, irish.detail(), "a data league with no row builds as today");
-        assertFalse(irish.playable());
-        assertEquals(Source.PACK, irish.source());
+        assertEquals(Detail.FULL, irish.detail(), "the Irish League builds as today");
+        assertTrue(irish.playable(), "LD-05: Irish posts stay on the job board, as today");
+        assertEquals(Source.COUNTRY, irish.source());
+        Value nowhere = historical("england", null, "nowhere-land", 1);
+        assertEquals(Detail.FULL, nowhere.detail(), "a country with no row and no manifest league builds");
+        assertFalse(nowhere.playable());
+        assertEquals(Source.PACK, nowhere.source());
         Value uruguay = historical("england", "uruguayan-primera-division", "uruguay", 1);
         assertEquals(Detail.SCORES, uruguay.detail(), "a manifest league is its manifest detail");
     }

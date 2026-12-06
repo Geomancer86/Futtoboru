@@ -30,7 +30,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * allows it.</li>
  * </ol>
  * Keyed by league data id until C2-05 brings pyramid levels. The Historical-world preset ({@link DetailPresets#TIERS},
- * the default and every older save's) reproduces today's world: England Full playable, Scotland Full AI only,
+ * the default and every older save's) reproduces today's world: England and Scotland Full playable (FIX-LDSTART),
  * Argentina (outside an Argentine career) and every other manifest league Scores.
  */
 public final class LeagueDetail {
@@ -103,10 +103,59 @@ public final class LeagueDetail {
         return of(game, league).playable();
     }
 
+    /**
+     * LD-05: the dials of a club's level in this game: its league's; a club outside every league reads as its
+     * country's top level (keyed by the country, so a country override or row decides it).
+     */
+    public static Value of(SaveGame game, Club club) {
+        League league = club == null ? null : Leagues.of(game, club);
+        if (league != null) {
+            return of(game, league);
+        }
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db != null ? db.getGameData() : null;
+        String country = club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+        return resolve(game, data, new Place(null, country, 1));
+    }
+
+    /**
+     * LD-05: true when the player may start at, apply to or be offered a post at this club (its level is playable).
+     * A null club or a club with no country is not gated (true), as before LD-05.
+     */
+    public static boolean playable(SaveGame game, Club club) {
+        if (club == null || (club.getCountry() == null && Leagues.of(game, club) == null)) {
+            return true;
+        }
+        return of(game, club).playable();
+    }
+
+    /** LD-05: the language key of the "why" line of a club the player may not hold */
+    public static final String WHY_AI_ONLY = "league_detail_ai_only_why";
+
+    /**
+     * LD-05: the "why" line of a club whose level is AI only ("Scottish League: AI only in this world"); the league's
+     * name, else the club's country; empty when the player may hold a post there.
+     */
+    public static String whyNotPlayable(SaveGame game, Club club) {
+        if (playable(game, club)) {
+            return "";
+        }
+        League league = Leagues.of(game, club);
+        String where = league != null && league.getName() != null ? league.getName()
+                : club.getCountry() != null ? club.getCountry().getCommonName() : club.getName();
+        return whyLine(where);
+    }
+
+    /** LD-05: the "why" line of an AI-only level by its name */
+    public static String whyLine(String where) {
+        return com.rndmodgames.localization.LanguageModLoader.format(WHY_AI_ONLY, where);
+    }
+
     private static Value resolve(SaveGame game, GameData data, Place place) {
-        String start = careerCountry(game); // FIX-LDSTART: the country the career started in, not the season's first
-        if (start == null) {
-            start = startCountry(data);
+        String start = WorldOptions.startCountry(game); // LD-05: the career's own start country, when recorded
+        start = start != null ? start : startCountry(data);
+        if (start == null && game != null && game.getOwner() != null && game.getOwner().getCurrentCountry() != null) {
+            start = game.getOwner().getCurrentCountry().getDataId();
         }
         return resolve(presets(data), WorldOptions.leagueDetail(game), WorldOptions.leagueDetailOverrides(game),
                 WorldOptions.leagueDetailPlayable(game), start, tiers(data), place,
@@ -120,19 +169,9 @@ public final class LeagueDetail {
      *         before a save's world is known; LD-06/LD-11 pass the save's world in)
      */
     public static Value atBuild(GameData data, String leagueDataId, String country, Integer level) {
-        return atBuild(data, leagueDataId, country, level, null);
-    }
-
-    /**
-     * FIX-LDSTART: as {@link #atBuild(GameData, String, String, Integer)} for a career whose starting country is known
-     * (null: the start season's own, {@link #startCountry(GameData)}).
-     */
-    public static Value atBuild(GameData data, String leagueDataId, String country, Integer level,
-            String startingCountry) {
         DetailPresets presets = presets(data);
         DetailPresets.Preset def = presets == null ? null : presets.defaultPreset();
-        String start = startingCountry != null ? startingCountry : startCountry(data);
-        return resolve(presets, def == null ? DetailPresets.TIERS : def.id(), Map.of(), start, tiers(data),
+        return resolve(presets, def == null ? DetailPresets.TIERS : def.id(), Map.of(), startCountry(data), tiers(data),
                 new Place(leagueDataId, country, level == null ? 1 : level), baseline(leagueDataId, country));
     }
 
@@ -293,33 +332,14 @@ public final class LeagueDetail {
     }
 
     /**
-     * @return the start season's own start country (the country a career is built around): the first of its
-     *         {@code startCountries} when it names some (Scotland on the 1890-91 card, FIX-LDSTART), else its first
-     *         country; null without a start season
+     * @return the country a career on the start season is built around: its first {@code startCountries} entry (LD-05:
+     *         Scotland on 1890-91, SCOT-PLAY-1), else its first country; or null
      */
     public static String startCountry(GameData data) {
         DataRecord season = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
-        if (season == null) {
-            return null;
-        }
-        List<String> only = season.has("startCountries") ? season.refs("startCountries") : List.of();
-        List<String> ids = only.isEmpty() ? season.refs("countries") : only;
+        List<String> ids = season == null ? List.of() : season.refs("startCountries");
+        ids = !ids.isEmpty() ? ids : season == null ? List.of() : season.refs("countries");
         return ids.isEmpty() ? null : ids.get(0);
-    }
-
-    /**
-     * FIX-LDSTART: the country a running career started in: the owner's current country (set to the chosen starting
-     * country when the career begins; a job move does not change it), else his club's country; null without either
-     */
-    static String careerCountry(SaveGame game) {
-        if (game == null || game.getOwner() == null) {
-            return null;
-        }
-        if (game.getOwner().getCurrentCountry() != null && game.getOwner().getCurrentCountry().getDataId() != null) {
-            return game.getOwner().getCurrentCountry().getDataId();
-        }
-        Club club = game.getClubById(game.getOwner().getCurrentClubId());
-        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
     }
 
     /** @return the start season's country tiers ({@code tiers} object of its season record); empty when none */

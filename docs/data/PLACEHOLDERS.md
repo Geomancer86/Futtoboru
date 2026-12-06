@@ -129,7 +129,7 @@ In the game's words: a guess 2522 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1313 marked lines in 408 files.
+1315 marked lines in 409 files.
 
 | File | Lines |
 |---|---|
@@ -242,7 +242,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/ClubHearsay.java` | 27, 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/ClubStaffManager.java` | 41 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/CommitteeReaction.java` | 30, 41, 43, 45, 47, 49, 51, 53 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/JobManager.java` | 262 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/JobManager.java` | 277 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryFame.java` | 16, 143 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/SecretaryMoves.java` | 39, 43, 45, 47, 49 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/Succession.java` | 39 |
@@ -443,6 +443,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/newgame/Backgrounds.java` | 21 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/newgame/DifficultyMods.java` | 17 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/newgame/Inflation.java` | 15, 27 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/newgame/LeagueDetailPlan.java` | 25, 243 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/newgame/ResearchDepth.java` | 15, 18, 23, 25, 27, 29, 110 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/newgame/RpgPicks.java` | 42 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/save/SavePruning.java` | 67, 71, 74, 78, 80, 82, 85 |

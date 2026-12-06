@@ -11,11 +11,13 @@
    ],
    "countries": [
      {"country": "england", "detail": "full", "playable": true, "notes": "today's career: the Football League and its later divisions"},
-     {"country": "scotland", "detail": "full", "playable": false, "notes": "today's Scottish League from 1890: full detail, AI only (LeagueFoundingDay)"},
-     {"country": "argentina", "detail": "scores", "playable": false, "notes": "today's ForeignLeagues digest outside an Argentine career"}
+     {"country": "scotland", "detail": "full", "playable": true, "notes": "today's Scottish League from 1890: full detail; FIX-LDSTART: playable, as before LD-05 (English careers see Scottish posts on the job board; the start list stays by ticked countries)"},
+     {"country": "argentina", "detail": "scores", "playable": false, "notes": "today's ForeignLeagues digest outside an Argentine career"},
+     {"country": "ireland", "detail": "full", "playable": true, "notes": "LD-05: today's careers offer Irish posts (Linfield, the Irish League from 1890) on the job board"},
+     {"country": "wales", "detail": "full", "playable": true, "notes": "LD-05: today's careers offer Welsh posts (Wrexham) on the job board"}
    ],
    "confidence": "placeholder", "sources": [],
-   "notes": "D72/D73 Historical world (LEAGUE_DETAIL 3.2), the default. The countries rows reproduce today's careers (England Full playable, Scotland Full AI only, Argentina Scores) and win over the tier rules; a career's own start country plays Full and playable (LD-03). Game design, not a historical fact."},
+   "notes": "D72/D73 Historical world (LEAGUE_DETAIL 3.2), the default. The countries rows reproduce today's careers (England and Scotland Full playable, Argentina Scores; LD-05: Ireland and Wales playable, their posts stay on the job board) and win over the tier rules; a career's own start country plays Full and playable (LD-03). Game design, not a historical fact."},
   {"id": "home", "textKey": "league_detail_preset_home",
    "rules": [
      {"scope": "start", "levels": "all", "detail": "full", "playable": true},

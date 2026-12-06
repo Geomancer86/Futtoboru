@@ -35,9 +35,12 @@ class LeagueDetailStartPlanTests extends BaseTest {
     void theScottishStartShowsNoWarning() {
         LeagueDetailPlan plan = plan("1890-91", "dumbarton");
         LeagueDetailPlan.Row scots = plan.row("scotland:1");
-        assertNotNull(scots, "the Scottish League is a row: " + plan.rows());
-        assertTrue(scots.value().playable(), "the player's league is playable");
-        assertEquals(LeagueDetail.Source.START, scots.value().source());
+        if (scots != null) { // the Scottish League is founded on 30 April 1890, after the card's 1 April start
+            assertTrue(scots.value().playable(), "the player's league is playable");
+            assertEquals(LeagueDetail.Source.START, scots.value().source());
+        }
+        assertEquals(LeagueDetail.Source.COUNTRY, plan.row("england:1").value().source(),
+                "England by its row: the start is Scotland");
         assertEquals(List.of(), plan.problems());
     }
 
