@@ -74,9 +74,10 @@ class WorldBodiesTests {
     }
 
     @Test
-    void powersOnlyOnT1AndT2AndNoMeetings() {
+    void noPowersAbroadAndNoMeetings() {
         LocalDate season = LocalDate.of(1965, 8, 21);
-        assertTrue(body("figc").powersOn(season).contains("wages-transfers"));
+        // FIX-RED506: foreign associations hold no routable powers until their countries play (they took English events)
+        assertTrue(body("figc").powersOn(season).isEmpty());
         assertTrue(body("fifa").powersOn(season).isEmpty());
         assertTrue(body("fai").powersOn(season).isEmpty());
         for (String id : List.of("fifa", "uefa", "conmebol", "figc", "dfb-1950", "fai")) {

@@ -32,10 +32,9 @@ def test_associations_and_world_bodies_exist():
         assert "meets" not in BODIES[bid] and not BODIES[bid].get("powers"), bid
 
 
-def test_powers_only_on_t1_t2():
-    for bid in ("figc", "rfef", "fff", "dfb-1950", "knvb", "fpf"):
-        assert {p["power"] for p in BODIES[bid]["powers"]} == {"competition", "eligibility", "wages-transfers"}
-    for bid in ("fai", "cbd", "auf", "fmf"):
+def test_no_powers_abroad_yet():
+    # FIX-RED506: foreign associations hold no routable powers until their countries play (they took English events)
+    for bid in ("figc", "rfef", "fff", "dfb", "dfb-1950", "knvb", "fpf", "fai", "cbd", "auf", "fmf"):
         assert "powers" not in BODIES[bid], bid
 
 

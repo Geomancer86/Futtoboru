@@ -341,7 +341,6 @@
     {
       "id": "football-league",
       "name": "Football League annual general meeting",
-      "country": "england",
       "meets": "05-25",
       "from": "1888-04-17",
       "kind": "league",
@@ -1123,23 +1122,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1898-03-26",
-          "note": "the Italian championship (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1898-03-26",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1898-03-26",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/Italian_Football_Federation"
@@ -1165,23 +1147,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1913-09-29",
-          "note": "the Copa del Rey (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1913-09-29",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1913-09-29",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
@@ -1208,23 +1173,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1919-04-07",
-          "note": "the Coupe de France (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1919-04-07",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1919-04-07",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/French_Football_Federation"
@@ -1248,23 +1196,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1900-01-28",
-          "note": "the German championship (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1900-01-28",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1900-01-28",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "dissolved": "1940-01-01",
       "confidence": "unverified",
       "sources": [
@@ -1294,23 +1225,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1950-01-21",
-          "note": "the Bundesliga (from 1963) and the DFB-Pokal (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1950-01-21",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1950-01-21",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/German_Football_Association"
@@ -1337,23 +1251,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1889-12-08",
-          "note": "the Dutch championship (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1889-12-08",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1889-12-08",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
@@ -1389,23 +1286,6 @@
       "memberClubs": "*",
       "seats": 20,
       "majority": 0.667,
-      "powers": [
-        {
-          "power": "competition",
-          "from": "1914-03-31",
-          "note": "the Campeonato de Portugal (placeholder)"
-        },
-        {
-          "power": "eligibility",
-          "from": "1914-03-31",
-          "note": "registration and amateur/professional status (placeholder, D30)"
-        },
-        {
-          "power": "wages-transfers",
-          "from": "1914-03-31",
-          "note": "wages, transfers and foreign-player rules are research (placeholder, D30; TRANSFERS_ABROAD)"
-        }
-      ],
       "confidence": "unverified",
       "sources": [
         "https://en.wikipedia.org/wiki/Portuguese_Football_Federation"
