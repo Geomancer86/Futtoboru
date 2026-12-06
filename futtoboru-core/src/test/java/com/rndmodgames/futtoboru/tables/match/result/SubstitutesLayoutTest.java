@@ -126,6 +126,32 @@ class SubstitutesLayoutTest extends ScreenHarness {
         }
     }
 
+    /** SUB-05d: a keeper replaced by an outfield substitute: the block and the report name the man in goal. */
+    @Test
+    void theManWhoWentInGoalIsNamedAndFits() {
+        match.setHomeSheet(sheet(home, true));
+        match.setAwaySheet(sheet(away, true));
+        match.addSubstitution(new Substitution(away.getId(), 43, away.getPlayers().get(0).getId(),
+                away.getPlayers().get(11).getId(), Substitution.Reason.INJURY, away.getPlayers().get(8).getId()));
+        for (float[] size : SUB_SIZES) {
+            Stage stage = stage();
+            try {
+                String where = where("result", size);
+                MatchResultScreenTable screen = result(stage, size);
+                Group subs = screen.findActor(MatchResultScreenTable.SUBSTITUTES_NAME);
+                assertNotNull(subs, where + ": the substitutes block");
+                String t = text(subs);
+                assertTrue(t.contains("SurnameI went in goal; Peacock came on for SurnameA 43'"), where + ": " + t);
+                assertTrue(text(screen).contains("SurnameI went in goal for Charlton Athletic"),
+                        where + ": the report's sentence");
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** FIX-UI65: a man whose substitute the foreigners-per-sheet limit refused gets his line in the report. */
     @Test
     void theManKeptOnByTheForeignersLimitIsNamedInTheReportAndFits() {

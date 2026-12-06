@@ -85,8 +85,9 @@ public enum MatchEventType {
     PENALTY(22),
     /**
      * SUB-05b: a substitute came on at a dead ball (from 1965 in England): side = his side, actor = the slot he took
-     * over (the departing man's ref), x, y = where he came on; data = bench place | {@code Substitution.Reason}
-     * ordinal &lt;&lt; 8. The voice beat is {@code SubstitutionSystem.VOICE_KEY}.
+     * over (the departing man's ref), other = (SUB-05d) the outfield man who went in goal for a keeper replaced by an
+     * outfield substitute, else -1; x, y = where he came on; data = bench place | {@code Substitution.Reason}
+     * ordinal &lt;&lt; 8. The voice beat is {@code SubstitutionSystem.voiceKey(event)}.
      */
     SUBSTITUTION(23);
 

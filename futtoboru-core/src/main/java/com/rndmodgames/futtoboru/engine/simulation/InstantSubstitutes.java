@@ -43,8 +43,9 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
  *
  * <p>Simplifications (placeholders, D30): every substitution is decided at kick-off from the injuries rolled before
  * it, so a passenger is replaced only when hurt before {@link #PASSENGER_LATEST} (6.4's "later if leading or level"
- * needs the score of the minute); a keeper replaced by an outfield man puts the substitute in goal (out of position
- * cost in {@code TeamStrength}), not the best-handling outfield man.
+ * needs the score of the minute). SUB-05c: a keeper replaced by an outfield man sends the best-handling fit outfield man
+ * of the eleven in goal ({@link #bestHandler}, shared with the ECS engine) and the substitute plays his place
+ * ({@link Substitution#getKeeperId}); with nobody fit, the substitute keeps goal.
  *
  * <p>SUB-04 (D73, 6.3 "Interval"): a passenger hurt in the first half is not replaced at kick-off: what becomes of him
  * is the interval's call ({@link HurtCall#SUBSTITUTE} offered by {@link #atInterval}, the trainer's advice for every
@@ -451,14 +452,85 @@ public final class InstantSubstitutes {
             if (minute >= InstantMatchEngine.FULL_TIME) {
                 continue;
             }
+            // SUB-05c (6.4): an outfield man for the keeper: the best handler of the eleven takes the gloves
+            Long gloves = slot == 0 && on.getPosition() != Position.GOALKEEPER
+                    ? gloves(sheet, squad, out, off, hurt, i.getMinute(), offId)
+                    : null;
             bench.remove(on);
             off.add(offId);
             held += q.foreign(on) ? 1 : 0;
             out.add(new Substitution(club.getId(), minute, offId, on.getId(),
-                    keeperOnly ? Substitution.Reason.KEEPER : Substitution.Reason.INJURY));
+                    keeperOnly ? Substitution.Reason.KEEPER : Substitution.Reason.INJURY, gloves));
         }
         out.sort(Comparator.comparingInt(Substitution::getMinute));
         return out;
+    }
+
+    /**
+     * SUB-05c (6.4): the player id of the best-handling fit outfield man of the eleven in place at {@code minute}
+     * ({@code made} so far applied): not the keeper ({@code keeperId}), not already off, not hurt (carried off or a
+     * passenger) by then; slot order on a tie ({@link #bestHandler}); null when there is none.
+     */
+    private static Long gloves(TeamSheet sheet, Map<Long, Player> squad, List<Substitution> made, List<Long> off,
+            List<MatchInjury> hurt, int minute, Long keeperId) {
+        TeamSheet now = sheet;
+        if (!made.isEmpty()) {
+            List<TeamSheet> after = sheetsAfter(sheet, made);
+            now = after.get(after.size() - 1);
+        }
+        List<Double> handling = new ArrayList<>();
+        List<Long> ids = new ArrayList<>();
+        for (int s = 1; s < TeamShape.SLOTS; s++) {
+            Long id = now.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            boolean fit = p != null && !id.equals(keeperId) && !off.contains(id) && !hurtBy(p, hurt, minute);
+            handling.add(fit ? handling(p) : null);
+            ids.add(id);
+        }
+        int best = bestHandler(handling);
+        return best >= 0 ? ids.get(best) : null;
+    }
+
+    /** SUB-05c: true when the man is carried off or a passenger at or before {@code minute}. */
+    private static boolean hurtBy(Player p, List<MatchInjury> hurt, int minute) {
+        Long person = p.getPerson() != null ? p.getPerson().getId() : null;
+        for (MatchInjury i : hurt) {
+            InjuryKind k = i.getKindEnum();
+            if (person != null && person.equals(i.getPersonId()) && k != InjuryKind.KNOCK && i.getMinute() != null
+                    && i.getMinute() <= minute) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * SUB-05c (6.4), shared with the ECS engine: the index of the best handler among {@code handling} (one entry per
+     * place in slot order, null for a man who may not go in goal); the first on a tie; -1 when nobody may.
+     */
+    public static int bestHandler(List<Double> handling) {
+        int best = -1;
+        double top = Double.NEGATIVE_INFINITY;
+        for (int i = 0; i < handling.size(); i++) {
+            Double h = handling.get(i);
+            if (h != null && h > top) {
+                top = h;
+                best = i;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * SUB-05c: a man's handling as the ECS engine reads it (the mean of shot stopping and hand to hand, average where
+     * he has none).
+     */
+    public static double handling(Player p) {
+        return (rating(p.getShotStopping()) + rating(p.getHandToHand())) / 2;
+    }
+
+    private static double rating(Float r) {
+        return r == null || r.isNaN() ? com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs.AVERAGE : r;
     }
 
     // ------------------------------------------------------------------ SUB-07: tactical substitutes (ANY)
@@ -935,9 +1007,24 @@ public final class InstantSubstitutes {
         TeamSheet current = start;
         for (Substitution s : subs) {
             TeamSheet next = current.copy();
+            int keeperAt = -1;
+            if (s.getKeeperId() != null) {
+                for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
+                    if (s.getKeeperId().equals(current.getPlayerId(slot))) {
+                        keeperAt = slot;
+                        break;
+                    }
+                }
+            }
             for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
                 if (s.getOffId().equals(current.getPlayerId(slot))) {
-                    next.setPlayerId(slot, s.getOnId());
+                    if (keeperAt >= 0 && keeperAt != slot) {
+                        // SUB-05c: the outfield man takes the gloves, the substitute plays his place
+                        next.setPlayerId(slot, s.getKeeperId());
+                        next.setPlayerId(keeperAt, s.getOnId());
+                    } else {
+                        next.setPlayerId(slot, s.getOnId());
+                    }
                     break;
                 }
             }
