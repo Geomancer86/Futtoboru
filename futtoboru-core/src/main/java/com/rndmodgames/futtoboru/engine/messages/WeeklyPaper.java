@@ -123,9 +123,26 @@ public final class WeeklyPaper {
 
     /** @return the paper of the player's club's place (the pool region of his club), the fallback paper elsewhere */
     public static Press.Paper paperOf(SaveGame game, Press press) {
-        Club own = game == null ? null : game.getCurrentClub();
-        PoolRegion r = own == null ? null : CandidatePools.regionOf(own);
-        return press.forRegion(r == null ? null : r.dataId());
+        return paperOf(game == null ? null : game.getCurrentClub(), press);
+    }
+
+    /**
+     * ARG-PLAY-5: the paper of a club's place: its country's press ({@link Press#forCountry}), then its pool region;
+     * every club alike (the player's and the AI's).
+     */
+    public static Press.Paper paperOf(Club club, Press press) {
+        PoolRegion r = club == null ? null : CandidatePools.regionOf(club);
+        return press.forPlace(countryOf(club), r == null ? null : r.dataId());
+    }
+
+    /** ARG-PLAY-5: the papers a club's place reads (its country's press, else the default press) */
+    public static Press pressOf(Club club, Press press) {
+        return press.forCountry(countryOf(club));
+    }
+
+    /** @return the data id of the club's country, or null */
+    static String countryOf(Club club) {
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
     }
 
     /**
@@ -140,7 +157,8 @@ public final class WeeklyPaper {
         }
         List<Press.Paper> order = new ArrayList<>();
         order.add(own);
-        for (Press.Paper p : press.all()) {
+        Press local = pressOf(game.getCurrentClub(), press); // ARG-PLAY-5: only the papers of the club's country
+        for (Press.Paper p : local.all()) {
             if (!p.id().equals(own.id())) {
                 order.add(p);
             }

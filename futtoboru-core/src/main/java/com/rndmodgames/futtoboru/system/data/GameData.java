@@ -444,13 +444,13 @@ public class GameData {
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        // NP-04: a regional paper (its voice and its look); no region = the fallback paper
+        // NP-04: a regional paper (its voice and its look); no region = the fallback paper; ARG-PLAY-5: a country = that country's own press
         spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs:pool-region!", "tone",
                 "enum:paper_tone!", "palette", "enum:paper_palette!", "rule", "enum:paper_rule!", "mastheadScale",
                 "enum:paper_masthead_scale!", "mastheadAlign", "enum:paper_align!", "columns", "int!", "headings",
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
                 "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
-                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "confidence",
+                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",

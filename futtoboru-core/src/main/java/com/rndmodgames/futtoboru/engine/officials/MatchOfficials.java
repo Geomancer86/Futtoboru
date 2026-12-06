@@ -11,7 +11,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -85,7 +86,7 @@ public final class MatchOfficials {
     public static Crew of(SaveGame game, Match match, Club home, Club away) {
         java.util.Set<String> banned = game == null || match.getMatchDateTime() == null ? java.util.Set.of()
                 : bannedOn(game, match.getMatchDateTime().toLocalDate());
-        return of(OfficialsPool.standard().withoutReferees(banned), match, home, away);
+        return of(poolOf(home, away).withoutReferees(banned), match, home, away);
     }
 
     /** W-10b: the ids of the officials banned on {@code day}. */
@@ -101,9 +102,18 @@ public final class MatchOfficials {
         return out;
     }
 
-    /** @return the officials of a fixture between these clubs, from the game's pool */
+    /** @return the officials of a fixture between these clubs, from the pool of their country */
     public static Crew of(Match match, Club home, Club away) {
-        return of(OfficialsPool.standard(), match, home, away);
+        return of(poolOf(home, away), match, home, away);
+    }
+
+    /**
+     * ARG-PLAY-5: the pool of a fixture: the home club's country's ({@link OfficialsPool#forClub}; the away club's when
+     * the home club is unknown). An AAFL match in Buenos Aires gets British community men, an English one the English
+     * pool; the player's matches and the AI clubs' alike.
+     */
+    public static OfficialsPool poolOf(Club home, Club away) {
+        return OfficialsPool.forClub(home != null && home.getCountry() != null ? home : away);
     }
 
     /** @return the officials of a fixture between these clubs, from {@code pool} */

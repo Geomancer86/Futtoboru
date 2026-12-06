@@ -426,8 +426,10 @@ public class NewCareerScreen implements Screen {
             selected.setName("selected-mark");
             head.add(selected).right();
             card.add(head).growX().row();
-            if (option.description() != null) {
-                Label description = new WrapLabel(option.description(), skin.dimStyle);
+            String about = description(option);
+            if (about != null) {
+                Label description = new WrapLabel(about, skin.dimStyle);
+                description.setName("season-description");
                 description.setWrap(true);
                 card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
             }
@@ -1031,6 +1033,25 @@ public class NewCareerScreen implements Screen {
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
         }
+    }
+
+    /** the bundle key that, when the language has it, words a start season's card ({@code newcareer_season_desc_1893}) */
+    static final String SEASON_DESC_KEY = "newcareer_season_desc_";
+
+    /**
+     * ARG-PLAY-5: the one line under a season card's name: the language's own line for that start season when it has
+     * one (Argentina 1893: the AAFL, its British clubs, amateur), else the season data's description.
+     */
+    static String description(SeasonOption option) {
+        String id = option.season() == null ? null : option.season().getDataId();
+        if (id != null) {
+            String key = SEASON_DESC_KEY + id;
+            String worded = LanguageModLoader.getValue(key);
+            if (worded != null && !worded.isEmpty() && !worded.equals(key)) {
+                return worded;
+            }
+        }
+        return option.description();
     }
 
     /** START-89: the season cards in order (what the season step shows) */

@@ -26,7 +26,23 @@ public final class Press {
             String rule, String mastheadScale, String mastheadAlign, int columns, String headings,
             List<String> favours, List<String> needles, int rumourAppetite, List<String> phrasesWin,
             List<String> phrasesDraw, List<String> phrasesLoss, List<String> phrasesNeedleWin,
-            List<String> phrasesNeedleLoss) {
+            List<String> phrasesNeedleLoss, String country) {
+
+        /** a paper of the default (English) press, no country of its own */
+        public Paper(String id, String name, String tagline, List<String> regions, String tone, String palette,
+                String rule, String mastheadScale, String mastheadAlign, int columns, String headings,
+                List<String> favours, List<String> needles, int rumourAppetite, List<String> phrasesWin,
+                List<String> phrasesDraw, List<String> phrasesLoss, List<String> phrasesNeedleWin,
+                List<String> phrasesNeedleLoss) {
+            this(id, name, tagline, regions, tone, palette, rule, mastheadScale, mastheadAlign, columns, headings,
+                    favours, needles, rumourAppetite, phrasesWin, phrasesDraw, phrasesLoss, phrasesNeedleWin,
+                    phrasesNeedleLoss, null);
+        }
+
+        /** @return true when the paper belongs to a country's own press ({@code country} in the data) */
+        public boolean hasCountry() {
+            return country != null && !country.isBlank();
+        }
 
         /** @return true when the paper covers this pool region (the fallback covers none by name) */
         public boolean covers(String regionId) {
@@ -81,7 +97,7 @@ public final class Press {
                     r.str("palette"), r.str("rule"), r.str("mastheadScale"), r.str("mastheadAlign"),
                     r.integer("columns"), r.str("headings"), r.refs("favours"), r.refs("needles"),
                     r.integer("rumourAppetite"), r.strs("phrasesWin"), r.strs("phrasesDraw"), r.strs("phrasesLoss"),
-                    r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss")));
+                    r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss"), r.ref("country")));
         }
         return of(out);
     }
@@ -95,6 +111,29 @@ public final class Press {
     public Paper byId(String id) {
         Paper p = papers.get(id);
         return p != null ? p : FALLBACK.id().equals(id) ? FALLBACK : null;
+    }
+
+    /**
+     * ARG-PLAY-5: the press of a country: the papers whose data names that country ({@code country}, e.g. The Standard
+     * and the Buenos Aires Herald for Argentina); a country with no paper of its own reads the default press (the
+     * papers with no country: England, and Scotland until it has its own).
+     */
+    public Press forCountry(String countryId) {
+        List<Paper> own = new ArrayList<>();
+        List<Paper> plain = new ArrayList<>();
+        for (Paper p : papers.values()) {
+            if (!p.hasCountry()) {
+                plain.add(p);
+            } else if (p.country().equals(countryId)) {
+                own.add(p);
+            }
+        }
+        return own.isEmpty() ? (plain.size() == papers.size() ? this : of(plain)) : of(own);
+    }
+
+    /** ARG-PLAY-5: the paper of a place: {@link #forCountry} then {@link #forRegion} */
+    public Paper forPlace(String countryId, String regionId) {
+        return forCountry(countryId).forRegion(regionId);
     }
 
     /** @return the paper of a pool region: the one that covers it, else the fallback paper (no regions), else {@link #FALLBACK} */

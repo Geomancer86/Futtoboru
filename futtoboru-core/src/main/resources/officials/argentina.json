@@ -1,0 +1,29 @@
+{
+  "_comment": "ARG-PLAY-5: placeholder pool of match officials for Argentine (AAFL) fixtures (D30). Invented names of the British community of Buenos Aires and its railway suburbs, not real men; strictness and eye (0-100) are placeholders for review. Each club still names its own umpire from its committee when it can; this pool fills the gap. Read by OfficialsPool.forCountry(\"argentina\").",
+  "confidence": "placeholder",
+  "source": "invented (ARG-PLAY-5, D30); the AAFL of the 1890s was run by the British community of Buenos Aires and played to FA laws: https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+  "referees": [
+    { "id": "ref-ar-pennington", "name": "H. Pennington", "town": "Lomas de Zamora", "strictness": 64, "eye": 70 },
+    { "id": "ref-ar-mcgregor", "name": "D. McGregor", "town": "Belgrano", "strictness": 78, "eye": 55 },
+    { "id": "ref-ar-ashworth", "name": "F. Ashworth", "town": "Quilmes", "strictness": 42, "eye": 61 },
+    { "id": "ref-ar-trelawny", "name": "C. Trelawny", "town": "Flores", "strictness": 55, "eye": 76 },
+    { "id": "ref-ar-dunlop", "name": "J. Dunlop", "town": "Buenos Aires", "strictness": 70, "eye": 48 },
+    { "id": "ref-ar-fairbairn", "name": "W. Fairbairn", "town": "Temperley", "strictness": 36, "eye": 67 },
+    { "id": "ref-ar-osborne", "name": "E. Osborne", "town": "Hurlingham", "strictness": 60, "eye": 59 },
+    { "id": "ref-ar-kinross", "name": "A. Kinross", "town": "Rosario", "strictness": 83, "eye": 52 },
+    { "id": "ref-ar-lyle", "name": "R. Lyle", "town": "San Isidro", "strictness": 47, "eye": 72 },
+    { "id": "ref-ar-whitcombe", "name": "G. Whitcombe", "town": "Banfield", "strictness": 52, "eye": 44 },
+    { "id": "ref-ar-cathie", "name": "T. Cathie", "town": "Buenos Aires", "strictness": 30, "eye": 63 },
+    { "id": "ref-ar-penrose", "name": "S. Penrose", "town": "Lomas de Zamora", "strictness": 68, "eye": 81 }
+  ],
+  "umpires": [
+    { "id": "ump-ar-gillespie", "name": "P. Gillespie", "strictness": 58, "eye": 50 },
+    { "id": "ump-ar-hardcastle", "name": "M. Hardcastle", "strictness": 44, "eye": 57 },
+    { "id": "ump-ar-rennie", "name": "J. Rennie", "strictness": 66, "eye": 46 },
+    { "id": "ump-ar-colville", "name": "B. Colville", "strictness": 39, "eye": 62 },
+    { "id": "ump-ar-ainslie", "name": "W. Ainslie", "strictness": 72, "eye": 54 },
+    { "id": "ump-ar-brereton", "name": "L. Brereton", "strictness": 50, "eye": 68 },
+    { "id": "ump-ar-mackie", "name": "N. Mackie", "strictness": 61, "eye": 41 },
+    { "id": "ump-ar-stanhope", "name": "O. Stanhope", "strictness": 35, "eye": 59 }
+  ]
+}
