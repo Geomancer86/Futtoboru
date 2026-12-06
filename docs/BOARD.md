@@ -17,7 +17,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
 | FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
-| FIX-LINDEBT2 (D31, follows producer pick 'AI plans on real gates'): AiSigningRateTest Linfield slides (92/140/227) from rent, ground, admin, not wages; AI committee budgets on total costs vs real income | BOOK3PRO | `b3/FIX-LINDEBT2` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |

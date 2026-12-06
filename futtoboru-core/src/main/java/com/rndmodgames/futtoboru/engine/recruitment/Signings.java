@@ -764,7 +764,9 @@ public final class Signings {
             Offer last = lastOffer(game, club.getId(), best.getId());
             boolean pro = Registrations.professionalsAllowed(game, club, day) && band.getSeasonWageMax().signum() > 0
                     && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
-                    && !gentleman(game, best);
+                    && !gentleman(game, best)
+                    // FIX-LINDEBT2 (D31): last year's books carry no wage: the committee asks him as an amateur
+                    && !com.rndmodgames.futtoboru.engine.contracts.StartingTerms.booksBare(club, season, day);
             int s = 0;
             if (pro) {
                 s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
