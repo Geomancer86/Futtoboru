@@ -190,6 +190,10 @@ public final class MatchReport {
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
         MatchReport report = write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()),
                 MatchFacts.penalties(game, match), MatchOfficials.of(game, match), text);
+        // SUB-06: who came on, for whom and when (no draw; nothing for a match without substitutions)
+        for (String line : SubstituteWords.reportLines(game, match, text)) {
+            report = report.withLine(line);
+        }
         // TRAVEL-01: one line when the away side's long journey ran late (no draw: the minutes were rolled at kick-off)
         Integer late = match.getAwayLateMinutes();
         if (late != null && late > 0 && game != null) {

@@ -289,9 +289,7 @@ public final class LeagueFoundingDay {
                 AiTactics.ensure(club, now, identities);
             }
         }
-        for (Club club : founders) {
-            Leagues.join(save, league, club);
-        }
+        PyramidSeason.assignByData(save, league, founders); // C2-07: `assign by: data`, the record's clubs
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
         return founders;
     }

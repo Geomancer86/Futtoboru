@@ -2,10 +2,8 @@ package com.rndmodgames.futtoboru.engine.season;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.List;
 
-import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
@@ -36,13 +34,16 @@ import com.rndmodgames.localization.LanguageModLoader;
  * section's champion) so a save remembers the moves were made. Until they are, neither the Second Division nor a
  * section holds its annual meeting or makes its next season ({@link #blocks}). The same path for every club, the
  * player's and the AI's (D31).
+ * <p>
+ * C2-07 (D73): an adapter; the moves are the generic {@link PyramidSeason} step over the pyramid's level 2/3 link
+ * ({@code auto} per group, {@code assign by: latitude}). C2-19 deletes it.
  */
 public final class ThirdDivision {
 
     /** The data id prefix of the Third Division sections (football-league-third, -third-north, -third-south). */
     public static final String PREFIX = "football-league-third";
     /** The rule file with the latitudes of the clubs' towns. */
-    static final String RULE = "football-league-third-moves";
+    static final String RULE = PyramidSeason.LATITUDES;
 
     public static final String MSG_MOVES = "THIRD_DIVISION_MOVES";
 
@@ -154,9 +155,10 @@ public final class ThirdDivision {
     }
 
     /**
-     * The moves: each section's champion up; the Second's bottom clubs, one per section that lost a club, down,
-     * paired with the sections by {@link #assign}. A tie's first club is the Second's (down), its second the
-     * section's champion (up, the winner).
+     * The moves, by the generic step ({@link PyramidSeason#autoMoves}) over England's level 2/3 link of the data
+     * (the pre-C2-07 rule when the data has none): each section's champion up; the Second's bottom clubs, one per
+     * section that lost a club, down, paired with the sections by latitude. A tie's first club is the Second's (down),
+     * its second the section's champion (up, the winner).
      */
     static TestMatchSeries moves(SaveGame game, League second, CompetitionEdition other, List<League> sections,
             List<CompetitionEdition> tables, LocalDateTime now) {
@@ -164,90 +166,44 @@ public final class ThirdDivision {
                 : SeasonCalendar.startYearOf(now.toLocalDate()));
         series.setAutomatic(true);
         List<LeagueStandingRow> bottom = other.getFinalStandings();
-        int n = Math.min(tables.size(), bottom.size() / 2);
-        List<Double> downLat = new ArrayList<>();
-        List<LeagueStandingRow> down = new ArrayList<>();
-        for (int i = 0; i < n; i++) {
-            LeagueStandingRow row = bottom.get(bottom.size() - 1 - i); // the bottom club first
-            down.add(row);
-            downLat.add(latitude(game, row.getClubId()));
+        String pyramid = Leagues.pyramidOf(game, second);
+        PyramidSeason.Link link = PyramidSeason.autoLink(pyramid, Leagues.levelOf(game, second),
+                Leagues.levelOf(game, sections.get(0)), series.getYear());
+        if (link == null) {
+            link = PyramidSeason.THIRD_DIVISION_DEFAULT;
         }
-        List<Double> sectionLat = new ArrayList<>();
-        for (int s = 0; s < n; s++) {
-            sectionLat.add(meanLatitude(game, tables.get(s)));
+        List<List<LeagueStandingRow>> groups = new ArrayList<>();
+        for (CompetitionEdition e : tables) {
+            groups.add(e.getFinalStandings());
         }
-        int[] to = assign(downLat, sectionLat);
-        for (int i = 0; i < n; i++) {
-            LeagueStandingRow low = down.get(i);
-            LeagueStandingRow high = tables.get(to[i]).getFinalStandings().get(0);
+        List<PyramidSeason.Swap<LeagueStandingRow>> swaps = PyramidSeason.autoMoves(link, bottom, groups,
+                row -> latitude(game, row.getClubId()));
+        for (int i = 0; i < swaps.size(); i++) {
+            PyramidSeason.Swap<LeagueStandingRow> swap = swaps.get(i);
+            LeagueStandingRow low = swap.down();
+            LeagueStandingRow high = swap.up();
             TestMatchTie tie = new TestMatchTie(low.getClubId(),
                     low.getPosition() != null ? low.getPosition() : bottom.size() - i, high.getClubId(), 1);
             tie.setWinnerId(high.getClubId());
-            tie.setVenue(Leagues.dataIdOf(game, sections.get(to[i]))); // where the relegated club goes
+            tie.setVenue(Leagues.dataIdOf(game, sections.get(swap.group()))); // where the relegated club goes
             series.getTies().add(tie);
         }
         return series;
     }
 
-    /**
-     * The pairing rule: relegated club i (bottom first) goes to section {@code result[i]}. Every section takes one club
-     * (one per section that lost its champion); the clubs from north to south fill the sections from north to south.
-     * A club or section without a latitude sorts after the known ones, the bottom club first.
-     */
+    /** The pairing rule ({@code assign by: latitude}, {@link PyramidSeason#byLatitude}). */
     public static int[] assign(List<Double> clubLatitudes, List<Double> sectionLatitudes) {
-        int n = Math.min(clubLatitudes.size(), sectionLatitudes.size());
-        List<Integer> clubs = new ArrayList<>();
-        List<Integer> sections = new ArrayList<>();
-        for (int i = 0; i < n; i++) {
-            clubs.add(i);
-            sections.add(i);
-        }
-        clubs.sort(northFirst(clubLatitudes));
-        sections.sort(northFirst(sectionLatitudes));
-        int[] out = new int[n];
-        for (int k = 0; k < n; k++) {
-            out[clubs.get(k)] = sections.get(k);
-        }
-        return out;
-    }
-
-    private static Comparator<Integer> northFirst(List<Double> lat) {
-        return (a, b) -> {
-            double x = lat.get(a) != null ? lat.get(a) : Double.NaN;
-            double y = lat.get(b) != null ? lat.get(b) : Double.NaN;
-            if (Double.isNaN(x) || Double.isNaN(y)) {
-                return Double.isNaN(x) == Double.isNaN(y) ? Integer.compare(a, b) : (Double.isNaN(x) ? 1 : -1);
-            }
-            int c = Double.compare(y, x);
-            return c != 0 ? c : Integer.compare(a, b);
-        };
+        return PyramidSeason.byLatitude(clubLatitudes, sectionLatitudes);
     }
 
     /** The latitude of a club's town from the rule file, or NaN when it is not listed. */
     public static double latitude(String clubDataId) {
-        JsonValue file = RuleFile.of(RULE);
-        JsonValue all = file != null ? file.get("latitudes") : null;
-        JsonValue v = all != null && clubDataId != null ? all.get(clubDataId) : null;
-        return v != null && v.isNumber() ? v.asDouble() : Double.NaN;
+        return PyramidSeason.latitude(clubDataId);
     }
 
     private static double latitude(SaveGame game, Long clubId) {
         Club c = clubId != null ? game.getClubById(clubId) : null;
         return c != null ? latitude(c.getDataId()) : Double.NaN;
-    }
-
-    /** The mean latitude of a section's clubs with a known one (NaN when none is known). */
-    private static double meanLatitude(SaveGame game, CompetitionEdition table) {
-        double sum = 0;
-        int known = 0;
-        for (LeagueStandingRow row : table.getFinalStandings()) {
-            double lat = latitude(game, row.getClubId());
-            if (!Double.isNaN(lat)) {
-                sum += lat;
-                known++;
-            }
-        }
-        return known > 0 ? sum / known : Double.NaN;
     }
 
     // ------------------------------------------------------------------------------------------------ the moves

@@ -667,6 +667,11 @@ SPECS = {
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
     "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
+    "league_distribution": {"id": ("str", True), "body": ("str", True), "kind": ("str", True),
+                            "season": ("int", True), "total": ("num", True), "members": ("int", False),
+                            "competitions": ("strs", True), "confidence": ("enum:data_confidence", True),
+                            "sources": ("strs", True), "notes": ("str", False)},
     # ECO-12 (D73, ECONOMY_1965): a country's admission from a day in that day's money; `monthly` steps each month
     # toward the country's next record (AdmissionTables)
     "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
@@ -887,6 +892,7 @@ PACK_FILES = {
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
+    "finances/league_distributions.json": ("league_distribution", None),
     "finances/admission.json": ("admission_price", None),
     "finances/gate_shares.json": ("gate_share", None),
     "transfers/markets.json": ("transfer_market", None),
@@ -1991,6 +1997,29 @@ def check_bank_rate(data, where: str, rep: Report):
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 
 
+def check_league_distributions(data, where: str, rep: Report):
+    """ECO-13: ids once; kind `pools` (1959 on) or `tv` (1964 on); one record per body, kind and season; a total above
+    zero; members above zero when given; a source or `placeholder`."""
+    seen, keys = set(), set()
+    first = {"pools": 1959, "tv": 1964}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"league distribution `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        kind = r.get("kind")
+        if kind not in first:
+            rep.error(f"{w}.kind", "must be `pools` or `tv`")
+        elif isinstance(r.get("season"), int) and r["season"] < first[kind]:
+            rep.error(f"{w}.season", f"no {kind} money before {first[kind]}")
+        key = (r.get("body"), kind, r.get("season"))
+        if key in keys:
+            rep.error(w, f"{key[0]} {key[1]} {key[2]} is listed twice")
+        keys.add(key)
+        if is_num(r.get("total")) and r["total"] <= 0:
+            rep.error(f"{w}.total", "must be above zero")
+        if isinstance(r.get("members"), int) and r["members"] <= 0:
+            rep.error(f"{w}.members", "must be above zero")
 def _dated_by_country(r, w, rep, last, what):
     check_sourced(r, w, rep)
     day, key = r.get("date"), r.get("country")
@@ -2460,6 +2489,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
                "finances/bank_rate.json": check_bank_rate,
+               "finances/league_distributions.json": check_league_distributions,
                "finances/admission.json": check_admission,
                "finances/gate_shares.json": check_gate_shares,
                "currencies.json": check_currencies,

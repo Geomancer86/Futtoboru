@@ -75,7 +75,7 @@ public final class ForeignLeagueCard {
         card.top().left();
 
         String title = LanguageModLoader.format("foreign_card_title",
-                LanguageModLoader.getValue(ForeignLeagues.entry(league).textKey()), year);
+                LanguageModLoader.getValue(ForeignLeagues.entry(league).textKey()), ForeignLeagues.entry(league).seasonLabel(year));
         VisLabel name = new WrapLabel(title);
         name.setColor(UiTheme.color("text.heading"));
         VisTable head = new VisTable(true);
@@ -100,7 +100,7 @@ public final class ForeignLeagueCard {
         card.add(state).left().padTop(UiTheme.space("xs")).row();
 
         card.add(header()).left().padTop(UiTheme.space("xs")).row();
-        for (Row r : ForeignLeagues.tableOn(season, today)) {
+        for (Row r : ForeignLeagues.tableOn(league, season, today)) {
             card.add(line(league, r, season.year())).left().row();
         }
 

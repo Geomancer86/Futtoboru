@@ -9,14 +9,16 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ECO-09 (D73, ECONOMY_1965): redenomination and Decimal Day era events | WORKSTATION | `ws/ECO-09` | 2026-12-06 |
+| C2-10 (D73, COMPETITIONS_V2): tie resolver | WORKSTATION | `ws/C2-10` | 2026-12-06 |
+| MGR-01 (D73, MANAGER_CAREER): ladder.json (rungs, powers, posts per country) + loader + validator | WORKSTATION | `ws/MGR-01` | 2026-12-06 |
 | TRF-10 (D73, TRANSFERS_ABROAD): the three gates (exit/clearance/entry) | WORKSTATION | `ws/TRF-10` | 2026-12-06 |
-| SUB-06 (D73, SUBSTITUTES): words and records | WORKSTATION | `ws/SUB-06` | 2026-12-06 |
-| ECO-13 (D73, ECONOMY_1965): LeagueDistributions (pools 1959-60, TV 1964-65) | WORKSTATION | `ws/ECO-13` | 2026-12-06 |
-| C2-07 (D73, COMPETITIONS_V2): generic PyramidSeason step (auto, assign); ThirdDivision as adapter | WORKSTATION | `ws/C2-07` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
 | SCOT-PLAY-2 (D69: the 9 Dec lever wait is void): SCOT-PLAY-1's held items: real expenses payments, a higher AI approach rate, perceived (not true) rank in the why line, the AI plea in English careers, Scottish amateurism in English careers (re-pins ScottishSeasonBotTest), an English 1890-91 start | BOOK3PRO | `b3/SCOT-PLAY-2` | 2026-12-06 |
+| FIX-FULLSEASON (D31): FullSeasonTests reds: Darwen keeps 12 men after joining the League (no squad top-up on joining?); the player's 1889-90 committee expectations letter missing | BOOK3PRO | `b3/FIX-FULLSEASON` | 2026-12-06 |
+| FIX-SAVESIZE (D31): SaveSizeProbeTests 45.7 MB: probe counts every league's rollover (stops Apr 1891), playerAttributeSnapshots 13.5 MB unbounded; fix the probe, cap the history | BOOK3PRO | `b3/FIX-SAVESIZE` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |

@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.report.MatchRatings;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -76,14 +77,22 @@ public final class PlayerDetailData {
 
     /** Apps, goals and ratings in the football season of the date, plus his latest ratings, oldest first. */
     public static final class Season {
+        /** SUB-06: the matches he started (on the sheet at kick-off) */
         public final int apps;
+        /** SUB-06: the matches he came on in as a substitute, counted apart from {@link #apps} */
+        public final int subApps;
         public final int goals;
         /** 0 when none rated */
         public final double average;
         public final List<Double> lastRatings;
 
         Season(int apps, int goals, double average, List<Double> lastRatings) {
+            this(apps, 0, goals, average, lastRatings);
+        }
+
+        Season(int apps, int subApps, int goals, double average, List<Double> lastRatings) {
             this.apps = apps;
+            this.subApps = subApps;
             this.goals = goals;
             this.average = average;
             this.lastRatings = lastRatings;
@@ -141,16 +150,27 @@ public final class PlayerDetailData {
                 rated++;
             }
         }
+        // SUB-06: the matches he came on in as a substitute count apart, his goals in them with his others
+        int subApps = 0;
+        for (Match m : subbedOnOldestFirst(club, player)) {
+            if (!m.getMatchDateTime().toLocalDate().isBefore(from)) {
+                subApps++;
+                goals += goalsOf(m, club, player);
+            }
+        }
         if (last.size() > SPARK) {
             last = new ArrayList<>(last.subList(last.size() - SPARK, last.size()));
         }
-        return new Season(apps, goals, rated == 0 ? 0 : sum / rated, last);
+        return new Season(apps, subApps, goals, rated == 0 ? 0 : sum / rated, last);
     }
 
     /** @return the matches he played for the club, newest first, at most {@code limit} */
     public static List<LogRow> log(Club club, Player player, Function<Long, String> clubName,
             Function<Long, String> competitionName, int limit) {
         List<Match> played = playedOldestFirst(club, player);
+        // SUB-06: a match he came on in is a match he played
+        played.addAll(subbedOnOldestFirst(club, player));
+        played.sort(Comparator.comparing(Match::getMatchDateTime));
         List<LogRow> rows = new ArrayList<>();
         for (int i = played.size() - 1; i >= 0 && rows.size() < limit; i--) {
             Match m = played.get(i);
@@ -341,6 +361,45 @@ public final class PlayerDetailData {
         return out;
     }
 
+    /** SUB-06: the club's matches he came on in as a substitute (never on its sheet at kick-off), oldest first */
+    private static List<Match> subbedOnOldestFirst(Club club, Player player) {
+        List<Match> out = new ArrayList<>();
+        if (club == null || player == null || player.getId() == null || club.getPlayedMatches() == null) {
+            return out;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m == null || m.getMatchDateTime() == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.Substitution s : m.getSubstitutions()) {
+                if (s != null && player.getId().equals(s.getOnId()) && club.getId() != null
+                        && club.getId().equals(s.getClubId())) {
+                    out.add(m);
+                    break;
+                }
+            }
+        }
+        out.sort(Comparator.comparing(Match::getMatchDateTime));
+        return out;
+    }
+
+    /** SUB-06: "12", or "12 (+3 sub)" when he came on in 3 more (starts and substitute games apart) */
+    public static String appsText(int apps, int subApps, Function<String, String> text) {
+        return appsText(apps, subApps, "player_sub_apps", text);
+    }
+
+    /** SUB-06: the career table's narrow form, "12+3" */
+    public static String appsShort(int apps, int subApps, Function<String, String> text) {
+        return appsText(apps, subApps, "player_sub_apps_short", text);
+    }
+
+    private static String appsText(int apps, int subApps, String key, Function<String, String> text) {
+        if (subApps <= 0) {
+            return String.valueOf(apps);
+        }
+        return text.apply(key).replace("{0}", String.valueOf(apps)).replace("{1}", String.valueOf(subApps));
+    }
+
     private static boolean isHome(Match m, Club club) {
         return club.getId() != null && club.getId().equals(m.getHomeClubId());
     }
@@ -380,6 +439,8 @@ public final class PlayerDetailData {
         public final Long clubId;
         public final String club;
         public final int apps;
+        /** SUB-06: the matches he came on in as a substitute that season, apart from {@link #apps} */
+        public final int subApps;
         public final int goals;
         /** 0 when none rated */
         public final double average;
@@ -387,10 +448,16 @@ public final class PlayerDetailData {
         public final boolean current;
 
         CareerRow(int season, Long clubId, String club, int apps, int goals, double average, boolean current) {
+            this(season, clubId, club, apps, 0, goals, average, current);
+        }
+
+        CareerRow(int season, Long clubId, String club, int apps, int subApps, int goals, double average,
+                boolean current) {
             this.season = season;
             this.clubId = clubId;
             this.club = club;
             this.apps = apps;
+            this.subApps = subApps;
             this.goals = goals;
             this.average = average;
             this.current = current;
@@ -430,7 +497,7 @@ public final class PlayerDetailData {
                     int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar
                             .seasonOf(m.getMatchDateTime().toLocalDate());
                     double[] t = by.computeIfAbsent(season, s -> new java.util.LinkedHashMap<>())
-                            .computeIfAbsent(club.getId(), c -> new double[4]);
+                            .computeIfAbsent(club.getId(), c -> new double[5]);
                     t[0]++;
                     t[1] += goalsOf(m, club, player);
                     double r = ratingIn(m, club, player);
@@ -439,11 +506,20 @@ public final class PlayerDetailData {
                         t[3] += r;
                     }
                 }
+                // SUB-06: the matches he came on in, counted apart (t[4]); his goals in them with his others
+                for (Match m : subbedOnOldestFirst(club, player)) {
+                    int season = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar
+                            .seasonOf(m.getMatchDateTime().toLocalDate());
+                    double[] t = by.computeIfAbsent(season, s -> new java.util.LinkedHashMap<>())
+                            .computeIfAbsent(club.getId(), c -> new double[5]);
+                    t[4]++;
+                    t[1] += goalsOf(m, club, player);
+                }
             }
         }
         if (current != null && current.getId() != null && today != null) {
             by.computeIfAbsent(now, s -> new java.util.LinkedHashMap<>()).computeIfAbsent(current.getId(),
-                    c -> new double[4]);
+                    c -> new double[5]);
         }
         for (java.util.Map.Entry<Integer, java.util.LinkedHashMap<Long, double[]>> s : by.entrySet()) {
             List<Long> ids = new ArrayList<>(s.getValue().keySet());
@@ -454,7 +530,7 @@ public final class PlayerDetailData {
             for (Long id : ids) {
                 double[] t = s.getValue().get(id);
                 boolean live = s.getKey() == now && current != null && id.equals(current.getId());
-                rows.add(new CareerRow(s.getKey(), id, clubName.apply(id), (int) t[0], (int) t[1],
+                rows.add(new CareerRow(s.getKey(), id, clubName.apply(id), (int) t[0], (int) t[4], (int) t[1],
                         t[2] == 0 ? 0 : t[3] / t[2], live));
             }
         }

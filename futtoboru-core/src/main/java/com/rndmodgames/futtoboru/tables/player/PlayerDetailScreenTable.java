@@ -1335,7 +1335,8 @@ public class PlayerDetailScreenTable extends VisTable {
         field.setMaxLength(com.rndmodgames.futtoboru.system.SaveGame.NOTE_MAX);
         field.setMessageText(LanguageModLoader.getValue("player_note_hint"));
         field.setTextFieldListener((f, c) -> save.setPlayerNote(player.getId(), f.getText()));
-        line.add(field).left().width(UiTheme.size("col.wide") * 3);
+        // SUB-06: 2.5 columns, not 3, so the header card fits a 960x540 window (it ran 5 px past the panel)
+        line.add(field).left().width(UiTheme.size("col.wide") * 2.5f);
         return line;
     }
 
@@ -1363,7 +1364,7 @@ public class PlayerDetailScreenTable extends VisTable {
         block.row();
         PlayerDetailData.Season season = PlayerDetailData.season(club, currentPlayer, save.getGameDate().toLocalDate());
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_apps"))).left().width(UiTheme.size("col.label"));
-        block.add(new WrapLabel(String.valueOf(season.apps))).left().colspan(2);
+        block.add(new WrapLabel(PlayerDetailData.appsText(season.apps, season.subApps, LanguageModLoader::getValue))).left().colspan(2); // SUB-06
         block.row();
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_goals"))).left().width(UiTheme.size("col.label"));
         block.add(new WrapLabel(String.valueOf(season.goals))).left().colspan(2);
@@ -1487,7 +1488,7 @@ public class PlayerDetailScreenTable extends VisTable {
             }
             block.add(season).left().width(UiTheme.size("col.number"));
             block.add(new WrapLabel(row.club)).left().width(UiTheme.size("col.club"));
-            block.add(new WrapLabel(String.valueOf(row.apps))).left().width(UiTheme.size("col.short"));
+            block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(UiTheme.size("col.short")); // SUB-06
             block.add(new WrapLabel(String.valueOf(row.goals))).left().width(UiTheme.size("col.short"));
             if (row.average > 0) {
                 // D46: the word of his average mark with stars as sure as our view of him
