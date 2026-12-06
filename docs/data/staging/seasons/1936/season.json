@@ -9,7 +9,10 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "argentina",
+    "chile",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -63,6 +66,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1936, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg36.html",
+          "notes": "First scored match printed 1936-08-16 (Copa Campeonato rows). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-15",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg36.html",
+          "notes": "Last scored match printed within 1936: 1936-12-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg36.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile36.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile36.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Only a few match dates printed (no year in RSSSF)."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -163,6 +241,117 @@
         "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
       ],
       "notes": "R-855: 12 clubs in the printed table, 121 rows (0 without goals: awards, void or annulled, see the row notes), 3 playoff rows (tie-break, final); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "argentine-primera-division-1936",
+      "competition": "argentine-primera-division",
+      "name": "1936 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "racing-club-avellaneda",
+        "club-atletico-independiente",
+        "boca-juniors",
+        "club-atletico-atlanta",
+        "platense",
+        "club-atletico-huracan",
+        "argentinos-juniors",
+        "ferro-carril-oeste",
+        "estudiantes-la-plata",
+        "chacarita-juniors",
+        "velez-sarsfield",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-lanus",
+        "quilmes-cricket-club",
+        "club-atletico-tigre",
+        "talleres-remedios-de-escalada"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg36.html",
+        "https://www.rsssf.org/tablesa/arghist-pro1930s.html"
+      ],
+      "notes": "R-856: 153 rows, champions River Plate (Copa Campeonato; San Lorenzo won the Copa de Honor; River won the Copa de Oro). Copa Campeonato (the traditional championship trophy): 18 clubs, 17 rounds, River Plate champions; match dates printed per round, some matches have their own date. Table differences are filed in table_exceptions."
+    },
+    {
+      "id": "argentine-copa-de-honor-1936",
+      "competition": "argentine-copa-de-honor",
+      "name": "1936 Copa de Honor Municipalidad de Buenos Aires",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "club-atletico-huracan",
+        "boca-juniors",
+        "velez-sarsfield",
+        "club-atletico-independiente",
+        "river-plate-buenos-aires",
+        "club-atletico-atlanta",
+        "racing-club-avellaneda",
+        "quilmes-cricket-club",
+        "chacarita-juniors",
+        "estudiantes-la-plata",
+        "platense",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "talleres-remedios-de-escalada",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "argentinos-juniors"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg-hon36.html"
+      ],
+      "notes": "R-856: 153 rows (4 awarded rows and 1 abandoned-and-awarded row without goals), San Lorenzo de Almagro winners; played first (5 Apr to 26 Jul), then the Copa Campeonato, then the Copa de Oro (River Plate v San Lorenzo, not staged: no rows printed). RSSSF prints both cups as league tables."
+    },
+    {
+      "id": "chilean-primera-division-1936",
+      "competition": "chilean-primera-division",
+      "name": "1936 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "audax-italiano",
+        "magallanes",
+        "colo-colo",
+        "santiago-morning",
+        "badminton-santiago",
+        "union-espanola"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile36.html"
+      ],
+      "notes": "R-857: 6 clubs, single round robin of 10 rounds, 30 rows from RSSSF (no dates). Audax Italiano champions. Table equals the rows for every club. RSSSF footnote: Santiago and Morning Star merged into Santiago Morning (santiago-fc-santiago of 1935 not merged into santiago-morning here). Serie B not staged."
+    },
+    {
+      "id": "football-association-of-chile-championship-1936",
+      "competition": "football-association-of-chile-championship",
+      "name": "1936 Liga de Valparaiso",
+      "participants": [
+        "ferroviarios-valparaiso",
+        "gimnastico-administracion-del-puerto-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-857: Champion only, no CSV (Valparaiso 1936: champion CD Valparaiso Ferroviarios, runner-up Gimnastico-Administracion del Puerto; RSSSF Liga de Valparaiso 1898-1935 \"Palmares Primera Division A\"; no table or results printed). "
+    },
+    {
+      "id": "paraguayan-primera-division-1936",
+      "competition": "paraguayan-primera-division",
+      "name": "1936 Paraguayan Liga",
+      "participants": [
+        "olimpia-asuncion",
+        "atlantida-sport-club-asuncion",
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "river-plate-asuncion",
+        "presidente-hayes-asuncion",
+        "atletico-corrales-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-857: 11 clubs, \"Table at Abandonment\" (RSSSF prints no headers): Olimpia 12 10 1 1 21, Atlantida and Nacional played-points, the others one number read as points; no ranks printed for ties. Abandoned November 1936 to prepare the team for the South American championship; on 28 Feb 1937 the league was not resumed and the leaders Olimpia were declared champions. One match printed (Atletico Corrales 3-2 Olimpia, 13 Nov), no fixture list, so no table check. Top scorer Flaminio Silva (Olimpia), 34. Federacion Paraguaya de Deportes (Presidente Alvear) and Liga Amateur (Atletico San Blas) champions not staged."
     }
   ]
 }

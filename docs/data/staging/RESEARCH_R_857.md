@@ -24,3 +24,8 @@ Sources: RSSSF `tablesc/chile36..chile40.html`, `tablesc/chilevalparaiso.html`, 
 New clubs (not merged on names): `telmo-carbajo-lima`, `sportivo-melgar` (not foot-ball-club-melgar), `progresista-apurimac-lima`, `atletico-cordoba-lima`, `metropolitano-santiago`, `santiago-national-juventus` (merger club, not santiago-national), `gimnastico-administracion-del-puerto-valparaiso`. Existing ids used as printed: `santiago-morning` (1936 on, RSSSF: merged Santiago + Morning Star; 1935's `santiago-fc-santiago` not merged), `ferroviarios-valparaiso` ("Valparaiso Ferroviarios"), `vina-del-mar-valparaiso`, `sucre-fbc-lima`.
 
 Note for the fold: `seasons/1931..1935/season.json` on `research` carry no Peru edition or calendar although R-852 staged Peru 1931-35 (and Peru/Bolivia/Venezuela entries); the R-852 fold did not bring them in.
+
+## Fold (R-857, 2026-12-05)
+- `incoming/R-857/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

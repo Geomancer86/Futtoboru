@@ -20,3 +20,7 @@ Notes
 - 1939: first-stage playoff Huracan 2-1 Independiente (10 Dec 1939); second-place playoff River 3-3 Huracan aet, second leg printed n/p (never played; the page prints the date as 9 Nov 1941, kept out of the row).
 - 1940: 12 matches awarded without a score (suspended Ferro Carril Oeste 1, Banfield 5, Chacarita 6).
 - Sub-agents and Wikidata not used.
+
+## Fold (R-856, 2026-12-05)
+- `incoming/R-856/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

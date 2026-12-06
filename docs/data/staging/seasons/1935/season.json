@@ -16,7 +16,8 @@
     "ecuador",
     "peru",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -222,6 +223,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-17",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg35.html",
+          "notes": "First scored match printed 1935-03-17 (Copa Campeonato rows). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg35.html",
+          "notes": "Last scored match printed within 1935: 1935-12-29. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg35.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1935, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -438,6 +464,36 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1935_(Venezuela)"
       ],
       "notes": "R-852 (edition restored at PM fold): participants from league_table_1935_venezuela.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "argentine-primera-division-1935",
+      "competition": "argentine-primera-division",
+      "name": "1935 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-independiente",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield",
+        "river-plate-buenos-aires",
+        "club-atletico-huracan",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "racing-club-avellaneda",
+        "talleres-remedios-de-escalada",
+        "club-atletico-lanus",
+        "platense",
+        "gimnasia-y-esgrima-la-plata",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "argentinos-juniors",
+        "quilmes-cricket-club",
+        "club-atletico-tigre"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg35.html",
+        "https://www.rsssf.org/tablesa/arghist-pro1930s.html"
+      ],
+      "notes": "R-856: 306 rows, champions Boca Juniors. 18 clubs, 34 rounds, no relegation printed; round 27 has no date printed. Table differences are filed in table_exceptions."
     }
   ]
 }

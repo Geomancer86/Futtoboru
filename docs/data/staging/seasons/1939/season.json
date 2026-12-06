@@ -9,7 +9,11 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "argentina",
+    "chile",
+    "paraguay",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -63,6 +67,106 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1939, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg39.html",
+          "notes": "First scored match printed 1939-03-19 (Copa Campeonato rows). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg39.html",
+          "notes": "Last scored match printed within 1939: 1939-12-03. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg39.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1939, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile39.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile39.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile39.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1939, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Only a few match dates printed (no year in RSSSF)."
+      },
+      "notes": "Calendar-year season: label 1939, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939",
+          "notes": "First match printed 1939-08-20 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-27",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939",
+          "notes": "Last match printed 1939-11-27. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939"
+        ],
+        "notes": "Midweek or no-match days are not printed."
+      },
+      "notes": "Calendar-year season: label 1939, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -130,6 +234,110 @@
         "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
       ],
       "notes": "R-855: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "argentine-primera-division-1939",
+      "competition": "argentine-primera-division",
+      "name": "1939 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "club-atletico-independiente",
+        "river-plate-buenos-aires",
+        "club-atletico-huracan",
+        "newells-old-boys",
+        "san-lorenzo-de-almagro",
+        "boca-juniors",
+        "racing-club-avellaneda",
+        "chacarita-juniors",
+        "estudiantes-la-plata",
+        "velez-sarsfield",
+        "rosario-central",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "platense",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-atlanta",
+        "ferro-carril-oeste",
+        "argentino-de-quilmes"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg39.html",
+        "https://www.rsssf.org/tablesa/arghist-pro1930s.html"
+      ],
+      "notes": "R-856: 307 rows, champions Independiente. 18 clubs, two stages of 17 rounds; dates printed per round in square brackets; Boca Juniors v Ferro Carril Oeste abandoned and awarded; first-stage playoff Huracan 2-1 Independiente; Argentino de Quilmes relegated. Table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1939",
+      "competition": "chilean-primera-division",
+      "name": "1939 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "colo-colo",
+        "santiago-morning",
+        "audax-italiano",
+        "universidad-catolica",
+        "magallanes",
+        "badminton-santiago",
+        "universidad-de-chile",
+        "green-cross-santiago",
+        "santiago-national",
+        "metropolitano-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile39.html"
+      ],
+      "notes": "R-857: 10 clubs, three stages (1S 9 rounds, 2S 9 rounds, 3S 7 rounds, 109 rows) with one aggregate table (Metropolitano out after the first stage, Santiago National after the second). Colo-Colo champions. Table equals the rows for every club. RSSSF note: Union Espanola played one match (a 2-4 loss against Colo Colo) under the name \"Central\" at the start before withdrawing because of the Spanish Civil War; that match was annulled, is not in the table and is not staged (home/away not printed)."
+    },
+    {
+      "id": "football-association-of-chile-championship-1939",
+      "competition": "football-association-of-chile-championship",
+      "name": "1939 Liga de Valparaiso",
+      "participants": [
+        "vina-del-mar-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-857: Champion only, no CSV (Valparaiso 1939: champion Vina del Mar (no runner-up listed); RSSSF Liga de Valparaiso 1898-1935 \"Palmares Primera Division A\"; no table or results printed). "
+    },
+    {
+      "id": "paraguayan-primera-division-1939",
+      "competition": "paraguayan-primera-division",
+      "name": "1939 Paraguayan Liga",
+      "participants": [
+        "cerro-porteno",
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "presidente-hayes-asuncion",
+        "libertad-asuncion",
+        "atlantida-sport-club-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "river-plate-asuncion",
+        "sportivo-luqueno"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-857: 10 clubs, \"Top Final Table\": only the top five carry a number (read as points), the others are listed without a position or number. RSSSF prints no champion label (Cerro Porteno first). No matches printed. Atletico Corrales was allowed to sit out for a tour of the Americas (4 Apr 1939 to 19 Apr 1940, 53 matches). Top scorer Teofilo Espinola (Libertad), 28."
+    },
+    {
+      "id": "peruvian-primera-division-1939",
+      "competition": "peruvian-primera-division",
+      "name": "1939 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "sucre-fbc-lima",
+        "deportivo-municipal-lima",
+        "sporting-tabaco-lima",
+        "ciclista-lima",
+        "atletico-chalaco",
+        "sport-boys",
+        "atletico-cordoba-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-857: 8 clubs, 14 rounds (56 rows, es Wikipedia; rounds 2 and 9 carry only date pairs). Universitario champions (third title). Table equals the rows for every club. Atletico Cordoba last (relegated per RSSSF); Alianza Lima returned to the first division (RSSSF \"promoted\"; es Wikipedia names a Lima-Callao champions final for 1939, contradictory on that page)."
     }
   ]
 }
