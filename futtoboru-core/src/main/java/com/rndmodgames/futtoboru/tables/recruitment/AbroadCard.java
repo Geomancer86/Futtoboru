@@ -47,7 +47,7 @@ public final class AbroadCard {
         VisLabel title = new WrapLabel(text("trf11_abroad_title"));
         title.setColor(UiTheme.color("text.heading"));
         t.add(title).left().colspan(4).row();
-        t.add(muted(text("trf11_abroad_intro"))).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+        t.add(muted(text("trf11_abroad_intro"))).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         LocalDate day = today != null ? today.toLocalDate() : null;
         List<Poaching.AbroadMan> men = Poaching.abroad(save, club, day, root, LISTED);
         if (lastResult != null) {
@@ -55,12 +55,12 @@ public final class AbroadCard {
             r.setWrap(true);
             r.setName(RESULT);
             r.setColor(UiTheme.color("accent"));
-            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         if (men.isEmpty()) {
             VisLabel none = muted(text("trf11_abroad_none"));
             none.setName(NONE);
-            t.add(none).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+            t.add(none).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             return t;
         }
         t.add(head("trf11_abroad_col_name")).left().width(UiTheme.size("col.club"));
@@ -100,7 +100,7 @@ public final class AbroadCard {
         t.add(go).left().row();
         VisLabel why = muted(m.answer().why());
         why.setName(WHY);
-        t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).padBottom(UiTheme.space("xs")).row();
+        t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padBottom(UiTheme.space("xs")).row();
     }
 
     private static VisLabel head(String key) {

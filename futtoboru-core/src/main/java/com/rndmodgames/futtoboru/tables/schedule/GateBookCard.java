@@ -143,6 +143,7 @@ final class GateBookCard {
                             i == 0 ? AdmissionDelegate.Goal.FILL_GROUND : AdmissionDelegate.Goal.BEST_GATE,
                             save.getGameDate()),
                     refresh != null ? refresh : () -> { });
+            row.row(); // FIX-FITPANE: the goal under the toggle; beside it the row ran 22 px past the 340 column
             row.add(bar).left();
         }
         card.add(row).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();

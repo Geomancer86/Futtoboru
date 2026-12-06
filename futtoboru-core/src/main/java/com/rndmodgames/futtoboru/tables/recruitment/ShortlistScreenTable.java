@@ -102,13 +102,13 @@ public class ShortlistScreenTable extends VisTable {
         VisLabel hint = new WrapLabel(text("shortlist_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         // REC-READ: the order of the steps, once, above the list
         VisLabel steps = new WrapLabel(text("rec_read_steps_order"));
         steps.setWrap(true);
         steps.setName("rec-read-steps");
         steps.setColor(UiTheme.color("text.secondary"));
-        this.add(steps).left().width(UiTheme.size("text.wrap")).row();
+        this.add(steps).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         VisTable top = new VisTable(true);
         VisTextButton back = new VisTextButton(text("shortlist_back"));
@@ -530,7 +530,7 @@ public class ShortlistScreenTable extends VisTable {
         VisLabel wording = new WrapLabel(CandidateSources.advertWording(currentClub, wanted));
         wording.setWrap(true);
         wording.setColor(UiTheme.color("text.secondary"));
-        t.add(wording).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
+        t.add(wording).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
 
         Advert running = CandidateSources.running(save, currentClub, paper.dataId(), today);
         if (running != null) {
@@ -560,7 +560,7 @@ public class ShortlistScreenTable extends VisTable {
                 VisLabel whyLabel = new WrapLabel(why);
                 whyLabel.setWrap(true);
                 whyLabel.setColor(UiTheme.color("state.negative"));
-                t.add(whyLabel).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
+                t.add(whyLabel).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             }
         }
 

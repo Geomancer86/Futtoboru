@@ -648,7 +648,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         VisLabel honest = CompetitionUi.dim(LanguageModLoader.getValue("orders_honest_note"));
         honest.setWrap(true);
-        card.add(honest).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+        card.add(honest).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         VisTable buttons = new VisTable(true);
         VisTextButton confirm = new VisTextButton(LanguageModLoader.getValue("orders_confirm"),
@@ -794,7 +794,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             VisLabel line = new WrapLabel(effect);
             line.setWrap(true);
-            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
+            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         return card;
     }

@@ -120,7 +120,7 @@ public final class IndividualWorkPanel {
         VisLabel why = Cards.dim(why(fc));
         why.setName("indWhy_" + p.getId());
         why.setWrap(true);
-        out.add(why).left().width(UiTheme.size("text.wrap.narrow"));
+        out.add(why).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         out.row();
         return out;
     }
@@ -188,7 +188,7 @@ public final class IndividualWorkPanel {
             no.setName("indRefused");
             no.setWrap(true);
             no.setColor(UiTheme.color("state.negative"));
-            out.add(no).colspan(2).left().width(UiTheme.size("text.wrap.narrow"));
+            out.add(no).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
             out.row();
         }
         return out;

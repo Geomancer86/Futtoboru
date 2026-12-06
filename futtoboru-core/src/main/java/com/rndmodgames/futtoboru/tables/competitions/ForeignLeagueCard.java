@@ -90,7 +90,7 @@ public final class ForeignLeagueCard {
                 season.generated() ? "foreign_card_note_sim" : "foreign_card_note_real"));
         note.setName("foreignNote");
         note.setWrap(true);
-        card.add(note).left().width(UiTheme.size("text.wrap")).row();
+        card.add(note).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         boolean over = ForeignLeagues.over(season, today);
         VisLabel state = over && season.champion() != null

@@ -37,12 +37,12 @@ public final class OfficialsView {
             VisLabel line = new WrapLabel(line(h, bySeason));
             line.setWrap(true);
             line.setColor(UiTheme.color("text.primary"));
-            table.add(line).left().width(UiTheme.size("text.wrap")).row();
+            table.add(line).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             if (!h.matches().isEmpty()) {
                 VisLabel matches = new WrapLabel(matches(h));
                 matches.setWrap(true);
                 matches.setColor(UiTheme.color("text.secondary"));
-                table.add(matches).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                table.add(matches).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
             }
         }
         return table;

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.menu.topmenu;
 
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.function.Consumer;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -59,7 +60,7 @@ public final class CommitteeHolidayProgress extends VisDialog {
         line.setName(LINE);
         stop.setName(STOP);
         getContentTable().add(line).left().pad(UiTheme.space("md")).row();
-        getContentTable().add(bar).growX().width(UiTheme.size("text.wrap.narrow")).pad(UiTheme.space("md")).row();
+        getContentTable().add(bar).growX().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("md")).row();
         stop.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

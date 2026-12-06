@@ -139,7 +139,7 @@ public class ClubBrowserScreenTable extends VisTable {
         if (rows.isEmpty()) {
             clubsListTable.row();
             clubsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_clubs"), "text.secondary")).colspan(COLUMNS)
-                    .left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+                    .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm"));
             return;
         }
         // Header
@@ -157,7 +157,7 @@ public class ClubBrowserScreenTable extends VisTable {
         if (shown.isEmpty()) {
             clubsListTable.row();
             clubsListTable.add(com.rndmodgames.futtoboru.tables.recruitment.ListControls.noneLine("list_filter_none"))
-                    .colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+                    .colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm"));
             return;
         }
         for (ClubRow cr : shown) {

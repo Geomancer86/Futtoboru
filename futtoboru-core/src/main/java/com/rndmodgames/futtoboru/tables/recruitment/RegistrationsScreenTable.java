@@ -76,7 +76,7 @@ public class RegistrationsScreenTable extends VisTable {
         VisLabel hint = new WrapLabel(text("regs_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         VisTable content = new VisTable(true);
         blocks = new VisTable(true);

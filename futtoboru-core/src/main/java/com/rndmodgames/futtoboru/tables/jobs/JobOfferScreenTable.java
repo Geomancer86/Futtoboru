@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
@@ -133,17 +134,17 @@ public class JobOfferScreenTable extends VisTable {
             if (offer.isApproach()) {
                 // CAREER-03: the club wrote to him; they say why
                 card.add(Cards.prose(LanguageModLoader.getValue("approach_card_note"), "text.secondary")).colspan(2)
-                        .left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+                        .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
                 VisLabel why = Cards.prose(JobManager.approachWhy(offer), "text.primary");
                 why.setName(NAME_WHY);
-                card.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+                card.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
                 // CAREER-06: how his own committee took it, and why (words and stars)
                 String reaction = CommitteeReaction.reactionWhy(currentGame, offer);
                 if (!reaction.isEmpty()) {
                     VisLabel line = Cards.prose(CommitteeReaction.reactionHeadline(offer)
                             + " " + reaction, "text.primary");
                     line.setName(NAME_REACTION);
-                    card.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+                    card.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
                 }
             }
             VisTable buttonsTable = new VisTable(true);

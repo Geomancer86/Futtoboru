@@ -57,12 +57,12 @@ public final class ScotchProfessorsCard {
         title.setColor(UiTheme.color("text.heading"));
         t.add(title).left().colspan(4).row();
         if (!open) {
-            t.add(muted(text("scotpro_card_closed"))).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+            t.add(muted(text("scotpro_card_closed"))).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         } else {
             int offer = ScotchProfessors.offerPence(save, club, day);
             VisLabel why = muted(LanguageModLoader.format("scotpro_card_why", money(offer)));
             why.setName("scotpro-why");
-            t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+            t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             List<ScotchProfessors.Target> targets = ScotchProfessors.targets(save, club, root);
             if (targets.isEmpty()) {
                 t.add(muted(text("scotpro_card_none"))).left().colspan(4).row();
@@ -75,12 +75,12 @@ public final class ScotchProfessorsCard {
             VisLabel r = new WrapLabel(lastResult);
             r.setColor(UiTheme.color("accent"));
             r.setName("scotpro-result");
-            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         for (int i = 0; i < Math.min(SHOWN_JOURNEYS, mine.size()); i++) {
             String line = journey(save, mine.get(i));
             if (line != null) {
-                t.add(muted(line)).left().colspan(4).width(UiTheme.size("text.wrap")).row();
+                t.add(muted(line)).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             }
         }
         return t;
@@ -99,7 +99,7 @@ public final class ScotchProfessorsCard {
         VisTable t = new VisTable(true);
         t.setName("scotpro-hint");
         VisLabel line = muted(text("scotpro2_hint"));
-        t.add(line).left().width(UiTheme.size("text.wrap"));
+        t.add(line).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         VisTextButton go = new VisTextButton(text("scotpro2_hint_button"));
         go.setName("scotpro-look-north");
         go.addListener(changed(() -> { }, lookNorth));

@@ -157,13 +157,13 @@ public class RetainedListScreenTable extends VisTable {
             retain.setName("retain-rule");
             retain.setWrap(true);
             retain.setColor(UiTheme.color("text.secondary"));
-            this.add(retain).left().width(UiTheme.size("text.wrap")).row();
+            this.add(retain).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
 
         VisLabel hint = new WrapLabel(text("retained_open_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         this.add(bulkBar(manager)).left().row();
 
@@ -198,7 +198,7 @@ public class RetainedListScreenTable extends VisTable {
             statusLabel.setColor(UiTheme.color("text.muted"));
             statusLabel.setText(text("retained_status_idle"));
         }
-        bottom.add(statusLabel).left().width(UiTheme.size("text.wrap"));
+        bottom.add(statusLabel).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         this.add(bottom).left().row();
         this.align(Align.top);
     }
@@ -228,7 +228,7 @@ public class RetainedListScreenTable extends VisTable {
         VisTable card = Cards.card(); // a banner card, not a grey line (RETAINED_LIST.md 3.1)
         VisLabel bannerLabel = new WrapLabel(banner);
         bannerLabel.setWrap(true);
-        card.add(bannerLabel).left().width(UiTheme.size("text.wrap"));
+        card.add(bannerLabel).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         this.add(card).left().row();
 
         this.add(new WrapLabel(LanguageModLoader.format("contracts_wage_bill",
@@ -272,7 +272,7 @@ public class RetainedListScreenTable extends VisTable {
         content.add(rows).left().top().row();
         VisLabel runningOn = runningOnLine(season);
         if (runningOn != null) {
-            content.add(runningOn).left().width(UiTheme.size("text.wrap")).row();
+            content.add(runningOn).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
@@ -346,7 +346,7 @@ public class RetainedListScreenTable extends VisTable {
             label.setName(name);
             label.setWrap(true);
             label.setColor(UiTheme.color(colour));
-            card.add(label).left().width(UiTheme.size("text.wrap")).row();
+            card.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
     }
 
@@ -430,7 +430,7 @@ public class RetainedListScreenTable extends VisTable {
         sentence.setName("row-state");
         sentence.setWrap(true);
         sentence.setColor(UiTheme.color(stateColour(state)));
-        rows.add(sentence).colspan(columns).left().width(UiTheme.size("text.wrap")).row();
+        rows.add(sentence).colspan(columns).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
     }
 
     /** The row's sentence for his state ("Offer ready: 28s a week, 14s in summer. Likely answer: may refuse.") */
@@ -856,13 +856,13 @@ public class RetainedListScreenTable extends VisTable {
         cell.add(qualityWord(quality)).left().padRight(gap);
         cell.add(PerceptionCard.stars(quality)).left().padRight(gap);
         cell.add(wrapped(AdviceWords.advice(a.trainer(), REASONS_SHOWN, facts, asks), verdictColour(a.trainer())))
-                .left().width(UiTheme.size("text.wrap"));
+                .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         cell.row();
         cell.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(text("retained_voice_committee"))).left()
                 .width(UiTheme.size("col.long")).padRight(gap);
         cell.add().colspan(2);
         cell.add(wrapped(AdviceWords.advice(a.committee(), REASONS_SHOWN, facts, asks), verdictColour(a.committee())))
-                .left().width(UiTheme.size("text.wrap"));
+                .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         cell.row();
         if (a.disagree()) {
             VisLabel mark = new WrapLabel(text("retained_advice_disagree"));

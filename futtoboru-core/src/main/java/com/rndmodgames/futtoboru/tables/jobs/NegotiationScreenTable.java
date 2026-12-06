@@ -142,7 +142,7 @@ public class NegotiationScreenTable extends VisTable {
             buttonsTable.add(button("jobs_submit_counter_offer", UiTheme.style("button.primary"),this::submit));
         } else {
             card.add(Cards.prose(LanguageModLoader.getValue("jobs_no_more_rounds"), "text.secondary")).colspan(2).left()
-                    .width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
+                    .width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm"));
 

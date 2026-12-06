@@ -110,7 +110,7 @@ public final class SigningForm {
                 typical = (int) Math.ceil(typical * com.rndmodgames.futtoboru.engine.contracts.TurnProfessional.SEMI_SHARE);
             }
             int ask = SigningForecast.about(typical);
-            t.add(expects(typical)).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            t.add(expects(typical)).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             t.add(voteRisk(save, club, draft)).left().colspan(4).row();
             int suggested = NegotiationView.suggestedPence(ask, club);
             VisTextButton his = button(LanguageModLoader.format("negotiation_his_ask", termsMoney(suggested)),
@@ -122,7 +122,7 @@ public final class SigningForm {
             VisLabel forecast = new WrapLabel(forecastText(save, club, man, draft, today));
             forecast.setWrap(true);
             forecast.setColor(UiTheme.color("text.secondary"));
-            t.add(forecast).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            t.add(forecast).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             t.add(new WrapLabel(draft.getSummerPence() > 0
                     ? LanguageModLoader.format("signing_form_summer", termsMoney(draft.getSummerPence()))
                     : text("signing_form_no_summer"))).left();
@@ -148,7 +148,7 @@ public final class SigningForm {
                 capOn.setName(SIGNING_ON_CAP);
                 capOn.setWrap(true);
                 capOn.setColor(UiTheme.color("text.secondary"));
-                t.add(capOn).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+                t.add(capOn).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             }
             help(t, "rec_read_help_signing_on");
         } else {
@@ -163,7 +163,7 @@ public final class SigningForm {
         VisLabel terms = new WrapLabel(Signings.terms(draft));
         terms.setWrap(true);
         terms.setColor(UiTheme.color("text.secondary"));
-        t.add(terms).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        t.add(terms).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         if (result != null) {
             VisLabel r = new WrapLabel(text(Signings.resultKey(result)));
             r.setColor(UiTheme.color("state.injured"));
@@ -174,7 +174,7 @@ public final class SigningForm {
                 why.setWrap(true);
                 why.setName("negotiation-why");
                 why.setColor(UiTheme.color("text.secondary"));
-                t.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+                t.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             }
         }
         VisTable buttons = new VisTable(true);
@@ -263,7 +263,7 @@ public final class SigningForm {
             n.setName("negotiation-counter-note");
             n.setColor(UiTheme.color("text.secondary"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(n, "negotiation_help_counter");
-            t.add(n).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            t.add(n).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         String answer = ANSWERS.get(a.getId());
         if (answer != null) {
@@ -310,7 +310,7 @@ public final class SigningForm {
         offer.setName("fee-line");
         offer.setWrap(true);
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(offer, "fee_line_tip");
-        t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         String original = TransferMoney.whyLine(buyer, seller, a.getFeePence(), day);
         if (original != null) {
             VisLabel o = new WrapLabel(original);
@@ -318,7 +318,7 @@ public final class SigningForm {
             o.setWrap(true);
             o.setColor(UiTheme.color("text.secondary"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(o, "trf09_fee_original_tip");
-            t.add(o).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            t.add(o).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         String cap = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.capLine(today.toLocalDate());
         if (cap != null) {
@@ -326,14 +326,14 @@ public final class SigningForm {
             c.setName("fee-cap");
             c.setWrap(true);
             c.setColor(UiTheme.color("text.secondary"));
-            t.add(c).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            t.add(c).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         String answer = ANSWERS.get(a.getId());
         if (answer != null) {
             VisLabel r = new WrapLabel(answer);
             r.setWrap(true);
             r.setColor(UiTheme.color("accent"));
-            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         if (a.getAskedFeePence() != null) {
             VisLabel c = new WrapLabel(LanguageModLoader.format("fee_asked", fee.apply(a.getAskedFeePence())));
@@ -405,7 +405,7 @@ public final class SigningForm {
             l.setWrap(true);
             l.setColor(UiTheme.color("negotiation_means_beyond".equals(m.key()) ? "state.warning" : "text.secondary"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(l, "negotiation_help_means");
-            v.add(l).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).row();
+            v.add(l).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         return v;
     }
@@ -434,7 +434,7 @@ public final class SigningForm {
         l.setWrap(true);
         l.setName("terms-help");
         l.setColor(UiTheme.color("text.muted"));
-        t.add(l).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        t.add(l).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
     }
 
     /** REC-READ: "He expects 9s to 13s a week": his public ask with the spread of a man's hidden wants */
@@ -472,7 +472,7 @@ public final class SigningForm {
         line.setName("language-barrier");
         line.setWrap(true);
         line.setColor(UiTheme.color("text.secondary"));
-        t.add(line).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        t.add(line).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         t.add(button(LanguageModLoader.format("lang_talks_alone", checked(chosen == null)), () -> draft.setGoBetween(null),
                 refresh)).left().colspan(2);
         t.add(button(LanguageModLoader.format("lang_talks_interpreter", checked(com.rndmodgames.futtoboru.engine.career.CareerLanguages.INTERPRETER.equals(chosen)),

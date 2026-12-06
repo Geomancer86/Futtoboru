@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.club;
 
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.math.BigDecimal;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -169,7 +170,7 @@ final class ClubFacts {
         Cards.section(card, t("club_historical_summary"), 2);
         if (description) {
             VisLabel text = Cards.prose(s.getDescription(), "text.primary");
-            card.add(text).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+            card.add(text).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         if (source) {
             // U-12: a VisUI LinkLabel like every other link (skin colour, hand cursor, opens the browser)

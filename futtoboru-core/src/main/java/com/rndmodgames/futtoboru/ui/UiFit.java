@@ -77,6 +77,27 @@ public final class UiFit {
         return cell.expandX().right();
     }
 
+    /**
+     * FIX-FITPANE: the narrowest a cell holding a pane that scrolls only down may go: its content's minimum width plus
+     * the pane's bar and frame, never more than {@code width}, read at each layout. A scroll pane asks for no width of
+     * its own, so without this the table squeezes it and the pane cuts its content off on the right.
+     */
+    public static Value narrowestPane(ScrollPane pane, float width) {
+        return new Value() {
+            @Override
+            public float get(Actor context) {
+                Actor content = pane.getActor();
+                float min = content instanceof com.badlogic.gdx.scenes.scene2d.utils.Layout
+                        ? ((com.badlogic.gdx.scenes.scene2d.utils.Layout) content).getMinWidth() : 0f;
+                float frame = pane.getScrollBarWidth();
+                if (pane.getStyle() != null && pane.getStyle().background != null) {
+                    frame += pane.getStyle().background.getLeftWidth() + pane.getStyle().background.getRightWidth();
+                }
+                return Math.min(width, min + frame);
+            }
+        };
+    }
+
     /** a pane opens at its left edge */
     public static <T extends ScrollPane> T open(T pane) {
         pane.setScrollX(0f);
