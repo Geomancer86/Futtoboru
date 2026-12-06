@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1970-71,1,club-america-mexico-city,34,17,10,7,56,33,44,"group Pirates, group position 1; goal average 1.70 as printed; Pirates group winner (playoffs); champions",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,2,deportivo-toluca,34,14,15,5,38,21,43,"group Corsairs, group position 1; goal average 1.81 as printed; Corsairs group winner (playoffs); runners-up in the final",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,3,monterrey-mexico-1956,34,15,10,9,46,37,40,"group Pirates, group position 2; goal average 1.24 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,4,club-leon,34,14,10,10,50,41,38,"group Pirates, group position 3; goal average 1.22 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,5,cd-oro-guadalajara,34,12,14,8,35,29,38,"group Corsairs, group position 2; goal average 1.21 as printed; printed as Jalisco, Guadalajara",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,6,club-atletico-zacatepec,34,14,10,10,39,37,38,"group Corsairs, group position 3; goal average 1.05 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,7,cruz-azul,34,11,15,8,39,39,37,"group Corsairs, group position 4; goal average 1.00 as printed; printed Ciudad Cooperativa",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,8,pumas-unam,34,10,15,9,43,38,35,"group Corsairs, group position 5; goal average 1.13 as printed; printed as U.N.A.M.",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,9,atlante-mexico-city,34,9,16,9,33,31,34,"group Pirates, group position 4; goal average 1.06 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,10,cd-veracruz,34,12,9,13,39,40,33,"group Pirates, group position 5; goal average 0.98 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,11,puebla-fc,34,11,10,13,43,49,32,"group Pirates, group position 6; goal average 0.88 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,12,necaxa-mexico-city,34,10,11,13,44,39,31,"group Corsairs, group position 6; goal average 1.13 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,13,cd-torreon-mexico,34,11,9,14,27,35,31,"group Pirates, group position 7; goal average 0.77 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,14,cd-guadalajara,34,11,8,15,34,44,30,"group Pirates, group position 8; goal average 0.77 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,15,cf-pachuca,34,11,7,16,38,46,29,"group Pirates, group position 9; goal average 0.83 as printed; relegation playoffs; beat Atlas",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,16,deportivo-irapuato,34,8,13,13,34,53,29,"group Corsairs, group position 7; goal average 0.64 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,17,cd-laguna-torreon,34,10,8,16,37,47,28,"group Corsairs, group position 8; goal average 0.79 as printed",SRC:https://www.rsssf.org/tablesm/mex71.html
+1970-71,18,atlas-guadalajara,34,5,12,17,32,48,22,"group Corsairs, group position 9; goal average 0.67 as printed; relegation playoffs; lost to Pachuca, relegated",SRC:https://www.rsssf.org/tablesm/mex71.html
