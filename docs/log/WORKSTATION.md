@@ -1694,3 +1694,5 @@
 - 2026-12-06 · DONE · ARG-PLAYTOUR · merged 1e1f00f7 (playthrough season mode; VM run next: 1893 Lomas to 1894-01-05)
 - 2026-12-06 · CLAIM · ARG-PLAY-5 + ARG-PLAY-7 (lanes launched; ARG-PLAYTEST VM run on f0e0df6ba in progress)
 - 2026-12-05 · MERGE (research) · R-867..R-870 (Rio/SP 1941-50, Chile/Peru/Paraguay/Mexico 1941-45, Arg+Uru 1946-50); gate Peru 3-1-0 + noted deductions. CLAIM R-871..R-873.
+
+- 2026-12-06 · MERGE (develop) · RES-MERGE (research: Argentina real 1893-1950 via build_foreign, foreign tests 1950/1951/1952; Rio/SP to 1950 + Chile/Peru/Paraguay/Mexico to 1945 staging only; pack_ready Peru 3-1-0)
