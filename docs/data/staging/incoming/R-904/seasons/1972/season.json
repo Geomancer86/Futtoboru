@@ -1,0 +1,91 @@
+{
+  "id": "1972",
+  "name": "1972 Season",
+  "description": "Staged pack for the 1972 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1972-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1972.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1972.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-23",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1972.htm",
+          "notes": "First match printed 1972-02-23 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1972.htm",
+          "notes": "Last match printed 1972-09-07 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1972.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1972.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1972, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1972",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1972 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "olaria-rio",
+        "bonsucesso-rio",
+        "sao-cristovao-rio",
+        "campo-grande-atletico-clube",
+        "portuguesa-rio",
+        "bangu-athletic-club",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1972.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1972"
+      ],
+      "notes": "R-904: 12 clubs, 125 rows (23 Feb to 7 Sep 1972). 1st turno (Taca Guanabara, 12 clubs, 66), 2nd turno (Taca Fadel Fadel, 8 clubs, 28), 3rd turno (Taca Jose de Albuquerque, 8 clubs, 28), final phase of the three turno winners (Flamengo, Fluminense, Vasco; 3 matches). The table is the printed overall classification (TPG, all four stages); it equals the rows. Flamengo champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1972",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1972 Campeonato Paulista (Divisao Especial)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "juventus-sao-paulo",
+        "america-fc-sao-jose-do-rio-preto",
+        "esporte-clube-sao-bento",
+        "associacao-ferroviaria-de-esportes",
+        "xv-de-novembro-piracicaba"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1972.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1972"
+      ],
+      "notes": "R-904: 12 clubs, 132 rows (4 Mar to 7 Sep 1972), double round robin of 22 each; the 12-club Preliminary Qualifying Competition (no matches printed) is not staged. Palmeiras champions (title game 0-0 on 3 Sep v Sao Paulo, one of the league rows); no relegation. Table equals the rows for all 12 and pt Wikipedia (second turno standings)."
+    }
+  ]
+}
