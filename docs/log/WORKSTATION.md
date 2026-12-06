@@ -1666,3 +1666,4 @@
 - 2026-12-05 · MERGE (research) · R-851 (Paraguay + Chile 1931-35), R-852 (Peru/Bolivia/Venezuela/Ecuador 1931-35, Mexico 1930-35); validate 0. CLAIM R-854, R-855.
 - 2026-12-05 · MERGE (research) · R-854 (Uruguay 1936-40), R-853 (Argentina 1932-34), R-855 (Rio + SP 1936-40 incl. LFRJ); validate 0. CLAIM R-856..R-858.
 - 2026-12-05 · CLAIM (research) · WS PM (producer-approved): 1891-92 pack gaps ahead of LATAM 1930s -> R-859..R-861; no new LATAM batches until these fold (R-856..R-858 finish).
+- 2026-12-05 · MERGE (research) · R-859..R-861 (1891-92 gaps), R-856..R-858 (LATAM 1935-40); restored R-852 1931-35 Andean editions; gate Peru 3-2-1 points; 1891-92 squads: Lindsay (Renton) and Dalton (Belfast YMCA) removed per own articles. validate 0.

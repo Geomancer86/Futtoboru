@@ -5,7 +5,8 @@
   "start": "1932-01-01T04:00:00",
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
-    "https://www.rsssf.org/tablesu/uru32.html"
+    "https://www.rsssf.org/tablesu/uru32.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
   ],
   "countries": [
     "uruguay",
@@ -13,7 +14,10 @@
     "chile",
     "paraguay",
     "ecuador",
-    "argentina"
+    "argentina",
+    "peru",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -168,6 +172,81 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1932, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol32.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol32.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol32.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -361,6 +440,60 @@
         "https://www.rsssf.org/tablesa/arg32a.html"
       ],
       "notes": "R-853: 17 clubs, 32 matches each; Sportivo Barracas champions; Sportivo Palermo lost its affiliation and forfeited its last matches; late in the season a run of withdrawals/forfeits (awarded rows without goals). Three decided-on-points rows (Liberal Argentino, Almagro, Defensores de Belgrano). Relegation play-off Nueva Chicago v Sportivo Buenos Aires: 3 draws, the fourth match never played (separate playoff file). 'Argentino de Temperley' is club-atletico-temperley (its record: 1932 merger with Argentino de Banfield); 'Estudiantes BA' is estudiantes-buenos-aires (printed name; relation to atletico-estudiantes-buenos-aires undecided)."
+    },
+    {
+      "id": "peruvian-primera-division-1932",
+      "competition": "peruvian-primera-division",
+      "name": "1932 Campeonato Peruano de Futbol",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "sporting-tabaco-lima",
+        "ciclista-lima",
+        "sport-progreso-lima",
+        "sportivo-union-lima",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "circolo-sportivo-italiano-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1932_peru.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "la-paz-football-association-championship-1932",
+      "competition": "la-paz-football-association-championship",
+      "name": "1932 La Paz Football Association championship",
+      "participants": [
+        "bolivar-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol32.html",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1932_bolivia.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "venezuelan-primera-division-1932",
+      "competition": "venezuelan-primera-division",
+      "name": "1932 Venezuelan championship",
+      "participants": [
+        "union-sport-club-caracas",
+        "deportivo-venezuela-caracas",
+        "dos-caminos-sport-club-caracas",
+        "loyola-sport-club-caracas",
+        "centro-atletico-sport-club-caracas",
+        "alemania-fc-venezuela",
+        "nueva-esparta-caracas",
+        "italia-fc-venezuela"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1932_venezuela.csv as printed; see RESEARCH_R_852.md."
     }
   ]
 }

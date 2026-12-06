@@ -5,14 +5,17 @@
   "start": "1934-01-01T04:00:00",
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
-    "https://www.rsssf.org/tablesu/uru34.html"
+    "https://www.rsssf.org/tablesu/uru34.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
   ],
   "countries": [
     "uruguay",
     "brazil",
     "chile",
     "ecuador",
-    "argentina"
+    "argentina",
+    "peru",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -144,6 +147,56 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1934, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1934_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1934_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1934_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -299,6 +352,40 @@
         "https://www.rsssf.org/tablesa/arg34.html"
       ],
       "notes": "R-853: the Asociacion Argentina de Football and the Liga Argentina de Football merged (printed) into the Asociacion del Football Argentino: one 14-club championship, 39 rounds, Boca Juniors champions. Atlanta-Argentinos Juniors played rounds 1-25 and was replaced by Argentinos Juniors from 23 Sep (printed). One match abandoned and one resumed on 5 Dec; one abandoned and awarded, one awarded at 1:2 (no dates printed)."
+    },
+    {
+      "id": "peruvian-primera-division-1934",
+      "competition": "peruvian-primera-division",
+      "name": "1934 Campeonato Peruano de Futbol",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "sport-boys",
+        "sucre-fbc-lima",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "sporting-tabaco-lima",
+        "ciclista-lima",
+        "union-carbone-peru",
+        "circolo-sportivo-italiano-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1934_peru.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "venezuelan-primera-division-1934",
+      "competition": "venezuelan-primera-division",
+      "name": "1934 Venezuelan championship",
+      "participants": [
+        "union-sport-club-caracas",
+        "dos-caminos-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1934_(Venezuela)"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1934_venezuela.csv as printed; see RESEARCH_R_852.md."
     }
   ]
 }

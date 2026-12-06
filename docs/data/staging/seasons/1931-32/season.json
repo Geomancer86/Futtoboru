@@ -5,7 +5,8 @@
   "start": "1931-04-01T04:00:00",
   "sources": [
     "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League",
-    "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup",
+    "https://www.rsssf.org/tablesm/mex32.html"
   ],
   "countries": [
     "england",

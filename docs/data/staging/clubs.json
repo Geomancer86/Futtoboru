@@ -85196,5 +85196,218 @@
       "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
     ],
     "notes": "R-855: LPF Paulista 1939 (10th) and 1940 (10th), printed Comercial (SP). Not merged with comercial-sp-sao-paulo (single 1927 APEA row) on name alone."
+  },
+  {
+    "id": "telmo-carbajo-lima",
+    "name": "Telmo Carbajo",
+    "fullName": "Telmo Carbajo",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: Peruvian Primera Division club of 1937 (relegated), printed \"Telmo Carbajo\"; returned for the 1940 promotion liguilla (es Wikipedia: Telmo Carbajo won the tiebreak and went up to the 1941 Primera Division). Nothing else read; not merged with any other club."
+  },
+  {
+    "id": "sportivo-melgar",
+    "name": "Sportivo Melgar",
+    "fullName": "Sportivo Melgar",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: Peruvian Primera Division club of 1937 (relegated), printed \"Sportivo Melgar\" (RSSSF and es Wikipedia). Not merged with foot-ball-club-melgar (Arequipa): neither page prints a city or links them."
+  },
+  {
+    "id": "progresista-apurimac-lima",
+    "name": "Progresista Apurimac",
+    "fullName": "Progresista Apurimac",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: promoted for 1938 (RSSSF 1937 notes), ninth and relegated in 1938. Nothing else read."
+  },
+  {
+    "id": "atletico-cordoba-lima",
+    "name": "Atletico Cordoba",
+    "fullName": "Atletico Cordoba",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: promoted for 1939 (RSSSF 1938 notes); last in 1939 (es Wikipedia and RSSSF list it as relegated, es Wikipedia also lists it as entering by the Lima-Callao champions final, a contradiction the page does not resolve). Nothing else read."
+  },
+  {
+    "id": "metropolitano-santiago",
+    "name": "Metropolitano",
+    "fullName": "Metropolitano",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile39.html",
+      "https://www.rsssf.org/tablesc/chile38.html"
+    ],
+    "notes": "R-857: Serie B winner of 1938 (RSSSF chile38) and a club of the 1939 Primera Division (first stage only, 9 matches, 1 point; RSSSF chile39). Nothing else read."
+  },
+  {
+    "id": "santiago-national-juventus",
+    "name": "Santiago National Juventus",
+    "fullName": "Santiago National Juventus",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile40.html"
+    ],
+    "notes": "R-857: RSSSF chile40 footnote: \"Santiago National and Juventus (a new club) merged into Santiago National Juventus\". Kept apart from santiago-national (1933-39); printed \"Santiago N. Juventus\" / \"Santiago Nat. Juventus\" in the rounds."
+  },
+  {
+    "id": "gimnastico-administracion-del-puerto-valparaiso",
+    "name": "Gimnastico-Administracion del Puerto",
+    "fullName": "Gimnastico-Administracion del Puerto",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-857: Liga de Valparaiso runner-up 1936 and 1937 and champion 1938 (RSSSF \"Palmares Primera Division A\"). Not merged with gimnastico-arturo-prat-santiago (a Santiago club); nothing else read."
+  },
+  {
+    "id": "cd-euzkadi-mexico-city",
+    "name": "Euzkadi",
+    "fullName": "Club Deportivo Euzkadi",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex39.html",
+      "https://www.rsssf.org/tablesm/mex38.html"
+    ],
+    "notes": "R-858: the Basque selection (Euzkadi) entered the Liga Mayor del Distrito Federal in 1938-39 as Club Deportivo Euzkadi (RSSSF mex38 names it as the next season's newcomer); finished second. RSSSF mex39: the club dissolved after the league ended."
+  },
+  {
+    "id": "9-de-octubre-guayaquil",
+    "name": "9 de Octubre",
+    "fullName": "9 de Octubre Futbol Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936"
+    ],
+    "notes": "R-858: Guayaquil Amateur Championship 1936-1940 (printed '9 de Octubre'; link target '9 de Octubre Futbol Club'). Champion 1940; es Wikipedia calls that its first title in the label and its third in the text."
+  },
+  {
+    "id": "espanol-guayaquil",
+    "name": "Espanol",
+    "fullName": "Espanol (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937"
+    ],
+    "notes": "R-858: seventh club of the 1937 Guayaquil Amateur Championship; relegated to the Serie Intermedia, not back in the first division until 1945 (page). Promoted 1936 (1936 page: 'Espanol was promoted', not in the 1936 table)."
+  },
+  {
+    "id": "uruguay-guayaquil",
+    "name": "Uruguay",
+    "fullName": "Club Sport Uruguay",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1939",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938"
+    ],
+    "notes": "R-858: promoted from the intermediate division for 1939 (printed 'Uruguay'; 1938 page: Club Sport Uruguay); relegated after 1940."
+  },
+  {
+    "id": "diablo-rojo-guayaquil",
+    "name": "Diablo Rojo",
+    "fullName": "Diablo Rojo (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1939",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1940"
+    ],
+    "notes": "R-858: won the intermediate division and was promoted for 1940 (the 1939 page links it as 'Sporting Packard', a red link; sporting-packard-guayaquil, R-852, is NOT merged: the identity is the page's link text only). Relegated after 1940 and never played in the top division again (page)."
+  },
+  {
+    "id": "atletico-la-paz",
+    "name": "Atletico La Paz",
+    "fullName": "Atletico La Paz",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol39.html",
+      "https://www.rsssf.org/tablesb/bol40.html"
+    ],
+    "notes": "R-858: La Paz league 1939-40 (printed 'Atletico La Paz'; RSSSF boldeptchamp prints 'Atletico' as the 1939 runner-up)."
+  },
+  {
+    "id": "ferroviario-la-paz",
+    "name": "Ferroviario",
+    "fullName": "Ferroviario (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol39.html",
+      "https://www.rsssf.org/tablesb/bol40.html"
+    ],
+    "notes": "R-858: La Paz league 1939-40 (printed 'Ferroviario'; the 1939 first-stage table prints 'Ferrroviario'). es Wikipedia names the 1938 Primera B champion 'Ferroviarios'; not merged."
+  },
+  {
+    "id": "san-calixto-la-paz",
+    "name": "San Calixto",
+    "fullName": "San Calixto (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://www.rsssf.org/tablesb/bol39.html"
+    ],
+    "notes": "R-858: 1936 La Paz runners-up (RSSSF boldeptchamp, es Wikipedia), then in the 1939 and 1940 La Paz league tables, last both times in 1939."
+  },
+  {
+    "id": "atletico-ayacucho-la-paz",
+    "name": "Atletico Ayacucho",
+    "fullName": "Atletico Ayacucho",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol39.html",
+      "https://www.rsssf.org/tablesb/bol40.html"
+    ],
+    "notes": "R-858: La Paz league 1939-40 (printed 'Atletico Ayacucho'). Probably ayacucho-la-paz (1935-36 champions/runners-up, printed 'Ayacucho') but not stated: NOT merged."
+  },
+  {
+    "id": "litoral-osp-la-guaira",
+    "name": "Litoral OSP",
+    "fullName": "Litoral OSP (La Guaira)",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1936_(Venezuela)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1940_(Venezuela)"
+    ],
+    "notes": "R-858: club from La Guaira (page); runner-up 1937, 1938 and 1939, third 1940 (printed 'Litoral'; the 1937 infobox says Litoral FC); Copa Venezuela winner 1937. litoral-la-paz (Bolivia) is a different club."
+  },
+  {
+    "id": "deportivo-espanol-venezuela",
+    "name": "Deportivo Espanol",
+    "fullName": "Deportivo Espanol (Venezuela)",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1940_(Venezuela)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)"
+    ],
+    "notes": "R-858: 1937 page: nearly disappeared because of the Spanish Civil War and played in the second division; second-division champion 1939; last of six in the 1940 first division. City not printed."
   }
 ]

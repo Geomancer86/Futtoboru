@@ -6,7 +6,8 @@
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
     "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1931",
-    "https://1891.uy/campeonatos/1/1931/partidos"
+    "https://1891.uy/campeonatos/1/1931/partidos",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
   ],
   "countries": [
     "uruguay",
@@ -14,7 +15,10 @@
     "argentina",
     "chile",
     "paraguay",
-    "ecuador"
+    "ecuador",
+    "peru",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -167,6 +171,81 @@
         },
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -373,6 +452,60 @@
         "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
       ],
       "notes": "R-852: 9 teams; Racing Club champions (unbeaten), then Italia, Norteamerica, Barcelona. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "peruvian-primera-division-1931",
+      "competition": "peruvian-primera-division",
+      "name": "1931 Campeonato Peruano de Futbol",
+      "participants": [
+        "alianza-lima",
+        "sporting-tabaco-lima",
+        "atletico-chalaco",
+        "alianza-frigorifico-callao",
+        "universitario-de-deportes",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "escuela-de-hidroaviacion-lima",
+        "sportivo-union-lima",
+        "union-buenos-aires-lima",
+        "circolo-sportivo-italiano-lima",
+        "lawn-tennis-de-la-exposicion-lima",
+        "ciclista-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1931_peru.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "la-paz-football-association-championship-1931",
+      "competition": "la-paz-football-association-championship",
+      "name": "1931 La Paz Football Association championship",
+      "participants": [
+        "nimbles-railway-la-paz",
+        "huracan-viacha"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1931_bolivia.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "venezuelan-primera-division-1931",
+      "competition": "venezuelan-primera-division",
+      "name": "1931 Venezuelan championship",
+      "participants": [
+        "deportivo-venezuela-caracas",
+        "centro-atletico-sport-club-caracas",
+        "dos-caminos-sport-club-caracas",
+        "alemania-fc-venezuela",
+        "union-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1931_venezuela.csv as printed; see RESEARCH_R_852.md."
     }
   ]
 }

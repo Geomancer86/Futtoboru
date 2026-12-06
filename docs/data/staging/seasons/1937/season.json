@@ -9,7 +9,14 @@
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "argentina",
+    "chile",
+    "paraguay",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -63,6 +70,182 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1937, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg37.html",
+          "notes": "First scored match printed 1937-04-04 (Copa Campeonato rows). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg37.html",
+          "notes": "Last scored match printed within 1937: 1937-12-19. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg37.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1937, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile37.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile37.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile37.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1937, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Only a few match dates printed (no year in RSSSF)."
+      },
+      "notes": "Calendar-year season: label 1937, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+          "notes": "First match printed 1937-05-30 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+          "notes": "Last match printed 1937-09-12. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937"
+        ],
+        "notes": "Midweek or no-match days are not printed."
+      },
+      "notes": "Calendar-year season: label 1937, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -150,6 +333,158 @@
         "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
       ],
       "notes": "R-855: 10 clubs in the printed table, 60 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "argentine-primera-division-1937",
+      "competition": "argentine-primera-division",
+      "name": "1937 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "club-atletico-independiente",
+        "boca-juniors",
+        "racing-club-avellaneda",
+        "velez-sarsfield",
+        "san-lorenzo-de-almagro",
+        "club-atletico-huracan",
+        "gimnasia-y-esgrima-la-plata",
+        "ferro-carril-oeste",
+        "estudiantes-la-plata",
+        "club-atletico-atlanta",
+        "platense",
+        "club-atletico-lanus",
+        "chacarita-juniors",
+        "talleres-remedios-de-escalada",
+        "club-atletico-tigre",
+        "argentinos-juniors",
+        "quilmes-cricket-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg37.html",
+        "https://www.rsssf.org/tablesa/arghist-pro1930s.html"
+      ],
+      "notes": "R-856: 306 rows, champions River Plate (after a 5-3 playoff v Boca Juniors). 18 clubs, two stages of 17 rounds (1.x, 2.x), River Plate and Boca Juniors level on points after the first stage (playoff row in the playoff file, printed date 11 Feb 1939 kept out of the row); Argentinos Juniors and Quilmes relegated. Table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1937",
+      "competition": "chilean-primera-division",
+      "name": "1937 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "colo-colo",
+        "magallanes",
+        "union-espanola",
+        "santiago-morning",
+        "audax-italiano",
+        "badminton-santiago",
+        "santiago-wanderers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile37.html"
+      ],
+      "notes": "R-857: 7 clubs (Santiago Wanderers of Valparaiso in the Santiago league), 14 rounds with a bye each (42 rows, 6 without goals: awards). RSSSF: six matches were awarded a win (and two points) to a team which had not won it; the original results stayed valid for the goal records. The 6 award rows are staged without goals (decided on points, printed score in the note); with the printed scores and credited results the table is exact, staged as rows the five clubs differ in goals (table_exceptions). Colo-Colo champions. Campeonato de Apertura (Magallanes winners; includes non-club sides Chile Amateur and Chile B) and Serie B (Universidad de Chile) not staged."
+    },
+    {
+      "id": "football-association-of-chile-championship-1937",
+      "competition": "football-association-of-chile-championship",
+      "name": "1937 Liga de Valparaiso",
+      "participants": [
+        "vina-del-mar-valparaiso",
+        "gimnastico-administracion-del-puerto-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-857: Champion only, no CSV (Valparaiso 1937: champion Vina del Mar, runner-up Gimnastico-Administracion del Puerto; RSSSF Liga de Valparaiso 1898-1935 \"Palmares Primera Division A\"; no table or results printed). "
+    },
+    {
+      "id": "paraguayan-primera-division-1937",
+      "competition": "paraguayan-primera-division",
+      "name": "1937 Paraguayan Liga",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "atletico-corrales-asuncion",
+        "sol-de-america-asuncion",
+        "river-plate-asuncion",
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "sportivo-luqueno",
+        "atlantida-sport-club-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-857: 11 clubs, one number per club read as points (RSSSF prints no headers or champion label; Olimpia first). Sportivo Luqueno 13 is printed with the tag [inferred] (the page says its points are not given and 13 are missing against a 20-match programme). 5 rows printed (one abandoned at half-time 0-0 void, its continuation of 45 minutes after the last round staged as \"continuation\"), no table check. Top scorer Francisco Sosa (Guarani), 21."
+    },
+    {
+      "id": "peruvian-primera-division-1937",
+      "competition": "peruvian-primera-division",
+      "name": "1937 Peruvian Primera Division",
+      "participants": [
+        "sport-boys",
+        "alianza-lima",
+        "universitario-de-deportes",
+        "atletico-chalaco",
+        "deportivo-municipal-lima",
+        "sucre-fbc-lima",
+        "sporting-tabaco-lima",
+        "telmo-carbajo-lima",
+        "sportivo-melgar",
+        "sportivo-tarapaca-ferrocarril-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-857: 10 clubs, 9 rounds (45 rows, es Wikipedia; two matchdays carry only a date range). Sport Boys champions (second title). Table equals the rows for every club (W/D/L points 3/2/1, points as printed). Telmo Carbajo, Sportivo Melgar and Sportivo Tarapaca Ferrocarril relegated; Ciclista Lima and Progresista Apurimac promoted; first division reduced to 9 clubs for 1938 (RSSSF). Reserves tournament not staged."
+    },
+    {
+      "id": "la-paz-football-association-championship-1937",
+      "competition": "la-paz-football-association-championship",
+      "name": "1937 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "atletico-alianza-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html"
+      ],
+      "notes": "R-858: Champion only: Bolivar, runner-up Atletico Alianza (es Wikipedia 'Competiciones oficiales del futbol paceno', Categoria Primera A, the only 1937 entry). RSSSF boldeptchamp prints no 1937 row; it prints that same pair as the first of its two 1938 entries. No participants, table or results printed; participants lists the two named clubs only."
+    },
+    {
+      "id": "venezuelan-primera-division-1937",
+      "competition": "venezuelan-primera-division",
+      "name": "1937 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "dos-caminos-sport-club-caracas",
+        "union-sport-club-caracas",
+        "litoral-osp-la-guaira"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1937_(Venezuela)"
+      ],
+      "notes": "R-858: 17th edition, amateur era. Champion Dos Caminos Sport Club (second title, consecutive), runner-up Litoral OSP (La Guaira, 'a muy poca distancia'; also Copa Venezuela champion). Participants not fully listed; the page names Union Sport Club, Dos Caminos, Litoral and Deportivo Espanol (relegated to the second division by the Spanish Civil War). No table or results printed; the opening match Union 4-4 Dos Caminos has no date and is not staged."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1937",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1937 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "italia-guayaquil",
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "panama-guayaquil-amateur",
+        "norteamerica-guayaquil",
+        "lde-g-guayaquil",
+        "espanol-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-858: 7 clubs, single round-robin of 7 rounds, 31 Oct-12 Dec 1937 at the Estadio Ramon Unamuno; Italia champions (second title, unbeaten); Espanol last and relegated to the Serie Intermedia. 20 rows, no dates printed (round only): the page's round-2 row is printed with Norteamerica on both sides, so that match is NOT staged (the table implies 9 de Octubre 2-1 Norte America, never printed as such). The table disagrees with the rows for 9 de Octubre, Norte America, Patria and Espanol (table_exceptions). The infobox says 122 goals, the scores add up to 124."
     }
   ]
 }

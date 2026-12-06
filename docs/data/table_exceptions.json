@@ -3661,5 +3661,193 @@
     "sources": [
       "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
     ]
+  },
+  {
+    "season": "1936",
+    "competition": "argentine-copa-de-honor",
+    "clubs": [
+      "talleres-remedios-de-escalada",
+      "platense",
+      "club-atletico-atlanta",
+      "quilmes-cricket-club"
+    ],
+    "kind": "conflict",
+    "reason": "RSSSF prints four matches of Talleres (Remedios de Escalada), suspended for a month on 23 Jun, as awarded without a score (rounds 13 to 16: Talleres lp:wp Platense; Atlanta wp:lp Talleres; Talleres lp:wp Quilmes; Independiente wp:lp Talleres). results_1936_argentina-honor.csv keeps them without goals, so the computed played/won/lost lack them (Talleres 13 played, Platense, Atlanta and Quilmes 16 played, one win short each); with them added every W/D/L equals the printed table and the scored goals equal the printed GF/GA.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html"
+    ]
+  },
+  {
+    "season": "1936",
+    "competition": "argentine-copa-de-honor",
+    "clubs": [
+      "club-atletico-independiente",
+      "racing-club-avellaneda"
+    ],
+    "kind": "conflict",
+    "reason": "Independiente v Racing Club (5 Jul, round 14) was abandoned at 1:1 in 62 minutes and awarded to Independiente on 14 Jul (wp 1:1 lp as printed). The row keeps no goals; the printed table counts the 1-1 goals for both clubs and the award win/loss (Independiente 17 played, 9-4-4, 35-25; Racing 17 played, 8-2-7, 37-27). Independiente also lacks the awarded win v Talleres (see the entry above): the rows give Independiente 15 played, 7 wins, GF 34 GA 24 and Racing 16 played, 8-2-6, GF 36 GA 26.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html"
+    ]
+  },
+  {
+    "season": "1939",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "boca-juniors",
+      "ferro-carril-oeste"
+    ],
+    "kind": "conflict",
+    "reason": "Boca Juniors v Ferro Carril Oeste (round 34) was abandoned at 1:0 in 33 minutes and awarded to Boca Juniors on 22 Dec (wp:lp). Both rows are kept without goals, so the computed played/won/lost are one short (Boca 33 played, 16 wins; Ferro 33 played, 22 lost); with the award added every W/D/L equals the printed table. RSSSF notes that the goal of the abandoned match was not added in the table, so GF/GA equal the scored rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg39.html"
+    ]
+  },
+  {
+    "season": "1940",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "boca-juniors",
+      "club-atletico-independiente",
+      "club-atletico-huracan",
+      "gimnasia-y-esgrima-la-plata",
+      "newells-old-boys",
+      "banfield-athletic-club",
+      "rosario-central",
+      "ferro-carril-oeste",
+      "club-atletico-lanus",
+      "club-atletico-atlanta",
+      "velez-sarsfield",
+      "chacarita-juniors"
+    ],
+    "kind": "conflict",
+    "reason": "RSSSF prints 12 matches as awarded (wp-lp / lp-wp) without a score because the club was suspended: Ferro Carril Oeste 1 (lost to Velez Sarsfield), Banfield 5 (lost to Newell's Old Boys, Velez Sarsfield, Huracan, Boca Juniors, Lanus), Chacarita Juniors 6 (lost to Boca Juniors, Lanus, Atlanta, Independiente, Gimnasia y Esgrima La Plata, Rosario Central). results_1940_argentina.csv keeps them without goals, so the computed played/won/lost of those 12 clubs lack them; with them added every club equals the printed played and W-D-L, and GF/GA of the scored rows equal the printed table.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg40.html"
+    ]
+  },
+  {
+    "season": "1937",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago",
+      "magallanes",
+      "santiago-wanderers",
+      "union-espanola"
+    ],
+    "reason": "1937 professional Primera Division (7 clubs, 42 rows). RSSSF: six matches were awarded a win (and two points) to a team which had not won it; W-D-L and points include the awards while the original scores stayed valid for the goal records. The six award rows (Badminton-Wanderers 3-4 awarded to Badminton, Wanderers-Magallanes 2-1 to Magallanes, Wanderers-Union Espanola 2-1 to Union Espanola, Audax-Union Espanola 2-1 to Union Espanola, Badminton-Magallanes 6-6 to Magallanes, Union Espanola-Magallanes 1-1 to Magallanes) are staged without goals (decided on points, printed score in the note), so GF/GA of the five clubs involved are lower than printed: Magallanes 30-23 (printed 38-32), Union Espanola 19-16 (22-21), Audax Italiano 31-33 (33-34), Badminton 22-39 (31-49), Santiago Wanderers 9-32 (17-37). W-D-L and points equal the table with the credited wins; with the printed scores added back every column of the 7 clubs is exact.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile37.html"
+    ]
+  },
+  {
+    "season": "1940",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "atletico-chalaco",
+      "sport-boys"
+    ],
+    "reason": "1940 Primera Division. es Wikipedia (staged, with its 56 rows) and RSSSF print different lines for two clubs: Atletico Chalaco 6-3-5, 23-28, 29 points (es Wikipedia, equals the rows) v 5-3-6, 20-31, 27 (RSSSF); Sport Boys 6-1-7, 27-23, 27 (es Wikipedia) v 7-1-6, 30-23, 29 (RSSSF). Even in the staged table Sport Boys' goals against are printed 23 on both pages but the 14 rows give 26 (all other columns of both clubs equal the rows); the rows were copied as the page prints them, no row is changed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ]
+  },
+  {
+    "season": "1936-37",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "asturias-mexico-city",
+      "real-club-espana-mexico-city"
+    ],
+    "reason": "R-858: the rows (20 matches, all scored) give Asturias GF 14 and Espana GA 15; the printed table has Asturias GF 16 and Espana GA 17 (W/D/L and every other club equal). Round 9 Asturias 1-0 Espana was re-read and is printed 1-0, so the page's own table and list differ by 2 goals.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex37.html"
+    ]
+  },
+  {
+    "season": "1938-39",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "asturias-mexico-city",
+      "club-america-mexico-city"
+    ],
+    "reason": "R-858: the round-3 America v Asturias match (abandoned at 88 minutes at 1-1 when America walked off, awarded 1-0 to Asturias) is staged without goals (decided on points); the printed table counts it as a 1-0 win and a played match. Printed Asturias 12 played 7-3-2 GF 32 GA 24 against rows 11 played 6-3-2 GF 31 GA 24; printed America 12 played 5-3-4 GF 31 GA 26 against rows 11 played 5-3-3 GF 31 GA 25. All other clubs equal their rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex39.html"
+    ]
+  },
+  {
+    "season": "1936",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "panama-guayaquil-amateur"
+    ],
+    "reason": "R-858: the printed table has Panama 6 played, 3-1-2, GA 10, 7 points; the 6 rows give 4-0-2 (4 wins, GF 24, GA 11). Every other club equals its rows. The page's infobox says 102 goals, the scores add up to 104 (the table's GF column also adds to 104, GA to 103).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936"
+    ]
+  },
+  {
+    "season": "1937",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "9-de-octubre-guayaquil",
+      "norteamerica-guayaquil",
+      "patria-guayaquil",
+      "espanol-guayaquil",
+      "panama-guayaquil-amateur",
+      "lde-g-guayaquil"
+    ],
+    "reason": "R-858: the page's round-2 row is printed 'Norteamerica 1-2 Norteamerica' (same club both sides), so that match is not staged. 9 de Octubre and Norte America show 5 matches in the rows and 6 in the table (9 de Octubre printed 4-1-1 GF 18 GA 7, rows 3-1-1 16-6; Norte America printed 2-1-3 GF 34 GA 15, rows 2-1-2 23-13: a missing 2-1 for 9 de Octubre would fit all but the printed 34, which the rows would make 24). Patria is printed 2-3-1 and Espanol 0-2-3 while the rows give 2-2-2 and 0-2-4 (goals equal: Patria 21-23, Espanol 9-28). Italia, Panama and LDE(G) equal their rows. The infobox says 122 goals, the scores add up to 124. PM 2026-12-05: panama-guayaquil-amateur and lde-g-guayaquil also differ; the computed table lacks the round-2 row the page prints with Norteamerica on both sides (not staged, R-858).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1937"
+    ]
+  },
+  {
+    "season": "1938",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "italia-guayaquil",
+      "patria-guayaquil"
+    ],
+    "reason": "R-858: the page prints no round-3 Italia v Patria match (the infobox says 15 matches, 14 are listed), so Italia and Patria show 5 played in the table and 4 in the rows; the table gives Italia 2-1-2 GF 13 GA 12 (rows 2-1-1, 8-8) and Patria 3-0-2 GF 11 GA 17 (rows 2-0-2, 8-14). The missing match is not staged. Panama, Norte America, 9 de Octubre and LDE(G) equal their rows. The page's table GF adds to 76 and GA to 75.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1938"
+    ]
+  },
+  {
+    "season": "1939",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "patria-guayaquil"
+    ],
+    "reason": "R-858: the printed table has Patria GA 5 (and +7); the 5 rows give GA 7 (+5). The page prints 5 goals against twice. Every other club equals its rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1939"
+    ]
+  },
+  {
+    "season": "1938",
+    "competition": "la-paz-football-association-championship",
+    "kind": "conflict",
+    "clubs": [
+      "the-strongest",
+      "bolivar-la-paz"
+    ],
+    "reason": "R-858: champion conflict. RSSSF boldeptchamp prints two 1938 entries: champion Bolivar over Atletico Alianza and champion The Strongest over Bolivar; es Wikipedia (Competiciones oficiales del futbol paceno) lists 1937 Bolivar over Atletico Alianza and 1938 The Strongest over Bolivar. The edition keeps The Strongest champions, Bolivar runner-up; the first RSSSF pair is kept under 1937. The RSSSF bol38.html link returns 404, so no table or results.",
+    "sources": [
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ]
   }
 ]
