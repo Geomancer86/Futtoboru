@@ -255,5 +255,47 @@
     ],
     "confidence": "medium",
     "notes": "C2-03 (D73, COMPETITIONS_V2 §2.1 and §4.1): England 1888-1939 as the game plays it today (F6-F8): data only, nothing reads it yet (C2-05/07/08/09 will, through adapters). The era keys stay in era/events.json; links point at them with `eraKey`. The 1915-19 and 1939-46 suspensions are era events (league.suspended), not pyramid moves."
+  },
+  {
+    "id": "scotland-sl",
+    "name": "The Scottish Football League",
+    "body": "scottish-football-league",
+    "country": "scotland",
+    "levels": [
+      {
+        "from": "1890-91",
+        "level": 1,
+        "divisions": [
+          "scottish-league"
+        ],
+        "notes": "One division from 1890-91 in the game; the Second Division of 1893-94 is not in the data yet (C2-18)."
+      }
+    ],
+    "links": [
+      {
+        "from": "1890-91",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "reElection",
+            "count": 3,
+            "body": "scottish-football-league",
+            "held": false,
+            "confidence": "placeholder",
+            "notes": "C2-17 (D30): the bottom clubs sought re-election at the League's June meeting (1891: Leith Athletic elected in Cowlairs' place, scottish-league notes); three places is the game's word until research gives the count per season (verify). From 1893-94 the bottom of the First Division met the Second's applicants at the same vote; automatic moves came later (verify). `held: false`: the table marks the places; the game does not hold this vote yet."
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+          "https://en.wikipedia.org/wiki/Scottish_Football_League"
+        ],
+        "confidence": "placeholder"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "confidence": "medium",
+    "notes": "C2-17 (D73, COMPETITIONS_V2 §2.1, design id scotland-sl): the Scottish League as its own pyramid, so its table marks come from its links like England's. AI only in British careers (SCO-1890); nothing moves clubs by these links yet (the re-election meeting is not modelled)."
   }
 ]

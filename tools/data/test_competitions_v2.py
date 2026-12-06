@@ -54,7 +54,10 @@ def pack(tmp_path):
 
 def write(root: Path, pyramid=None, cup=None, table=None, qualification=None):
     core = root / "core"
-    (core / "pyramids.json").write_text(json.dumps([pyramid or PYRAMID]), encoding="utf-8")
+    example = pyramid or PYRAMID  # C2-17: the shipped pyramids of other bodies stay (their ids keep a record)
+    shipped = json.loads((core / "pyramids.json").read_text(encoding="utf-8"))
+    others = [p for p in shipped if p.get("id") != example.get("id")]
+    (core / "pyramids.json").write_text(json.dumps([example] + others), encoding="utf-8")
     (core / "qualification.json").write_text(json.dumps([qualification or QUALIFICATION]), encoding="utf-8")
     comps = json.loads((core / "competitions.json").read_text(encoding="utf-8"))
     for c in comps:
@@ -299,6 +302,29 @@ def test_malformed_structure_blocks_are_rejected(pack):
     assert "structure[5]" not in out
 
 
+def test_last_link_kinds_validate_and_malformed_ones_are_rejected(pack):
+    """C2-14: promocion, round, closed and averages links validate; one missing its fields is caught."""
+    p = copy.deepcopy(PYRAMID)
+    p["links"] = [
+        {"from": "1921-22", "until": "1930-31", "upper": 1, "lower": 3,
+         "up": [{"kind": "promocion", "upperPlaces": [13, 14], "lowerPlaces": [2], "legs": 2}],
+         "down": [{"kind": "averages", "seasons": 3, "minSeasons": 1, "count": 2}]},
+        {"from": "1931-32", "until": "1940-41", "upper": 1, "lower": 3,
+         "up": [{"kind": "round", "qualify": 2, "groupSize": 5, "legs": 2, "count": 2}]},
+        {"from": "1941-42", "until": "1941-42", "upper": 1, "lower": 3,
+         "up": [{"kind": "closed"}], "down": [{"kind": "closed"}]}]
+    write(pack, pyramid=p)
+    assert errors(pack) == ""
+    del p["links"][0]["up"][0]["lowerPlaces"]
+    del p["links"][1]["up"][0]["groupSize"]
+    del p["links"][0]["down"][0]["seasons"]
+    write(pack, pyramid=p)
+    out = errors(pack)
+    assert "a `promocion` move needs `lowerPlaces`" in out
+    assert "a `round` move needs `groupSize`" in out
+    assert "a `averages` move needs `seasons`" in out
+
+
 def test_groups_structure_stage_validates_and_malformed_ones_are_rejected(pack):
     """C2-12: a `groups` stage (the Scottish League Cup sections) with `then`; missing fields and bad rounds caught."""
     cup = copy.deepcopy(FA_CUP_BLOCKS)
@@ -316,3 +342,42 @@ def test_groups_structure_stage_validates_and_malformed_ones_are_rejected(pack):
     assert "structure[1].stages[0]: a `groups` stage needs `qualify`" in out
     assert "structure[2].stages[0].then" in out
     assert "structure[3].stages[0].rounds" in out
+
+
+def test_depth_blocks_validate_and_malformed_ones_are_rejected(pack):
+    """C2-16 (COMPETITIONS_V2 §3): a league's dated simulation depth (full, quick, digest) on a competition record."""
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["depth"] = [{"from": "1888-89", "depth": "full", "confidence": "placeholder"}]
+    write(pack, cup=cup)
+    assert errors(pack) == ""
+    cup["depth"] = [{"from": "1888-89", "depth": "digest"}, {"from": "1890-91", "until": "1889-90", "depth": "deep"}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "depth[0]" not in out
+    assert "depth[1].until" in out and "is before `1890-91`" in out
+    assert "depth[1].depth" in out
+
+
+def test_foreign_manifest_depth_is_checked(tmp_path):
+    """C2-16: the same dated depth blocks on a foreign/leagues.json entry."""
+    import types
+    path = tmp_path / "foreign" / "leagues.json"
+    path.parent.mkdir()
+    entry = {"id": "x-league", "country": "uruguay", "resource": "foreign/x.csv", "firstYear": 1900,
+             "depth": [{"from": "1900", "depth": "digest"}, {"from": "1910", "depth": "sideways"},
+                       {"from": "1920", "depth": "quick", "mode": "x"}]}
+    path.write_text(json.dumps([entry]), encoding="utf-8")
+    rep = validate.Report()
+    validate.check_foreign_manifest(path, types.SimpleNamespace(ids={}), rep)
+    out = "\n".join(rep.errors)
+    assert "depth[0]" not in out
+    assert "depth[1]" in out and "needs `from`" in out
+    assert "depth[2]" in out and "unknown fields ['mode']" in out
+    assert "unknown field `depth`" not in out
+
+
+def test_shipped_foreign_manifest_keeps_argentina_a_digest():
+    """C2-16: Argentina's manifest entry is a digest from 1893 (the ForeignLeaguesTests pins do not move)."""
+    entries = json.loads((ROOT.parent / "foreign" / "leagues.json").read_text(encoding="utf-8"))
+    arg = next(e for e in entries if e["id"] == "argentine-primera-division")
+    assert [b["depth"] for b in arg["depth"]] == ["digest"]

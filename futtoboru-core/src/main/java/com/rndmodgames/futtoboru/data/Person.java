@@ -73,6 +73,14 @@ public class Person implements Serializable {
      */
     private String residentIn;
     private LocalDateTime residentSince;
+
+    /**
+     * TRF-15: the country (a data id) whose national side he was lost to, and the day: a strict amateur of that body
+     * who turned professional abroad ({@code engine/recruitment/StateFootball#turnedPro}); optional in saves (null:
+     * never lost). The national side's call-ups read it ({@code engine/internationals/CallUps}).
+     */
+    private String amateurLostTo;
+    private LocalDateTime amateurLostSince;
     
     /**
      * Job Applications (v1.0)
@@ -565,5 +573,23 @@ public class Person implements Serializable {
 
     public void setResidentSince(LocalDateTime residentSince) {
         this.residentSince = residentSince;
+    }
+
+    /** TRF-15: the national side he was lost to by turning professional abroad (a country data id), or null */
+    public String getAmateurLostTo() {
+        return amateurLostTo;
+    }
+
+    public void setAmateurLostTo(String amateurLostTo) {
+        this.amateurLostTo = amateurLostTo;
+    }
+
+    /** TRF-15: the day he was lost to {@link #getAmateurLostTo()}; null when never lost */
+    public LocalDateTime getAmateurLostSince() {
+        return amateurLostSince;
+    }
+
+    public void setAmateurLostSince(LocalDateTime amateurLostSince) {
+        this.amateurLostSince = amateurLostSince;
     }
 }

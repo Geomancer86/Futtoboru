@@ -84,18 +84,18 @@ class CareerCurrencyTest extends BaseTest {
 
     @Test
     void thePoundLineFollowsTheGoldPremiumAndTheSetting() {
-        // 1145 m$n over 5.04 x 2.27 = 11.44 to the pound: about £100; at 3.7 (1891) the peso is worth less: about £61
+        // 1145 m$n over 5.04 x 2.27 = 11.44 to the pound: about £100; at 3.87 (1891) the peso is worth less: about £59
         assertEquals(LanguageModLoader.format("money_pound_line", "£100"),
                 CareerCurrency.poundLine(new BigDecimal("100"), PESOS, new BigDecimal("2.27")));
-        assertEquals(LanguageModLoader.format("money_pound_line", "£61"),
-                CareerCurrency.poundLine(new BigDecimal("100"), PESOS, new BigDecimal("3.7")));
+        assertEquals(LanguageModLoader.format("money_pound_line", "£59"),
+                CareerCurrency.poundLine(new BigDecimal("100"), PESOS, new BigDecimal("3.87")));
         assertEquals(LanguageModLoader.format("money_pound_line", "10s"),
                 CareerCurrency.poundLine(new BigDecimal("0.5"), PESOS, new BigDecimal("2.27")));
 
         EngineTestWorld world = careerWorld();
         world.club(0).setCountry(DatabaseLoader.getInstance().getCountryByDataId("argentina"));
         String line = CareerCurrency.poundLine(new BigDecimal("100"), LocalDate.of(1891, 6, 1));
-        assertEquals(LanguageModLoader.format("money_pound_line", "£61"), line, "on by default, the 1891 premium");
+        assertEquals(LanguageModLoader.format("money_pound_line", "£59"), line, "on by default, the 1891 premium");
         assertTrue(CareerCurrency.withPoundLine(new BigDecimal("100")).endsWith(" " + line));
         GameOptions.setPoundLine(false);
         assertNull(CareerCurrency.poundLine(new BigDecimal("100"), LocalDate.of(1891, 6, 1)), "the setting turns it off");
@@ -106,12 +106,12 @@ class CareerCurrencyTest extends BaseTest {
     void thePremiumIsADatedEraFact() {
         List<GoldPremium.Change> arg = GoldPremium.series().get("argentina");
         assertNotNull(arg, "gold_premium.json has the Argentine series");
-        assertEquals(0, new BigDecimal("2.5").compareTo(GoldPremium.on(arg, LocalDate.of(1885, 1, 1))), "before: the first");
-        assertEquals(0, new BigDecimal("3.7").compareTo(GoldPremium.on(arg, LocalDate.of(1891, 6, 1))));
-        assertEquals(0, new BigDecimal("3.2").compareTo(GoldPremium.on(arg, LocalDate.of(1893, 10, 6))));
-        assertEquals(0, new BigDecimal("2.27").compareTo(GoldPremium.on(arg, LocalDate.of(1905, 1, 1))), "conversion");
+        assertEquals(0, new BigDecimal("1.37").compareTo(GoldPremium.on(arg, LocalDate.of(1884, 6, 1))), "before: the first");
+        assertEquals(0, new BigDecimal("3.87").compareTo(GoldPremium.on(arg, LocalDate.of(1891, 6, 1))));
+        assertEquals(0, new BigDecimal("3.24").compareTo(GoldPremium.on(arg, LocalDate.of(1893, 10, 6))));
+        assertEquals(0, new BigDecimal("2.2727").compareTo(GoldPremium.on(arg, LocalDate.of(1905, 1, 1))), "conversion");
         assertEquals(0, new BigDecimal("2.7").compareTo(GoldPremium.on(arg, LocalDate.of(1920, 1, 1))));
-        assertEquals(0, new BigDecimal("2.27").compareTo(GoldPremium.on(arg, LocalDate.of(1928, 1, 1))));
+        assertEquals(0, new BigDecimal("2.2727").compareTo(GoldPremium.on(arg, LocalDate.of(1928, 1, 1))));
         assertNull(GoldPremium.on(DatabaseLoader.getInstance().getCountryByDataId("england"), LocalDate.of(1891, 6, 1)));
         assertEquals(LanguageModLoader.format("finances_gold_premium_line", GameFormat.decimal(3.2, 1)),
                 GoldPremium.note(new BigDecimal("3.2")));
@@ -123,14 +123,14 @@ class CareerCurrencyTest extends BaseTest {
     @Test
     void importsCostThePremiumTimesTheirGoldPrice() {
         BigDecimal balls = new BigDecimal("10.00");
-        // £10 of balls = 50.40 gold pesos; at 3.7 that is 186.48 m$n = 16.29 engine pounds at 11.45
-        assertEquals(new BigDecimal("16.29"), GoldPremium.importCost(balls, PESOS, new BigDecimal("3.7")));
+        // £10 of balls = 50.40 gold pesos; at 3.87 that is 195.05 m$n = 17.03 engine pounds at 11.45
+        assertEquals(new BigDecimal("17.03"), GoldPremium.importCost(balls, PESOS, new BigDecimal("3.87")));
         assertEquals(new BigDecimal("9.99"), GoldPremium.importCost(balls, PESOS, new BigDecimal("2.27")));
         Country england = DatabaseLoader.getInstance().getCountryByDataId("england");
         assertSame(balls, GoldPremium.importCost(balls, england, LocalDate.of(1891, 6, 1)), "England pays the gold price");
         assertSame(balls, GoldPremium.importCost(balls, (Country) null, LocalDate.of(1891, 6, 1)));
         Country argentina = DatabaseLoader.getInstance().getCountryByDataId("argentina");
-        assertEquals(new BigDecimal("16.29"), GoldPremium.importCost(balls, argentina, LocalDate.of(1891, 6, 1)));
+        assertEquals(new BigDecimal("17.03"), GoldPremium.importCost(balls, argentina, LocalDate.of(1891, 6, 1)));
     }
 
     /** a career at club 0 (an English test club) */

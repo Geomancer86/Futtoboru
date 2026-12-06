@@ -133,7 +133,7 @@ public final class Poaching {
             for (Club own : others) {
                 for (Player p : own.getPlayers()) {
                     if ((own == browsed || OpenToOffers.isOpen(own, p)) && approachable(game, own, p)
-                            && TransferGates.allowed(p, own, rival, day)) { // TRF-10: never a move a gate refuses
+                            && MarketVerdict.eligible(p, own, rival, day)) { // TRF-10/18: never a move a gate refuses
                         men.add(p);
                         homes.put(p.getId(), own);
                     }
@@ -169,6 +169,10 @@ public final class Poaching {
                     (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble())));
             if (!canPay(game, rival, offered, day)) {
                 continue;
+            }
+            if (TransferGates.crossBorder(own, rival) && MarketVerdict.wontLeave(MarketVerdict.of(p, own, rival,
+                    TransferMoney.pence(rival, own, offered * 12), Math.max(12, wage * 12), day))) {
+                continue; // TRF-18 (D31): the verdict the player's market shows: he will not leave home
             }
             boolean human = Shortlists.isHuman(game, own);
             if (human && !open(game, own).isEmpty()) {
@@ -544,11 +548,15 @@ public final class Poaching {
         if (a.isReleased()) {
             return 1;
         }
-        int keep = a.getCounterPence() != null ? Math.max(a.getCounterPence(), currentPence) : currentPence;
-        if (keep >= offeredPence) {
+        return goes(offeredPence, keep(a, currentPence));
+    }
+
+    /** TRF-18: the chance he goes for {@code offeredPence} (his money) when staying keeps him {@code keepPence} */
+    static double goes(int offeredPence, int keepPence) {
+        if (keepPence >= offeredPence) {
             return 1 - STAYS_IF_MATCHED;
         }
-        double ratio = offeredPence / (double) Math.max(12, keep);
+        double ratio = offeredPence / (double) Math.max(12, keepPence);
         return Math.max(0.05, Math.min(GOES_MAX, GOES_BASE + (ratio - 1) * GOES_PER_RAISE));
     }
 
@@ -672,6 +680,21 @@ public final class Poaching {
 
     /** TRF-11: one man the player's club may approach abroad, with his club and the gates' and his answer's lines. */
     public record AbroadMan(Player man, Club club, String country, ForeignAnswer.Answer answer) {
+
+        /** @return TRF-18: the market's verdict on him (eligibility, willingness) as our club would approach him */
+        public MarketVerdict.Verdict verdict(Club mine, LocalDate day) {
+            return MarketVerdict.target(man, club, mine, day);
+        }
+    }
+
+    /**
+     * TRF-18: the fee our approach to a man abroad would carry, as {@link #approachAbroad} draws it (the same stream,
+     * so no other moves): null for none (before retain and transfer, or amateurs), -1 when we could not pay it.
+     */
+    public static Integer abroadFee(SaveGame game, Club mine, Club own, Player p, LocalDate day, RandomSource root) {
+        int wage = ContractBand.shillings(own.getContractForPlayer(p.getId()).getWeeklyWage());
+        int offered = TransferMoney.shillings(own, mine, (int) Math.ceil(Math.max(1, wage) * RAISE_MIN));
+        return fee(game, mine, own, p, offered * 12, day, root);
     }
 
     /**
@@ -799,6 +822,7 @@ public final class Poaching {
         // TRF-04: the era's term for him at his new club (one season before the multi-season era)
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, to, p, now.toLocalDate());
         Residency.arrive(p, from, to, now.toLocalDate()); // TRF-12: a move abroad starts his residency clock
+        StateFootball.turnedPro(p, to, true, now.toLocalDate()); // TRF-15: a strict amateur paid abroad is lost
         to.getPlayers().add(p);
         to.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, to);

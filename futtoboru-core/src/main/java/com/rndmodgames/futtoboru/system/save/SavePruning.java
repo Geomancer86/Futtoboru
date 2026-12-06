@@ -208,6 +208,7 @@ public final class SavePruning {
         game.getDrinkRumours().forEach(d -> ids.add(d.getLetterId()));
         game.getGroundCalls().forEach(g -> ids.add(g.getLetterId()));
         game.getUnrestRequests().forEach(u -> ids.add(u.getLetterId()));
+        game.getWageClaims().forEach(w -> ids.add(w.getLetterId())); // TRF-17
         game.getTreatments().forEach(t -> ids.add(t.getLetterId()));
         if (game.getAllianceFounding() != null) {
             ids.add(game.getAllianceFounding().getLetterId());

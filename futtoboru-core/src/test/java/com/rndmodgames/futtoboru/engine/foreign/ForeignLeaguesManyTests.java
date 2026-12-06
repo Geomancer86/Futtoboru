@@ -37,10 +37,10 @@ class ForeignLeaguesManyTests {
 
     @Test
     void aTableOnlyYearIsReal() {
-        // Uruguay 1950: a printed table, no dated match in the research
+        // Uruguay 1982: a printed table, no dated match in the research (re-pin: research runs Uruguay to 1982)
         String uru = "uruguayan-primera-division";
-        assertEquals(1950, ForeignLeagues.lastRealYear(uru));
-        Season s = ForeignLeagues.season(uru, SEED, 1950);
+        assertEquals(1982, ForeignLeagues.lastRealYear(uru));
+        Season s = ForeignLeagues.season(uru, SEED, 1982);
         assertFalse(s.generated());
         assertTrue(s.results().isEmpty());
         assertFalse(s.finalRows().isEmpty());
@@ -49,7 +49,7 @@ class ForeignLeaguesManyTests {
 
     @Test
     void argentinaIsUnchanged() {
-        assertEquals(1950, ForeignLeagues.lastRealYear(ForeignLeagues.ARGENTINA));
+        assertEquals(1966, ForeignLeagues.lastRealYear(ForeignLeagues.ARGENTINA));
         assertEquals(1893, ForeignLeagues.entry(ForeignLeagues.ARGENTINA).firstYear());
     }
 }

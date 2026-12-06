@@ -88,7 +88,7 @@ public final class ReElectionRule {
         }
         for (PyramidSeason.Link l : Pyramids.links(pyramid)) {
             PyramidSeason.Mechanism m = l.lower() != null && l.lower().equals(level) ? l.exit("reElection") : null;
-            if (m != null && m.count() != null) {
+            if (m != null && m.count() != null && m.isHeld()) { // C2-17: a vote not held yet is marks only
                 return of(m, l);
             }
         }

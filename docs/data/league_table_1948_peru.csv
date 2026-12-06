@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1948,1,alianza-lima,24,15,2,7,61,36,32,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,2,atletico-chalaco,24,13,5,6,63,46,31,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,3,sporting-tabaco-lima,24,11,7,6,47,34,29,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,4,universitario-de-deportes,24,12,4,8,48,41,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,5,sport-boys,24,9,7,8,62,54,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,6,deportivo-municipal-lima,24,9,4,11,37,46,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,7,sucre-fbc-lima,24,7,6,11,46,53,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,8,ciclista-lima,24,5,5,14,36,63,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948
+1948,9,jorge-chavez-callao,24,5,4,15,35,62,14,Segunda Division 1949 (label printed between the Ciclista Lima and Jorge Chavez rows),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948

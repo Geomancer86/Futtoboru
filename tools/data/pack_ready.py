@@ -97,7 +97,7 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
     return out
 
 
-LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
+LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-primera-b": "_argentina-b", "argentine-first-league": "_argentina-first", "uruguayan-segunda-division": "_uruguay-b", "chilean-segunda-division": "_chile-b", "peruvian-segunda-division": "_peru-b", "argentine-faf-primera-division": "_argentina-faf",
                  "argentine-aam-primera-division": "_argentina-aam",
                  "argentine-aaaf-primera-division-amateur": "_argentina-aaaf", "uruguayan-fuf-primera-division": "_uruguay-fuf",
 "uruguayan-primera-division": "_uruguay",
@@ -111,7 +111,9 @@ LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-prim
                  "santiago-football-association-league": "_chile-santiago",
                  "liga-central-de-football-de-santiago": "_chile-santiago",
                  "chilean-primera-division": "_chile-pro", "venezuelan-primera-division": "_venezuela",
-                 "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
+                 "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador",
+                 "guayaquil-professional-championship": "_ecuador",  # R-881: the professional Guayaquil league from 1951
+                 "ecuadorian-national-championship": "_ecuador-national"}  # R-891: the national championship from 1957
 
 
 def divisions_of(season: str, sj) -> list[tuple[str, str]]:
@@ -202,10 +204,11 @@ def _void_row(r: dict) -> bool:
         return False  # a replay / continuation is a match even when its score is not printed (its note cites the original)
     if "annulled" in s or "void" in s:  # an annulment (even of an award) removes the match from the table
         return True
-    if any(w in s for w in ("award", "walkover", "w.o.", "wp/lp", "wp-lp", "decided on points", "lost points",
+    if any(w in s for w in ("award", "walkover", "w.o.", "wp/lp", "wp-lp", "wp:lp", "lp:wp", "lp/wp", "lp-wp",
+                            "decided on points", "lost points",
                             "won the points", "lost the points")):
         return False  # abandoned / not played but awarded: counts
-    return any(w in s for w in ("abandoned", "suspended", "cancel", "not played", "not realized"))
+    return any(w in s for w in ("abandoned", "suspended", "cancel", "not played", "not realized", "not counted"))
 
 
 def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[str, int] | None = None) -> dict:

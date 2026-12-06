@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1999,
+  "next": 2000,
   "ids": {
     "continent": {
       "africa": 38,
@@ -2056,7 +2056,8 @@
       "official-widdoson-notts-forest--1890-91--referee": 1624
     },
     "pyramid": {
-      "england-fl": 1980
+      "england-fl": 1980,
+      "scotland-sl": 1999
     },
     "currency": {
       "gbp": 1959,

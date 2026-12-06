@@ -251,6 +251,12 @@ public class GameData {
             details.add(d.id());
         }
         ENUMS.put("league_detail", details);
+        // C2-16 (D73, COMPETITIONS_V2 §3): a league's simulation depth per season (LeagueDepth)
+        TreeSet<String> depths = new TreeSet<>();
+        for (com.rndmodgames.futtoboru.engine.foreign.LeagueDepth d : com.rndmodgames.futtoboru.engine.foreign.LeagueDepth.values()) {
+            depths.add(d.id());
+        }
+        ENUMS.put("league_depth", depths);
         ENUMS.put("detail_scope", new TreeSet<>(Arrays.asList("start", "T1", "T2", "T3", "T4")));
         ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
         // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
@@ -364,7 +370,11 @@ public class GameData {
                 // C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
                 "ties", "list:tie_block",
                 // C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
-                "structure", "list:cup_structure");
+                "structure", "list:cup_structure",
+                // C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
+                "depth", "list:depth_block");
+        spec("depth_block", "from", "seasonkey!", "until", "seasonkey", "depth", "enum:league_depth!",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
         spec("role_ladder", "id", "str!", "rungs", "list:ladder_rung", "posts", "list:ladder_post",
                 "countries", "list:ladder_country", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -375,7 +385,11 @@ public class GameData {
                 "proposer", "enum:power_holder", "notes", "str");
         spec("ladder_post", "id", "enum:ladder_post!", "name", "str!", "coveredBy", "enum:ladder_post", "notes", "str");
         spec("ladder_country", "country", "ref:country!", "rungs", "list:ladder_step!", "posts", "list:ladder_step",
-                "labels", "list:ladder_label!", "clubs", "list:ladder_club", "bodies", "list:ladder_step", "notes", "str");
+                "labels", "list:ladder_label!", "clubs", "list:ladder_club", "bodies", "list:ladder_step", "elections", "list:ladder_election",
+                "notes", "str");
+        // MGR-12: when a country's club bodies hold their elections
+        spec("ladder_election", "from", "date!", "every", "int!", "month", "int!", "day", "int!", "spread", "int",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
         spec("ladder_club", "club", "ref:club!", "rungs", "list:ladder_step!", "select", "enum:power_holder",
                 "notes", "str");
@@ -402,7 +416,7 @@ public class GameData {
                 "tie", "enums:tie_rule", "upperPlaces", "nums", "lowerPlaces", "nums", "format", "enum:playoff_format",
                 "groupSize", "int", "qualify", "int", "seasons", "int", "minSeasons", "int", "by", "enum:assign_by",
                 "body", "str", "chairs", "int", "targetSize", "int", "fillFrom", "enums:pyramid_move", "eraKey", "str",
-                "blocking", "bool",
+                "blocking", "bool", "held", "bool",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("competition_format", "from", "seasonkey!", "until", "seasonkey", "entry", "obj:competition_entry",
                 "qualificationDay", "monthday", "venue", "enum:venue_kind", "finalGround", "ref:ground",
@@ -739,6 +753,7 @@ public class GameData {
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
                 "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
+                "defectorBarMonths", "int", // TRF-15
                 "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
@@ -3290,6 +3305,10 @@ public class GameData {
         }
         if ("AGE".equals(v.getString("exitAllowed", "")) != v.has("exitAge")) {
             report.error(where + ".exitAge", "is given with AGE, and only then"); // TRF-10
+        }
+        if (v.has("defectorBarMonths") && v.get("defectorBarMonths").isLong() && (v.getLong("defectorBarMonths") < 1
+                || "OPEN".equals(v.getString("exitAllowed", "OPEN")))) { // TRF-15
+            report.error(where + ".defectorBarMonths", "must be at least 1, and only where exits are barred (NONE or AGE)");
         }
         String deadline = v.getString("deadline", null);
         if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {

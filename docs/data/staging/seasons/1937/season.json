@@ -325,14 +325,14 @@
         "santos-futebol-clube",
         "juventus-sao-paulo",
         "sao-paulo-futebol-clube",
-        "hespanha-sao-paulo",
+        "jabaquara-atletico-clube-santos",
         "sao-paulo-railway-fc-sao-paulo",
         "lusitano-fc-sao-paulo"
       ],
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
       ],
-      "notes": "R-855: 10 clubs in the printed table, 60 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+      "notes": "R-855: 10 clubs in the printed table, 60 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia Paulista 1935 and 1939 link Hespanha to Jabaquara, R-877)."
     },
     {
       "id": "argentine-primera-division-1937",

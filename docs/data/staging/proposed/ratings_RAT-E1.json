@@ -1524,15 +1524,15 @@
    "tier": 3,
    "keyCentres": {
     "passing": 13.21,
-    "stamina": 13.21,
+    "stamina": 12.21,
     "tackling": 13.21,
-    "teamwork": 13.21,
-    "endurance": 13.21
+    "teamwork": 13.71,
+    "endurance": 12.21
    },
    "otherCentre": 9.71,
    "draw": 2,
    "roles": [],
-   "age": "unknown",
+   "age": 31,
    "starsSpread": 1.88,
    "subscores": {
     "A": 0.0588,
@@ -10600,15 +10600,15 @@
    "tier": 2,
    "keyCentres": {
     "passing": 12.34,
-    "stamina": 12.34,
+    "stamina": 10.34,
     "tackling": 12.34,
-    "teamwork": 12.34,
-    "endurance": 12.34
+    "teamwork": 13.34,
+    "endurance": 10.34
    },
    "otherCentre": 8.84,
    "draw": 2,
    "roles": [],
-   "age": "unknown",
+   "age": 33,
    "starsSpread": 1.88,
    "subscores": {
     "A": 0.15,

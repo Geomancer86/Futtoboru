@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1957,1,nacional-uruguay,18,9,6,3,30,14,24,champions,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,2,curcc,18,9,3,6,39,34,21,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,3,defensor-montevideo,18,8,4,6,41,33,20,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,4,centro-atletico-fenix,18,8,3,7,31,33,19,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,5,cerro-montevideo,18,7,3,8,35,40,17,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,6,danubio-montevideo,18,5,6,7,22,22,16,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,7,montevideo-wanderers-uruguay,18,5,6,7,23,24,16,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,8,liverpool-montevideo,18,7,2,9,25,29,16,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,9,rampla-juniors-montevideo,18,5,6,7,26,32,16,,SRC:https://www.rsssf.org/tablesu/uru57.html
+1957,10,racing-club-montevideo,18,5,5,8,21,32,15,relegated,SRC:https://www.rsssf.org/tablesu/uru57.html

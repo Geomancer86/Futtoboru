@@ -1,0 +1,603 @@
+{
+  "id": "1965",
+  "name": "1965 Season",
+  "description": "Staged pack for the 1965 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1965-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965",
+    "https://www.rsssf.org/tablesa/arg65.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile",
+    "peru",
+    "colombia",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965",
+          "notes": "No date printed (es Wikipedia round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965",
+          "notes": "No date printed (es Wikipedia round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg65.html",
+          "notes": "First match printed 1965-04-18. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg65.html",
+          "notes": "Last match printed within 1965: 1965-12-19. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg65.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "09-11",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1965.htm",
+          "notes": "First match printed 1965-09-11 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1965.htm",
+          "notes": "Last match printed 1965-12-19 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1965.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1965.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile1965.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile1965.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965",
+          "notes": "First fecha printed 1965-01-31. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965",
+          "notes": "Last match printed within 1965: 1965-12-19. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1965",
+      "competition": "uruguayan-primera-division",
+      "name": "1965 Uruguayan Primera Division",
+      "participants": [
+        "centro-atletico-fenix",
+        "cerro-montevideo",
+        "colon-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965"
+      ],
+      "notes": "R-883: 10 clubs, 18 rounds, 90 matches, undated (es Wikipedia); Penarol champions; Colon marked as out (relegated). Nacional v Cerro (round 10) has no goals: the page prints 1-1 and awards Nacional the points (Cerro left the pitch at 83 minutes); the printed table counts it (Nacional and Cerro: exception filed). Every other club equals its rows."
+    },
+    {
+      "id": "argentine-primera-division-1965",
+      "competition": "argentine-primera-division",
+      "name": "1965 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "notes": "R-883: 18 clubs, 34 rounds, 306 rows (1 without goals: Independiente v Racing suspended at 68 minutes, 2-2, not continued); Boca Juniors champions. The printed table counts that match's goals but not the match played (exception for Racing and Independiente); every other club equals its rows."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1965",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1965 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "bonsucesso-rio",
+        "america-football-club-rio",
+        "portuguesa-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1965.htm"
+      ],
+      "notes": "R-887: 8 clubs, 14 games each, 56 rows; Flamengo champions. Table equals the rows for all 8."
+    },
+    {
+      "id": "chilean-primera-division-1965",
+      "competition": "chilean-primera-division",
+      "name": "1965 Chilean Primera Division",
+      "participants": [
+        "universidad-de-chile",
+        "universidad-catolica",
+        "rangers-talca",
+        "palestino",
+        "everton-vina-del-mar",
+        "green-cross-temuco",
+        "colo-colo",
+        "audax-italiano",
+        "deportes-la-serena",
+        "santiago-wanderers",
+        "cd-ohiggins",
+        "union-espanola",
+        "magallanes",
+        "union-san-felipe",
+        "santiago-morning",
+        "san-luis-quillota",
+        "union-la-calera",
+        "coquimbo-unido"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile65.html"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1965_chile-pro.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "peruvian-primera-division-1965",
+      "competition": "peruvian-primera-division",
+      "name": "1965 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "defensor-lima",
+        "deportivo-municipal-lima",
+        "defensor-arica-lima",
+        "sporting-cristal",
+        "sport-boys",
+        "centro-iqueno-lima",
+        "carlos-concha-lima",
+        "ciclista-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
+      ],
+      "notes": "PM 2026-12-06: edition restored from league_table_1965_peru.csv (the lane staged the CSVs without an edition); see the RESEARCH file of the lane that staged it."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1965",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1965 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "esporte-clube-sao-bento",
+        "guarani-campinas",
+        "comercial-futebol-clube-ribeirao-preto",
+        "associacao-prudentina-de-esportes-atleticos",
+        "america-fc-sao-jose-do-rio-preto",
+        "esporte-clube-noroeste",
+        "juventus-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "portuguesa-santista-santos",
+        "xv-de-novembro-piracicaba",
+        "associacao-ferroviaria-de-esportes"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1965.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1965"
+      ],
+      "notes": "R-890: 16 clubs, 240 rows (4 Jul to 16 Dec 1965); Santos champions; XV de Piracicaba and Ferroviaria relegated. Table equals the rows for all 16; pt Wikipedia identical."
+    },
+    {
+      "id": "colombian-primera-division-1965",
+      "competition": "colombian-primera-division",
+      "name": "1965 Colombian Primera Division",
+      "participants": [
+        "deportivo-cali",
+        "atletico-nacional",
+        "millonarios",
+        "deportivo-pereira",
+        "santa-fe",
+        "america-de-cali",
+        "once-caldas",
+        "independiente-medellin",
+        "atletico-bucaramanga",
+        "union-magdalena",
+        "deportes-tolima",
+        "deportes-quindio",
+        "cucuta-deportivo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1965"
+      ],
+      "notes": "R-892: 13 clubs, 52 fechas of 6 matches among 13 clubs (312 rows), fecha dates printed (1965-01-31 to 1965-12-19). Deportivo Cali (first title) champions, Atletico Nacional runners-up. The page text says 48 fechas but lists 52 (each club plays 48 matches, one bye per fecha). Table equals the rows for all 13 clubs. Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1965",
+      "competition": "la-paz-football-association-championship",
+      "name": "1965 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "municipal-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-892: champion Municipal, runner-up The Strongest (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1965",
+      "competition": "venezuelan-primera-division",
+      "name": "1965 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "lara-fc-venezuela",
+        "deportivo-italia-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-892: champion Lara F.C., runner-up Deportivo Italia, third place Tiquire Flores, 8 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1965",
+      "competition": "guayaquil-professional-championship",
+      "name": "1965 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "espanol-guayaquil",
+        "everest-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965"
+      ],
+      "notes": "R-893: 6 clubs, one stage of 10 fechas (30 rows). Barcelona champions (fourth title, undefeated), Emelec runners-up, Patria third, 9 de Octubre fourth (all four to the national championship); no relegation. Printed table disagrees with the rows for 9 de Octubre (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1965",
+      "competition": "ecuadorian-national-championship",
+      "name": "1965 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "emelec",
+        "9-de-octubre-guayaquil",
+        "barcelona-sc",
+        "patria-guayaquil",
+        "ldu-quito",
+        "el-nacional-quito",
+        "cd-universidad-catolica-ecuador",
+        "aucas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1965"
+      ],
+      "notes": "R-893: 8 clubs, 8 rounds of 4 (32 rows from RSSSF: the es Wikipedia fecha tables are empty; the table is the es Wikipedia table). Four Aucas matches (rounds 2, 3, 4, 7) are awards without goals (Aucas lost them for an ineligible player). Emelec champions (unbeaten); 9 de Octubre runners-up after an extra match v Barcelona 1-1 (playoff csv; Patria declined). Printed table disagrees with the rows for 4 clubs because of the awards (exception filed)."
+    },
+    {
+      "id": "paraguayan-primera-division-1965",
+      "competition": "paraguayan-primera-division",
+      "name": "1965 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "san-lorenzo-paraguay",
+        "club-rubio-nu"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para65.html"
+      ],
+      "notes": "R-897: 9 clubs, 18 rounds with a bye each (72 rows). Olimpia and Guarani tied on 23 points: the championship playoff (Jan 1966, three matches) is in the playoff file, Olimpia champions. San Lorenzo and Presidente Hayes tied on promedio: relegation playoff (5-1, 2-1; Presidente Hayes relegated) in the playoff file. The Rubio Nu v Nacional match abandoned at 1-2 (Nov 26) is staged once as the Dec 9 continuation, an award to Rubio Nu without goals; the printed table keeps its goals (exception for Rubio Nu and Nacional)."
+    },
+    {
+      "id": "argentine-primera-b-1965",
+      "competition": "argentine-primera-b",
+      "name": "1965 Argentine Primera B (Asociacion del Futbol Argentino)",
+      "participants": [
+        "all-boys",
+        "club-almagro",
+        "argentino-de-quilmes",
+        "arsenal-de-sarandi",
+        "central-cordoba-rosario",
+        "colon-santa-fe",
+        "club-atletico-defensores-de-belgrano",
+        "deportivo-espanol-buenos-aires",
+        "club-deportivo-moron",
+        "sportivo-dock-sud",
+        "club-el-porvenir",
+        "excursionistas-buenos-aires",
+        "deportivo-italiano-buenos-aires",
+        "club-atletico-los-andes",
+        "nueva-chicago",
+        "quilmes-cricket-club",
+        "club-atletico-san-telmo",
+        "club-atletico-sarmiento-junin",
+        "talleres-remedios-de-escalada",
+        "club-atletico-temperley",
+        "club-atletico-tigre",
+        "club-atletico-union-santa-fe",
+        "villa-dalmine"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+      ],
+      "notes": "RP-10: 23 clubs, 46 fechas (two rounds of 23, one club rests each fecha), 506 rows, dates printed for some fechas only (first and last match of a fecha block). Colon champions and Quilmes runners-up, both promoted to the Primera Division (1966); no relegation (suspended per the page). Central Cordoba (Rosario) had 10 points deducted (page footnote). The printed table disagrees with the printed results for Deportivo Italiano and Central Cordoba (see table_exceptions_RP-10.json)."
+    },
+    {
+      "id": "uruguayan-segunda-division-1965",
+      "competition": "uruguayan-segunda-division",
+      "name": "1965 Uruguayan Segunda Division (Primera B)",
+      "participants": [
+        "defensor-montevideo-1965",
+        "la-luz-futbol-club",
+        "progreso-montevideo",
+        "liverpool-montevideo",
+        "central-espanol-montevideo",
+        "platense-uruguay-1965",
+        "mar-de-fondo-montevideo-1965",
+        "bella-vista-montevideo",
+        "ca-river-plate-montevideo",
+        "misiones-football-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru65.html"
+      ],
+      "notes": "POOL-LATAM: 10 clubs, 18 rounds, table as printed (RSSSF 'Uruguay 1965'). Defensor champions and promoted; Misiones relegated on promedio. No results staged. Reuse: central (RSSSF 'Central', es Wikipedia 'Central Espanol') = central-espanol-montevideo (staged separately as central-football-club-montevideo, whose note calls it the same club: PM may fold); river plate = ca-river-plate-montevideo (post-1932 club); misiones = misiones-football-club-montevideo (merged 1980 into Miramar Misiones). Cities not printed by RSSSF."
+    },
+    {
+      "id": "chilean-segunda-division-1965",
+      "competition": "chilean-segunda-division",
+      "name": "1965 Chilean Segunda Division",
+      "participants": [
+        "club-deportivo-ferrobadminton",
+        "huachipato-talcahuano",
+        "colchagua-san-fernando-1965",
+        "municipal-de-santiago-1965",
+        "luis-cruz-martinez-curico-1965",
+        "club-de-deportes-nublense",
+        "san-antonio-unido-1965",
+        "trasandino-los-andes",
+        "deportes-ovalle-1965",
+        "lister-rossel-linares-1965",
+        "san-bernardo-central-1965",
+        "universidad-tecnica-santiago-1965",
+        "iberia-puente-alto-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965"
+      ],
+      "notes": "POOL-LATAM: 13 clubs, 36 matches each, table as printed (no point deductions printed). Ferrobadminton champions and promoted. Huachipato entered the professional league this year. Reused ids: Ferrobadminton, Huachipato, Nublense, Trasandino (printed with city Los Andes), Coquimbo Unido, Lota Schwager, Antofagasta Portuario = cd-antofagasta, Deportes Concepcion. Cities (printed): Colchagua San Fernando, Ovalle Ovalle, Lister Rossel Linares, Luis Cruz Martinez Curico, Municipal and Universidad Tecnica Santiago, Iberia Puente Alto, San Bernardo, San Antonio, Nublense Chillan, Huachipato Talcahuano, Coquimbo Coquimbo, Concepcion, Lota Schwager Coronel, Antofagasta."
+    },
+    {
+      "id": "peruvian-segunda-division-1965",
+      "competition": "peruvian-segunda-division",
+      "name": "1965 Peruvian Segunda Division",
+      "participants": [
+        "mariscal-sucre-fc",
+        "intimos-de-la-legua-1965",
+        "juventud-gloria-1965",
+        "porvenir-miraflores-lima",
+        "atletico-lusitania-1965",
+        "atletico-sicaya-1965",
+        "union-america-lima",
+        "atletico-deportivo-olimpico-callao",
+        "kdt-nacional-lima",
+        "atletico-chalaco"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru2hist.html"
+      ],
+      "notes": "POOL-LATAM: 10 clubs, 18 matches, table as printed (played, won, drawn, lost, points; no goals). Mariscal Sucre champions and promoted; Atletico Chalaco relegated to the Liga del Callao. No results staged. Reused ids on exact name within the Peruvian pyramid: Mariscal Sucre, Porvenir Miraflores (Primera 1957), Union America, KDT Nacional, Atletico Deportivo Olimpico (atletico-deportivo-olimpico-callao), Atletico Chalaco, Ciclista Lima. RSSSF prints no cities or notes besides promotion and relegation."
+    }
+  ]
+}

@@ -368,7 +368,9 @@ SPECS = {
                     # C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
                     "ties": ("list:tie_block", False),
                     # C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
-                    "structure": ("list:cup_structure", False)},
+                    "structure": ("list:cup_structure", False),
+                    # C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
+                    "depth": ("list:depth_block", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -708,6 +710,8 @@ SPECS = {
                         "foreignOnField": ("int", False),
                         # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
                         "professionalLevels": ("int", False),
+                        # TRF-15: months a man who leaves without his body's leave (a defector) may not play
+                        "defectorBarMonths": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -829,6 +833,7 @@ QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE"
                          "PYRAMID", "STAGE"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
+LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
 STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F)$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F
@@ -837,7 +842,7 @@ ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
               "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"},
-              "formed_by": {"data", "vote", "replaces"}})
+              "formed_by": {"data", "vote", "replaces"}, "league_depth": LEAGUE_DEPTHS})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
 SPECS.update({
@@ -864,7 +869,8 @@ SPECS.update({
                      "format": ("enum:playoff_format", False), "groupSize": ("int", False), "qualify": ("int", False),
                      "seasons": ("int", False), "minSeasons": ("int", False), "by": ("enum:assign_by", False),
                      "body": ("str", False), "chairs": ("int", False), "targetSize": ("int", False),
-                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), "blocking": ("bool", False), **_GRADE},
+                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), "blocking": ("bool", False),
+                     "held": ("bool", False), **_GRADE},
     # §2.2-2.4: dated blocks of a competition record (D73 Q2)
     "competition_format": {**_DATED, "entry": ("obj:competition_entry", False),
                            "qualificationDay": ("monthday", False), "venue": ("enum:venue_kind", False),
@@ -885,6 +891,8 @@ SPECS.update({
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
                     **_GRADE},
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
+    # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
+    "depth_block": {**_DATED, "depth": ("enum:league_depth", True), **_GRADE},
     "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
                   "awayGoalsFrom": ("seasonkey", False), **_GRADE},
     # C2-11: a dated cup structure block (CupStructure): the draw of each round range, who enters at which round,
@@ -945,7 +953,11 @@ SPECS.update({
     "ladder_country": {"country": ("ref:country", True), "rungs": ("list:ladder_step", True),
                        "posts": ("list:ladder_step", False), "labels": ("list:ladder_label", True),
                        "clubs": ("list:ladder_club", False), "bodies": ("list:ladder_step", False),
-                       "notes": ("str", False)},
+                       "elections": ("list:ladder_election", False), "notes": ("str", False)},
+    # MGR-12: when a country's club bodies hold their elections (from a date, every N years, on a day, a club spread)
+    "ladder_election": {"from": ("date", True), "every": ("int", True), "month": ("int", True), "day": ("int", True),
+                        "spread": ("int", False), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True), "notes": ("str", False)},
     # MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
     "ladder_club": {"club": ("ref:club", True), "rungs": ("list:ladder_step", True),
                     "select": ("enum:power_holder", False), "notes": ("str", False)},
@@ -1368,7 +1380,7 @@ MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "pla
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
                          "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
-                         "structure_opt_in", "division_formation", "division_lapse"}
+                         "structure_opt_in", "division_formation", "division_lapse", "depth_block"}
 POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
                    "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
                    "properClubs", "minimumClubs")
@@ -2348,6 +2360,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         levels = r.get("professionalLevels")  # TRF-13
         if isinstance(levels, int) and (levels < 0 or (levels > 0 and r.get("amateur", "NONE") != "NONE")):
             rep.error(f"{w}.professionalLevels", "must not be negative, and only with a professional body (NONE)")
+        bar = r.get("defectorBarMonths")  # TRF-15
+        if isinstance(bar, int) and (bar < 1 or r.get("exitAllowed", "OPEN") == "OPEN"):
+            rep.error(f"{w}.defectorBarMonths", "must be at least 1, and only where exits are barred (NONE or AGE)")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
@@ -4618,7 +4633,8 @@ def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
     return rep
 
 
-FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes"}
+FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes", "depth"}
+DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
 def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
@@ -4658,6 +4674,14 @@ def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
             rep.error(w, f"unknown detail `{e['detail']}`")
         if not is_int(e.get("firstYear")):
             rep.error(w, "`firstYear` must be a whole year")
+        depth = e.get("depth")  # C2-16: dated depth blocks (LeagueDepth), as on a competition record
+        if depth is not None and not isinstance(depth, list):
+            rep.error(w, "`depth` must be a list of dated blocks")
+        for j, b in enumerate(depth if isinstance(depth, list) else []):
+            if not isinstance(b, dict) or not isinstance(b.get("from"), str) or b.get("depth") not in LEAGUE_DEPTHS:
+                rep.error(f"{w}.depth[{j}]", f"needs `from` (a season key) and `depth` one of {sorted(LEAGUE_DEPTHS)}")
+            elif set(b) - DEPTH_FIELDS:
+                rep.error(f"{w}.depth[{j}]", f"unknown fields {sorted(set(b) - DEPTH_FIELDS)}")
         data = e.get("data")
         if data is not None and (not isinstance(data, list) or not data or not all(isinstance(d, str) for d in data)):
             rep.error(w, "`data` must be a non-empty list of file names")

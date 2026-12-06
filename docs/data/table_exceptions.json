@@ -3584,7 +3584,7 @@
       "sport-club-corinthians-paulista",
       "santos-futebol-clube",
       "estudantes-sao-paulo",
-      "hespanha-sao-paulo",
+      "jabaquara-atletico-clube-santos",
       "paulista-sp",
       "lusitano-fc-sao-paulo"
     ],
@@ -3640,7 +3640,7 @@
     "competition": "campeonato-paulista-lpf-pro",
     "clubs": [
       "sao-paulo-futebol-clube",
-      "hespanha-sao-paulo",
+      "jabaquara-atletico-clube-santos",
       "club-athletico-ypiranga-sao-paulo"
     ],
     "reason": "R-855: the printed table differs from the 110 rows with no cause on the page: Sao Paulo GF 41 v rows 38; Hespanha GA 46 v rows 45; Ypiranga GF 27 v rows 29. A misreading of the list is possible (read through a summarising tool). Organiser not named. Rows run to 21 Jan 1940.",
@@ -3894,7 +3894,7 @@
     "season": "1941",
     "competition": "campeonato-paulista-lpf-pro",
     "clubs": [
-      "hespanha-sao-paulo",
+      "jabaquara-atletico-clube-santos",
       "comercial-fc-sao-paulo"
     ],
     "reason": "Hespanha prints 8 W, 2 D, 18 points (rows: 7 W, 3 D, 17) and Comercial 3 D, 16 L, 27 GF, 5 points (rows: 4 D, 15 L, 24 GF, 6 points). The rows (re-read for both clubs, 38 lines, as printed) have the 10 May Comercial 2-2 Hespanha as their only meeting that could be a Hespanha win, but no score is printed for such a result and the Comercial GF (+3) fits no other row. No row changed, table kept as printed.",
@@ -4092,7 +4092,7 @@
     "competition": "campeonato-paulista-lpf-pro",
     "clubs": [
       "club-athletico-ypiranga-sao-paulo",
-      "hespanha-sao-paulo"
+      "jabaquara-atletico-clube-santos"
     ],
     "reason": "The printed table has Ypiranga 48 GA (rows 50) and Jabaquara (hespanha-sao-paulo) 27 GF (rows 29). Their two meetings (19 Jun Jabaquara 0-2 Ypiranga, 21 Sep Ypiranga 4-2 Jabaquara) were re-read as printed; the table fits a 4-0 on 21 Sep, which is not printed. Rows and table kept as printed. pt Wikipedia prints the same table.",
     "sources": [
@@ -4158,7 +4158,7 @@
     "competition": "campeonato-paulista-lpf-pro",
     "clubs": [
       "portuguesa-santista-santos",
-      "hespanha-sao-paulo"
+      "jabaquara-atletico-clube-santos"
     ],
     "reason": "The 17 Dec match Portuguesa Santista ? x 1 Jabaquara has no printed home score (\"Home score missing in source\"), so the row has no goals. The printed table counts it as a played Portuguesa Santista win (22 played, 6 W, 34 GF, 16 points; Jabaquara 22 played, 17 L, 23 GF, 57 GA); the rows give 21 played, 5 W, 32 GF, 14 points (Portuguesa Santista) and 21 played, 16 L, 22 GF, 55 GA (Jabaquara). The table would fit a 2-1 but no score is credited. pt Wikipedia does not list the result.",
     "sources": [
@@ -4177,6 +4177,2722 @@
     "reason": "The printed table has Sao Paulo 54 GF 26 GA (rows 55, 27), Guarani 34 GF 41 GA (rows 35, 42) and Ypiranga 40 GA (rows 39). The Sao Paulo-Guarani rows (11 Nov 10-0, 7 Jan 1951 2-2) and all 22 Ypiranga rows were re-read as printed. Rows and table kept as printed, no cause stated. pt Wikipedia prints the same table.",
     "sources": [
       "http://www.rsssfbrasil.com/tablessz/sp1950.htm"
+    ]
+  },
+  {
+    "season": "1941",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "panama-guayaquil-amateur",
+      "guayaquil-sc-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "R-871: the printed table (read twice) has Panama GA 6 (printed goal difference +11, GF 27), Guayaquil Sport GA 13 and Norte America GA 23; the 15 rows give Panama GA 8, Guayaquil Sport GA 17 and Norte America GA 24 (the table GA column adds to 80, GF to 87 = the 87 goals of the infobox and the rows). Wins, draws, losses and points equal the rows for all six clubs. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941"
+    ]
+  },
+  {
+    "season": "1942",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "norteamerica-guayaquil"
+    ],
+    "reason": "R-871: the printed table has Norte America GA 17 (goal difference -10); the 6 rows give GA 19 (-12). Every other club equals its rows. The table GF adds to 97, as do the 21 scores; the infobox says 89 goals. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1942"
+    ]
+  },
+  {
+    "season": "1943",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "patria-guayaquil",
+      "panama-guayaquil-amateur",
+      "emelec",
+      "9-de-octubre-guayaquil"
+    ],
+    "reason": "R-871: the printed table (read twice, rows re-read) has Patria GA 8 (rows 9), Panama GF 9 (rows 10), Emelec 2-2-2 (rows 1-3-2, 5 points not 6) and 9 de Octubre 3-0-3 GF 14 GA 14 (rows 3-1-2, GA 12, 7 points not 6). Guayaquil Sport, Estrella and Barcelona equal their rows. The dated Panama 4-1 Patria subtitle playoff (18 Jun 1944) is not counted in either. The infobox says 107 goals, the 21 round scores add up to 100 (105 with the playoff). Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943"
+    ]
+  },
+  {
+    "season": "1945",
+    "competition": "guayaquil-amateur-championship",
+    "kind": "conflict",
+    "clubs": [
+      "espanol-guayaquil"
+    ],
+    "reason": "R-871: the printed table has Espanol GA 37 (goal difference -16); the 11 rows give GA 38 (-17). Every other club equals its rows and the table GF adds to the 313 goals of the infobox. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "nacional-uruguay",
+      "danubio-montevideo"
+    ],
+    "reason": "The printed table gives Nacional 12 W, 3 D, 3 L, 50 GF, 21 GA, 27 points (rows: 11 W, 3 D, 4 L, 49 GF, 22 GA, 25) and Danubio 6 W, 4 D, 8 L, 30 GF, 36 GA, 16 points (rows: 7 W, 4 D, 7 L, 31 GF, 35 GA, 18). The 36 matches of the two clubs were re-read and equal the printed rows (they met 4-0 and 6-0, both Nacional wins); no match turns one result of each club, and no note explains the difference. Rows and table kept as printed. Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru51.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "sud-america-montevideo",
+      "liverpool-montevideo"
+    ],
+    "reason": "The printed table gives Sud America 6 W, 3 D, 9 L with 16 points (rows and two points per win: 15) and Liverpool 6 W, 1 D, 11 L with 12 points (rows: 13). W, D, L and goals equal the rows for both; only the points differ, no deduction or note is printed. Rows and table kept as printed. Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru55.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "newells-old-boys"
+    ],
+    "reason": "The printed table counts the 29 Nov 1952 Newell's Old Boys v River Plate match, suspended at 60 minutes with the printed score 0-1 and the points awarded to River Plate, as a result: River Plate 30 played, 17 W, 65 GF, 40 points (rows without it: 29, 16, 64, 38) and Newell's 30 played, 13 L, 55 GA (rows: 29, 12, 54). The row has no goals (decided on points); the printed 0-1 is in its note. Otherwise the table equals the rows for every club.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg52.html",
+      "https://www.rsssf.org/tablesa/arghist-pro1950s.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "san-lorenzo-de-almagro",
+      "estudiantes-la-plata"
+    ],
+    "reason": "Two matches were abandoned (Estudiantes v River Plate on 13 Nov at 1-2 in 82 minutes; San Lorenzo v River Plate on 27 Nov at 0-1 in 45 minutes) and each is followed by a row printed as awarded with the same score (1-2, undated; 0-1, 7 Dec). Those rows have no goals here and the credited side is not printed. The printed table counts both with the printed scores: River Plate 30 played, 18 W, 53 GF, 35 GA, 45 points (rows without them: 28, 16, 50, 34, 41), San Lorenzo 30 played, 10 L, 43 GA (rows: 29, 9, 42) and Estudiantes 30 played, 14 L, 39 GF, 52 GA (rows: 29, 13, 38, 50). The 7 Aug River Plate v San Lorenzo match abandoned at 0-0 after 3 minutes has its continuation of 10 Aug (4-2) as the scored row. Otherwise the table equals the rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg55.html",
+      "https://www.rsssf.org/tablesa/arghist-pro1950s.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1946",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "santiago-morning",
+      "santiago-national"
+    ],
+    "reason": "The three printed matches between them (round 12 Santiago Morning 3-2 Santiago National, round 25 Santiago National 4-3 Santiago Morning, relegation group round 4 Santiago National 4-3 Santiago Morning, re-read verbatim) give Morning 7 W, 8 D, 15 L, 58 GF, 69 GA (22 points) and National 7 W, 6 D, 17 L, 59 GF, 96 GA (20 points); the printed aggregate table gives Morning 8 W, 8 D, 14 L, 60 GF, 69 GA (24 points) and National 6 W, 6 D, 18 L, 59 GF, 98 GA (18 points). The difference fits one National win printed as 4-5 (a Morning win); no cause is stated. Rows and table kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile46.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1947",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "universidad-catolica",
+      "green-cross-santiago"
+    ],
+    "reason": "The printed table gives Universidad Catolica GF 47 and Green Cross GA 51; the 156 rows give 45 and 49 (rows Green Cross 0-1 Catolica in round 2 and Catolica 0-2 Green Cross in round 15; a 0-3 Catolica win would fit the table). The page prints no cause. Rows and table kept as printed. The Campeonato de Apertura (Union Espanola winners) is not staged.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile47.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "santiago-morning",
+      "santiago-national"
+    ],
+    "reason": "Round 25 Santiago National 0-0 Santiago Morning is printed with the note \"awd to S. Morning; result stood\", so the row has no goals and Morning is the credited side. The printed table counts it as a played match won 1-0 by Morning (Morning 24 played, 11 W, 47 GF, 27 points; National 24 played, 20 L, 80 GA); the rows give Morning 23 played, 10 W, 46 GF, 25 points and National 23 played, 19 L, 79 GA. Row and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile48.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sporting-tabaco-lima",
+      "ciclista-lima"
+    ],
+    "reason": "The printed table gives Sporting Tabaco GA 34 and Ciclista Lima GF 36; the matrix rows give 35 and 37 (the three Tabaco-Ciclista cells 2-2, 3-2 and 4-0 give Ciclista 4 goals; the table fits 3). No cause is printed. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1949",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sucre-fbc-lima",
+      "sporting-tabaco-lima"
+    ],
+    "reason": "The printed table gives Sucre GF 47 and Sporting Tabaco GA 29; the matrix rows give 49 and 31 (Sucre scored 3 in Tabaco 6-3 Sucre and Sucre 3-1 Tabaco and 3 in Tabaco 1-3 Sucre; the table fits two goals fewer, with no change of result). No cause is printed. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "deportivo-municipal-lima",
+      "universitario-de-deportes"
+    ],
+    "reason": "Round 4 Deportivo Municipal v Universitario is printed \"W.O.\" with no score and no credited side, so the row has no goals. The printed table gives Municipal 18 played, 12 W, 26 points and Universitario 18 played, 7 L, so the table counts a Municipal win by walkover (no goals); the rows give Municipal 17 played, 11 W, 24 points and Universitario 17 played, 6 L. Row and table kept as printed. The round 13 date is printed with the year 1943.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1950"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1945-46",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "ado-orizaba",
+      "san-sebastian-leon-mexico"
+    ],
+    "reason": "The 10 Jun match A.D.O. v San Sebastian is printed with a dash (A.D.O. did not appear; the page gives the award as 0-1 to San Sebastian), so the row has no goals. The printed table counts it as a played match won 1-0 by San Sebastian (30 played, 6 W, 46 GF, 17 points; A.D.O. 30 played, 12 L, 52 GA, 30 points after the printed 2-point deduction); the rows give San Sebastian 29 played, 5 W, 45 GF, 15 points and A.D.O. 29 played, 11 L, 51 GA, 32 points before any deduction. Row and table kept as printed. A second deduction of 2 points on 18 June is mentioned without saying whether the table includes it.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex46.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "fluminense-football-club"
+    ],
+    "reason": "The printed final classification gives Fluminense 43 points in 27 games; its printed turn tables (35 in 22 games, 6 in 5 games) and its 27 rows give 41 (19 W, 3 D). Every other row of the classification equals the rows. pt Wikipedia prints the same 43. No cause stated; table and rows kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1953.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "ponte-preta-campinas",
+      "portuguesa-santista-santos"
+    ],
+    "reason": "The printed table has Ponte Preta 52 GF and Portuguesa Santista 56 GA; the rows give 53 and 57. The two meetings (19 Aug Ponte Preta 3-0 Port. Santista, 9 Dec Port. Santista 4-2 Ponte Preta) were re-read as printed. The table would fit a 2-0 on 19 Aug, but no score is changed. en Wikipedia prints the same table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "radium-fc",
+      "palestra-italia-sao-paulo"
+    ],
+    "reason": "The rows of Radium 3-3 Palmeiras (25 Jan 1953, re-read as printed) give Radium 5 W 8 D 17 L, GA 62, 18 points and Palmeiras 18 W 5 D 7 L, GF 72, 41 points; the printed table has Radium 6 W 7 D, GA 61, 19 points and Palmeiras 18 W 4 D 8 L, GF 71, 40 points. A 3-2 for Radium would fit; no score is changed. pt Wikipedia prints the same table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "club-athletico-ypiranga-sao-paulo",
+      "sao-paulo-railway-fc-sao-paulo"
+    ],
+    "reason": "The rows of Ypiranga 3-3 Nacional (1 Feb 1953, re-read as printed) give Ypiranga 11 W 3 D 16 L, GA 56, 25 points and Nacional 9 W 5 D 16 L, GF 44, 23 points; the printed table has Ypiranga 12 W 2 D, GA 54, 26 points and Nacional 9 W 4 D 17 L, GF 42, 22 points. A 3-1 for Ypiranga would fit; no score is changed. pt Wikipedia prints the same table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "xv-de-novembro-jau"
+    ],
+    "reason": "XV de Jau is printed with 24 points for 10 W 5 D (25 by the 2-1 rule); the page notes it lost a point for the 1-1 draw with Juventus on 30 Aug 1953. The row is kept as played. pt Wikipedia prints the same 24 without a reason.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1953.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1949",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "deportivo-cali",
+      "santa-fe",
+      "deportes-caldas-manizales",
+      "independiente-medellin",
+      "universidad-nacional-bogota",
+      "atletico-municipal-medellin",
+      "boca-juniors-de-cali",
+      "once-deportivo-de-manizales",
+      "america-de-cali",
+      "deportivo-barranquilla",
+      "deportivo-pereira"
+    ],
+    "reason": "The printed table and the 182 staged rows differ for 12 clubs (Bucaramanga and Huracan agree). Millonarios gf 99 v 98, Deportivo Cali gf 89 v 83 and ga 41 v 40, Santa Fe gf 102 v 101, Deportes Caldas gf 69 v 68, Independiente Medellin gf 58 v 57, Universidad Nacional gf 46 v 45 and ga 42 v 40, Atletico Municipal gf 40 v 39, Once Deportivo gf 40 v 39, Pereira gf 44 v 43, Barranquilla ga 49 v 40; Boca Juniors de Cali 9 W 12 L v rows 8 W 13 L (gf 45 v 41) and America de Cali 7 W 15 L v rows 8 W 14 L (gf 53 v 52, ga 67 v 60). The page footnote says the table counts the goals actually scored in the games Barranquilla did not play (walkovers, staged without goals) and an award to Millonarios after a protest; the printed (x:y) awards give no goals. Rows read twice (Boca Juniors, America, Barranquilla games re-read once); kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "independiente-medellin",
+      "boca-juniors-de-cali",
+      "cucuta-deportivo",
+      "santa-fe",
+      "junior-barranquilla",
+      "america-de-cali",
+      "sporting-colombia",
+      "universidad-nacional-bogota",
+      "deportivo-pereira",
+      "huracan-medellin",
+      "atletico-municipal-medellin"
+    ],
+    "reason": "The printed table and the 240 staged rows differ for 11 clubs (Deportes Caldas, Millonarios, Deportivo Cali, Bucaramanga and Once Deportivo agree). The page's own notes explain two cases only: Junior v Universidad Nacional (played 2-2, awarded 0-1 to Universidad Nacional, staged without goals) and an Independiente Medellin v Atletico Municipal walkover in the results matrix that the round lists do not carry (they print 1-1 and 1-2). Largest gaps: Deportivo Pereira table 7 W 9 D 14 L, 62-79 v rows 5 W 9 D 16 L, 55-80; Boca Juniors de Cali table 12 W 9 D, 79-60 v rows 11 W 10 D, 73-60; Atletico Municipal table 6 W 4 D, 55-79 v rows 4 W 6 D, 52-79; Junior table 12 W 7 D 11 L, 52-57 v rows 13 W 8 D 9 L, 53-50 (the award not counted in the rows); Santa Fe table ga 59 v rows 55. Rows kept as the round lists print them, table as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1949",
+    "competition": "guayaquil-amateur-championship",
+    "clubs": [
+      "barcelona-guayaquil-amateur",
+      "emelec",
+      "panama-guayaquil-amateur"
+    ],
+    "reason": "The printed table and the 30 rows disagree for three clubs: Barcelona table 7 W 0 D 3 L, 37-22, 14 points v rows 6 W 1 D 3 L, 35-23; Emelec table 6 W 1 D 3 L, 41-29, 13 points v rows 6 W 2 D 2 L, 40-27; Panama table 4 W 4 D 2 L, 24-21, 12 points v rows 4 W 2 D 4 L, 24-22 (Norte America, Huancavilca and LDU agree). The table GF column sums to 174 and GA to 171, the rows to 171 goals each way (infobox 173). Rows read once and the table once; kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1949"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "guayaquil-amateur-championship",
+    "clubs": [
+      "emelec",
+      "norteamerica-guayaquil",
+      "9-de-octubre-guayaquil",
+      "panama-guayaquil-amateur"
+    ],
+    "reason": "The printed table and the 30 rows disagree for four clubs: Emelec table 5 W 3 D 2 L, 27-19 v rows 4 W 4 D 2 L, 26-19; Norte America table 4 W 4 D 2 L, 35-25 v rows 3 W 4 D 3 L, 35-28; 9 de Octubre table 5 W 0 D 5 L, 25-25 v rows 5 W 1 D 4 L, 25-23; Panama table 4 W 1 D 5 L, 27-33 v rows 4 W 2 D 4 L, 27-23 (Barcelona and Huancavilca agree). The table GF column sums to 166 and GA to 174 against 165 goals in the rows and in the infobox. Kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1946",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "sportivo-luqueno"
+    ],
+    "reason": "The page notes that its source lists Sportivo Luqueno with 3 wins, 3 draws and 12 losses, which the page itself calls wrong; the printed row 3-2-13 (8 points) is kept.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1946",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion",
+      "sol-de-america-asuncion",
+      "cerro-porteno",
+      "olimpia-asuncion",
+      "guarani-asuncion",
+      "libertad-asuncion",
+      "atlantida-sport-club-asuncion",
+      "presidente-hayes-asuncion",
+      "sportivo-luqueno",
+      "river-plate-asuncion"
+    ],
+    "reason": "The printed goals for sum to 405 and goals against to 391 (the page notes a total goal difference of +14), which cannot happen in a closed league; some club rows are wrong but the page does not say which, rows kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "colo-colo",
+      "santiago-wanderers"
+    ],
+    "reason": "The printed aggregate table gives Colo Colo goals against 42 and Santiago Wanderers goals for 42; the staged match rows give 41 and 41 (one match score may be misprinted or misread in the page's lists). Rows and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile51.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "green-cross-santiago",
+      "union-espanola",
+      "magallanes"
+    ],
+    "reason": "Round 19 prints Magallanes twice (Magallanes 1-1 Rangers and Universidad de Chile 2-2 Magallanes) and no Union Espanola match, so Union Espanola has 25 rows and Magallanes 27 against 26 printed in the table; Green Cross rows give 10-7-9 against the printed 11-5-10 with equal goals. Rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile53.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sport-boys",
+      "mariscal-sucre-fc",
+      "club-union-callao"
+    ],
+    "reason": "The printed table gives Sport Boys goals against 34, Mariscal Sucre goals for 45 and Union Callao goals against 52; the results grid sums to 32, 44 and 53. Grid read twice, rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "liverpool-montevideo"
+    ],
+    "reason": "The printed table gives Penarol 50 goals for (rows: 52) and Liverpool 40 goals against (rows: 42); W, D, L, goals against for Penarol and goals for Liverpool, and points equal the rows. The page prints Penarol 5-1 Liverpool in both rounds 6 and 15; no correction or note is printed. Rows and table kept as printed. Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru56.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "club-atletico-huracan"
+    ],
+    "reason": "River Plate v Huracan of 2 Nov was not played (printed as lp:wp, River Plate 2 points deducted); the row has no goals. The printed table counts it: River Plate 30 played, 7 L, 35 points (rows: 29 played, 6 L, 37, with the 2 points deducted in the table), Huracan 30 played, 12 W, 27 points (rows: 29, 11 W, 25). Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg58.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "newells-old-boys",
+      "club-atletico-huracan"
+    ],
+    "reason": "Newell's Old Boys v Huracan of 14 Nov was abandoned at 1-1 in 66 minutes and awarded on 26 Nov to Huracan (printed lp 1-1 wp Huracan); the row has no goals. The printed table counts it with the printed 1-1: Newell's 30 played, 10 L, 35:36 goals (rows: 29, 9 L, 34:35), Huracan 30 played, 9 W, 46:57 goals, 30 points (rows: 29, 8 W, 45:56, 28). Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg59.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "ec-taubate"
+    ],
+    "reason": "The Serie Azul section prints Taubate 2-2 Corinthians on 21 Nov 1956 although Taubate and Corinthians also meet on 14 Oct and 23 Dec, and prints only one Corinthians-Portuguesa match (4 Nov) where every other pair meets twice. The printed Serie Azul table (Portuguesa 18 played, 5 W 5 D 8 L, 23-29; Taubate 18 played, 3-5-10, 23-41) and the final classification (Portuguesa 35 played, 15-7-13, 60-55, 37 points; Taubate 35 played, 9-10-16, 45-63, 28 points) fit the rows only if that 21 Nov row is a 2-2 of Portuguesa with Corinthians. The row is staged as printed (Taubate); without it Portuguesa has 34 rows and Taubate 36. No score or side is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube"
+    ],
+    "reason": "The printed final classification has Sao Paulo 114 GF and 46 GA; the rows (Torneio de Classificacao 56-24, Serie Azul 56-21, play-off 2-4 against Santos, re-read as printed) give 114 GF and 49 GA. The 4-2 play-off of 3 Jan 1957 is counted in the printed 36 games. pt Wikipedia prints no table. No row is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "juventus-sao-paulo"
+    ],
+    "reason": "The printed final classification has Juventus 55 GF; the rows (Torneio 32-31, Serie Azul 24-38, both re-read as printed) give 56 GF. No row is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-bento-sao-caetano-do-sul"
+    ],
+    "reason": "The printed final classification has Sao Bento (SCS) 57 GF; the rows (Torneio 34-24, Serie Azul 25-41, re-read as printed) give 59 GF. No row is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1954",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion",
+      "sportivo-luqueno",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "The printed table lists Nacional on 22 points on a row after two 19-point rows (Presidente Hayes, Sportivo Luqueno) that share position 5; the printed points sum to 223 against 220 for 110 matches, so 22 is probably a misprint of 19. No results are printed, so the table cannot be checked against rows. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "guarani-asuncion"
+    ],
+    "reason": "The page prints Guarani with 15 points tagged \"[inferred]\" and notes the points of Guarani are not given (15 points missing for a full programme of 20 matches each). The value is an inference by the page, not a printed count. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "libertad-asuncion",
+      "olimpia-asuncion",
+      "cerro-porteno",
+      "guarani-asuncion",
+      "sol-de-america-asuncion"
+    ],
+    "reason": "The printed second-phase table (4 matches each) has goals for 38 and goals against 37 while the page notes a total goal difference of +1, which cannot happen in a closed league; the page also gives Bes 96 points (37, 29, 29, 25, 19) differing from the printed aggregate points (32, 24, 23, 21, 19), which the page says appear to count the final-phase points twice. Aggregate rows kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1957",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "san-luis-quillota"
+    ],
+    "reason": "The printed final table gives San Luis 17 points for 12 W 6 D 8 L in 26 games (30 points by the 2-1-0 rule); the page prints [-13] and says San Luis lost 13 points for an ineligible player (J.J. Negri) and was relegated instead of Universidad Catolica, whose relegation by the three-club relegation group is said to be revoked. Rows kept as played, table kept as printed with the word deducted in the row note.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile57.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "boca-juniors-de-cali",
+      "cucuta-deportivo",
+      "deportivo-cali",
+      "deportes-quindio",
+      "santa-fe",
+      "sporting-barranquilla",
+      "junior-barranquilla",
+      "once-deportivo-de-manizales",
+      "deportes-caldas-manizales",
+      "deportivo-pereira",
+      "atletico-bucaramanga",
+      "america-de-cali",
+      "deportivo-samarios",
+      "atletico-nacional",
+      "universidad-nacional-bogota",
+      "huracan-medellin"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table and the page own 34 fecha lists disagree for 17 of 18 clubs (e.g. Cucuta 21-6-7 gf 93 printed v 19-7-8 gf 88 in the fechas, Millonarios 28-4-2 ga 29 v 28-5-1 ga 28, Universidad Nacional 5-4-25 v 7-3-24): the inconsistency is on the page (table says Fuente: Rsssf; RSSSF kol51 was not reachable, 404), not a transcription slip.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "boca-juniors-de-cali",
+      "deportivo-pereira",
+      "deportivo-cali",
+      "junior-barranquilla",
+      "america-de-cali",
+      "santa-fe",
+      "universidad-nacional-bogota",
+      "deportivo-samarios",
+      "deportivo-manizales",
+      "atletico-nacional",
+      "sporting-colombia",
+      "atletico-bucaramanga"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table and the 210 rows differ for 12 of 15 clubs. In fecha 10 of both rounds the page labels Deportivo Manizales as resting although it plays; the club missing from those fecha lists is Atletico Nacional, so the fecha lists give Manizales 30 games and Nacional 26 v 28 printed for both (page error, fixture not invented). Bucaramanga lost its walkover at Samarios (awarded, no goals).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "deportes-quindio",
+      "boca-juniors-de-cali",
+      "santa-fe",
+      "deportivo-cali",
+      "cucuta-deportivo",
+      "junior-barranquilla",
+      "sporting-colombia",
+      "deportivo-pereira",
+      "atletico-bucaramanga"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table counts the printed walkover scores as goals and played games (Bucaramanga 22 played, 11 gf, 45 ga v 13 games in rows, 9 games awarded and staged without goals) and credits Quindio with the 1-0 printed for Quindio v Santa Fe although the page footnote says DIMAYOR decreed the walkover win for Santa Fe. 10 of 12 clubs differ by one goal or one result for that reason.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1954",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-manizales",
+      "millonarios"
+    ],
+    "reason": "Atletico Manizales gf 31 printed v 32 in rows, Millonarios ga 28 v 29: one goal each. Eight of ten clubs agree. Four unplayed fixtures and six matrix walkovers are not in the rows (listed in the edition notes).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "rio-guayas-guayaquil",
+      "patria-guayaquil",
+      "barcelona-sc",
+      "everest-guayaquil",
+      "emelec",
+      "reed-club-guayaquil",
+      "9-de-octubre-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. Round 14 is printed identically to round 7 (same four matches and scores; two separate fetches agree), which cannot be a real round 14 (Barcelona v Reed at home twice), so its 4 rows were removed (52 rows). The printed table (14 games each) agrees on goals with the rows only if the duplicate round is counted, so all 8 clubs differ now (13 played in rows). The true round-14 results are not printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "norteamerica-guayaquil",
+      "everest-guayaquil",
+      "barcelona-sc",
+      "9-de-octubre-guayaquil",
+      "valdez-sporting-club",
+      "emelec"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. The printed table and the 56 rows differ for Norte America (9-2-3 v 9-4-1), Everest (8-1-5 v 8-2-4), Barcelona gf 26 v 27, 9 de Octubre (5-2-7 gf 23 ga 27 v 2-6-6 ga 31), Valdez gf 25 v 26, Emelec ga 38 v 39: page-internal.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "valdez-sporting-club",
+      "barcelona-sc",
+      "everest-guayaquil",
+      "patria-guayaquil",
+      "norteamerica-guayaquil",
+      "chacarita-guayaquil"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. First-stage table v the 72 first-stage rows: Valdez (10-2-4 gf 25 ga 20 v 9-3-4 27-19), Barcelona (9-1-6 ga 21 v 9-2-5 ga 22), Everest (6-5-5 v 6-6-4 gf 27), Patria (5-5-6 v 5-6-5), Norte America (4-6-6 v 4-7-5) and Chacarita (14 played, ga 40 v 16 played, ga 39). Page-internal.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1954",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "valdez-sporting-club",
+      "emelec",
+      "patria-guayaquil",
+      "norteamerica-guayaquil",
+      "panama-sporting-guayaquil",
+      "ferroviarios-guayaquil"
+    ],
+    "reason": "R-884 re-read: every round list of the page was fetched again verbatim in a second pass and compared line by line with the staged rows: all rows identical, none changed. First-stage table v the 72 rows: Valdez gf 33 ga 18 v 34-19, Emelec ga 26 v 25, Patria ga 29 v 31, Norte America ga 33 v 32, Panama 4-2-10 v 5-2-9. The printed points do not follow 2 per win for Valdez either. Page-internal. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: ferroviarios-guayaquil.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "barcelona-sc",
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil",
+      "ferroviarios-guayaquil"
+    ],
+    "reason": "First-stage table v the 71 staged rows: Emelec gf 46 printed v 47, Barcelona ga 20 v 21, Ferroviarios gf 23 v 22, Patria 16 played ga 31 v 15 played 31-29 and 9 de Octubre 16 played 23-23 v 15 played 22-22. Round 16 is printed with Norte America twice (Patria 1-1 Norte America and Espanol 1-2 Norte America) and 9 de Octubre missing; the table fits only if the Patria line is Patria 1-1 9 de Octubre, but the page prints Norte America, so that one line is not staged (71 rows, not 72) and no side is credited from the table.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1955"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "racing-club-avellaneda",
+      "club-atletico-independiente"
+    ],
+    "reason": "Independiente v Racing of 13 May 1965 was suspended at 68 minutes at 2-2 and its continuation, arranged by AFA on 3 June, was never played; the page prints the score 2-2 and the note that both clubs have a game less. The row has no goals. The printed table counts the 2-2 goals but not the match as played: Racing 33 played, 10 W, 15 D, 39 GF, 35 GA (rows: 33, 10, 15, 37, 33) and Independiente 33 played, 8 W, 14 D, 30 GF, 31 GA (rows: 33, 8, 14, 28, 29). Rows and table kept as printed. Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "nacional-uruguay",
+      "cerro-montevideo"
+    ],
+    "reason": "Nacional v Cerro (round 10) is printed 1-1 and footnote 5 awards Nacional the 2 points because Cerro left the pitch at 83 minutes after a penalty was given against it. The row has no goals (decided on points; printed score 1-1 in its note). The printed table counts it as a Nacional win with the 1-1 goals: Nacional 18 played, 12 W, 3 D, 33 GF, 14 GA, 27 points (rows without it: 17, 11, 3, 32, 13) and Cerro 18 played, 11 W, 3 D, 4 L, 31 GF, 18 GA (rows: 17, 11, 3, 3 L, 30, 17). Every other club equals its rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sport-boys",
+      "deportivo-municipal-lima",
+      "alianza-lima"
+    ],
+    "reason": "The printed first-stage table gives Sport Boys 22 goals against (results grid rows 23), Deportivo Municipal 28 goals for (rows 27) and Alianza Lima 32 for and 25 against (rows 33 and 24); every other column equals the rows. The grid cells were read twice and kept as printed; the table is kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "centro-iqueno-lima",
+      "sport-boys",
+      "mariscal-castilla"
+    ],
+    "reason": "The printed first-stage table gives Centro Iqueno 34 goals for (results grid rows 32), Sport Boys 18 against (rows 17) and Mariscal Castilla 34 against (rows 33); every other column equals the rows. The grid cells were read twice and kept as printed; the table is kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "deportivo-municipal-lima",
+      "centro-iqueno-lima",
+      "alianza-lima",
+      "atletico-chalaco",
+      "ciclista-lima"
+    ],
+    "reason": "The printed table differs from the results grid rows: Universitario 26 goals against (rows 25), Deportivo Municipal 47 for and 33 against (rows 46 and 34), Centro Iqueno 35 for (rows 34), Alianza Lima 27 for (rows 29), Atletico Chalaco 29 for (rows 27), Ciclista Lima 24 for and 40 against (rows 28 and 39); wins, draws, losses and points equal the rows for all ten clubs. The grid rows of Ciclista Lima, Alianza Lima, Atletico Chalaco and Deportivo Municipal were read twice and kept as printed; the table is kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "The printed points sum to 178 against 180 for 90 matches (10 clubs, 18 each); the page itself notes Nacional's 11 presumably should read 13, or Nacional and Presidente Hayes (both 11) should have played off against relegation. No results printed, so the table cannot be checked against rows. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "libertad-asuncion",
+      "atletico-tembetary-paraguay"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: libertad-asuncion, atletico-tembetary-paraguay.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "sport-club-corinthians-paulista",
+      "sao-paulo-futebol-clube",
+      "portuguesa-sao-paulo",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "associacao-ferroviaria-de-esportes",
+      "guarani-campinas",
+      "associacao-esportiva-guaratingueta",
+      "esporte-clube-noroeste",
+      "xv-de-novembro-piracicaba",
+      "associacao-prudentina-de-esportes-atleticos",
+      "ec-taubate"
+    ],
+    "reason": "RSSSF sp1962 (read through the fetch tool, twice) prints a final table that does not equal its own 240 match rows for these 12 clubs (e.g. Santos printed 24-5-1, 105-28, 54 points; the rows give 23-5-2, 102-31, 51). pt Wikipedia prints a second, different table (Santos 23-5-2 102-31 51, matching the rows; Sao Paulo 19-5-6 66-36 43, matching the rows; but Corinthians, Portuguesa, Ferroviaria, Guarani, XV de Piracicaba, Prudentina, Esportiva, Taubate, Noroeste, Botafogo still differ from the rows). The league_table file keeps the RSSSF table as printed; neither table is chosen. Every row was read twice for the clubs in doubt (Botafogo, Taubate, Prudentina, Esportiva, XV) and agreed; the cause is not found (a misread row in the summary is possible).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1962.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1962"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "libertad-barranquilla",
+      "atletico-nacional"
+    ],
+    "reason": "The printed table gives Libertad 44 goals for (rows 43) and Atletico Nacional 57 goals against (rows 56); every other column equals the rows for both. The 156 rows were taken from the fecha lists; the lines of both clubs were re-read verbatim (Libertad 3-2 Nacional in fecha 7, Nacional 7-5 Libertad in fecha 20) and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1956"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "cucuta-deportivo",
+      "america-de-cali"
+    ],
+    "reason": "The printed table gives Cucuta 63 goals for (rows 62) and America de Cali 99 goals against (rows 98); every other column equals the rows for both. The lines of both clubs were re-read verbatim (their four meetings: Cucuta 1-0 America, America 0-1 Cucuta, Cucuta 2-0 America, America 1-1 Cucuta) and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1958"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio",
+      "deportes-tolima"
+    ],
+    "reason": "The fecha 17 Quindio v Tolima match is printed 1-0 W.O. (Tolima arrived at 5:30 PM for a 3:30 PM kick-off, the referee had already given the result); the row has no goals. The printed table counts it as a 1-0 Quindio win: Quindio 44 played, 13 W, 60 GF, 40 points (rows without it: 43, 12, 59, 38) and Tolima 44 played, 18 L, 95 GA (rows: 43, 17, 94). Otherwise both clubs equal the rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "santa-fe",
+      "atletico-bucaramanga"
+    ],
+    "reason": "The printed table gives Santa Fe 15 W, 15 L, 78 GF, 68 GA, 42 points (rows 14 W, 16 L, 76 GF, 70 GA, 40 points) and Atletico Bucaramanga 14 W, 19 L, 67 GF, 78 GA, 39 points (rows 15 W, 18 L, 69 GF, 76 GA, 41 points); D equals the rows. The difference fits the fecha 32 line printed Bucaramanga 2-0 Santa Fe being counted as a Santa Fe win 2-0; no cause is stated. The four meetings (Santa Fe 2-0, Bucaramanga 0-2 Santa Fe, Bucaramanga 2-0 Santa Fe, Santa Fe 4-2) and all Santa Fe lines were re-read verbatim and equal the rows. Santa Fe v Nacional (fecha 40) and Santa Fe v Pereira (fecha 44) were not played. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio",
+      "union-magdalena"
+    ],
+    "reason": "The printed table gives Quindio 14 W, 15 L, 64 GF, 71 GA, 43 points (rows 15 W, 14 L, 65 GF, 70 GA, 45 points) and Union Magdalena 10 W, 22 L, 57 GF, 83 GA, 32 points (rows 9 W, 23 L, 56 GF, 84 GA, 30 points). The difference fits one Quindio win over Union Magdalena counted as a Magdalena win with one more goal for Magdalena (fecha 44 printed Union Magdalena 4-5 Quindio, fecha 33 Quindio 0-1 Union Magdalena); no cause is stated. All Quindio lines were re-read verbatim and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "palestino",
+      "club-deportivo-ferrobadminton",
+      "san-luis-quillota"
+    ],
+    "reason": "Printed table differs from the staged rows: Palestino 47 goals for (rows 49), Ferrobadminton 52 against (rows 53), San Luis 58 against (rows 59); played, won, drawn, lost and points equal the rows for all 14 clubs. The lines of the three clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile61.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "santiago-wanderers",
+      "palestino"
+    ],
+    "reason": "Printed table differs from the staged rows: Santiago Wanderers 49 for and 50 against (rows 50 and 51), Palestino 44 for and 59 against (rows 45 and 60); wins, draws, losses and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile62.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "deportes-la-serena",
+      "cd-ohiggins"
+    ],
+    "reason": "Printed table differs from the staged rows: La Serena 64 for and 54 against (rows 63 and 53), O'Higgins 41 for and 58 against (rows 40 and 57); wins, draws, losses and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile63.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1964",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "colo-colo",
+      "union-san-felipe"
+    ],
+    "reason": "Printed table differs from the staged rows: Colo Colo 52 against (rows 51), Union San Felipe 51 for (rows 50); played, won, drawn, lost and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile64.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "union-espanola",
+      "san-luis-quillota"
+    ],
+    "reason": "Printed table differs from the staged rows: Union Espanola 73 for and 65 against (rows 74 and 66), San Luis 45 for and 66 against (rows 46 and 67); wins, draws, losses and points equal the rows for all 18 clubs. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile65.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "alianza-lima",
+      "centro-iqueno-lima"
+    ],
+    "reason": "Printed table differs from the grid rows: Alianza Lima 16 goals against (rows 15), Centro Iqueno 35 goals for (rows 34); played, won, drawn, lost and points equal the rows for all 10 clubs. The grid cells of both clubs were read twice and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1961"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "deportivo-municipal-lima"
+    ],
+    "reason": "Printed table differs from the grid rows: Deportivo Municipal 20 goals for and 30 against (rows 21 and 29); played, won, drawn, lost and points equal the rows for all 10 clubs. The 18 grid cells of the club were read twice and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "esporte-clube-noroeste"
+    ],
+    "reason": "RSSSF sp1963 (read through the fetch tool) prints a final table that differs from its own 240 match rows for two clubs. Portuguesa printed 27 points, 8-11-11, 36-43; the rows give 28 points, 9-10-11, 38-43. Noroeste printed 26 points, 10-6-14, 39-53; the rows give 25 points, 10-5-15, 39-55. The 60 match lines of the two clubs were re-read once and equal the staged rows. The other 14 clubs equal the table. pt Wikipedia 1963 prints no table. The league_table file keeps the RSSSF table as printed; no row was changed to fit it.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1963.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1963"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960-61",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "atlas-guadalajara"
+    ],
+    "reason": "RSSSF mex61 prints Atlas with 38 goals for; the staged 26 rows give 39 (every other club and every other column equals the table). All 26 Atlas lines were re-read once and agree with the staged rows (the Round 21 Oro v Atlas match was suspended by a storm on Dec 11 and printed 1-0 on Dec 12, staged once). The league_table file keeps the printed 38; no row was changed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex61.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "barcelona-sc",
+      "patria-guayaquil",
+      "valdez-sporting-club",
+      "9-de-octubre-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "First-stage table v the 42 staged rows (rows: pj, w-d-l, gf-ga, pts): Emelec table 7-1-4 20-14 v rows 24-16; Barcelona 11-13 v 21-15; Patria 6-1-5 22-4 13 pts v 6-2-4 20-15 14 pts; Valdez 6-1-5 17-12 13 pts v 7-0-5 18-15 14 pts; 9 de Octubre gf 17 v 15; Norte America ga 32 v 29. Only Everest equals its rows. The page was read twice; the fecha lines of every differing club equal the staged rows both times. The printed cuadrangular table (cumulative) is not staged. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1957",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "barcelona-sc",
+      "valdez-sporting-club",
+      "everest-guayaquil",
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil",
+      "espanol-guayaquil"
+    ],
+    "reason": "First-stage table v the 42 staged rows: Emelec gf 33 v 32; Barcelona ga 16 v 15 and 21 points v 20 (9 W, 2 D); Valdez 6-3-3 21-15 15 pts v 5-4-3 18-18 14 pts; Everest 4-3-5 23-23 11 pts v 4-2-6 20-24 10 pts; Patria 3-2-7 18-25 8 pts v 3-4-5 21-21 10 pts; 9 de Octubre ga 25 v 26; Espanol gf 11 v 13. All 7 clubs differ. The fecha lists were read twice and equal the staged rows; no row was changed to fit the table. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil",
+      "barcelona-sc"
+    ],
+    "reason": "First-stage table v the 42 staged rows: Patria gf 23 v 19 (ga 5 v 6); 9 de Octubre gf 5 v 14; Barcelona ga 11 v 20. The page prints Barcelona 0-10 9 de Octubre in fecha 2 (re-read verbatim once: printed 0-10, home Barcelona), which explains the 9-goal gaps of the two clubs if it is a typo for 0-1; the row keeps the printed 0-10. The other fecha lines equal the staged rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec"
+    ],
+    "reason": "First-stage table gives Emelec 7 W, 2 D, 3 L, 35 GF, 16 points; the staged rows (12 matches, re-read verbatim once and equal) give 8 W, 2 D, 2 L, 37 GF, 12 GA, 18 points. Every other club equals its rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1959"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "everest-guayaquil",
+      "liga-deportiva-estudiantil-guayaquil",
+      "aduana-guayaquil"
+    ],
+    "reason": "First-stage table v the 55 staged rows: Emelec gf 25 v 28; Everest 14 played in the table, 13 in the rows (Fecha 1 \"Autoridad Portiaria 0-1 Everest\" is not staged, the name is not one of the 8 clubs and the page does not say it is Aduana; Aduana likewise 13 played in the rows); LDU table 4-2-5 (11 matches printed for 14 played) v rows 4-1-9, 17-31 v 16-31; Aduana W/D and ga differ. The fecha lines of the four clubs were re-read verbatim once and equal the staged rows (the printed Fecha 11 spelling \"Eeverest\" is Everest). Rows and table kept as printed; no side credited from the table.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "emelec",
+      "deportivo-quito",
+      "everest-guayaquil",
+      "espana-quito"
+    ],
+    "reason": "Table v the 31 staged rows: Emelec 8 played v 7, Deportivo Quito 8 played v 7, 4 W 13-12 v 3 W 11-11; Everest 4-1-3 15-16 v 3-1-4 14-17; Espana 1-1-6 12-20 v 2-1-5 13-19. Fecha 5 prints Macara on two lines (Macara 1-2 Patria and Dep.Quito 1-2 Macara) and no Emelec match; the Dep.Quito 1-2 Macara line is not staged (Macara then equals its table row) and no side is credited from the table. The lines were re-read verbatim once and equal the staged rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "deportes-quindio"
+    ],
+    "reason": "The printed table gives Millonarios 25 W, 11 D, 8 L, 61 points (rows 25 W, 12 D, 7 L, 62 points) and Deportes Quindio 6 W, 12 D, 26 L, 24 points (rows 6 W, 13 D, 25 L, 25 points); goals for and against equal the rows for both clubs. In each club one drawn match is counted as a loss in the table; the page prints no match between the two clubs that fits and no note on how any match is counted. All 44 lines of both clubs were re-read verbatim and equal the rows. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1962"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1964",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio",
+      "deportivo-cali"
+    ],
+    "reason": "The printed table counts 48 matches for both clubs, the printed fechas give 47: Deportes Quindio v Deportivo Cali is printed only in fecha 13 (Cali 1-1 Quindio), fecha 26 (Quindio 3-2 Cali) and fecha 39 (Cali 4-2 Quindio); a fourth meeting is not printed anywhere (fecha 52 prints only 5 matches, none with Quindio, Cali or Millonarios). The difference equals one drawn match with 3 goals for each club (Quindio 1 draw, 3 GF, 3 GA, 1 point; Cali the same). No score is staged from the table. Rows (311) and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1964"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "independiente-medellin",
+      "deportes-tolima"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: independiente-medellin, deportes-tolima.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962-63",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "atletico-morelia"
+    ],
+    "reason": "RSSSF mex63 prints Morelia with 29 goals for and the 26 staged rows give 29 (the table equals the rows for all 14 clubs). The es Wikipedia 1962-63 table prints Morelia with 27 goals for (every other club and column equal). No row was changed; the league_table file keeps the RSSSF figure as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex63.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1962-63"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "macara"
+    ],
+    "reason": "Printed row 8 played, 2 W, 3 D, 4 L (sums to 9), GF 17 GA 24, 7 points; the 8 staged rows give 3 W, 1 D, 4 L, GF 17 GA 24, 7 points (7 points fit 3 W 1 D). The page was read twice; Macara's 8 grid cells equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1961"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "barcelona-sc",
+      "patria-guayaquil",
+      "everest-guayaquil",
+      "norteamerica-guayaquil",
+      "9-de-octubre-guayaquil",
+      "liga-deportiva-estudiantil-guayaquil"
+    ],
+    "reason": "First stage table v the 56 staged rows (pj, W-D-L, gf-ga, pts): Barcelona 22 points v 21 (9 W 3 D); Patria 6-6-2 18 points v 5-6-3 16; Everest gf-ga 23-15 v 22-14; Norte America ga 23 v 25; 9 de Octubre gf 15 v 14; LDU (G) 9 points v 10 (the page footnote withdraws the point of the 2-2 draw with Patria because LDU did not arrive on time; the 2-2 is kept as printed). The page was read twice; the fecha lines of every differing club (Barcelona, Everest, Norte America, 9 de Octubre, Patria) equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "everest-guayaquil",
+      "9-de-octubre-guayaquil",
+      "patria-guayaquil",
+      "norteamerica-guayaquil",
+      "aduana-guayaquil"
+    ],
+    "reason": "First stage table v the 56 staged rows (pj, W-D-L, gf-ga, pts): Everest 7-4-3 25-17 18 points v 6-4-4 24-18 16; 9 de Octubre 6-3-5 27-19 15 points v 7-3-4 28-19 17; Patria ga 15 v 17; Norte America gf 12 v 14; Aduana gf 10 v 11. The page was read twice; the fecha lines of every differing club equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "patria-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "First stage table v the 30 staged rows: Patria gf 6 v 7 (table 6-6, rows 7-6); Norte America ga 22 v 27 (table 5-22, rows 5-27). The page was read twice; the fecha lines of both clubs equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1964",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "barcelona-sc",
+      "9-de-octubre-guayaquil",
+      "everest-guayaquil",
+      "patria-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "First stage table v the 30 staged rows (pj, W-D-L, gf-ga, pts): Emelec ga 4 v 5; Barcelona gf 19 v 18; 9 de Octubre ga 10 v 12; Everest gf 19 v 20; Patria 3-2-5 15-18 8 points v 2-3-5 16-18 7; Norte America ga 27 v 35. The page was read twice; every club's fecha lines equal the staged rows both times (Norte America 0-9 Everest in fecha 10, Emelec 9-1 Norte America in fecha 6). Rows and table kept as printed. The printed cuadrangular table and the two-leg final (Emelec 1-0 Barcelona 15 Nov, Barcelona 0-0 Emelec 22 Nov) are in the playoff csv only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "9-de-octubre-guayaquil"
+    ],
+    "reason": "Table row 9 de Octubre: 2 W, 5 D, 3 L, 15-17, 9 points; the 30 staged rows give 2 W, 4 D, 4 L, 15-17, 8 points (printed points 9 fit 2 W 5 D). The page was read twice; the ten lines of 9 de Octubre equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "aucas",
+      "9-de-octubre-guayaquil",
+      "barcelona-sc",
+      "patria-guayaquil"
+    ],
+    "reason": "Four Aucas matches (rounds 2, 3, 4, 7) are printed with the note that Aucas lost them for fielding an ineligible player; they are staged as awards without goals (printed scores 0-1 v 9 de Octubre, 0-0 v Barcelona, 0-0 v Patria, 2-2 v Barcelona). The es Wikipedia table counts them as losses for Aucas and wins for the opponents with the printed goals unaltered, so the rows differ from the table by exactly those awards: Aucas rows 4 played 1-7 goals 1 point v table 8 played 0-1-7 4-9; 9 de Octubre 7 played 4-1-2 10-6 9 points v 8 played 5-1-2 10-7 11; Patria 7 played 4-1-2 9-5 9 points v 8 played 5-1-2 9-5 11; Barcelona 6 played 2-3-1 12-8 7 points v 8 played 4-3-1 14-10 11. Every other row equals the table. The matches and extra match come from RSSSF (the es Wikipedia fecha tables are empty); the table is the es Wikipedia table.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1965"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion"
+    ],
+    "reason": "Printed points for Nacional 18 (6 W, 8 D, 6 L, 30-26) v 20 from 2 points a win and 1 a draw; the 20 staged rows equal the printed W-D-L and goals. The page was read twice (Nacional's 20 lines equal the staged rows); no points deduction is printed. Rows and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/para61.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1969",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "union-espanola",
+      "colo-colo",
+      "rangers-talca",
+      "audax-italiano",
+      "everton-vina-del-mar",
+      "universidad-de-chile",
+      "green-cross-temuco",
+      "huachipato-talcahuano",
+      "palestino",
+      "union-la-calera"
+    ],
+    "reason": "Printed points exceed 2 per win and 1 per draw by exactly the first-phase bonus points (Colo Colo 28 vs 26 from rows, Union Espanola 24 vs 20, Rangers 24 vs 19, Audax Italiano 20 vs 19, Everton 19 vs 16, Universidad de Chile 25 vs 20, Green Cross-Temuco 21 vs 17, Huachipato 21 vs 19, Palestino 18 vs 15, Union Calera 15 vs 14); the page lists the bonuses (Metropolitano 5-4-3-2-1: Universidad de Chile, Union Espanola, Palestino, Colo Colo, Audax Italiano; Provincial 5-4-3-2-1: Rangers, Green Cross-Temuco, Everton, Huachipato, Union Calera) but does not print them in the Nacional table. Rows and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile69.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1969",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "deportes-la-serena",
+      "magallanes"
+    ],
+    "reason": "Printed table differs from the staged rows: La Serena 24 for and 25 against (rows 25 and 29), Magallanes 27 for and 34 against (rows 26 and 30); wins, draws, losses and points equal the rows. The lines of both clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile69.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1970",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "universidad-catolica",
+      "deportes-concepcion",
+      "universidad-de-chile",
+      "cd-ohiggins",
+      "huachipato-talcahuano",
+      "union-espanola",
+      "colo-colo",
+      "deportes-la-serena"
+    ],
+    "reason": "Printed points exceed 2 per win and 1 per draw by the first-phase bonus points (Universidad Catolica 26 vs 22 from rows, Concepcion 24 vs 19, Universidad de Chile 23 vs 21, O'Higgins 20 vs 19, Huachipato 19 vs 16, Union Espanola 32 vs 27, Colo Colo 23 vs 20, La Serena 16 vs 14); the page's tables do not print the bonuses and the per-club bonus was not read. Rows and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile70.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1970",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "audax-italiano",
+      "everton-vina-del-mar",
+      "green-cross-temuco",
+      "magallanes"
+    ],
+    "reason": "Printed table differs from the staged rows beyond bonus points: Audax Italiano printed 7 wins, 2 draws, 9 defeats (rows 6, 4, 8); Everton 34 for and 22 against, 26 points (rows 33, 19, 25); Green Cross-Temuco 24 for (rows 22); Magallanes 29 for and 30 against (rows 28 and 29). The lines of the four clubs were re-read once and came back the same as staged; rows kept as printed, table kept as printed. The page's own 18 points for Green Cross-Temuco does not seem to include its first-phase bonus.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile70.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1966",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "defensor-arica-lima",
+      "mariscal-sucre-fc",
+      "deportivo-municipal-lima",
+      "octavio-espinosa-peru",
+      "carlos-concha-lima"
+    ],
+    "reason": "Printed table differs from the staged rows: Defensor Arica 31 for (rows 32), Mariscal Sucre 30 for (rows 29), Deportivo Municipal 54 against (rows 55), Octavio Espinosa 3 wins, 6 draws, 26 for, 12 points (rows 2, 7, 24, 11), Carlos Concha 3 draws, 19 defeats, 11 points (rows 4, 18, 12). The lines of the five clubs were re-read once and came back the same; rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ]
+  },
+  {
+    "season": "1970",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "madureira-esporte-clube",
+      "campo-grande-atletico-clube"
+    ],
+    "reason": "The aggregate table (RSSSF 2nd turno table, pt Wikipedia aggregate) prints Madureira GF 13 GA 30 and Campo Grande GF 14 GA 41; the 2nd turno match lines give Madureira 4 for 15 against and Campo Grande 6 for 17 against (13 for 32 and 16 for 37 over both turnos). Both clubs' 2nd turno lines were re-read verbatim and equal the rows; table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1970.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1970"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1966",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "santos-futebol-clube",
+      "associacao-prudentina-de-esportes-atleticos",
+      "portuguesa-santista-santos",
+      "juventus-sao-paulo",
+      "guarani-campinas",
+      "esporte-clube-noroeste"
+    ],
+    "reason": "The printed table differs from the match lines for 7 clubs (printed GF/GA, W/D/L): Corinthians 28 games 57-33 39 pts against 27 lines 55-32 38 pts; Santos 16-6-6 70-42 38 pts against 15-6-7 69-43 36 pts; Prudentina 46-46 against 45-45; Portuguesa Santista 28 games 34-41 25 pts against 27 lines 33-40 24 pts; Juventus 26-44 against 25-42; Guarani 9-3-16 34-43 21 pts against 10-3-15 35-45 23 pts; Noroeste GF 33 against 36. The page prints only 27 lines for Corinthians and Portuguesa Santista (the first-turno Corinthians v Portuguesa Santista match is not printed, none was added). Every club's lines were re-read verbatim and equal the rows; table kept as printed (pt Wikipedia prints the same table).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1966.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1966"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1967",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "america-fc-sao-jose-do-rio-preto",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "esporte-clube-sao-bento",
+      "portuguesa-santista-santos",
+      "juventus-sao-paulo"
+    ],
+    "reason": "The printed table differs from the match lines: Santos GA 32 against 29; America GA 41 against 42 (rows exclude the awarded Juventus walkover, no goals); Botafogo 38-55 against 33-53; Sao Bento 25-38 against 23-36; Portuguesa Santista GF 24 against 25. Every club's lines were re-read verbatim and equal the rows; table kept as printed (pt Wikipedia prints the same figures except Juventus 19 pts, Santos and Sao Paulo with the 21 Dec tie-break counted). PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: juventus-sao-paulo.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1967.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1967"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1965",
+    "competition": "paraguayan-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "club-rubio-nu",
+      "nacional-asuncion"
+    ],
+    "reason": "RSSSF 1965 round 15: Rubio Nu v Nacional was abandoned at 1-2 in 73 minutes after incidents; the remaining 17 minutes were fixtured for Dec 9 but Nacional did not show. The footnote prints that the win and 2 points were awarded to Rubio Nu and the goal records were not changed. The row is staged without goals (award, R-897 rule), so the rows give Rubio Nu 15 played, 3-6-6, GF 22 GA 21, 12 points and Nacional 15 played, 3-6-6, GF 19 GA 18, 12 points against the printed 16 played 4-6-6 GF 23 GA 23 14 points (Rubio Nu) and 16 played 3-6-7 GF 21 GA 19 12 points (Nacional). Nothing changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/para65.html"
+    ]
+  },
+  {
+    "season": "1965-66",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "cd-guadalajara",
+      "necaxa-mexico-city"
+    ],
+    "reason": "RSSSF Liga Mayor 1965-66 final table prints Guadalajara GF-GA 47-33 and Necaxa 35-42; the 240 staged rows give Guadalajara 47-34 and Necaxa 35-40 (every other column and club equals). Each club's 30 lines were read a second time and equal the staged rows; no row was changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex66.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1967",
+    "clubs": [
+      "alianza-lima",
+      "defensor-lima",
+      "club-atletico-grau",
+      "juan-aurich",
+      "centro-iqueno-lima"
+    ],
+    "reason": "Table differs from the rows (2-1-0): Alianza Lima GF 43 printed, 42 from rows; Defensor Lima GF 41/GA 27 printed, 40/26 from rows; Atletico Grau 11 won 8 lost 29 points printed, 10/9/27 from rows (Grau v Juan Aurich 1-2 and Juan Aurich v Grau 1-0 both printed as Aurich wins); Juan Aurich 9 won 12 lost 23 points printed, 10/11/25 from rows; Centro Iqueno GA 41 printed, 40 from rows. The five clubs lines were read twice and came back the same; rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1967"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1969",
+    "clubs": [
+      "universitario-de-deportes",
+      "sporting-cristal",
+      "alianza-lima",
+      "defensor-lima",
+      "defensor-arica-lima",
+      "club-atletico-grau",
+      "sport-boys",
+      "porvenir-miraflores-lima",
+      "juan-aurich",
+      "centro-iqueno-lima",
+      "octavio-espinosa-peru",
+      "deportivo-municipal-lima",
+      "carlos-a-mannucci",
+      "kdt-nacional-lima"
+    ],
+    "reason": "The printed final tables (Liguilla Final: 18 played, Liguilla Descenso: 20 played) cover the first stage plus the liguilla; the liguilla result grids were read back flattened (15 scores for the six-club liguilla, 28 for the eight-club one, with empty cells dropped), so no score can be paired with its home club, away club or round without guessing. Only the first stage (91 rows, table equals rows for all 14 clubs) and the second-place play-off are staged; the final standings are in the edition notes and the liguilla matches are left over. The Apertura (separate printed table and grid) is not staged either.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1969",
+    "clubs": [
+      "defensor-arica-lima",
+      "centro-iqueno-lima"
+    ],
+    "reason": "First-stage table differs from the rows: Defensor Arica GA 8 printed, 9 from rows; Centro Iqueno GF 12 printed, 13 from rows. Both clubs lines were read twice and came back the same (Defensor Arica 4-1 Centro Iqueno, the only game between them; a 4-0 would fit both). Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1970",
+    "clubs": [
+      "sporting-cristal",
+      "universitario-de-deportes",
+      "defensor-arica-lima",
+      "juan-aurich",
+      "defensor-lima",
+      "deportivo-municipal-lima",
+      "octavio-espinosa-peru",
+      "sport-boys",
+      "alianza-lima",
+      "porvenir-miraflores-lima",
+      "atletico-torino",
+      "carlos-a-mannucci",
+      "deportivo-sima-peru",
+      "club-atletico-grau"
+    ],
+    "reason": "The page prints only standings tables, no match result of the league (the one score on the page is the youth-team final), so the tables cannot be checked against rows. The printed points do not fit 2-1-0 either: the first round scored 2-1-0 and the second round and the liguillas 4-2-0 per the page, so the cumulative points (e.g. Sporting Cristal 18 won 9 drawn = 71) are not derivable from won/drawn. Deportivo Sima and Atletico Grau both 40 points, printed order kept, both relegated. The page lists Deportivo Sima both among the clubs promoted for 1970 and among the relegated (promoted into 1970, relegated at its end). The table is staged as printed, with no result rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970",
+      "https://www.rsssf.org/tablesp/peru70.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1966",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "santa-fe",
+      "independiente-medellin",
+      "deportivo-pereira",
+      "once-caldas",
+      "millonarios",
+      "deportivo-cali",
+      "cucuta-deportivo",
+      "junior-barranquilla",
+      "union-magdalena",
+      "america-de-cali",
+      "atletico-bucaramanga",
+      "atletico-nacional",
+      "deportes-tolima",
+      "deportes-quindio"
+    ],
+    "reason": "The es Wikipedia fecha lists print only 350 of the 364 matches (fecha 11: 4 of 7, fecha 15: 4, fecha 22: 2, fecha 46: 4) and the score grid has no round labels, so 14 matches are not staged: Santa Fe 50 played in the rows (52 printed), Medellin 49, Pereira 49, Once Caldas 50, Millonarios 51, Cali 50, Cucuta 49, Junior 49, Union Magdalena 51, America 51, Bucaramanga 49, Nacional 50, Tolima 51, Quindio 51 (every shortfall equals the club's unprinted fecha matches). The two awards (fecha 16 Santa Fe v Bucaramanga, fecha 18 Medellin v Quindio) are counted in the printed table with 1-0 and staged without goals, which moves Santa Fe, Bucaramanga, Medellin and Quindio by one goal each side. No row was changed to fit the table; table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1966"
+    ]
+  },
+  {
+    "season": "1968",
+    "competition": "campeonato-paulista-lpf-pro",
+    "kind": "conflict",
+    "clubs": [
+      "associacao-ferroviaria-de-esportes",
+      "portuguesa-sao-paulo",
+      "xv-de-novembro-piracicaba",
+      "palestra-italia-sao-paulo",
+      "juventus-sao-paulo",
+      "comercial-futebol-clube-ribeirao-preto",
+      "guarani-campinas"
+    ],
+    "reason": "RSSSF sp1968 final table (values read as GF then GA) differs from the 182 staged rows for six clubs: Ferroviaria GA 31 (rows 32); Portuguesa 11-6-9 GF 39 GA 31, 28 points (rows 12-5-9, GF 40, 29 points); XV de Novembro 9-6-11 GF 36 GA 36, 24 points (rows 10-6-10, GF 38 GA 34, 26 points); Palmeiras GA 43 (rows plus the 29 Jun award counted as a 1-0 win give 42); Juventus 8-4-14 GF 29 GA 39, 20 points (rows 7-4-15, GF 27 GA 41, 18 points); Comercial 7-6-13 GA 56, 20 points (rows 7-5-14, GA 57, 19 points). Each club's 26 lines were read a second time and equal the staged rows; nothing changed to fit the table. The 29 Jun Guarani 1-1 Palmeiras (points awarded to Palmeiras, ineligible player) is staged without goals; the printed Guarani line (26 games, 12 losses, GA 29) and Palmeiras line include it. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: guarani-campinas.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1968.htm"
+    ]
+  },
+  {
+    "season": "1969",
+    "competition": "campeonato-paulista-lpf-pro",
+    "kind": "conflict",
+    "clubs": [
+      "santos-futebol-clube",
+      "associacao-ferroviaria-de-esportes",
+      "america-fc-sao-jose-do-rio-preto",
+      "xv-de-novembro-piracicaba",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "esporte-clube-sao-bento",
+      "paulista-futebol-clube-1969"
+    ],
+    "reason": "RSSSF sp1969 group tables (values read as GF then GA) differ from the 182 staged rows for seven clubs: Santos GF 60 (rows 59); Ferroviaria 10-6-10 (rows 10-7-9, 27 points); America GF 29 (rows 30); XV de Novembro 5-11-10 GF 30 GA 41, 21 points (rows 6-11-9, GA 39, 23 points); Botafogo 6-7-13 GA 41, 19 points (rows 5-7-14, GA 42, 17 points); Sao Bento 6-7-13 GF 26 GA 45, 19 points (rows 5-8-13, GF 29 GA 49, 18 points); Paulista GF 25 GA 40 (rows 26 and 42). The page prints remarks [2-0?] on Sao Bento 2-2 Ferroviaria (4 Jun), [1-0?] on Sao Bento 1-1 Guarani (8 Jun), [1-2?] on Paulista 1-3 America (13 Jul) and [2-0?] on XV de Novembro 2-0 Paulista (27 Jul): the printed scores are staged, the remark is in the row note. Each club's 26 lines were read a second time and equal the staged rows; nothing changed to fit the table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
+    ]
+  },
+  {
+    "season": "1970",
+    "competition": "campeonato-paulista-lpf-pro",
+    "kind": "conflict",
+    "clubs": [
+      "esporte-clube-sao-bento",
+      "botafogo-futebol-clube-ribeirao-preto"
+    ],
+    "reason": "RSSSF sp1970 final table prints Sao Bento 3-5-10 GF 15 GA 26, 11 points and Botafogo 2-4-12 GF 14 GA 33, 8 points; the 90 staged rows give Sao Bento 2-6-10 (10 points) and Botafogo 2-5-11 (9 points), goals equal. Both clubs' 18 lines were read a second time and equal the staged rows; nothing changed to fit the table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1970.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1967",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "nacional-uruguay",
+      "centro-atletico-fenix"
+    ],
+    "reason": "The page prints Fenix 1-0 Nacional in fecha 11 (re-read verbatim once), but the printed table has Nacional 18 played, 11 W, 5 D, 2 L, 26 GF, 16 GA, 27 points (rows: 18, 11, 4, 3 L, 25, 16, 26) and Fenix 18 played, 3 W, 5 D, 10 L, 15 GF, 29 GA, 11 points (rows: 18, 4 W, 4 D, 10 L, 15, 28, 12): the table fits a 1-1 draw. Row kept as printed (1-0), table kept as printed. Every other club equals its rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1967"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1969",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "cerro-montevideo"
+    ],
+    "reason": "The Fase de Campeonato table prints Cerro 25 played, 5 W, 7 D, 13 L, 25 GF, 31 GA, Dif -16, 17 points; the page's own Dif (-16) and its Primera Fase table (12 GF) fit 15 GF, and the 25 Cerro lines (re-read verbatim once) give 15 GF. Rows kept as printed, table GF kept as printed (25). Every other club equals its rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1968",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "union-magdalena"
+    ],
+    "reason": "The printed Finalizacion table (fechas 27-52) and the staged rows differ for two clubs: Atletico Bucaramanga table 26 played, 12 W 5 D 9 L, 38-36, 29 points v rows 25 played, 11 W 5 D 9 L, 36-35, 27; Union Magdalena table 26 played, 9 W 5 D 12 L, 34-45, 23 points v rows 25 played, 9 W 5 D 11 L, 33-43, 23. Fecha 50 (24 November 1968) prints only 6 of its 7 matches (Bucaramanga and Union Magdalena are absent); the missing match is not staged. The club lines were re-read once (Bucaramanga 25 matches printed, none in fecha 50) and no score differs. The Apertura table equals its rows for all 14 clubs. No row was changed to fit the table; table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1968"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1970",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "deportes-tolima"
+    ],
+    "reason": "No league match is staged for 1970 (results only as home-and-away grids with no fechas), so the sum of the two printed tournament tables is not checked against rows. The page's own Finalizacion table is internally odd: it is not ordered by points (Atletico Bucaramanga, 20 points, is 10th above Deportes Tolima, 22 points, 11th), Bucaramanga's Finalizacion line (26 7 6 13 30 42, 20) is identical to its Apertura line, and the Finalizacion goals for (467) and against (477) do not sum equal. Both clubs kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1970"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1968",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "barcelona-sc",
+      "america-de-quito",
+      "aucas"
+    ],
+    "reason": "The printed final group tables (first-stage results carried) and the 182 staged grid rows differ for three clubs (9 of 12 agree): Barcelona table 44 goals for v rows 45; America de Quito table 10 W 8 D 12 L, 39-41, 28 points v rows 11 W 7 D 12 L, 42-46, 29; Aucas table 11 W 6 D 13 L, 39-55, 28 points v rows 10 W 7 D 13 L, 36-51, 27. The grid cells of these three clubs were re-read once and no cell differs from the staged score. The grids carry no dates or rounds. No row was changed to fit the table; table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1968"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1970",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil"
+    ],
+    "reason": "No grid match is staged for 1970: the first read of the grids disagreed with the printed first-stage table for 9 of 13 clubs and the fetch tool declined a second cell-by-cell read, so the rows could not be verified. The printed Grupo 2 table gives Patria and 9 de Octubre the identical line 36 played, 9 W 13 D 14 L, 41-54 (-13) with 28 and 31 points; 9 W 13 D is 31 points, so Patria's 28 does not follow from its own W/D/L. Both lines kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "fluminense-football-club",
+      "america-football-club-rio",
+      "bonsucesso-rio",
+      "sao-cristovao-rio"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: fluminense-football-club, america-football-club-rio, bonsucesso-rio, sao-cristovao-rio.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1969-70",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "cruz-azul",
+      "club-leon",
+      "deportivo-irapuato",
+      "pumas-unam"
+    ],
+    "reason": "The page prints three matches as awarded after a 4-point deduction of Pumas UNAM (irregular registration of Juan Armenta): Cruz Azul 1-1 UNAM (round 4, awarded to Cruz Azul), UNAM 2-1 Irapuato (round 5, awarded to Irapuato), UNAM 3-3 Leon (round 7, awarded to Leon). Staged as decided on points without goals (printed score and credited side in the row note); the page says the goals of these matches were not deducted and the table counts them: beyond the rows Cruz Azul +1 GF/+1 GA, Leon +3/+3, Irapuato +1 GF/+2 GA, UNAM +6 GF/+5 GA. Results (W/D/L) and points equal the printed table with the awards applied.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1969-70",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "club-america-mexico-city",
+      "cf-pachuca"
+    ],
+    "reason": "The table prints America 49 GA and Pachuca 49 GA; the 30 lines of each club (re-read verbatim once) give America 48 GA and Pachuca 50 GA. Rows kept as printed, table kept as printed. W/D/L, GF and points equal the rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "union-espanola",
+      "union-san-felipe"
+    ],
+    "reason": "The table prints 34 played for both (Union Espanola 20 W 9 D 5 L 48-20, 49 pts; Union San Felipe 9 W 5 D 20 L 44-64, 23 pts). The page lists no first-half Union Espanola v Union San Felipe match; round 17 prints the pair Universidad Catolica 2-0 Union San Felipe, which repeats the round 25 pair (Universidad Catolica 1-1 Union San Felipe) and puts Universidad Catolica twice in the round (with Green Cross 1-0 Universidad Catolica). That line is not staged. Rows kept as printed: Union Espanola 33 played, 19 W, 46 GF, 47 pts; Union San Felipe 33 played, 19 L, 62 GA. Universidad Catolica equals the table without that line; every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile72.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "america-de-cali",
+      "santa-fe"
+    ],
+    "reason": "Apertura fecha 23 (20 Jun 1971) prints the line \"Santa Fe 0-1 Santa Fe\" (same club on both sides, re-read verbatim once: same) and no line for America de Cali; that line is not staged. The printed Apertura table gives America 26 played and Santa Fe 26 played, the rows 25 each (America one match short, Santa Fe one match short). The staged table is the sum of the two printed tournament tables; the rows cover the Apertura only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "real-cartagena-futbol-club",
+      "deportes-tolima"
+    ],
+    "reason": "Apertura fecha 24 prints \"Cartagena 1-0 Tolima\" (re-read verbatim once: same). The printed Apertura table gives Cartagena 4 won 12 drawn 18 GF 32 GA and Tolima 6 won 10 drawn 33 GF; the rows (with this score) give Cartagena 5 won 11 drawn 31 GA and Tolima 9 drawn 32 GF. Row kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-nacional",
+      "millonarios",
+      "deportivo-cali",
+      "cucuta-deportivo",
+      "deportes-quindio",
+      "once-caldas",
+      "deportivo-pereira",
+      "union-magdalena",
+      "junior-barranquilla",
+      "oro-negro-colombia"
+    ],
+    "reason": "PM 2026-12-06 (R-906): the staged table is the club-by-club sum of the printed Apertura and Finalizacion tables; only the Apertura matches are staged (the Finalizacion is printed as a grid without fechas or dates), so the rows cover half the season.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "club-huracan-buceo"
+    ],
+    "reason": "The printed table has Penarol 22 played, 10 W, 8 D, 4 L, 26 GF, 13 GA, +13 and 29 points (re-read verbatim once); 10 W and 8 D give 28, the staged rows (22 lines, round 22 the W.O. loss at Huracan Buceo, re-read verbatim once) give 10-8-4, 26-13 and 28, and the cumulative 1971+1972 table on the same page prints 28 for 1972. Rows kept as printed, table points kept as printed (29). Every other club equals its rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-huracan-buceo.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1972"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "club-atletico-grau"
+    ],
+    "reason": "The Torneo Descentralizado row of Atletico Grau prints 30 played, 11 W, 7 D, 12 L, 38 GF, 47 GA, -9 and 31 points (re-read verbatim once); 11 W and 7 D give 29 under the 2-1-0 system that fits every other row. The page prints no result of the round, so there are no rows to check it against. Printed value kept (31).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "huachipato-talcahuano",
+      "cd-ohiggins",
+      "deportes-la-serena",
+      "cd-antofagasta",
+      "universidad-de-chile",
+      "palestino",
+      "deportes-naval",
+      "union-san-felipe",
+      "universidad-catolica"
+    ],
+    "reason": "The printed First Division table and the 306 printed match lines disagree on goals for these nine clubs (W/D/L and points agree for all 18). Rows against table (GF-GA): Huachipato 53-28 vs 52-28, O'Higgins 50-32 vs 50-33, La Serena 42-33 vs 43-33, Antofagasta 47-47 vs 47-46, Universidad de Chile 52-63 vs 54-64, Palestino 38-58 vs 37-58, Naval 29-51 vs 30-53, Union San Felipe 44-71 vs 45-72, Universidad Catolica 43-63 vs 43-62; the rows hold 853 goals, the table 856. Every club's 34 lines were re-read verbatim once (three requests) and are identical to the staged rows; no row changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile73.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1974",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "guarani-campinas",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "palestra-italia-sao-paulo",
+      "santos-futebol-clube",
+      "juventus-sao-paulo",
+      "esporte-clube-sao-bento"
+    ],
+    "reason": "The printed 1st and 2nd turno tables (RSSSF, and pt Wikipedia prints the same figures) differ from the 182 printed match lines for seven clubs; the other seven clubs equal both tables. 1st turno, printed vs rows: Corinthians GF 18 vs 19; Botafogo GA 16 vs 17 (the Wikipedia 1st turno table prints Guarani on 13 points, equal to the rows, the RSSSF table read twice gives 12 points although its own 4-5-4 gives 13). 2nd turno, printed W-D-L vs rows: Palmeiras 8-5-0 vs 9-4-0 (21 vs 22 points), Santos 5-8-0 vs 7-4-2 (18 points both), Juventus 4-5-4 vs 3-7-3 (13 points both), Corinthians 5-3-5 vs 5-2-6 (13 vs 12 points), Sao Bento GF 8 GA 21 vs 9 and 22 and 2-4-7 vs 3-2-8 (8 points both). Each club's lines were re-read verbatim once: the 1st turno lines of Corinthians, Guarani and Botafogo (35 lines) are identical to the staged rows, and the 2nd turno lines of Palmeiras, Santos, Juventus, Corinthians and Sao Bento (54 of the 55 staged lines were returned, the omitted Corinthians 0-1 Botafogo of 12 Oct had been read in the first block) are identical. No row changed to fit a table. The goal columns of the printed turn tables are headed GA GF but work only as GF then GA.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1974"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1972",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "ldu-quito"
+    ],
+    "reason": "Second-stage grid, row LDU(Q) x column NAC prints 2-1 (re-read twice, same). With that cell El Nacional computes 4-4-6, GF 14, GA 18 and LDU(Q) 4-5-5, GF 20, GA 24, against the printed second-stage table rows 5-4-5, 14-16 (El Nacional, 14 pts) and 3-5-6, 18-24 (LDU Q, 11 pts); a 0-1 cell would fit the table. Kept as printed in the grid; the staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1975",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "marilia-atletico-clube",
+      "ponte-preta-campinas",
+      "america-fc-sao-jose-do-rio-preto",
+      "xv-de-novembro-piracicaba",
+      "comercial-futebol-clube-ribeirao-preto",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "juventus-sao-paulo",
+      "esporte-clube-sao-bento"
+    ],
+    "reason": "The printed stage tables (RSSSF; the pt Wikipedia tables print the same figures) differ from the match lines for nine clubs; ten clubs equal all three tables. 1st turno, printed vs rows: Portuguesa GA 16 vs 15, Marilia GA 28 vs 27, Ponte Preta GF 22 vs 21, America GF 17 vs 16. 2nd turno 1st phase (group tables), printed vs rows: America GF 14 vs 15; XV de Piracicaba GF/GA 10-9 vs 9-8; Comercial 8-11 vs 7-10; Marilia GA 15 vs 16; Botafogo printed line 0-0-2 record with GF 7 GA 6 (itself inconsistent with its -13 goal difference; pt Wikipedia prints it W0 D2 L7, 6-19) vs rows W0 D2 L7, 6-21; Juventus 4-3-3 (11 points) vs 4-2-4 (10); Sao Bento 0-5-4, GF 5 (5 points) vs 1-4-4, GF 6 (6 points). Each club's lines (all stages, 27 to 28 lines per club) were re-read verbatim once and are identical to the staged rows. No row changed to fit a table. The goal columns of the printed tables are headed GA GF but work only as GF then GA. The RSSSF OVERALL CLASSIFICATION (points only) does not equal the sum of the stage tables for several clubs (Santos 44 against 36, Sao Paulo 36 against 57, Palmeiras 40, Corinthians 39, Portuguesa 39, America 27 against the rows with or without the 2nd phase) and is not used; the pt Wikipedia final classification (which also counts the finals) gives the order.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1975.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1975"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "green-cross-temuco",
+      "santiago-wanderers",
+      "club-de-deportes-lota-schwager",
+      "deportes-naval"
+    ],
+    "reason": "The printed First Division table (printed twice, identical) differs from the 306 match lines for four clubs; 14 clubs equal it. Printed vs rows: Green Cross goals against 38 vs 36; Santiago Wanderers goals against 61 vs 60; Lota Schwager goals for 48 vs 46; Naval goals for 39 vs 38 (wins, draws, losses and points equal). Each club's 34 lines were re-read verbatim once and are identical to the staged rows. No row changed to fit the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1975",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "vasco-da-gama",
+      "bangu-athletic-club"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: vasco-da-gama, bangu-athletic-club.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973-74",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "necaxa-mexico-city",
+      "atlante-mexico-city"
+    ],
+    "reason": "The 34 round lines of each club (re-read once, every line the same) compute Atletico Espanol 14-13-7 (GF 66, GA 47, 41 points) and Atlante 6-12-16 (GF 44, GA 67, 24 points); the printed group rows are Atletico Espanol 15-11-8 and Atlante 5-14-15 with the same goals and points. Rows kept as printed in the results; the staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex74.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1966",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "patria-guayaquil"
+    ],
+    "reason": "Printed table row Patria 12 3 5 4 GF 11 GA 19 DG +2 (internally inconsistent, 11-19 is -8); the printed scores give GF 9 GA 11 (W/D/L equal); page read twice, rows kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1966"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1967",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil"
+    ],
+    "reason": "Patria 3-1 9 de Octubre is printed in fecha 2 and again in fecha 9 (same home side), read twice; the repeat is not staged, so Patria and 9 de Octubre have 11 rows each against the printed 12 played and GF/GA differ (Patria rows 14-12 v printed 17-13; 9 de Octubre rows 12-15 v printed 13-16).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1967"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1967",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "espanol-guayaquil"
+    ],
+    "reason": "Printed row Espanol 12 4 3 7 GF 11 GA 11 DG 0 (4+3+7 = 14, not 12); the printed scores give 4 4 4 (GF 11 GA 11); read twice, rows kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1967"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1967",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "ferroviarios-guayaquil"
+    ],
+    "reason": "Printed row Ferroviarios GA 17 (DG -10); the printed scores give GA 18; read twice, rows kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1967"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "cd-universidad-catolica-ecuador",
+      "liga-deportiva-universitaria-de-portoviejo",
+      "america-de-quito",
+      "emelec",
+      "atletico-riobamba-ecuador"
+    ],
+    "reason": "First-stage grid (132 cells, read twice; two reads differ in one cell, LDU Portoviejo v Univ. Catolica, staged 3-0 as the second read; RSSSF prints a different first-stage table for America and Atletico Riobamba): computed rows Univ. Catolica 9-9-4 GF 24 GA 24, LDU Portoviejo 9-8-5 GF 39 GA 24, America 9-5-8 GF 30 GA 24, Emelec GA 28, Atletico Riobamba 3-8-11 GF 21 GA 44; printed rows Univ. Catolica 10-8-4 GF 25, LDU Portoviejo GF 38, America 9-3-10 GF 29 (21 points), Emelec GA 27, Atletico Riobamba 4-7-11 GF 20 GA 43. Cells re-read once; no row changed to fit the table; staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "emelec",
+      "america-de-quito"
+    ],
+    "reason": "Octagonal grid (56 cells, re-read once, identical): computed El Nacional 7-4-3 GF 28 GA 13, Emelec 6-4-4 GF 22 GA 18, America 3-5-6 GF 9 GA 20; printed El Nacional 6-6-2 GF 27 GA 13, Emelec 7-3-4 GF 24 GA 18, America 2-6-6 GF 9 GA 21. Staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "macara",
+      "guayaquil-sport-ecuador"
+    ],
+    "reason": "Cuadrangular del No Descenso grid (24 cells, re-read once, identical; layout read as two blocks of four columns, home = row): computed Macara 4-5-3 (13 points) and Guayaquil Sport 2-5-5 (9 points) with goals equal; printed Macara 4-4-4 (12 points) and Guayaquil Sport 3-4-5 (10 points). Staged table rows are the printed rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1974",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "independiente-medellin",
+      "once-caldas",
+      "deportivo-pereira"
+    ],
+    "reason": "Torneo Apertura fecha lists (182 matches; Caldas v Millonarios and America v Caldas staged with the results-matrix score 1-2 and 2-1, which agree with the printed Apertura table for Millonarios and America; the fecha lists print 0-1 and 2-0): computed Medellin 12-7-7 GA 21 vs printed 11-8-7 GA 22; Caldas 7-6-13 GF 31 GA 42 vs printed 8-5-13 GF 31 GA 41; Pereira 7-5-14 GF 21 GA 28 vs printed GF 14 GA 21 (W/D/L equal). Matches of the four clubs involved re-read once. Staged table rows are the printed Reclasificacion rows (Finalizacion matches not staged).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1974"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1975-76",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "cd-laguna-torreon",
+      "union-de-curtidores"
+    ],
+    "reason": "The 38 round lines of each club (re-read once, every line the same) compute Laguna GA 47 and Union de Curtidores GF 53; the printed Group 4 row of Laguna is GA 46 and the printed Group 2 row of U. de Curtidores GF 52 (W/D/L and points equal). The one match both share, round 16 Union de Curtidores 3-5 Laguna, prints scorers matching 3 and 5 goals, so the one-goal difference sits in the printed tables or in another line; no row changed. The staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex76.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "aviacion-santiago",
+      "ovalle-chile"
+    ],
+    "reason": "The 34 round lines of each club (re-read once, every line the same) compute Aviacion GF 45 and Ovalle GA 51; the printed table rows are Aviacion GF 46 and Ovalle GA 52 (the one shared line pair is round 15 Ovalle 2-2 Aviacion and round 32 Aviacion 0-3 Ovalle). No row changed; the staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "green-cross-temuco"
+    ],
+    "reason": "The 34 round lines (re-read once) compute Green Cross 9 won, 12 drawn, 13 lost (46-62, 30 points); the printed row is 10-10-14 with the same goals and points. Row kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "ovalle-chile",
+      "santiago-morning"
+    ],
+    "reason": "The 34 lines of each club (re-read once) compute Ovalle 9-9-16 (42-51, 27) and Santiago Morning 6-15-13 (37-50, 27); the printed rows are Ovalle 6-15-13 (42-52) and Santiago Morning 9-9-16 (37-50): the W/D/L of the two clubs are swapped in the printed table (Ovalle's goals against differ by one, see the Aviacion entry). Rows kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "alianza-lima",
+      "sporting-cristal",
+      "foot-ball-club-melgar",
+      "cni-peru",
+      "cd-coronel-bolognesi",
+      "universitario-de-deportes",
+      "sport-boys",
+      "union-huaral",
+      "atletico-chalaco",
+      "juan-aurich",
+      "deportivo-junin-peru",
+      "leon-de-huanuco",
+      "alfonso-ugarte-peru",
+      "deportivo-municipal-lima",
+      "club-cienciano-cusco",
+      "defensor-lima"
+    ],
+    "reason": "The printed stage tables do not balance (goals for against goals against): Torneo Interzonal group A 205 for, 204 against (one goal); Torneo Descentralizado 644 for, 654 against (ten goals); Liguilla Final 91 for, 81 against (ten goals); group B balances (135). Every printed row is internally consistent (played = W+D+L, points = 2W+D, GF-GA = Dif.) and the Liguilla goals agree with the printed Tabla Acumulada (Alianza Lima 82-50 = 59-40 + 23-10), so the page has an unlocated goal misprint in each of the three tables; the page prints no match results to find it (only the Liguilla round 10 match and the 3 relegation play-off matches). The two Interzonal group tables print PJ 16 for groups of 8 (a double round robin gives 14). Table re-read once through the fetch tool with the same digits; the staged table is the sum of the printed rows as printed, so goal columns carry the misprints. Affected: every club (each is in the Interzonal and the Descentralizado).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "guarani-campinas"
+    ],
+    "reason": "R-917: the printed second-stage table gives Guarani 13 points = 12 earned + 1 bonus point (printed); the staged table sums the printed stage tables, so its points are one above 2W+D from the rows.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1976.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1975",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "junior-barranquilla",
+      "deportivo-cali",
+      "atletico-bucaramanga",
+      "america-de-cali",
+      "once-caldas",
+      "deportes-tolima"
+    ],
+    "reason": "Finalizacion fecha lists (21 fechas, 147 matches, re-read once for the clubs below, identical) reproduce 8 of 14 printed group-table rows; the other six differ only in goals: junior-barranquilla computed 6-10-5 GF 27 GA 25, printed 6-10-5 GF 27 GA 26; deportivo-cali computed 7-7-7 GF 33 GA 33, printed 7-7-7 GF 35 GA 33; atletico-bucaramanga computed 10-6-5 GF 34 GA 22, printed 10-6-5 GF 34 GA 21; america-de-cali computed 10-5-6 GF 30 GA 25, printed 10-5-6 GF 30 GA 27; once-caldas computed 5-5-11 GF 18 GA 33, printed 5-5-11 GF 17 GA 33; deportes-tolima computed 3-7-11 GF 21 GA 29, printed 3-7-11 GF 22 GA 29. No score changed to fit the tables.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1975"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "associacao-ferroviaria-de-esportes",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "comercial-futebol-clube-ribeirao-preto",
+      "marilia-atletico-clube",
+      "ponte-preta-campinas"
+    ],
+    "reason": "R-919: the printed first-phase tables (1st stage, 2nd stage, and the printed Combined Table) do not equal the printed match lists for 5 clubs: Ferroviária GA rows 37 printed 39; Botafogo GF rows 63 printed 61; Comercial GF rows 37 printed 38; Marília GF rows 29 printed 30, GA rows 61 printed 62; Ponte Preta D rows 15 printed 16, L rows 6 printed 5, GF rows 61 printed 63, GA rows 34 printed 32, pts rows 62 printed 64. The page was re-read verbatim for these clubs and prints the same match scores; rows keep the printed scores, the staged table keeps the printed table numbers (sum of the stage tables).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "america-fc-sao-jose-do-rio-preto",
+      "associacao-ferroviaria-de-esportes",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "comercial-futebol-clube-ribeirao-preto",
+      "esporte-clube-sao-bento",
+      "guarani-campinas",
+      "juventus-sao-paulo",
+      "palestra-italia-sao-paulo",
+      "paulista-futebol-clube",
+      "ponte-preta-campinas",
+      "portuguesa-sao-paulo",
+      "santos-futebol-clube",
+      "sao-paulo-futebol-clube",
+      "sport-club-corinthians-paulista",
+      "xv-de-novembro-jau"
+    ],
+    "reason": "R-919: the printed stage tables award 3 points for a win by 3 or more goals (\"Wins by 3 or more goal difference were worth 3 points\"); the staged points are the printed ones (sum of the stage tables), so points exceed 2W+D from the rows by the number of such wins: América +4, Ferroviária +1, Botafogo +5, Comercial +1, São Bento +1, Guarani +3, Juventus +4, Palmeiras +6, Paulista +3, Ponte Preta +4, Portuguesa/SP +5, Santos +3, São Paulo +7, Corinthians +6, XV de Novembro/J +2.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-tolima"
+    ],
+    "reason": "Torneo Finalizacion matrix (147 matches, Tolima row and column re-read once, identical; the other 13 clubs reproduce) gives deportes-tolima 2-7-12 GF 18 GA 39 (11 points); the printed Grupo B row says 4-7-10 GF 18 GA 39 (15 points). Goals equal. The printed Grupo B table is internally off (its draws column sums to an odd 59). The staged table is the printed Reclasificacion, which equals the sum of the Apertura and Finalizacion matrices for all 14 clubs (Tolima 8-16-23 GF 41 GA 74). No score changed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio"
+    ],
+    "reason": "Printed Torneo Apertura row shows PJ 24, W 4, D 12, L 8 (GF 29, GA 37, 20 points); the Apertura matrix gives 26 matches, 4-12-10, GF 29 GA 37 (20 points), and the printed Reclasificacion row has PJ 47 (26 + 21). The printed PJ 24 and P 8 read as a misprint; the matrix is staged.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "once-caldas"
+    ],
+    "reason": "Torneo Apertura matrix (182 matches, both clubs' rows and the pair's two cells re-read once, identical) reproduces 12 of 14 printed rows; atletico-bucaramanga computed 4-14-8 GF 26 GA 30, printed 4-14-8 GF 26 GA 34; once-caldas computed 11-6-9 GF 32 GA 36, printed 11-6-9 GF 36 GA 36. No score changed to fit the table. The staged table is the sum of the printed tables.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "deportes-quindio",
+      "cucuta-deportivo",
+      "union-magdalena",
+      "deportivo-pereira",
+      "independiente-medellin",
+      "deportes-tolima",
+      "santa-fe",
+      "once-caldas",
+      "america-de-cali",
+      "millonarios",
+      "atletico-nacional",
+      "deportivo-cali",
+      "junior-barranquilla"
+    ],
+    "reason": "Torneo Finalizacion results matrix (one combined 14 x 14 matrix, 147 matches incl. cells with two scores, read twice, identical) reproduces 7 of 14 printed group-table rows: computed vs printed differ for atletico-bucaramanga (5-11-5 GF 23 GA 22 vs 6-10-5 GF 23 GA 21), cucuta-deportivo (6-9-6 GF 22 GA 25 vs 6-8-7 GF 21 GA 25), union-magdalena (7-7-7 GF 24 GA 25 vs 6-8-7 GF 21 GA 25), once-caldas (GA 36 vs 38), deportivo-pereira (5-7-9 GF 23 GA 30 vs 5-8-8 GF 23 GA 27), santa-fe (GF 31 vs 33), deportes-tolima (4-8-9 GF 17 GA 27 vs 5-6-10 GF 16 GA 26). The Finalizacion matches are therefore NOT staged for all 14 clubs; the staged table rows are the sum of the printed Apertura table and the printed Finalizacion group tables (47 matches), while results_1977_colombia.csv holds the 182 Apertura rows only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportivo-cali",
+      "atletico-nacional",
+      "atletico-bucaramanga",
+      "junior-barranquilla",
+      "millonarios",
+      "santa-fe"
+    ],
+    "reason": "Hexagonal final fecha list (30 dated matches, re-read once, identical) reproduces 3 of 6 printed table rows: deportivo-cali computed GF 21 GA 13, printed GF 20 GA 13; atletico-nacional computed 3-4-3 GF 13 GA 11, printed GF 12 GA 10; atletico-bucaramanga computed GF 12 GA 25, printed GF 12 GA 24. The hexagonal matches are NOT staged (no results_1977_colombia_playoff.csv); the hexagonal result is only in the table notes.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "ldu-quito",
+      "cd-universidad-catolica-ecuador",
+      "barcelona-sc",
+      "deportivo-cuenca",
+      "emelec"
+    ],
+    "reason": "Hexagonal final points are printed as PT = hexagonal points + bonus points carried from the stages (el-nacional-quito 18 = 16 + 2, ldu-quito 13 = 10 + 3, cd-universidad-catolica-ecuador 12 = 10 + 2, barcelona-sc 11 = 8 + 3, deportivo-cuenca 9 = 8 + 1, emelec 9 = 8 + 1), so the staged points (sum of the printed stage Pts and the printed hexagonal PT) are above 2W+D from the rows by those bonus points.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977",
+      "https://www.rsssf.org/tablese/ecua77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sporting-cristal",
+      "atletico-chalaco",
+      "juan-aurich",
+      "alianza-lima",
+      "alfonso-ugarte-peru",
+      "universitario-de-deportes",
+      "deportivo-junin-peru",
+      "union-huaral",
+      "sport-boys",
+      "cd-coronel-bolognesi",
+      "foot-ball-club-melgar",
+      "atletico-torino",
+      "deportivo-municipal-lima",
+      "cni-peru",
+      "juventud-la-palma",
+      "leon-de-huanuco"
+    ],
+    "reason": "R-922: the staged table is the sum of the printed first-stage, Liguilla and play-off tables; the page prints no first-stage match list (30 rounds, 240 matches), so the staged rows cover only the two Liguillas (112 grid rows) and the play-off (3 rows) and do not reproduce the table for any club.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "juan-aurich",
+      "sporting-cristal"
+    ],
+    "reason": "R-922: printed bonus points for the Liguilla final earned in the first stage (+3, +2, +1) are included in the printed Liguilla final points and kept in the staged points, which therefore exceed 2W+D of the rows by those amounts.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "cni-peru",
+      "leon-de-huanuco"
+    ],
+    "reason": "R-922: the play-off por la permanencia walkover (Leon de Huanuco 0-2 CNI, 6 February 1980, W.O.) is staged with no goals, as the rules say, but the printed play-off table counts it with 2 goals (CNI 4-1 and Leon de Huanuco 0-4), so the staged goals of both clubs are 2 higher (CNI) and 2 higher against (Leon de Huanuco) than the rows give.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "cni-peru"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: universitario-de-deportes, cni-peru.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista"
+    ],
+    "reason": "PM 2026-12-06 (R-923): the printed 1st turn row of Corinthians (9 wins, 8 draws, 2 losses, 24-17, 26 points) differs from the page's own match list (re-read verbatim for all 19 Corinthians matches, same scores printed): 9-9-1, 24-15, 27 points. The staged table is the sum of the printed stage tables, so the rows give 1 more point, 1 more draw, 1 fewer loss and 2 fewer goals against than the printed row. The page's Final Points list agrees with the printed row (48).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1978.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "cobreloa",
+      "cd-ohiggins"
+    ],
+    "reason": "PM 2026-12-06 (R-923): the printed Campeonato Oficial table gives Cobreloa 61-36 and O'Higgins 47-40; the 306 staged rows give 60-35 and 46-39 (all other 16 clubs equal). Both clubs' lines were re-read verbatim: Cobreloa 2-1 O'Higgins (round 16) and O'Higgins 2-1 Cobreloa (round 33) are printed, one goal each short of the table.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile79.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "colo-colo",
+      "cobreloa",
+      "union-espanola",
+      "universidad-de-chile"
+    ],
+    "reason": "PM 2026-12-06 (R-923): the printed Campeonato Oficial table carries bonus points (Universidad de Chile 2; Colo Colo, Cobreloa and Union Espanola 1 each) for Apertura wins by 4 or more goals; points are staged as printed (2W+D+bonus), so they exceed the 2-1-0 sum of the staged rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile79.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "cucuta-deportivo",
+      "union-magdalena",
+      "independiente-medellin",
+      "atletico-nacional",
+      "deportivo-pereira",
+      "deportes-quindio",
+      "deportes-tolima"
+    ],
+    "reason": "Torneo Apertura matrix (182 matches, read twice, identical) reproduces only 6 of 14 printed rows, so the Apertura matches are NOT staged (reliability bar). Computed vs printed: atletico-bucaramanga GF 35 vs 34; cucuta-deportivo GA 34 vs 35; union-magdalena GF 19 vs 20; independiente-medellin 7-3-16 GF 28 vs printed 8-2-16 GF 29; atletico-nacional GA 26 vs 25; deportivo-pereira GF 12 vs 13; deportes-quindio GF 25 vs 24; deportes-tolima 7-8-11 GA 37 vs printed 7-7-12 GA 38. The staged table uses the printed Apertura rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "america-de-cali",
+      "deportivo-cali",
+      "independiente-medellin",
+      "atletico-nacional"
+    ],
+    "reason": "Torneo Finalizacion matrix (147 matches, read twice, identical) reproduces 10 of 14 printed group rows, so the matches are staged. Computed vs printed: america-de-cali 9-7-5 GF 30 GA 25 vs printed 10-7-4 GF 32 GA 23; deportivo-cali 6-6-9 GF 29 GA 33 vs printed 5-6-10 GF 27 GA 35; independiente-medellin GF 19 vs printed 18 (GA 34 equal); atletico-nacional GA 19 vs printed 18. No score changed to fit the table; the staged table rows are the printed ones.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "cd-tecnico-universitario",
+      "emelec",
+      "barcelona-sc"
+    ],
+    "reason": "Liguilla final points are printed as PT = points from the matches + bonus points carried from the stages (el-nacional-quito 13 = 7 + 6, cd-tecnico-universitario 9 = 6 + 3, emelec 7 = 6 + 1, barcelona-sc 7 = 5 + 2; bracketed bonus as printed), so the staged points (sum of the printed stage Pts and the printed Liguilla PT) are above 2W+D from the rows by those bonus points.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "deportivo-cuenca",
+      "deportivo-quito",
+      "bonita-banana-ecuador",
+      "liga-deportiva-universitaria-de-portoviejo",
+      "ud-valdez-ecuador"
+    ],
+    "reason": "The es Wikipedia stage tables (read through the fetch summary) carry the same numbers as RSSSF but attach some rows to a different club: Primera etapa, the rows 5-9-4 GF 17 GA 19 (RSSSF and the matches: deportivo-quito) and 6-6-6 GF 15 GA 17 (deportivo-cuenca) are swapped; Segunda etapa, the rows 10-2-6 GF 20 GA 19 (RSSSF and the matches: bonita-banana-ecuador) and 6-4-8 GF 19 GA 21 (deportivo-quito) and 5-3-10 GF 25 GA 37 (liga-deportiva-universitaria-de-portoviejo) and 1-7-10 GF 10 GA 37 (ud-valdez-ecuador) are attached to other clubs. The RSSSF match lists reproduce the RSSSF tables for all 20 club-stage rows, so RSSSF is staged.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978-79",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "tampico-mexico-1977",
+      "deportivo-neza-mexico"
+    ],
+    "reason": "Round 3 Tampico v Deportivo Neza was awarded to Neza 0-1 (Tampico had won 4-1 on the field; undue alignment of Sergio Lira, as printed). The printed table counts it as a win for Neza and a loss for Tampico with goals 0-1; the staged row has no goals (award rule), so the goals computed from the rows are 1 below the printed GF for deportivo-neza-mexico and 1 below the printed GA for tampico-mexico-1977 (GF/GA printed as in the table row).",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex79.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978-79",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "tigres-uanl"
+    ],
+    "reason": "Championship play-off semifinal round, Group 2 (not staged as a table): the printed row of U. de N.L. is 6-3-2-1, GF 8, GA 7, 8 points; its six matches (read twice, identical, scorers match the scores) give GF 7, GA 6. The other seven clubs of the two semifinal groups reproduce their printed rows. No score changed.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex79.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "junior-barranquilla",
+      "atletico-bucaramanga"
+    ],
+    "reason": "Apertura, fecha 24 (printed 14 June, year not printed): Junior v Bucaramanga was recorded on the field as 1-3 and awarded to Junior 1-0 after a protest (footnote 1, desk result). The printed Apertura and Reclasificacion rows count it as a win for Junior and a loss for Bucaramanga with goals 1-0; the staged row has no goals (award rule), so the figures computed from the rows are 1 win and 1 goal for fewer for junior-barranquilla and 1 loss and 1 goal against fewer for atletico-bucaramanga than the printed rows (Reclasificacion Junior 20-14-13, GF 61, Bucaramanga 15-12-20, GA 74).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "union-magdalena",
+      "deportivo-cali"
+    ],
+    "reason": "Cuadrangulares semifinales Grupo B: the 12 matches read twice (identical) reproduce only 2 of the 4 printed rows (half, so the reliability bar is not met and the Grupo B rows are NOT staged; the printed table is not staged either, the page table is in no CSV). Computed vs printed: union-magdalena GF 6 GA 3 vs printed GF 5 GA 2; deportivo-cali GF 6 GA 5 vs printed GF 5 GA 4 (santa-fe and once-caldas reproduce). The one-goal surplus on both sides points at the Deportivo Cali v Magdalena match (read 1-1, fecha 2, 7 November 1979); no score was changed to fit. Printed Grupo B table: Union Magdalena 7 (2-3-1, 5-2), Santa Fe 7 (2-3-1, 9-6), Deportivo Cali 6 (1-4-1, 5-4), Once Caldas 4 (1-2-3, 5-12).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "emelec",
+      "cd-universidad-catolica-ecuador",
+      "manta-sport-club",
+      "cd-tecnico-universitario",
+      "ldu-quito",
+      "deportivo-cuenca"
+    ],
+    "reason": "RSSSF Liguilla final points include bonus points carried from the first and second stage (printed in brackets: Emelec 3, Universidad Catolica 1, Manta 1, Tecnico Universitario 2, LDU de Quito 2, Deportivo Cuenca 3), so the staged table points (sum of the printed Pts: Emelec 61, Universidad Catolica 54, Manta 31, Tecnico Universitario 50, LDU de Quito 48, Deportivo Cuenca 48) equal 2W+D of the matches plus those bonus points; the matches themselves reproduce every printed W-D-L and goals.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua79.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "sao-cristovao-rio",
+      "olaria-rio"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the 1st-stage match Sao Cristovao 1-1 Olaria (2 Jun 1979) was awarded to Sao Cristovao by the TJD of the federation (Olaria fielded Mauro, who was irregular); the row has no goals staged (decided on points, printed score in its note). The printed 1st-stage table and the staged table count the award (Sao Cristovao 9 points 3-3-11, 8-32; Olaria 8 points 2-4-11, 12-28), and the page's 2nd-stage and final tables agree; so the staged rows give each club 1 goal less each way than the table (rows without the award row: Sao Cristovao 7-31, Olaria 11-27) and no result for that match.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "clube-de-regatas-do-flamengo"
+    ],
+    "reason": "PM 2026-12-06 (R-926): Flamengo entered the Final Phase (3rd stage) with 2 printed bonus points (champions of both the 1st and 2nd stage); points are staged as printed (58 = 32 + 13 + 13, i.e. 2W+D of the rows plus 2), so they exceed the 2-1-0 sum of the staged rows (56).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "sao-cristovao-rio",
+      "olaria-rio",
+      "serrano-lfrj"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the Serrano v Olaria match of 29 Jun 1979 was suspended at 13 minutes of the second half after a brawl (printed 2-1 at the suspension) and replayed on 19 Jul (Serrano 3-1 Olaria, printed [rematch]); the 29 Jun row has no goals and is not counted in the printed table, the 19 Jul replay row is counted.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1980",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "universidad-de-chile"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the printed Campeonato Oficial table gives Universidad de Chile 34 played, 16 won, 12 drawn, 4 lost (sum 32), 38-21, 45 points; the 34 staged rows give 16-12-6 with the same goals, and the printed 45 points (2W+D+1 bonus) agree with the rows. The staged table uses lost 6 so that won+drawn+lost = played; the printed 4 is a page typo.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile80.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1980",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "cobreloa",
+      "universidad-de-chile",
+      "colo-colo",
+      "cd-iquique"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the printed Campeonato Oficial table carries bonus points (Iquique 2; Colo Colo, Cobreloa and Universidad de Chile 1 each) for Apertura wins of 4 or more goals scored; points are staged as printed (2W+D+bonus), so they exceed the 2-1-0 sum of the staged rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile80.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1966",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "platense",
+      "ferro-carril-oeste",
+      "colon-santa-fe"
+    ],
+    "reason": "Platense, Ferro Carril Oeste and Colon finish level on 27 points (Platense 6 W 15 D 17 L, 25-51; Ferro 9 9 20, 37-64; Colon 8 11 19, 30-53). RSSSF orders them Platense 16, Ferro 17, Colon 18; es Wikipedia orders Colon 16, Platense 17, Ferro 18. The staged table keeps the RSSSF order; the page prints no tiebreak for this group and the order is not derived from the rows. Every club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg66.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "scottish-league-second",
+    "clubs": [
+      "queen-of-the-south"
+    ],
+    "reason": "RSSSF prints Queen of the South 36 18 11 7 83-53 (47 points); Wikipedia prints goals for 73 against 46. The 36 staged rows (londonhearts.com) give 83-53, equal to RSSSF; the table staged is RSSSF's. Both read once, kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tabless/scot66.html",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "scottish-cup",
+    "clubs": [
+      "celtic",
+      "heart-of-midlothian"
+    ],
+    "reason": "Quarter-final replay: Wikipedia prints Celtic 3-1 Hearts (Celtic then play the semi-final), while londonhearts.com prints Celtic 1-3 Heart of Midlothian at Celtic Park, 9 March 1966, on both the Celtic and the Hearts page (read twice). Staged as Wikipedia prints it (3-1); not changed to fit the draw.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "https://www.londonhearts.com/scores/a1960/celtic1966.htm",
+      "https://www.londonhearts.com/scores/a1960/heartofmidlothian1966.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "argentine-primera-b",
+    "clubs": [
+      "deportivo-italiano-buenos-aires"
+    ],
+    "reason": "The printed table gives Deportivo Italiano 12 won 9 drawn (33 points) but the printed results give 11 won 10 drawn (32 points); goals (50-70) and played (44) agree. Kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "argentine-primera-b",
+    "clubs": [
+      "central-cordoba-rosario"
+    ],
+    "reason": "The printed table gives Central Cordoba (Rosario) 13 won 8 drawn 23 lost, goals 68-89, 24 points (after a 10-point deduction per the page footnote); the printed results give 13 won 9 drawn 22 lost, goals 62-89 (35 points before the deduction, 25 after). Every opponent's row reproduces, so the printed table or one result of the page is wrong; kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1966",
+    "competition": "argentine-primera-b",
+    "clubs": [
+      "club-atletico-tigre",
+      "central-cordoba-rosario"
+    ],
+    "reason": "The printed fecha 20 result Central Cordoba (R) 0-1 Tigre (23 Jul 1966, no footnote, re-read twice) gives Tigre 18 won 8 drawn, 57 goals for (43+1 points) and Central Cordoba 12 won 9 drawn 21 lost, 55 against; the printed table has Tigre 17/9/16, 56-55, 43 points and Central Cordoba 12/10/20, 43-54, 34 points, which is what a 0-0 would give. Every other club reproduces. Kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "french-league-second",
+    "clubs": [
+      "sc-angouleme-1965"
+    ],
+    "reason": "en Wikipedia prints Angouleme 36 11 10 15 48-52 (GD -4); fr Wikipedia prints 48-42 (+6). The table's goals for and against must balance (988 each) only with 42; staged 48-42. Both read once.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "french-league-second",
+    "clubs": [
+      "ac-ajaccio"
+    ],
+    "reason": "en Wikipedia prints Ajaccio 36 8 11 17 45-65 (GD -20); fr Wikipedia prints 45-64 (-19). The goals balance (988 each) only with 64; staged 45-64. Both read once.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1891-92",
+    "competition": "irish-league",
+    "clubs": [
+      "ulster",
+      "glentoran"
+    ],
+    "reason": "The printed results grid gives Ulster GA 33 against the printed table GA 34, and Glentoran GF 80 against the printed table GF 81; both kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1891-92",
+    "competition": "irish-league",
+    "clubs": [
+      "lancashire-fusiliers",
+      "distillery",
+      "cliftonville",
+      "ligoniel",
+      "oldpark",
+      "milltown",
+      "belfast-ymca"
+    ],
+    "reason": "Played games, wins and points in the printed table include awards and void fixtures the grid prints as dashes or footnotes (Fusiliers awarded 2 points for an unplayed opening match and 1 point v Distillery; Ligoniel v Cliftonville a point each; Oldpark remaining fixtures awarded to opponents; YMCA remaining fixtures void; Distillery 2 points deducted). The 25 grid cells without a score stay unscored in irish_results_1891-92.csv; table kept as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
     ]
   }
 ]

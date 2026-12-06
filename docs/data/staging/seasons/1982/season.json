@@ -1,0 +1,120 @@
+{
+  "id": "1982",
+  "name": "1982 Season",
+  "description": "Staged pack for the 1982 season (calendar-year season): the Peruvian and Uruguayan Primera Divisions (rules and reference; start state stays 1888-89).",
+  "start": "1982-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1982",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1982"
+  ],
+  "countries": [
+    "peru",
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1982",
+          "notes": "No opening date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1982",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1982"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1982, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1982",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1982",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1982"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1982, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "peruvian-primera-division-1982",
+      "competition": "peruvian-primera-division",
+      "name": "1982 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "universitario-de-deportes",
+        "alianza-lima",
+        "juan-aurich",
+        "deportivo-municipal-lima",
+        "cd-coronel-bolognesi",
+        "sporting-cristal",
+        "foot-ball-club-melgar",
+        "union-huaral",
+        "asociacion-deportiva-tarma",
+        "utc-cajamarca",
+        "leon-de-huanuco",
+        "sport-boys",
+        "atletico-chalaco",
+        "cni-peru",
+        "alfonso-ugarte-peru",
+        "deportivo-junin-peru"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1982"
+      ],
+      "notes": "R-928: 16 clubs, 2-1-0 points. Five-stage edition: Primera fase in three groups (Centro 6 clubs, Norte 5, Sur 5), Segunda fase Grupos A and B (5 clubs each), Tercera fase Liguilla Final (4 clubs), Liguilla por la permanencia (6 clubs). The staged table is the SUM of each club's printed stage tables (every printed stage row reproduces from its grid). Staged matches: the three first-phase groups (140 grid cells), the Liguilla por la permanencia (29, Leon de Huanuco v Atletico Chalaco not played as the matrix shows) and the 6 Liguilla Final matches; the 40 Segunda fase matches are not staged (the page prints no home/away legend for that matrix) although they are in the summed rows. Universitario champions (16th title as printed), Alianza Lima second (both Copa Libertadores 1983). Deportivo Junin won the promocion v Ramon Castilla 7-1 on aggregate (not staged, Ramon Castilla not a participant)."
+    },
+    {
+      "id": "uruguayan-primera-division-1982",
+      "competition": "uruguayan-primera-division",
+      "name": "1982 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "defensor-montevideo",
+        "bella-vista-montevideo",
+        "montevideo-wanderers-uruguay",
+        "sud-america-montevideo",
+        "danubio-montevideo",
+        "progreso-montevideo",
+        "rampla-juniors-montevideo",
+        "cerro-montevideo",
+        "liverpool-montevideo",
+        "club-sportivo-miramar-misiones",
+        "ca-river-plate-montevideo",
+        "club-huracan-buceo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1982"
+      ],
+      "notes": "R-928: 14 clubs, 26 rounds (182 matches and 454 goals as printed), 2-1-0 points fit every row, table only (no match list). Penarol champions (36th title as printed). Liguilla Pre-Libertadores won by Nacional; Wanderers beat Defensor on penalties for the second place; Liverpool relegated although it won the repechaje."
+    }
+  ]
+}
