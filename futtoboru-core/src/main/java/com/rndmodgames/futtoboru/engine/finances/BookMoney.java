@@ -344,7 +344,17 @@ public final class BookMoney {
         for (Object o : club.getPlayerContracts()) { // ECO-11: the terms too, as the v8 step does
             scaleObject(o, LIST_FIELDS.get(CONTRACTS), rate, false);
         }
+        if (club.getMembership() != null) { // ECO-15: dues, directors' loans, dividend (never in a v8 save)
+            scaleObject(club.getMembership(), MEMBERSHIP_FIELDS, rate, false);
+            for (Object o : club.getMembership().getDues()) {
+                scaleObject(o, DUES_FIELDS, rate, false);
+            }
+        }
     }
+
+    /** ECO-15: the money fields of a club's membership books and of each month's dues */
+    static final Set<String> MEMBERSHIP_FIELDS = Set.of("directorsLoans", "dividendBase", "lastDividend");
+    static final Set<String> DUES_FIELDS = Set.of("amount");
 
     /** multiplies each named BigDecimal field of {@code o} (and its superclasses) by {@code rate}: exactly, or to the centavo */
     private static void scaleObject(Object o, Set<String> fields, BigDecimal rate, boolean centavos) {
