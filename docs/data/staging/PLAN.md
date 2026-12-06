@@ -807,3 +807,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-856 | Argentina 1935-1940 | running | `ws/R-R-856` 2026-12-05 |
 | R-857 | Chile, Paraguay, Peru 1936-1940 | running | `ws/R-R-857` 2026-12-05 |
 | R-858 | Bolivia, Ecuador, Venezuela, Colombia 1936-1940 + Mexico 1935-36..1939-40 | running | `ws/R-R-858` 2026-12-05 |
+| R-859 | 1891-92 pack gaps 1/2/7: wage bands + economy, FA Cup Q1-Q4 + opening/first draw, midweek day, Scotland/Ireland rollover (WS PM, producer-approved priority) | running | `ws/R-R-859` 2026-12-05 |
+| R-860 | 1891-92 pack gaps 3/4/6: Irish League 25 missing games + table, Scottish League clyde + leith-athletic, club records for staged squads without a club | running | `ws/R-R-860` 2026-12-05 |
+| R-861 | 1891-92 pack gap 5: Alliance squads, placeholder births, evidence/positions/ratings | running | `ws/R-R-861` 2026-12-05 |
