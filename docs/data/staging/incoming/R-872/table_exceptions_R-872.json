@@ -76,5 +76,18 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1950"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1945-46",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "ado-orizaba",
+      "san-sebastian-leon-mexico"
+    ],
+    "reason": "The 10 Jun match A.D.O. v San Sebastian is printed with a dash (A.D.O. did not appear; the page gives the award as 0-1 to San Sebastian), so the row has no goals. The printed table counts it as a played match won 1-0 by San Sebastian (30 played, 6 W, 46 GF, 17 points; A.D.O. 30 played, 12 L, 52 GA, 30 points after the printed 2-point deduction); the rows give San Sebastian 29 played, 5 W, 45 GF, 15 points and A.D.O. 29 played, 11 L, 51 GA, 32 points before any deduction. Row and table kept as printed. A second deduction of 2 points on 18 June is mentioned without saying whether the table includes it.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex46.html"
+    ]
   }
 ]
