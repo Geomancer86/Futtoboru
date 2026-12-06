@@ -9,9 +9,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-ECOSEASON (D31): EconomySeasonTests red on develop (Burnley balance £4 off income-expenses; 11 founders not 12) | WORKSTATION | `ws/FIX-ECOSEASON` | 2026-12-06 |
 | PARITY-IDS (D31 follow-up of FIX-PARITY): seeded draws independent of runtime-id order | WORKSTATION | `ws/PARITY-IDS` | 2026-12-06 |
 | TRF-05 (D73, TRANSFERS_ABROAD): Eastham 1963 retain-and-transfer reform | WORKSTATION | `ws/TRF-05` | 2026-12-06 |
-| ECO-06 (D73, ECONOMY_1965): ledgers in book currency end to end (Argentine clubs, AI too) | WORKSTATION | `ws/ECO-06` | 2026-12-06 |
 | C2-05a (D73, COMPETITIONS_V2): pyramid levels, engine half | WORKSTATION | `ws/C2-05a` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
