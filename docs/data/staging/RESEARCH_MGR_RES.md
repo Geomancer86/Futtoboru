@@ -11,3 +11,8 @@ Method: one Wikipedia page per fact, no Wikidata; each 'first' recorded as print
 Not found: Spanish pages on comision directiva selection, the 'director tecnico' title, amateur rules on paid coaches before 1931, Stabile pre-1939.
 Not fetched (time): Sam Hollis, Nicholson, Buckley, Addenbrooke, Lockett, Tom Watson Sunderland club pages.
 Next: non-Wikipedia sources (FA, SFA, AFA, El Grafico, club histories) for the second agreeing source.
+
+## Fold (MGR-RES, 2026-12-06)
+- `incoming/MGR-RES/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/manager_firsts_MGR-RES.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
