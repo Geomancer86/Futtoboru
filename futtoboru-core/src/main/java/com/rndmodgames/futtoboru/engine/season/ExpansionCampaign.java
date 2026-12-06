@@ -43,9 +43,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <li><b>AI clubs</b> outside the League canvass by the same menu the same day (D31, seeded); the League's AI members
  * vote at the meeting as every year ({@link ReElectionManager#tally}).</li>
  * </ul>
- * At the meeting every campaign adds {@link #bonus} to the club's case. Historical: the meeting elects the clubs history
- * elected (ReElectionManager's history hook), the campaign is minuted and judged; Living History: the save's own vote
- * decides, so the campaign can change who sits where in 1892-93. State lives in {@link SaveGame#getDelegateBook()}
+ * At the meeting every campaign adds {@link #bonus} to the club's case. In every world (Historical and Living History)
+ * the save's own vote decides (D17: real history never decides a played career), so the campaign can change who sits
+ * where in 1892-93. State lives in {@link SaveGame#getDelegateBook()}
  * under {@code elect-92 ...} keys. All numbers are placeholders (D30).
  */
 public final class ExpansionCampaign {
@@ -541,14 +541,12 @@ public final class ExpansionCampaign {
      *
      * @return the campaign's line for the result letter ("" when the player had no part)
      */
-    public static String judge(SaveGame game, int year, List<Long> firstElected, List<Long> secondElected,
-            boolean historical) {
+    public static String judge(SaveGame game, int year, List<Long> firstElected, List<Long> secondElected) {
         if (game == null || year(game) != year || closed(game)) {
             return "";
         }
         game.getDelegateBook().put(K_JUDGED, "true");
         String role = role(game);
-        String history = historical ? "\n" + LanguageModLoader.getValue("elect92_result_history") : "";
         if (ROLE_MEMBER.equals(role)) {
             int won = 0;
             int lost = 0;
@@ -558,13 +556,13 @@ public final class ExpansionCampaign {
                 won += in ? 1 : 0;
                 lost += in ? 0 : 1;
             }
-            return won + lost == 0 ? "" : LanguageModLoader.format("elect92_result_backed", won, lost) + history;
+            return won + lost == 0 ? "" : LanguageModLoader.format("elect92_result_backed", won, lost);
         }
         if (ROLE_CANDIDATE.equals(role)) {
             Club own = game.getCurrentClub();
             List<String> acts = own == null ? List.of() : actsOf(game, own.getId());
             return (acts.isEmpty() ? LanguageModLoader.getValue("elect92_result_no_canvass")
-                    : LanguageModLoader.format("elect92_result_canvass", actWords(acts))) + history;
+                    : LanguageModLoader.format("elect92_result_canvass", actWords(acts)));
         }
         return "";
     }
@@ -574,9 +572,6 @@ public final class ExpansionCampaign {
     static Message canvassLetter(SaveGame game, LocalDate today, Field f, Club own) {
         StringBuilder text = new StringBuilder(LanguageModLoader.format("elect92_canvass_body", f.firstPlaces(),
                 f.secondPlaces(), f.voters()));
-        if (WorldOptions.worldMode(game) == WorldMode.HISTORICAL) {
-            text.append("\n\n").append(LanguageModLoader.getValue("elect92_history_note"));
-        }
         text.append("\n\n").append(outlookLine(game, f, own));
         for (String act : acts()) {
             text.append("\n- ").append(whyOf(act));
@@ -593,9 +588,6 @@ public final class ExpansionCampaign {
     static Message ballotLetter(SaveGame game, LocalDate today, Field f) {
         StringBuilder text = new StringBuilder(LanguageModLoader.format("elect92_ballot_body", f.firstPlaces(),
                 f.secondPlaces(), MAX_BACKED));
-        if (WorldOptions.worldMode(game) == WorldMode.HISTORICAL) {
-            text.append("\n\n").append(LanguageModLoader.getValue("elect92_history_note"));
-        }
         for (Candidate c : candidates(game, f)) {
             text.append("\n- ").append(LanguageModLoader.format("elect92_ballot_line", c.name(), c.votes(), f.voters(),
                     c.why()));

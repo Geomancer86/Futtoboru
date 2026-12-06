@@ -193,23 +193,24 @@ class ExpansionCampaignTests {
         assertTrue(ExpansionCampaign.back(game, list.get(3).clubId()));
         assertTrue(ExpansionCampaign.bonus(game, list.get(0).clubId(), 1892) >= ExpansionCampaign.B_BACKED);
         int before = Delegate.standing(game).points();
-        String line = ExpansionCampaign.judge(game, 1892, List.of(list.get(0).clubId()), List.of(list.get(1).clubId()),
-                false);
+        String line = ExpansionCampaign.judge(game, 1892, List.of(list.get(0).clubId()), List.of(list.get(1).clubId()));
         assertEquals(before + 2 * ExpansionCampaign.BACKED_WIN + ExpansionCampaign.BACKED_LOSS,
                 Delegate.standing(game).points());
         assertTrue(line.contains("2 were elected") && line.contains("1 were turned down"), line);
         assertTrue(ExpansionCampaign.closed(game));
         assertFalse(ExpansionCampaign.back(game, list.get(4).clubId()), "closed after the meeting");
-        assertEquals("", ExpansionCampaign.judge(game, 1892, List.of(), List.of(), false), "judged once");
+        assertEquals("", ExpansionCampaign.judge(game, 1892, List.of(), List.of()), "judged once");
     }
 
     @Test
-    void historicalLetterSaysHistoryIsKept() {
+    void historicalCareerCampaignsTooAndTheVoteDecides() {
         career(25, WorldMode.HISTORICAL);
         Message m = open(RESOLUTION).got.get(0);
-        assertTrue(m.getPlainTextMessage().contains("History will be kept"), m.getPlainTextMessage());
-        ExpansionCampaign.take(game, ExpansionCampaign.LETTERS, RESOLUTION.atStartOfDay());
-        String line = ExpansionCampaign.judge(game, 1892, List.of(), List.of(25L), true);
-        assertTrue(line.contains("letters") && line.contains("history records"), line);
+        assertEquals(ExpansionCampaign.MSG_CANVASS, m.getMessageType(), "D17: the campaign runs in Historical too");
+        assertFalse(m.getPlainTextMessage().contains("history"), m.getPlainTextMessage());
+        assertTrue(ExpansionCampaign.take(game, ExpansionCampaign.LETTERS, RESOLUTION.atStartOfDay()));
+        assertTrue(ExpansionCampaign.bonus(game, 25L, 1892) > 0, "the canvass counts in Historical");
+        String line = ExpansionCampaign.judge(game, 1892, List.of(), List.of(25L));
+        assertTrue(line.contains("letters"), line);
     }
 }

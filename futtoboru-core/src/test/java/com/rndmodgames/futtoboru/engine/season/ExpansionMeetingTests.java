@@ -25,14 +25,13 @@ import com.rndmodgames.futtoboru.data.ReElection;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.season.ReElectionManager.Divisions;
 import com.rndmodgames.futtoboru.game.Futtoboru;
-import com.rndmodgames.futtoboru.history.HistoricalElections;
-import com.rndmodgames.futtoboru.system.data.GameData;
-import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
 /**
  * ELECT-92: the campaign meets LG-1892b's two ballots. The field on 23 March (places, voters, the bottom four), the
- * player's canvass line in the result letter, and a Historical meeting that elects the clubs history elected (stubbed
- * history over a hand-built world: a 14-club League, 20 outsiders; club {@code i} has data id {@code c<i>}).
+ * player's canvass line in the result letter, and a Historical meeting decided by the save's own vote with the campaign
+ * counted (D17: real history never decides a played career). Hand-built world: a 14-club League, 20 outsiders.
  */
 class ExpansionMeetingTests extends BaseTest {
 
@@ -51,7 +50,6 @@ class ExpansionMeetingTests extends BaseTest {
         rm().setSizes((l, d) -> 16);
         rm().setDivisions((l, d) -> new Divisions(12, false));
         rm().setCupHolder(year -> null);
-        rm().setHistory(y -> null);
         season = new CompetitionEdition();
         season.setId(world.game.getIdAllocator().nextId());
         season.setName("Football League 1891-92");
@@ -151,34 +149,23 @@ class ExpansionMeetingTests extends BaseTest {
     }
 
     @Test
-    void aHistoricalMeetingElectsTheClubsHistoryElected() {
+    void aHistoricalMeetingIsTheSavesOwnVoteWithTheCampaignCounted() {
         build(3);
-        // history: 11 and 12 re-elected with four outsiders; 10, 13 and twelve outsiders to the Second
-        List<String> first = new ArrayList<>();
-        for (int i : new int[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 30, 31, 32, 33 }) {
-            first.add("c" + i);
+        WorldOptions.recordWorldMode(world.game, WorldMode.HISTORICAL);
+        Club own = world.club(33);
+        owner(own);
+        ExpansionCampaign.open(world.game, LocalDate.of(1892, 3, 23), world.app.random(), null,
+                rm().campaignField(LocalDate.of(1892, 3, 23)));
+        for (String act : ExpansionCampaign.acts()) {
+            ExpansionCampaign.take(world.game, act, world.game.getGameDate());
         }
-        List<String> second = new ArrayList<>();
-        for (int i : new int[] { 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 }) {
-            second.add("c" + i);
-        }
-        rm().setHistory(y -> y == 1892 ? new HistoricalElections.Divisions(first, second) : null);
+        assertEquals(ExpansionCampaign.MAX_BONUS, ExpansionCampaign.bonus(world.game, own.getId(), 1892), 1e-9);
         ReElection vote = openAndMeet();
+        vote.setOwnAnswer(ReElection.APPLY);
         meet(vote);
-        assertEquals(ids(11, 12, 30, 31, 32, 33), new HashSet<>(vote.getElectedIds()));
-        assertEquals(ids(10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23), new HashSet<>(vote.getSecondElectedIds()));
-        for (int i : new int[] { 11, 12, 30, 31, 32, 33 }) {
-            assertTrue(Leagues.lists(world.league, world.club(i)), "c" + i + " sits in the First");
-        }
-    }
-
-    @Test
-    void theRealSeasonPackGivesThe1892Divisions() {
-        GameData data = DatabaseLoader.getInstance().getGameData();
-        HistoricalElections.Divisions d = HistoricalElections.of(data, 1892);
-        assertEquals(16, d.first().size(), d.toString());
-        assertEquals(12, d.second().size(), d.toString());
-        assertTrue(d.first().contains("newton-heath") && d.second().contains("darwen"), d.toString());
-        assertTrue(HistoricalElections.of(data, 1880).isEmpty());
+        assertEquals(6, vote.getElectedIds().size());
+        assertTrue(vote.candidates().containsAll(vote.getElectedIds()), "the save's own candidates");
+        assertTrue(vote.candidates().containsAll(vote.getSecondElectedIds()));
+        assertTrue(ExpansionCampaign.closed(world.game), "judged at the meeting");
     }
 }
