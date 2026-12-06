@@ -41,3 +41,11 @@ Totals: 13 new people (all births as printed, none guessed), 9 evidence rows, 40
 1. Division One without a squad: Rangers, Clyde, Dundee United, Falkirk, Greenock Morton, Hamilton Academical, Motherwell, Partick Thistle, St Johnstone, St Mirren, Stirling Albion. Division Two (19 clubs): not started. Possible sources: per-club history sites (not tested), `List of <Club> F.C. players` pages for membership as RP-04B did, club season pages for the clubs not tried.
 2. Stage the unstaged Aberdeen and Dundee men from the table (births from their own articles).
 3. Hearts match line-ups on londonhearts.com (URL of the line-up pages not found).
+
+## Fold (RP-07, 2026-12-06)
+- `incoming/RP-07/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/evidence_RP-07.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-07.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
