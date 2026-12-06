@@ -601,6 +601,8 @@ public final class Signings {
             c.setWeeklyExpenses(Shortlists.pounds(o.getExpensesPence()));
         }
         c.setIsActive(true);
+        // TRF-04: the era's term for him (one season before the multi-season era), every club alike
+        com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, club, p, day);
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);

@@ -449,6 +449,17 @@ public class PlayerDetailScreenTable extends VisTable {
                 contractTable.add(new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(
                         contract.getSeason()))).left();
                 contractTable.row();
+                if (contract.getTermSeasons() > 1 || !contract.endsWith(contract.getSeason())) {
+                    // TRF-04: a multi-season engagement: its term, its last season and the seasons left
+                    contractTable.add(Cards.dim(LanguageModLoader.getValue("trf04_player_term"))).left().width(UiTheme.size("col.label"));
+                    VisLabel term = new WrapLabel(LanguageModLoader.format("trf04_player_term_value",
+                            com.rndmodgames.localization.GameFormat.plural("trf04_seasons", contract.getTermSeasons()),
+                            com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(contract.getLastSeason()),
+                            com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.leftLine(contract, contract.getSeason())));
+                    term.setName("contract-term");
+                    contractTable.add(term).left();
+                    contractTable.row();
+                }
             }
 
             if (contract.isAmateur()) {

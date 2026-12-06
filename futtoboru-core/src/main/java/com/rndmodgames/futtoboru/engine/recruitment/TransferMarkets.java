@@ -30,6 +30,9 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * that are already dated era events (retain and transfer, the fee cap, the maximum wage), a <b>pointer</b> to the era
  * parameter and the competition whose events set it: {@code TransferFees} and {@code WageCap} read those through the
  * pointer, so England's values come from the same events as before.
+ * <p>
+ * TRF-04: {@code contractYears} is the longest engagement a club may sign (absent = 1, the one-season engagement of
+ * every row before the multi-season era).
  */
 public final class TransferMarkets {
 
@@ -42,7 +45,12 @@ public final class TransferMarkets {
     public record Market(String id, String country, LocalDate from, String system, String amateur,
             String eraCompetition, String retainParam, String feeCapParam, String wageCapParam, double feeWeeks,
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
-            List<String> foreignCounts, String confidence) {
+            List<String> foreignCounts, String confidence, int contractYears) {
+
+        /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
+        public int maxSeasons() {
+            return Math.max(1, contractYears);
+        }
 
         /** @return true when the system lets a club hold a man (not FREE, not strictly amateur) */
         public boolean holdingSystem() {
@@ -153,7 +161,8 @@ public final class TransferMarkets {
                 str(f, "retainParam"), str(f, "feeCapParam"), str(f, "wageCapParam"), num(f, "feeWeeks"),
                 num(f, "feeSpan"), str(f, "deadline"),
                 str(f, "foreignImport") != null ? str(f, "foreignImport") : "OPEN", integer(f, "foreignYears"),
-                integer(f, "foreignQuota"), strs(f, "foreignCounts"), str(f, "confidence"));
+                integer(f, "foreignQuota"), strs(f, "foreignCounts"), str(f, "confidence"),
+                integer(f, "contractYears") != null ? integer(f, "contractYears") : 1);
     }
 
     private static String str(Function<String, JsonValue> f, String field) {
