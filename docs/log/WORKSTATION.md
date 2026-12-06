@@ -1634,3 +1634,4 @@
 - 2026-12-05 · DONE · SCOT-PRO2 · merged (pointer letter + Candidates hint + paper lines; limit: quiet close-season weeks print no paper)
 - 2026-12-05 · MERGE (develop, producer-approved) · research into develop + build_foreign regenerated (Argentine AI league real 1893-1930, first simulated 1931), foreign tests re-pinned; foreign/history/start-season tests + 9 guards green; Jenkins #474/#475 SUCCESS, #476 running. MERGE (research) · R-850 (Argentina 1931 pro + amateur). Note: next develop merge must rerun build_foreign (1931 pro now researched). CLAIM R-853.
 - 2026-12-05 · MERGE (research) · R-851 (Paraguay + Chile 1931-35), R-852 (Peru/Bolivia/Venezuela/Ecuador 1931-35, Mexico 1930-35); validate 0. CLAIM R-854, R-855.
+- 2026-12-05 · MERGE (research) · R-854 (Uruguay 1936-40), R-853 (Argentina 1932-34), R-855 (Rio + SP 1936-40 incl. LFRJ); validate 0. CLAIM R-856..R-858.

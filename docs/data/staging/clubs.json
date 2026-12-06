@@ -85119,5 +85119,82 @@
       "https://www.rsssf.org/tablesa/arg33a.html"
     ],
     "notes": "R-853: printed 'Sportivo Acassuso' in the 1933 amateur championship (11th of 20). Not identified with club-atletico-acassuso (name differs; no link printed)."
+  },
+  {
+    "id": "jequia-rio",
+    "name": "Jequia",
+    "fullName": "Jequia (Rio)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1936.htm"
+    ],
+    "notes": "R-855: 1936 LCF Rio, sixth of six."
+  },
+  {
+    "id": "lusitano-fc-sao-paulo",
+    "name": "Lusitano",
+    "fullName": "Lusitano FC (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1936-1940 (printed Lusitano FC and Luzitano); bottom of the table in 1936, 1937, 1938. Not merged with luzitano-sao-paulo (1914 LPF) on name alone."
+  },
+  {
+    "id": "albion-sao-paulo",
+    "name": "Albion",
+    "fullName": "Albion (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1936: 12th, 11 games (did not play the 2nd turno)."
+  },
+  {
+    "id": "tremembe-sao-paulo",
+    "name": "Tremembe",
+    "fullName": "Tremembe (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: APEA Paulista 1936: fourth of seven. Table-only record."
+  },
+  {
+    "id": "primeiro-de-maio-apea-sao-paulo",
+    "name": "Primeiro de Maio",
+    "fullName": "Primeiro de Maio (APEA, Sao Paulo 1936)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: APEA Paulista 1936: fifth of seven (printed 1o de Maio, match list Primeiro de Maio). Not merged with primeiro-de-maio-sao-paulo (1927 APEA, city not read) on name alone."
+  },
+  {
+    "id": "sao-paulo-railway-fc-sao-paulo",
+    "name": "Sao Paulo Railway",
+    "fullName": "Sao Paulo Railway Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1936-1940 (printed SP Railway / Sao Paulo Railway). Not merged with sao-paulo-railway-team-sao-paulo (1895 works team) on name alone."
+  },
+  {
+    "id": "comercial-fc-sao-paulo",
+    "name": "Comercial (SP)",
+    "fullName": "Comercial (Sao Paulo, 1939-40)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1939 (10th) and 1940 (10th), printed Comercial (SP). Not merged with comercial-sp-sao-paulo (single 1927 APEA row) on name alone."
   }
 ]

@@ -662,5 +662,16 @@
       "https://www.rsssf.org/tablesc/chile35.html"
     ],
     "notes": "R-851. The professional league founded in 1933 when eight clubs left the Asociacion de Football de Santiago; the Federacion de Football de Chile recognised the Liga Profesional de Football de Santiago on 29 July 1933. Single round robin each year (8 clubs 1933, 12 in 1934, 6 in 1935). Name is a series label (es Wikipedia 'Primera Division de Chile'); the amateur AFS Division de Honor of the same years is not staged."
+  },
+  {
+    "id": "campeonato-carioca-lfrj",
+    "name": "Campeonato Carioca (LFRJ)",
+    "longName": "The Rio de Janeiro championship of the Liga de Futebol do Rio de Janeiro (1937-1940), the league formed when the LCF and the FMD made peace",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1937.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1938.htm"
+    ],
+    "notes": "R-855. RSSSF Brasil names the LFRJ for 1937 (and prints the unfinished FMD championship next to it: the FMD stopped because of the peace between the LCF and the FMD). 1938-1940 pages name no organiser; staged as the same league (assumed). Fluminense champions 1937, 1938 and 1940, Flamengo 1939."
   }
 ]

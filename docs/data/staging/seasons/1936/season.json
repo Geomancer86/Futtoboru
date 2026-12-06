@@ -8,7 +8,8 @@
     "https://www.rsssf.org/tablesu/uru36.html"
   ],
   "countries": [
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -36,6 +37,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year 1936, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-25",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1936.htm",
+          "notes": "First match printed 1936-04-25 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1936.htm",
+          "notes": "Last match printed 1936-12-27 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1936.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1936, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
     }
   ],
   "editions": [
@@ -60,6 +87,82 @@
         "https://www.rsssf.org/tablesu/uru36.html"
       ],
       "notes": "Ten clubs, 18 rounds (90 matches, 287 goals), Penarol champions, no promotion or relegation printed. All 90 matches staged, undated (RSSSF uru36); the table is reproduced exactly."
+    },
+    {
+      "id": "campeonato-carioca-fmd-1936",
+      "competition": "campeonato-carioca-fmd",
+      "name": "1936 Campeonato Carioca (FMD)",
+      "participants": [
+        "vasco-da-gama",
+        "madureira-esporte-clube",
+        "sao-cristovao-rio",
+        "botafogo-football-club",
+        "andarahy-rio",
+        "bangu-athletic-club",
+        "olaria-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1936.htm"
+      ],
+      "notes": "R-855: 7 clubs in the printed table, 42 rows (0 without goals: awards, void or annulled, see the row notes), 4 playoff rows (tie-break, final); first in the table vasco-da-gama. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-carioca-lcf-1936",
+      "competition": "campeonato-carioca-lcf",
+      "name": "1936 Campeonato Carioca (LCF)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "jequia-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1936.htm"
+      ],
+      "notes": "R-855: 6 clubs in the printed table, 45 rows (0 without goals: awards, void or annulled, see the row notes), 3 playoff rows (tie-break, final); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-apea-1936",
+      "competition": "campeonato-paulista-apea",
+      "name": "1936 Campeonato Paulista (APEA)",
+      "participants": [
+        "portuguesa-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "ec-sao-caetano-sao-paulo",
+        "tremembe-sao-paulo",
+        "primeiro-de-maio-apea-sao-paulo",
+        "humberto-i-sao-paulo",
+        "ordem-e-progresso-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+      ],
+      "notes": "R-855: 7 clubs in the printed table, 42 rows (0 without goals: awards, void or annulled, see the row notes); first in the table portuguesa-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1936",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1936 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-santista-santos",
+        "santos-futebol-clube",
+        "juventus-sao-paulo",
+        "estudantes-sao-paulo",
+        "hespanha-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "paulista-sp",
+        "lusitano-fc-sao-paulo",
+        "albion-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+      ],
+      "notes": "R-855: 12 clubs in the printed table, 121 rows (0 without goals: awards, void or annulled, see the row notes), 3 playoff rows (tie-break, final); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
     }
   ]
 }

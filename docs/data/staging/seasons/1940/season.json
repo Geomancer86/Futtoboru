@@ -8,7 +8,8 @@
     "https://www.rsssf.org/tablesu/uru40.html"
   ],
   "countries": [
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -36,6 +37,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year 1940, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1940.htm",
+          "notes": "First match printed 1940-04-21 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1940.htm",
+          "notes": "Last match printed 1940-12-29 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1940.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1940, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
     }
   ],
   "editions": [
@@ -61,6 +88,48 @@
         "https://www.rsssf.org/tablesu/uru40.html"
       ],
       "notes": "Eleven clubs, 22 rounds with a bye each round (110 matches), Nacional champions; Bella Vista (last) kept their place after two ties with Cerro (_playoff file). All 110 matches staged, undated (RSSSF uru40); one printed score (Wanderers 3-9 Penarol, round 12) disagrees with the printed table (exception filed)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1940",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1940 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "madureira-esporte-clube",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "sao-cristovao-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1940.htm"
+      ],
+      "notes": "R-855: 9 clubs in the printed table, 108 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1940",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1940 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-santista-santos",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "comercial-fc-sao-paulo",
+        "juventus-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+      ],
+      "notes": "R-855: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
     }
   ]
 }

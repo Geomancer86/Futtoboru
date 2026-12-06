@@ -3574,5 +3574,92 @@
     "sources": [
       "http://www.rsssfbrasil.com/"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1936",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "palestra-italia-sao-paulo",
+      "sport-club-corinthians-paulista",
+      "santos-futebol-clube",
+      "estudantes-sao-paulo",
+      "hespanha-sao-paulo",
+      "paulista-sp",
+      "lusitano-fc-sao-paulo"
+    ],
+    "reason": "R-855: the printed table differs from the 121 rows (no cause on the page; the match list was read through a summarising tool, a misreading is possible but a second read of the Santos, Estudantes, Hespanha and Paulista lines gave the same rows): Palestra Italia GF 70 GA 15 v rows 67-14; Corinthians GF 70 GA 33 v rows 69-31; Santos 13-2-6 GF 70 GA 37 v rows 12-4-5 67-34; Estudantes 11-2-8 GF 50 GA 45 pts 24 v rows 11-3-7 49-42 pts 25; Hespanha 10-3-8 GF 52 pts 23 v rows 9-4-8 50 pts 22; Paulista GA 100 pts 7 v rows 99 pts 6; Lusitano pts 5 v rows 3 (1-1-19, 2 points a win). Albion played 11 games (no 2nd turno). The three final matches (25 Apr, 2 May, 9 May, year not printed, taken as 1937) are in the playoff file.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1937",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "estudantes-sao-paulo"
+    ],
+    "reason": "R-855: the page prints one table per turno; the 2nd-turno table (staged) is cumulative for the six finalists (14 games = 9 + 5) and carries the 1st-turno figures for the four eliminated clubs. Rows: 45 of the 1st turno + 15 of the 2nd (60). Differences, no cause on the page: Corinthians GA 14 v rows 12; Estudantes GF 33 v rows 31. The organiser is not named (staged as the professional LPF, assumed).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1937.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1938",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "botafogo-football-club",
+      "bonsucesso-rio"
+    ],
+    "reason": "R-855: the 29 Dec Bonsucesso v Botafogo match (printed 1-2, postponed from 13 Nov) is a row without goals: the page prints the points as awarded to Bonsucesso because Botafogo fielded the ineligible player Humberto. The printed table counts it with its goals: Bonsucesso 16 played 3-4-9 GF 29 GA 68 pts 10 (rows 15 played 2-4-9 28-66 pts 8), Botafogo 16 played 8-3-5 GF 44 GA 27 (rows 15 played 8-3-4 42-26). The 30 Dec Fluminense 2-2 America row is the title match (printed under that heading). Organiser not named (staged as the LFRJ, assumed).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1938.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1938",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sport-club-corinthians-paulista",
+      "club-athletico-ypiranga-sao-paulo",
+      "lusitano-fc-sao-paulo",
+      "estudantes-sao-paulo"
+    ],
+    "reason": "R-855: the 13 Mar Estudantes-Juventus row (printed 2-1) is void: the page notes Estudantes abandoned the championship and merged with Sao Paulo and the printed table drops it, so the row has no goals. Table v rows (no cause on the page): Corinthians 7-3-0 pts 17 v rows 6-4-0 GA 10 pts 16 (the 27 Mar Corinthians 2-2 Luzitano row is the likely difference: the table reads as a win, 19-8); Ypiranga pts 7 printed v 8 for 4-0-6; Lusitano 2-0-8 GF 12 v rows 2-1-7 GF 14. The organiser is not named. Rows run to 25 Apr 1939.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1938.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1939",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "hespanha-sao-paulo",
+      "club-athletico-ypiranga-sao-paulo"
+    ],
+    "reason": "R-855: the printed table differs from the 110 rows with no cause on the page: Sao Paulo GF 41 v rows 38; Hespanha GA 46 v rows 45; Ypiranga GF 27 v rows 29. A misreading of the list is possible (read through a summarising tool). Organiser not named. Rows run to 21 Jan 1940.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1940",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "comercial-fc-sao-paulo",
+      "juventus-sao-paulo"
+    ],
+    "reason": "R-855: the printed table differs from the 110 rows with no cause on the page: Portuguesa GF 46 GA 24 v rows 47-25; Comercial (SP) GF 25 v rows 27; Juventus GA 68 v rows 70. A misreading of the list is possible (read through a summarising tool). Organiser not named. Six rows are marked as also valid for the Rio-Sao Paulo Tournament.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+    ]
   }
 ]

@@ -30,3 +30,8 @@ Sources: RSSSF Brasil `rsssfbrasil.com/tablesr/rj<YYYY>.htm` and `tablessz/sp<YY
 - 1938 Rio: the page's 30 Dec Fluminense 2-2 America is printed under "Title Match" (kept as a league row).
 - Not staged: Rio-Sao Paulo Tournament, top scorers, second-level tables, 1937 SP first-turno table alone, the 1939-1940 amateur or APEA championships (not on the pages).
 - Remaining: pt Wikipedia cross-check of all thirteen leagues; 1941 onwards.
+
+## Fold (R-855, 2026-12-05)
+- `incoming/R-855/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
