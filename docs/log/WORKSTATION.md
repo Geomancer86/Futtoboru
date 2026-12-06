@@ -1644,3 +1644,4 @@
 - 2026-12-05 · DONE · GB-2 · merged 03cba900 (management committee seat, election, office cap, 4 question letters; follow-ups: seat votes/appeals/chair, AI answers, pressure-ledger readers, R-730c committee size, event-driven questions, GB-3 next)
 - 2026-12-05 · CLAIM · CARRY-92 + CARRY-93 (one lane) · WS PM
 - 2026-12-05 · DONE · FIX-SOAK-LINFIELD · merged 481a5311 (Leagues.join resets the table row on a new listing; open: a mid-season move leaves unplayed fixtures in the old league, no such move in data now). Watch the next Windows Soak.
+- 2026-12-05 · NOTE · Jenkins: DEV #472-476 green (5 in a row), Windows Soak #179 green after #174-178 red · CLAIM · DEPTH-PRESS
