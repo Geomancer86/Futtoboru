@@ -4032,5 +4032,19 @@
     "sources": [
       "https://www.rsssf.org/tablesm/mex41.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "racing-club-avellaneda",
+      "san-lorenzo-de-almagro",
+      "banfield-athletic-club"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: racing-club-avellaneda, san-lorenzo-de-almagro, banfield-athletic-club.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
   }
 ]
