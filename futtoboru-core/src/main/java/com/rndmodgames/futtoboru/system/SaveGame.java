@@ -207,6 +207,13 @@ public class SaveGame implements Serializable {
     private Long seed;
 
     /**
+     * C2-10 (D73 Q4): {@code dated} when the career's cup ties follow each competition's dated tie rules
+     * ({@link com.rndmodgames.futtoboru.engine.cup.TieRules}); null or {@code legacy} (every older save) keeps the
+     * pre-C2-10 path: one replay, then the coin.
+     */
+    private String tieRules;
+
+    /**
      * G-04: men without a club (not retained, or declined their club's terms) at a season rollover. Before
      * retain and transfer (1893-94) any club may sign them; clubs short of men sign from here first.
      */
@@ -612,6 +619,14 @@ public class SaveGame implements Serializable {
     /** @return the seed of the game's root random source, or null before the game is made current */
     public Long getSeed() {
         return seed;
+    }
+
+    public String getTieRules() {
+        return tieRules;
+    }
+
+    public void setTieRules(String tieRules) {
+        this.tieRules = tieRules;
     }
 
     public void setSeed(Long seed) {
@@ -1323,4 +1338,4 @@ public class SaveGame implements Serializable {
         }
         return result;
     }
-}
+}

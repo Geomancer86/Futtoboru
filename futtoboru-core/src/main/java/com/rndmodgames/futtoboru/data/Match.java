@@ -141,6 +141,9 @@ public class Match implements Serializable {
      */
     private Boolean testMatch;
 
+    /** C2-10: true when extra time was played (its goals are in the score); null otherwise and in older saves. */
+    private Boolean extraTime;
+
     /**
      * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
      * an unplayed match or an older save.
@@ -743,6 +746,14 @@ public class Match implements Serializable {
 
     public Boolean getTestMatch() {
         return testMatch;
+    }
+
+    public Boolean getExtraTime() {
+        return extraTime;
+    }
+
+    public void setExtraTime(Boolean extraTime) {
+        this.extraTime = extraTime;
     }
 
     public void setTestMatch(Boolean testMatch) {
