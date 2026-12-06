@@ -185,6 +185,21 @@ PAPER_ALIGNS = {"center", "left"}
 PAPER_HEADINGS = {"plain", "caps"}
 LINK_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?$")  # a year or a full date
 ERA_GROUPS = ("rules", "ball", "kit", "league")
+# ER65-02 (D73, ERA_RULES_1946_1966 2.1): the words a text era parameter may hold (EraProfile.WORDS checks the new three)
+ERA_WORDS = {
+    "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
+    "league.titleTie": ("TIEBREAK", "PLAYOFF"),
+    "league.relegation": ("PLACES", "AVERAGES", "NONE"),
+    "league.tieBreak": ("GOAL_AVERAGE", "GOAL_DIFFERENCE"),
+    "league.promotion": ("NONE", "TEST_MATCHES", "AUTOMATIC"),
+}
+# ER65-02: whole-number era parameters and their range (inclusive)
+ERA_COUNTS = {
+    "rules.maxSubstitutes": (0, 11), "rules.substitutesNamed": (0, 11), "kit.substituteNumber": (0, 99),
+    "league.loansPerSeason": (0, 50), "league.averageSeasons": (0, 10), "league.foreignOnField": (0, 11),
+    "league.pointsWin": (1, 5), "league.pointsDraw": (0, 5),
+}
+ERA_MONTH_DAY_RE = re.compile(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
 
 # LD-01 (D73, docs/design/LEAGUE_DETAIL.md 3.1): the six league-detail words (Detail.java), top to bottom, and the old
@@ -2892,6 +2907,38 @@ def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
                 rep.error(wa, f"active rows of `{ea}` overlap in region and event (also {wb})")
 
 
+def era_value_problem(param: str, value) -> str | None:
+    """ER65-02: what is wrong with one value of a known era parameter (a baseline value or a `set` effect), or None:
+    a word outside its list, a count that is not a whole number in range, a transfer deadline that is not empty or
+    MM-DD. Other parameters are checked by type only."""
+    if param in ERA_WORDS and isinstance(value, str) and value not in ERA_WORDS[param]:
+        return f"`{param}` `{value}` is not one of {', '.join(ERA_WORDS[param])}"
+    if param in ERA_COUNTS and is_number(value):
+        lo, hi = ERA_COUNTS[param]
+        if value != int(value) or not lo <= value <= hi:
+            return f"`{param}` {value} must be a whole number from {lo} to {hi}"
+    if param == "league.transferDeadline" and isinstance(value, str) and value \
+            and not ERA_MONTH_DAY_RE.fullmatch(value):
+        return f"`{param}` `{value}` must be empty (no deadline) or MM-DD"
+    return None
+
+
+def era_baseline_problems(params: dict) -> list:
+    """ER65-02: the baseline's parameters taken together: no more substitutes than men named, an average only with
+    AVERAGES relegation, a draw worth less than a win."""
+    out = []
+    subs, named = params.get("rules.maxSubstitutes"), params.get("rules.substitutesNamed")
+    if is_number(subs) and is_number(named) and subs > named:
+        out.append(f"`rules.maxSubstitutes` {subs} is more than `rules.substitutesNamed` {named}")
+    rel, seasons = params.get("league.relegation"), params.get("league.averageSeasons")
+    if isinstance(rel, str) and is_number(seasons) and (rel == "AVERAGES") != (seasons > 0):
+        out.append("`league.averageSeasons` is more than 0 with `league.relegation` AVERAGES, and only then")
+    win, draw = params.get("league.pointsWin"), params.get("league.pointsDraw")
+    if is_number(win) and is_number(draw) and draw >= win:
+        out.append(f"`league.pointsDraw` {draw} is not less than `league.pointsWin` {win}")
+    return out
+
+
 def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list, mod_packs=frozenset()):
     """H-06: era/baseline.json (the 1888-89 value of every parameter) and era/events.json (dated changes).
     MOD-01b: a mod pack's event text may come from a language pack, so a key missing in the game's bundles is a
@@ -2930,9 +2977,14 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                     rep.error(f"{where}.{g}.{name}", "value must be a number, true/false or text")
                 else:
                     params[f"{g}.{name}"] = val
+                    problem = era_value_problem(f"{g}.{name}", val)
+                    if problem:
+                        rep.error(f"{where}.{g}.{name}", problem)
         for g in ERA_GROUPS:
             if g not in groups:
                 rep.error(where, f"missing parameter group `{g}`")
+        for problem in era_baseline_problems(params):
+            rep.error(where, problem)
 
     bundles = read_bundle_values(root)
     seen: dict[str, str] = {}      # event id -> where
@@ -2996,6 +3048,8 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                          (is_number(base) and is_number(val))
                     if not ok:
                         rep.error(fw, f"value {json.dumps(val)} does not match the type of `{p}` ({type(base).__name__})")
+                    elif era_value_problem(p, val):
+                        rep.error(fw, era_value_problem(p, val))
                 elif op in ("scale", "add"):
                     if not (is_number(base) and is_number(val)):
                         rep.error(fw, f"`{op}` needs a numeric parameter and a number (`{p}`)")
