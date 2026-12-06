@@ -191,14 +191,24 @@ public final class InstantMatchEngine implements MatchEngine {
         if (decisions == null) {
             decisions = IntervalDecisions.NONE;
         }
+        // SUB-04: the substitute called on at the interval where the rules allow one (nothing read without a bench);
+        // the side's substitutions are worked out again with him (the first half's are the same)
+        InstantSubstitutes.Settled homeSettled = InstantSubstitutes.settle(fixture, true, decisions.homeCalls(), random);
+        InstantSubstitutes.Settled awaySettled = InstantSubstitutes.settle(fixture, false, decisions.awayCalls(), random);
+        if (homeSettled.subs() != null) {
+            homeSubs = homeSettled.subs();
+        }
+        if (awaySettled.subs() != null) {
+            awaySubs = awaySettled.subs();
+        }
         // MATCH-03: each side's hurt men as the interval left them (kept on, on the wing, off; an injury that gets
         // worse is drawn on the side's own stream); with nobody decided the sides are the same objects
-        List<MatchInjury> homeAfter = HurtMen.secondHalf(fixture.homeInjuries(), decisions.homeCalls(),
+        List<MatchInjury> homeAfter = HurtMen.secondHalf(fixture.homeInjuries(), homeSettled.calls(),
                 rules(fixture), random.fork("hurt:home"));
-        List<MatchInjury> awayAfter = HurtMen.secondHalf(fixture.awayInjuries(), decisions.awayCalls(),
+        List<MatchInjury> awayAfter = HurtMen.secondHalf(fixture.awayInjuries(), awaySettled.calls(),
                 rules(fixture), random.fork("hurt:away"));
-        Side home2 = home.afterInterval(homeAfter, decisions.homeCalls());
-        Side away2 = away.afterInterval(awayAfter, decisions.awayCalls());
+        Side home2 = home.afterInterval(homeAfter, homeSettled.calls(), homeSubs);
+        Side away2 = away.afterInterval(awayAfter, awaySettled.calls(), awaySubs);
         // TAC-05: a captain's book that put another tactic in force plays the second half by it (no new draw; with no
         // tactic changed the factors are the ones worked out at kick-off, bit for bit)
         if (decisions.homeTactic() != null || decisions.awayTactic() != null) {
@@ -435,8 +445,8 @@ public final class InstantMatchEngine implements MatchEngine {
          * wing, the sheet with him at outside-forward and the fit winger in his place. This side itself when nothing
          * was decided.
          */
-        Side afterInterval(List<MatchInjury> after, Map<Long, HurtCall> calls) {
-            if (after == injuries) {
+        Side afterInterval(List<MatchInjury> after, Map<Long, HurtCall> calls, List<Substitution> made) {
+            if (after == injuries && made == subs) {
                 return this;
             }
             TeamSheet second = sheet;
@@ -445,7 +455,7 @@ public final class InstantMatchEngine implements MatchEngine {
                     second = toWing(second, club, e.getKey(), calls.keySet());
                 }
             }
-            return new Side(this, second, after, subs);
+            return new Side(this, second, after, made == subs ? subs : List.copyOf(made));
         }
     }
 
