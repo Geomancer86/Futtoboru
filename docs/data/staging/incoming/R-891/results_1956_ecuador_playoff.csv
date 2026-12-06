@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,patria-guayaquil,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956;cuadrangular fecha 1; no date printed
+,emelec,valdez-sporting-club,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956;cuadrangular fecha 1; no date printed
+,barcelona-sc,valdez-sporting-club,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956;cuadrangular fecha 2; no date printed
+,emelec,patria-guayaquil,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956;cuadrangular fecha 2; no date printed
+,barcelona-sc,emelec,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956;cuadrangular fecha 3; no date printed
+,valdez-sporting-club,patria-guayaquil,6,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1956;cuadrangular fecha 3; no date printed

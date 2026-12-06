@@ -1,0 +1,530 @@
+{
+  "id": "1960",
+  "name": "1960 Season",
+  "description": "Staged pack for the 1960 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1960-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1960",
+    "https://www.rsssf.org/tablesa/arg60.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile",
+    "peru",
+    "paraguay",
+    "colombia",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1960",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1960",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1960"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-03",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg60.html",
+          "notes": "First match printed 1960-04-03. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg60.html",
+          "notes": "Last match printed within 1960: 1960-11-27 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg60.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1960.htm",
+          "notes": "First match printed 1960-07-24 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1960.htm",
+          "notes": "Last match printed 1960-12-18 within the year (latest of the editions; later matches, if any, fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1960.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile60.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile60.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile60.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para60.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para60.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/para60.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960",
+          "notes": "First fecha printed 1960-03-27. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960",
+          "notes": "Last match printed within 1960: 1960-12-18 (play-offs, where there are any, run into 1961). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960",
+          "notes": "Guayas start not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "11-27",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960",
+          "notes": "Last national championship fecha printed 1960-11-27. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1960",
+      "competition": "uruguayan-primera-division",
+      "name": "1960 Uruguayan Primera Division",
+      "participants": [
+        "centro-atletico-fenix",
+        "cerro-montevideo",
+        "curcc",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1960"
+      ],
+      "notes": "R-879: 10 clubs, 18 rounds, 90 matches, undated (es Wikipedia; RSSSF has no 1960 page); Penarol and Cerro level on 28 points, Penarol won the playoff of 18 Dec 1960 (3-1). Table equals the rows. No relegation printed."
+    },
+    {
+      "id": "argentine-primera-division-1960",
+      "competition": "argentine-primera-division",
+      "name": "1960 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg60.html"
+      ],
+      "notes": "R-879: 16 clubs, 30 rounds, 240 rows; Independiente champions; Newell's Old Boys relegated. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1960",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1960 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "america-football-club-rio",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "bangu-athletic-club",
+        "olaria-rio",
+        "canto-do-rio-niteroi",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "madureira-esporte-clube",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1960.htm"
+      ],
+      "notes": "R-877: 12 clubs, 132 rows (1960-07-24 to 1960-12-18); america-football-club-rio champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1960",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1960 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "portuguesa-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "esporte-clube-noroeste",
+        "associacao-ferroviaria-de-esportes",
+        "guarani-campinas",
+        "sao-paulo-futebol-clube",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "xv-de-novembro-piracicaba",
+        "comercial-futebol-clube-ribeirao-preto",
+        "ec-taubate",
+        "jabaquara-atletico-clube-santos",
+        "portuguesa-santista-santos",
+        "america-fc-sao-jose-do-rio-preto",
+        "juventus-sao-paulo",
+        "corinthians-presidente-prudente",
+        "ponte-preta-campinas"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1960.htm"
+      ],
+      "notes": "R-882: 18 clubs, 306 rows (1960-06-11 to 1960-12-18); santos-futebol-clube champions; Ponte Preta, America and Corinthians (PP) relegated; table equals the rows for all 18 clubs. pt Wikipedia (same table, organiser FPF) says America, Juventus and Corinthians (PP) then played a Rebolo mini-tournament for the last two relegation places (Juventus stayed up); RSSSF prints no such matches, so they are not staged. New club corinthians-presidente-prudente."
+    },
+    {
+      "id": "chilean-primera-division-1960",
+      "competition": "chilean-primera-division",
+      "name": "1960 Primera Division (Chile)",
+      "participants": [
+        "colo-colo",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "everton-vina-del-mar",
+        "palestino",
+        "union-espanola",
+        "santiago-morning",
+        "cd-ohiggins",
+        "magallanes",
+        "audax-italiano",
+        "rangers-talca",
+        "san-luis-quillota",
+        "club-deportivo-ferrobadminton",
+        "universidad-catolica"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile60.html"
+      ],
+      "notes": "R-885: 14 clubs, 26 rounds, 182 rows, no dates; table equals the rows for all 14 clubs; points 2-1-0. Colo Colo champions on 35 points. The page prints Magallanes relegated and Green Cross promoted (Universidad Catolica and Ferrobadminton also on 18 points; the page's three-season average table puts Magallanes last). Copa Chile and Second Division not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1960",
+      "competition": "peruvian-primera-division",
+      "name": "1960 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "sport-boys",
+        "sporting-cristal",
+        "deportivo-municipal-lima",
+        "centro-iqueno-lima",
+        "alianza-lima",
+        "atletico-chalaco",
+        "mariscal-sucre-fc",
+        "ciclista-lima",
+        "mariscal-castilla"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+      ],
+      "notes": "R-885: 10 clubs, 90 matches from the results grid, a single round robin of 18 games; 2-1-0 fits; Universitario, Deportivo Municipal, Centro Iqueno, Alianza Lima, Atletico Chalaco and Ciclista Lima goals differ from the rows (exception). Universitario champions; Mariscal Castilla last and relegated to the Segunda Division."
+    },
+    {
+      "id": "paraguayan-primera-division-1960",
+      "competition": "paraguayan-primera-division",
+      "name": "1960 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "sportivo-luqueno",
+        "nacional-asuncion",
+        "sol-de-america-asuncion",
+        "libertad-asuncion",
+        "atletico-tembetary-paraguay",
+        "general-caballero-zeballos-cue",
+        "river-plate-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para60.html"
+      ],
+      "notes": "R-886: 10 clubs, 27 rounds (triple round robin), 135 matches staged (round 3 Tembetary v Libertad printed 2-2 awarded to Libertad, no goals staged; the printed table counts it as 2-2 goals with the points to Libertad). Olimpia champions (printed). General Caballero printed \"Demoted\" (8th, 22 points, goal difference worse than River Plate on the same points); relegation was suspended after round 21 and all ten clubs were admitted to 1961, General Caballero excluded for lack of an own ground (printed notes). Round 1 Olimpia v Luqueno [Jul 20], round 9 Sol v Olimpia [Jun 16], round 10 Olimpia v Cerro [Sep 4] and round 19 Cerro v Olimpia [Sep 29] are staged once with their own printed dates; round 23 Libertad v Olimpia is a continuation (abandoned at 0-2 in 43 minutes, rest played [Dec 1], Libertad dns)."
+    },
+    {
+      "id": "colombian-primera-division-1960",
+      "competition": "colombian-primera-division",
+      "name": "1960 Colombian Primera Division",
+      "participants": [
+        "santa-fe",
+        "america-de-cali",
+        "atletico-bucaramanga",
+        "deportivo-cali",
+        "independiente-medellin",
+        "millonarios",
+        "deportes-tolima",
+        "deportes-quindio",
+        "atletico-nacional",
+        "union-magdalena",
+        "cucuta-deportivo",
+        "deportivo-pereira"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1960"
+      ],
+      "notes": "R-888: 12 clubs, 44 fechas of 6 matches (264 rows), fecha dates printed (27 March to 18 December 1960). Santa Fe champions (Copa de Campeones de America), America de Cali runners-up. Table equals the rows for 10 of 12 clubs; Quindio and Union Magdalena differ (exception filed; their lines were re-read verbatim and match the rows). Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1960",
+      "competition": "la-paz-football-association-championship",
+      "name": "1960 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "municipal-la-paz",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-888: champion Municipal, runner-up Bolivar (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1960",
+      "competition": "venezuelan-primera-division",
+      "name": "1960 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-portugues-venezuela",
+        "deportivo-espanol-venezuela"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-888: champion Deportivo Portugues, runner-up Deportivo Espanol (Anexo: Historial de la Primera Division de Venezuela; Third place Deportivo Italia. No score printed). Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1960",
+      "competition": "guayaquil-professional-championship",
+      "name": "1960 Campeonato de Futbol del Guayas",
+      "participants": [
+        "emelec",
+        "barcelona-sc",
+        "everest-guayaquil",
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "panama-sporting-guayaquil",
+        "liga-deportiva-estudiantil-guayaquil",
+        "aduana-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960"
+      ],
+      "notes": "R-891: 8 clubs (Aduana in), first stage 14 fechas; 55 rows staged: the Fecha 1 line \"Autoridad Portiaria 0-1 Everest\" prints a name that is not one of the 8 clubs and is not staged (no side credited), cuadrangular (6 matches in the playoff csv). Everest champions (first professional title) over Emelec on the accumulated table, Aduana relegated; Everest, Emelec, Barcelona, Patria qualified for the national championship. Printed table disagrees with the rows for 4 clubs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1960",
+      "competition": "ecuadorian-national-championship",
+      "name": "1960 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "barcelona-sc",
+        "deportivo-quito",
+        "emelec",
+        "espana-quito",
+        "everest-guayaquil",
+        "ldu-quito",
+        "macara",
+        "patria-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960"
+      ],
+      "notes": "R-891: second national championship, 16 Oct to 27 Nov 1960: 8 clubs, single round-robin of 8 fechas of 4 (dated; 31 rows staged: fecha 5 prints Macara on two lines (Macara 1-2 Patria and Dep.Quito 1-2 Macara) and no Emelec match, the Dep.Quito line is not staged, see exception). Barcelona champions (first title, Copa de Campeones 1961), Emelec runners-up. Printed table disagrees with the rows for 4 clubs (exception filed)."
+    }
+  ]
+}
