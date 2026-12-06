@@ -26,3 +26,8 @@ Sources: es Wikipedia "Campeonato Descentralizado 1975" and "1976", "Campeonato 
 
 ## Left over
 Peru 1976 and Uruguay 1975-76 match results (not printed on es Wikipedia), Peru 1975 Liguilla Final results and the cause of the 9-club grid/table conflict (needs a direct read of the grid), a second source for Uruguay 1975-76 and Peru 1976.
+
+## Fold (R-912, 2026-12-06)
+- `incoming/R-912/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1976/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

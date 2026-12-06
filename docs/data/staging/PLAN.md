@@ -860,5 +860,6 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-909 | Peru + Uruguay 1973-1974 | merged (research) | Uruguay 1973-74 (equal first pass; 1974 Liguilla in _playoff), Peru 1973-74 first-stage tables only (no results printed; 2-1-0) |
 | R-910 | Rio + Sao Paulo 1974, Chile 1975 | merged (research) | Rio 1974 (all stages equal), Sao Paulo 1974 (turn tables; 7-club page-own exception; finals in _playoff), Chile 1975 (equal; Liguilla + relegation in _playoff) |
 | R-911 | Mexico 1972-73..1973-74, Colombia + Ecuador national 1973 | running | `ws/R-R-911` 2026-12-06 |
-| R-912 | Peru + Uruguay 1975-1976 | running | `ws/R-R-912` 2026-12-06 |
+| R-912 | Peru + Uruguay 1975-1976 | merged (research) | Peru 1975-76 + Uruguay 1975-76 tables only (pages print no results; PM dropped the Peru 1975 summarised grid: 9/18 clubs did not reproduce the table); title/relegation playoffs in _playoff; Peru 2-1-0 |
 | R-913 | Rio + Sao Paulo 1975, Chile 1976 | running | `ws/R-R-913` 2026-12-06 |
+| R-914 | Ecuador (Guayaquil + national gaps 1967-1970), Bolivia national 1966-1975 check | running | `ws/R-R-914` 2026-12-06 |
