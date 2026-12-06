@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1948,1,olimpia-asuncion,18,12,4,2,,,28,first in the table; no champion label printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,2,cerro-porteno,18,,,,,,25,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,3,sportivo-luqueno,18,,,,,,23,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,4,guarani-asuncion,18,,,,,,19,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,5,nacional-asuncion,18,,,,,,15,tied on 15 with River Plate,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,5,river-plate-asuncion,18,,,,,,15,tied on 15 with Nacional,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,7,libertad-asuncion,18,,,,,,14,tied on 14 with Presidente Hayes and Atlantida (printed order),SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,7,presidente-hayes-asuncion,18,,,,,,14,tied on 14,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,7,atlantida-sport-club-asuncion,18,,,,,,14,tied on 14,SRC:https://www.rsssf.org/tablesp/parahist.html
+1948,10,sol-de-america-asuncion,18,,,,,,13,,SRC:https://www.rsssf.org/tablesp/parahist.html

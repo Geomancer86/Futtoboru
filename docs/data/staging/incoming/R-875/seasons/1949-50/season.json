@@ -1,0 +1,39 @@
+{
+  "id": "1949-50",
+  "name": "1949-50 Season",
+  "description": "Staged pack for the 1949-50 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1949-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex50.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1949-50",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1949-50 Liga Mayor",
+      "participants": [
+        "cd-veracruz",
+        "atlante-mexico-city",
+        "club-leon",
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city",
+        "atlas-guadalajara",
+        "puebla-fc",
+        "club-america-mexico-city",
+        "marte-mexico-city",
+        "tampico-mexico",
+        "cd-oro-guadalajara",
+        "cd-guadalajara",
+        "moctezuma-orizaba",
+        "san-sebastian-leon-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex50.html"
+      ],
+      "notes": "R-875: Liga Mayor 1949-50: 14 clubs, 26 matches each, 182 matches staged; table equals the rows for every club. Veracruz champions (printed). Several rounds print repeated clubs and sparse rounds 12-17 (page layout), staged as printed; five postponed matches staged once as the later match (Round 10 pending matches printed; Round 21/22 postponements by my reading). Copa Mexico and Campeon de Campeones not staged."
+    }
+  ]
+}
