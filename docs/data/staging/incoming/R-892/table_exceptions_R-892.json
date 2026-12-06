@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "colombian-primera-division",
+    "clubs": ["millonarios", "deportes-quindio"],
+    "reason": "The printed table gives Millonarios 25 W, 11 D, 8 L, 61 points (rows 25 W, 12 D, 7 L, 62 points) and Deportes Quindio 6 W, 12 D, 26 L, 24 points (rows 6 W, 13 D, 25 L, 25 points); goals for and against equal the rows for both clubs. In each club one drawn match is counted as a loss in the table; the page prints no match between the two clubs that fits and no note on how any match is counted. All 44 lines of both clubs were re-read verbatim and equal the rows. Rows and table kept as printed.",
+    "sources": ["https://es.wikipedia.org/wiki/Campeonato_colombiano_1962"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1964",
+    "competition": "colombian-primera-division",
+    "clubs": ["deportes-quindio", "deportivo-cali"],
+    "reason": "The printed table counts 48 matches for both clubs, the printed fechas give 47: Deportes Quindio v Deportivo Cali is printed only in fecha 13 (Cali 1-1 Quindio), fecha 26 (Quindio 3-2 Cali) and fecha 39 (Cali 4-2 Quindio); a fourth meeting is not printed anywhere (fecha 52 prints only 5 matches, none with Quindio, Cali or Millonarios). The difference equals one drawn match with 3 goals for each club (Quindio 1 draw, 3 GF, 3 GA, 1 point; Cali the same). No score is staged from the table. Rows (311) and table kept as printed.",
+    "sources": ["https://es.wikipedia.org/wiki/Campeonato_colombiano_1964"]
+  }
+]
