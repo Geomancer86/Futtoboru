@@ -290,6 +290,15 @@ public class MessageManager {
                                         com.rndmodgames.futtoboru.data.Country country,
                                         com.rndmodgames.futtoboru.data.Club startingClub,
                                         java.time.LocalDateTime gameStartDate) {
+        return createWelcomeMessage(owner, profession, country, startingClub, gameStartDate, null);
+    }
+
+    /** MGR-10: the welcome letter with the post's title on the start day ({@code post}) in place of the background. */
+    public Message createWelcomeMessage(com.rndmodgames.futtoboru.data.Person owner,
+                                        com.rndmodgames.futtoboru.data.Profession profession,
+                                        com.rndmodgames.futtoboru.data.Country country,
+                                        com.rndmodgames.futtoboru.data.Club startingClub,
+                                        java.time.LocalDateTime gameStartDate, String post) {
         if (owner == null) {
             return null;
         }
@@ -316,8 +325,9 @@ public class MessageManager {
 
         // Add profession
         if (profession != null) {
-            content.append(LanguageModLoader.format("msg_welcome_profession", profession.getName() != null
-                    ? profession.getName() : LanguageModLoader.getValue("msg_welcome_default_profession")));
+            content.append(LanguageModLoader.format("msg_welcome_profession", post != null ? post
+                    : profession.getName() != null ? profession.getName()
+                            : LanguageModLoader.getValue("msg_welcome_default_profession")));
             content.append("\n\n");
         }
 

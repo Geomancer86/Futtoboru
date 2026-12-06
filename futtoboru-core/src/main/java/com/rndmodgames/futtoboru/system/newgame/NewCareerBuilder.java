@@ -784,6 +784,21 @@ public final class NewCareerBuilder {
      * @return the started game
      * @throws IllegalStateException when a choice or the database is missing something (nothing is shown then)
      */
+    /**
+     * MGR-10 (D73): the post the chosen start gives the player, for the New Game card: his club's rung on the start
+     * day in the chosen world and seed ("Manager" at an English club in 1965, "Secretary" in 1888), or null without a
+     * club or for a background that is not a club's top post.
+     */
+    public com.rndmodgames.futtoboru.engine.club.StartPost.Card startPost(NewCareerChoices choices) {
+        if (choices == null || choices.club() == null || choices.season() == null
+                || !com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(choices.profession())) {
+            return null;
+        }
+        long seed = choices.seed() != null ? choices.seed() : app.getSeed();
+        return com.rndmodgames.futtoboru.engine.club.StartPost.preview(choices.club(), startDay(choices.season()),
+                choices.worldMode(), seed);
+    }
+
     public SaveGame start(NewCareerChoices choices) {
 
         applySeed(choices);
@@ -948,6 +963,10 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(currentGame, database().getGameData());
         // FIX-RED460: the load fitted wages before stature; every club starts within the means its votes will read
         com.rndmodgames.futtoboru.engine.contracts.StartingTerms.refitToMeans(currentGame);
+        // MGR-10 (D73): every club latches its rung on the start day (stature read above); the player starts in his
+        // club's rung (a 1965 English club: Manager), every AI top post takes its title too (D31)
+        String startRung = com.rndmodgames.futtoboru.engine.club.StartPost.assign(currentGame);
+        Log.info(Log.UI_MENU, TAG, "start post: " + (startRung != null ? startRung : "none"));
 
         // Step 12b2 (START-AUG, D57 Q-G6): an August start plays the close season with the committee in charge of
         // the club (as the AI runs every club), then the career begins on 1 August; April changes nothing here
@@ -975,8 +994,12 @@ public final class NewCareerBuilder {
         try {
             if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
                 MessageManager messageManager = app.getGameEngine().getMessageManager();
+                // MGR-10: a top post is welcomed by its title on the start day ("Manager"), not the background
+                String post = startRung != null && currentGame.getCurrentClub() != null
+                        ? com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, currentGame.getCurrentClub())
+                        : null;
                 Message welcome = messageManager.createWelcomeMessage(currentGame.getOwner(), primaryProfession,
-                        startingCountry, assignedClub, currentGame.getGameStartDate());
+                        startingCountry, assignedClub, currentGame.getGameStartDate(), post);
                 if (welcome != null) {
                     messageManager.deliverMessage(welcome);
                 }
