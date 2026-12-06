@@ -120,5 +120,84 @@
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
     ],
     "notes": "Reference only (D17). Test match; venue unresolved (see era event press-1895-test-match-stoke-newton-heath)."
+  },
+  {
+    "id": "history-southern-league-founded-1894",
+    "kind": "other",
+    "date": "1894",
+    "clubs": [
+      "millwall-athletic",
+      "luton-town",
+      "southampton",
+      "ilford",
+      "reading",
+      "chatham-town",
+      "royal-ordnance-factories",
+      "clapton",
+      "swindon-town",
+      "new-brompton",
+      "sheppey-united",
+      "old-st-stephens",
+      "uxbridge",
+      "bromley",
+      "chesham-town",
+      "maidenhead"
+    ],
+    "summary": "The Southern League was founded in 1894 on the initiative of Millwall Athletic; sixteen clubs in two divisions played 1894-95. Division One: Chatham, Clapton, Ilford, Luton Town, Millwall Athletic, Reading, Royal Ordnance Factories, Southampton St Mary's (replacing 2nd Scots Guards, who withdrew) and Swindon Town. Division Two: Bromley, Chesham, Maidenhead, New Brompton, Old St Stephen's, Sheppey United and Uxbridge. Woolwich Arsenal's application to enter its reserve side in Division Two was refused. Millwall Athletic declined an invitation to the Football League (travel).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A, from staged era event press-1894-southern-league-founded. Day, month and meeting NOT printed; the pages read do not say which league any member came from (a `from` for newcomers is therefore NOT given: never inferred). Reference only (D17). The league is AI-run."
+  },
+  {
+    "id": "history-southern-league-table-1894-95",
+    "kind": "other",
+    "date": "1895",
+    "clubs": [
+      "millwall-athletic",
+      "luton-town",
+      "southampton",
+      "ilford",
+      "reading",
+      "chatham-town",
+      "royal-ordnance-factories",
+      "clapton",
+      "swindon-town",
+      "new-brompton",
+      "sheppey-united",
+      "old-st-stephens",
+      "uxbridge",
+      "bromley",
+      "chesham-town",
+      "maidenhead"
+    ],
+    "summary": "Champions: Millwall Athletic (Division One, unbeaten) and New Brompton (Division Two). Division One: 1 Millwall Athletic P16 W12 D4 L0 68-19 28 pts; 2 Luton Town P16 W9 D4 L3 36-22 22 pts; 3 Southampton St. Mary's P16 W9 D2 L5 34-25 20 pts; 4 Ilford P16 W6 D3 L7 26-40 15 pts; 5 Reading P16 W6 D2 L8 33-38 14 pts; 6 Chatham Town P16 W4 D5 L7 22-25 13 pts; 7 Royal Ordnance Factories P16 W3 D6 L7 20-30 12 pts; 8 Clapton P16 W5 D1 L10 22-38 11 pts; 9 Swindon Town P16 W4 D1 L11 24-48 9 pts. Division Two: 1 New Brompton P12 W11 D0 L1 57-10 22 pts; 2 Sheppey United P12 W6 D1 L5 25-23 13 pts; 3 Old St.Stephen's P12 W6 D0 L6 26-26 12 pts; 4 Uxbridge P12 W4 D3 L5 14-20 11 pts; 5 Bromley P12 W4 D1 L7 23-30 9 pts; 6 Chesham P12 W3 D3 L6 20-42 9 pts; 7 Maidenhead P12 W2 D4 L6 19-33 8 pts.  Test matches (bottom three of Division One v top three of Division Two): Swindon Town 1-5 New Brompton; Clapton 5-1 Sheppey United; Royal Ordnance Factories 3-1 Old St.Stephen's. Only New Brompton, the Division Two champions, went up, so Division One grew to ten. Sixteen clubs in two divisions. Millwall Athletic declined an invitation to the Football League because of travel (the page prints this). No points deductions, no ground names printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: copied from staged era event press-1895-southern-league-tables-1894-95 (tables checked in code there). Reference only (D17)."
+  },
+  {
+    "id": "history-test-matches-results-1894-95",
+    "kind": "other",
+    "date": "1895-04",
+    "clubs": [
+      "bury",
+      "liverpool",
+      "derby-county",
+      "notts-county",
+      "stoke",
+      "newton-heath"
+    ],
+    "summary": "Results file results_1894-95_test.csv (3 matches, as printed on the Football League test matches page; home/away not labelled there).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches"
+    ],
+    "notes": "RES-PACK-A. Single page read for this table; 1895-96 agrees with the staged history-test-matches-1896 (League season page), 1894-95 with the staged era events. The 1897 and 1898 scores/dates agree with the staged press-1897/1898-test-match-* event dates only; scores are single-source."
   }
 ]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "football-league-test-matches",
+    "name": "Football League test matches",
+    "longName": "The Football League test matches (promotion and relegation play-offs 1893-1898)",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches"
+    ],
+    "notes": "RES-PACK-A: end-of-season matches 1893-1898 between the bottom First Division clubs and the top Second Division clubs: single pairs 1893-95, a four-club mini-league 1896 (8 matches), a four-club mini-league 1897 and 1898 (8 matches each). Withdrawn at the April/May 1898 annual meeting in favour of automatic promotion and relegation (history-agm-1898-end-of-test-matches). The page does not label home and away: CSV columns home_id/away_id follow the printed order."
+  },
+  {
+    "id": "southern-league",
+    "name": "Southern League Division One",
+    "longName": "The Southern Football League, Division One",
+    "type": "LEAGUE",
+    "country": "england",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: founded 1894 on Millwall Athletic's initiative (era event press-1894-southern-league-founded; day and month not found, year only). First season 1894-95: Division One of nine clubs, two divisions of 16 clubs in all; run by its own clubs, AI only (not the Football League, not the FA). `founded` is not set: only the year is printed (D30, never invent a day). Level 2 is a placeholder (no source ranks it under the Football League). Millwall Athletic declined an invitation to the Football League (page prints travel as the reason). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "chatham-town",
+      "clapton",
+      "ilford",
+      "luton-town",
+      "millwall-athletic",
+      "reading",
+      "royal-ordnance-factories",
+      "southampton",
+      "swindon-town"
+    ]
+  },
+  {
+    "id": "southern-league-second",
+    "name": "Southern League Division Two",
+    "longName": "The Southern Football League, Division Two",
+    "type": "LEAGUE",
+    "country": "england",
+    "level": 3,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: the second division of the Southern League from 1894-95 (seven clubs in 1894-95). Level 3 is a placeholder. Test matches between the bottom three of Division One and the top three of Division Two ended each season (page prints results, no dates). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "bromley",
+      "chesham-town",
+      "maidenhead",
+      "new-brompton",
+      "old-st-stephens",
+      "sheppey-united",
+      "uxbridge"
+    ]
+  }
+]

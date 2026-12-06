@@ -30,17 +30,6 @@
     "capacity": 10000
   },
   {
-    "id": "bank-street-clayton",
-    "name": "Bank Street",
-    "opened": 1893,
-    "capacity": 50000,
-    "description": "Newton Heath's second ground, at Clayton, Manchester, from 1893: the club secured it in June 1893 and it was completed that year. Owned by the Bradford and Clayton Athletic Company until 1898, then by W. Crompton until 1910; the club first leased it eight months a year. Used until 1910.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bank_Street_(stadium)"
-    ],
-    "notes": "R-55: the 50,000 capacity is a figure reached by expansions in the early 1900s, not for 1894-95 (the page gives no 1893 capacity); rent not given. First League match there 1 Sep 1893, 3-2 v Burnley. Coordinates 53.48528 N, 2.18944 W. In 1895 Walsall Town Swifts lost 0-14 there in a match ordered replayed, then 0-9 in the replay (dates not on the page). Staged squads of Newton Heath for 1893-94 still say north-road (R-43)."
-  },
-  {
     "id": "baseball-ground-derby",
     "name": "Baseball Ground",
     "capacity": 4000,
@@ -129,16 +118,6 @@
     "capacity": 10000
   },
   {
-    "id": "filbert-street",
-    "name": "Filbert Street",
-    "description": "Leicester Fosse's ground from 1891, their sixth.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
-    ],
-    "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
     "id": "first-vienna-fc-ground",
     "name": "First Vienna ground",
     "capacity": 3000,
@@ -182,15 +161,6 @@
       "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
     ],
     "notes": "START-89: generated ground for leith-athletic 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "new-brompton-ground",
-    "name": "New Brompton ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gillingham_F.C."
-    ],
-    "notes": "START-89: generated ground for new-brompton 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "north-road-glossop",
@@ -238,26 +208,6 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
     "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
-  },
-  {
-    "id": "sincil-bank",
-    "name": "Sincil Bank",
-    "opened": 1895,
-    "description": "Lincoln City's ground from 1895 (built 1894), after John O'Gaunt's (1884-95). Outside the 1888-93 window but staged as the destination of the O'Gaunt's move.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Sincil_Bank"
-    ],
-    "notes": "R-23: capacity 11,400 is modern and not staged. Club owned it later, sold it to the council in 1982 for 225,000 pounds on a 125-year lease and bought it back in 2000. No 1890s landlord or rent found. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
-    "id": "southampton-ground",
-    "name": "Southampton ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Southampton_F.C."
-    ],
-    "notes": "START-89: generated ground for southampton 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "st-mirren-ground",

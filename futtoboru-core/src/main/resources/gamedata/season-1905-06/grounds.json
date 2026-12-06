@@ -198,15 +198,6 @@
     "capacity": 10000
   },
   {
-    "id": "millwall-athletic-ground",
-    "name": "Millwall Athletic ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Millwall_F.C."
-    ],
-    "notes": "START-89: generated ground for millwall-athletic 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
     "id": "new-crusaders-ground",
     "name": "New Crusaders ground",
     "capacity": 3000,
@@ -328,15 +319,6 @@
       "https://en.wikipedia.org/wiki/Staple_Hill_F.C."
     ],
     "notes": "START-89: generated ground for staple-hill 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "swindon-town-ground",
-    "name": "Swindon Town ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
-    ],
-    "notes": "START-89: generated ground for swindon-town 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "the-circle-hull",
