@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | ARG-PLAY-3 (D71 Q4: AAFL body + strict amateurism + under-the-table lever) | WORKSTATION | `ws/ARG-PLAY-3` | 2026-12-05 |
 | ARG-PLAY-4 (D71 Q3: pesos m$n + £ line + gold premium era fact) | WORKSTATION | `ws/ARG-PLAY-4` | 2026-12-05 |
-| PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
