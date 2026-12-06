@@ -50,7 +50,7 @@ public class Autosave {
 
     /** How a game becomes save text; tests that only count autosave days swap in a cheap one (T-01). */
     private java.util.function.Function<SaveGame, String> encoder =
-            game -> SaveCodec.encode(game, SaveLoadSystem.AUTOSAVE_NAME, LocalDateTime.now());
+            game -> SaveCodec.encodeCompact(game, SaveLoadSystem.AUTOSAVE_NAME, LocalDateTime.now()); // SAVE-ENCODE
 
     /** @return true when an autosave is due on {@code date}: the 1st of a month, or a season rolled over that day */
     public static boolean isDue(LocalDate date, boolean seasonRolledOver) {
