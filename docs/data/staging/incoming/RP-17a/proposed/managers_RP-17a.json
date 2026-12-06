@@ -1,0 +1,1325 @@
+{
+ "_comment": "RP-17a: manager of each club at the 1965-66 start (England and Scotland 1965-66, Argentina Primera 1966). One Wikipedia page per club; no row has two sources, so none is confirmed. person is null: no page prints a birth date, so no staged person was matched.",
+ "rows": [
+  {
+   "club": "liverpool",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bill Shankly",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 December 1959",
+   "to": "12 July 1974",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Liverpool_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "leeds-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Don Revie",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 March 1961",
+   "to": "4 July 1974",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Leeds_United_A.F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "burnley",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Harry Potts",
+   "birthDate": null,
+   "role": "manager",
+   "from": "February 1958",
+   "to": "February 1970",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "newton-heath",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Matt Busby",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 October 1945",
+   "to": "4 June 1969",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "chelsea",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Tommy Docherty",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 October 1961",
+   "to": "6 October 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Chelsea_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "west-bromwich-albion",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jimmy Hagan",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 April 1963",
+   "to": "31 May 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "leicester-fosse",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Matt Gillies",
+   "birthDate": null,
+   "role": "manager",
+   "from": "8 November 1958",
+   "to": "30 November 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "tottenham-hotspur",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bill Nicholson",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1958",
+   "to": "1974",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Tottenham_Hotspur_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "sheffield-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "John Harris",
+   "birthDate": null,
+   "role": "manager",
+   "from": "13 April 1959",
+   "to": "11 July 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "stoke",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Tony Waddington",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1960",
+   "to": "1977",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "everton",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Harry Catterick",
+   "birthDate": null,
+   "role": "manager",
+   "from": "17 April 1961",
+   "to": "11 April 1973",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "west-ham-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ron Greenwood",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1961",
+   "to": "1974",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_West_Ham_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "blackpool",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ron Suart",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 May 1958",
+   "to": "1 February 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "newcastle-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Joe Harvey",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 June 1962",
+   "to": "11 June 1975",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "royal-arsenal",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Billy Wright",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 May 1962",
+   "to": "13 June 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "aston-villa",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Dick Taylor",
+   "birthDate": null,
+   "role": "manager",
+   "from": "July 1964",
+   "to": "May 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "sheffield-wednesday",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Alan Brown",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 August 1964",
+   "to": "February 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "nottingham-forest",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Johnny Carey",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 July 1963",
+   "to": "31 December 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "sunderland",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ian McColl",
+   "birthDate": null,
+   "role": "manager",
+   "from": "August 1965",
+   "to": "February 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "fulham",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Vic Buckingham",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1965",
+   "to": "1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "northampton-town",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Dave Bowen",
+   "birthDate": null,
+   "role": "manager",
+   "from": "July 1959",
+   "to": "September 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "blackburn-rovers",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jack Marshall",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 June 1960",
+   "to": "1 February 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "southampton",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ted Bates",
+   "birthDate": null,
+   "role": "manager",
+   "from": "September 1955",
+   "to": "November 1973",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Southampton_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "coventry-city",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jimmy Hill",
+   "birthDate": null,
+   "role": "manager",
+   "from": "December 1961",
+   "to": "May 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "huddersfield-town",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Tom Johnston",
+   "birthDate": null,
+   "role": "manager",
+   "from": "26 October 1964",
+   "to": "13 May 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Huddersfield_Town_A.F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "bristol-city",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Fred Ford",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1960",
+   "to": "1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "wolverhampton-wanderers",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Andy Beattie",
+   "birthDate": null,
+   "role": "manager",
+   "from": "November 1964",
+   "to": "September 1965",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "wolverhampton-wanderers",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ronnie Allen",
+   "birthDate": null,
+   "role": "manager",
+   "from": "September 1965",
+   "to": "November 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "rotherham-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jack Mansell",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 August 1965",
+   "to": "31 May 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "derby-county",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Tim Ward",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 June 1962",
+   "to": "31 May 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "bolton-wanderers",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bill Ridding",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 October 1950",
+   "to": "1 August 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "small-heath",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Joe Mallett",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 July 1964",
+   "to": "27 December 1965",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "small-heath",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Stan Cullis",
+   "birthDate": null,
+   "role": "manager",
+   "from": "27 December 1965",
+   "to": "18 March 1970",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "crystal-palace",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Dick Graham",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1962",
+   "to": "1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "portsmouth",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "George Smith",
+   "birthDate": null,
+   "role": "manager",
+   "from": "April 1961",
+   "to": "April 1970",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Portsmouth_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "norwich-city",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ron Ashman",
+   "birthDate": null,
+   "role": "manager",
+   "from": "10 December 1962",
+   "to": "23 June 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "carlisle-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Alan Ashman",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1963",
+   "to": "1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Carlisle_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "ipswich-town",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bill McGarry",
+   "birthDate": null,
+   "role": "manager",
+   "from": "5 October 1964",
+   "to": "23 November 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "charlton-athletic",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bob Stokoe",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1965",
+   "to": "1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "preston-north-end",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jimmy Milne",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1961",
+   "to": "1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "plymouth-argyle",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Derek Ufton",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 May 1965",
+   "to": "1 February 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "bury",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bob Stokoe",
+   "birthDate": null,
+   "role": "manager",
+   "from": "13 December 1961",
+   "to": "11 August 1965",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Bury_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "bury",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bert Head",
+   "birthDate": null,
+   "role": "manager",
+   "from": "16 August 1965",
+   "to": "10 April 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Bury_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "cardiff-city",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jimmy Scoular",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 June 1964",
+   "to": "7 November 1973",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "middlesbrough",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Raich Carter",
+   "birthDate": null,
+   "role": "manager",
+   "from": "January 1963",
+   "to": "February 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "aberdeen",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Eddie Turnbull",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1965",
+   "to": "1971",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "celtic",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jock Stein",
+   "birthDate": null,
+   "role": "manager",
+   "from": "March 1965",
+   "to": "August 1978",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "clyde",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "John Prentice",
+   "birthDate": null,
+   "role": "manager",
+   "from": "17 December 1962",
+   "to": "24 March 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Clyde_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "clyde",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Davie White",
+   "birthDate": null,
+   "role": "manager",
+   "from": "31 March 1966",
+   "to": "10 July 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Clyde_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "dundee",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bobby Ancell",
+   "birthDate": null,
+   "role": "manager",
+   "from": "March 1965",
+   "to": "June 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Dundee_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "dundee-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jerry Kerr",
+   "birthDate": null,
+   "role": "manager",
+   "from": "Jun 1959",
+   "to": "Dec 1971",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Dundee_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "dunfermline-athletic",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Willie Cunningham",
+   "birthDate": null,
+   "role": "manager",
+   "from": "30 March 1964",
+   "to": "22 June 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Dunfermline_Athletic_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "falkirk",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Sammy Kean",
+   "birthDate": null,
+   "role": "manager",
+   "from": "July 1965",
+   "to": "December 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "hamilton-academical",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Andy Paton",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1959",
+   "to": "1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "heart-of-midlothian",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Tommy Walker",
+   "birthDate": null,
+   "role": "manager",
+   "from": "18 February 1951",
+   "to": "28 September 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "hibernian",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bob Shankly",
+   "birthDate": null,
+   "role": "manager",
+   "from": "10 March 1965",
+   "to": "3 September 1969",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Hibernian_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "kilmarnock",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Malky MacDonald",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1965",
+   "to": "1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Read from the managers section of the club article (no separate list page)."
+  },
+  {
+   "club": "greenock-morton",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Hal Stewart",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1961",
+   "to": "1972",
+   "source": [
+    "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Read from the managers section of the club article (no separate list page)."
+  },
+  {
+   "club": "motherwell",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bobby Howitt",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1965",
+   "to": "1972",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "partick-thistle",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Willie Thornton",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1959",
+   "to": "1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Partick_Thistle_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "rangers",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Scot Symon",
+   "birthDate": null,
+   "role": "manager",
+   "from": "15 June 1954",
+   "to": "1 November 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "st-johnstone",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Bobby Brown",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1958",
+   "to": "1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Read from the managers section of the club article (no separate list page)."
+  },
+  {
+   "club": "st-mirren",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Doug Millward",
+   "birthDate": null,
+   "role": "manager",
+   "from": "June 1965",
+   "to": "December 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Read from the managers section of the club article (no separate list page)."
+  },
+  {
+   "club": "boca-juniors",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Néstor Rossi",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "18 de abril de 1965",
+   "to": "2 de octubre de 1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "boca-juniors",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Adolfo Pedernera",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "9 de octubre de 1966",
+   "to": "15 de octubre de 1967",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "river-plate-buenos-aires",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Renato Cesarini",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1965",
+   "to": "1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "club-atletico-independiente",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Manuel Giudice",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1963",
+   "to": "1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "club-atletico-independiente",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Antonio Faldutti",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1966",
+   "to": "1967",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "racing-club-avellaneda",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Juan José Pizzuti",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1965",
+   "to": null,
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints no end year; the next entry is printed 1970."
+  },
+  {
+   "club": "san-lorenzo-de-almagro",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Diego García",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1966",
+   "to": "1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "san-lorenzo-de-almagro",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "José Barreiro",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1966",
+   "to": "1967",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "velez-sarsfield",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Jorge Ismael Ruiz",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1965",
+   "to": "1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "velez-sarsfield",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Victorio Spinetto",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1966",
+   "to": "1967",
+   "source": [
+    "https://es.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "estudiantes-la-plata",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Osvaldo Zubeldía",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1965",
+   "to": "1970",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "rosario-central",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Manuel Giúdice",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "06/03/1966",
+   "to": "17/07/1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "rosario-central",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "José Minni",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "24/07/1966",
+   "to": "05/03/1967",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "newells-old-boys",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Ángel Tulio Zof",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1966",
+   "to": "1967",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "club-atletico-lanus",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Julio Areso",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1965",
+   "to": "1966",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "club-atletico-lanus",
+   "season": "1966",
+   "person": null,
+   "nameAsPrinted": "Pedro Dellacha",
+   "birthDate": null,
+   "role": "director técnico",
+   "from": "1966",
+   "to": "1968",
+   "source": [
+    "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only). Page prints year ranges only; the handover inside the overlap year is not printed."
+  },
+  {
+   "club": "hull-city",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Cliff Britton",
+   "birthDate": null,
+   "role": "manager",
+   "from": "July 1961",
+   "to": "November 1969",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "queens-park-rangers",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Alec Stock",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 August 1959",
+   "to": "1 August 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "swindon-town",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Danny Williams",
+   "birthDate": null,
+   "role": "manager",
+   "from": "July 1965",
+   "to": "July 1969",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "oxford-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Arthur Turner",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 January 1959",
+   "to": "28 February 1969",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "peterborough-united",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Gordon Clark",
+   "birthDate": null,
+   "role": "manager",
+   "from": "22 April 1964",
+   "to": "28 September 1967",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "brighton-and-hove-albion",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Archie Macaulay",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1963",
+   "to": "1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched. Dates as printed (year only)."
+  },
+  {
+   "club": "watford",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Ken Furphy",
+   "birthDate": null,
+   "role": "manager",
+   "from": "November 1964",
+   "to": "July 1971",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Watford_F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "oldham-athletic",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Gordon Hurst",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 April 1965",
+   "to": "1 January 1966",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  },
+  {
+   "club": "oldham-athletic",
+   "season": "1965-66",
+   "person": null,
+   "nameAsPrinted": "Jimmy McIlroy",
+   "birthDate": null,
+   "role": "manager",
+   "from": "1 January 1966",
+   "to": "1 August 1968",
+   "source": [
+    "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._managers"
+   ],
+   "confidence": "single-source",
+   "note": "Single Wikipedia page; no birth date printed there, so no person id matched."
+  }
+ ]
+}
