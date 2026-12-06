@@ -14,8 +14,14 @@ Sources: RSSSF Brasil `tablessz/sp1968.htm`, `sp1969.htm`, `sp1970.htm`; RSSSF `
 - **1970:** 28 Jun to 13 Sep, 10 clubs, two turnos, Sao Paulo champions. The 11-club preliminary qualifying table (no matches printed) is not staged.
 
 ## Mexico
-(see below)
+| League, season | Clubs | Rows | Clean before / after re-read | Exceptions (clubs) |
+|---|---|---|---|---|
+| Mexico 1967-68 | 16 | 240 | 16/16 -> 16/16 | 0 |
+
+- **1967-68:** 30 rounds of 8, 6 Jul 1967 to 28 Jan 1968, read in four blocks (rounds 1-8, 9-16, 17-24, 25-30), every round's match count checked. Toluca champions (44), Morelia relegated, Pachuca promoted in, Laguna promoted (not a participant). Round 8 Monterrey v Leon (suspended by rain 26 Aug, printed without a score, then 1-2 on 27 Aug) and round 12 Monterrey v Nuevo Leon (postponed by storm 23 Sep, played 24 Sep, 2-4): each staged once with its own date. Round 15 Oro 0-3 Toluca carries the printed remark that Oro protested over four foreign players (not punished, 1 Nov). Table equals the rows for all 16. Pachuca = existing `cf-pachuca`; Nuevo Leon = `nuevo-leon-mexico`, Monterrey = `monterrey-mexico-1956`.
+- **Left over (time limit):** Mexico 1968-69 (`tablesm/mex69.html`) and 1969-70 (`mex70.html`, with the short Torneo Mexico 70); es Wikipedia cross-checks of Mexico, pt Wikipedia cross-checks of Sao Paulo 1968-1970.
 
 ## Seasons and exceptions
+- `seasons/1967-68` created minimal with its edition (`countries` mexico).
 - `seasons/1968`, `1969`, `1970`: existing content kept (Chile, Rio), one Sao Paulo edition added each; the Brazil calendar opens/closes now cover the Sao Paulo dates.
 - `table_exceptions_R-899.json`: Sao Paulo 1968 (6 clubs), 1969 (7), 1970 (2).
