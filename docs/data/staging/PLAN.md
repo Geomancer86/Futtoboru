@@ -822,3 +822,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-871 | Bolivia, Ecuador, Venezuela 1941-1945 | merged (research) | Bolivia 1941-42 tables (1941 playoff), 1943-45 champions; Venezuela 1941-45 champions only; Ecuador Guayaquil 1941-43, 1945 full tables + rows (4 exceptions), 1944 champion; Guayaquil Sport = guayaquil-sc-guayaquil (1943 champion printed both ways) |
 | R-872 | Chile, Peru, Paraguay 1946-1950, Mexico 1945-46..1949-50 | running | `ws/R-R-872` 2026-12-05 |
 | R-873 | Argentina + Uruguay 1951-1955 | running | `ws/R-R-873` 2026-12-05 |
+| R-874 | Rio + Sao Paulo 1951-1955 | running | `ws/R-R-874` 2026-12-06 |
