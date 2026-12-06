@@ -101,6 +101,46 @@ public class TeamSheetEditor extends VisTable {
                 : java.util.Collections.emptySet();
     }
 
+    /** TRF-12: the why line of the last man the foreign rules refused for a place (shown once, then cleared). */
+    private String foreignRefusal;
+
+    /** TRF-12: the men of the club a residency rule keeps out of {@link #benchMatch}. */
+    java.util.Set<Long> foreignBarred() {
+        return game != null && benchMatch != null && club != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.barredIds(game, club, benchMatch)
+                : java.util.Collections.emptySet();
+    }
+
+    /** TRF-12: the why line of a man the foreign rules keep out of the next match. */
+    private String foreignLine(Player p) {
+        return com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.whyLine(p, club, game, benchMatch);
+    }
+
+    /**
+     * TRF-12: the editor's own check: puts {@code id} in place {@code slot}, unless the foreign rules refuse him
+     * (residency, the sheet's limit of foreigners), when the place is left as it was and the why line is kept.
+     *
+     * @return true when the place was set
+     */
+    boolean pick(int slot, Long id) {
+        Player p = id != null ? TeamSheets.squadById(club).get(id) : null;
+        String why = game != null && benchMatch != null && p != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.refusal(sheet, club, game, benchMatch, slot,
+                        p)
+                : null;
+        foreignRefusal = why;
+        if (why != null) {
+            return false;
+        }
+        sheet.setPlayerId(slot, id);
+        return true;
+    }
+
+    /** TRF-12: the why line of the last refused pick, or null (tests). */
+    String foreignRefusal() {
+        return foreignRefusal;
+    }
+
     /** TRF-06: the why line of a man barred from the next match by the transfer deadline. */
     private String barredLine(Player p) {
         return com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.whyLine(p,
@@ -147,6 +187,7 @@ public class TeamSheetEditor extends VisTable {
         this.sheet = sheet;
         this.editable = editable;
         this.onChange = onChange;
+        this.foreignRefusal = null;
         rebuild();
     }
 
@@ -276,7 +317,11 @@ public class TeamSheetEditor extends VisTable {
         for (TeamSheets.Unavailable u : check.unavailable()) {
             // TRF-06: a man signed after the deadline gets the rule's own why line
             warning(warnings, u.reason() == Availability.Reason.DEADLINE ? barredLine(u.player())
+                    : u.reason() == Availability.Reason.FOREIGN ? foreignLine(u.player()) // TRF-12
                     : unavailableLine(u.player(), u.reason()), "state.critical");
+        }
+        if (foreignRefusal != null) { // TRF-12: the man the rules refused for a place, with why
+            warning(warnings, foreignRefusal, "state.critical");
         }
         if (check.playsShort()) {
             warning(warnings, LanguageModLoader.format("team_sheet_short", check.fitMen()), "state.critical");
@@ -563,6 +608,13 @@ public class TeamSheetEditor extends VisTable {
             mark.setName("trf06-barred-mark");
             mark.setColor(UiTheme.color("state.critical"));
             UiTooltips.tipText(mark, barredLine(p));
+            return mark;
+        }
+        if (p != null && TeamSheets.isAvailable(p) && foreignBarred().contains(p.getId())) { // TRF-12
+            VisLabel mark = new WrapLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
+            mark.setName("trf12-foreign-mark");
+            mark.setColor(UiTheme.color("state.critical"));
+            UiTooltips.tipText(mark, foreignLine(p));
             return mark;
         }
         return unavailableMark(p);
@@ -860,6 +912,8 @@ public class TeamSheetEditor extends VisTable {
         List<Player> men = new ArrayList<>(TeamSheets.available(club));
         java.util.Set<Long> barred = barred();
         men.removeIf(p -> barred.contains(p.getId())); // TRF-06: the sheet refuses a man signed after the deadline
+        java.util.Set<Long> foreign = foreignBarred();
+        men.removeIf(p -> foreign.contains(p.getId())); // TRF-12: and a foreigner whose residence has not run
         // BUG-02: the man in this place stays listed (and shown) even when he cannot play, so he is never hidden
         Player current = sheet.getPlayerId(slot) != null ? squad.get(sheet.getPlayerId(slot)) : null;
         if (current != null && !men.contains(current)) {
@@ -887,7 +941,7 @@ public class TeamSheetEditor extends VisTable {
         box.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                sheet.setPlayerId(slot, box.getSelected().id);
+                pick(slot, box.getSelected().id); // TRF-12: a refused man leaves the place as it was, with why
                 TeamSheetEditor.this.changed();
             }
         });

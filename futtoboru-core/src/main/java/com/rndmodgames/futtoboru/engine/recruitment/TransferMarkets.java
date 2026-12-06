@@ -40,6 +40,9 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * TRF-10: {@code exitAllowed} ({@code OPEN} / {@code AGE} with {@code exitAge} / {@code NONE}, absent = OPEN: may a man
  * of this body sign abroad) and {@code outsideFifa} (absent = false: the body gives and takes no international
  * clearance), read by {@link TransferGates}.
+ * <p>
+ * TRF-12: {@code foreignOnField} (absent = no limit): the most foreign players a club may field in one team sheet,
+ * read by {@link ForeignSheet}.
  */
 public final class TransferMarkets {
 
@@ -53,7 +56,7 @@ public final class TransferMarkets {
             String eraCompetition, String retainParam, String feeCapParam, String wageCapParam, double feeWeeks,
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
             List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare,
-            String exitAllowed, Integer exitAge, boolean outsideFifa) {
+            String exitAllowed, Integer exitAge, boolean outsideFifa, Integer foreignOnField) {
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
@@ -183,7 +186,7 @@ public final class TransferMarkets {
                 integer(f, "contractYears") != null ? integer(f, "contractYears") : 1,
                 f.apply("signingOnMax") != null ? num(f, "signingOnMax") : null, num(f, "playerShare"),
                 str(f, "exitAllowed") != null ? str(f, "exitAllowed") : "OPEN", integer(f, "exitAge"),
-                f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean());
+                f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean(), integer(f, "foreignOnField"));
     }
 
     private static String str(Function<String, JsonValue> f, String field) {

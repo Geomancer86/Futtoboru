@@ -25,8 +25,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * FIFA's every move), then the international clearance: none needed before FIFA (1904); a body outside FIFA
  * ({@code outsideFifa}, Colombia's DiMayor 1949-54) gives and takes none: he may go, an outlaw at home (TRF-14).</li>
  * <li><b>Entry</b> (the buying club's body): {@code foreignImport} of its market: OPEN, RESIDENCY(n) (England 1931-78;
- * the clock is TRF-12's, so a man from abroad has not yet lived here), QUOTA(n) (the foreigners already on the
- * buyer's books) or CLOSED (Italy from summer 1966, Spain 1962-73); a man the body counts as its own
+ * TRF-12's clock, {@link Residency}: passes once he has lived n years in the buyer's country), QUOTA(n) (the
+ * foreigners already on the buyer's books) or CLOSED (Italy from summer 1966, Spain 1962-73); a man the body counts as its own
  * ({@code foreignCounts}: citizen, oriundo, colonial, home-nations) always passes.</li>
  * </ol>
  * A country with no market row on the day trades with the open defaults (not England's rules). A move inside one
@@ -194,9 +194,12 @@ public final class TransferGates {
         switch (rule) {
         case "CLOSED":
             return new Gate(ENTRY, false, line("entry_closed", body));
-        case "RESIDENCY": // TRF-12 keeps the clock: a man coming from abroad has not lived here yet
-            return new Gate(ENTRY, false, line("entry_residency", body, buy.foreignYears() != null
-                    ? buy.foreignYears() : 0));
+        case "RESIDENCY": { // TRF-12: the clock; a man who has never lived here has 0 years
+            int n = buy.foreignYears() != null ? buy.foreignYears() : 0;
+            int lived = Residency.years(man, null, y, day);
+            return lived >= n ? new Gate(ENTRY, true, line("entry_residency_ok", body, n))
+                    : new Gate(ENTRY, false, line("entry_residency", body, n));
+        }
         case "QUOTA": {
             int quota = buy.foreignQuota() != null ? buy.foreignQuota() : 0;
             int held = foreigners(to, man, y, counts);
