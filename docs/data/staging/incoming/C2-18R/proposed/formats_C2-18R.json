@@ -1,0 +1,398 @@
+[
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "qualifying_rounds",
+  "value": "4 (first to fourth qualifying)",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_date:first_qualifying",
+  "value": "1965-09-04",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "Saturday as printed"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_date:second_qualifying",
+  "value": "1965-09-18",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "Saturday as printed"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_date:third_qualifying",
+  "value": "1965-10-02",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "Saturday as printed"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_date:fourth_qualifying",
+  "value": "1965-10-16",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "Saturday as printed"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_1",
+  "value": "1965-11-13",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "Saturday as printed; individual ties/replays carry their own dates in facup_1965-66_r1r2.csv"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_2",
+  "value": "1965-12-04",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "Saturday as printed; individual ties/replays carry their own dates in facup_1965-66_r1r2.csv"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_1_clubs",
+  "value": "30 fourth-qualifying winners + 48 Football League Third and Fourth Division clubs = 78 clubs, plus Hendon and Barnet (byes to round 1 as printed) = 40 ties",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "the page prints the 30 qualifiers, the 48 League clubs and the two byes separately; the total of 80 is this row's sum, 40 ties are counted in the printed table"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "exempt_round_3",
+  "value": "44 First and Second Division clubs entered at the third round",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "clubs_per_qualifying_round",
+  "value": "not stated",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "gap: entrants per qualifying round are blank on the page"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "round_2_entry",
+  "value": "no new entrants stated",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "gap: the page states no second-round entry"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "tie_rule",
+  "value": "single ties with replays; no second replay in round 1 or round 2",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "second replays: none listed. Replay venue rule, extra time and the replay rule are not stated on the page"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "replay_dates",
+  "value": "round 1 replays 15, 17, 18 Nov 1965; round 2 replays 6, 7, 8, 13 Dec 1965",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "as printed per tie"
+ },
+ {
+  "competition": "fa-cup",
+  "season": "1965-66",
+  "fact": "draw",
+  "value": "not stated",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+  "confidence": "single-source",
+  "note": "gap: seeding or regional draw rule not on the page"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "entrants",
+  "value": "83 of 92 League clubs competed",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "nine non-entrants named in rules_RP-18.json (not redone)"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_1_entry",
+  "value": "38 clubs: the teams ranked 55th-92nd in 1964-65 (Third Division 11th-24th plus all Fourth Division clubs, as printed in the page table), 19 ties",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_2_bye",
+  "value": "45 clubs received a bye to round 2: First and Second Division clubs (those that entered) and the Third Division teams ranked 1st-10th",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_1",
+  "value": "1965-09-01",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "main date as printed; replays and some ties on other dates"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_2",
+  "value": "1965-09-22",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "main date as printed; replays and some ties on other dates"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_3",
+  "value": "1965-10-13",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "main date as printed; replays and some ties on other dates"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_4",
+  "value": "1965-11-03",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "main date as printed; replays and some ties on other dates"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_date:round_5",
+  "value": "1965-11-17",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "main date as printed; replays and some ties on other dates"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "round_ties",
+  "value": "R1 19, R2 32, R3 16, R4 8, R5 4, semi-finals 2 ties (4 legs), final 1 (2 legs); replays R1 9, R2 4, R3 4, R4 3, R5 1",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "the page prints 4 fixtures for the semi-finals = four legs"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "rounds_1_to_5",
+  "value": "single ties with replays where needed",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "extra_time",
+  "value": "three replays are footnoted \"After Extra Time\" (Reading v Port Vale, Millwall v Middlesbrough, Burnley v Stoke City); no general extra-time rule stated",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "gap: rule itself not printed"
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "semi_finals",
+  "value": "two-legged; legs 1 Dec 1965 to 2 Feb 1966 as printed (West Brom v Peterborough 1 and 15 Dec; West Ham v Cardiff 20 Dec and 2 Feb)",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "football-league-cup",
+  "season": "1965-66",
+  "fact": "final",
+  "value": "two-legged: 9 March 1966 Boleyn Ground (West Ham 2-1 West Bromwich Albion), 23 March 1966 The Hawthorns (West Bromwich Albion 4-1 West Ham), aggregate 5-3 West Bromwich Albion",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+  "confidence": "single-source",
+  "note": "aggregate as printed; no tie-break rule for an aggregate draw stated"
+ },
+ {
+  "competition": "scottish-cup",
+  "season": "1965-66",
+  "fact": "rounds",
+  "value": "preliminary round 1, preliminary round 2, first round, second round, quarter-finals, semi-finals, final",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "scottish-cup",
+  "season": "1965-66",
+  "fact": "replays",
+  "value": "replays listed in preliminary rounds, first, second, quarter-finals, semi-finals and final; preliminary round 2 has a second replay (Arbroath 2-3 Cowdenbeath)",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+  "confidence": "single-source",
+  "note": "no replay rule is stated, only the tie rows"
+ },
+ {
+  "competition": "scottish-cup",
+  "season": "1965-66",
+  "fact": "semi_final_venues",
+  "value": "26 March 1966: Aberdeen v Rangers at Hampden Park, Celtic v Dunfermline Athletic at Ibrox Stadium; replay 29 March 1966 at Hampden Park",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+  "confidence": "single-source",
+  "note": "page does not say neutral"
+ },
+ {
+  "competition": "scottish-cup",
+  "season": "1965-66",
+  "fact": "final",
+  "value": "23 April 1966 Hampden Park, Rangers 0-0 Celtic; replay 27 April 1966 Hampden Park, Rangers 1-0 Celtic",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "scottish-cup",
+  "season": "1965-66",
+  "fact": "entry_by_round",
+  "value": "not stated",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+  "confidence": "single-source",
+  "note": "gap: which clubs entered at which round, byes and club total are not on the page (first 100,000 of 117,656 characters read)"
+ },
+ {
+  "competition": "scottish-cup",
+  "season": "1965-66",
+  "fact": "early_round_dates",
+  "value": "not printed",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+  "confidence": "single-source",
+  "note": "gap: no dates for preliminary to quarter-final rounds on the page"
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "group_stage",
+  "value": "nine sections: sections 1-8 four clubs each, section 9 five clubs",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "group_matches",
+  "value": "sections 1-8 each pair meets twice, once at each ground; section 9 each pair once (4 matches per club)",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": "staged leaguecup_1965-66.csv has 12 rows per section 1-8 and 10 in section 9"
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "group_dates",
+  "value": "14 August to 4 September 1965",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "group_qualification",
+  "value": "not stated",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": "gap: the page does not print how many clubs advanced from each section or the points for a win; nine sections but eight quarter-final ties implies the supplementary round, not inferred here"
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "supplementary_round",
+  "value": "two legs: Third Lanark 1-2 Ayr United (6 Sep 1965), Ayr United 1-0 Third Lanark (8 Sep 1965), aggregate 3-1",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "quarter_finals",
+  "value": "two-legged: first legs 15 Sep 1965, second legs 22 Sep 1965; aggregates Rangers 9-1 Airdrieonians, Celtic 12-1 Raith Rovers, Hibernian 13-2 Alloa Athletic, Kilmarnock 4-2 Ayr United",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": "neutral ground not stated"
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "semi_finals",
+  "value": "single ties with replay if needed: 4 Oct 1965 Celtic 2-2 Hibernian (after extra time), 6 Oct 1965 Rangers 6-4 Kilmarnock, replay 18 Oct 1965 Celtic 4-0 Hibernian",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": "venues not stated"
+ },
+ {
+  "competition": "scottish-league-cup",
+  "season": "1965-66",
+  "fact": "final",
+  "value": "23 October 1965, Hampden Park, Rangers 1-2 Celtic, attendance 107,609",
+  "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "charity-shield",
+  "season": "1965-66",
+  "fact": "entry",
+  "value": "Manchester United (won the 1964-65 First Division) v Liverpool (won the 1964-65 FA Cup)",
+  "source": "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "charity-shield",
+  "season": "1965-66",
+  "fact": "match",
+  "value": "14 August 1965, Old Trafford, 2-2, attendance 48,502; 90 minutes, no extra time; one named substitute, maximum one substitution",
+  "source": "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+  "confidence": "single-source",
+  "note": ""
+ },
+ {
+  "competition": "charity-shield",
+  "season": "1965-66",
+  "fact": "shared_on_draw",
+  "value": "\"The teams played out a 2-2 draw and shared the Charity Shield\" (a general rule that a draw shares the shield is not stated)",
+  "source": "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+  "confidence": "single-source",
+  "note": "replay rule not stated"
+ }
+]
