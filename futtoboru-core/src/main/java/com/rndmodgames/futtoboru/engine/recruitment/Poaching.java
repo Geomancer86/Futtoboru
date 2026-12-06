@@ -162,7 +162,9 @@ public final class Poaching {
             }
             Club own = homes.get(p.getId());
             int wage = ContractBand.shillings(own.getContractForPlayer(p.getId()).getWeeklyWage());
-            int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));
+            // TRF-09: his wage is in his club's money; the rival offers in its own (the same number in one money)
+            int offered = TransferMoney.shillings(own, rival,
+                    (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble())));
             if (!canPay(game, rival, offered, day)) {
                 continue;
             }
@@ -234,7 +236,8 @@ public final class Poaching {
         com.rndmodgames.futtoboru.data.PlayerContract held = own != null && p.getId() != null
                 ? own.getContractForPlayer(p.getId()) : null;
         int fee = held != null && held.getTribunalFeePence() != null ? held.getTribunalFeePence()
-                : TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
+                : TransferFees.openingFeePence(rival, p.getId(),
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(rival, weeklyPence), day, root);
         if (TransferMoney.crossed(rival, own) && TransferFees.overCap(rival, own, fee, day)) {
             return -1; // TRF-09: across moneys the limit is read in its owner's money; no offer above it
         }
@@ -251,7 +254,7 @@ public final class Poaching {
         } else if (a.getFeePence() != null) {
             refuseFee(a);
         } else {
-            BetterTerms.answerCall(game, own, p, a.getOfferedPence(), now);
+            BetterTerms.answerCall(game, own, p, TransferMoney.pence(game.getClubById(a.getClub()), own, a.getOfferedPence()), now);
         }
     }
 
@@ -314,7 +317,8 @@ public final class Poaching {
                     .thenComparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
             int wage = ContractBand.shillings(mine.getContractForPlayer(p.getId()).getWeeklyWage());
-            int offered = (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble()));
+            int offered = TransferMoney.shillings(mine, club, // TRF-09: in the rival's money
+                    (int) Math.ceil(Math.max(1, wage) * (RAISE_MIN + RAISE_SPAN * rng.nextDouble())));
             if (!canPay(game, club, offered, day)) {
                 continue; // S-02: a club that could never pay him does not ask
             }
@@ -361,7 +365,8 @@ public final class Poaching {
         String name = CandidateSources.name(p.getPerson());
         Message m = Signings.post(game, mine, now, MSG_APPROACH,
                 LanguageModLoader.format("poach_title", name, rival.getName()),
-                LanguageModLoader.format("poach_body", name, rival.getName(), Signings.money(offeredPence),
+                LanguageModLoader.format("poach_body", name, rival.getName(),
+                        Signings.money(TransferMoney.pence(rival, mine, offeredPence)), // TRF-09: in our money
                         Signings.money(c != null ? Signings.pence(c.getWeeklyWage()) : 0),
                         GameFormat.mediumDate(a.getDue().toLocalDate()))
                         + (feePence != null ? "\n\n" + feeLetterLines(rival, mine, feePence, now.toLocalDate()) : ""));
@@ -524,14 +529,19 @@ public final class Poaching {
 
     /** @return the chance he goes */
     static double goes(Approach a, int currentPence) {
+        return goes(a, a.getOfferedPence(), currentPence);
+    }
+
+    /** TRF-09: the same with the rival's offer read in his club's money ({@code offeredPence}) */
+    static double goes(Approach a, int offeredPence, int currentPence) {
         if (a.isReleased()) {
             return 1;
         }
         int keep = a.getCounterPence() != null ? Math.max(a.getCounterPence(), currentPence) : currentPence;
-        if (keep >= a.getOfferedPence()) {
+        if (keep >= offeredPence) {
             return 1 - STAYS_IF_MATCHED;
         }
-        double ratio = a.getOfferedPence() / (double) Math.max(12, keep);
+        double ratio = offeredPence / (double) Math.max(12, keep);
         return Math.max(0.05, Math.min(GOES_MAX, GOES_BASE + (ratio - 1) * GOES_PER_RAISE));
     }
 
@@ -564,7 +574,8 @@ public final class Poaching {
                 }
             }
             boolean go = feeWhy == null
-                    && root.fork("recruit:poach:answer:" + a.getId()).nextDouble() < goes(a, current);
+                    && root.fork("recruit:poach:answer:" + a.getId()).nextDouble()
+                    < goes(a, TransferMoney.pence(rival, own, a.getOfferedPence()), current); // TRF-09: in his money
             if (go && !Shortlists.isHuman(game, own) && !canLose(own, p)) {
                 go = false; // an AI club never falls under eleven men or a side it can field
             }
@@ -650,8 +661,9 @@ public final class Poaching {
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
         c.setContractType(ContractType.PROFESSIONAL);
         c.setWeeklyWage(a != null ? Shortlists.pounds(a.getOfferedPence())
-                : old != null ? old.getWeeklyWage() : BigDecimal.ZERO);
-        c.setSummerWage(old != null ? old.getSummerWage() : BigDecimal.ZERO);
+                : old != null ? TransferMoney.convert(from, to, old.getWeeklyWage()) : BigDecimal.ZERO);
+        // TRF-09: terms carried over are turned into the new club's money (ECO-11: terms are book money)
+        c.setSummerWage(old != null ? TransferMoney.convert(from, to, old.getSummerWage()) : BigDecimal.ZERO);
         c.setIsActive(true);
         // TRF-04: the era's term for him at his new club (one season before the multi-season era)
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, to, p, now.toLocalDate());

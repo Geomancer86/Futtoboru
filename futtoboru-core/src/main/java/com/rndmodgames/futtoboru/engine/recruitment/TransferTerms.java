@@ -119,7 +119,9 @@ public final class TransferTerms {
         Shortlists.book(buyer, share, now);
         if (c != null) {
             java.math.BigDecimal before = c.getSigningBonus() != null ? c.getSigningBonus() : java.math.BigDecimal.ZERO;
-            c.setSigningBonus(before.add(Shortlists.pounds(share)));
+            // TRF-09: his terms are in the buyer's money (ECO-11); the same pounds for a £ club
+            c.setSigningBonus(before.add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(buyer,
+                    Shortlists.pounds(share))));
         }
         return share;
     }

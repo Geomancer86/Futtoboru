@@ -127,7 +127,7 @@ public final class RegistrationsData {
             Club rival = game.getClubById(a.getClub());
             String man = p != null && p.getPerson() != null ? CandidateSourcesText.name(p.getPerson()) : "?";
             String key;
-            int pence = a.getOfferedPence();
+            int pence = com.rndmodgames.futtoboru.engine.recruitment.TransferMoney.pence(rival, club, a.getOfferedPence()); // TRF-09
             if (!a.isOpen()) {
                 key = Approach.STAYED.equals(a.getStatus()) ? "regs_ap_stayed" : "regs_ap_left";
             } else if (a.isReleased()) {

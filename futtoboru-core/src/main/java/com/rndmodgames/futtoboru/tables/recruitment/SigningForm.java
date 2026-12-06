@@ -243,7 +243,7 @@ public final class SigningForm {
         }
         String name = p != null && p.getPerson() != null ? CandidateSourcesText.name(p.getPerson()) : "?";
         t.add(new WrapLabel(LanguageModLoader.format("poach_line", name, rival != null ? rival.getName() : "?",
-                termsMoney(a.getOfferedPence()), GameFormat.mediumDate(a.getDue().toLocalDate())))).left();
+                termsMoney(TransferMoney.pence(rival, own, a.getOfferedPence())), GameFormat.mediumDate(a.getDue().toLocalDate())))).left();
         if (!a.isOpen()) {
             String doneKey = Approach.STAYED.equals(a.getStatus()) ? "poach_done_stayed" : "poach_done_left";
             VisLabel done = new WrapLabel(text(doneKey));
@@ -280,7 +280,7 @@ public final class SigningForm {
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left();
         }
-        int counter = a.getOfferedPence() + COUNTER_OVER * 12;
+        int counter = TransferMoney.pence(rival, own, a.getOfferedPence()) + COUNTER_OVER * 12; // TRF-09: our money
         t.add(button(LanguageModLoader.format("poach_counter", termsMoney(counter)),
                 () -> {
                     String result = Poaching.counter(save, a, counter, today);
@@ -370,10 +370,11 @@ public final class SigningForm {
         }
         int now = com.rndmodgames.futtoboru.data.ContractBand.shillings(
                 own.getContractForPlayer(p.getId()).getWeeklyWage()) * 12;
-        int counter = a.getOfferedPence() + COUNTER_OVER * 12;
+        int offered = TransferMoney.pence(save.getClubById(a.getClub()), own, a.getOfferedPence()); // TRF-09
+        int counter = offered + COUNTER_OVER * 12;
         String key = Committee.previewWage(save, own, Shortlists.pounds(counter), true).voted()
                 ? "negotiation_counter_vote" : "negotiation_counter_alone";
-        return LanguageModLoader.format(key, money(now), money(a.getOfferedPence()), money(counter),
+        return LanguageModLoader.format(key, money(now), money(offered), money(counter),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(Committee.bandWeekly(own)));
     }
 

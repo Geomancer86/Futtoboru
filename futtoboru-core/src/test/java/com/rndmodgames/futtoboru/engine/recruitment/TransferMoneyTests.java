@@ -202,6 +202,38 @@ class TransferMoneyTests extends BaseTest {
     }
 
     @Test
+    void termsCrossIntoTheOtherClubsMoney() {
+        SaveGame g = new SaveGame();
+        Club boca = argentine(g, "boca");
+        Club everton = english(g, "everton");
+        assertEquals(2748, TransferMoney.pence(everton, boca, 240), "£1 a week is $11.45 m$n (ECO-11 terms)");
+        assertEquals(240, TransferMoney.pence(boca, everton, 2748));
+        assertEquals(229, TransferMoney.shillings(everton, boca, 20), "20s a week in pesos' shillings");
+        assertEquals(240, TransferMoney.pence(everton, english(g, "spurs"), 240), "one money: the same number");
+        assertEquals(20, TransferMoney.shillings(everton, english(g, "spurs"), 20));
+
+        // a man moves from Everton to Boca: his carried summer wage becomes pesos, his new wage is Boca's offer
+        g.setContractsSeason(1965);
+        Player p = man(g, everton);
+        com.rndmodgames.futtoboru.data.PlayerContract old = new com.rndmodgames.futtoboru.data.PlayerContract();
+        old.setPlayerId(p.getId());
+        old.setClubId(everton.getId());
+        old.setWeeklyWage(new BigDecimal("20"));
+        old.setSummerWage(new BigDecimal("2"));
+        everton.addPlayerContract(old);
+        LocalDateTime now = OCT_1965.atTime(4, 0);
+        Approach a = new Approach(boca.getId(), everton.getId(), p.getId(), 3000 * 12, now.minusDays(3), now);
+        g.getApproaches().add(a);
+        Poaching.move(g, everton, boca, p, new Registration(p.getId(), boca.getId(), 1965, now), now);
+        com.rndmodgames.futtoboru.data.PlayerContract c = boca.getContractForPlayer(p.getId());
+        same(new BigDecimal("150"), c.getWeeklyWage(), "the offer ($150 m$n a week), in Boca's pesos");
+        same(new BigDecimal("22.90"), c.getSummerWage(), "£2 carried over as $22.90 m$n");
+        // his answer weighs Boca's offer in Everton's money: an offer worth exactly his wage is a match, not a raise
+        Approach even = new Approach(boca.getId(), everton.getId(), p.getId(), 2748, now, now);
+        assertEquals(Poaching.goes(even, 240, 240), Poaching.goes(even, TransferMoney.pence(boca, everton, 2748), 240));
+    }
+
+    @Test
     void aPoundToPoundFeeIsUntouched() {
         SaveGame g = new SaveGame();
         Club from = english(g, "preston-north-end");

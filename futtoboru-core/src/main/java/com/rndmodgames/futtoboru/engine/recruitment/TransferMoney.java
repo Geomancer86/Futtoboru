@@ -68,6 +68,30 @@ public final class TransferMoney {
                 && !BookMoney.ledgerMoney(buyer).equals(BookMoney.ledgerMoney(seller));
     }
 
+    /**
+     * ECO-11 terms across moneys: {@code pence} of {@code from}'s money in {@code to}'s, whole pence (through pounds,
+     * {@link BookMoney#convert}); the very same number when both keep one money
+     */
+    public static int pence(Club from, Club to, int pence) {
+        if (!crossed(from, to)) {
+            return pence;
+        }
+        return Signings.pence(BookMoney.convert(from, to, Shortlists.pounds(pence)));
+    }
+
+    /** {@link #pence} for a weekly wage in shillings (at least one); the same number in one money */
+    public static int shillings(Club from, Club to, int shillings) {
+        if (!crossed(from, to)) {
+            return shillings;
+        }
+        return Math.max(1, (int) Math.round(pence(from, to, shillings * 12) / 12.0));
+    }
+
+    /** {@code amount} of {@code from}'s money in {@code to}'s; the very same object in one money */
+    public static BigDecimal convert(Club from, Club to, BigDecimal amount) {
+        return amount == null || !crossed(from, to) ? amount : BookMoney.convert(from, to, amount);
+    }
+
     /** @return {@code pence} offered by {@code buyer} to {@code seller}, in both books' moneys at the rate of {@code day} */
     public static Fee of(Club buyer, Club seller, int pence, LocalDate day) {
         String from = BookMoney.ledgerMoney(buyer);

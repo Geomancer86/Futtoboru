@@ -186,10 +186,14 @@ public final class TransferFees {
         return (int) Math.ceil(feePence * ASK_STEP / PENCE_A_POUND) * PENCE_A_POUND;
     }
 
-    /** @return true when the rival can pay {@code feePence} on top of the season's wage S-02 asks for */
+    /**
+     * @return true when the rival can pay {@code feePence} (engine pence) on top of the season's wage S-02 asks for
+     *         ({@code weeklyPence} in its own money, ECO-11); reckoned in its book money (TRF-09), the same for a £ club
+     */
     public static boolean affords(Club rival, int weeklyPence, int feePence) {
-        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(rival);
-        return balance.subtract(Shortlists.pounds(feePence))
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(rival);
+        return balance.subtract(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(rival,
+                Shortlists.pounds(feePence)))
                 .compareTo(Signings.needed(rival, Shortlists.pounds(weeklyPence))) >= 0;
     }
 
