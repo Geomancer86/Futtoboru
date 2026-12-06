@@ -1,0 +1,70 @@
+{
+  "id": "1975",
+  "name": "1975 Season",
+  "description": "Staged pack for the 1975 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1975-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile75.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile75.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile75.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile75.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1975, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1975",
+      "competition": "chilean-primera-division",
+      "name": "1975 Chilean Primera Division",
+      "participants": [
+        "union-espanola",
+        "deportes-concepcion",
+        "huachipato-talcahuano",
+        "green-cross-temuco",
+        "palestino",
+        "colo-colo",
+        "club-de-deportes-lota-schwager",
+        "santiago-morning",
+        "cd-antofagasta",
+        "santiago-wanderers",
+        "deportes-la-serena",
+        "everton-vina-del-mar",
+        "universidad-de-chile",
+        "deportes-naval",
+        "rangers-talca",
+        "magallanes",
+        "aviacion-santiago",
+        "cd-ohiggins"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile75.html"
+      ],
+      "notes": "R-910: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points. Union Espanola champions (50). The table equals the rows for all 18. Magallanes and Aviacion level on 26 (16th and 17th): relegation play-off Aviacion 1-0 Magallanes (playoff file), Magallanes and O'Higgins relegated, Universidad Catolica and Ovalle promoted. The Liguilla Pre-Libertadores (Palestino, Concepcion, Huachipato, Green Cross; single round robin of 6, Palestino winners) is in the playoff file. Copa Chile and the Second Division are not staged."
+    }
+  ]
+}
