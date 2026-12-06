@@ -12,7 +12,8 @@
     "uruguay",
     "chile",
     "colombia",
-    "ecuador"
+    "ecuador",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -139,6 +140,32 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1979.htm",
+          "notes": "First match printed 5 May 1979 (Rio 1st stage, Taca Guanabara; the Sao Paulo championship opens 1 Jul 1979). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1979.htm",
+          "notes": "The Rio Final Phase ends 4 Nov 1979; the Sao Paulo championship runs on into 1980 (semifinals 27 Jan and Final 3 to 10 Feb 1980), so the calendar-year close is a placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1979.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979 (Sao Paulo spans Jul 1979 to Feb 1980, an exception to the calendar-year shape)."
     }
   ],
   "editions": [
@@ -269,6 +296,66 @@
         "https://www.rsssf.org/tablese/ecua79.html"
       ],
       "notes": "R-925: Primera etapa (10 clubs, 90 matches), Segunda etapa (10 clubs, 90 matches; Manta Sport and Aucas promoted from Serie B replace El Nacional and Bonita Banana, relegated after the Primera etapa) and Liguilla final (6 clubs, 30 matches: the top three of each stage) from the RSSSF round lists (home team first, no dates printed), 210 rows. Every printed stage table equals the sum of its matches for all clubs. The es Wikipedia page was not read. Table = sum of the three printed stage tables, points as printed (the Liguilla Pts include the bonus points 3/1/1/2/2/3 carried from the stages, brackets as printed; exception filed). Emelec champions (17), Universidad Catolica second (Copa Libertadores). Aucas and Deportivo Quito relegated after the Segunda etapa. No play-off listed."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1979",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1979 Campeonato Carioca (Taca Guanabara, Taca Inocencio Pereira Leal / Orlando Leal Carneiro, Taca Organizacoes Globo)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "americano-lfrj",
+        "goytacaz-futebol-clube",
+        "portuguesa-rio",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "serrano-lfrj",
+        "campo-grande-atletico-clube",
+        "bonsucesso-rio",
+        "fluminense-nova-friburgo",
+        "madureira-esporte-clube",
+        "volta-redonda-futebol-clube",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "ad-niteroi-lfrj"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+      ],
+      "notes": "R-926: 18 clubs, 2-1-0 points, the page RSSSF lists as the 1979 state championship (rj1979; the separate 1979 Special Championship, rj1979s, is not staged). Three stages: 1st stage (Taca Guanabara, 18 clubs, single round robin, 153 matches), 2nd stage (winners group of 10 and losers group of 8, single round robin, 45 + 28 matches), 3rd stage Final Phase (8 clubs, 28 matches). The printed final classification counts every stage (points and games only), so all 255 rows are staged with the stage in each note; the table is the sum of the printed stage tables and equals the printed total points and games for every club. Flamengo (champions of both the 1st and 2nd stage) entered the Final Phase with 2 printed bonus points and won it; exception filed. Serrano v Olaria (29 Jun) was suspended at 13 minutes of the second half and replayed 19 Jul (suspended row not counted in the printed table); Sao Cristovao 1-1 Olaria (2 Jun) was awarded to Sao Cristovao in the TJD (no goals staged; exception for the 1-goal difference). Dates print without a year (1979 from the season label). The national Campeonato Brasileiro is not staged. pt Wikipedia cross-check not read."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1979",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1979 Campeonato Paulista",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "guarani-campinas",
+        "sport-club-corinthians-paulista",
+        "america-fc-sao-jose-do-rio-preto",
+        "santos-futebol-clube",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "ponte-preta-campinas",
+        "internacional-lpf",
+        "comercial-futebol-clube-ribeirao-preto",
+        "associacao-ferroviaria-de-esportes",
+        "esporte-clube-noroeste",
+        "juventus-sao-paulo",
+        "aa-francana",
+        "esporte-clube-sao-bento",
+        "xv-de-novembro-piracicaba",
+        "xv-de-novembro-jau",
+        "marilia-atletico-clube",
+        "velo-clube-lpf"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+      ],
+      "notes": "R-926: 20 clubs, 2-1-0 points inferred from every printed row (no bonus or deduction printed). First phase: every club plays every other twice (1st turn 190 matches, 2nd turn 190 matches; the printed table headed 2nd turn counts both turns, 38 games, and equals the 380 rows for all 20 clubs; goal columns are GF then GA as the totals show); second phase: two groups of six, single round robin (30 matches, both printed group tables equal the rows). 410 rows. No table of all stages is printed: the staged table is the sum of the printed stage tables, order ours (points, goal difference, goals for). Semifinals (Corinthians v Palmeiras 1-1, 1-0; Ponte Preta v Guarani 2-1, 1-0) and the Final (Corinthians v Ponte Preta 1-0, 0-0, 2-0, Feb 1980) are in the playoff file; Corinthians champions. The Marilia v Santo Andre play-off (Dec, three matches) is not staged (Santo Andre is not a participant). Velo Clube last and relegated as printed. Round 15 of the 1st turn prints nine matches dated 19.08.78 (a page typo, staged as 1979 and noted). pt Wikipedia cross-check not read."
     }
   ]
 }

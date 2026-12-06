@@ -6691,5 +6691,71 @@
     "sources": [
       "https://www.rsssf.org/tablese/ecua79.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "sao-cristovao-rio",
+      "olaria-rio"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the 1st-stage match Sao Cristovao 1-1 Olaria (2 Jun 1979) was awarded to Sao Cristovao by the TJD of the federation (Olaria fielded Mauro, who was irregular); the row has no goals staged (decided on points, printed score in its note). The printed 1st-stage table and the staged table count the award (Sao Cristovao 9 points 3-3-11, 8-32; Olaria 8 points 2-4-11, 12-28), and the page's 2nd-stage and final tables agree; so the staged rows give each club 1 goal less each way than the table (rows without the award row: Sao Cristovao 7-31, Olaria 11-27) and no result for that match.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "clube-de-regatas-do-flamengo"
+    ],
+    "reason": "PM 2026-12-06 (R-926): Flamengo entered the Final Phase (3rd stage) with 2 printed bonus points (champions of both the 1st and 2nd stage); points are staged as printed (58 = 32 + 13 + 13, i.e. 2W+D of the rows plus 2), so they exceed the 2-1-0 sum of the staged rows (56).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "sao-cristovao-rio",
+      "olaria-rio",
+      "serrano-lfrj"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the Serrano v Olaria match of 29 Jun 1979 was suspended at 13 minutes of the second half after a brawl (printed 2-1 at the suspension) and replayed on 19 Jul (Serrano 3-1 Olaria, printed [rematch]); the 29 Jun row has no goals and is not counted in the printed table, the 19 Jul replay row is counted.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1980",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "universidad-de-chile"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the printed Campeonato Oficial table gives Universidad de Chile 34 played, 16 won, 12 drawn, 4 lost (sum 32), 38-21, 45 points; the 34 staged rows give 16-12-6 with the same goals, and the printed 45 points (2W+D+1 bonus) agree with the rows. The staged table uses lost 6 so that won+drawn+lost = played; the printed 4 is a page typo.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile80.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1980",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "cobreloa",
+      "universidad-de-chile",
+      "colo-colo",
+      "cd-iquique"
+    ],
+    "reason": "PM 2026-12-06 (R-926): the printed Campeonato Oficial table carries bonus points (Iquique 2; Colo Colo, Cobreloa and Universidad de Chile 1 each) for Apertura wins of 4 or more goals scored; points are staged as printed (2W+D+bonus), so they exceed the 2-1-0 sum of the staged rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile80.html"
+    ]
   }
 ]

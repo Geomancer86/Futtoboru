@@ -32,3 +32,8 @@ Sources: RSSSF Brasil `tablesr/rj1979.htm`, `tablessz/sp1979.htm`; RSSSF `tables
 - `table_exceptions_R-926.json`: 5 entries, kind conflict.
 - `clubs.json`: 5 new clubs (3 Rio, 2 Sao Paulo).
 - Not done: pt Wikipedia cross-checks, Rio 1979 Special Championship, Chile Second Division, Copa Chile, goalscorers.
+
+## Fold (R-926, 2026-12-06)
+- `incoming/R-926/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
