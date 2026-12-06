@@ -539,6 +539,11 @@ public class MatchResultScreenTable extends VisTable {
                 Scoreboard.nameWidthFor(cardInner()));
     }
 
+    private static float prefWidthOf(com.badlogic.gdx.scenes.scene2d.Actor actor) {
+        return actor instanceof com.badlogic.gdx.scenes.scene2d.utils.Layout
+                ? ((com.badlogic.gdx.scenes.scene2d.utils.Layout) actor).getPrefWidth() : actor.getWidth();
+    }
+
     /** MD-01f: both chips of a match: the kit-clash rule of the pitch, then never two alike */
     static Color[] chips(Club homeClub, Club awayClub, Match match) {
         java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
@@ -821,16 +826,23 @@ public class MatchResultScreenTable extends VisTable {
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("md"));
         // MD-01f: the scoreboard strip at full time, both chips after the kit-clash rule (MD-02b) and told apart
-        Scoreboard board = scoreboard(homeClub, awayClub, chips(homeClub, awayClub, match));
-        board.setName("result-scoreboard");
-        board.set(homeGoals, awayGoals, Scoreboard.clockText(MinuteTicker.MINUTES, true, true));
         // DESK-ART: each club's crest either side of the scoreboard
         java.time.LocalDate crestDay = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         int crestScale = (int) UiTheme.size("crest.fixture.scale");
+        com.badlogic.gdx.scenes.scene2d.Actor homeCrest = MatchPreviewScreenTable.crest(homeClub, crestDay, crestScale);
+        com.badlogic.gdx.scenes.scene2d.Actor awayCrest = MatchPreviewScreenTable.crest(awayClub, crestDay, crestScale);
+        // FIX-SPILL: the strip's names are fitted to the room the crests leave (they were fitted to the whole card, so
+        // the row of crests and strip spilled ~85 px past the card)
+        float crestRoom = prefWidthOf(homeCrest) + prefWidthOf(awayCrest) + 2 * UiTheme.space("sm");
+        Color[] boardChips = chips(homeClub, awayClub, match);
+        Scoreboard board = new Scoreboard(homeClub.getName(), boardChips[0], awayClub.getName(), boardChips[1],
+                Scoreboard.nameWidthFor(cardInner() - crestRoom));
+        board.setName("result-scoreboard");
+        board.set(homeGoals, awayGoals, Scoreboard.clockText(MinuteTicker.MINUTES, true, true));
         VisTable boardRow = new VisTable();
-        boardRow.add(MatchPreviewScreenTable.crest(homeClub, crestDay, crestScale)).padRight(UiTheme.space("sm"));
+        boardRow.add(homeCrest).padRight(UiTheme.space("sm"));
         boardRow.add(board).center();
-        boardRow.add(MatchPreviewScreenTable.crest(awayClub, crestDay, crestScale)).padLeft(UiTheme.space("sm"));
+        boardRow.add(awayCrest).padLeft(UiTheme.space("sm"));
         card.add(boardRow).center().row();
 
         // Result

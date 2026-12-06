@@ -320,7 +320,9 @@ public class MenuScreen implements Screen {
                     .row();
             Label line = new WrapLabel(archive.text, skin.dimStyle);
             line.setWrap(true);
-            from.add(line).width(UiTheme.size("menu.card.w")).row();
+            // FIX-SPILL: the column is menu.card.w wide and pads this block by xs each side, so the line takes the rest
+            from.add(line).width(UiTheme.size("menu.card.w") - 2 * UiTheme.space("xs"))
+                    .minWidth(WrapLabel.narrowest()).row();
             column.add(from).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs")).row();
         }
 

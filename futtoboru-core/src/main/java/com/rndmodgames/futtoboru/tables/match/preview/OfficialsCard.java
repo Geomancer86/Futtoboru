@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.match.preview;
 
 import java.util.Map;
+import com.rndmodgames.futtoboru.ui.SideBySide;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -73,20 +74,26 @@ public final class OfficialsCard {
         table.add(entry(o, MatchOfficials.eyeView(o, observer, seen))).left().padTop(UiTheme.space("xxs")).row();
     }
 
-    /** "Mr J. Hartley (Bolton)  Firm ★★★★☆, misses little" (the stars as precise as {@code eye}) */
+    /**
+     * "Mr J. Hartley (Bolton)  Firm ★★★★☆, misses little" (the stars as precise as {@code eye}). FIX-SPILL: the man
+     * and his verdict sit side by side where there is room and the verdict goes under the name where there is not
+     * (the result's facts beside the ground's picture: one line was ~490 px in a ~380 px column).
+     */
     public static VisTable entry(Official o, Perception.Range eye) {
-        VisTable t = new VisTable();
-        t.setName(LINE_NAME);
-        t.add(new WrapLabel(OfficialsText.name(o, LanguageModLoader::getValue))).left().padRight(UiTheme.space("sm"));
-        t.add(new WrapLabel(LanguageModLoader.getValue(MatchOfficials.mannerKey(o)))).left()
-                .padRight(UiTheme.space("xs"));
-        t.add(PerceptionCard.stars(MatchOfficials.stars(eye))).left();
-        t.add(new WrapLabel(LanguageModLoader.format("official_eye_tail",
-                LanguageModLoader.getValue(MatchOfficials.eyeKey(eye))))).left();
+        VisTable who = new VisTable();
+        who.add(new WrapLabel(OfficialsText.name(o, LanguageModLoader::getValue))).left();
         if (o.fromClub()) {
-            t.add(CompetitionUi.dim(LanguageModLoader.getValue("official_umpire_own"))).left()
+            who.add(CompetitionUi.dim(LanguageModLoader.getValue("official_umpire_own"))).left()
                     .padLeft(UiTheme.space("xs"));
         }
+        VisTable verdict = new VisTable();
+        verdict.add(new WrapLabel(LanguageModLoader.getValue(MatchOfficials.mannerKey(o)))).left()
+                .padRight(UiTheme.space("xs"));
+        verdict.add(PerceptionCard.stars(MatchOfficials.stars(eye))).left();
+        verdict.add(new WrapLabel(LanguageModLoader.format("official_eye_tail",
+                LanguageModLoader.getValue(MatchOfficials.eyeKey(eye))))).left();
+        SideBySide t = new SideBySide(who, verdict, UiTheme.space("sm"), 0f, false);
+        t.setName(LINE_NAME);
         return t;
     }
 }
