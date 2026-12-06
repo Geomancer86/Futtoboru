@@ -155,6 +155,28 @@ public final class Leagues {
     }
 
     /**
+     * CARRY-92: true when the league is a division of the Football League: the League itself (its First Division), the
+     * Second Division formed at the 1892 meeting ({@link SecondDivision#DATA_ID}), or a later division whose record
+     * the data gives the League's authority ({@link #dataLevel}: the Third Division sections). The Alliance and the
+     * other authorities' leagues are not.
+     */
+    public static boolean isFootballLeagueDivision(SaveGame game, League league) {
+        if (league == null) {
+            return false;
+        }
+        if (isFootballLeague(game, league)) {
+            return true;
+        }
+        String id = declaredIdOf(game, league);
+        return SecondDivision.DATA_ID.equals(id) || dataLevel(id) != null;
+    }
+
+    /** CARRY-92: true when the club plays in a division of the Football League ({@link #isFootballLeagueDivision}). */
+    public static boolean inFootballLeagueDivision(SaveGame game, Club club) {
+        return isFootballLeagueDivision(game, of(game, club));
+    }
+
+    /**
      * ALL-01e: the league below the Football League the club plays in (the Alliance), or null for a League club or a
      * club in no league.
      */

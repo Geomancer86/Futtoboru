@@ -1155,11 +1155,29 @@ public class ReElectionManager {
     /** LG-14: {@code league.topDivisionClubs} for the League's competition on a day, or null (no data id or param). */
     private Integer sizeFromEra(League league, LocalDate day) {
         String dataId = dataIdOf(league);
-        if (dataId == null || day == null || !Leagues.isFootballLeague(save(), league)) {
+        if (dataId == null || day == null) {
+            return null;
+        }
+        if (SecondDivision.DATA_ID.equals(dataId)) {
+            return secondDivisionSize(EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+        }
+        if (!Leagues.isFootballLeague(save(), league)) {
             return null;
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
         return era.has(TOP_DIVISION_CLUBS) ? era.getInt(TOP_DIVISION_CLUBS) : null;
+    }
+
+    /**
+     * CARRY-93: the Second Division's size for the season the era is resolved for: {@code league.secondDivisionClubs}
+     * (the League's events: 12 in 1892, 15 from 1893-94, 16 from 1894-95...) while the League has two divisions, else
+     * null (no rule: its size stays). Its own meeting then fills the new chairs as the First's does (LG-14).
+     */
+    public static Integer secondDivisionSize(EraProfile.Resolved era) {
+        if (era == null || EraRules.divisions(era) < 2 || !era.has(SECOND_DIVISION_CLUBS)) {
+            return null;
+        }
+        return Math.max(0, era.getInt(SECOND_DIVISION_CLUBS));
     }
 
     /** The era parameter of the League's size (G-11 data, sourced events such as league-1891-fourteen-clubs). */

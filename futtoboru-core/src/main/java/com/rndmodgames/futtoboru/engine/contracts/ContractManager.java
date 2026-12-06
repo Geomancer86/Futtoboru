@@ -1311,7 +1311,9 @@ public class ContractManager {
             return club != null && DatabaseLoader.getInstance().getSeasonLeagueClubs(season).contains(club.getDataId())
                     ? ContractBand.LEAGUE : ContractBand.OTHER;
         }
-        if (isLeagueClub(g, club)) {
+        // CARRY-92: a Second Division club (from 1892) is a Football League member: the League's band, money and
+        // retain and transfer, not the Alliance's (every club alike, D31)
+        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeagueDivision(g, club)) {
             return ContractBand.LEAGUE;
         }
         return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club) != null ? ContractBand.ALLIANCE
@@ -1542,7 +1544,8 @@ public class ContractManager {
         String next = ContractCalendar.seasonName(season + 1);
         String deadline = formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
         String body = LanguageModLoader.format("contracts_retained_list_body", deadline, next)
-                + (season + 1 < ContractCalendar.RETAIN_AND_TRANSFER_FROM
+                // CARRY-93: the era's word on this rollover (1 May 1893 is still free: retain and transfer from 1 Sep)
+                + (!com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season)
                         ? "\n\n" + LanguageModLoader.getValue("contracts_retained_list_free") : "");
         letter(club, MESSAGE_RETAINED_LIST, LanguageModLoader.format("contracts_retained_list_title", next), body, true,
                 ContractCalendar.seasonEnd(season).toLocalDate());
