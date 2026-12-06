@@ -1,0 +1,133 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1953-04-19,atletico-bucaramanga,atletico-nacional,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 01
+1953-04-19,junior-barranquilla,santa-fe,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 01
+1953-04-19,cucuta-deportivo,boca-juniors-de-cali,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 01
+1953-04-19,deportivo-cali,sporting-colombia,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 01
+1953-04-19,deportivo-pereira,union-magdalena,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 01
+1953-04-19,millonarios,deportes-quindio,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 01
+1953-04-26,atletico-bucaramanga,deportivo-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 02
+1953-04-26,atletico-nacional,millonarios,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 02
+1953-04-26,boca-juniors-de-cali,deportivo-pereira,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 02
+1953-04-26,santa-fe,cucuta-deportivo,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 02
+1953-04-26,deportes-quindio,junior-barranquilla,6,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 02
+1953-04-26,union-magdalena,sporting-colombia,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 02
+1953-05-03,boca-juniors-de-cali,deportes-quindio,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 03
+1953-05-03,cucuta-deportivo,atletico-bucaramanga,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 03
+1953-05-03,deportivo-cali,deportivo-pereira,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 03
+1953-05-03,millonarios,junior-barranquilla,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 03
+1953-05-03,sporting-colombia,santa-fe,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 03
+1953-05-03,union-magdalena,atletico-nacional,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 03
+1953-05-10,atletico-bucaramanga,union-magdalena,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 04
+1953-05-10,junior-barranquilla,cucuta-deportivo,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 04
+1953-05-10,deportivo-cali,boca-juniors-de-cali,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 04
+1953-05-10,deportivo-pereira,millonarios,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 04
+1953-05-10,santa-fe,atletico-nacional,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 04
+1953-05-10,deportes-quindio,sporting-colombia,8,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 04
+1953-05-17,atletico-nacional,deportivo-cali,1,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 05
+1953-05-17,boca-juniors-de-cali,junior-barranquilla,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 05
+1953-05-17,cucuta-deportivo,union-magdalena,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 05
+1953-05-17,millonarios,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 05
+1953-05-17,deportes-quindio,atletico-bucaramanga,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 05
+1953-05-17,sporting-colombia,deportivo-pereira,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 05
+1953-05-24,atletico-bucaramanga,sporting-colombia,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 06
+1953-05-24,junior-barranquilla,atletico-nacional,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 06
+1953-05-24,cucuta-deportivo,deportes-quindio,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 06
+1953-05-24,deportivo-cali,millonarios,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 06
+1953-05-24,santa-fe,deportivo-pereira,5,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 06
+1953-05-24,union-magdalena,boca-juniors-de-cali,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 06; replay ordered by DIMAYOR after Boca Juniors protested it could not field Fernando Rengifo - the first game ended 3-1 to Unión Magdalena and was annulled
+1953-05-31,atletico-bucaramanga,santa-fe,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 07
+1953-05-31,junior-barranquilla,union-magdalena,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 07
+1953-05-31,atletico-nacional,sporting-colombia,7,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 07
+1953-05-31,deportivo-pereira,cucuta-deportivo,4,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 07
+1953-05-31,millonarios,boca-juniors-de-cali,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 07
+1953-05-31,deportes-quindio,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 07
+1953-06-07,junior-barranquilla,sporting-colombia,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 08
+1953-06-07,boca-juniors-de-cali,atletico-nacional,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 08
+1953-06-07,cucuta-deportivo,millonarios,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 08
+1953-06-07,deportivo-pereira,atletico-bucaramanga,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 08
+1953-06-07,santa-fe,deportes-quindio,3,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 08
+1953-06-07,union-magdalena,deportivo-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 08
+1953-06-14,atletico-bucaramanga,junior-barranquilla,2,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 09
+1953-06-14,atletico-nacional,deportivo-pereira,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 09
+1953-06-14,cucuta-deportivo,deportivo-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 09
+1953-06-14,santa-fe,boca-juniors-de-cali,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 09
+1953-06-14,sporting-colombia,millonarios,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 09
+1953-06-14,union-magdalena,deportes-quindio,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 09
+1953-06-21,boca-juniors-de-cali,atletico-bucaramanga,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 10
+1953-06-21,deportivo-cali,santa-fe,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 10
+1953-06-21,deportivo-pereira,junior-barranquilla,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 10
+1953-06-21,millonarios,union-magdalena,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 10
+1953-06-21,deportes-quindio,atletico-nacional,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 10
+1953-06-21,sporting-colombia,cucuta-deportivo,4,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 10
+1953-06-27,junior-barranquilla,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 11
+1953-06-27,atletico-nacional,cucuta-deportivo,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 11
+1953-06-27,boca-juniors-de-cali,sporting-colombia,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 11
+1953-06-27,deportivo-pereira,deportes-quindio,3,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 11
+1953-06-27,millonarios,atletico-bucaramanga,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 11
+1953-06-27,union-magdalena,santa-fe,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 11
+1953-07-26,atletico-nacional,atletico-bucaramanga,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 12
+1953-07-26,boca-juniors-de-cali,cucuta-deportivo,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 12
+1953-07-26,santa-fe,junior-barranquilla,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 12
+1953-07-26,deportes-quindio,millonarios,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 12
+1953-07-26,sporting-colombia,deportivo-cali,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 12
+1953-07-26,union-magdalena,deportivo-pereira,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 12
+1953-08-01,junior-barranquilla,deportes-quindio,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 13
+1953-08-01,cucuta-deportivo,santa-fe,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 13
+1953-08-01,deportivo-cali,atletico-bucaramanga,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 13; awarded (WO), printed score 1-0"
+1953-08-01,deportivo-pereira,boca-juniors-de-cali,1,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 13
+1953-08-01,millonarios,atletico-nacional,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 13
+1953-08-01,sporting-colombia,union-magdalena,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 13
+1953-08-16,atletico-bucaramanga,cucuta-deportivo,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 14; awarded (WO), printed score 0-1"
+1953-08-16,junior-barranquilla,millonarios,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 14
+1953-08-16,atletico-nacional,union-magdalena,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 14
+1953-08-16,deportivo-pereira,deportivo-cali,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 14
+1953-08-16,santa-fe,sporting-colombia,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 14
+1953-08-16,deportes-quindio,boca-juniors-de-cali,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 14
+1953-08-23,atletico-nacional,santa-fe,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 15
+1953-08-23,boca-juniors-de-cali,deportivo-cali,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 15
+1953-08-23,cucuta-deportivo,junior-barranquilla,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 15
+1953-08-23,millonarios,deportivo-pereira,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 15
+1953-08-23,sporting-colombia,deportes-quindio,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 15
+1953-08-23,union-magdalena,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 15
+1953-08-30,atletico-bucaramanga,deportes-quindio,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 16; awarded (WO), printed score 0-1"
+1953-08-30,junior-barranquilla,boca-juniors-de-cali,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 16
+1953-08-30,deportivo-cali,atletico-nacional,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 16
+1953-08-30,deportivo-pereira,sporting-colombia,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 16
+1953-08-30,santa-fe,millonarios,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 16
+1953-08-30,union-magdalena,cucuta-deportivo,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 16
+1953-09-06,atletico-nacional,junior-barranquilla,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 17
+1953-09-06,boca-juniors-de-cali,union-magdalena,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 17
+1953-09-06,deportivo-pereira,santa-fe,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 17
+1953-09-06,millonarios,deportivo-cali,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 17
+1953-09-06,deportes-quindio,cucuta-deportivo,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 17
+1953-09-06,sporting-colombia,atletico-bucaramanga,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 17; awarded (WO), printed score 1-0"
+1953-09-13,boca-juniors-de-cali,millonarios,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 18
+1953-09-13,cucuta-deportivo,deportivo-pereira,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 18
+1953-09-13,deportivo-cali,deportes-quindio,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 18
+1953-09-13,santa-fe,atletico-bucaramanga,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 18; awarded (WO), printed score 1-0"
+1953-09-13,sporting-colombia,atletico-nacional,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 18
+1953-09-13,union-magdalena,junior-barranquilla,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 18
+1953-09-20,atletico-bucaramanga,deportivo-pereira,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 19; awarded (WO), printed score 0-1"
+1953-09-20,atletico-nacional,boca-juniors-de-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 19
+1953-09-20,deportivo-cali,union-magdalena,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 19
+1953-09-20,millonarios,cucuta-deportivo,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 19
+1953-09-20,deportes-quindio,santa-fe,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 19; awarded (WO) to Santa Fe by DIMAYOR as Quindío refused to play the game Santa Fe offered as a friendly because it lacked its players' registration cards, printed score 1-0 to Quindío"
+1953-09-20,sporting-colombia,junior-barranquilla,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 19
+1953-09-29,junior-barranquilla,atletico-bucaramanga,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 20; awarded (WO), printed score 1-0"
+1953-09-29,boca-juniors-de-cali,santa-fe,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 20
+1953-09-29,deportivo-cali,cucuta-deportivo,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 20
+1953-09-29,deportivo-pereira,atletico-nacional,4,7,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 20
+1953-09-29,millonarios,sporting-colombia,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 20
+1953-09-29,deportes-quindio,union-magdalena,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 20
+1953-10-04,atletico-bucaramanga,boca-juniors-de-cali,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 21; awarded (WO), printed score 0-1"
+1953-10-04,junior-barranquilla,deportivo-pereira,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 21
+1953-10-04,atletico-nacional,deportes-quindio,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 21
+1953-10-04,cucuta-deportivo,sporting-colombia,6,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 21
+1953-10-04,santa-fe,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 21
+1953-10-04,union-magdalena,millonarios,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 21
+1953-10-11,atletico-bucaramanga,millonarios,,,,"SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 22; awarded (WO), printed score 0-1"
+1953-10-11,cucuta-deportivo,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 22
+1953-10-11,deportivo-cali,junior-barranquilla,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 22
+1953-10-11,santa-fe,union-magdalena,7,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 22
+1953-10-11,deportes-quindio,deportivo-pereira,7,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 22
+1953-10-11,sporting-colombia,boca-juniors-de-cali,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1953;Fecha 22
