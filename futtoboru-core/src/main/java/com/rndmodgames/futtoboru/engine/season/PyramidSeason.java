@@ -33,6 +33,11 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * ({@link #playoffEntrants}, {@link #bracketRound}), ties settled by {@link #tieWinner} through C2-10's
  * {@link TieResolver}, and the per-link {@code blocking} flag ({@link Link#blocks()}). {@link TestMatches} is the
  * adapter for England's level 1/2 link: test matches 1893-98 and automatic moves from 1898, both read from the data.
+ * <p>
+ * C2-09 adds the votes: a link's {@code exit} list ({@code reElection}: {@link ReElectionRule#ofPyramid} for a
+ * division with no rule of its own; {@code election}: {@link #electionMembers}; {@code expand}: {@link #expandTarget}),
+ * a level's {@code formedBy} ({@link Formation}) and a pyramid's {@code lapses} ({@link Lapse}). {@link SecondDivision}
+ * is the adapter for the 1892 founding meeting.
  */
 public final class PyramidSeason {
 
@@ -54,10 +59,16 @@ public final class PyramidSeason {
      */
     public record Mechanism(String kind, Integer count, Integer perGroup, String by, Integer pairs, String pairing,
             Integer legs, List<String> tie, List<Integer> places, List<Integer> upperPlaces, String format,
-            Boolean blocking, String eraKey) {
+            Boolean blocking, String eraKey, String body, Integer chairs, Integer targetSize, List<String> fillFrom) {
 
         public Mechanism(String kind, Integer count, Integer perGroup, String by) {
-            this(kind, count, perGroup, by, null, null, null, List.of(), List.of(), List.of(), null, null, null);
+            this(kind, count, perGroup, by, null, null, null, List.of(), List.of(), List.of(), null, null, null, null,
+                    null, null, List.of());
+        }
+
+        /** C2-09: true when this mechanism's empty chairs are also filled from the clubs of {@code kind}. */
+        public boolean fillsFrom(String kind) {
+            return fillFrom != null && fillFrom.contains(kind);
         }
 
         static Mechanism parse(JsonValue v) {
@@ -66,7 +77,8 @@ public final class PyramidSeason {
                     v.getString("by", null), integer(v, "pairs"), v.getString("pairing", null), integer(v, "legs"),
                     strings(v.get("tie")), ints(v.get("places")), ints(v.get("upperPlaces")),
                     v.getString("format", null), b != null && b.isBoolean() ? b.asBoolean() : null,
-                    v.getString("eraKey", null));
+                    v.getString("eraKey", null), v.getString("body", null), integer(v, "chairs"),
+                    integer(v, "targetSize"), strings(v.get("fillFrom")));
         }
 
         private static Integer integer(JsonValue v, String field) {
@@ -120,7 +132,17 @@ public final class PyramidSeason {
      * A link between two levels: the seasons it holds ({@code from}..{@code until}, start years, inclusive; until
      * {@link Integer#MAX_VALUE} when open), the levels (an exit link has no upper) and its mechanisms.
      */
-    public record Link(int from, int until, Integer upper, Integer lower, List<Mechanism> up, List<Mechanism> down) {
+    public record Link(int from, int until, Integer upper, Integer lower, List<Mechanism> up, List<Mechanism> down,
+            List<Mechanism> exit) {
+
+        public Link(int from, int until, Integer upper, Integer lower, List<Mechanism> up, List<Mechanism> down) {
+            this(from, until, upper, lower, up, down, List.of());
+        }
+
+        /** C2-09: the first {@code exit} mechanism of this kind (a vote at the level's foot), or null */
+        public Mechanism exit(String kind) {
+            return first(exit, kind);
+        }
 
         public boolean holdsIn(int year) {
             return year >= from && year <= until;
@@ -186,7 +208,7 @@ public final class PyramidSeason {
             JsonValue lower = v.get("lower");
             return new Link(from, until, upper != null && upper.isNumber() ? upper.asInt() : null,
                     lower != null && lower.isNumber() ? lower.asInt() : null, mechanisms(v.get("up")),
-                    mechanisms(v.get("down")));
+                    mechanisms(v.get("down")), mechanisms(v.get("exit")));
         }
 
         private static List<Mechanism> mechanisms(JsonValue list) {
@@ -383,6 +405,144 @@ public final class PyramidSeason {
     /** How many clubs a {@code playoff} sends up ({@code count}, default 1). */
     public static int playoffWinners(Mechanism playoff) {
         return playoff != null && playoff.count() != null ? playoff.count() : 1;
+    }
+
+    // ------------------------------------------------------------------------------------ votes, formation, lapses
+
+    /**
+     * C2-09: a level record's {@code formedBy}: how a division comes to be. {@code data} (a founded league),
+     * {@code vote} (the 1892 Second Division: the body's {@code election} fills its chairs and it forms only with
+     * {@code minimumClubs} members, else it waits a year) or {@code replaces} (it takes over another division).
+     */
+    public record Formation(String kind, Integer minimumClubs, String replaces) {
+
+        static Formation parse(JsonValue v) {
+            if (v == null || !v.isObject()) {
+                return null;
+            }
+            return new Formation(v.getString("kind", null), Mechanism.integer(v, "minimumClubs"),
+                    v.getString("replaces", null));
+        }
+
+        public boolean byVote() {
+            return "vote".equals(kind);
+        }
+    }
+
+    /**
+     * C2-09: a pyramid's {@code lapses} entry: a division or feeder league that lapses when fewer than
+     * {@code minimumClubs} clubs are left in it after the meetings (the Alliance in 1892, F6), in the seasons
+     * {@code from}..{@code until}.
+     */
+    public record Lapse(String division, Integer minimumClubs, int from, int until) {
+
+        public boolean holdsIn(int year) {
+            return year >= from && year <= until;
+        }
+
+        static Lapse parse(JsonValue v) {
+            return new Lapse(v.getString("division", null), Mechanism.integer(v, "minimumClubs"),
+                    seasonYear(v.getString("from", null), Integer.MIN_VALUE),
+                    seasonYear(v.getString("until", null), Integer.MAX_VALUE));
+        }
+    }
+
+    /**
+     * C2-09: the pyramid's link whose {@code exit} (the vote at the foot of {@code level}) has a mechanism of this
+     * kind ({@code reElection}, {@code election}, {@code expand}) in the season starting in {@code year}, or null.
+     */
+    public static Link exitLink(String pyramidId, int level, int year, String kind) {
+        return exitLink(Pyramids.links(pyramidId), level, year, kind);
+    }
+
+    static Link exitLink(List<Link> links, int level, int year, String kind) {
+        for (Link l : links) {
+            if (l.lower() != null && l.lower() == level && l.holdsIn(year) && l.exit(kind) != null) {
+                return l;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * C2-09: the {@code expand} mechanism that sizes {@code level} in the season starting in {@code year}: an
+     * {@code exit} expand of a link whose lower level it is, else an {@code up} expand of a link whose upper level it
+     * is; null when the data has none.
+     */
+    static Mechanism expandOf(List<Link> links, int level, int year) {
+        Link exit = exitLink(links, level, year, "expand");
+        if (exit != null) {
+            return exit.exit("expand");
+        }
+        for (Link l : links) {
+            if (l.upper() != null && l.upper() == level && l.holdsIn(year) && l.up("expand") != null) {
+                return l.up("expand");
+            }
+        }
+        return null;
+    }
+
+    /** C2-09: the size an {@code expand} gives a level: the era's value when it has one, else its targetSize. */
+    public static Integer expandTarget(List<Link> links, int level, int year, Integer eraValue) {
+        Mechanism m = expandOf(links, level, year);
+        if (m == null) {
+            return eraValue;
+        }
+        return size(m, eraValue, m.targetSize() != null ? m.targetSize() : 0);
+    }
+
+    /** C2-09: the members a {@code formedBy: vote} division needs: the data's, else the rule file's, else fallback. */
+    public static int minimumClubs(Formation f, Integer fromRule, int fallback) {
+        if (f != null && f.minimumClubs() != null) {
+            return f.minimumClubs();
+        }
+        return fromRule != null ? fromRule : fallback;
+    }
+
+    /** C2-09: true when a {@code formedBy: vote} division forms with this many members (else it waits a year). */
+    public static boolean forms(int members, int minimumClubs) {
+        return members >= minimumClubs;
+    }
+
+    /** C2-09: the club count under which a league lapses: the data's, else the rule file's, else fallback. */
+    public static int lapseMinimum(Lapse l, Integer fromRule, int fallback) {
+        if (l != null && l.minimumClubs() != null) {
+            return l.minimumClubs();
+        }
+        return fromRule != null ? fromRule : fallback;
+    }
+
+    /** C2-09: true when a league with this many clubs left lapses. */
+    public static boolean lapses(int clubsLeft, int minimumClubs) {
+        return clubsLeft < minimumClubs;
+    }
+
+    /**
+     * C2-09: an {@code election}'s members: the clubs the ballot elected (all of them), then, when the mechanism
+     * {@code fillFrom}s {@code reElection} (or there is no data), the retiring clubs no ballot took, in table order,
+     * until {@code chairs} are full. Only {@code eligible} clubs count (in the game, not already in the upper level).
+     * The same for the player's club and the AI's (D31).
+     */
+    public static <T> List<T> electionMembers(Mechanism election, List<T> elected, List<T> retiring, int chairs,
+            java.util.function.Predicate<T> eligible) {
+        List<T> out = new ArrayList<>();
+        for (T t : elected != null ? elected : List.<T>of()) {
+            if (t != null && !out.contains(t) && eligible.test(t)) {
+                out.add(t);
+            }
+        }
+        if (election != null && !election.fillsFrom("reElection")) {
+            return out;
+        }
+        for (T t : retiring != null ? retiring : List.<T>of()) {
+            if (out.size() >= chairs) {
+                break;
+            }
+            if (t != null && !out.contains(t) && eligible.test(t)) {
+                out.add(t);
+            }
+        }
+        return out;
     }
 
     // ------------------------------------------------------------------------------------------------ auto

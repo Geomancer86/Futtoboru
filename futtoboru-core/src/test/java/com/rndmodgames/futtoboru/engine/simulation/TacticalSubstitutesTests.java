@@ -34,7 +34,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 
 /**
- * SUB-07 (D73, ERA_RULES_1946_1966 6.2 ANY, 6.4 AI use): tactical substitutes from 1966-67. The trainer's plan from
+ * SUB-07 (D73, ERA_RULES_1946_1966 6.2 ANY, 6.4 AI use): tactical substitutes from 1967-68 (RP-18). The trainer's plan from
  * the half-time score (behind: a forward after 65'; one up: a defender after 80'; else a tired man after the hour),
  * the secretary's order at the interval accepted only under ANY, nothing before the rule, the foreigners-per-sheet
  * limit kept.
@@ -44,7 +44,7 @@ class TacticalSubstitutesTests {
     private static final InstantSubstitutes.Rule ANY = new InstantSubstitutes.Rule(SubstituteReason.ANY, 1);
     private static final InstantSubstitutes.Rule INJURY = new InstantSubstitutes.Rule(SubstituteReason.INJURY, 1);
     private static final LocalDateTime BEFORE_ANY = LocalDateTime.of(1966, 4, 30, 15, 0);
-    private static final LocalDateTime FROM_ANY = LocalDateTime.of(1966, 9, 3, 15, 0);
+    private static final LocalDateTime FROM_ANY = LocalDateTime.of(1967, 9, 2, 15, 0);
     private static final String LEAGUE = "football-league";
 
     @AfterEach
@@ -156,7 +156,7 @@ class TacticalSubstitutesTests {
                 null, InstantSubstitutes.Quota.NONE, () -> {
                     throw new AssertionError("no draw before ANY");
                 }));
-        // the shipped data: the Football League's injury rule in 1965-66, any reason from 1966-67
+        // the shipped data: the Football League's injury rule in 1965-66, any reason from 1967-68 (RP-18)
         EraTestOverride.load(shipped());
         assertEquals(SubstituteReason.INJURY, InstantSubstitutes.rule(BEFORE_ANY.toLocalDate(), LEAGUE).reason());
         assertEquals(SubstituteReason.ANY, InstantSubstitutes.rule(FROM_ANY.toLocalDate(), LEAGUE).reason());
@@ -176,7 +176,7 @@ class TacticalSubstitutesTests {
             assertEquals(noBench, withBench, "before ANY no tactical change, seed " + seed);
             assertTrue(withBench.substitutions().isEmpty());
         }
-        // 1966-67: the tired man is changed by the trainer
+        // 1967-68: the tired man is changed by the trainer
         MatchOutcome later = engine.play(fixture("c", club, away, FROM_ANY, sheet, awaySheet),
                 RandomSource.seeded(3).fork("match:c"));
         assertTrue(later.substitutions().stream().anyMatch(s -> s.getReason() == Substitution.Reason.TACTICAL),

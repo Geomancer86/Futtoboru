@@ -83,7 +83,9 @@ class EnglandEra1946Tests {
                 "football-league");
         assertEquals(1, PostwarRules.substitutesNamed(third));
 
-        assertEquals(SubstituteReason.ANY, PostwarRules.substituteReason(league(p, LocalDate.of(1966, 9, 3))));
+        // RP-18: 1966-67 kept the injury rule; any reason from 1967-68
+        assertEquals(SubstituteReason.INJURY, PostwarRules.substituteReason(league(p, LocalDate.of(1966, 9, 3))));
+        assertEquals(SubstituteReason.ANY, PostwarRules.substituteReason(league(p, LocalDate.of(1967, 9, 2))));
     }
 
     @Test

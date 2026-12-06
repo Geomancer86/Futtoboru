@@ -18,7 +18,8 @@ class FitPaneScreensLayoutTest extends SaveScreenHarness {
 
     private static final int[][] FIT_SIZES = { { 960, 540 }, { 1280, 720 } };
     private static final GameScreenId[] SCREENS = { GameScreenId.HOME, GameScreenId.MAIN_SQUAD, GameScreenId.SCHEDULE,
-            GameScreenId.FINANCES, GameScreenId.CANDIDATES, GameScreenId.JOB_BOARD, GameScreenId.COMMITTEE };
+            GameScreenId.FINANCES, GameScreenId.CANDIDATES, GameScreenId.JOB_BOARD, GameScreenId.COMMITTEE,
+            GameScreenId.TRAINING };
 
     @Test
     void theMostUsedScreensFitThePanel() {

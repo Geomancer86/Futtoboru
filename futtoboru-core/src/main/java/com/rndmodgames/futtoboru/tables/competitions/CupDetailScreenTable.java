@@ -360,7 +360,7 @@ public class CupDetailScreenTable extends VisTable {
     }
 
     private static VisLabel cell(String text, int align, com.badlogic.gdx.graphics.Color colour) {
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text);
         l.setAlignment(align);
         if (colour != null) {
             l.setColor(colour);

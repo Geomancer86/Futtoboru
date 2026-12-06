@@ -102,6 +102,11 @@ public final class CommitteeView {
             return summer;
         }
 
+        /** FIX-LINDEBT2: true when the committee keeps this professional on expenses only (the books carry no wage) */
+        public boolean onExpenses() {
+            return release == null && !contract.isAmateur() && wage != null && wage.signum() == 0;
+        }
+
         /** True when the means cut lowered the offer */
         public boolean cut() {
             return wage != null && offeredBeforeCut != null && wage.compareTo(offeredBeforeCut) < 0;
@@ -230,7 +235,9 @@ public final class CommitteeView {
             offered = offered.add(c.wage);
         }
         BigDecimal spent = spent(club, undecided);
-        if (means != null && !offers.isEmpty()) {
+        if (StartingTerms.booksBare(club, season + 1, day)) {
+            onExpenses(offers); // FIX-LINDEBT2: the books carry no wage: kept on expenses only
+        } else if (means != null && !offers.isEmpty()) {
             cutToMeans(offers, means.subtract(spent), offered);
         }
         return new CommitteeView(choices, band, means, spent.add(offered), kept);
@@ -315,6 +322,35 @@ public final class CommitteeView {
             c.setOfferedWage(wage);
         }
         return cut;
+    }
+
+    /**
+     * FIX-LINDEBT2 (D31): the committee keeps these professionals on amateur terms, expenses only ({@link
+     * StartingTerms#booksBare}): offered no wage and no summer pay, which the rollover renews as an amateur engagement.
+     */
+    private static void onExpenses(List<Choice> offers) {
+        for (Choice c : offers) {
+            c.wage = BigDecimal.ZERO;
+            c.summer = BigDecimal.ZERO;
+        }
+    }
+
+    /**
+     * FIX-LINDEBT2 (D31): the trainer's offers of an AI club whose books carry no wage ({@link
+     * StartingTerms#booksBare}) go out on expenses only, as {@link #onExpenses(List)} does for the committee's own.
+     *
+     * @return how many professionals' offers were turned to expenses only
+     */
+    static int toExpenses(List<PlayerContract> offered) {
+        int turned = 0;
+        for (PlayerContract c : offered) {
+            if (c != null && !c.isAmateur()) {
+                c.setOfferedWage(BigDecimal.ZERO);
+                c.setOfferedSummerWage(BigDecimal.ZERO);
+                turned++;
+            }
+        }
+        return turned;
     }
 
     /** The same share less for every offer (no draw), never below {@link StartingTerms#MIN_WAGE_SHILLINGS} */
