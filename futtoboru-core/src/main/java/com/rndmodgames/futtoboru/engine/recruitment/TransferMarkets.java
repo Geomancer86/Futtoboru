@@ -1,0 +1,207 @@
+package com.rndmodgames.futtoboru.engine.recruitment;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
+
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/**
+ * TRF-02 (D73, TRANSFERS_ABROAD 2.1): the transfer market's rules per country, a dated data file
+ * ({@code gamedata/core/transfers/markets.json}, spec {@code transfer_market}): each row holds from its {@code from} day
+ * until the country's next row. A country without a row (or a day before its first) trades under England's market,
+ * which is what every club did before TRF-02, so play is unchanged.
+ * <p>
+ * A row names the holding system, the amateur status, the opening-fee scale, the foreign-player rule and, for rules
+ * that are already dated era events (retain and transfer, the fee cap, the maximum wage), a <b>pointer</b> to the era
+ * parameter and the competition whose events set it: {@code TransferFees} and {@code WageCap} read those through the
+ * pointer, so England's values come from the same events as before.
+ */
+public final class TransferMarkets {
+
+    /** the default market's country (a data id) */
+    public static final String DEFAULT_COUNTRY = "england";
+    public static final String RESOURCE = "gamedata/core/transfers/markets.json";
+    public static final String SPEC = "transfer_market";
+
+    /** One dated row of a country's market. Null pointers: no such rule. */
+    public record Market(String id, String country, LocalDate from, String system, String amateur,
+            String eraCompetition, String retainParam, String feeCapParam, String wageCapParam, double feeWeeks,
+            double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
+            List<String> foreignCounts, String confidence) {
+
+        /** @return true when the system lets a club hold a man (not FREE, not strictly amateur) */
+        public boolean holdingSystem() {
+            return !"FREE".equals(system) && !"STRICT".equals(amateur);
+        }
+
+        /** @return true when no new foreign player may be registered */
+        public boolean foreignClosed() {
+            return "CLOSED".equals(foreignImport);
+        }
+    }
+
+    private static GameData cachedFor;
+    private static Map<String, List<Market>> cached;
+    private static Map<String, List<Market>> classpath;
+
+    private TransferMarkets() {
+    }
+
+    /** The markets of the loaded game data (the shipped file without one), by country, each by day. */
+    public static synchronized Map<String, List<Market>> all() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        if (data != null) {
+            if (data != cachedFor) {
+                List<Market> rows = new ArrayList<>();
+                for (DataRecord r : data.records(SPEC, null)) {
+                    rows.add(read(r::raw));
+                }
+                cached = index(rows);
+                cachedFor = data;
+            }
+            if (!cached.isEmpty()) {
+                return cached;
+            }
+        }
+        if (classpath == null) {
+            classpath = parse(readResource());
+        }
+        return classpath;
+    }
+
+    /** @return the markets of a JSON list of {@code transfer_market} rows, by country, each by day */
+    public static Map<String, List<Market>> parse(String json) {
+        List<Market> rows = new ArrayList<>();
+        if (json != null) {
+            for (JsonValue v = new JsonReader().parse(json).child; v != null; v = v.next) {
+                JsonValue row = v;
+                rows.add(read(f -> {
+                    JsonValue x = row.get(f);
+                    return x == null || x.isNull() ? null : x;
+                }));
+            }
+        }
+        return index(rows);
+    }
+
+    /** @return the row of {@code country} (a data id) in force on {@code day}, or null when it has none yet */
+    public static Market of(Map<String, List<Market>> markets, String country, LocalDate day) {
+        List<Market> rows = country == null || day == null ? null : markets.get(country);
+        Market at = null;
+        for (Market m : rows == null ? List.<Market>of() : rows) {
+            if (m.from().isAfter(day)) {
+                break;
+            }
+            at = m;
+        }
+        return at;
+    }
+
+    /** @return {@code country}'s row on {@code day}, else England's (the default market) */
+    public static Market at(Map<String, List<Market>> markets, String country, LocalDate day) {
+        Market m = of(markets, country, day);
+        if (m == null) {
+            m = of(markets, DEFAULT_COUNTRY, day);
+        }
+        if (m == null) { // a day before England's first row: its first row
+            List<Market> england = markets.get(DEFAULT_COUNTRY);
+            m = england == null || england.isEmpty() ? null : england.get(0);
+        }
+        if (m == null) {
+            throw new IllegalStateException("no `" + DEFAULT_COUNTRY + "` row in " + RESOURCE);
+        }
+        return m;
+    }
+
+    /** @return the market of {@code country} (a data id, null for the default) on {@code day} in the loaded data */
+    public static Market at(String country, LocalDate day) {
+        return at(all(), country, day);
+    }
+
+    /** @return England's market on {@code day} (the default) */
+    public static Market england(LocalDate day) {
+        return at(DEFAULT_COUNTRY, day);
+    }
+
+    /** @return the market a club trades under on {@code day}: its country's, else England's */
+    public static Market forClub(Club club, LocalDate day) {
+        Country c = club != null ? club.getCountry() : null;
+        return at(c != null ? c.getDataId() : null, day);
+    }
+
+    // ------------------------------------------------------------------------------------------------ reading
+
+    private static Market read(Function<String, JsonValue> f) {
+        return new Market(str(f, "id"), str(f, "country"), LocalDate.parse(str(f, "from")), str(f, "system"),
+                str(f, "amateur") != null ? str(f, "amateur") : "NONE", str(f, "eraCompetition"),
+                str(f, "retainParam"), str(f, "feeCapParam"), str(f, "wageCapParam"), num(f, "feeWeeks"),
+                num(f, "feeSpan"), str(f, "deadline"),
+                str(f, "foreignImport") != null ? str(f, "foreignImport") : "OPEN", integer(f, "foreignYears"),
+                integer(f, "foreignQuota"), strs(f, "foreignCounts"), str(f, "confidence"));
+    }
+
+    private static String str(Function<String, JsonValue> f, String field) {
+        JsonValue v = f.apply(field);
+        return v == null ? null : v.asString();
+    }
+
+    private static double num(Function<String, JsonValue> f, String field) {
+        JsonValue v = f.apply(field);
+        return v == null ? 0 : v.asDouble();
+    }
+
+    private static Integer integer(Function<String, JsonValue> f, String field) {
+        JsonValue v = f.apply(field);
+        return v == null ? null : v.asInt();
+    }
+
+    private static List<String> strs(Function<String, JsonValue> f, String field) {
+        JsonValue v = f.apply(field);
+        List<String> out = new ArrayList<>();
+        for (JsonValue s = v == null ? null : v.child; s != null; s = s.next) {
+            out.add(s.asString());
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    private static Map<String, List<Market>> index(List<Market> rows) {
+        Map<String, List<Market>> by = new HashMap<>();
+        for (Market m : rows) {
+            by.computeIfAbsent(m.country(), k -> new ArrayList<>()).add(m);
+        }
+        Map<String, List<Market>> out = new HashMap<>();
+        by.forEach((k, v) -> {
+            v.sort(Comparator.comparing(Market::from));
+            out.put(k, Collections.unmodifiableList(v));
+        });
+        return Collections.unmodifiableMap(out);
+    }
+
+    private static String readResource() {
+        ClassLoader cl = Thread.currentThread().getContextClassLoader();
+        if (cl == null) {
+            cl = TransferMarkets.class.getClassLoader();
+        }
+        try (InputStream in = cl.getResourceAsStream(RESOURCE)) {
+            return in == null ? null : new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            return null;
+        }
+    }
+}

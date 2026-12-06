@@ -541,6 +541,15 @@ optional `minorUnits`/`display` after it; `to` the money itself with ratio 1 = a
 `sources`, `confidence`. A country row may carry dated `currencies: [{currency, from, until}]` (in order, no overlap,
 only the first open at the start and the last open at the end); `currencyPerPound`/`goldPerPound` stay read for old data.
 
+## Transfer markets (TRF-02, D73)
+`core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
+country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
+trades under `england`'s, which must exist. Fields: `system` (`FREE`/`RETAIN_1893`/`RETAIN_1963`/`PASE`/
+`LIFE_CONTRACT`/`STATE`), `amateur` (`NONE`/`STRICT`/`STATE`; `STRICT` needs `FREE`), `feeWeeks`/`feeSpan` (a rival's
+opening fee in weeks of the offered wage), `deadline` (MM-DD), `foreignImport` (`OPEN`/`RESIDENCY` + `foreignYears`/
+`QUOTA` + `foreignQuota`/`CLOSED`), `foreignCounts`. Rules that are era events stay there: `retainParam`,
+`feeCapParam`, `wageCapParam` name a `league.*` era parameter, read for `eraCompetition` (`TransferFees`, `WageCap`).
+
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
 `docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files

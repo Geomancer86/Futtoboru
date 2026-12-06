@@ -9,7 +9,6 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
-import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -31,13 +30,21 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@link #FEE_WEEKS} x (1 + {@link #FEE_SPAN}) weeks of the wage offered), how far a rival stretches to an asked fee
  * ({@link #RIVAL_STRETCH}), the secretary's ask step ({@link #ASK_STEP}), and that a held man signs the terms he
  * refused (the alternative, leaving League football, is not modelled).
+ * <p>
+ * TRF-02 (D73): the parameter names, the competition they are read for and the opening-fee scale come from the
+ * market rows of {@link TransferMarkets} ({@code transfers/markets.json}); the day-only methods read England's (the
+ * default market), the club methods the club's country's. England's row points at the same era parameters as before,
+ * so every value is unchanged.
  */
 public final class TransferFees {
 
     public static final String PARAM_RETAIN = "league.retainAndTransfer";
     public static final String PARAM_CAP = "league.transferFeeCap";
 
-    /** a rival's opening fee is this many weeks of the wage it offers him, up to (1 + span) times it (placeholder) */
+    /**
+     * England's opening fee: this many weeks of the wage the rival offers, up to (1 + span) times it (placeholder);
+     * the value in use is the market row's {@code feeWeeks} / {@code feeSpan} (TRF-02)
+     */
     static final int FEE_WEEKS = 20;
     static final double FEE_SPAN = 0.5;
     /** a rival pays an asked fee up to this many times its opening offer (placeholder) */
@@ -51,32 +58,51 @@ public final class TransferFees {
     public static final String NO_FEE = "fee_none";
 
     private static final int PENCE_A_POUND = 240;
-    private static final Map<EraProfile, Map<LocalDate, EraProfile.Resolved>> CACHE = new ConcurrentHashMap<>();
+    private static final Map<EraProfile, Map<String, Map<LocalDate, EraProfile.Resolved>>> CACHE =
+            new ConcurrentHashMap<>();
 
     private TransferFees() {
     }
 
-    private static EraProfile.Resolved at(LocalDate day) {
-        EraProfile profile = EraRules.profile();
-        return CACHE.computeIfAbsent(profile, p -> new ConcurrentHashMap<>())
-                .computeIfAbsent(day, d -> profile.at(d, null, Leagues.FOOTBALL_LEAGUE));
+    /** England's market on {@code day} (TRF-02: the default market; its era scope is the Football League) */
+    private static TransferMarkets.Market england(LocalDate day) {
+        return TransferMarkets.england(day);
     }
 
     /** @return true when the League holds a man's registration on {@code day} (retain and transfer, 1893) */
     public static boolean retainAndTransfer(LocalDate day) {
-        if (day == null) {
+        return day != null && holds(england(day), day);
+    }
+
+    /** TRF-02: true when {@code market} lets a club hold a man on {@code day} (its pointer, else its system) */
+    static boolean holds(TransferMarkets.Market market, LocalDate day) {
+        if (!market.holdingSystem()) {
             return false;
         }
-        EraProfile.Resolved r = at(day);
-        return r.has(PARAM_RETAIN) && r.getBoolean(PARAM_RETAIN);
+        if (market.retainParam() == null) {
+            return true;
+        }
+        EraProfile.Resolved r = era(market, day);
+        return r.has(market.retainParam()) && r.getBoolean(market.retainParam());
+    }
+
+    /** the era parameters of {@code market}'s competition on {@code day} (cached per profile, competition and day) */
+    private static EraProfile.Resolved era(TransferMarkets.Market market, LocalDate day) {
+        EraProfile profile = EraRules.profile();
+        String competition = market.eraCompetition();
+        return CACHE.computeIfAbsent(profile, p -> new ConcurrentHashMap<>())
+                .computeIfAbsent(competition == null ? "" : competition, c -> new ConcurrentHashMap<>())
+                .computeIfAbsent(day, d -> profile.at(d, null, competition));
     }
 
     /**
      * ARG-PLAY-3 (D71 Q4): the same for one club: never under a strictly amateur body ({@code Amateurism}), whose men
-     * are members free to leave, whatever the English rule of the day says.
+     * are members free to leave, whatever the English rule of the day says. TRF-02: the rule of the club's country's
+     * market (England's where its country has none).
      */
     public static boolean retainAndTransfer(com.rndmodgames.futtoboru.system.SaveGame game, Club club, LocalDate day) {
-        return retainAndTransfer(day) && !com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day);
+        return day != null && holds(TransferMarkets.forClub(club, day), day)
+                && !com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day);
     }
 
     /** ARG-PLAY-3: the rollover rule for one club (never under a strictly amateur body) */
@@ -91,14 +117,20 @@ public final class TransferFees {
 
     /** @return the League's transfer fee limit on {@code day} in pence, or null for none */
     public static Integer capPence(LocalDate day) {
-        if (day == null) {
+        return day == null ? null : capPence(england(day), day);
+    }
+
+    /** TRF-02: {@code market}'s transfer fee limit on {@code day} in pence, or null for none */
+    static Integer capPence(TransferMarkets.Market market, LocalDate day) {
+        String param = market.feeCapParam();
+        if (param == null) {
             return null;
         }
-        EraProfile.Resolved r = at(day);
-        if (!r.has(PARAM_CAP)) {
+        EraProfile.Resolved r = era(market, day);
+        if (!r.has(param)) {
             return null;
         }
-        double pounds = r.getDouble(PARAM_CAP);
+        double pounds = r.getDouble(param);
         return pounds > 0 ? (int) Math.round(pounds * PENCE_A_POUND) : null;
     }
 
@@ -120,7 +152,8 @@ public final class TransferFees {
      */
     public static int openingFeePence(Club rival, Long man, int weeklyPence, LocalDate day, RandomSource root) {
         RandomSource rng = root.fork("recruit:fee:" + CandidateSources.clubKey(rival) + ":" + man + ":" + day);
-        double weeks = FEE_WEEKS * (1 + FEE_SPAN * rng.nextDouble());
+        TransferMarkets.Market market = TransferMarkets.forClub(rival, day); // TRF-02: the buyer's fee scale
+        double weeks = market.feeWeeks() * (1 + market.feeSpan() * rng.nextDouble());
         int pounds = Math.max(1, (int) Math.round(weeklyPence * weeks / PENCE_A_POUND));
         return clamp(pounds * PENCE_A_POUND, day);
     }
