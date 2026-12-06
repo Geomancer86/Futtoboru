@@ -368,8 +368,15 @@ class FullSeasonTests extends BaseTest {
                 .CommitteeManager.MSG_EXPECTATIONS.equals(m.getMessageType())).count();
         long reviews = first.save.getAllMessages().stream().filter(m -> com.rndmodgames.futtoboru.engine.committee
                 .CommitteeManager.MSG_REVIEW.equals(m.getMessageType())).count();
-        if (first.save.getCurrentClub() != null) {
-            assertEquals(2, expectations, "1888-89 and 1889-90");
+        Club own = first.save.getCurrentClub();
+        if (own != null) {
+            // FIX-FULLSEASON: re-pinned from 2 on purpose. CLUB-ARRIVALS (b2024ee5b @ 9ff6d361) brings Darwen and
+            // Sunderland Albion in at the 1 April 1889 handover; seed 1888 elects them on 28 April over Preston (bottom
+            // four) and Derby. A club outside the League sets its expectations on 1 August (readyForExpectations), after
+            // this run ends on 1 May: one letter then, two while the player's club stays in the League.
+            boolean stays = first.league.getLeagueClubs().contains(own);
+            assertEquals(stays ? 2 : 1, expectations, stays ? "1888-89 and 1889-90" : "1888-89 (voted out: 1 August next)");
+            assertEquals(stays ? 1889 : 1888, own.getCommittee().getSeasonYear().intValue());
         }
         assertEquals(1, reviews, "the 1888-89 review");
         assertEquals(committees(first), committees(second));

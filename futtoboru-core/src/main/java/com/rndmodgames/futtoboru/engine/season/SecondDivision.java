@@ -227,6 +227,10 @@ public final class SecondDivision {
             if (c != null) {
                 Leagues.join(game, league, c); // the one-league rule: it leaves the Alliance
                 first.getParticipantClubsIds().add(id);
+                if (app != null && game.getGameDate() != null) { // FIX-FULLSEASON (D31): formed after the rollover
+                    com.rndmodgames.futtoboru.engine.contracts.ContractManager.topUpJoiningClub(game, c,
+                            game.getGameDate().toLocalDate(), app.random().fork("second-division:join:" + year));
+                }
             }
         }
         first.setParticipantClubs(first.getParticipantClubsIds().size());

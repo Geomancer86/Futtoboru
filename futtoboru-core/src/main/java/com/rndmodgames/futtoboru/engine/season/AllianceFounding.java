@@ -511,6 +511,9 @@ public final class AllianceFounding {
             if (c != null) {
                 Leagues.join(save, league, c);
                 first.getParticipantClubsIds().add(id);
+                // FIX-FULLSEASON (D31): founded after the rollover, a member signs the men its new band needs
+                com.rndmodgames.futtoboru.engine.contracts.ContractManager.topUpJoiningClub(save, c, now.toLocalDate(),
+                        game.random().fork("alliance:join:" + year));
             }
         }
         first.setParticipantClubs(first.getParticipantClubsIds().size());
