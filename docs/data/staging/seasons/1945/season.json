@@ -9,7 +9,11 @@
   ],
   "countries": [
     "uruguay",
-    "argentina"
+    "argentina",
+    "brazil",
+    "chile",
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -59,6 +63,107 @@
           "https://www.rsssf.org/tablesa/arg45.html"
         ],
         "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1945.htm",
+          "notes": "First match printed 1945-04-01 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1945.htm",
+          "notes": "Last match printed 1945-11-18 within the year (latest of the editions; some matches may fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1945.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1945.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile45.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile45.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile45.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1945, every month in the start year (inverted)."
     }
@@ -111,6 +216,112 @@
         "https://www.rsssf.org/tablesa/arg45.html"
       ],
       "notes": "R-864: 240 rows, champions River Plate, 16 clubs, 30 rounds; Gimnasia y Esgrima relegated. Three matches were suspended and continued later (final scores kept, see row notes). Table (arghist) equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1945",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1945 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "sao-cristovao-rio",
+        "canto-do-rio-niteroi",
+        "bangu-athletic-club",
+        "bonsucesso-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1945.htm"
+      ],
+      "notes": "R-867: 10 clubs in the printed table, 90 rows (1 without goals: awards, void or annulled, see the row notes); first in the table vasco-da-gama. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1945",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1945 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sao-paulo-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "hespanha-sao-paulo",
+        "santos-futebol-clube",
+        "club-athletico-ypiranga-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "juventus-sao-paulo",
+        "comercial-fc-sao-paulo",
+        "portuguesa-santista-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1945.htm"
+      ],
+      "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sao-paulo-futebol-clube. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1945",
+      "competition": "chilean-primera-division",
+      "name": "1945 Campeonato Oficial (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "green-cross-santiago",
+        "union-espanola",
+        "universidad-de-chile",
+        "audax-italiano",
+        "santiago-wanderers",
+        "magallanes",
+        "santiago-morning",
+        "universidad-catolica",
+        "everton-vina-del-mar",
+        "santiago-national",
+        "colo-colo",
+        "badminton-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile45.html"
+      ],
+      "notes": "R-868: 12 clubs, 22 rounds, 132 rows from RSSSF (no dates). Green Cross champions. Table equals the rows for every club. Segunda Division: Iberia (not staged); Campeonato de Apertura not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1945",
+      "competition": "peruvian-primera-division",
+      "name": "1945 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "alianza-lima",
+        "sucre-fbc-lima",
+        "sporting-tabaco-lima",
+        "centro-iqueno-lima",
+        "sport-boys"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1945"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows from the home-by-away grid (no dates). Universitario champions; points 2-1-0 as printed; table equals the rows for every club. Sport Boys (last) won the promotion playoff v Santiago Barranco (1-3 and 2-0, Jan 1946, not staged); the page's Ascensos section names Sporting Tabaco v Ciclista Lima instead (conflict, not staged)."
+    },
+    {
+      "id": "paraguayan-primera-division-1945",
+      "competition": "paraguayan-primera-division",
+      "name": "1945 Paraguayan Primera Division",
+      "participants": [
+        "libertad-asuncion",
+        "cerro-porteno",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "guarani-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sportivo-luqueno",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-868: 10 clubs, table as printed from ABC Color (full columns). Libertad first on 27 and winner of the final round 5-0 v Cerro Porteno; no champion label printed. Bes 96 omits River Plate and gives Sportivo Luqueno 10 points (conflict, not staged)."
     }
   ]
 }

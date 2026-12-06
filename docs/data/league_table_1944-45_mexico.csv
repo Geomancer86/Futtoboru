@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1944-45,1,real-club-espana-mexico-city,24,18,2,4,79,41,38,champions,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,2,puebla-fc,24,14,2,8,53,30,30,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,3,moctezuma-orizaba,24,12,4,8,55,46,28,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,4,club-leon,24,10,7,7,56,47,27,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,5,asturias-mexico-city,24,12,2,10,72,66,26,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,6,atlas-guadalajara,24,11,2,11,51,54,24,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,7,atlante-mexico-city,24,9,4,11,67,61,22,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,8,cd-veracruz,24,7,8,9,48,49,22,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,9,club-america-mexico-city,24,9,4,11,47,64,22,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,10,cd-guadalajara,24,6,9,9,50,60,21,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,11,marte-mexico-city,24,9,3,12,51,67,21,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,12,ado-orizaba,24,8,3,13,46,57,19,,SRC:https://www.rsssf.org/tablesm/mex45.html
+1944-45,13,cd-oro-guadalajara,24,4,4,16,38,71,12,,SRC:https://www.rsssf.org/tablesm/mex45.html

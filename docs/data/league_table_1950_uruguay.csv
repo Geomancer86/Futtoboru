@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1950,1,nacional-uruguay,18,14,2,2,52,18,30,champions,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,2,curcc,18,12,4,2,39,21,28,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,3,rampla-juniors-montevideo,18,10,2,6,35,26,22,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,4,central-football-club-montevideo,18,8,5,5,37,28,21,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,5,cerro-montevideo,18,9,0,9,37,38,18,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,6,danubio-montevideo,18,5,5,8,25,33,15,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,7,liverpool-montevideo,18,6,3,9,28,41,15,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,8,ca-river-plate-montevideo,18,4,5,9,24,36,13,,SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,9,montevideo-wanderers-uruguay,18,2,5,11,25,40,9,"relegation playoff, stayed up",SRC:https://www.rsssf.org/tablesu/uru50.html
+1950,10,bella-vista-montevideo,18,3,3,12,20,41,9,relegated,SRC:https://www.rsssf.org/tablesu/uru50.html

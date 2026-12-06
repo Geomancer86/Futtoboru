@@ -1690,3 +1690,4 @@
 - 2026-12-05 · DONE · POS-91 · merged (1891-92 squads: 187 sourced positions incl. 96 forward, 107 evidence ratings; schema forward + URL sources; G2 pos 56.2% / ratings 33.9%, L2; 5 birth-year ties held staged; PLACEHOLDERS conflict regenerated, register + foreign drift tests green). 1891-92 research closed (free sources exhausted, rest generated D65)
 
 - 2026-12-05 · FIX · DEV #484/#485 red (ReferenceDataGuardTest: PROMO-91 LeagueRollCall reads edition members in play, LOAD-02) · WS PM exempted LeagueRollCall with reason (AI-only Scotland/Ireland have no vote; membership only; player league skipped; ARG-AI precedent). Producer may reverse (then revert LeagueRollCall: Scottish League stays 11)
+- 2026-12-05 · MERGE (research) · R-867..R-870 (Rio/SP 1941-50, Chile/Peru/Paraguay/Mexico 1941-45, Arg+Uru 1946-50); gate Peru 3-1-0 + noted deductions. CLAIM R-871..R-873.

@@ -384,7 +384,7 @@ def test_history_only_is_an_allowed_season_field():
 
 
 def test_points_systems():
-    """Peru printed 3-2-1 points; a "lost N point" note is a sourced deduction (R-852 editions)."""
+    """Peru printed 3-2-1 (and 3-1-0 in 1944) points; a "lost N point" note is a sourced deduction (R-852 editions)."""
     import pack_ready
     a = dict(club_id="a", played="2", won="1", drawn="1", lost="0", gf="3", ga="1", points="5", note="")
     b = dict(club_id="b", played="2", won="0", drawn="1", lost="1", gf="1", ga="3", points="3", note="")
@@ -412,3 +412,10 @@ def test_noted_deduction_in_results_comparison():
             w.writerow(["1941", "2", "b", "2", "1", "0", "1", "1", "2", "0", "2 points deducted for bribery", ""])
         out = pack_ready.division_report(root, "1941", "_argentina", "argentine-primera-division", {})
         assert out["mismatches"] == []
+
+
+def test_peru_three_one_zero():
+    import pack_ready
+    a = dict(club_id="a", played="2", won="1", drawn="1", lost="0", gf="3", ga="1", points="4", note="")
+    b = dict(club_id="b", played="2", won="0", drawn="1", lost="1", gf="1", ga="3", points="1", note="")
+    assert pack_ready.table_problems([a, b], "peruvian-primera-division") == []

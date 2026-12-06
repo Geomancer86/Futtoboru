@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1943,1,libertad-asuncion,18,14,3,1,,,31,champions (ABC Color table); only W D L printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,2,olimpia-asuncion,18,,,,,,24,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,3,sol-de-america-asuncion,18,,,,,,22,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,4,guarani-asuncion,18,,,,,,19,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,5,cerro-porteno,18,,,,,,17,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,6,nacional-asuncion,18,,,,,,16,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,7,presidente-hayes-asuncion,18,,,,,,14,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,7,atlantida-sport-club-asuncion,18,,,,,,14,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,9,river-plate-asuncion,18,,,,,,12,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1943,10,sportivo-luqueno,18,,,,,,11,,SRC:https://www.rsssf.org/tablesp/parahist.html
