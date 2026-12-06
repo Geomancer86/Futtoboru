@@ -83,6 +83,26 @@ class FitPaneCheckTests {
         assertTrue(SaveScreenHarness.clippedByPanes(panel(730, 898, false)).isEmpty());
     }
 
+    /** the guard: a cell fixed at a {@code text.wrap*} width carries the shared floor, so it narrows with the panel */
+    @Test
+    void everyFixedProseCellHasTheFloor() throws java.io.IOException {
+        java.util.regex.Pattern fixed = java.util.regex.Pattern
+                .compile("\\.width\\(UiTheme\\.size\\(\"text\\.wrap[a-z.]*\"\\)\\)(?!\\.minWidth)");
+        java.util.List<String> found = new java.util.ArrayList<>();
+        try (java.util.stream.Stream<java.nio.file.Path> files = java.nio.file.Files
+                .walk(java.nio.file.Paths.get("src", "main", "java"))) {
+            for (java.nio.file.Path f : (Iterable<java.nio.file.Path>) files.filter(p -> p.toString().endsWith(".java"))::iterator) {
+                java.util.List<String> lines = java.nio.file.Files.readAllLines(f, java.nio.charset.StandardCharsets.UTF_8);
+                for (int i = 0; i < lines.size(); i++) {
+                    if (fixed.matcher(lines.get(i)).find()) {
+                        found.add(f.getFileName() + ":" + (i + 1));
+                    }
+                }
+            }
+        }
+        assertTrue(found.isEmpty(), "add .minWidth(WrapLabel.narrowest()) after these text.wrap widths: " + found);
+    }
+
     @Test
     void aListPaneThatScrollsOnlyDownIsCheckedToo() {
         Table screen = new Table();
