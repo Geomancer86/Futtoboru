@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.finances.Budget;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -144,7 +144,7 @@ public class BudgetManager {
         }
         LocalDate day = now.toLocalDate();
         budget.setWeeksDone(budget.getWeeksDone() + 1);
-        if (!ContractCalendar.isCloseSeason(day)) {
+        if (!ContractCalendar.isCloseSeason(club, day)) {
             budget.setPlayingWeeksDone(budget.getPlayingWeeksDone() + 1);
         }
         BigDecimal ground = week.getStadiumRent().add(week.getStadiumMaintenance()).add(week.getPitchMaintenance());

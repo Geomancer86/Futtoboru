@@ -57,7 +57,7 @@ public class PlayerContractGenerator {
         contract.setClubId(club.getId());
         contract.setSeason(season);
         contract.setStartDate(startDate);
-        contract.setEndDate(ContractCalendar.seasonEnd(season));
+        contract.setEndDate(ContractCalendar.seasonEnd(club, season)); // FIX-CAL-COUNTRY: the club's country
         contract.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(startDate, contract.getEndDate())));
 
         boolean professional = band.getProfessionalShare() > 0 && rng.nextDouble() < band.getProfessionalShare();

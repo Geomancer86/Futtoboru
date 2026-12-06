@@ -534,7 +534,7 @@ public final class CareerCarryOver {
         c.setClubId(club.getId());
         c.setSeason(season);
         c.setStartDate(g.getGameDate());
-        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setEndDate(ContractCalendar.seasonEnd(club, season));
         c.setContractLengthMonths(
                 (int) Math.max(1, java.time.temporal.ChronoUnit.MONTHS.between(c.getStartDate(), c.getEndDate())));
         c.setContractType(ContractType.AMATEUR);

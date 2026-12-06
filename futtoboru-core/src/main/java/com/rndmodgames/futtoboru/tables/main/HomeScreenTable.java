@@ -206,7 +206,8 @@ public class HomeScreenTable extends VisTable {
         if (save == null || contracts == null || !contracts.isRetainedListOpen()) {
             return null;
         }
-        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(contracts.runningSeason(save)).toLocalDate();
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(
+                save.getCurrentClub(), contracts.runningSeason(save, save.getCurrentClub())).toLocalDate();
     }
 
     private static String deskLine(DeskData.Item item) {

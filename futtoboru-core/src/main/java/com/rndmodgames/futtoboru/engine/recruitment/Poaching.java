@@ -598,9 +598,9 @@ public final class Poaching {
         c.setId(game.getIdAllocator().nextId());
         c.setPlayerId(p.getId());
         c.setClubId(to.getId());
-        c.setSeason(season);
+        c.setSeason(ContractCalendar.contractSeason(to, season, now.toLocalDate())); // FIX-CAL-COUNTRY
         c.setStartDate(now);
-        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setEndDate(ContractCalendar.seasonEnd(to, c.getSeason()));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
         c.setContractType(ContractType.PROFESSIONAL);
         c.setWeeklyWage(a != null ? Shortlists.pounds(a.getOfferedPence())

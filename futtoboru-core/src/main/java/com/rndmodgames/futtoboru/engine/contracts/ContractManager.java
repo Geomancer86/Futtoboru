@@ -116,6 +116,7 @@ public class ContractManager {
         if (pending != null && pending.getReplyBy() != null && today.isAfter(pending.getReplyBy().toLocalDate())) {
             answerProposal(null, true); // BUG-12: no answer, the committee signs them
         }
+        otherCalendars(g, now); // FIX-CAL-COUNTRY: clubs of a country on another calendar roll over on their own
         if (today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate())) {
             // G-08: a League whose annual meeting is still to come decides its clubs first (the band of a club
             // elected or voted out follows the vote); never later than MAX_VOTE_WAIT_DAYS after 1 May
@@ -127,6 +128,7 @@ public class ContractManager {
             return;
         }
         if (!today.isBefore(ContractCalendar.retainedListOpens(running))
+                && ContractCalendar.onCareerCalendar(g.getCurrentClub())
                 && !Integer.valueOf(running).equals(g.getRetainedListSeason())) {
             g.setRetainedListSeason(running);
             openRetainedList(running);
@@ -145,6 +147,9 @@ public class ContractManager {
         }
         Integer earliest = null;
         for (Club club : uniqueClubs(g)) {
+            if (!ContractCalendar.onCareerCalendar(club)) {
+                continue; // FIX-CAL-COUNTRY: another calendar's seasons are not the career's
+            }
             for (PlayerContract c : club.getPlayerContracts()) {
                 if (c != null && c.getSeason() != null && (earliest == null || c.getSeason() < earliest)) {
                     earliest = c.getSeason();
@@ -155,6 +160,74 @@ public class ContractManager {
                 : g.getGameDate() != null ? seasonOfDate(g.getGameDate()) : 1888;
         g.setContractsSeason(season);
         return season;
+    }
+
+    /**
+     * FIX-CAL-COUNTRY: the season of a club's engagements running now: the career's ({@link #runningSeason}) for a
+     * club on the career's calendar; for a club of a country on another (an Irish club in an Argentine career) the
+     * earliest season of its engagements, else its country's season of the game date.
+     */
+    public int runningSeason(SaveGame g, Club club) {
+        if (club == null || ContractCalendar.onCareerCalendar(club)) {
+            return runningSeason(g);
+        }
+        Integer earliest = earliestSeason(club);
+        if (earliest != null) {
+            return earliest;
+        }
+        return g.getGameDate() != null ? ContractCalendar.seasonOf(club, g.getGameDate().toLocalDate())
+                : runningSeason(g);
+    }
+
+    /** FIX-CAL-COUNTRY: the season of the engagements of the manager's club running now */
+    private int managerSeason(SaveGame g) {
+        return runningSeason(g, g.getCurrentClub());
+    }
+
+    /** FIX-CAL-COUNTRY: the earliest season of a club's engagements, null without one */
+    private static Integer earliestSeason(Club club) {
+        Integer earliest = null;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && c.getSeason() != null && (earliest == null || c.getSeason() < earliest)) {
+                earliest = c.getSeason();
+            }
+        }
+        return earliest;
+    }
+
+    /**
+     * FIX-CAL-COUNTRY: the clubs of a country whose engagements run on another calendar than the career's settle
+     * them the day after their own season end (30 April for an Irish club in an Argentine career), the manager's
+     * club's retained list opening on its own day; grouped by country and season, in club order.
+     */
+    private void otherCalendars(SaveGame g, LocalDateTime now) {
+        LocalDate today = now.toLocalDate();
+        java.util.Map<String, java.util.Map<Integer, List<Club>>> due = new java.util.TreeMap<>();
+        for (Club club : uniqueClubs(g)) {
+            if (ContractCalendar.onCareerCalendar(club)) {
+                continue;
+            }
+            Integer season = earliestSeason(club);
+            if (season != null && today.isAfter(ContractCalendar.seasonEnd(club, season).toLocalDate())) {
+                due.computeIfAbsent(String.valueOf(ContractCalendar.countryOf(club)), k -> new java.util.TreeMap<>())
+                        .computeIfAbsent(season, k -> new ArrayList<>()).add(club);
+            }
+        }
+        for (java.util.Map<Integer, List<Club>> bySeason : due.values()) {
+            for (java.util.Map.Entry<Integer, List<Club>> e : bySeason.entrySet()) {
+                settleOwnCalendar(g, e.getValue(), e.getKey(), now);
+            }
+        }
+        Club mine = g.getCurrentClub();
+        if (mine != null && !ContractCalendar.onCareerCalendar(mine)) {
+            int season = runningSeason(g, mine);
+            if (!today.isBefore(ContractCalendar.retainedListOpens(mine, season))
+                    && !today.isAfter(ContractCalendar.seasonEnd(mine, season).toLocalDate())
+                    && !Integer.valueOf(season).equals(g.getRetainedListSeason())) {
+                g.setRetainedListSeason(season);
+                openRetainedList(season);
+            }
+        }
     }
 
     /** The season of a date's engagements: England's season of the date; on the calendar year its year (ARG-PLAY-1) */
@@ -169,10 +242,11 @@ public class ContractManager {
         if (g == null || g.getGameDate() == null) {
             return false;
         }
-        int running = runningSeason(g);
+        Club club = g.getCurrentClub();
+        int running = runningSeason(g, club);
         LocalDate today = g.getGameDate().toLocalDate();
-        return !today.isBefore(ContractCalendar.retainedListOpens(running))
-                && !today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate());
+        return !today.isBefore(ContractCalendar.retainedListOpens(club, running))
+                && !today.isAfter(ContractCalendar.seasonEnd(club, running).toLocalDate());
     }
 
     /** RET-02a: the list's state today (closed, open, settled); closed without a game */
@@ -181,7 +255,7 @@ public class ContractManager {
         if (g == null || g.getGameDate() == null) {
             return RetainedListState.CLOSED;
         }
-        return RetainedListState.of(runningSeason(g), g.getGameDate().toLocalDate());
+        return RetainedListState.of(g.getCurrentClub(), managerSeason(g), g.getGameDate().toLocalDate());
     }
 
     /**
@@ -196,7 +270,7 @@ public class ContractManager {
         if (club == null || g == null || g.getGameDate() == null) {
             return null;
         }
-        int running = runningSeason(g);
+        int running = runningSeason(g, club);
         RetainedListState state = retainedListState();
         if (state == RetainedListState.SETTLED) {
             com.rndmodgames.futtoboru.data.RetainedSettlement live =
@@ -231,7 +305,7 @@ public class ContractManager {
         if (club == null || g == null) {
             return out;
         }
-        int running = runningSeason(g);
+        int running = runningSeason(g, club);
         for (PlayerContract c : club.getPlayerContracts()) {
             if (c != null && Integer.valueOf(running).equals(c.getSeason())) {
                 out.add(c);
@@ -252,7 +326,7 @@ public class ContractManager {
             c.setOfferedSummerWage(c.getSummerWage());
         }
         SaveGame g = game(); // the retained list is the manager's club's
-        capOffer(c, g != null ? WageCap.forClub(g, g.getCurrentClub(), runningSeason(g) + 1) : null);
+        capOffer(c, g != null ? WageCap.forClub(g, g.getCurrentClub(), managerSeason(g) + 1) : null);
     }
 
     /**
@@ -285,10 +359,10 @@ public class ContractManager {
         }
         int s = Math.max(0, ContractBand.shillings(c.getOfferedWage()) + shillings);
         // RULE-WAGE: never past the League's maximum wage for next season (the screen says why)
-        s = WageCap.clampShillings(s, WageCap.forClub(game(), club, runningSeason(game()) + 1));
+        s = WageCap.clampShillings(s, WageCap.forClub(game(), club, runningSeason(game(), club) + 1));
         c.setOfferedWage(ContractBand.ofShillings(s));
         if (c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0) {
-            c.setOfferedSummerWage(ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game()) + 1)));
+            c.setOfferedSummerWage(ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1)));
         }
         c.setAnswer(null); // a changed offer is a draft again: sent again, it is a new offer
         c.setOfferSentDate(null);
@@ -300,7 +374,7 @@ public class ContractManager {
                 || c.getAnswer() == PlayerContract.Answer.ACCEPTED || isSentAndWaiting(c)) {
             return;
         }
-        c.setOfferedSummerWage(on ? ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game()) + 1))
+        c.setOfferedSummerWage(on ? ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1))
                 : BigDecimal.ZERO);
         c.setAnswer(null);
         c.setOfferSentDate(null);
@@ -324,12 +398,12 @@ public class ContractManager {
             c.setOfferedSummerWage(c.getSummerWage());
         } else {
             Player p = playerOf(club, c);
-            ContractBand band = bandOf(club, runningSeason(g) + 1);
+            ContractBand band = bandOf(club, runningSeason(g, club) + 1);
             BigDecimal asking = p != null && g.getGameDate() != null
                     ? ContractTerms.askingWage(p, band, g.getGameDate().toLocalDate()) : c.getWeeklyWage();
             c.setOfferedWage(asking);
             c.setOfferedSummerWage(c.getSummerWage());
-            capOffer(c, WageCap.forClub(g, club, runningSeason(g) + 1));
+            capOffer(c, WageCap.forClub(g, club, runningSeason(g, club) + 1));
         }
         c.setAnswer(null);
         c.setOfferSentDate(null);
@@ -371,13 +445,13 @@ public class ContractManager {
         if (p == null || g.getGameDate() == null) {
             return 0;
         }
-        BigDecimal asking = ContractTerms.askingWage(p, bandOf(club, runningSeason(g) + 1),
+        BigDecimal asking = ContractTerms.askingWage(p, bandOf(club, runningSeason(g, club) + 1),
                 g.getGameDate().toLocalDate());
         int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
         if (more <= 0) {
             return 0;
         }
-        BigDecimal cap = WageCap.forClub(g, club, runningSeason(g) + 1);
+        BigDecimal cap = WageCap.forClub(g, club, runningSeason(g, club) + 1);
         int before = ContractBand.shillings(c.getOfferedWage());
         more = WageCap.clampShillings(before + more, cap) - before; // RULE-WAGE: no more than the maximum wage
         if (more <= 0) {
@@ -404,7 +478,7 @@ public class ContractManager {
         if (club == null || g == null || !isRetainedListOpen()) {
             return new FollowAdvice.Result(List.of(), List.of());
         }
-        int season = runningSeason(g);
+        int season = runningSeason(g, club);
         LocalDate day = g.getGameDate().toLocalDate();
         if (!trainer) {
             return FollowAdvice.applyCommittee(CommitteeView.of(g, random(), club, endingOf(club, season), season, day));
@@ -446,7 +520,7 @@ public class ContractManager {
         if (club == null) {
             return;
         }
-        int running = runningSeason(g);
+        int running = runningSeason(g, club);
         List<String> lines = new ArrayList<>();
         for (PlayerContract c : endingContracts(club)) {
             if (c.getRetain() == PlayerContract.Retain.RETAINED && isSentAndWaiting(c)
@@ -561,15 +635,80 @@ public class ContractManager {
         List<Club> settled = new ArrayList<>();
         // a club does not sign back a man it let go this rollover
         java.util.Map<Player, Club> releasedBy = new IdentityHashMap<>();
+        List<Club> clubs = new ArrayList<>();
+        for (Club club : uniqueClubs(g)) {
+            if (ContractCalendar.onCareerCalendar(club)) { // FIX-CAL-COUNTRY: the others roll over on their own day
+                clubs.add(club);
+            }
+        }
+        int[] counts = settleClubs(g, clubs, season, now, day, mine, summary, settled, releasedBy);
+
+        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
+        standingSheets(settled);
+        g.setContractsSeason(next);
+        // GATE-02: the season tickets priced at the annual meeting are sold now, the money booked into the new season
+        com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bookAll(g, season, now != null ? now : start,
+                DatabaseLoader.getInstance().getGameData(), messages);
+        Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover to " + ContractCalendar.seasonName(next) + ": " + counts[0]
+                + " re-engaged, " + counts[1] + " left their clubs, " + signed + " signed, " + g.getFreeAgents().size()
+                + " free agents");
+        settledLetters(g, mine, settled, summary, next, day, retired);
+    }
+
+    /**
+     * FIX-CAL-COUNTRY: the rollover of clubs whose country's engagements run on another calendar than the career's
+     * (an Irish club's 30 April in an Argentine career): their men settled and their squads filled as at the career's
+     * rollover, on their own season's dates. The world's yearly business (ageing, stature, season tickets) stays with
+     * the career's rollover.
+     */
+    void settleOwnCalendar(SaveGame g, List<Club> clubs, int season, LocalDateTime now) {
+        if (g == null || clubs.isEmpty()) {
+            return;
+        }
+        Club first = clubs.get(0);
+        int next = season + 1;
+        LocalDateTime start = ContractCalendar.nextSeasonStart(first, season);
+        LocalDate day = now != null ? now.toLocalDate() : start.toLocalDate();
+        Club mine = g.getCurrentClub();
+        Summary summary = new Summary();
+        List<Club> settled = new ArrayList<>();
+        java.util.Map<Player, Club> releasedBy = new IdentityHashMap<>();
+        int[] counts = settleClubs(g, clubs, season, now, day, mine, summary, settled, releasedBy);
+        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
+        standingSheets(settled);
+        Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover of " + ContractCalendar.countryOf(first) + " clubs to "
+                + ContractCalendar.seasonName(first, next) + ": " + counts[0] + " re-engaged, " + counts[1]
+                + " left their clubs, " + signed + " signed");
+        settledLetters(g, mine, settled, summary, next, day, List.of());
+    }
+
+    /** G-01: a standing team sheet keeps no man who left (his place, and the captaincy if his, are emptied) */
+    private static void standingSheets(List<Club> settled) {
+        for (Club club : settled) {
+            if (club.getTeamSheet() != null) {
+                TeamSheets.standing(club);
+            }
+        }
+    }
+
+    /**
+     * Settles the clubs' engagements of {@code season} (the retained list decided, the men renewed or let go), in
+     * the given order; a club with none ending is left alone.
+     *
+     * @return the men re-engaged and the men who left
+     */
+    private int[] settleClubs(SaveGame g, List<Club> clubs, int season, LocalDateTime now, LocalDate day, Club mine,
+            Summary summary, List<Club> settled, java.util.Map<Player, Club> releasedBy) {
+        int next = season + 1;
         int stayed = 0;
         int left = 0;
-
-        for (Club club : uniqueClubs(g)) {
+        for (Club club : clubs) {
             boolean managed = mine != null && mine.getId() != null && mine.getId().equals(club.getId());
             List<PlayerContract> ending = endingOf(club, season);
             if (ending.isEmpty()) {
                 continue;
             }
+            LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
             settled.add(club);
             if (!managed) {
                 for (PlayerContract c : ending) {
@@ -614,7 +753,7 @@ public class ContractManager {
                 dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
                 if (c.getRetain() == PlayerContract.Retain.RETAINED
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
-                    PlayerContract renewed = renew(c, band, next, start);
+                    PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next));
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     if (managed) {
@@ -633,34 +772,24 @@ public class ContractManager {
             if (advice != null) {
                 // RET-02g: a decision against the advice that turned out badly is remembered
                 RetainedMemory.atRollover(club.getCommittee(), advice, byCommittee, now != null ? now : start,
-                        ContractCalendar.retainedListOpens(next).atStartOfDay());
+                        ContractCalendar.retainedListOpens(club, next).atStartOfDay());
             }
             // the season's money starts again from nothing (the Finances screen's "this season")
             club.setSeasonIncome(BigDecimal.ZERO);
             club.setSeasonExpenditure(BigDecimal.ZERO);
             club.setSeasonPrizeIncome(BigDecimal.ZERO);
         }
+        return new int[] {stayed, left};
+    }
 
-        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
-        // G-01: a standing team sheet keeps no man who left (his place, and the captaincy if his, are emptied)
-        for (Club club : settled) {
-            if (club.getTeamSheet() != null) {
-                TeamSheets.standing(club);
-            }
-        }
-        g.setContractsSeason(next);
-        // GATE-02: the season tickets priced at the annual meeting are sold now, the money booked into the new season
-        com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bookAll(g, season, now != null ? now : start,
-                DatabaseLoader.getInstance().getGameData(), messages);
-        Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover to " + ContractCalendar.seasonName(next) + ": " + stayed
-                + " re-engaged, " + left + " left their clubs, " + signed + " signed, " + g.getFreeAgents().size()
-                + " free agents");
-
+    /** The manager's letters of a rollover: the signing proposal and, when his club settled, the close season's. */
+    private void settledLetters(SaveGame g, Club mine, List<Club> settled, Summary summary, int next, LocalDate day,
+            List<String> retired) {
         com.rndmodgames.futtoboru.data.SigningProposal proposal = g.getProposedSignings();
         if (mine != null && proposal != null && proposal.getReplyBy() == null) {
             proposal.setReplyBy(day.plusDays(PROPOSAL_REPLY_DAYS).atTime(23, 59, 59)); // BUG-12
             letter(mine, MESSAGE_SIGNING_PROPOSAL, LanguageModLoader.format("contracts_proposal_title",
-                    ContractCalendar.seasonName(next)), LanguageModLoader.format("contracts_proposal_body",
+                    ContractCalendar.seasonName(mine, next)), LanguageModLoader.format("contracts_proposal_body",
                     formatDate(proposal.getReplyBy().toLocalDate()), lines(proposal.getLines(), ""))
                     + "\n\n" + shortOfMenLine(g, mine, proposal.getSeason()), // MEANS-01: why it may sign them
                     GameScreenId.SIGNING_PROPOSAL, proposal.getReplyBy().toLocalDate());
@@ -674,8 +803,8 @@ public class ContractManager {
             g.setRetainedSettlement(record);
             String none = LanguageModLoader.getValue("contracts_summary_none");
             letter(mine, MESSAGE_CLOSE_SEASON,
-                    LanguageModLoader.format("contracts_close_season_title", ContractCalendar.seasonName(next)),
-                    LanguageModLoader.format("contracts_close_season_body", ContractCalendar.seasonName(next),
+                    LanguageModLoader.format("contracts_close_season_title", ContractCalendar.seasonName(mine, next)),
+                    LanguageModLoader.format("contracts_close_season_body", ContractCalendar.seasonName(mine, next),
                             lines(summary.stayed, none), lines(summary.left, none), lines(summary.signed, none),
                             lines(notRetainedElsewhere(g, mine, summary), none), lines(retired, none)),
                     true);
@@ -738,7 +867,7 @@ public class ContractManager {
         if (club == null) {
             return ending;
         }
-        LocalDateTime start = ContractCalendar.nextSeasonStart(season);
+        LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
         for (PlayerContract c : club.getPlayerContracts()) {
             if (c != null && (Integer.valueOf(season).equals(c.getSeason())
                     || (c.getSeason() == null && c.getEndDate() != null && c.getEndDate().isBefore(start)))) {
@@ -772,6 +901,11 @@ public class ContractManager {
 
     /** The accepted terms as a new one-season engagement (same man, club and type). */
     PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start) {
+        return renew(old, band, season, start, ContractCalendar.seasonEnd(season));
+    }
+
+    /** FIX-CAL-COUNTRY: the same, ending on the club's country's season end */
+    PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start, LocalDateTime end) {
         PlayerContract c = new PlayerContract();
         c.setId(game().getIdAllocator().nextId());
         c.setPlayerId(old.getPlayerId());
@@ -779,7 +913,7 @@ public class ContractManager {
         c.setContractType(old.getContractType());
         c.setSeason(season);
         c.setStartDate(start);
-        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setEndDate(end);
         c.setContractLengthMonths(12);
         if (old.isAmateur()) {
             c.setWeeklyWage(BigDecimal.ZERO);
@@ -816,7 +950,7 @@ public class ContractManager {
     /** ARG-PLAY-3 (D71 Q4): true when the club's body is strictly amateur at the rollover closing {@code season} */
     static boolean amateurRollover(SaveGame g, Club club, int season) {
         return com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
-                ContractCalendar.seasonEnd(season).toLocalDate().plusDays(1));
+                ContractCalendar.seasonEnd(club, season).toLocalDate().plusDays(1));
     }
 
     /** He leaves the club: off its squad and its books, into the free-agent pool. */
@@ -885,7 +1019,7 @@ public class ContractManager {
             return 0;
         }
         ContractBand band = bandOf(g, club, season);
-        LocalDateTime start = foundingStart(season, day);
+        LocalDateTime start = foundingStart(club, season, day);
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
         int signed = 0;
@@ -905,8 +1039,8 @@ public class ContractManager {
     }
 
     /** The first day of a founding club's engagements for {@code season}: 1 May, or {@code day} when it is earlier. */
-    private static LocalDateTime foundingStart(int season, LocalDate day) {
-        LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
+    private static LocalDateTime foundingStart(Club club, int season, LocalDate day) {
+        LocalDateTime start = ContractCalendar.nextSeasonStart(club, season - 1);
         if (day != null && day.atStartOfDay().isBefore(start)) {
             // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
             // today, so their engagement runs from today to the end of that season, as the founders the data lists
@@ -931,7 +1065,7 @@ public class ContractManager {
         int engaged = 0;
         if (men != null && !men.isEmpty()) {
             ContractBand band = bandOf(g, club, season);
-            LocalDateTime start = foundingStart(season, day);
+            LocalDateTime start = foundingStart(club, season, day);
             for (Player p : men) {
                 sign(g, club, p, band, season, start, root);
                 engaged++;
@@ -1023,7 +1157,7 @@ public class ContractManager {
             return done; // he left the club: the men stay in the pool
         }
         ContractBand band = bandOf(g, club, proposal.getSeason());
-        LocalDateTime start = ContractCalendar.nextSeasonStart(proposal.getSeason() - 1);
+        LocalDateTime start = ContractCalendar.nextSeasonStart(club, proposal.getSeason() - 1);
         for (int i = 0; i < proposal.getPlayers().size(); i++) {
             Long id = proposal.getPlayers().get(i);
             if (struck != null && struck.contains(id)) {
@@ -1234,7 +1368,7 @@ public class ContractManager {
         c.setSeason(season);
         LocalDateTime now = g.getGameDate();
         c.setStartDate(now != null && now.isAfter(start) ? now : start);
-        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setEndDate(ContractCalendar.seasonEnd(club, season));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(c.getStartDate(), c.getEndDate())));
         if (professional) {
             c.setContractType(ContractType.PROFESSIONAL);
@@ -1290,9 +1424,10 @@ public class ContractManager {
                     continue;
                 }
                 LocalDateTime from = c.getStartDate() != null ? c.getStartDate() : g.getGameDate();
-                int season = from != null ? seasonOfDate(from) : 1888;
+                int season = from == null ? 1888 : ContractCalendar.onCareerCalendar(club) ? seasonOfDate(from)
+                        : ContractCalendar.seasonOf(club, from.toLocalDate()); // FIX-CAL-COUNTRY
                 c.setSeason(season);
-                c.setEndDate(ContractCalendar.seasonEnd(season));
+                c.setEndDate(ContractCalendar.seasonEnd(club, season));
                 if (c.getStartDate() != null) {
                     c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(c.getStartDate(), c.getEndDate())));
                 }
@@ -1340,7 +1475,7 @@ public class ContractManager {
                 club != null ? club.getDataId() : null, standing);
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
         if (club != null && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
-                ContractCalendar.nextSeasonStart(season - 1).toLocalDate())) {
+                ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate())) {
             return band.amateurOnly();
         }
         // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
@@ -1588,8 +1723,8 @@ public class ContractManager {
         if (club == null || endingContracts(club).isEmpty()) {
             return;
         }
-        String next = ContractCalendar.seasonName(season + 1);
-        String deadline = formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
+        String next = ContractCalendar.seasonName(club, season + 1);
+        String deadline = formatDate(ContractCalendar.seasonEnd(club, season).toLocalDate());
         String body = LanguageModLoader.format("contracts_retained_list_body", deadline, next)
                 // CARRY-93: the era's word on this rollover (1 May 1893 is still free: retain and transfer from 1 Sep)
                 + (amateurRollover(g, club, season) ? "\n\n" + LanguageModLoader.format(
@@ -1597,7 +1732,7 @@ public class ContractManager {
                         : !com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season)
                         ? "\n\n" + LanguageModLoader.getValue("contracts_retained_list_free") : "");
         letter(club, MESSAGE_RETAINED_LIST, LanguageModLoader.format("contracts_retained_list_title", next), body, true,
-                ContractCalendar.seasonEnd(season).toLocalDate());
+                ContractCalendar.seasonEnd(club, season).toLocalDate());
     }
 
     private void letter(Club club, String type, String title, String body, boolean linkToList) {
