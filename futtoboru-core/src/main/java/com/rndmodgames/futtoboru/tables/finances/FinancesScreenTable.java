@@ -409,9 +409,13 @@ public class FinancesScreenTable extends VisTable {
         VisTable card = Cards.card();
         card.setName(MEN_EXPENSES_NAME);
         Cards.section(card, LanguageModLoader.getValue("scotplay2_expenses_heading"), 2);
+        // ECO-06: the amounts are worked out in engine pounds and shown in the club's own money
         VisLabel why = new WrapLabel(LanguageModLoader.format("scotplay2_expenses_why",
-                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)), Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
-                GameFormat.integer(men), Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)), // ECO-06: in the club's money body != null ? body : "SFA")
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)),
+                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
+                GameFormat.integer(men),
+                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)),
+                body != null ? body : "SFA")
                 + " " + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
         why.setWrap(true);
         why.setColor(UiTheme.color("text.secondary"));
