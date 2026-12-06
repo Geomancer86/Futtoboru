@@ -877,9 +877,12 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-926 | Rio + Sao Paulo 1979, Chile 1980 | running | `ws/R-R-926` 2026-12-06 |
 | R-927 | Peru + Uruguay 1980 | merged (research) | Peru 1980 (grid 16/16 + cumulative Liguillas in results; La Palma printed -2; repechaje in _playoff), Uruguay 1980 table only |
 | R-928 | Peru + Uruguay 1981-1982 | running | `ws/R-R-928` 2026-12-06 |
-| RP-08 | 1965 era (RESEARCH_PLAN_1965): Argentina Primera 1966 tables + results (1965 = R-883) | todo (next free lane) | |
-| RP-01 | 1965 era: England Div 3-4 results 1965-66 (results_1965-66_third/fourth.csv) | todo | |
-| RP-06 | 1965 era: Scotland 1965-66 clubs, tables, results, cups | todo | |
-| RES-PACK-A | England 1894-95..1897-98 pack inputs (BOARD: season.json editions/calendar/cup format, history, squads, Southern League 1894, Test matches) | todo | |
-| R-ARG-GOLD | Argentine paper-peso/gold premium 1884-1940 + 1890s amateurismo marron evidence (BOARD, for ARG-PLAY-4) | todo | |
-| RP-02 | 1965 era: England Div 1 squads + evidence + positions (the 14 clubs R-809 did not reach) | todo | |
+| RP-08 | 1965 era (RESEARCH_PLAN_1965): Argentina Primera 1966 tables + results (1965 = R-883) | todo (1) | |
+| RP-02 | 1965 era: England Div 1 squads + evidence + positions (the 14 clubs R-809 did not reach) | todo (2, 1965 dev loop: squads before results) | |
+| RP-04 | 1965 era: England Div 2 squads + evidence (the 19 clubs R-810 did not reach) | todo (2b, if a lane is free) | |
+| RP-06 | 1965 era: Scotland 1965-66, 2 divisions, Scottish Cup, League Cup sections (C2-12 group stages use the SLC) | todo (3) | |
+| RP-01 | 1965 era: England Div 3-4 results 1965-66 | todo (4) | |
+| RP-16a | 1965 era: League Cup 1965-66 + Charity Shield 1965 if not in season.json | todo (5) | |
+| RES-PACK-A | England 1894-95..1897-98 pack inputs (BOARD) | todo (6) | |
+| R-ARG-GOLD | Argentine paper-peso/gold premium 1884-1940 + 1890s amateurismo marron evidence (BOARD, ARG-PLAY-4) | todo (7) | |
+| MGR-RES | MANAGER_CAREER research cards (§8): first dated manager / secretary-manager posts per country, England/Scotland/Argentina (MGR-01 ships placeholder dates) | todo (spare lane) | |
