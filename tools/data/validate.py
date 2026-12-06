@@ -102,7 +102,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # PLACE-01 (D61 F7): towns and cities with a population by year (DATA_MODEL.md "Places")
          "place",
          # REF-02 (D68): real match officials, history only (DATA_MODEL.md "Match officials")
-         "match-official", "official-season"]
+         "match-official", "official-season",
+         # C2-01 (D73, COMPETITIONS_V2 §2.1): a governing body's pyramid of divisions (pyramids.json)
+         "pyramid"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -304,7 +306,11 @@ SPECS = {
                     # ER65-01 (D73 Q4): the scope family: an era event scoped to it reaches this competition
                     "family": ("ref:competition", False),
                     # PACK-89: the country's clubs that enter the world on the founding day outside the league
-                    "leaguelessClubs": ("refs?:club", False)},
+                    "leaguelessClubs": ("refs?:club", False),
+                    # C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads
+                    # them yet (C2-06/C2-10/C2-11 will)
+                    "format": ("list:competition_format", False), "table": ("list:table_block", False),
+                    "stages": ("list:stage_block", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -678,6 +684,87 @@ SPECS = {
              "squadTarget": ("int", False), "level": ("str", False), "sources": ("strs", False), "notes": ("str", False)},
 }
 # pack-level file -> (record spec, id kind or None)
+# C2-01 (D73, COMPETITIONS_V2 §2): pyramids, competition format blocks and the qualification graph. Same lists and
+# specs as GameData.java; data only, the game reads none of it yet.
+SEASON_KEY_RE = re.compile(r"^(\d{4})(-(\d{2}|\d{4}))?$")  # 1888-89, 1899-1900, 1891 (a calendar-year season)
+PYRAMID_MOVES = {"auto", "testMatches", "playoff", "promocion", "round", "reElection", "election", "averages",
+                 "assign", "closed", "expand"}
+TIE_RULES = {"EXTRA_TIME", "AWAY_GOALS", "AGGREGATE", "REPLAY:SWAP", "REPLAY:SAME", "REPLAY:NEUTRAL", "REPLAY:SWAP*",
+             "REPLAY:SAME*", "REPLAY:NEUTRAL*", "PLAYOFF_NEUTRAL", "COIN_TOSS", "LOTS", "PENALTIES", "UPPER_STAYS",
+             "SHARED", "CORNERS"}
+TABLE_ORDERS = {"POINTS", "GOAL_AVERAGE", "GOAL_DIFFERENCE", "GOALS_SCORED", "GOALS_CONCEDED", "HEAD_TO_HEAD",
+                "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"}
+TABLE_TIES = {"ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"}
+STAGE_KINDS = {"knockout", "groups", "table"}
+DRAW_KINDS = {"open", "seeded", "regional", "pots", "fixed"}
+VENUE_KINDS = {"home", "neutral", "data"}
+PAIRINGS = {"cross", "data"}  # cross: n-k+1 v k (the FL test matches)
+PLAYOFF_FORMATS = {"bracket", "mini-league"}
+ASSIGN_BY = {"latitude", "area", "data"}
+EXEMPT_WHO = {"holder", "level", "previous-run", "data"}
+QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER", "INVITATION", "NOMINEE",
+                         "PYRAMID", "STAGE"}
+QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
+QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
+ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F)"
+ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
+ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
+              "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
+              "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
+              "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
+              "qualification_fallback": QUALIFICATION_FALLBACKS})
+_DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
+_GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
+SPECS.update({
+    # §2.1: one pyramid per governing body (D73 Q1), the country a field
+    "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
+                "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
+                "feeders": ("strs", False), "sources": ("strs", True), "confidence": ("enum:data_confidence", True),
+                "notes": ("str", False)},
+    "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True), "notes": ("str", False)},
+    "pyramid_link": {**_DATED, "upper": ("int", False), "lower": ("int", True), "up": ("list:pyramid_move", False),
+                     "down": ("list:pyramid_move", False), "exit": ("list:pyramid_move", False),
+                     "eraKey": ("str", False), **_GRADE},
+    "pyramid_move": {"kind": ("enum:pyramid_move", True), "count": ("int", False), "perGroup": ("int", False),
+                     "places": ("nums", False), "pairs": ("int", False), "pairing": ("enum:pairing", False),
+                     "legs": ("int", False), "venue": ("enum:venue_kind", False), "tie": ("enums:tie_rule", False),
+                     "upperPlaces": ("nums", False), "lowerPlaces": ("nums", False),
+                     "format": ("enum:playoff_format", False), "groupSize": ("int", False), "qualify": ("int", False),
+                     "seasons": ("int", False), "minSeasons": ("int", False), "by": ("enum:assign_by", False),
+                     "body": ("str", False), "chairs": ("int", False), "targetSize": ("int", False),
+                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), **_GRADE},
+    # §2.2-2.4: dated blocks of a competition record (D73 Q2)
+    "competition_format": {**_DATED, "entry": ("obj:competition_entry", False),
+                           "qualificationDay": ("monthday", False), "venue": ("enum:venue_kind", False),
+                           "finalGround": ("ref:ground", False), **_GRADE},
+    "competition_entry": {"optIn": ("bool", False), "pyramid": ("ref:pyramid", False), "levels": ("nums", False),
+                          "qualifyingRounds": ("int", False), "properClubs": ("int", False),
+                          "exempt": ("list:entry_exempt", False), "notes": ("str", False)},
+    "entry_exempt": {"who": ("enum:exempt_who", True), "round": ("str", True), "level": ("int", False),
+                     "count": ("int", False), "notes": ("str", False)},
+    "table_block": {**_DATED, "points": ("nums", True), "order": ("enums:table_order", True),
+                    "tableTie": ("obj:table_tie_rules", False), "deductions": ("bool", False),
+                    "eraKey": ("str", False), **_GRADE},
+    "table_tie_rules": {"title": ("enum:table_tie", False), "promotion": ("enum:table_tie", False),
+                        "relegation": ("enum:table_tie", False)},
+    "stage_block": {**_DATED, "kind": ("enum:stage_kind", True), "rounds": ("str", False), "legs": ("int", False),
+                    "draw": ("enum:draw_kind", False), "tie": ("enums:tie_rule", False),
+                    "venue": ("enum:venue_kind", False), "groups": ("int", False), "groupSize": ("int", False),
+                    "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
+                    **_GRADE},
+    # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
+    "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
+                      "edges": ("list:qualification_edge", True),
+                      "constraints": ("enums:qualification_constraint", False),
+                      "excludeIfIn": ("refs:competition", False), "perAssociation": ("int", False),
+                      "fallback": ("enum:qualification_fallback", False), "sources": ("strs", True),
+                      "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
+    "qualification_edge": {"source": ("enum:qualification_source", True), "competition": ("ref:competition", False),
+                           "pyramid": ("ref:pyramid", False), "level": ("int", False),
+                           "topFlights": ("bool", False), "places": ("nums", False),
+                           "perAssociation": ("int", False), "stage": ("str", False), "count": ("int", False),
+                           "clubs": ("refs:club", False), "notes": ("str", False)},
+})
 PACK_FILES = {
     "continents.json": ("continent", "continent"), "countries.json": ("country", "country"),
     "professions.json": ("profession", "profession"), "occupations.json": ("occupation", "occupation"),
@@ -721,6 +808,8 @@ PACK_FILES = {
     "institutions.json": ("institution", "institution"), "club_links.json": ("club_link", "club-link"),
     "places.json": ("place", "place"),
     "officials.json": ("match_official", "match-official"), "official_seasons.json": ("official_season", "official-season"),
+    # C2-01 (D73): data only, nothing reads them yet
+    "pyramids.json": ("pyramid", "pyramid"), "qualification.json": ("qualification", None),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -949,6 +1038,124 @@ def check_ground_history(rec: dict, where: str, rep: Report):
             rep.error(f"{where}.closed.successor", "a ground can't succeed itself")
 
 
+def season_start(v) -> int | None:
+    """C2-01: the start year of a season key (`1888-89`, `1899-1900`, `1891`), or None when it is not one."""
+    m = SEASON_KEY_RE.match(v) if isinstance(v, str) else None
+    if not m:
+        return None
+    start, end = int(m.group(1)), m.group(3)
+    if end is not None and int(end) != ((start + 1) % 100 if len(end) == 2 else start + 1):
+        return None
+    return start
+
+
+# move kind -> fields it needs (any one of each tuple)
+MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "playoff": [("places",)],
+              "promocion": [("upperPlaces",), ("lowerPlaces",)], "round": [("groupSize",), ("count",)],
+              "reElection": [("count",), ("body",)], "election": [("body",)], "averages": [("seasons",)],
+              "assign": [("by",)], "closed": [], "expand": [("targetSize",)]}
+COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
+                         "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
+                         "entry_exempt"}
+POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
+                   "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
+                   "properClubs")
+
+
+def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
+    """C2-01 (COMPETITIONS_V2 §2): what the field specs of pyramids, format blocks and qualification edges can't say
+    (same checks in GameData)."""
+    a, b = season_start(rec.get("from")), season_start(rec.get("until"))
+    if a is not None and b is not None and b < a:
+        rep.error(f"{where}.until", f"`{rec['until']}` is before `{rec['from']}`")
+    if spec_name in ("pyramid", "qualification"):
+        if isinstance(rec.get("sources"), list) and not rec["sources"] and rec.get("confidence") not in UNSOURCED_OK:
+            rep.error(f"{where}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+    for k in POSITIVE_FIELDS:
+        if is_int(rec.get(k)) and rec[k] < 1:
+            rep.error(f"{where}.{k}", f"{rec[k]} must be 1 or more")
+    if is_int(rec.get("legs")) and rec["legs"] not in (1, 2):
+        rep.error(f"{where}.legs", f"{rec['legs']} is not 1 or 2")
+    tie = rec.get("tie") if isinstance(rec.get("tie"), list) else []
+    if "AGGREGATE" in tie and rec.get("legs") != 2:
+        rep.error(f"{where}.tie", "`AGGREGATE` needs `legs: 2`")
+    if spec_name == "pyramid":
+        levels = {lv.get("level") for lv in rec.get("levels") or [] if isinstance(lv, dict)}
+        for i, ln in enumerate(rec.get("links") or []):
+            if not isinstance(ln, dict):
+                continue
+            for k in ("upper", "lower"):
+                if is_int(ln.get(k)) and ln[k] not in levels:
+                    rep.error(f"{where}.links[{i}].{k}", f"level {ln[k]} is not in `levels`")
+    elif spec_name == "pyramid_link":
+        if not any(rec.get(k) for k in ("up", "down", "exit")):
+            rep.error(where, "a link needs at least one of `up` / `down` / `exit`")
+        if (rec.get("up") or rec.get("down")) and not is_int(rec.get("upper")):
+            rep.error(where, "`up` / `down` need the `upper` level")
+        if is_int(rec.get("upper")) and is_int(rec.get("lower")) and rec["upper"] >= rec["lower"]:
+            rep.error(where, f"`upper` {rec['upper']} must be above (smaller than) `lower` {rec['lower']}")
+    elif spec_name == "pyramid_move":
+        for need in MOVE_NEEDS.get(rec.get("kind"), []):
+            if not any(rec.get(k) is not None for k in need):
+                rep.error(where, f"a `{rec['kind']}` move needs `{'` or `'.join(need)}`")
+    elif spec_name == "table_block":
+        pts = rec.get("points")
+        if isinstance(pts, list) and (len(pts) != 3 or not all(is_int(x) for x in pts)):
+            rep.error(f"{where}.points", "expected three whole numbers: win, draw, loss")
+        order = rec.get("order")
+        if isinstance(order, list) and order and order[0] != "POINTS":
+            rep.error(f"{where}.order", "the order starts with `POINTS`")
+    elif spec_name == "stage_block":
+        kind, rounds = rec.get("kind"), rec.get("rounds")
+        if kind == "knockout" and rounds is None:
+            rep.error(where, "a `knockout` stage needs `rounds`")
+        if isinstance(rounds, str) and not ROUNDS_RE.match(rounds):
+            rep.error(f"{where}.rounds", f"`{rounds}` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)")
+        if kind == "groups":
+            for k in ("groupSize", "qualify"):
+                if rec.get(k) is None:
+                    rep.error(where, f"a `groups` stage needs `{k}`")
+    elif spec_name == "entry_exempt":
+        r = rec.get("round")
+        if isinstance(r, str) and not ROUNDS_RE.match(r):
+            rep.error(f"{where}.round", f"`{r}` is not a round (Q1.., 1.., QF, SF, F)")
+        if rec.get("who") == "level" and rec.get("level") is None:
+            rep.error(where, "`who: level` needs `level`")
+    elif spec_name == "qualification_edge":
+        src = rec.get("source")
+        scopes = [k for k in ("competition", "pyramid", "topFlights") if rec.get(k) not in (None, False)]
+        if src == "LEAGUE_PLACE":
+            if len(scopes) != 1:
+                rep.error(where, "a `LEAGUE_PLACE` edge names exactly one of `competition` / `pyramid` / `topFlights`")
+            if not rec.get("places"):
+                rep.error(where, "a `LEAGUE_PLACE` edge needs `places`")
+            if rec.get("pyramid") is not None and rec.get("level") is None:
+                rep.error(where, "a `LEAGUE_PLACE` edge on a pyramid needs `level`")
+        elif src in ("CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE") and rec.get("competition") is None:
+            rep.error(where, f"a `{src}` edge needs `competition`")
+        elif src == "PYRAMID" and rec.get("pyramid") is None:
+            rep.error(where, "a `PYRAMID` edge needs `pyramid`")
+        elif src == "STAGE" and rec.get("stage") is None:
+            rep.error(where, "a `STAGE` edge needs `stage`")
+
+
+def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report):
+    """C2-01: a pyramid's `body` (and a move's) is an authorities.json id (cross-file, so here and not in GameData)."""
+    for recs, where in pyramids:
+        for i, p in enumerate(recs):
+            if not isinstance(p, dict):
+                continue
+            bodies = [(f"{where}[{i}].body", p.get("body"))]
+            for j, ln in enumerate(p.get("links") or []):
+                for side in ("up", "down", "exit"):
+                    for k, m in enumerate((ln.get(side) or []) if isinstance(ln, dict) else []):
+                        if isinstance(m, dict) and "body" in m:
+                            bodies.append((f"{where}[{i}].links[{j}].{side}[{k}].body", m["body"]))
+            for w, b in bodies:
+                if isinstance(b, str) and b not in authority_ids:
+                    rep.error(w, f"`{b}` is not in authorities.json")
+
+
 def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
     """P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in GameData)."""
     if spec_name in GROUND_FACTS:
@@ -961,6 +1168,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
     elif spec_name == "place":
         check_place(rec, where, rep)
+    elif spec_name in COMPETITIONS_V2_SPECS:
+        check_competitions_v2(rec, spec_name, where, rep)
     elif spec_name in ("institution", "match_official"):
         check_link_sources(rec, where, rep)
     elif spec_name == "official_season":
@@ -1047,6 +1256,8 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
                 rep.error(f"{where}.{k}", "expected a share between 0 and 1")
     elif typ == "monthday":
         is_monthday(v) or bad("a month-day MM-DD")
+    elif typ == "seasonkey":
+        season_start(v) is not None or bad("a season key like 1888-89, 1899-1900 or 1891")
     elif typ == "monthdays":
         (isinstance(v, list) and all(is_monthday(x) for x in v)) or bad("a list of month-days MM-DD")
     elif typ == "attrs":
@@ -3351,6 +3562,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_events: list[tuple[object, str]] = []
     era_bodies: list[tuple[object, str]] = []
     authority_ids: set = set()
+    pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
 
@@ -3519,6 +3731,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_squad_roles(rec, f"{where}[{i}]", rep)
             if spec_name == "result":
                 results.append((data, where, parts[1]))
+            if spec_name == "pyramid":
+                pyramid_files.append((data, where))
             if spec_name == "authority":
                 authority_ids.update(r["id"] for r in data if isinstance(r, dict) and isinstance(r.get("id"), str))
             if spec_name == "contract_band":
@@ -3540,6 +3754,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
+    check_pyramid_bodies(pyramid_files, authority_ids, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)

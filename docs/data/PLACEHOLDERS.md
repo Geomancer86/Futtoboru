@@ -125,7 +125,7 @@ In the game's words: a guess 2430 (`placeholder`, no source yet), an estimate 86
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1295 marked lines in 397 files.
+1298 marked lines in 399 files.
 
 | File | Lines |
 |---|---|
@@ -420,8 +420,9 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/MatchStatsTable.java` | 31 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/MatchWatchView.java` | 91, 362 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/OrderAdvice.java` | 14 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CompetitionsV2Checks.java` | 135 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 174, 206, 354, 404, 503, 543, 1045, 2192, 2196, 2197, 2211, 2216, 2252, 2495, 2984, 3136, 3138, 3139, 3171, 3172 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 128, 159, 176, 208, 400, 450, 549, 589, 1094, 2249, 2253, 2254, 2268, 2273, 2309, 2552, 3041, 3193, 3195, 3196, 3228, 3229 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 142, 149 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 24 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 438, 1005, 1461, 1714, 1753, 1767, 1770, 1858 |
@@ -512,6 +513,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/screens/DelegateLetterLayoutTest.java` | 46 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/screens/SeasonEndFlowTest.java` | 429, 432 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/ArgentinaPackL2Tests.java` | 54 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/CompetitionsV2SchemaTests.java` | 33, 36 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GameDataTests.java` | 61 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GdPackBadFieldTests.java` | 66 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GdPackTests.java` | 50 |
