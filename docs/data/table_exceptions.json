@@ -6772,5 +6772,33 @@
       "https://www.rsssf.org/tablesa/arg66.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "scottish-league-second",
+    "clubs": [
+      "queen-of-the-south"
+    ],
+    "reason": "RSSSF prints Queen of the South 36 18 11 7 83-53 (47 points); Wikipedia prints goals for 73 against 46. The 36 staged rows (londonhearts.com) give 83-53, equal to RSSSF; the table staged is RSSSF's. Both read once, kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tabless/scot66.html",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "scottish-cup",
+    "clubs": [
+      "celtic",
+      "heart-of-midlothian"
+    ],
+    "reason": "Quarter-final replay: Wikipedia prints Celtic 3-1 Hearts (Celtic then play the semi-final), while londonhearts.com prints Celtic 1-3 Heart of Midlothian at Celtic Park, 9 March 1966, on both the Celtic and the Hearts page (read twice). Staged as Wikipedia prints it (3-1); not changed to fit the draw.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "https://www.londonhearts.com/scores/a1960/celtic1966.htm",
+      "https://www.londonhearts.com/scores/a1960/heartofmidlothian1966.htm"
+    ]
   }
 ]

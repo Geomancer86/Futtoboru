@@ -27,3 +27,8 @@ Clubs: all 37 League clubs reuse their existing ids (record notes say they are t
 Competitions: `scottish-league` (core) for Division One; new `scottish-league-second`, `scottish-cup`, `scottish-league-cup` in `competitions.json`. `seasons/1965-66/season.json` keeps all six existing editions and the calendar, adds `scotland` to countries and four editions (Division One, Division Two, Scottish Cup, League Cup). Folding note: the top-level 1965-66 `season.json` already exists, so the fold keeps it and lists this file as differing: copy the four editions and the country by hand.
 
 Left: Scottish Cup attendances/venues for ties between two clubs not fetched are blank where no page printed them; Scotland's calendar (opening day, weekdays) is not in `countryCalendars`; squads, grounds and clubs' evidence are RP-07.
+
+## Fold (RP-06, 2026-12-06)
+- `incoming/RP-06/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
