@@ -820,6 +820,8 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-869 | Argentina + Uruguay 1946-1950 | merged (research) | Argentina 1946-50 (all tables equal; 1948 Racing deduction + 2 awards as exception; 1949-50 playoffs), Uruguay 1946-50 (1948 abandoned in the strike, no title; 1947 and 1950 playoffs) |
 | R-870 | Rio + Sao Paulo 1946-1950 (pt Wikipedia cross-check every season) | merged (research) | Rio LFRJ 1946-50 (tables equal bar 2 awards; PM moved the 1946 tie-break tournament to _playoff), Sao Paulo LPF 1946-50 (10 exceptions; pt/en Wikipedia tables equal RSSSF every season) |
 | R-871 | Bolivia, Ecuador, Venezuela 1941-1945 | merged (research) | Bolivia 1941-42 tables (1941 playoff), 1943-45 champions; Venezuela 1941-45 champions only; Ecuador Guayaquil 1941-43, 1945 full tables + rows (4 exceptions), 1944 champion; Guayaquil Sport = guayaquil-sc-guayaquil (1943 champion printed both ways) |
-| R-872 | Chile, Peru, Paraguay 1946-1950, Mexico 1945-46..1949-50 | running | `ws/R-R-872` 2026-12-05 |
+| R-872 | Chile, Peru, Paraguay 1946-1950, Mexico 1945-46..1949-50 | merged (research, part) | Chile 1946-50 (aggregate tables; 1950 playoff), Peru 1946-50 (2-1-0 points; matrices undated), Mexico 1945-46 + 1946-47; 7 exceptions; monterrey-mexico-1945 kept apart from cf-monterrey; Mexico 1947-48..1949-50 + Paraguay 1946-50 -> R-875 |
 | R-873 | Argentina + Uruguay 1951-1955 | merged (research) | Argentina 1951-55 (tables equal bar 1952 and 1955 award exceptions; 1951 playoff; Eva Peron names mapped), Uruguay 1951-55 (1951 and 1955 conflicts; 1952 playoff); PM mapped Quilmes back to quilmes-cricket-club (Quilmes AC history, as 1900-1950) |
 | R-874 | Rio + Sao Paulo 1951-1955 | running | `ws/R-R-874` 2026-12-06 |
+| R-875 | Mexico 1947-48..1949-50, Paraguay 1946-1950 | running | `ws/R-R-875` 2026-12-06 |
+| R-876 | Bolivia, Ecuador, Venezuela, Colombia 1946-1950 | running | `ws/R-R-876` 2026-12-06 |

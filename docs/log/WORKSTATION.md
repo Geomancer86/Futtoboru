@@ -1640,3 +1640,4 @@
 - 2026-12-05 · MERGE (research) · R-862, R-863 (1891-92 positions; G2 21->48.5%), R-864 (Arg+Uru 1941-45). CLAIM R-865..R-867.
 - 2026-12-05 · MERGE (research) · R-865, R-866 (1891-92 positions 56.2%, ratings 33.9%); develop fix: argentina.csv real seasons to 1945 + foreign tests re-pinned. CLAIM R-868.
 - 2026-12-05 · MERGE (research) · R-867..R-870 (Rio/SP 1941-50, Chile/Peru/Paraguay/Mexico 1941-45, Arg+Uru 1946-50); gate Peru 3-1-0 + noted deductions. CLAIM R-871..R-873.
+- 2026-12-06 · MERGE (research) · R-871 (BEV 1941-45), R-872 (Chile/Peru 1946-50, Mexico to 1946-47), R-873 (Arg+Uru 1951-55; Quilmes kept one id); validate 0. CLAIM R-875, R-876.

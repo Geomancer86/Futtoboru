@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1947, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile47.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile47.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile47.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1947, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1947, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -182,6 +234,49 @@
         "http://www.rsssfbrasil.com/tablessz/sp1947.htm"
       ],
       "notes": "R-870: 11 clubs, 110 rows (the page footnote says Sao Paulo Railway was renamed Nacional); Palmeiras champions; the last 4 rows dated Jan 1948."
+    },
+    {
+      "id": "chilean-primera-division-1947",
+      "competition": "chilean-primera-division",
+      "name": "1947 Primera Division (Chile)",
+      "participants": [
+        "colo-colo",
+        "audax-italiano",
+        "universidad-de-chile",
+        "union-espanola",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "badminton-santiago",
+        "magallanes",
+        "green-cross-santiago",
+        "santiago-national",
+        "santiago-morning",
+        "iberia-santiago",
+        "everton-vina-del-mar"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile47.html"
+      ],
+      "notes": "R-872: 13 clubs, 26 rounds with a bye each round, 156 matches staged (Campeonato Oficial, no dates). Colo Colo champions. Universidad Catolica GF and Green Cross GA differ from the rows (exception filed). Campeonato de Apertura (Union Espanola winners) not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1947",
+      "competition": "peruvian-primera-division",
+      "name": "1947 Peruvian Primera Division",
+      "participants": [
+        "atletico-chalaco",
+        "deportivo-municipal-lima",
+        "sport-boys",
+        "alianza-lima",
+        "ciclista-lima",
+        "sucre-fbc-lima",
+        "sporting-tabaco-lima",
+        "universitario-de-deportes"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947"
+      ],
+      "notes": "R-872: 8 clubs, 84 matches from two matrices, no round or date per match; table equals the rows. Points 2-1-0 as printed. Atletico Chalaco champions; Deportivo Municipal printed as qualified for the Campeonato Sudamericano de Campeones."
     }
   ]
 }

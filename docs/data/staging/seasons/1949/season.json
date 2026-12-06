@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1949, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile49.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile49.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile49.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1949, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -185,6 +237,48 @@
         "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
       ],
       "notes": "R-870: 12 clubs (XV de Piracicaba added), 22 rounds, 132 rows; Sao Paulo champions; Comercial relegated."
+    },
+    {
+      "id": "chilean-primera-division-1949",
+      "competition": "chilean-primera-division",
+      "name": "1949 Primera Division (Chile)",
+      "participants": [
+        "universidad-catolica",
+        "santiago-wanderers",
+        "audax-italiano",
+        "santiago-morning",
+        "union-espanola",
+        "universidad-de-chile",
+        "everton-vina-del-mar",
+        "magallanes",
+        "colo-colo",
+        "green-cross-santiago",
+        "iberia-santiago",
+        "badminton-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile49.html"
+      ],
+      "notes": "R-872: 12 clubs, 22 rounds, 132 matches staged, no dates. Universidad Catolica champions; table equals the rows for every club."
+    },
+    {
+      "id": "peruvian-primera-division-1949",
+      "competition": "peruvian-primera-division",
+      "name": "1949 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "sucre-fbc-lima",
+        "sporting-tabaco-lima",
+        "alianza-lima",
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "centro-iqueno-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949"
+      ],
+      "notes": "R-872: 8 clubs, 84 matches from two matrices; Sucre GF 47 and Sporting Tabaco GA 29 differ from the rows (49 and 31): exception filed. Points 2-1-0 as printed. Universitario champions."
     }
   ]
 }

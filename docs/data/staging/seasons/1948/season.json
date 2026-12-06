@@ -10,7 +10,9 @@
     "colombia",
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "editions": [
     {
@@ -125,6 +127,50 @@
         "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
       ],
       "notes": "R-870: 11 clubs, 110 rows (Nacional = sao-paulo-railway-fc-sao-paulo as in 1947); Sao Paulo champions. Sao Paulo has 19 rows and Juventus 21 as printed, see table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1948",
+      "competition": "chilean-primera-division",
+      "name": "1948 Primera Division (Chile)",
+      "participants": [
+        "audax-italiano",
+        "union-espanola",
+        "colo-colo",
+        "santiago-morning",
+        "iberia-santiago",
+        "everton-vina-del-mar",
+        "universidad-de-chile",
+        "magallanes",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "green-cross-santiago",
+        "badminton-santiago",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile48.html"
+      ],
+      "notes": "R-872: 13 clubs, 26 rounds, 156 matches staged, no dates. Audax Italiano champions. Round 25 Santiago National v Santiago Morning awarded to Morning (printed 0-0, row without goals; exception filed). Santiago National relegated."
+    },
+    {
+      "id": "peruvian-primera-division-1948",
+      "competition": "peruvian-primera-division",
+      "name": "1948 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "atletico-chalaco",
+        "sporting-tabaco-lima",
+        "universitario-de-deportes",
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "sucre-fbc-lima",
+        "ciclista-lima",
+        "jorge-chavez-callao"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948"
+      ],
+      "notes": "R-872: 9 clubs, 24 rounds, 108 matches (72 + 36) from two matrices; table equals the rows except Sporting Tabaco GA 34 (rows 35) and Ciclista Lima GF 36 (rows 37): exception filed. Points 2-1-0 as printed. Alianza Lima champions; reserve-team tournament not staged."
     }
   ],
   "countryCalendars": [
@@ -228,6 +274,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1948, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile48.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile48.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile48.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
     }
   ]
 }

@@ -32,3 +32,10 @@ iberia-santiago (Chile "Iberia"; not the older iberico-balompie-santiago), mocte
 
 ## Not done (stopped at the time limit)
 Mexico 1947-48, 1948-49, 1949-50 (RSSSF mex48/mex49/mex50.html) and the Mexico season records for them; Paraguay 1946-1950 tables (RSSSF tablesp/parahist.html, points-only). Mexico season files for 1945-46 and 1946-47 were created minimal (none existed).
+
+## Fold (R-872, 2026-12-06)
+- `incoming/R-872/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1945-46/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946-47/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

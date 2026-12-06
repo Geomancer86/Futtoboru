@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1946, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile46.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile46.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile46.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1946, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1946",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1946",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1946"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1946, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -181,6 +233,49 @@
         "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
       ],
       "notes": "R-870: 11 clubs (page prints Jabaquara = hespanha-sao-paulo, Palmeiras = palestra-italia-sao-paulo), 110 rows; Sao Paulo champions. pt Wikipedia names the Federacao Paulista de Futebol as organiser (not used for the id)."
+    },
+    {
+      "id": "chilean-primera-division-1946",
+      "competition": "chilean-primera-division",
+      "name": "1946 Primera Division (Chile)",
+      "participants": [
+        "audax-italiano",
+        "magallanes",
+        "universidad-de-chile",
+        "santiago-wanderers",
+        "green-cross-santiago",
+        "colo-colo",
+        "union-espanola",
+        "badminton-santiago",
+        "everton-vina-del-mar",
+        "universidad-catolica",
+        "santiago-morning",
+        "iberia-santiago",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile46.html"
+      ],
+      "notes": "R-872: First stage, then Championship Group (6) and Relegation Group (7) in a second stage; 192 matches staged (first stage 156, groups 15 and 21), no dates printed. Audax Italiano champions. Table (aggregate of both stages) differs from the rows for Santiago Morning and Santiago National (exception filed). Santiago National not relegated (unconfirmed rule). Iberia is staged as the new id iberia-santiago."
+    },
+    {
+      "id": "peruvian-primera-division-1946",
+      "competition": "peruvian-primera-division",
+      "name": "1946 Peruvian Primera Division",
+      "participants": [
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "sport-boys",
+        "sucre-fbc-lima",
+        "alianza-lima",
+        "atletico-chalaco",
+        "sporting-tabaco-lima",
+        "centro-iqueno-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1946"
+      ],
+      "notes": "R-872: 8 clubs, 21 rounds: 56 matches of the first 14 rounds and 28 of rounds 15-21 as printed in two matrices (es Wikipedia), no round or date per match; table equals the rows for every club. Points 2 for a win, 1 for a draw (the printed points fit this). Universitario champions; Centro Iqueno relegated."
     }
   ]
 }
