@@ -508,6 +508,31 @@ History screen ("Officials of the season") and on the page of a man who is also 
   `linesman` only from the `ifab-1891-referee-linesmen` effective day (warning, read from era/events.json).
   Every count is a floor: the source transcribes Everton's matches and the FA Cup finals only.
 
+## Competitions v2: pyramids, format blocks, qualification (C2-01, D73)
+Schema only ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); the core files ship empty and nothing in the game
+reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key
+(`from`/`until`) is `1888-89`, `1899-1900` or `1891` (calendar year); `until` is never before `from`.
+- `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
+  D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional
+  groups), `links` (`from`, `until`, `upper`, `lower`, `up`/`down`/`exit` = ordered move lists, `eraKey`), `feeders`
+  (names), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
+  (`auto` count|perGroup, `testMatches` pairs, `playoff` places, `promocion` upperPlaces+lowerPlaces, `round`
+  groupSize+count, `reElection` count+body, `election` body, `averages` seasons, `assign` by, `closed`, `expand`
+  targetSize) plus `pairing`, `legs`, `venue`, `tie`, `format`, `qualify`, `minSeasons`, `chairs`, `fillFrom`, `eraKey`.
+- Competition records (D73 Q2) gain three lists of dated blocks: `format` (`entry` {`optIn`, `pyramid`, `levels`,
+  `qualifyingRounds`, `properClubs`, `exempt` [{`who` holder|level|previous-run|data, `round`, `level`, `count`}]},
+  `qualificationDay` MM-DD, `venue`, `finalGround`), `table` (`points` [win, draw, loss], `order` starting with
+  `POINTS`, `tableTie` {title|promotion|relegation: ORDER|PLAYOFF_NEUTRAL|PLAYOFF_TWO_LEGS}, `deductions`, `eraKey`) and
+  `stages` (`kind` knockout|groups|table, `rounds` = a round or range of `Q1..`, `1..`, `QF`, `SF`, `F` such as `1-SF`,
+  `legs` 1|2, `draw`, `tie` = ordered list of EXTRA_TIME, AWAY_GOALS, AGGREGATE (two legs only), REPLAY:SWAP|SAME|NEUTRAL
+  (`*` = until decided), PLAYOFF_NEUTRAL, COIN_TOSS, LOTS, PENALTIES, UPPER_STAYS, SHARED, CORNERS; groups need
+  `groupSize` + `qualify`). Every block may carry `sources`, `confidence`, `notes`.
+- `qualification` (`qualification.json`, no id): `to` (competition), `from`, `until`, `qualificationDay`, `edges`
+  (`source` LEAGUE_PLACE with exactly one of `competition`/`pyramid`+`level`/`topFlights` and `places`; CUP_WINNER and
+  CUP_RUNNER_UP_IF_DOUBLE with `competition`; HOLDER; INVITATION `clubs`; NOMINEE; PYRAMID `pyramid`; STAGE `stage`),
+  `constraints` (oneClubPerCity, notAlreadyIn), `excludeIfIn`, `perAssociation`, `fallback` (NEXT_PLACE, RUNNER_UP,
+  NONE), `sources`, `confidence`.
+
 ## Institutions and club links (DATA-INST, D42)
 Who founded or carried a club. Two kinds, files `institutions.json` and `club_links.json` in a pack. Staged in
 `docs/data/staging/proposed/` and checked by `validate_staging.py`; the loader reads them once a pack ships the files
