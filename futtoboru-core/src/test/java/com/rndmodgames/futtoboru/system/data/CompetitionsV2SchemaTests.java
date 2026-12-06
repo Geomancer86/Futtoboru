@@ -91,8 +91,9 @@ class CompetitionsV2SchemaTests {
         assertEquals("", shipped.getReport().errorsText());
         assertEquals(3, shipped.all(GameData.PYRAMID).size(), "C2-17: england-fl, scotland-sl, argentina-afa");
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
-        assertEquals(4, fl.raw("levels").size);
-        assertEquals(2, shipped.records("qualification", null).size()); // C2-13: FA Cup 1888-1926 and from 1927-28
+        assertEquals(6, fl.raw("levels").size); // C2-18a: the national Third and the Fourth from 1958-59
+        // C2-13: FA Cup 1888-1926 and from 1927-28; C2-18a: League Cup and Charity Shield from 1965-66
+        assertEquals(4, shipped.records("qualification", null).size());
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
         assertEquals("core", second.pack);

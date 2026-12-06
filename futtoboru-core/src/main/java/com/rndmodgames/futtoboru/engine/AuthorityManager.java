@@ -961,6 +961,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                             // Making one here gave an "FA Cup 1889" of the 12 league clubs in February 1889.
                             continue;
                         }
+                        if (!com.rndmodgames.futtoboru.engine.cup.NationalCups.opens(cup,
+                                com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, currentDate.toLocalDate()))) {
+                            // C2-18a: the test matches (played by the pyramid) and a cup before its first season (the
+                            // League Cup in 1888) never get an edition; this gave an empty "test matches 1888"
+                            continue;
+                        }
                         edition = createNewCupEdition(cup, currentDate);
                     } else {
                         // Activate the upcoming edition on the calendar's opening day (P2-14; the cup creation
@@ -2698,6 +2704,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         if (com.rndmodgames.futtoboru.engine.cup.NationalCups.suspended(cup, nextYear)) {
             return false; // SCO-CUP2: not played that season (a war): no edition, no draw
+        }
+        if (!com.rndmodgames.futtoboru.engine.cup.NationalCups.opens(cup, nextYear)) {
+            return false; // C2-18a: the test matches (a second FA Cup of 51 clubs in 1889-90), a cup before its first season
         }
         // SCO-CUP: a cup on its country's calendar opens a season only up to its first draw (a cup joining the game in
         // April 1890 waits for 1890-91) and only with two clubs that may enter it

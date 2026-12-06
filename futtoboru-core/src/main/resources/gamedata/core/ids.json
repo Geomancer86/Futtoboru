@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2000,
+  "next": 2003,
   "ids": {
     "continent": {
       "africa": 38,
@@ -328,7 +328,10 @@
       "football-league-third": 1764,
       "football-league-third-north": 1765,
       "football-league-third-south": 1766,
-      "scottish-cup": 1958
+      "scottish-cup": 1958,
+      "football-league-fourth": 2000,
+      "football-league-cup": 2001,
+      "fa-charity-shield": 2002
     },
     "club": {
       "preston-north-end": 1,
