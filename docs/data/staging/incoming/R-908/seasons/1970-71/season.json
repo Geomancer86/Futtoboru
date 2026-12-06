@@ -1,0 +1,43 @@
+{
+  "id": "1970-71",
+  "name": "1970-71 Season",
+  "description": "Staged pack for the 1970-71 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1970-11-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex71.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1970-71",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1970-71 Liga Mayor",
+      "participants": [
+        "club-america-mexico-city",
+        "deportivo-toluca",
+        "monterrey-mexico-1956",
+        "club-leon",
+        "cd-oro-guadalajara",
+        "club-atletico-zacatepec",
+        "cruz-azul",
+        "pumas-unam",
+        "atlante-mexico-city",
+        "cd-veracruz",
+        "puebla-fc",
+        "necaxa-mexico-city",
+        "cd-torreon-mexico",
+        "cd-guadalajara",
+        "cf-pachuca",
+        "deportivo-irapuato",
+        "cd-laguna-torreon",
+        "atlas-guadalajara"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex71.html"
+      ],
+      "notes": "R-908: Primera Division 1970-71: 18 clubs in two groups of nine (Corsairs, Pirates), 34 rounds, 306 matches staged (printed [Nov 25] to [Jul 25], year not printed so dates blank), the printed group tables merged into one table (group in each row note). America champions over Toluca (0-0, 2-0). Atlas lost the relegation play-off to Pachuca (2-2, 1-1, 0-2) and was relegated. Jalisco = Oro (renamed 1970, per the club record). Necaxa sold and renamed Atletico Espanol on 22 October 1971 (printed). All 18 computed rows equal the printed rows."
+    }
+  ]
+}
