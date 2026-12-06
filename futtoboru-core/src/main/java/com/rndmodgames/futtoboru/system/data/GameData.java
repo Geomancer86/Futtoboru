@@ -664,6 +664,9 @@ public class GameData {
         spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
                 "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in that day's money (PriceIndex)
+        spec("price_index", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
+                "index", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
         spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
@@ -767,6 +770,7 @@ public class GameData {
         PACK_FILES.put("qualification.json", new String[] { "qualification", null });
         PACK_FILES.put("currencies.json", new String[] { "currency", CURRENCY });
         PACK_FILES.put("exchange_rates.json", new String[] { "exchange_rate", null });
+        PACK_FILES.put("price_index.json", new String[] { "price_index", null });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
         SEASON_FILES.put("history.json", new String[] { "season_history", null });
@@ -2763,6 +2767,12 @@ public class GameData {
             }
             return;
         }
+        case "price_index":
+            checkSourced(v, where);
+            if (v.has("index") && v.getDouble("index", 0) <= 0) {
+                report.error(where, "`index` must be above 0");
+            }
+            return;
         case "transfer_market":
             checkSourced(v, where);
             checkTransferMarket(v, where);

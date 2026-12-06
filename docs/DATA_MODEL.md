@@ -564,6 +564,12 @@ the gold of a pre-1914 pound, `usd`, `gbp`), exactly one of `perPivot` (money pe
 per money: US$ 2.80 a pound), `regime` (gold/paper/peg/float/controlled), `market` (official default, free),
 `sources`, `confidence`. A record may sit in the money before or after a redenomination (the `Currencies` ratio bridges it).
 
+`core/price_index.json` (ECO-07), spec `price_index`, no runtime ids (read by `engine/finances/PriceIndex`; the
+today's-value hover reads the `england` series): `id`, `country`, `currency` (the country's money on that day), `date`,
+`index` (price level counted in that money), `sources`, `confidence`. Straight lines between records in fractional
+years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
+records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)

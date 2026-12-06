@@ -690,6 +690,11 @@ SPECS = {
                       "pivot": ("enum:fx_pivot", True), "perPivot": ("num", False), "inPivot": ("num", False),
                       "regime": ("enum:fx_regime", True), "market": ("enum:fx_market", False),
                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in the money of that day (PriceIndex
+    # interpolates between records and rebases across redenominations with the Currencies ratio)
+    "price_index": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
+                    "date": ("date", True), "index": ("num", True), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
     "advice_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed
@@ -866,6 +871,7 @@ PACK_FILES = {
     "transfers/markets.json": ("transfer_market", None),
     "currencies.json": ("currency", "currency"),
     "exchange_rates.json": ("exchange_rate", None),
+    "price_index.json": ("price_index", None),
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
@@ -2125,6 +2131,25 @@ def check_exchange_rates(data, where: str, rep: Report):
             rep.error(f"{w}.perPivot", "a gold premium is from 1 to 10 paper units per gold unit")
 
 
+def check_price_index(data, where: str, rep: Report):
+    """ECO-07 (same checks in GameData): ids once; `index` above 0; each country's days in order, each once; a source
+    or `placeholder`."""
+    seen, last = set(), {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"price index `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if is_num(r.get("index")) and r["index"] <= 0:
+            rep.error(f"{w}.index", "must be above 0")
+        day, key = r.get("date"), r.get("country")
+        if isinstance(day, str):
+            before = last.get(key)
+            if before is not None and day <= before:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+            last[key] = day
+
+
 def check_injuries(data, where: str, rep: Report):
     """G-02: each kind once; 0 <= minDays <= maxDays; chances and strengthWhileHurt in 0..1; a source or `estimate`."""
     seen = {}
@@ -2365,6 +2390,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "finances/bank_rate.json": check_bank_rate,
                "currencies.json": check_currencies,
                "exchange_rates.json": check_exchange_rates,
+               "price_index.json": check_price_index,
                "recruitment/pools.json": check_pools,
                "recruitment/newspapers.json": check_newspapers, "recruitment/agents.json": check_agents,
                "press/papers.json": check_press_papers,
