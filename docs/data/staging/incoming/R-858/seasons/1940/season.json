@@ -1,0 +1,270 @@
+{
+  "id": "1940",
+  "name": "1940 Season",
+  "description": "Staged pack for the 1940 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1940-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru40.html"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru40.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1940, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1940.htm",
+          "notes": "First match printed 1940-04-21 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1940.htm",
+          "notes": "Last match printed 1940-12-29 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1940.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1940, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1940_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1940_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1940_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1940",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1940",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1940"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1940",
+      "competition": "uruguayan-primera-division",
+      "name": "1940 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "montevideo-wanderers-uruguay",
+        "curcc",
+        "liverpool-montevideo",
+        "ca-river-plate-montevideo",
+        "defensor-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo",
+        "central-football-club-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru40.html"
+      ],
+      "notes": "Eleven clubs, 22 rounds with a bye each round (110 matches), Nacional champions; Bella Vista (last) kept their place after two ties with Cerro (_playoff file). All 110 matches staged, undated (RSSSF uru40); one printed score (Wanderers 3-9 Penarol, round 12) disagrees with the printed table (exception filed)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1940",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1940 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "madureira-esporte-clube",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "sao-cristovao-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1940.htm"
+      ],
+      "notes": "R-855: 9 clubs in the printed table, 108 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1940",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1940 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-santista-santos",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "comercial-fc-sao-paulo",
+        "juventus-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+      ],
+      "notes": "R-855: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "la-paz-football-association-championship-1940",
+      "competition": "la-paz-football-association-championship",
+      "name": "1940 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "the-strongest",
+        "atletico-alianza-la-paz",
+        "atletico-la-paz",
+        "ferroviario-la-paz",
+        "san-calixto-la-paz",
+        "atletico-ayacucho-la-paz",
+        "always-ready-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol40.html",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-858: 8 clubs, one table of 14 matches each (RSSSF bol40, based on es Wikipedia 'Primera Division de la L.P.F.A. 1940', column headings not printed, 'reported'); Bolivar champions, The Strongest runners-up. No results printed. Always Ready is the existing club of that name (La Paz); the page prints no more."
+    },
+    {
+      "id": "venezuelan-primera-division-1940",
+      "competition": "venezuelan-primera-division",
+      "name": "1940 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "union-sport-club-caracas",
+        "dos-caminos-sport-club-caracas",
+        "litoral-osp-la-guaira",
+        "deportivo-venezuela-caracas",
+        "loyola-sport-club-caracas",
+        "deportivo-espanol-venezuela"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1940_(Venezuela)"
+      ],
+      "notes": "R-858: 20th edition, amateur era, 6 clubs, 15 matches each (double round-robin). Union champions (fifth title) on 24 points, Dos Caminos 23: going into the last round Union had 22, Dos Caminos 23, and Union beat Deportivo Espanol 9-0 (no date printed, not staged). Top scorer Hermann 'Chiquitin' Ettedgui (Union), 12 goals. No other results printed."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1940",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1940 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "italia-guayaquil",
+        "panama-guayaquil-amateur",
+        "diablo-rojo-guayaquil",
+        "uruguay-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1940",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-858: 6 clubs, single round-robin of 5 rounds, 3 Nov-1 Dec 1940 (infobox dates); 9 de Octubre champions (unbeaten, the page labels it a first title and its text says third), Patria runners-up for the fifth time; Diablo Rojo and Uruguay relegated, Guayaquil SC and Norte America promoted (the prose and the infobox name them in opposite orders). 15 rows, no dates printed (round only); the table checks the rows for all 6 clubs. The infobox says 71 goals, the scores add up to 73."
+    }
+  ]
+}
