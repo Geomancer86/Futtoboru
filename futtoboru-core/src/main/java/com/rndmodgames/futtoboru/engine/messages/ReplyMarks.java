@@ -101,14 +101,31 @@ public final class ReplyMarks {
                     com.rndmodgames.futtoboru.engine.morale.UnrestRequests.ofLetter(game, m);
             return r == null || !r.isOpen(); // MOR-02: answered once the secretary chose
         }
+        if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
+        }
+        if (PressLetters.MSG_REPORTER.equals(type)) {
+            return PressLetters.answered(game, m); // DEPTH-PRESS
+        }
         if (com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.answered(game, m); // DEL-01a
         }
         if (com.rndmodgames.futtoboru.engine.era.Delegate.MSG_BRIEF.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.Delegate.answered(game, m); // W-13: every motion answered
         }
+        if (com.rndmodgames.futtoboru.engine.era.Committee.MSG_INVITE.equals(type)
+                || com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.era.Committee.answered(game, m); // GB-2: stood / answered
+        }
+        if (com.rndmodgames.futtoboru.engine.era.Council.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.Council.FA.answered(game, m); // GB-3: stood / answered
+        }
         if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.PenaltyVote.answered(game); // VOTE-91: a position taken
+        }
+        if (com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.MSG_CANVASS.equals(type)
+                || com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.MSG_BALLOT.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.answered(game); // ELECT-92: acted / backed
         }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen

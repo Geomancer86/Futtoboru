@@ -18,7 +18,8 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * F-08: the data lookups of the Match Preview, headless (no libGDX) so they are unit tested: the expected eleven in
@@ -249,13 +250,12 @@ public final class MatchPreviewData {
         return out;
     }
 
-    /** "1888-89" for a date (the season starts in July). */
+    /** "1888-89" for a date (the season starts in July); ARG-PLAY-2b: "1893" on a calendar-year career. */
     public static String seasonOf(LocalDate date) {
         if (date == null) {
             return null;
         }
-        int start = date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1;
-        return com.rndmodgames.futtoboru.data.Season.label(start); // "1899-00": two digits, no machine locale
+        return SeasonWindow.label(date, java.time.Month.JULY); // "1899-00": two digits, no machine locale
     }
 
     /** Asset path of the club's kit sheet for the date's season, or null for a club without a data id. */

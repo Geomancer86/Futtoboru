@@ -11,7 +11,8 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
-import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * F-06: per-player match ratings, 1.0 to 10.0 in tenths, and the man of the match. Index {@code i} is home slot
@@ -350,7 +351,7 @@ public final class MatchRatings {
         if (club == null || playerId == null || club.getPlayedMatches() == null || today == null) {
             return 0;
         }
-        LocalDate from = LocalDate.of(today.getMonthValue() >= 8 ? today.getYear() : today.getYear() - 1, 8, 1);
+        LocalDate from = SeasonWindow.startOf(today, java.time.Month.AUGUST); // ARG-PLAY-2
         double sum = 0;
         int n = 0;
         for (Match m : club.getPlayedMatches()) {

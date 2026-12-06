@@ -15,7 +15,8 @@ import com.rndmodgames.futtoboru.engine.season.ReElectionRule;
 import com.rndmodgames.futtoboru.engine.season.SecondDivision;
 import com.rndmodgames.futtoboru.engine.season.TestMatches;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
-import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * LG-1892g: the zone marks of a league table, headless. The First Division's bottom places are the test-match zone when
@@ -93,7 +94,7 @@ public final class LeagueZones {
         }
         if (year < 0) {
             LocalDate day = game.getGameDate() != null ? game.getGameDate().toLocalDate() : LocalDate.of(1888, 9, 1);
-            year = day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+            year = SeasonWindow.yearOf(day, java.time.Month.JULY);
         }
         return year;
     }

@@ -1,15 +1,5 @@
 [
   {
-    "id": "barrowfield-park",
-    "name": "Barrowfield Park",
-    "description": "Clyde's only ground 1877-98 (Shawfield from 1898), at Barrowfield near Bridgeton and Dalmarnock, with a grandstand, pavilion, tennis courts and a running and cycling track. Opening year and capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Clyde_F.C."
-    ],
-    "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
-  },
-  {
     "id": "blackpool-ground",
     "name": "Blackpool ground",
     "capacity": 3000,
@@ -118,19 +108,6 @@
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
     "notes": "START-89: generated ground for newcastle-united 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "peel-croft",
-    "name": "Peel Croft",
-    "description": "Burton Swifts' ground in Burton upon Trent (later Burton United's). The years Swifts used it, the opening date and the capacity are not given by the page fetched.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
-      "https://en.wikipedia.org/wiki/Peel_Croft"
-    ],
-    "opened": 1890,
-    "notes": "R-07: Burton Swifts used it 1890-1901; officially opened as a football stadium on 2 September 1891 with a friendly v Derby County. North-side grandstand built when enclosed, covered stand behind the west goal, embankment at the east end, terrace on the south touchline. Record about 5,500 at the Swifts v Burton Wanderers FA Cup tie of 10 December 1892. Landlord and rent not stated. Coordinates 52.7990, -1.6354. R-23: Burton Swifts bought the ground in 1890 (earlier home of Burton RFC), hence ownedByClub true; formal opening 2 September 1891. Price and rent not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "ownedByClub": true,
-    "capacity": 10000
   },
   {
     "id": "queens-park-ground",

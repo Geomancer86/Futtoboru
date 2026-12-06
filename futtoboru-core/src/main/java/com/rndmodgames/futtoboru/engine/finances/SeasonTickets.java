@@ -33,8 +33,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class SeasonTickets {
 
-    /** The prices offered, in pence: 3s, 5s, 7s 6d, 10s and 15s (placeholder, D30). */
-    public static final int[] STEPS = { 36, 60, 90, 120, 180 };
+    /** The prices offered, in pence: 2s (DEPTH-TICKETS: a cheap band under 3s), 3s, 5s, 7s 6d, 10s, 15s (placeholder, D30). */
+    public static final int[] STEPS = { 24, 36, 60, 90, 120, 180 };
     /** The home League matches a holder sees (11 in 1888-89; placeholder for the price). */
     static final int LEAGUE_HOME = 11;
     /** A season ticket costs this share of paying at every League gate (placeholder). */
@@ -57,6 +57,35 @@ public final class SeasonTickets {
     public static final String CAUSE_DEAR = "tickets_dear";
     public static final String CAUSE_CHEAP = "tickets_cheap";
     public static final String MSG_REFUND = "SEASON_TICKET_REFUND";
+    /** DEPTH-TICKETS: the weekly line of the summer sale (the manager's club). */
+    public static final String MSG_WEEKLY = "SEASON_TICKET_WEEK";
+
+    /** DEPTH-TICKETS: the price bands of the annual meeting: a step under the usual price, the usual, a step over. */
+    public static final String BAND_CHEAP = "cheap";
+    public static final String BAND_FAIR = "fair";
+    public static final String BAND_DEAR = "dear";
+    public static final java.util.List<String> BANDS = java.util.List.of(BAND_CHEAP, BAND_FAIR, BAND_DEAR);
+    /** A seat in the stand costs half as much again (placeholder, D30). */
+    static final double STAND_PRICE = 1.5;
+    /** ... and some who would stand will not pay for a seat (placeholder). */
+    static final double STAND_DEMAND = 0.85;
+    /** Places in the pavilion when the ground has no stand built (placeholder). */
+    static final int PAVILION_SEATS = 200;
+    /** Admission to the charity-cup ties adds a tenth to the price (placeholder)... */
+    static final double CHARITY_PRICE = 1.1;
+    /** ... and draws a tenth more buyers (placeholder). */
+    static final double CHARITY_DEMAND = 1.1;
+    /** After a season in the top quarter more buy, after one in the bottom third fewer (placeholder). */
+    static final double FINISH_GOOD = 1.25;
+    static final double FINISH_POOR = 0.8;
+    /** Each rival (derby) the club has adds this much, up to {@link #DERBY_MAX} rivals (placeholder). */
+    static final double DERBY_EACH = 0.1;
+    static final int DERBY_MAX = 3;
+    /** Each work built on the ground (stand, banking, fencing...) adds this much, to {@link #GROUND_MAX} (placeholder). */
+    static final double GROUND_EACH = 0.05;
+    static final double GROUND_MAX = 0.2;
+    /** The share of what is left the coming week sells, over an even share (front-loaded sale; placeholder). */
+    static final double FRONT = 1.5;
 
     /** A proposed price and why (a {@code ticket_why_*} key). */
     public record Proposal(int pence, String why) {
@@ -103,14 +132,196 @@ public final class SeasonTickets {
         return new Proposal(STEPS[at], why);
     }
 
-    /** Sets the meeting's price on its record (called when the meeting is held). */
+    /**
+     * Sets the meeting's price on its record (called when the meeting is held), with the committee's band and its
+     * perks ({@link #aiStand}, {@link #aiCharity}): an AI club sells on exactly this; the player may change it.
+     */
     public static void propose(SaveGame game, Club club, AnnualMeetingRecord r, LocalDate day) {
         if (club == null || r == null) {
             return;
         }
-        Proposal p = propose(club, ClubEconomies.of(game, club, day), r.getPlace(), r.getLeagueSize());
+        ClubEconomy economy = ClubEconomies.of(game, club, day);
+        Proposal p = propose(club, economy, r.getPlace(), r.getLeagueSize());
         r.setSeasonTicketPence(p.pence());
         r.setSeasonTicketWhy(p.why());
+        String band = bandOf(economy, p.pence());
+        r.setSeasonTicketBand(band);
+        r.setSeasonTicketCommitteeBand(band);
+        r.setSeasonTicketStand(aiStand(club));
+        r.setSeasonTicketCharity(aiCharity(game, club, r.getSeasonYear()));
+    }
+
+    /** DEPTH-TICKETS: the band of {@code pence} against the usual price. */
+    public static String bandOf(ClubEconomy economy, int pence) {
+        int usual = usualPence(economy);
+        return pence < usual ? BAND_CHEAP : pence > usual ? BAND_DEAR : BAND_FAIR;
+    }
+
+    /** DEPTH-TICKETS: the band's word ("cheap", "fair", "dear") from the bundle. */
+    public static String bandWord(String band) {
+        return LanguageModLoader.getValue(BAND_CHEAP.equals(band) ? "ticket_band_cheap"
+                : BAND_DEAR.equals(band) ? "ticket_band_dear" : "ticket_band_fair");
+    }
+
+    /** DEPTH-TICKETS: the price of a band: a step under the usual price, the usual, a step over. */
+    public static int bandPence(ClubEconomy economy, String band) {
+        int at = nearest(usualPence(economy)) + (BAND_CHEAP.equals(band) ? -1 : BAND_DEAR.equals(band) ? 1 : 0);
+        return STEPS[Math.max(0, Math.min(STEPS.length - 1, at))];
+    }
+
+    /**
+     * DEPTH-TICKETS: the player picks a band before he answers the meeting. The why is the committee's when he picks
+     * its band, else his own choice.
+     *
+     * @return true when the band changed
+     */
+    public static boolean choose(AnnualMeetingRecord r, ClubEconomy economy, String band, String committeeWhy) {
+        if (r == null || r.isDecided() || r.getSeasonTicketPence() == null || !BANDS.contains(band)
+                || band.equals(r.getSeasonTicketBand())) {
+            return false;
+        }
+        r.setSeasonTicketBand(band);
+        r.setSeasonTicketPence(bandPence(economy, band));
+        r.setSeasonTicketWhy(band.equals(r.getSeasonTicketCommitteeBand()) && committeeWhy != null ? committeeWhy
+                : WHY_CHOSEN);
+        return true;
+    }
+
+    /** DEPTH-TICKETS: the player turns a perk on or off before he answers; true when it changed. */
+    public static boolean perk(AnnualMeetingRecord r, boolean stand, boolean on) {
+        if (r == null || r.isDecided() || r.getSeasonTicketPence() == null) {
+            return false;
+        }
+        if ((stand ? r.isSeasonTicketStand() : r.isSeasonTicketCharity()) == on) {
+            return false;
+        }
+        if (stand) {
+            r.setSeasonTicketStand(on);
+        } else {
+            r.setSeasonTicketCharity(on);
+        }
+        return true;
+    }
+
+    /** AI rule (D31): a committee sells stand seats when its ground has a stand built or the club is of some name. */
+    public static boolean aiStand(Club club) {
+        return standBuilt(club) > 0 || ClubStature.of(club) >= 4;
+    }
+
+    /** AI rule (D31): a committee includes the charity-cup ties when its club accepted a charity cup that season. */
+    public static boolean aiCharity(SaveGame game, Club club, Integer season) {
+        if (game == null || club == null || club.getId() == null || season == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.CharityRecord c : game.getCharityRecords()) {
+            if (c != null && (c.getSeason() == season || c.getSeason() == season + 1)
+                    && c.getAccepted().contains(club.getId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** The price a holder pays: the band's price with the perks (stand seat, charity ties). */
+    public static int pricePence(int bandPence, boolean stand, boolean charity) {
+        return (int) Math.round(bandPence * (stand ? STAND_PRICE : 1.0) * (charity ? CHARITY_PRICE : 1.0));
+    }
+
+    /** The meeting's price with its perks, or null. */
+    public static Integer pricePence(AnnualMeetingRecord r) {
+        return r == null || r.getSeasonTicketPence() == null ? null
+                : pricePence(r.getSeasonTicketPence(), r.isSeasonTicketStand(), r.isSeasonTicketCharity());
+    }
+
+    /** Places in the club's built stands, 0 for none. */
+    static int standBuilt(Club club) {
+        com.rndmodgames.futtoboru.data.Stadium ground = club != null ? club.getStadium() : null;
+        int n = 0;
+        if (ground != null && ground.getBuilt() != null) {
+            for (com.rndmodgames.futtoboru.data.GroundBuilt b : ground.getBuilt()) {
+                if (b != null && com.rndmodgames.futtoboru.engine.grounds.GroundWorks.STAND.equals(b.getKind())) {
+                    n += b.getPlaces();
+                }
+            }
+        }
+        return n;
+    }
+
+    /** The factor of last season's finish: more buy after a good one, fewer after a poor one. */
+    static double finishFactor(Integer place, Integer size) {
+        if (place == null || size == null || size <= 0) {
+            return 1.0;
+        }
+        return place * 4 <= size ? FINISH_GOOD : place * 3 > size * 2 ? FINISH_POOR : 1.0;
+    }
+
+    /** The factor of the club's derbies: its rivals among the save's clubs. */
+    static double derbyFactor(SaveGame game, Club club) {
+        int n = 0;
+        if (game != null && club != null) {
+            for (Club other : game.getAllClubs()) {
+                if (other != null && other != club && com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(club, other)) {
+                    n++;
+                }
+            }
+        }
+        return 1.0 + DERBY_EACH * Math.min(DERBY_MAX, n);
+    }
+
+    /** The factor of the club's ground: the works built on it. */
+    static double groundFactor(Club club) {
+        com.rndmodgames.futtoboru.data.Stadium ground = club != null ? club.getStadium() : null;
+        int works = ground != null && ground.getBuilt() != null ? ground.getBuilt().size() : 0;
+        return 1.0 + Math.min(GROUND_MAX, GROUND_EACH * works);
+    }
+
+    /**
+     * DEPTH-TICKETS: how many are expected to buy over the summer: {@link #holders} at the band's price (the ground,
+     * the supporters, the price), times last season's finish, the club's stature, its derbies, its ground and the
+     * perks; never over {@link #MAX_SHARE} of the ground, nor over the stand's seats when the perk is a stand seat.
+     */
+    public static int target(SaveGame game, Club club, ClubEconomy economy, int bandPence, boolean stand,
+            boolean charity, Integer place, Integer size) {
+        int base = holders(club, economy, bandPence);
+        if (base <= 0) {
+            return 0;
+        }
+        double n = base * finishFactor(place, size) * ClubStature.gateFactor(club) * derbyFactor(game, club)
+                * groundFactor(club) * (stand ? STAND_DEMAND : 1.0) * (charity ? CHARITY_DEMAND : 1.0);
+        long cap = Math.round(club.getStadium().getCapacity() * MAX_SHARE);
+        if (stand) {
+            int seats = standBuilt(club);
+            cap = Math.min(cap, seats > 0 ? seats : PAVILION_SEATS);
+        }
+        return (int) Math.max(0, Math.min(Math.round(n), cap));
+    }
+
+    /** The meeting's expected sale for its club. */
+    public static int target(SaveGame game, Club club, AnnualMeetingRecord r, LocalDate day) {
+        if (club == null || r == null || r.getSeasonTicketPence() == null) {
+            return 0;
+        }
+        return target(game, club, ClubEconomies.of(game, club, day), r.getSeasonTicketPence(),
+                r.isSeasonTicketStand(), r.isSeasonTicketCharity(), r.getPlace(), r.getLeagueSize());
+    }
+
+    /** The day the summer sale of the season starting {@code season} closes: the League's opening day. */
+    public static LocalDate saleCloses(int season) {
+        return SeasonCalendar.forSeason(season, SeasonCalendar.activeCountry()).leagueOpening(); // ARG-PLAY-2b
+    }
+
+    /**
+     * The holders a week of the sale brings: the rest on the last week, else half again an even share of what is left
+     * over the weeks left (people buy early), never more than is left.
+     */
+    public static int weekShare(int remaining, int weeksLeft) {
+        if (remaining <= 0) {
+            return 0;
+        }
+        if (weeksLeft <= 1) {
+            return remaining;
+        }
+        return (int) Math.min(remaining, Math.max(1, Math.round(remaining * FRONT / weeksLeft)));
     }
 
     /**
@@ -186,23 +397,108 @@ public final class SeasonTickets {
             }
             int pence = r.getSeasonTicketPence();
             ClubEconomy economy = ClubEconomies.of(game, club, now.toLocalDate());
-            int holders = holders(club, economy, pence);
+            int target = target(game, club, economy, pence, r.isSeasonTicketStand(), r.isSeasonTicketCharity(),
+                    r.getPlace(), r.getLeagueSize());
             if (choice == null) {
                 choice = new AdmissionChoice();
                 club.setAdmissionChoice(choice);
             }
             refund(game, club, choice, season, rules, now, messages); // the season just ended, before its tickets go
-            choice.setTickets(season + 1, holders, pence);
+            // DEPTH-TICKETS: the sale opens now and runs weekly over the summer; the first week sells today
+            choice.setTickets(season + 1, 0, pricePence(r));
             choice.setTicketAdmits(rules.ticketsCup(), rules.ticketsFriendly());
-            Shortlists.receive(club, money(holders, pence), now);
+            choice.setTicketPerks(r.isSeasonTicketStand(), r.isSeasonTicketCharity());
+            choice.openSale(target, now.toLocalDate().toEpochDay());
+            sellWeek(game, club, now, messages);
             int delta = moodDelta(rules, pence, usualPence(economy), ClubStature.points(club));
-            if (holders > 0 && delta != 0) {
+            if (target > 0 && delta != 0) {
                 Supporters.shift(club, now, delta, delta < 0 ? CAUSE_DEAR : CAUSE_CHEAP);
             }
             sold++;
         }
         Log.info(Log.ENGINE_GAME, "SeasonTickets", sold + " clubs sold season tickets for " + (season + 1));
         return sold;
+    }
+
+    /**
+     * DEPTH-TICKETS: the summer sale's day. Every club (D31) whose sale is open sells a week's share on each seventh
+     * day from the opening, until the League's opening day, when the rest are sold; the money is booked as it comes.
+     *
+     * @return the clubs that sold this day
+     */
+    public static int weekly(SaveGame game, LocalDateTime now, MessageManager messages) {
+        if (game == null || now == null) {
+            return 0;
+        }
+        int n = 0;
+        for (Club club : game.getAllClubs()) {
+            if (saleDue(club, now.toLocalDate())) {
+                sellWeek(game, club, now, messages);
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** True when the club's open sale sells a week on {@code day}. */
+    static boolean saleDue(Club club, LocalDate day) {
+        AdmissionChoice c = club != null ? club.getAdmissionChoice() : null;
+        if (c == null || c.getTicketTarget() == null || c.getTicketSaleOpened() == null || c.getTicketSeason() == null
+                || c.getTicketHolders() >= c.getTicketTarget()) {
+            return false;
+        }
+        LocalDate next = LocalDate.ofEpochDay(c.getTicketSaleOpened()).plusWeeks(c.getTicketSaleWeeks());
+        return !day.isBefore(next);
+    }
+
+    /** One week of the club's sale: the share sold, the money booked, the manager's club told in one line. */
+    static int sellWeek(SaveGame game, Club club, LocalDateTime now, MessageManager messages) {
+        AdmissionChoice c = club.getAdmissionChoice();
+        int remaining = c.getTicketTarget() - c.getTicketHolders();
+        long days = java.time.temporal.ChronoUnit.DAYS.between(now.toLocalDate(), saleCloses(c.getTicketSeason()));
+        int weeksLeft = (int) Math.max(1, (days + 6) / 7);
+        int share = weekShare(remaining, days <= 0 ? 1 : weeksLeft);
+        c.sellWeek(share);
+        int pence = c.getTicketPence() != null ? c.getTicketPence() : 0;
+        if (share > 0) {
+            Shortlists.receive(club, money(share, pence), now);
+        }
+        if (share > 0 && messages != null && game != null && club == game.getCurrentClub()) {
+            com.rndmodgames.futtoboru.data.Message m = new com.rndmodgames.futtoboru.data.Message();
+            m.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.SYSTEM);
+            m.setMessageType(MSG_WEEKLY);
+            m.setPriority(com.rndmodgames.futtoboru.data.MessagePriority.LOW);
+            m.setTitle(LanguageModLoader.format("tickets_week_title", share));
+            m.setPlainTextMessage(weekLine(share, c.getTicketHolders(), c.getTicketTarget(), pence));
+            m.setIsRead(false);
+            m.setIsDeleted(false);
+            messages.deliverMessage(m);
+        }
+        return share;
+    }
+
+    /** "42 season tickets sold this week at 5s; 318 in all of about 400, £79 10s taken." */
+    public static String weekLine(int share, int holders, int target, int pence) {
+        return LanguageModLoader.format("tickets_week_body", share, Money.format(ClubEconomy.pounds(pence)), holders,
+                target, Money.format(money(holders, pence)));
+    }
+
+    /**
+     * DEPTH-TICKETS: what the club owes the charity for its holders who passed a charity tie's gate free (the perk):
+     * each holder's admission at the club's price for the match. Zero without the perk or holders.
+     */
+    public static BigDecimal charityDue(SaveGame game, Club home, Match match) {
+        AdmissionChoice c = home != null ? home.getAdmissionChoice() : null;
+        if (game == null || match == null || match.getCharity() == null || c == null || !c.isTicketsCharity()) {
+            return BigDecimal.ZERO;
+        }
+        int holders = holdersAt(home, match);
+        if (holders <= 0) {
+            return BigDecimal.ZERO;
+        }
+        ClubEconomy economy = ClubEconomies.of(game, home, match.getMatchDateTime().toLocalDate());
+        return ClubEconomy.pounds((double) holders * GatePrice.matchPence(home, economy, match))
+                .setScale(2, java.math.RoundingMode.HALF_UP);
     }
 
     /** The holders of the club's season tickets for the season of {@code day}, or 0. */
@@ -230,6 +526,7 @@ public final class SeasonTickets {
         AdmissionChoice choice = club.getAdmissionChoice();
         boolean admits = type == Match.LEAGUE_MATCH
                 || (type == Match.CUP_MATCH && match.getCharity() == null && choice != null && choice.isTicketsCup())
+                || (type == Match.CUP_MATCH && match.getCharity() != null && choice != null && choice.isTicketsCharity())
                 || (type == Match.FRIENDLY_MATCH && choice != null && choice.isTicketsFriendly());
         return admits ? holdersFor(club, match.getMatchDateTime().toLocalDate()) : 0;
     }
@@ -317,6 +614,19 @@ public final class SeasonTickets {
         return Math.max(0, sold - holdersOnDay(holders, daysUntilMatch));
     }
 
+    /** DEPTH-TICKETS: the club screen's fact: "318 holders, £79 10s" (the sale's expected total while it runs), or none. */
+    public static String clubFact(Club club, LocalDate today) {
+        AdmissionChoice choice = club != null ? club.getAdmissionChoice() : null;
+        int holders = holdersFor(club, today);
+        if (holders <= 0 || choice == null || choice.getTicketPence() == null) {
+            return LanguageModLoader.getValue("tickets_club_none");
+        }
+        String money = Money.format(money(holders, choice.getTicketPence()));
+        return choice.getTicketTarget() != null && holders < choice.getTicketTarget()
+                ? LanguageModLoader.format("tickets_club_selling", holders, choice.getTicketTarget(), money)
+                : LanguageModLoader.format("tickets_club_sold", holders, money);
+    }
+
     /**
      * "120 season-ticket holders (5s each, £30 booked at the start of the season) pass the gate free at League
      * matches." for the gate book and the Finances screen, or the line that says the annual meeting sets them.
@@ -328,6 +638,10 @@ public final class SeasonTickets {
             return LanguageModLoader.getValue("tickets_none");
         }
         int pence = choice.getTicketPence();
+        if (choice.getTicketTarget() != null && choice.getTicketHolders() < choice.getTicketTarget()) {
+            return LanguageModLoader.format("tickets_sale_line", holders, choice.getTicketTarget(),
+                    Money.format(ClubEconomy.pounds(pence)), Money.format(money(holders, pence)));
+        }
         return LanguageModLoader.format("tickets_line", holders, Money.format(ClubEconomy.pounds(pence)),
                 Money.format(money(holders, pence)));
     }

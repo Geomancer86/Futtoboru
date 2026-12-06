@@ -3350,5 +3350,2354 @@
       }
     },
     "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Vale of Leven line-ups on the London Hearts pages (25 Oct 1890, 9 May 1891); Rankin (Wikipedia: Vale 1887-92) and McVean (Vale 1890-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189105091.html. R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "leith-athletic",
+    "players": [
+      "matthew-mcqueen-1865",
+      "robert-clements-1865",
+      "alex-gibson-1865",
+      "james-white-1865",
+      "george-anderson-1865",
+      "john-dewar-1865",
+      "alex-mcleod-1865",
+      "robert-laing-1865",
+      "hugh-mcqueen-1865",
+      "robert-burnside-1865",
+      "robert-mccartney-1865",
+      "adam-tait-1865",
+      "james-blessington-1865",
+      "james-henderson-1865-2",
+      "alex-mathieson-1865",
+      "george-mcmillan-1865"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189008091.html, https://londonhearts.com/scores/games/189011221.html, https://londonhearts.com/scores/games/189012061.html, https://londonhearts.com/scores/games/189105161.html, https://londonhearts.com/scores/games/189106061.html, https://londonhearts.com/scores/games/189106271.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "bank-park",
+    "positions": {
+      "matthew-mcqueen-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-clements-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-gibson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-white-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-anderson-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-dewar-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-mcleod-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-laing-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-mcqueen-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "robert-burnside-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-mccartney-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "adam-tait-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-blessington-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-henderson-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-mathieson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-mcmillan-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "matthew-mcqueen-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-clements-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alex-gibson-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-white-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "george-anderson-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-dewar-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alex-mcleod-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-laing-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "hugh-mcqueen-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-burnside-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-mccartney-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "adam-tait-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-blessington-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-henderson-1865-2": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alex-mathieson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "george-mcmillan-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "charles-kelly-1865-2",
+      "john-quigley-1865",
+      "hugh-mcaulay-1865",
+      "james-quigley-1865",
+      "sandy-mcmahon-1870",
+      "james-blessington-1865",
+      "james-mcghee-1865-2",
+      "mick-mckeown-1865",
+      "jonah-parker-g778",
+      "theophilus-griffiths-g779",
+      "louis-ward-g780"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011011.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189008061.html, https://londonhearts.com/scores/games/189010111.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "hibernian-ground",
+    "positions": {
+      "charles-kelly-1865-2": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-quigley-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-mcaulay-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-quigley-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sandy-mcmahon-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-blessington-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcghee-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "mick-mckeown-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jonah-parker-g778": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "theophilus-griffiths-g779": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "louis-ward-g780": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "charles-kelly-1865-2": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-quigley-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "hugh-mcaulay-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-quigley-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sandy-mcmahon-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-blessington-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-mcghee-1865-2": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mick-mckeown-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jonah-parker-g778": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "theophilus-griffiths-g779": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "louis-ward-g780": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "kilmarnock",
+    "ground": "rugby-park-1877",
+    "players": [
+      "james-campbell-1869",
+      "stephen-thompson-g781",
+      "ralph-hill-g782",
+      "herbert-harris-g783",
+      "rees-jones-g784",
+      "sampson-jones-g785",
+      "joshua-prince-g786",
+      "elijah-parker-g787",
+      "israel-taylor-g788",
+      "stephen-davies-g789",
+      "jeremiah-brown-g790"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-29: only the men a source places at this club in a Home Championship XI of 1890-91 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "james-campbell-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "stephen-thompson-g781": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ralph-hill-g782": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "herbert-harris-g783": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "rees-jones-g784": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "sampson-jones-g785": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joshua-prince-g786": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "elijah-parker-g787": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "israel-taylor-g788": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "stephen-davies-g789": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jeremiah-brown-g790": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-campbell-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "stephen-thompson-g781": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ralph-hill-g782": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-harris-g783": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "rees-jones-g784": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-jones-g785": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joshua-prince-g786": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "elijah-parker-g787": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-taylor-g788": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "stephen-davies-g789": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jeremiah-brown-g790": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "mossend-swifts",
+    "ground": "mossend-park",
+    "players": [
+      "robert-boyd-1867",
+      "christopher-clarke-g791",
+      "ellis-lee-g792",
+      "frederick-morris-g793",
+      "henry-clark-g794",
+      "michael-white-g795",
+      "dan-harris-g796",
+      "adam-martin-g797",
+      "allen-wilson-g798",
+      "joseph-wright-g799",
+      "jacob-cooper-g800"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-29: only the men a source places at this club in a Home Championship XI of 1890-91 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "robert-boyd-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "christopher-clarke-g791": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ellis-lee-g792": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frederick-morris-g793": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "henry-clark-g794": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "michael-white-g795": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-harris-g796": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "adam-martin-g797": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "allen-wilson-g798": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joseph-wright-g799": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jacob-cooper-g800": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "robert-boyd-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "christopher-clarke-g791": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ellis-lee-g792": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "frederick-morris-g793": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "henry-clark-g794": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "michael-white-g795": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-harris-g796": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "adam-martin-g797": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "allen-wilson-g798": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-wright-g799": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jacob-cooper-g800": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "humphrey-jones-1862",
+      "thomas-robertson-1863",
+      "robert-smellie-1867",
+      "walter-arnott-1861",
+      "william-berry-1867",
+      "george-gillespie-1858",
+      "william-gulliland-1871",
+      "donald-sillars-1868",
+      "thomas-waddell-1870",
+      "william-sellar-1864",
+      "tom-smith-g801"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-29: only the men a source places at this club in a Home Championship XI of 1890-91 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "humphrey-jones-1862": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "thomas-robertson-1863": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-smellie-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "walter-arnott-1861": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-berry-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-gillespie-1858": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-gulliland-1871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "donald-sillars-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "thomas-waddell-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-sellar-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-smith-g801": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "humphrey-jones-1862": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-robertson-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-smellie-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "walter-arnott-1861": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-berry-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "george-gillespie-1858": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-gulliland-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "donald-sillars-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-waddell-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-sellar-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "tom-smith-g801": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "john-mccorkindale-1865",
+      "roddy-mcleod-1865",
+      "william-paul-1866",
+      "horatio-roberts-g802",
+      "archibald-watson-g803",
+      "james-ward-g804",
+      "nathan-hill-g805",
+      "joseph-jackson-g806",
+      "nicholas-davies-g807",
+      "bernard-clarke-g808",
+      "andrew-griffiths-g809"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. Roddy McLeod: Partick Thistle 1889-91 per his Wikipedia page (not capped). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): william-paul-1866. Sources: https://en.wikipedia.org/wiki/Willie_Paul_(footballer) ; https://www.wikidata.org/wiki/Q8016673) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "partick-thistle-ground",
+    "positions": {
+      "john-mccorkindale-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roddy-mcleod-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-paul-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "horatio-roberts-g802": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "archibald-watson-g803": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-ward-g804": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nathan-hill-g805": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "joseph-jackson-g806": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nicholas-davies-g807": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "bernard-clarke-g808": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-griffiths-g809": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-mccorkindale-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roddy-mcleod-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-paul-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "horatio-roberts-g802": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "archibald-watson-g803": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-ward-g804": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nathan-hill-g805": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-jackson-g806": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nicholas-davies-g807": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "bernard-clarke-g808": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "andrew-griffiths-g809": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "east-stirlingshire",
+    "ground": "merchiston-park",
+    "players": [
+      "archibald-ritchie-1868",
+      "john-mercer-1865",
+      "andrew-inch-1865",
+      "william-kadie-1865",
+      "john-hastings-1865",
+      "thomas-howden-1865",
+      "sam-cook-g810",
+      "sampson-ward-g811",
+      "emanuel-shaw-g812",
+      "lewis-bennett-g813",
+      "ebenezer-allen-g814"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189012201.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "archibald-ritchie-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-mercer-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-inch-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-kadie-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-hastings-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "thomas-howden-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "sam-cook-g810": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sampson-ward-g811": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "emanuel-shaw-g812": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "lewis-bennett-g813": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ebenezer-allen-g814": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "archibald-ritchie-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-mercer-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "andrew-inch-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-kadie-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-hastings-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-howden-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sam-cook-g810": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-ward-g811": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "emanuel-shaw-g812": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "lewis-bennett-g813": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ebenezer-allen-g814": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "kilbirnie",
+    "players": [
+      "frank-watt-1865",
+      "sydney-baker-g815",
+      "john-hall-g816",
+      "joseph-allen-g817",
+      "seth-griffiths-g818",
+      "herbert-martin-g819",
+      "dan-carter-g820",
+      "edward-moore-g821",
+      "frederick-white-g822",
+      "archibald-martin-g823",
+      "joseph-phillips-g824"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "kilbirnie-ground",
+    "positions": {
+      "frank-watt-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "sydney-baker-g815": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-hall-g816": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-allen-g817": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "seth-griffiths-g818": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "herbert-martin-g819": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-carter-g820": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "edward-moore-g821": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "frederick-white-g822": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "archibald-martin-g823": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-phillips-g824": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "frank-watt-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sydney-baker-g815": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-hall-g816": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-allen-g817": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "seth-griffiths-g818": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-martin-g819": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-carter-g820": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edward-moore-g821": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "frederick-white-g822": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "archibald-martin-g823": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-phillips-g824": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "montrose",
+    "ground": "links-park-1887",
+    "players": [
+      "alexander-keiller-1867",
+      "levi-jones-g825",
+      "thomas-thompson-g826",
+      "allen-moore-g827",
+      "james-jones-g828",
+      "ralph-baker-g829",
+      "archibald-morgan-g830",
+      "sampson-watson-g831",
+      "daniel-jones-g832",
+      "ellis-ward-g833",
+      "timothy-shaw-g834"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "alexander-keiller-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "levi-jones-g825": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "thomas-thompson-g826": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "allen-moore-g827": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-jones-g828": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ralph-baker-g829": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archibald-morgan-g830": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sampson-watson-g831": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "daniel-jones-g832": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ellis-ward-g833": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "timothy-shaw-g834": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "alexander-keiller-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-jones-g825": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-thompson-g826": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "allen-moore-g827": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-jones-g828": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ralph-baker-g829": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "archibald-morgan-g830": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-watson-g831": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "daniel-jones-g832": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ellis-ward-g833": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "timothy-shaw-g834": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "hurlford",
+    "players": [
+      "thomas-hamilton-1872",
+      "eli-bennett-g835",
+      "andrew-harrison-g836",
+      "christopher-edwards-g837",
+      "israel-griffiths-g838",
+      "harry-parker-g839",
+      "ellis-morgan-g840",
+      "levi-robinson-g841",
+      "rowland-johnson-g842",
+      "lawrence-bennett-g843",
+      "edmund-hughes-g844"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "hurlford-ground",
+    "positions": {
+      "thomas-hamilton-1872": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "eli-bennett-g835": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-harrison-g836": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "christopher-edwards-g837": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "israel-griffiths-g838": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "harry-parker-g839": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ellis-morgan-g840": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "levi-robinson-g841": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "rowland-johnson-g842": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "lawrence-bennett-g843": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edmund-hughes-g844": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "thomas-hamilton-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "eli-bennett-g835": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "andrew-harrison-g836": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "christopher-edwards-g837": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-griffiths-g838": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "harry-parker-g839": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ellis-morgan-g840": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-robinson-g841": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "rowland-johnson-g842": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "lawrence-bennett-g843": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edmund-hughes-g844": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "greenock-morton",
+    "players": [
+      "thomas-simpson-1865",
+      "adam-elliot-1865",
+      "james-coates-1865",
+      "roger-brown-g845",
+      "ambrose-wood-g846",
+      "herbert-jackson-g847",
+      "israel-williams-g848",
+      "enoch-brown-g849",
+      "paul-prince-g850",
+      "abel-allen-g851",
+      "ezra-morris-g852"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011291.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "greenock-morton-ground",
+    "positions": {
+      "thomas-simpson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "adam-elliot-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-coates-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roger-brown-g845": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ambrose-wood-g846": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "herbert-jackson-g847": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "israel-williams-g848": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "enoch-brown-g849": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "paul-prince-g850": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "abel-allen-g851": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ezra-morris-g852": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "thomas-simpson-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "adam-elliot-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-coates-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roger-brown-g845": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ambrose-wood-g846": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-jackson-g847": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-williams-g848": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "enoch-brown-g849": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "paul-prince-g850": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "abel-allen-g851": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ezra-morris-g852": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "john-miller-1865",
+      "james-gray-1865",
+      "john-anderson-1865",
+      "john-lappin-1865",
+      "john-gray-1865",
+      "sampson-clark-g853",
+      "richard-taylor-g854",
+      "leonard-baker-g855",
+      "gilbert-king-g856",
+      "benjamin-wood-g857",
+      "matthew-phillips-g858"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189101101.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "motherwell-ground",
+    "positions": {
+      "john-miller-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-gray-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-anderson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-lappin-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-gray-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "sampson-clark-g853": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "richard-taylor-g854": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "leonard-baker-g855": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "gilbert-king-g856": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "benjamin-wood-g857": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "matthew-phillips-g858": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-miller-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-gray-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-anderson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-lappin-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-gray-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-clark-g853": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "richard-taylor-g854": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "leonard-baker-g855": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "gilbert-king-g856": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "benjamin-wood-g857": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "matthew-phillips-g858": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "raith-rovers",
+    "players": [
+      "thomas-nelson-1865",
+      "alexander-robertson-hall-1865",
+      "william-dall-1865",
+      "john-cameron-1865-2",
+      "leonard-baker-g859",
+      "william-hall-g860",
+      "morris-hughes-g861",
+      "hugh-shaw-g862",
+      "isaac-walker-g863",
+      "amos-bennett-g864",
+      "daniel-thomas-g865"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189009061.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "raith-rovers-ground",
+    "positions": {
+      "thomas-nelson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alexander-robertson-hall-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-dall-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-cameron-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "leonard-baker-g859": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-hall-g860": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "morris-hughes-g861": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hugh-shaw-g862": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "isaac-walker-g863": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "amos-bennett-g864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-thomas-g865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "thomas-nelson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alexander-robertson-hall-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-dall-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-cameron-1865-2": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "leonard-baker-g859": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-hall-g860": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "morris-hughes-g861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "hugh-shaw-g862": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "isaac-walker-g863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "amos-bennett-g864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "daniel-thomas-g865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "ayr",
+    "ground": "somerset-park",
+    "players": [
+      "james-logan-1865",
+      "ephraim-walker-g866",
+      "lewis-clarke-g867",
+      "oliver-martin-g868",
+      "oliver-davis-g869",
+      "roger-jackson-g870",
+      "nathaniel-wilson-g871",
+      "seth-hill-g872",
+      "theophilus-jones-g873",
+      "dennis-lee-g874",
+      "cornelius-wright-g875"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "james-logan-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ephraim-walker-g866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "lewis-clarke-g867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oliver-martin-g868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "oliver-davis-g869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "roger-jackson-g870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nathaniel-wilson-g871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "seth-hill-g872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "theophilus-jones-g873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dennis-lee-g874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "cornelius-wright-g875": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-logan-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ephraim-walker-g866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "lewis-clarke-g867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "oliver-martin-g868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "oliver-davis-g869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roger-jackson-g870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nathaniel-wilson-g871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "seth-hill-g872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "theophilus-jones-g873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dennis-lee-g874": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "cornelius-wright-g875": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "alloa-athletic",
+    "players": [
+      "james-hepburn-1865",
+      "moses-thompson-g876",
+      "levi-shaw-g877",
+      "dennis-martin-g878",
+      "israel-turner-g879",
+      "clement-white-g880",
+      "solomon-taylor-g881",
+      "owen-robinson-g882",
+      "nathan-williams-g883",
+      "herbert-wilson-g884",
+      "phillip-ward-g885"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "alloa-athletic-ground",
+    "positions": {
+      "james-hepburn-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "moses-thompson-g876": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "levi-shaw-g877": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-martin-g878": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "israel-turner-g879": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "clement-white-g880": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "solomon-taylor-g881": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "owen-robinson-g882": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nathan-williams-g883": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "herbert-wilson-g884": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "phillip-ward-g885": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-hepburn-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "moses-thompson-g876": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-shaw-g877": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dennis-martin-g878": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-turner-g879": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "clement-white-g880": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "solomon-taylor-g881": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "owen-robinson-g882": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nathan-williams-g883": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-wilson-g884": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "phillip-ward-g885": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "linthouse",
+    "ground": "langlands-park",
+    "players": [
+      "william-bowie-1865",
+      "dan-clarke-g886",
+      "luke-wilson-g887",
+      "jesse-parker-g888",
+      "jonas-morgan-g889",
+      "moses-robinson-g890",
+      "edmund-lee-g891",
+      "timothy-moore-g892",
+      "solomon-davis-g893",
+      "david-harris-g894",
+      "leonard-wilson-g895"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "william-bowie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "dan-clarke-g886": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luke-wilson-g887": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jesse-parker-g888": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jonas-morgan-g889": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "moses-robinson-g890": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edmund-lee-g891": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "timothy-moore-g892": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "solomon-davis-g893": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "david-harris-g894": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "leonard-wilson-g895": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "william-bowie-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-clarke-g886": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "luke-wilson-g887": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jesse-parker-g888": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jonas-morgan-g889": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "moses-robinson-g890": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edmund-lee-g891": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "timothy-moore-g892": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "solomon-davis-g893": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "david-harris-g894": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "leonard-wilson-g895": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "royal-albert",
+    "ground": "raploch-park",
+    "players": [
+      "john-clelland-1863",
+      "louis-watson-g896",
+      "walter-lewis-g897",
+      "jesse-roberts-g898",
+      "peter-johnson-g899",
+      "abel-allen-g900",
+      "edward-bennett-g901",
+      "jeremiah-hill-g902",
+      "benjamin-clark-g903",
+      "rowland-evans-g904",
+      "richard-thomas-g905"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "john-clelland-1863": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "louis-watson-g896": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-lewis-g897": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jesse-roberts-g898": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "peter-johnson-g899": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "abel-allen-g900": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edward-bennett-g901": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jeremiah-hill-g902": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "benjamin-clark-g903": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "rowland-evans-g904": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "richard-thomas-g905": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-clelland-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "louis-watson-g896": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "walter-lewis-g897": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jesse-roberts-g898": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-johnson-g899": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "abel-allen-g900": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edward-bennett-g901": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jeremiah-hill-g902": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "benjamin-clark-g903": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "rowland-evans-g904": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "richard-thomas-g905": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "moffat",
+    "ground": "well-village-cricket-field",
+    "players": [
+      "james-fraser-1868",
+      "ernest-prince-g906",
+      "levi-king-g907",
+      "john-hill-g908",
+      "emanuel-wood-g909",
+      "matthew-evans-g910",
+      "dan-lewis-g911",
+      "eli-morris-g912",
+      "ebenezer-morgan-g913",
+      "peter-hill-g914",
+      "levi-baker-g915"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "james-fraser-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ernest-prince-g906": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "levi-king-g907": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-hill-g908": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "emanuel-wood-g909": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "matthew-evans-g910": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-lewis-g911": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "eli-morris-g912": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ebenezer-morgan-g913": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "peter-hill-g914": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "levi-baker-g915": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-fraser-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ernest-prince-g906": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-king-g907": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-hill-g908": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "emanuel-wood-g909": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "matthew-evans-g910": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-lewis-g911": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "eli-morris-g912": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ebenezer-morgan-g913": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-hill-g914": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-baker-g915": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "dykebar",
+    "ground": "thistle-park-paisley",
+    "players": [
+      "william-paul-1867",
+      "frank-watson-g916",
+      "israel-ward-g917",
+      "james-roberts-g918",
+      "elijah-green-g919",
+      "mark-cooper-g920",
+      "evan-johnson-g921",
+      "joe-martin-g922",
+      "joseph-james-g923",
+      "owen-bennett-g924",
+      "edward-parker-g925"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "william-paul-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "frank-watson-g916": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "israel-ward-g917": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-roberts-g918": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "elijah-green-g919": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "mark-cooper-g920": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "evan-johnson-g921": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "joe-martin-g922": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joseph-james-g923": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "owen-bennett-g924": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edward-parker-g925": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "william-paul-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "frank-watson-g916": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-ward-g917": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-roberts-g918": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "elijah-green-g919": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mark-cooper-g920": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "evan-johnson-g921": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joe-martin-g922": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-james-g923": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "owen-bennett-g924": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edward-parker-g925": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
   }
 ]

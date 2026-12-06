@@ -1058,8 +1058,8 @@ public class NewCareerScreen implements Screen {
             return;
         }
         final int index = seasons.indexOf(option);
-        String fromLabel = Season.label(SeasonCalendar.startYearOf(from.startDate().toLocalDate()));
-        String toLabel = Season.label(SeasonCalendar.startYearOf(option.startDate().toLocalDate()));
+        String fromLabel = Season.label(SeasonCalendar.defaultStartYearOf(from.startDate().toLocalDate()));
+        String toLabel = Season.label(SeasonCalendar.defaultStartYearOf(option.startDate().toLocalDate()));
         Label why = new WrapLabel(LanguageModLoader.format("newcareer_carry_why", fromLabel, toLabel),
                 skin.smallDimStyle);
         why.setName("carry-why");
@@ -1108,7 +1108,7 @@ public class NewCareerScreen implements Screen {
     CarryOverSavePicker carryOnPicker(int index, Stage on) {
         SeasonOption option = seasons.get(index);
         SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
-        int fromYear = SeasonCalendar.startYearOf(from.startDate().toLocalDate());
+        int fromYear = SeasonCalendar.defaultStartYearOf(from.startDate().toLocalDate());
         return on == null ? new CarryOverSavePicker(game, option.season(), fromYear)
                 : new CarryOverSavePicker(game, on, option.season(), fromYear);
     }

@@ -60,7 +60,8 @@ import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * Match Preview Screen Table v1
@@ -199,7 +200,8 @@ public class MatchPreviewScreenTable extends VisTable {
 
 
         this.top();
-        buildHeader(match, homeClub, awayClub);
+        // QOL-PREVIEW: the ways to follow the match sit beside the venue card, above the fold
+        buildHeader(match, homeClub, awayClub, future || showingOpposition ? null : followChoices());
         // U-20 lane C: the actions right under the header card, never below the fold
         if (future) {
             // BUG-03: a future fixture is only looked at: no Play, no Watch; the team sheet stays at hand
@@ -226,7 +228,6 @@ public class MatchPreviewScreenTable extends VisTable {
 
         // MD-01a: the day's hub (four steps with their state), then the main buttons
         buildHub(match, home, homeSheet, away, awaySheet, opposition);
-        buildButtons(future);
 
         // PT-C01-3: who is the stronger side, in the committee's eyes, with each side's place and form
         buildStrength(home, homeSheet, away, awaySheet);
@@ -243,7 +244,7 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     /** Competition, round, date, the ground picture, the venue and the kick-off forecast. */
-    private void buildHeader(Match match, Club homeClub, Club awayClub) {
+    private void buildHeader(Match match, Club homeClub, Club awayClub, VisTable follow) {
         SaveGame save = game.getSession().getGame();
 
         // U-20 lane C: a header card: both clubs (kit swatch, name) in the title role, then the ground and the details
@@ -329,7 +330,15 @@ public class MatchPreviewScreenTable extends VisTable {
                 UiTheme.size("art.ground.panel.h"))).top();
         header.add(info).top().left().padLeft(UiTheme.space("md"));
         this.row();
-        this.add(header).center().pad(UiTheme.space("sm"));
+        if (follow == null) {
+            this.add(header).center().pad(UiTheme.space("sm"));
+            return;
+        }
+        // QOL-PREVIEW: the ways to follow the match beside the venue card (no extra height: above the fold at 1280x720)
+        VisTable top = new VisTable();
+        top.add(header).top();
+        top.add(follow).center().padLeft(UiTheme.space("md"));
+        this.add(top).center().pad(UiTheme.space("sm"));
     }
 
     private static String competitionName(Match match, SaveGame save) {
@@ -436,7 +445,7 @@ public class MatchPreviewScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
         TravelRules rules = TravelRules.of(db != null ? db.getGameData() : null);
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
-        int season = day == null ? 1888 : (day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1);
+        int season = day == null ? 1888 : SeasonWindow.yearOf(day, java.time.Month.JULY);
         Travel.Journey journey = Travel.journey(rules, away.getStadium() != null ? away.getStadium().getDataId() : null,
                 home.getStadium() != null ? home.getStadium().getDataId() : null, season);
         TravelPlan inForce = Travel.planFor(rules, match, mine, journey);
@@ -1098,20 +1107,24 @@ public class MatchPreviewScreenTable extends VisTable {
 
     /** MD-01e: prefix of the names of the hub's ways to follow the match (the mode's enum name follows). */
     public static final String FOLLOW_NAME = "hub-follow-";
+    /** QOL-PREVIEW: name of the follow block (choices + note) beside the venue card, for the layout test. */
+    public static final String FOLLOW_BLOCK_NAME = "preview-follow-block";
 
     /**
      * MD-01e: the main button offers how to follow the match: the remembered way first (the primary button), then
      * the others; Watch only with "New (beta)" in Settings, otherwise disabled with a tooltip saying why. A press
-     * remembers the choice (Settings shows it) and plays the match that way.
+     * remembers the choice (Settings shows it) and plays the match that way. QOL-PREVIEW: the column and its note are
+     * returned to sit beside the venue card, so all three choices show without scrolling at 1280x720.
+     * BUG-03: the caller passes none for a future fixture (only looked at).
      */
-    private void buildButtons(boolean future) {
-        if (future) { // BUG-03: a future fixture is only looked at
-            return;
-        }
+    private VisTable followChoices() {
         // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine)
         boolean watchable = game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
+        VisTable block = new VisTable();
+        block.setName(FOLLOW_BLOCK_NAME);
+        float column = UiTheme.size("preview.hub.step");
         VisTable buttons = new VisTable(true);
-        buttons.add(new WrapLabel(LanguageModLoader.getValue("follow_title"))).padRight(UiTheme.space("xs"));
+        buttons.add(new WrapLabel(LanguageModLoader.getValue("follow_title"))).left().row();
         boolean first = true;
         for (GameOptions.FollowMode mode : GameOptions.followChoices(GameOptions.followMode(), watchable)) {
             VisTextButton b = first ? new VisTextButton(LanguageModLoader.getValue(mode.labelKey()),
@@ -1131,14 +1144,15 @@ public class MatchPreviewScreenTable extends VisTable {
                     follow(mode);
                 }
             });
-            buttons.add(b).pad(UiTheme.space("sm"));
+            buttons.add(b).width(column).row();
         }
         // MD-01a: the team sheet is the hub's step 2 (no second button for it here)
-        this.row();
-        this.add(buttons).center();
-        this.row();
-        this.add(CompetitionUi.dim(LanguageModLoader.getValue(watchable ? "watch_match_beta_note"
-                : "follow_note"))).center();
+        block.add(buttons).center().row();
+        VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue(watchable ? "watch_match_beta_note"
+                : "follow_note"));
+        note.setWrap(true);
+        block.add(note).width(column).left().padTop(UiTheme.space("xxs"));
+        return block;
     }
 
     /** MD-01e: remembers {@code mode} and plays the match that way (the top bar's Match Result reads the choice). */

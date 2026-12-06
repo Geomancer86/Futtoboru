@@ -259,6 +259,7 @@ public final class ResponsibilitiesCard {
         if (com.rndmodgames.futtoboru.engine.finances.AdmissionDelegate.KEY.equals(key)) {
             return LanguageModLoader.getValue("inbox_deleg_category_admission"); // PRICE-AI
         }
-        return key;
+        String deskKey = com.rndmodgames.futtoboru.engine.inbox.DeskRows.categoryKey(key); // QOL-DESK
+        return deskKey.equals(key) ? key : LanguageModLoader.getValue(deskKey);
     }
 }

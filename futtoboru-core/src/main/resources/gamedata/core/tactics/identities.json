@@ -118,6 +118,25 @@
     { "club": "renton", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
     { "club": "st-mirren", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
     { "club": "third-lanark", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
-    { "club": "vale-of-leven", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" }
+    { "club": "vale-of-leven", "basis": "derived", "note": "SCO-1890: no sourced way of playing found yet for this Scottish League founder" },
+    { "club": "mossend-swifts", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "montrose", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "hurlford", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "ayr", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "linthouse", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "royal-albert", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "moffat", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "dykebar", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "alloa-athletic", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "east-stirlingshire", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "hibernian", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "kilbirnie", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "leith-athletic", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "motherwell", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "partick-thistle", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "queens-park", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "kilmarnock", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "greenock-morton", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" },
+    { "club": "raith-rovers", "basis": "derived", "note": "PACK-89: no sourced way of playing found yet for this Scottish club outside the League" }
   ]
 }

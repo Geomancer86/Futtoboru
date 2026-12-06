@@ -727,21 +727,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (dundee, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
-    "id": "ambrose-langley-1870",
-    "firstName": "Ambrose",
-    "lastName": "Langley",
-    "born": "1870-03-10",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Ambrose_Langley",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
-      "https://londonhearts.com/scores/games/189411121.html"
-    ],
-    "notes": "Born 10 March 1870, 6 South Street, Horncastle; full-back; joined Middlesbrough Ironopolis in 1891 and won the Northern League title in both his seasons there. Merged duplicate ambrose-langley-1865-2. R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England). Merged duplicate ambrose-langley-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
     "id": "andrew-cairns-1865",
     "firstName": "Andrew",
     "lastName": "Cairns",
@@ -3373,20 +3358,6 @@
     "notes": "R-60: name as printed on the 1895-96 Port Vale season page; first name and birth not given there; placeholder 1865."
   },
   {
-    "id": "george-ross-1865",
-    "firstName": "George",
-    "lastName": "Ross",
-    "born": "1869-11-29",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://playupliverpool.com/1892/04/23/bury-v-blackburn-rovers-2-0-lancashire-cup-final-april-23-1892",
-      "https://en.wikipedia.org/wiki/George_Ross_(footballer,_born_1869)",
-      "https://www.wikidata.org/wiki/Q5544056"
-    ],
-    "notes": "Bury, Lancashire Cup final 23 April 1892. No birth year found; 1865 placeholder."
-  },
-  {
     "id": "george-spence-1877",
     "firstName": "George",
     "lastName": "Spence",
@@ -5287,21 +5258,6 @@
       "https://www.lfchistory.net/games/4610"
     ],
     "notes": "R-503: printed with his full name in the wolverhampton-wanderers line-up of the cited Liverpool 1898-99 First Division match page(s) (lfchistory.net, free); no birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "joe-clegg-1869",
-    "firstName": "Joseph",
-    "lastName": "Clegg",
-    "born": "1869-05-01",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Joe_Clegg",
-      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players",
-      "https://www.lfchistory.net/games/4611",
-      "https://www.wikidata.org/wiki/Q89037911"
-    ],
-    "notes": "R-46: Bury 1894-99 (list, page). Born Burnley. Merged duplicate joe-clegg-1865. R-503: printed with his full name in the bury line-up of the cited Liverpool 1898-99 First Division match page(s) (lfchistory.net, free); no birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
   },
   {
     "id": "joe-leeming-1865",

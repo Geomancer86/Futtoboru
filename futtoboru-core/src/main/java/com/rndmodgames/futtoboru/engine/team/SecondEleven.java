@@ -31,7 +31,8 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * RES-01: the second eleven. On a Saturday when a club's first eleven plays, its second eleven plays the second eleven
@@ -488,8 +489,7 @@ public final class SecondEleven {
 
     /** RES-01b: September to April (a local side plays in the season only) */
     static boolean inSeason(LocalDate day) {
-        int m = day.getMonthValue();
-        return m >= 9 || m <= 4;
+        return SeasonWindow.inPlayingSeason(day); // ARG-PLAY-2
     }
 
     /** RES-01b: the town of a club, from its name ("Preston North End" is Preston) */

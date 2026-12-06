@@ -39,6 +39,8 @@ public final class SecretaryProfileCard {
     /** the press as 0..200 (a relation of -100..100 plus 100), as {@code PressRelations} cuts it */
     static final double[] PRESS_CUTS = { 40, 80, 120, 160 };
     static final int WHY_LINES = 2;
+    /** GB-2: the offices row of the secretary profile */
+    public static final String OFFICES_NAME = "sp-offices";
     /** the doubt of the captain's word to the man himself, and of a stranger's view of the dressing room */
     public static final double ROOM_SPREAD_OWN = 1.0;
     public static final double ROOM_SPREAD_OTHER = 2.0;
@@ -183,6 +185,24 @@ public final class SecretaryProfileCard {
             Delegate.Standing standing = Delegate.standing(save);
             audience(card, "sp_aud_peers", PerceptionCard.verdict(LanguageModLoader.getValue(standing.wordKey()),
                     standing.rating(), GameFormat.integer(standing.points()), false));
+            // GB-2: the offices he holds (the League management committee beside the club's delegate seat)
+            Integer since = com.rndmodgames.futtoboru.engine.era.Committee.since(save,
+                    com.rndmodgames.futtoboru.engine.era.Committee.BODY,
+                    com.rndmodgames.futtoboru.engine.era.Committee.OFFICE);
+            // GB-3: the FA council (the Association route) beside it, one per route (D64-7)
+            Integer council = com.rndmodgames.futtoboru.engine.era.Council.FA.since(save);
+            StringBuilder held = new StringBuilder();
+            if (since != null) {
+                held.append(LanguageModLoader.format("sp_offices_committee", since));
+            }
+            if (council != null) {
+                held.append(held.length() == 0 ? "" : "; ").append(LanguageModLoader.format("sp_offices_council",
+                        council));
+            }
+            WrapLabel offices = new WrapLabel(held.length() == 0 ? LanguageModLoader.getValue("sp_offices_none")
+                    : held.toString());
+            offices.setName(OFFICES_NAME);
+            Cards.pair(card, LanguageModLoader.getValue("sp_offices"), offices);
         } else {
             audience(card, "sp_aud_peers", new WrapLabel(LanguageModLoader.getValue("sp_aud_peers_unknown")));
         }

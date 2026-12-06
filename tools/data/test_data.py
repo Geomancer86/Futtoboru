@@ -24,7 +24,11 @@ def test_every_person_is_in_a_squad_and_ids_are_unique():
     squads = json.loads((ROOT / "core" / "seasons" / "1888-89" / "squads.json").read_text(encoding="utf-8"))
     ids = [p["id"] for p in people]
     assert len(ids) == len(set(ids))
-    in_squads = {pid for s in squads for pid in s["players"]}
+    # PACK-89: a league-less Scottish squad may name a man whose record a season pack holds (Hibernian's men of the
+    # 1889-90 pack); he is that pack's record, not core's
+    in_packs = {p["id"] for f in ROOT.glob("*/people.json") if f.parent.name != "core"
+                for p in json.loads(f.read_text(encoding="utf-8"))}
+    in_squads = {pid for s in squads for pid in s["players"]} - (in_packs - set(ids))
     # R-03: a real man outside every squad is in a candidate pool (pools.json `people`), and only then
     pools = json.loads((ROOT / "core" / "recruitment" / "pools.json").read_text(encoding="utf-8"))
     in_pools = {p["person"] for r in pools for p in r.get("people", [])}
@@ -198,8 +202,14 @@ def test_new_pack_gets_its_own_block_of_numbers(pack):
     (pack / "mod" / "clubs.json").write_text(json.dumps([{"id": "someone.new-club", "name": "New", "country": "england",
                                                          "sources": []}]), encoding="utf-8")
     assert "has no number in mod/ids.json" in errors(pack)
-    # ID-SPACE: a shipped pack gets a pack-band block (core alone loaded here: the first one, 800 000)
-    assert assign_ids.assign(pack) == ["mod club `someone.new-club` -> 800000"]
+    # ID-SPACE: a shipped pack gets a pack-band block (core alone loaded here: the first free one; PACK-89: not a
+    # block whose numbers core keeps for records moved in from a season pack, 800 000 is season-1889-90's)
+    (line,) = assign_ids.assign(pack)
+    assert line.startswith("mod club `someone.new-club` -> ")
+    number = int(line.rsplit(" ", 1)[1])
+    assert number % 10_000 == 0 and 200_000 <= number < 900_000, line
+    moved = json.loads((pack / "core" / "ids.json").read_text(encoding="utf-8")).get("moved", {})
+    assert all(e["number"] // 10_000 != number // 10_000 for t in moved.values() for e in t.values()), line
     assert errors(pack) == ""
     assert "ids.json" in json.loads((pack / "mod" / "pack.json").read_text(encoding="utf-8"))["files"]
 
@@ -1492,3 +1502,25 @@ def test_body_v1_and_v2_shapes_validate():
 ])
 def test_body_v2_rules_reject(extra, text):
     assert text in _body_errors(_body(**extra))
+
+
+def test_a_moved_record_keeps_its_pack_number_and_a_real_duplicate_is_an_error(pack):
+    """PACK-89: a record moved from a season pack into core keeps the pack's number through core's `moved` (core-only
+    and with every pack loaded alike); an id registered twice in core, or a moved number another record holds, is an
+    error."""
+    moved = json.loads((ROOT / "core" / "ids.json").read_text(encoding="utf-8"))["moved"]
+    hib = moved["club"]["hibernian"]
+    assert hib["from"] == "season-1889-90"
+    pack_ids = json.loads((ROOT / hib["from"] / "ids.json").read_text(encoding="utf-8"))
+    assert pack_ids["ids"]["club"]["hibernian"] == hib["number"], "the pack's entry stays (append-only)"
+    assert numbers(pack)[("club", "hibernian")] == hib["number"], "core-only: the moved entry numbers it"
+    assert numbers(ROOT)[("club", "hibernian")] == hib["number"], "with the pack loaded: the same number"
+    assert "moved" not in errors(pack)
+    edit(pack / "core" / "ids.json", lambda d: d["ids"]["club"].update({"hibernian": d["next"] - 1}))
+    assert "is both in `ids` and in `moved`" in errors(pack)
+
+    def clash(d):
+        d["ids"]["club"].pop("hibernian")
+        d["moved"]["club"]["hibernian"]["number"] = d["ids"]["club"]["preston-north-end"]
+    edit(pack / "core" / "ids.json", clash)
+    assert "is used twice" in errors(pack)

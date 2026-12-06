@@ -445,7 +445,7 @@ public final class CareerCarryOver {
     }
 
     private static int seasonOf(LocalDateTime date) {
-        return SeasonCalendar.startYearOf(date.toLocalDate());
+        return SeasonCalendar.defaultStartYearOf(date.toLocalDate());
     }
 
     /** The secretary's notes on the carried men, under their new numbers. */

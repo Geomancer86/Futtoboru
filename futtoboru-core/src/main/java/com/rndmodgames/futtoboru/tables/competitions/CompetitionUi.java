@@ -6,7 +6,10 @@ import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.Cell;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.scenes.scene2d.ui.Table;
 import com.badlogic.gdx.scenes.scene2d.utils.BaseDrawable;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
@@ -103,9 +106,39 @@ public final class CompetitionUi {
      */
     public static void fixture(Table table, Club home, Club away, String middle, Club own) {
         float gap = UiTheme.space("xxs");
-        table.add(club(home, own, Align.right)).width(UiTheme.size("col.club")).right().padTop(gap);
-        table.add(dim(middle)).width(UiTheme.size("col.score")).center().padTop(gap);
-        table.add(club(away, own, Align.left)).width(UiTheme.size("col.club")).left().padTop(gap).row();
+        fixtureRow(table, club(home, own, Align.right), dim(middle), club(away, own, Align.left),
+                UiTheme.size("col.club"), 0f);
+        var cells = table.getCells();
+        for (int i = Math.max(0, cells.size - 3); i < cells.size; i++) {
+            cells.get(i).padTop(gap);
+        }
+        table.row();
+    }
+
+    /**
+     * QOL-DASH: the one place a "Home – Away" (or "Home 2 - 1 Away", "Home v Away") line is laid out. Home sits
+     * right-aligned in a {@code clubWidth} cell, the middle (dash, score or "v") is centred in a {@code col.score} cell
+     * with {@code sidePad} on both sides, away sits left-aligned in an equal cell, so the dash is the line's centre with
+     * an even gap to both names.
+     *
+     * <p>The playtest bug this closes ("Wolverhampton Wanderers–", then a wide gap): a cell's {@code width(...)} sizes
+     * the label to the whole cell and a label draws its text left-aligned by default, so the dash hugged the home name.
+     * The middle label is centred here; {@code FixtureRowGuardTest} fails a screen that lays a {@code col.score} middle
+     * out by hand. Returns the away cell; the row is not ended, so callers may add more columns.
+     */
+    public static Cell<?> fixtureRow(Table table, Actor home, Actor middle, Actor away, float clubWidth, float sidePad) {
+        if (home instanceof Label h) {
+            h.setAlignment(Align.right);
+        }
+        if (middle instanceof Label m) {
+            m.setAlignment(Align.center);
+        }
+        if (away instanceof Label a) {
+            a.setAlignment(Align.left);
+        }
+        table.add(home).width(clubWidth).right();
+        table.add(middle).width(UiTheme.size("col.score")).center().padLeft(sidePad).padRight(sidePad);
+        return table.add(away).width(clubWidth).left();
     }
 
     /** a club name (ellipsised to its cell), in the accent when it is the player's club */

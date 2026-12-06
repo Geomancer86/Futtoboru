@@ -937,6 +937,12 @@ public class FuttoboruGameEngine {
         // W-13: the club's delegate: the letter before a meeting, the ceremonial minutes in Historical
         step("era.delegate", () -> com.rndmodgames.futtoboru.engine.era.Delegate.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // GB-2: the League management committee: the invitation, the AGM election, the committee questions
+        step("era.committee", () -> com.rndmodgames.futtoboru.engine.era.Committee.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // GB-3: the FA council: the invitation, the election at the FA's annual meeting, the council questions
+        step("era.council", () -> com.rndmodgames.futtoboru.engine.era.Council.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // VOTE-91: the spring 1891 penalty-kick letter and the vote's result (a special meeting in April, the Board in June)
         step("era.penaltyVote", () -> {
             SaveGame g = gameInstance.getCurrentGame();
@@ -945,6 +951,10 @@ public class FuttoboruGameEngine {
                 eraScheduler().announce(g, newDate.toLocalDate().minusYears(1), current.toLocalDate());
             }
         });
+        // ELECT-92: the League expansion campaign (23 Mar 1892 resolution: canvass letters, AI canvass, ballot letter)
+        step("era.expansion", () -> com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager,
+                () -> authorityManager.getReElectionManager().campaignField(newDate.toLocalDate())));
         // W-06: the minutes of a meeting held today (and a press editorial on a notable result)
         step("era.minutes", () -> com.rndmodgames.futtoboru.engine.era.Minutes.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
@@ -984,6 +994,11 @@ public class FuttoboruGameEngine {
         // SCO-1890 (D58): a league founded by its data on its day (the Scottish League, 30 April 1890), AI only
         step("leagues.founding", () -> com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.daily(
                 com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context.of(gameInstance.getSession(),
+                        gameInstance.random(), messageManager), newDate));
+
+        // CLUB-ARRIVALS: a club a later pack lists enters as a non-league club on its founding day (or the handover)
+        step("clubs.arrivals", () -> com.rndmodgames.futtoboru.engine.season.ClubArrivals.daily(
+                com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context.of(gameInstance.getSession(),
                         gameInstance.random(), messageManager), newDate));
 
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
@@ -1041,11 +1056,19 @@ public class FuttoboruGameEngine {
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+        // DEPTH-PRESS: on the 15th every committee tables its own motion (support / oppose / amend); lapses voted
+        step("motions.tabled", () -> com.rndmodgames.futtoboru.engine.committee.TabledMotions.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // PRESS-01: Mondays, press relations drift to nothing; on the first Monday the AI secretaries make their statement
         step("press.ai", () -> com.rndmodgames.futtoboru.engine.messages.PressRelations.aiWeekly(
                 gameInstance.getCurrentGame(),
                 com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
                 com.rndmodgames.futtoboru.engine.messages.PressRules.current()));
+        // DEPTH-PRESS: the day after a defeat the club's paper writes; unanswered letters lapse to "no comment"
+        step("press.letters", () -> com.rndmodgames.futtoboru.engine.messages.PressLetters.daily(
+                gameInstance.getCurrentGame(),
+                com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
+                com.rndmodgames.futtoboru.engine.messages.PressRules.current(), messageManager));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));

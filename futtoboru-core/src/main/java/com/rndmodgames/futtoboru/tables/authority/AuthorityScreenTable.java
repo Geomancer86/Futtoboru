@@ -22,6 +22,8 @@ import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.era.Committee;
+import com.rndmodgames.futtoboru.engine.era.Council;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
@@ -54,6 +56,8 @@ public class AuthorityScreenTable extends VisTable {
     private static final String APPLIES_KEY = "authority_applies_";
     /** W-06: the name of the Meeting card (headless tests find it). */
     public static final String MEETING_CARD_NAME = "authority-meeting-card";
+    /** GB-2: the offices card */
+    public static final String OFFICES_CARD_NAME = "authority-offices-card";
     /** W-11: the name of the Sandbox rule book (headless tests find it). */
     public static final String RULE_BOOK_NAME = "authority-rule-book";
     /** the suffixes of an era event's message keys */
@@ -123,6 +127,13 @@ public class AuthorityScreenTable extends VisTable {
             VisTable cardTable = meetingCard(card);
             cardTable.setName(MEETING_CARD_NAME);
             content.add(cardTable).growX().padLeft(pad()).row();
+        }
+
+        if (!com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)) { // GB-2: the offices he holds
+            section(text("gb_offices"));
+            VisTable offices = officesCard(today);
+            offices.setName(OFFICES_CARD_NAME);
+            content.add(offices).growX().padLeft(pad()).row();
         }
 
         if (com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)) { // W-11: the rule book
@@ -275,6 +286,68 @@ public class AuthorityScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b = com.rndmodgames.futtoboru.engine.era.Meetings
                 .data().body(id);
         return b == null ? id : b.name();
+    }
+
+    /**
+     * GB-2: the seat on the League management committee (or what it takes to be asked), the five judged values in words
+     * + stars (D46) and the clubs on the committee.
+     */
+    private VisTable officesCard(LocalDate today) {
+        VisTable t = new VisTable();
+        t.defaults().left();
+        Integer since = Committee.since(currentGame, Committee.BODY, Committee.OFFICE);
+        if (since != null) {
+            t.add(new WrapLabel(LanguageModLoader.format("gb_committee_seat", bodyName(Committee.BODY), since))).row();
+        } else {
+            t.add(new WrapLabel(LanguageModLoader.format("gb_committee_none", bodyName(Committee.BODY),
+                    Committee.threshold()))).row();
+        }
+        // GB-3: the FA council (the Association route) and the county FA rung below it (ceremonial, D64-8)
+        Integer council = Council.FA.since(currentGame);
+        if (council != null) {
+            t.add(new WrapLabel(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
+        } else {
+            t.add(new WrapLabel(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
+                    Council.FA.bar(currentGame)))).row();
+        }
+        Integer county = Council.countySince(currentGame);
+        if (county != null) {
+            t.add(CompetitionUi.dim(LanguageModLoader.format("gb_county_seat", county))).row();
+        }
+        t.add(CompetitionUi.dim(LanguageModLoader.format("gb_offices_count", Committee.offices(currentGame).size(),
+                Committee.MAX_OFFICES))).row();
+        for (Committee.Index i : Committee.Index.values()) {
+            Committee.Reading r = Committee.reading(currentGame, i);
+            VisTable row = new VisTable();
+            row.add(CompetitionUi.dim(text(i.key()))).width(UiTheme.size("col.label")).left();
+            row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(text(r.wordKey()), r.rating(),
+                    null, false)).left();
+            t.add(row).left().row();
+        }
+        int year = today == null ? 0 : Committee.lastElection(currentGame, today.getYear());
+        if (year > 0) {
+            StringBuilder names = new StringBuilder();
+            for (Long id : Committee.members(currentGame, year)) {
+                Club c = currentGame.getClubById(id);
+                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
+            }
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year,
+                    names.toString())));
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+        }
+        int councilYear = today == null || council == null ? 0
+                : Council.FA.lastElection(currentGame, today.getYear());
+        if (councilYear > 0) { // GB-3: the club men on the council, while he sits there
+            StringBuilder names = new StringBuilder();
+            for (Long id : Council.FA.members(currentGame, councilYear)) {
+                Club c = currentGame.getClubById(id);
+                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
+            }
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
+                    names.toString())));
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+        }
+        return t;
     }
 
     /** W-06: the Meeting card: next meeting, the motions before it (words + stars, D46), the last result. */

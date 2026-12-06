@@ -51,7 +51,11 @@ class ReferenceDataGuardTest {
         List<String> hits = scan(PACK_READS, Set.of(LOADER, START_PATH,
                 "com/rndmodgames/futtoboru/system/newgame/ResearchDepth.java",
                 // New Game's league shape counts the start season's divisions and clubs for display (start path)
-                "com/rndmodgames/futtoboru/system/newgame/NewCareerBuilder.java"));
+                "com/rndmodgames/futtoboru/system/newgame/NewCareerBuilder.java",
+                // PROMO-91: AI-only foreign leagues (Scotland, Ireland) have no vote of their own, so their membership
+                // follows the season's edition at rollover, as the AI Argentine league follows its real seasons
+                // (producer 5 Dec). Membership only, never matches; a league holding the player's club is skipped (D17).
+                "com/rndmodgames/futtoboru/engine/season/LeagueRollCall.java"));
         assertTrue(hits.isEmpty(), "a season's real members, entries and AGM outcomes are start state of the start"
                 + " season (DatabaseLoader) or reference (history/), never read by play (D17, LOAD-02):\n"
                 + String.join("\n", hits));

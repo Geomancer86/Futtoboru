@@ -124,7 +124,8 @@ public class ExpenseCalculator {
 
         // Calculate each expense category
         BigDecimal stadiumUpkeep = calculateStadiumMaintenance(rules, stadiumValue, monthlyRandom);
-        BigDecimal pitchUpkeep = calculatePitchMaintenance(rules, stadiumValue, gameDate, monthlyRandom);
+        BigDecimal pitchUpkeep = calculatePitchMaintenance(rules, stadiumValue, gameDate, monthlyRandom,
+                com.rndmodgames.futtoboru.engine.temporal.Climate.countryOf(club));
         BigDecimal equipment = calculateMaterialsEquipment(rules, rosterSize, monthlyRandom);
         BigDecimal[] staff = calculateStaffWages(rules, stadiumCapacity, monthlyRandom);
         // TRN-01: a trainer the committee engaged is paid the wage it agreed (the draw above is still made)
@@ -223,7 +224,7 @@ public class ExpenseCalculator {
      * Seasonal: Higher in winter (wet weather)
      */
     private BigDecimal calculatePitchMaintenance(Map<String, BigDecimal> rules, BigDecimal stadiumValue,
-            LocalDateTime gameDate, Random random) {
+            LocalDateTime gameDate, Random random, String country) {
         // Annual: 2% of stadium value
         BigDecimal annualMaintenance = stadiumValue.multiply(rules.get(FinanceRules.PITCH_UPKEEP_SHARE));
         BigDecimal weeklyBase = annualMaintenance.divide(BigDecimal.valueOf(52), 4, RoundingMode.HALF_UP);
@@ -231,21 +232,10 @@ public class ExpenseCalculator {
         // Monthly variation: ±30% (0.7 to 1.3)
         double variation = 0.7 + (random.nextDouble() * 0.6);
         
-        // Seasonal multiplier (winter = higher maintenance)
-        double seasonalMultiplier = 1.0;
-        int month = gameDate.getMonthValue();
-        if (month >= 11 || month <= 2) {
-            // Winter months (Nov, Dec, Jan, Feb): 1.2x
-            seasonalMultiplier = 1.2;
-        } else if (month >= 3 && month <= 4) {
-            // Spring (Mar, Apr): 1.1x
-            seasonalMultiplier = 1.1;
-        } else if (month >= 9 && month <= 10) {
-            // Autumn (Sep, Oct): 1.1x
-            seasonalMultiplier = 1.1;
-        }
-        // Summer (May-Aug): 1.0x (base)
-        
+        // Seasonal multiplier (winter = higher maintenance; ARG-PLAY-2b: the club's hemisphere, Climate)
+        double seasonalMultiplier = com.rndmodgames.futtoboru.engine.temporal.Climate.upkeepFactor(
+                gameDate.toLocalDate(), country);
+
         return weeklyBase.multiply(BigDecimal.valueOf(variation))
                          .multiply(BigDecimal.valueOf(seasonalMultiplier))
                          .setScale(2, RoundingMode.HALF_UP);

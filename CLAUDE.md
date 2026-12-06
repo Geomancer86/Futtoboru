@@ -21,8 +21,9 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 5. **D46 (producer 2026-12-02):** words + 1-5 stars (spread follows the observer, `PerceptionStars`) are the rating form for
    everything the game judges. No human testing until the playtest on Fri 4 Dec: every lane adds unit tests plus a headless
    layout/flow test for each screen it touches.
-6. **D57 (Council FUT-04, producer 2026-12-03):** no new player lever until sitting 2 (9 Dec); no sound until after 15 Dec;
-   lanes WS 4 + 1 fix, B3 2 then 3; feature freezes Sat 12 Dec 20:00 (WS) and Sun 20 Dec (B3); one BOARD/log commit per merge batch.
+6. **D57 (Council FUT-04, producer 2026-12-03):** no sound until after 15 Dec; lanes WS 4 + 1 fix, B3 2 then 3; one BOARD/log
+   commit per merge batch. **D69 (producer 2026-12-05): there is no feature freeze.** The 12/20 Dec freezes and the 9 Dec lever
+   wait are void; features, QoL and content keep landing every day, and tags ship whatever develop holds (D68).
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

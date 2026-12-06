@@ -3,7 +3,7 @@ package com.rndmodgames.futtoboru.ui.gfx;
 import java.time.LocalDate;
 import java.util.List;
 
-import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 import com.rndmodgames.futtoboru.match.ecs.view.KitColours;
 import com.rndmodgames.futtoboru.match.ecs.view.SpriteIndex;
 import com.rndmodgames.futtoboru.system.Log;
@@ -34,12 +34,15 @@ public final class ClubKits {
         return index;
     }
 
-    /** The football season of a date ("1888-89": July starts a season), null for a null date. */
+    /**
+     * The football season of a date ("1888-89": July starts a season), null for a null date. ARG-PLAY-2b: the
+     * career's season label ({@link SeasonWindow#label}: "1893" on an Argentine calendar-year career).
+     */
     static String seasonOf(LocalDate date) {
         if (date == null) {
             return null;
         }
-        return Season.label(date.getMonthValue() >= 7 ? date.getYear() : date.getYear() - 1);
+        return SeasonWindow.label(date, java.time.Month.JULY);
     }
 
     /** The club's own kit as the pitch draws it on that date, or null when the index has no kit for it. */

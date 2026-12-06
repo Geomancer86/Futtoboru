@@ -71,6 +71,9 @@ public final class Training {
     /** Bundle key prefix of the template ids (keys in all four bundles, checked by TrainingTemplateTests). */
     private static final String TEMPLATE_NAME = "training_template_";
     private static final String METHOD_KIND = "training_method_kind_";
+    /** DEPTH-INDIV: bundle key prefix of a training note's work ("his dribbling") */
+    private static final String NOTES_AT = "training_notes_at_";
+    private static final String STALE = "stale";
     private static final String METHOD_NAME = "training_method_";
     private static final String METHOD_WHY = "training_method_why_";
     public static final String ERA_WEEK = "era-week";
@@ -361,7 +364,7 @@ public final class Training {
         // TR-IND: his own work (none for nearly every man: the team's drift exactly as before)
         IndividualTraining.Kind ind = away == null ? IndividualTraining.kindOn(club, p, day, ground, rules) : null;
         TrainingDrift team = teamDrift(game, club, day, rules, ground, away, ind);
-        return ind == null ? team : IndividualTraining.drift(game, club, day, rules, ground, ind, team);
+        return ind == null ? team : IndividualTraining.drift(game, club, p, day, rules, ground, ind, team);
     }
 
     /** The team's drift that day, without the sessions the man skips for his own work ({@code ind}, or null). */
@@ -495,6 +498,7 @@ public final class Training {
             return;
         }
         if (cur != null) {
+            IndividualTraining.weeklyLook(club, cur); // DEPTH-INDIV: who came on at his own work, who went stale
             cur.setCondition((float) meanCondition(club, rules));
             cur.setFatigue((float) Fatigue.mean(club));
             cur.setEdge((float) Fatigue.meanEdge(club, today.toLocalDate()));
@@ -1139,6 +1143,10 @@ public final class Training {
         if (word != null) {
             out.append(' ').append(word);
         }
+        String notes = notesLine(club, report);
+        if (notes != null) {
+            out.append(' ').append(notes);
+        }
         String makeup = makeupLine(game, club, report, p -> MakeupKnown.known(game, p));
         if (makeup != null) {
             out.append(' ').append(makeup);
@@ -1176,6 +1184,35 @@ public final class Training {
         Player p = worth.get(Math.floorMod(week, worth.size()));
         return LanguageModLoader.format("trainer_note_makeup", nameOf(p),
                 LanguageModLoader.getValue(Constitution.wordKey(p)), LanguageModLoader.getValue(Temperament.wordKey(p)));
+    }
+
+    /**
+     * DEPTH-INDIV: "Training notes:" on the men on work of their own who came on this week or went stale (three at
+     * most, in the report's order); null when none. A man who has left is skipped.
+     */
+    public static String notesLine(Club club, TrainingWeekReport report) {
+        if (report == null || report.getNotes().isEmpty() || club == null || club.getPlayers() == null) {
+            return null;
+        }
+        List<String> lines = new ArrayList<>();
+        for (String n : report.getNotes()) {
+            String[] f = n.split("\\|");
+            if (f.length != 3 || lines.size() >= 3) {
+                continue;
+            }
+            Player man = null;
+            for (Player p : club.getPlayers()) {
+                if (p != null && p.getId() != null && f[0].equals(String.valueOf(p.getId()))) {
+                    man = p;
+                }
+            }
+            if (man != null && IndividualTraining.kind(f[1]) != null) {
+                lines.add(LanguageModLoader.format(STALE.equals(f[2]) ? "training_notes_stale" : "training_notes_up",
+                        nameOf(man), LanguageModLoader.getValue(NOTES_AT + IndividualTraining.keyOf(f[1]))));
+            }
+        }
+        return lines.isEmpty() ? null
+                : LanguageModLoader.format("training_notes_line", String.join("; ", lines));
     }
 
     /**

@@ -235,7 +235,7 @@ public final class RetainedAdvice {
     /** What the trainer knows of {@code p} on {@code day} (this football season's matches, from 1 August) */
     public static TrainerFacts trainerFacts(Club club, Player p, LocalDate day) {
         Long id = ContractManager.idOf(p);
-        LocalDate from = LocalDate.of(day.getMonthValue() >= 8 ? day.getYear() : day.getYear() - 1, 8, 1);
+        LocalDate from = SeasonWindow.startOf(day, java.time.Month.AUGUST); // ARG-PLAY-2
         int matches = 0;
         int picked = 0;
         if (club.getPlayedMatches() != null && club.getId() != null) {

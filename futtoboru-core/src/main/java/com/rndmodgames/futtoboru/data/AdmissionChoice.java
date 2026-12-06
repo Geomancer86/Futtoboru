@@ -27,6 +27,13 @@ public class AdmissionChoice implements Serializable {
     /** CHARITY-01: whether the holders of {@link #ticketSeason} are also admitted to home cup / friendly matches (era flags at the sale). */
     private Boolean ticketsCup;
     private Boolean ticketsFriendly;
+    /** DEPTH-TICKETS: the summer sale: how many are expected to buy, the day it opened (epoch day), the weeks sold. */
+    private Integer ticketTarget;
+    private Long ticketSaleOpened;
+    private Integer ticketSaleWeeks;
+    /** DEPTH-TICKETS: the perks the holders bought: a seat in the stand, admission to the charity-cup ties. */
+    private Boolean ticketsStand;
+    private Boolean ticketsCharity;
     /** PRICE-AI: the goal the committee prices home gates for when it is handed the gate ({@code fill_ground}/{@code best_gate}); null = none chosen. */
     private String pricingGoal;
 
@@ -109,6 +116,45 @@ public class AdmissionChoice implements Serializable {
 
     public boolean isTicketsFriendly() {
         return Boolean.TRUE.equals(ticketsFriendly);
+    }
+
+    public Integer getTicketTarget() {
+        return ticketTarget;
+    }
+
+    public Long getTicketSaleOpened() {
+        return ticketSaleOpened;
+    }
+
+    public int getTicketSaleWeeks() {
+        return ticketSaleWeeks != null ? ticketSaleWeeks : 0;
+    }
+
+    /** DEPTH-TICKETS: opens the summer sale: {@code target} expected buyers from the epoch day {@code opened}. */
+    public void openSale(Integer target, Long opened) {
+        this.ticketTarget = target;
+        this.ticketSaleOpened = opened;
+        this.ticketSaleWeeks = 0;
+    }
+
+    /** DEPTH-TICKETS: one more week of the sale, {@code sold} more holders. */
+    public void sellWeek(int sold) {
+        this.ticketHolders = getTicketHolders() + Math.max(0, sold);
+        this.ticketSaleWeeks = getTicketSaleWeeks() + 1;
+    }
+
+    public boolean isTicketsStand() {
+        return Boolean.TRUE.equals(ticketsStand);
+    }
+
+    public boolean isTicketsCharity() {
+        return Boolean.TRUE.equals(ticketsCharity);
+    }
+
+    /** DEPTH-TICKETS: the perks of the season's tickets. */
+    public void setTicketPerks(boolean stand, boolean charity) {
+        this.ticketsStand = stand;
+        this.ticketsCharity = charity;
     }
 
     /** CHARITY-01: the matches besides the League's the booked tickets admit their holders to. */

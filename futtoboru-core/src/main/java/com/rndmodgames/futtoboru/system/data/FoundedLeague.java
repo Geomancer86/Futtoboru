@@ -14,12 +14,27 @@ import java.util.List;
  * @param founded           the founding day
  * @param founders          the founders' club data ids, in data order
  * @param replaces          the data id of the competition it takes over, or null
+ * @param leagueless        PACK-89: the country's clubs that enter the world on the same day outside the league
+ *                          (competitions.json {@code leaguelessClubs}: Queen's Park, Hibernian... in 1890)
  */
 public record FoundedLeague(String competitionDataId, String countryDataId, LocalDateTime founded,
-        List<String> founders, String replaces) {
+        List<String> founders, String replaces, List<String> leagueless) {
 
     public FoundedLeague {
         founders = List.copyOf(founders);
+        leagueless = leagueless == null ? List.of() : List.copyOf(leagueless);
+    }
+
+    public FoundedLeague(String competitionDataId, String countryDataId, LocalDateTime founded,
+            List<String> founders, String replaces) {
+        this(competitionDataId, countryDataId, founded, founders, replaces, List.of());
+    }
+
+    /** PACK-89: the founders, then the clubs that enter with them outside the league, each once, in data order. */
+    public List<String> entering() {
+        java.util.LinkedHashSet<String> all = new java.util.LinkedHashSet<>(founders);
+        all.addAll(leagueless);
+        return List.copyOf(all);
     }
 
     public FoundedLeague(String competitionDataId, String countryDataId, LocalDateTime founded,

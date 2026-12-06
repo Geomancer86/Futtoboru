@@ -45,7 +45,8 @@ import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.engine.temporal.GroundCalls;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * CAREER-04a (docs/design/DIFFICULTY.md sections 2.1, 2.2, 2.5; SECRETARY_CAREER.md section 3.3; D66 Q6, D67): the
@@ -146,6 +147,14 @@ public final class CraftLearning {
         kind(CharityCups.MSG_INVITATION, "invitation", W_TRIVIAL, shares(ADMINISTRATION, 1), false);
         kind(GroundCalls.MSG_CALL, "ground", W_TRIVIAL, shares(ADMINISTRATION, 1), false);
         kind(Delegate.MSG_BRIEF, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.era.Committee.MSG_INVITE, "council", W_LETTER, shares(ADMINISTRATION, 1),
+                false);
+        kind(com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION, "council", W_LETTER,
+                shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.era.Council.FA.msgInvite(), "council", W_LETTER,
+                shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.era.Council.FA.msgQuestion(), "council", W_LETTER,
+                shares(ADMINISTRATION, 1), false);
         kind(com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER, "council", W_LETTER, shares(ADMINISTRATION, 1),
                 false);
         kind(ReElectionManager.MSG_CANVASS, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
@@ -159,6 +168,11 @@ public final class CraftLearning {
         kind(InjuryManager.MSG_INJURY, "injury", W_LETTER, shares(PHYSICAL, 1), false);
         kind(SupportersPetitions.MSG_PETITION, "petition", W_LETTER, shares(PRESS, 1), true);
         kind(TrainerHiring.MSG_APPLICANTS, "trainer", W_MEN, shares(PHYSICAL, 1), true);
+        // QOL-DESK: the committee's tabled motion (where he stands) and the reporter's letter (a word to the paper)
+        kind(com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED, "council", W_LETTER,
+                shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.messages.PressLetters.MSG_REPORTER, "press", W_STATEMENT,
+                shares(PRESS, 1), false);
     }
 
     private static final Kind CANDIDATES = new Kind("candidates", W_MEN, JUDGING_OUTFIELD, true);
@@ -241,7 +255,7 @@ public final class CraftLearning {
 
     /** the season a day counts in for the cap: from 1 July */
     static int seasonOf(LocalDate day) {
-        return day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+        return SeasonWindow.yearOf(day, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     // ------------------------------------------------------------------------------------------------ deeds
@@ -487,6 +501,9 @@ public final class CraftLearning {
         if (k != null && InjuryManager.MSG_INJURY.equals(type) && Treatments.ofLetter(game, m).isEmpty()) {
             return null; // an injury notice with no treatment to choose
         }
+        if (k != null && lapsedUnanswered(game, m)) {
+            return null; // QOL-DESK: a motion voted without him, a reporter left to print "declined": no deed
+        }
         if (k == null && m.wasDelegated()) {
             DataRecord rule = DelegationCatalog.ruleFor(m);
             if (rule != null && "recruitment".equals(DelegationCatalog.idOf(rule))) {
@@ -494,6 +511,25 @@ public final class CraftLearning {
             }
         }
         return k;
+    }
+
+    /** QOL-DESK: true for a tabled motion voted in his absence or a reporter's letter that lapsed */
+    static boolean lapsedUnanswered(SaveGame game, Message m) {
+        String type = m.getMessageType();
+        if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
+            com.rndmodgames.futtoboru.data.CommitteeMotion minute =
+                    com.rndmodgames.futtoboru.engine.committee.TabledMotions.minuteOf(game, m);
+            return minute != null && com.rndmodgames.futtoboru.engine.committee.TabledMotions.Stance.ABSENT.name()
+                    .equals(minute.getStance());
+        }
+        if (com.rndmodgames.futtoboru.engine.messages.PressLetters.MSG_REPORTER.equals(type)) {
+            Club club = com.rndmodgames.futtoboru.engine.messages.PressLetters.ofLetter(game, m);
+            com.rndmodgames.futtoboru.data.PressBook book = club != null && club.getCommittee() != null
+                    ? club.getCommittee().getPress() : null;
+            return book != null && m.getId() != null && m.getId().equals(book.getReporterLetter())
+                    && com.rndmodgames.futtoboru.engine.messages.PressLetters.LAPSED.equals(book.getReporterAnswer());
+        }
+        return false;
     }
 
     /** a letter answered (by him, or by a delegate whose undo window has closed) becomes a deed */

@@ -95,7 +95,8 @@ public final class SavePruning {
     /** The kinds of letter that only report something already kept elsewhere (the match, the man's injury). */
     static final Set<String> REPORT_KINDS = Set.of("MATCH_RESULT", "MATCH_PREVIEW", "CUP_DRAW_RESULT",
             InjuryManager.MSG_INJURY, InjuryManager.MSG_FIT_AGAIN, Training.MSG_TRAINING_INJURY,
-            FriendlyArranger.MESSAGE_LAPSED, InboxBudget.MSG_QUIET, InboxBudget.MSG_DIGEST);
+            FriendlyArranger.MESSAGE_LAPSED, InboxBudget.MSG_QUIET, InboxBudget.MSG_DIGEST,
+            com.rndmodgames.futtoboru.engine.messages.ResultsDigest.MSG_TYPE);
 
     private static final ThreadLocal<Boolean> OFF = ThreadLocal.withInitial(() -> Boolean.FALSE);
 

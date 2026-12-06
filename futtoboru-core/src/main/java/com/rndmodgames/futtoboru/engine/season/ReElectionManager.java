@@ -779,8 +779,12 @@ public class ReElectionManager {
         // RE-01: the canvass (the player's by letter, the AI's drawn now) nudges each candidate's standing
         Club ownClub = ownClub();
         ReElectionCanvass.canvassAi(game, vote, season.getId(), ownClub != null ? ownClub.getId() : null, now);
+        int campaignYear = season.getStartDate() != null ? season.getStartDate().getYear() + 1 : now.getYear();
         for (int i = 0; i < candidates.size(); i++) {
             standing[i] += ReElectionCanvass.bonus(vote.canvassOf(candidates.get(i)));
+            if (vote.hasSecondBallot()) {
+                standing[i] += ExpansionCampaign.bonus(save(), candidates.get(i), campaignYear); // ELECT-92
+            }
         }
         List<Club> voters = new ArrayList<>();
         for (Club c : league.getLeagueClubs()) {
@@ -808,6 +812,8 @@ public class ReElectionManager {
         if (vote.hasSecondBallot()) {
             secondBallot(league, season, vote, candidates, standing, clubs); // LG-1892b
         }
+        String campaignLine = vote.hasSecondBallot() ? ExpansionCampaign.judge(save(), campaignYear,
+                vote.getElectedIds(), vote.getSecondElectedIds()) : ""; // ELECT-92
         vote.setHeld(true);
         AnnualMeeting.hold(game, league, season, now); // AGM-01a: each club's meeting, from the books as they stand
 
@@ -840,8 +846,67 @@ public class ReElectionManager {
         messages.deliverMessage(meetingMessage(league, season, vote, clubs, order));
         Club own = ownClub();
         if (own != null && candidates.contains(own.getId())) {
-            messages.deliverMessage(resultMessage(league, season, vote, own, now));
+            Message result = resultMessage(league, season, vote, own, now);
+            if (!campaignLine.isEmpty()) {
+                result.setPlainTextMessage(result.getPlainTextMessage() + "\n\n" + campaignLine); // ELECT-92
+            }
+            messages.deliverMessage(result);
+        } else if (own != null && !campaignLine.isEmpty()) {
+            // ELECT-92: a League secretary who backed candidates hears how they fared
+            messages.deliverMessage(message(MessageCategory.AUTHORITY, ExpansionCampaign.MSG_RESULT,
+                    MessagePriority.NORMAL, LanguageModLoader.getValue("elect92_result_title"), campaignLine));
         }
+    }
+
+    /**
+     * ELECT-92: the field of the expansion campaign on {@code today}: null unless the next season's era gives the
+     * Football League a Second Division it does not have yet. Voters are the members not likely to retire (the bottom
+     * of the table as it stands), the places the new size less those who sit on, the outsiders every club that may
+     * apply; each case as {@link #standing} weighs it today (cached for the day).
+     */
+    public ExpansionCampaign.Field campaignField(LocalDate today) {
+        SaveGame s = save();
+        League league = s != null ? Leagues.footballLeague(s) : null;
+        if (league == null || today == null || league.isLapsed() || Leagues.byDataId(s, SecondDivision.DATA_ID) != null) {
+            return null;
+        }
+        LocalDate opening = AuthorityManager.nextSeasonStart(today.getYear()).toLocalDate();
+        Divisions split = divisions.apply(league, opening);
+        if (split == null || split.secondDivisionClubs() <= 0) {
+            return null;
+        }
+        CompetitionEdition season = editionStarting(league, today.getYear() - 1);
+        if (season == null) {
+            return null;
+        }
+        List<Club> members = new ArrayList<>();
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null) {
+                members.add(c);
+            }
+        }
+        if (members.size() < 2) {
+            return null;
+        }
+        ReElectionRule rule = rules.apply(league);
+        int retiringN = rule != null && rule.appliesTo(today.getYear() - 1)
+                ? Math.min(rule.getPlaces(), members.size() - 1) : 0;
+        List<Club> table = new ArrayList<>(members);
+        table.sort(Comparator.comparing((Club c) -> -(c.getPoints() != null ? c.getPoints() : 0))
+                .thenComparing(Club::getId));
+        List<Club> retiring = new ArrayList<>(table.subList(table.size() - retiringN, table.size()));
+        int voters = members.size() - retiringN;
+        int first = placesToFill(members.size(), retiringN, sizes.apply(league, opening));
+        Set<Long> memberIds = new LinkedHashSet<>();
+        for (Club c : members) {
+            memberIds.add(c.getId());
+        }
+        LocalDateTime now = today.atStartOfDay();
+        Map<Long, Double> cache = new LinkedHashMap<>();
+        java.util.function.ToDoubleFunction<Club> st = c -> cache.computeIfAbsent(c.getId(),
+                id -> standing(c, league, season, now, memberIds.contains(id)));
+        return new ExpansionCampaign.Field(voters, first, split.secondDivisionClubs(), eligibleApplicants(league),
+                members, retiring, st);
     }
 
     /**
@@ -1155,11 +1220,29 @@ public class ReElectionManager {
     /** LG-14: {@code league.topDivisionClubs} for the League's competition on a day, or null (no data id or param). */
     private Integer sizeFromEra(League league, LocalDate day) {
         String dataId = dataIdOf(league);
-        if (dataId == null || day == null || !Leagues.isFootballLeague(save(), league)) {
+        if (dataId == null || day == null) {
+            return null;
+        }
+        if (SecondDivision.DATA_ID.equals(dataId)) {
+            return secondDivisionSize(EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+        }
+        if (!Leagues.isFootballLeague(save(), league)) {
             return null;
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
         return era.has(TOP_DIVISION_CLUBS) ? era.getInt(TOP_DIVISION_CLUBS) : null;
+    }
+
+    /**
+     * CARRY-93: the Second Division's size for the season the era is resolved for: {@code league.secondDivisionClubs}
+     * (the League's events: 12 in 1892, 15 from 1893-94, 16 from 1894-95...) while the League has two divisions, else
+     * null (no rule: its size stays). Its own meeting then fills the new chairs as the First's does (LG-14).
+     */
+    public static Integer secondDivisionSize(EraProfile.Resolved era) {
+        if (era == null || EraRules.divisions(era) < 2 || !era.has(SECOND_DIVISION_CLUBS)) {
+            return null;
+        }
+        return Math.max(0, era.getInt(SECOND_DIVISION_CLUBS));
     }
 
     /** The era parameter of the League's size (G-11 data, sourced events such as league-1891-fourteen-clubs). */

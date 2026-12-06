@@ -104,6 +104,11 @@ class ContractSeasonTests extends BaseTest {
 
         LocalDateTime april = LocalDateTime.of(1889, 4, 16, 4, 0);
         game.setGameDate(april);
+        // CLUB-ARRIVALS re-pin: the days skipped to 16 April 1889 would have taken in Sheffield United (22 March)
+        // and the 1889-90 handover's clubs (1 April); take them in as the day loop does, so the save round-trips
+        com.rndmodgames.futtoboru.engine.season.ClubArrivals.daily(new com.rndmodgames.futtoboru.engine.season
+                .ClubArrivals.Context(game, com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(),
+                        application.random(), null), april);
         contracts.afterDay(april);
         List<PlayerContract> ending = contracts.endingContracts(preston);
         assertEquals(preston.getPlayers().size(), ending.size());

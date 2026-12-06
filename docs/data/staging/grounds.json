@@ -121,14 +121,6 @@
     "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given."
   },
   {
-    "id": "bank-park",
-    "name": "Bank Park",
-    "description": "Leith Athletic's ground at its 1891 election to the League (renamed Beechwood Park in 1895). Opening year and capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
-    ]
-  },
-  {
     "id": "grosvenor-park",
     "name": "Grosvenor Park",
     "opened": 1887,
@@ -817,18 +809,6 @@
     "notes": "Only its use for the 1893 final is sourced here; opening year, capacity and owners not looked up."
   },
   {
-    "id": "hampden-park-1884",
-    "name": "Hampden Park (second)",
-    "opened": 1884,
-    "ownedByClub": false,
-    "description": "Queen's Park's second Hampden, about 150 yards from the first, opened in October 1884 (first match a goalless draw with Dumbarton on 18 October 1884, watched by 7,000) when the Cathcart District Railway planned a line through the first ground's terrace. Leased, not owned; the club owned the pavilion and fittings. Used until 1903, then taken over by Third Lanark as New Cathkin Park.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cathkin_Park",
-      "https://en.wikipedia.org/wiki/Hampden_Park"
-    ],
-    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903."
-  },
-  {
     "id": "celtic-park-1892",
     "name": "Celtic Park (new)",
     "opened": 1892,
@@ -902,26 +882,6 @@
     "notes": "R-23: capacity, landlord and rent not given. The present Gresty Road opened 1906 (10,153 all-seated today)."
   },
   {
-    "id": "rugby-park-1877",
-    "name": "Rugby Park (old)",
-    "opened": 1872,
-    "description": "Kilmarnock's ground off Dundonald Road: named Rugby Park in November 1872, left in April 1874 for The Grange, back at about the same field in December 1877 and used until 1899, when the club moved to the present site; the old field is now under Charles Street. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Rugby_Park"
-    ],
-    "notes": "R-29: The Grange 1874-76 and 1877 and Holm Quarry (single games) were the other early venues; Wards Park is thought the earliest. Capacity, landlord and rent not stated."
-  },
-  {
-    "id": "mossend-park",
-    "name": "Mossend Park",
-    "opened": 1888,
-    "description": "Mossend Swifts' ground in the West Lothian shale village of Mossend from 1888 until the 1903 merger; the club played at Burnvale Park before. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
-    ],
-    "notes": "R-29: no capacity, landlord or rent found."
-  },
-  {
     "id": "cresswell-park",
     "name": "Cresswell Park",
     "opened": 1887,
@@ -930,26 +890,6 @@
       "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
     ],
     "notes": "R-29: no capacity found."
-  },
-  {
-    "id": "merchiston-park",
-    "name": "Merchiston Park",
-    "opened": 1881,
-    "description": "Bainsford, Falkirk ground of East Stirlingshire for many late-19th-century matches; thought to stand on the Burnhouse site of the club's first known match (a 0-7 friendly defeat by Falkirk's second XI, December 1880). Some home games were at Randyford Park. Firs Park only from 1921. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
-    ],
-    "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent."
-  },
-  {
-    "id": "links-park-1887",
-    "name": "Links Park",
-    "opened": 1887,
-    "description": "Montrose ground on rented Auld Kirk land, moved to in 1887 after the first Links Park east of Dorward House proved unsuitable for football. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Montrose_F.C."
-    ],
-    "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent."
   },
   {
     "id": "faulkner-street",
@@ -1013,17 +953,6 @@
     "notes": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity. | R-77: hosted no final; Falkirk's 1913 Scottish Cup win was at Celtic Park (see press-1913-scottish-cup-final-falkirk-raith-rovers)."
   },
   {
-    "id": "somerset-park",
-    "name": "Somerset Park",
-    "opened": 1888,
-    "description": "Ayr FC's ground from 1888 (after a clash with the Annual Cattle Show at Beresford Park) until the 1910 merger into Ayr United and beyond. First match a 3-0 win over Aston Villa.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Ayr_F.C.",
-      "https://en.wikipedia.org/wiki/Ayr_United_F.C."
-    ],
-    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185."
-  },
-  {
     "id": "st-jamess-park-dumbarton",
     "name": "St James' Park (Dumbarton)",
     "description": "Dumbarton Athletic's ground on Glasgow Road; the club played at Burnside Park in 1885-86 and returned from 1887-88. Capacity not stated.",
@@ -1031,42 +960,6 @@
       "https://en.wikipedia.org/wiki/Dumbarton_Athletic_F.C."
     ],
     "notes": "R-38: opening year not given. The club dissolved 8 Aug 1889."
-  },
-  {
-    "id": "raploch-park",
-    "name": "Raploch Park",
-    "description": "Royal Albert's ground at Larkhall, where a record 5,000 saw the 1890-91 Scottish Cup tie with Celtic.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
-    ],
-    "notes": "R-38: opening year and capacity not given; 5,000 is a crowd, not a capacity."
-  },
-  {
-    "id": "thistle-park-paisley",
-    "name": "Thistle Park (Paisley)",
-    "description": "The Paisley Thistle cricket club's ground, rented by Dykebar from October 1885 (earlier Greenhill). About 5,000 attended the 1888-89 Scottish Cup tie with St Mirren.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Dykebar_F.C."
-    ],
-    "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given."
-  },
-  {
-    "id": "langlands-park",
-    "name": "Langlands Park",
-    "description": "Linthouse's ground on the southern edge of Govan until the move to Govandale Park in 1894.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Linthouse_F.C."
-    ],
-    "notes": "R-38: opening year, capacity and rent not given."
-  },
-  {
-    "id": "well-village-cricket-field",
-    "name": "Well Village Cricket Field",
-    "description": "Moffat's ground on Ballplay Road, shared with cricket.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Moffat_F.C."
-    ],
-    "notes": "R-38: opening year, capacity and rent not given."
   },
   {
     "id": "scroggy-field",

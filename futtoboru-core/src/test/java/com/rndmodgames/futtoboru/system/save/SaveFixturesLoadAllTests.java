@@ -229,6 +229,10 @@ class SaveFixturesLoadAllTests {
                     .equals(world.getString(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE, null));
             letters += wasEcs ? 0 : 1;
         }
+        // CLUB-ARRIVALS re-pin: a fixture saved past an arrival day (the spring 1889 one, past 22 March and 1 April)
+        // takes in the clubs formed since at load, with one "clubs formed since" item
+        letters += (int) game.getAllMessages().stream().filter(m -> m != null
+                && com.rndmodgames.futtoboru.engine.season.ClubArrivals.MSG_SINCE.equals(m.getMessageType())).count();
         if (game.getAllMessages().size() != letters) {
             broken.add(name + ": " + game.getAllMessages().size() + " letters, the file has " + letters);
         }

@@ -45,6 +45,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * Save format v1 (P2-5, decisions D11/D15; the DarkBlade pattern).
@@ -256,8 +257,7 @@ public final class SaveCodec {
         if (game.getGameDate() != null) {
             json.writeValue("gameDate", game.getGameDate().toString());
             LocalDateTime d = game.getGameDate();
-            int start = d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
-            json.writeValue("season", com.rndmodgames.futtoboru.data.Season.label(start)); // same text, no machine locale
+            json.writeValue("season", SeasonWindow.label(d.toLocalDate(), java.time.Month.JULY)); // same text, no machine locale
         }
         writePosition(json, game, club);
         // POLISH-01: the world seed for the load list, and whether it was typed at New Career (optional fields)
@@ -531,6 +531,14 @@ public final class SaveCodec {
                 // CAREER-02: a career from before the fame log is not stuck at 50
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
+                }
+                // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
+                // (a save the day loop kept up to date has none: the load stays idempotent)
+                if (loaded.getSeed() != null && loaded.getGameDate() != null) {
+                    com.rndmodgames.futtoboru.engine.season.ClubArrivals.catchUp(
+                            new com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context(loaded,
+                                    DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()),
+                                    com.rndmodgames.futtoboru.engine.season.ClubArrivals.intoGame(loaded)));
                 }
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {

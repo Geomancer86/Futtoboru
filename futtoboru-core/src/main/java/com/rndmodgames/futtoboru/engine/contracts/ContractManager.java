@@ -152,9 +152,15 @@ public class ContractManager {
             }
         }
         int season = earliest != null ? earliest
-                : g.getGameDate() != null ? SeasonCalendar.forDate(g.getGameDate()).getStartYear() : 1888;
+                : g.getGameDate() != null ? seasonOfDate(g.getGameDate()) : 1888;
         g.setContractsSeason(season);
         return season;
+    }
+
+    /** The season of a date's engagements: England's season of the date; on the calendar year its year (ARG-PLAY-1) */
+    private static int seasonOfDate(LocalDateTime date) {
+        return ContractCalendar.isCalendarYear() ? ContractCalendar.seasonOf(date.toLocalDate())
+                : SeasonCalendar.forDate(date).getStartYear();
     }
 
     /** @return true from the day the retained list opens to the season end (the manager may change it) */
@@ -873,13 +879,7 @@ public class ContractManager {
             return 0;
         }
         ContractBand band = bandOf(g, club, season);
-        LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
-        if (day != null && day.atStartOfDay().isBefore(start)) {
-            // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
-            // today, so their engagement runs from today to the end of that season, as the founders the data lists
-            // (DatabaseLoader.loadLaterClubs) - not from 1 May, which left them in the squad with no engagement
-            start = day.atStartOfDay();
-        }
+        LocalDateTime start = foundingStart(season, day);
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
         int signed = 0;
@@ -896,6 +896,42 @@ public class ContractManager {
             signed++;
         }
         return signed;
+    }
+
+    /** The first day of a founding club's engagements for {@code season}: 1 May, or {@code day} when it is earlier. */
+    private static LocalDateTime foundingStart(int season, LocalDate day) {
+        LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
+        if (day != null && day.atStartOfDay().isBefore(start)) {
+            // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
+            // today, so their engagement runs from today to the end of that season, as the founders the data lists
+            // (DatabaseLoader.loadLaterClubs) - not from 1 May, which left them in the squad with no engagement
+            start = day.atStartOfDay();
+        }
+        return start;
+    }
+
+    /**
+     * CLUB-ARRIVALS: a club that enters a running career (a later pack's club, on its founding day) engages the men
+     * its pack lists, each on his asking terms by the club's band (as any club signs), then signs the rest it needs
+     * by {@link #fillFoundingClub} (free agents, else generated local men). Seeded by season, club and man.
+     *
+     * @return how many men were engaged in all
+     */
+    public static int engageArrivingClub(SaveGame g, Club club, List<Player> men, int season, LocalDate day,
+            RandomSource root) {
+        if (g == null || club == null || root == null) {
+            return 0;
+        }
+        int engaged = 0;
+        if (men != null && !men.isEmpty()) {
+            ContractBand band = bandOf(g, club, season);
+            LocalDateTime start = foundingStart(season, day);
+            for (Player p : men) {
+                sign(g, club, p, band, season, start, root);
+                engaged++;
+            }
+        }
+        return engaged + fillFoundingClub(g, club, season, day, root);
     }
 
     /**
@@ -1248,7 +1284,7 @@ public class ContractManager {
                     continue;
                 }
                 LocalDateTime from = c.getStartDate() != null ? c.getStartDate() : g.getGameDate();
-                int season = from != null ? SeasonCalendar.forDate(from).getStartYear() : 1888;
+                int season = from != null ? seasonOfDate(from) : 1888;
                 c.setSeason(season);
                 c.setEndDate(ContractCalendar.seasonEnd(season));
                 if (c.getStartDate() != null) {
@@ -1311,7 +1347,9 @@ public class ContractManager {
             return club != null && DatabaseLoader.getInstance().getSeasonLeagueClubs(season).contains(club.getDataId())
                     ? ContractBand.LEAGUE : ContractBand.OTHER;
         }
-        if (isLeagueClub(g, club)) {
+        // CARRY-92: a Second Division club (from 1892) is a Football League member: the League's band, money and
+        // retain and transfer, not the Alliance's (every club alike, D31)
+        if (isLeagueClub(g, club) || com.rndmodgames.futtoboru.engine.season.Leagues.inFootballLeagueDivision(g, club)) {
             return ContractBand.LEAGUE;
         }
         return com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club) != null ? ContractBand.ALLIANCE
@@ -1542,7 +1580,8 @@ public class ContractManager {
         String next = ContractCalendar.seasonName(season + 1);
         String deadline = formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
         String body = LanguageModLoader.format("contracts_retained_list_body", deadline, next)
-                + (season + 1 < ContractCalendar.RETAIN_AND_TRANSFER_FROM
+                // CARRY-93: the era's word on this rollover (1 May 1893 is still free: retain and transfer from 1 Sep)
+                + (!com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season)
                         ? "\n\n" + LanguageModLoader.getValue("contracts_retained_list_free") : "");
         letter(club, MESSAGE_RETAINED_LIST, LanguageModLoader.format("contracts_retained_list_title", next), body, true,
                 ContractCalendar.seasonEnd(season).toLocalDate());

@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers.Observer;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.temporal.Climate;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -238,22 +239,22 @@ public final class RivalDesk {
 
     // ------------------------------------------------------------------------------------------- lately
 
-    /** @return the first day of the quarter of the football year {@code day} falls in (Dec-Feb, Mar-May...) */
+    /** @return the first day of the quarter {@code day} falls in (Dec-Feb, Mar-May...; ARG-PLAY-2b: {@link Climate}) */
     static LocalDate quarterStart(LocalDate day) {
-        int m = day.getMonthValue();
-        int start = m == 12 || m <= 2 ? 12 : m >= 9 ? 9 : m >= 6 ? 6 : 3;
-        int year = start == 12 && m <= 2 ? day.getYear() - 1 : day.getYear();
-        return LocalDate.of(year, start, 1);
+        return Climate.quarterStart(day);
     }
 
-    /** @return the season word of a quarter's start month ({@code winter}, {@code spring}...) */
+    /** @return the season word of a quarter's start month in England ({@code winter}, {@code spring}...) */
     static String seasonOf(LocalDate start) {
-        return switch (start.getMonthValue()) {
-            case 12 -> "winter";
-            case 3 -> "spring";
-            case 6 -> "summer";
-            default -> "autumn";
-        };
+        return seasonOf(start, null);
+    }
+
+    /**
+     * ARG-PLAY-2b: the season word of a quarter's start month in the club's country (December-February is the
+     * summer in Argentina)
+     */
+    static String seasonOf(LocalDate start, String countryDataId) {
+        return Climate.seasonWord(start, countryDataId);
     }
 
     /**
@@ -327,7 +328,7 @@ public final class RivalDesk {
                 + (n == 1 ? "_one" : "_many");
         String count = n == 1 ? WhyLine.word("club_desk_a") : n <= 12 ? WhyLine.word("report_num_" + n)
                 : String.valueOf(n);
-        String season = WhyLine.word("club_desk_when_" + when + "_" + seasonOf(from));
+        String season = WhyLine.word("club_desk_when_" + when + "_" + seasonOf(from, Climate.countryOf(club)));
         String regionName = oneRegion ? regionName(region) : null;
         return regionName != null
                 ? WhyLine.of("club_desk_recent_signed_from", count, WhyLine.word(noun), regionName, season)

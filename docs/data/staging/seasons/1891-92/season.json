@@ -218,22 +218,25 @@
           "weekday": "saturday",
           "confidence": "unverified",
           "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
-          "notes": "The first Scottish League matches were played on Saturday 15 August 1891 (Wikipedia 1891-92 Scottish Football League)."
+          "notes": "The first 1891-92 Scottish League Saturday was 15 Aug 1891 (five matches; docs/data/scottish_results_1891-92.csv)."
         },
         "closes": {
-          "onOrBefore": "05-07",
+          "onOrBefore": "05-21",
           "weekday": "saturday",
           "confidence": "unverified",
-          "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
-          "notes": "Dumbarton won the title on Saturday 7 May 1892 (the final League match per the text); the infobox end date 24 May 1892 is unexplained, so the last Saturday on or before 7 May is used."
+          "source": "https://www.rsssf.org/tabless/scot1892.html",
+          "notes": "The last 1891-92 League Saturday was 21 May 1892 (one match after it, Third Lanark v Celtic on Tuesday 24 May; scottish_results_1891-92.csv)."
         },
         "midweek": "wednesday",
+        "founding": "04-30",
         "sources": [
-          "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+          "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+          "https://www.rsssf.org/tabless/scot1892.html"
         ],
-        "notes": "R-859: season opening and closing printed; no rollover day and no midweek day printed anywhere found. `seasonTurns`/`rollover` 06-01 and `midweek` Wednesday are placeholders (D30, as 1890-91). The only nearby date printed is the League's annual general meeting on 3 June 1892 (not a rule)."
+        "notes": "PACK-91 (D58 rails, as SCO-1890): Scotland's 1891-92 calendar read off the real dates (132 results; off-Saturday days: 3 Mondays, 2 Tuesdays, 1 Wednesday, 2 Thursdays). Turns and rolls over on 1 June as in 1890-91 (placeholder, D30); `midweek` Wednesday is a placeholder. The 1890-91 rules (16 Aug, 9 May) would open it a week late. R-859 (research fold): opening 15 Aug 1891 confirmed on Wikipedia; Wikipedia's text puts Dumbarton's title-winning last match on Sat 7 May 1892 and its infobox ends the season 24 May, but the dated results (scottish_results_1891-92.csv) show League Saturdays up to 21 May, so the results-derived 21 May close is kept. No rollover/midweek day printed (placeholders, D30); the League AGM was on 3 June 1892 (not a rule)."
       },
-      "cups": []
+      "cups": [],
+      "notes": "PACK-91: no Scottish cup is played in the game yet, so no cup dates block League Saturdays. Ireland keeps its 1890-91 calendar (docs/data/irish_results_1891-92.csv prints no dates)."
     },
     {
       "country": "ireland",
@@ -258,9 +261,47 @@
         "sources": [
           "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
         ],
-        "notes": "R-859: season dates printed; no rollover day, no midweek day and no AGM date printed. `seasonTurns`/`rollover` 06-01 and `midweek` Wednesday are placeholders (D30)."
+        "notes": "R-859: season dates printed (5 Sep 1891 - 4 May 1892); no rollover day, no midweek day and no AGM date printed. `seasonTurns`/`rollover` 06-01 and `midweek` Wednesday are placeholders (D30); `founding` kept from PACK-91.",
+        "founding": "03-14"
       },
-      "cups": []
+      "cups": [
+        {
+          "competition": "fa-cup",
+          "opens": {
+            "onOrAfter": "10-03",
+            "weekday": "saturday",
+            "confidence": "unverified",
+            "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds",
+            "notes": "R-859, sourced: the first qualifying round was played on Saturday 3 October 1891 (Wikipedia 1891-92 FA Cup calendar table and qualifying rounds page; facup_1891-92.csv Q1)."
+          },
+          "firstDraw": {
+            "onOrAfter": "01-01",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "R-859: still not found. Wikipedia's 1891-92 FA Cup page prints no draw date; no other free page found. It follows the last qualifying round (Q4, 5 Dec 1891, replays to 29 Dec) and precedes round 1 (Sat 16 Jan 1892); the first Monday of January stays a placeholder."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "final": {
+            "onOrBefore": "03-19",
+            "weekday": "saturday",
+            "confidence": "unverified",
+            "source": "https://en.wikipedia.org/wiki/1892_FA_Cup_final",
+            "notes": "The final was on Saturday 1892-03-19 at the Kennington Oval (facup_1891-92.csv)."
+          },
+          "properFrom": "01-16",
+          "daysBetweenRounds": 14,
+          "earlyRoundsOn": "wednesday",
+          "maxEarlyRounds": 8,
+          "sources": [
+            "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup",
+            "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds",
+            "https://en.wikipedia.org/wiki/1892_FA_Cup_final"
+          ],
+          "notes": "SJ-91 (Q-4 A): proper rounds in the real file: R1 1892-01-16 (void ties replayed 01-23), R2 01-30, R3 02-13, SF 02-27, SFR 03-05 and 03-09, F 03-19. `properFrom` is the real round-1 Saturday; rounds run two weeks apart (real gaps 14 days). The dates come from these rules, never from the real fixture list (D17)."
+        }
+      ],
+      "notes": "PACK-91 (D31): Irish clubs enter the FA Cup in the game, so Ireland's League keeps England's FA Cup dates free (a cup tie and an Irish League match fell on one day, 24 Jan 1891). No Irish cup is played yet (docs/data/irishcup_*.csv are reference)."
     }
   ]
 }

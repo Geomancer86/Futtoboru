@@ -102,7 +102,7 @@ public final class MidSeasonRelease {
         if (club == null || p == null || p.getId() == null || club.getPlayedMatches() == null) {
             return 0;
         }
-        LocalDate from = LocalDate.of(today.getMonthValue() >= 8 ? today.getYear() : today.getYear() - 1, 8, 1);
+        LocalDate from = SeasonWindow.startOf(today, java.time.Month.AUGUST); // ARG-PLAY-2
         int n = 0;
         for (Match m : club.getPlayedMatches()) {
             if (m == null || m.getMatchDateTime() == null || m.getMatchDateTime().toLocalDate().isBefore(from)) {
