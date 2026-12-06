@@ -361,8 +361,17 @@ public class MatchSimulator {
      */
     public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        return computeAtInterval(p, said, calls, null);
+    }
+
+    /**
+     * SUB-07: as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map)}
+     * with the secretary's tactical substitution ({@code sub}; null: the trainer's plan).
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, roomShift(currentGame)));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)));
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 

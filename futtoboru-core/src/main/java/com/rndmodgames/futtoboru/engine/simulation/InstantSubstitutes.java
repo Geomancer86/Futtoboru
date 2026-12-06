@@ -32,7 +32,8 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
  * SUB-03 (D73, docs/design/ERA_RULES_1946_1966.md 6.2-6.4): the substitutions of one side in an instant result. The
  * referee's check of 6.2 ({@code rules.substituteReason} of the fixture's scoped era read): {@code GOALKEEPER_INJURY}
  * replaces only the hurt keeper (slot 0), {@code INJURY} any man carried off or a passenger (a knock does not count),
- * {@code ANY} a hurt man and, with the bench still unused, a tired man after the hour; at most
+ * {@code ANY} a hurt man and, with the bench still unused, a tactical change decided at the interval (SUB-07,
+ * {@link #tactical}: the secretary's order or the trainer's {@link Plan} from the half-time score); at most
  * {@code rules.maxSubstitutes}, the man replaced never returns, the substitute takes his slot so the side never
  * exceeds eleven. The substitute comes on at the next stoppage, a few minutes after the injury.
  *
@@ -369,12 +370,12 @@ public final class InstantSubstitutes {
 
     /**
      * The referee's check and the side's choices (6.2, 6.4) for {@code sheet} of {@code club}: the hurt men first, in
-     * the order they were hurt, then (ANY) a tactical change. {@code stream} is called once, at the first substitution
+     * the order they were hurt, then (ANY) a tactical change ({@link #tactical}, the trainer's plan at a level score). {@code stream} is called once, at the first substitution
      * made. Substitutions are in minute order; the ids are player ids.
      */
     public static List<Substitution> decide(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             Supplier<RandomSource> stream) {
-        return decide(rule, sheet, club, injuries, stream, Set.of(), Set.of(), Quota.NONE);
+        return decide(rule, sheet, club, injuries, stream, Quota.NONE);
     }
 
     /**
@@ -384,13 +385,17 @@ public final class InstantSubstitutes {
      */
     public static List<Substitution> decide(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             Supplier<RandomSource> stream, Quota quota) {
-        return decide(rule, sheet, club, injuries, stream, Set.of(), Set.of(), quota);
+        // SUB-07: the whole match as the trainer sees it from a level score (the instant result adds the tactical
+        // change at the interval instead, from the half-time score)
+        Lazy rng = new Lazy(stream);
+        List<Substitution> hurt = decide(rule, sheet, club, injuries, rng::get, Set.of(), Set.of(), quota);
+        return tactical(rule, sheet, club, injuries, hurt, 0, null, quota, rng::get);
     }
 
     /**
-     * SUB-04: as {@link #decide(Rule, TeamSheet, Club, List, Supplier)}, the men of {@code deferred} (person ids) left
-     * to the interval, and those of {@code atHalf} replaced at the change of ends (after every man hurt by then, no
-     * draw).
+     * SUB-04: the injury substitutions (no tactical change: SUB-07 adds it at the interval, {@link #tactical}), the men
+     * of {@code deferred} (person ids) left to the interval, and those of {@code atHalf} replaced at the change of ends
+     * (after every man hurt by then, no draw).
      */
     static List<Substitution> decide(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             Supplier<RandomSource> stream, Set<Long> deferred, Set<Long> atHalf, Quota quota) {
@@ -452,17 +457,304 @@ public final class InstantSubstitutes {
             out.add(new Substitution(club.getId(), minute, offId, on.getId(),
                     keeperOnly ? Substitution.Reason.KEEPER : Substitution.Reason.INJURY));
         }
-        if (rule.reason() == SubstituteReason.ANY && out.size() < rule.max() && !bench.isEmpty()) {
-            Player tired = tiredest(sheet, squad, off, hurt);
-            Player on = tired != null ? pick(allowed(bench, tired, held, q), false, false) : null;
-            if (on != null) {
-                int minute = TACTICAL_FROM + rng.get().nextInt(TACTICAL_SPAN);
-                out.add(new Substitution(club.getId(), minute, tired.getId(), on.getId(),
-                        Substitution.Reason.TACTICAL));
-            }
-        }
         out.sort(Comparator.comparingInt(Substitution::getMinute));
         return out;
+    }
+
+    // ------------------------------------------------------------------ SUB-07: tactical substitutes (ANY)
+
+    /** SUB-07 placeholder (D30): an outfield man below this condition is "tired" (6.4: a tired man after 60'). */
+    static final double TIRED_BELOW = 70.0;
+    /** SUB-07 placeholder (D30): behind, the extra forward comes on in {@code [BEHIND_FROM, BEHIND_FROM + 10)}. */
+    static final int BEHIND_FROM = 65;
+    /** SUB-07 placeholder (D30): one goal up, the extra defender comes on in {@code [PROTECT_FROM, PROTECT_FROM + 5)}. */
+    static final int PROTECT_FROM = 80;
+    static final int BEHIND_SPAN = 10;
+    static final int PROTECT_SPAN = 5;
+
+    /** SUB-07 (6.4 ANY): what a side's trainer means to do with the substitute, from the score at the change of ends. */
+    public enum Plan {
+        /** behind: an extra forward for a back or half-back after 65' */
+        FORWARD,
+        /** one goal up: a defender for a forward after 80' */
+        DEFENDER,
+        /** otherwise: the tiredest man after 60', when one is tired */
+        TIRED;
+
+        /** The plan for a side {@code lead} goals up at half time (negative: behind). */
+        public static Plan of(int lead) {
+            return lead < 0 ? FORWARD : lead == 1 ? DEFENDER : TIRED;
+        }
+    }
+
+    /**
+     * SUB-07: the secretary's tactical substitution at a stoppage (the interval of the instant result): {@code onId}
+     * (a bench man) for {@code offId} (a man on the field), both player ids. {@link #KEEP} keeps the eleven; a null
+     * order leaves it to the trainer ({@link Plan}). Accepted only where the rule of the day is {@code ANY}.
+     */
+    public record Order(Long offId, Long onId) {
+        public static final Order KEEP = new Order(null, null);
+
+        public boolean keep() {
+            return offId == null || onId == null;
+        }
+    }
+
+    /**
+     * SUB-07: one side's substitutions with its tactical change added at the change of ends ({@code subs}, those
+     * decided so far): the secretary's {@code order} when given, else the trainer's {@link Plan} from {@code lead}
+     * (goals up at half time). Nothing is read (era or stream) when the side names no bench; nothing changes unless
+     * the rule of the day is {@code ANY} (so every match before 1966-67 is the same draw for draw). The tactical minute
+     * is drawn on the side's own stream {@code "tactic-sub:home"} / {@code "tactic-sub:away"}, forked only when one
+     * comes on.
+     */
+    static List<Substitution> tactical(MatchFixture fixture, boolean home, List<Substitution> subs, int lead,
+            Order order, RandomSource random) {
+        TeamSheet sheet = home ? fixture.homeSheet() : fixture.awaySheet();
+        if (sheet == null || sheet.getBench().isEmpty()) {
+            return subs;
+        }
+        Rule rule = rule(fixture);
+        if (rule.reason() != SubstituteReason.ANY) {
+            return subs;
+        }
+        String stream = "tactic-sub:" + (home ? "home" : "away");
+        return tactical(rule, sheet, home ? fixture.home() : fixture.away(),
+                home ? fixture.homeInjuries() : fixture.awayInjuries(), subs, lead, order, quota(fixture, home),
+                () -> random.fork(stream));
+    }
+
+    /** SUB-07: {@link #tactical(MatchFixture, boolean, List, int, Order, RandomSource)} for a rule, sheet and club. */
+    public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream) {
+        List<Substitution> made = subs != null ? subs : List.of();
+        if (rule == null || rule.reason() != SubstituteReason.ANY || sheet == null || club == null
+                || made.size() >= rule.max() || (order != null && order.keep())) {
+            return made;
+        }
+        Quota q = quota != null ? quota : Quota.NONE;
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        Set<Long> cameOn = new LinkedHashSet<>();
+        List<Long> off = new ArrayList<>();
+        for (Substitution s : made) {
+            cameOn.add(s.getOnId());
+            off.add(s.getOffId());
+        }
+        List<Player> bench = new ArrayList<>();
+        for (Long id : sheet.getBench()) {
+            Player p = squad.get(id);
+            if (p != null && !sheet.isSelected(id) && !cameOn.contains(id)) {
+                bench.add(p);
+            }
+        }
+        if (bench.isEmpty()) {
+            return made;
+        }
+        int held = 0;
+        if (q.bites()) {
+            held = foreignersOn(sheet, squad, q);
+            for (Long id : cameOn) {
+                held += q.foreign(squad.get(id)) ? 1 : 0;
+            }
+        }
+        List<MatchInjury> hurt = injuries != null ? injuries : List.of();
+        Substitution change = order != null ? ordered(sheet, squad, bench, off, made, order, held, q, club)
+                : planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+        if (change == null) {
+            return made;
+        }
+        List<Substitution> out = new ArrayList<>(made);
+        out.add(change);
+        out.sort(Comparator.comparingInt(Substitution::getMinute));
+        return out;
+    }
+
+    /**
+     * SUB-07: the secretary's order checked by the referee (6.2 ANY: any man, at a stoppage): {@code off} on the field
+     * at the change of ends, {@code on} an unused bench man the foreigners-per-sheet limit lets on; null when refused.
+     * He comes on at the change of ends.
+     */
+    private static Substitution ordered(TeamSheet sheet, Map<Long, Player> squad, List<Player> bench, List<Long> off,
+            List<Substitution> made, Order order, int held, Quota q, Club club) {
+        Player on = squad.get(order.onId());
+        Player man = squad.get(order.offId());
+        if (on == null || man == null || !bench.contains(on) || !onFieldAtHalf(sheet, made, order.offId())
+                || off.contains(order.offId()) || !q.allows(on, man, held)) {
+            return null;
+        }
+        return new Substitution(club.getId(), HurtMen.HALF, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
+    }
+
+    /** SUB-07: true when the man (player id) is in the eleven at the change of ends ({@code made} by then applied). */
+    private static boolean onFieldAtHalf(TeamSheet sheet, List<Substitution> made, Long playerId) {
+        TeamSheet now = sheet;
+        for (Substitution s : made) {
+            if (s.getMinute() <= HurtMen.HALF) {
+                List<TeamSheet> after = sheetsAfter(now, List.of(s));
+                now = after.get(after.size() - 1);
+            }
+        }
+        return now.isSelected(playerId);
+    }
+
+    /** SUB-07: the trainer's change for {@code plan} (6.4 ANY, placeholders D30), null when he makes none. */
+    private static Substitution planned(TeamSheet sheet, Map<Long, Player> squad, List<Player> bench, List<Long> off,
+            List<MatchInjury> hurt, Plan plan, int held, Quota q, Club club, Supplier<RandomSource> stream) {
+        Player man;
+        Player on;
+        int from;
+        int span;
+        switch (plan) {
+            case FORWARD -> {
+                man = tiredest(sheet, squad, off, hurt, l -> l == Position.Line.BACK || l == Position.Line.HALF, 101);
+                on = man != null ? pickLine(allowed(bench, man, held, q), Position.Line.FORWARD) : null;
+                from = BEHIND_FROM;
+                span = BEHIND_SPAN;
+            }
+            case DEFENDER -> {
+                man = tiredest(sheet, squad, off, hurt, l -> l == Position.Line.FORWARD, 101);
+                on = man != null ? pickBack(allowed(bench, man, held, q)) : null;
+                from = PROTECT_FROM;
+                span = PROTECT_SPAN;
+            }
+            default -> {
+                man = tiredest(sheet, squad, off, hurt, l -> l != Position.Line.GOAL, TIRED_BELOW);
+                on = man != null ? pick(allowed(bench, man, held, q), false, false) : null;
+                from = TACTICAL_FROM;
+                span = TACTICAL_SPAN;
+            }
+        }
+        if (man == null || on == null) {
+            return null;
+        }
+        int minute = from + stream.get().nextInt(span);
+        return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
+    }
+
+    /** SUB-07: the first bench man of {@code line}, else the first outfield man, else nobody. */
+    private static Player pickLine(List<Player> bench, Position.Line line) {
+        for (Player p : bench) {
+            if (p.getPosition() != null && p.getPosition().getLine() == line) {
+                return p;
+            }
+        }
+        return outfield(bench);
+    }
+
+    /** SUB-07: the first bench back or half-back, else the first outfield man. */
+    private static Player pickBack(List<Player> bench) {
+        for (Player p : bench) {
+            Position.Line l = p.getPosition() != null ? p.getPosition().getLine() : null;
+            if (l == Position.Line.BACK || l == Position.Line.HALF) {
+                return p;
+            }
+        }
+        return outfield(bench);
+    }
+
+    private static Player outfield(List<Player> bench) {
+        for (Player p : bench) {
+            if (p.getPosition() != Position.GOALKEEPER) {
+                return p;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * SUB-07: the trainer's plan in words for a side at the change of ends (the interval panel's advice): the plan's
+     * key and the man he would take off (player id, null when he would make no change).
+     */
+    public record Advice(Plan plan, Long offId, Long onId) {
+        public static final Advice NONE = new Advice(null, null, null);
+    }
+
+    /**
+     * SUB-07: one side's tactical choice at the change of ends (the interval panel): the rule, how many men may still
+     * come on, the men on the field and the unused bench men (player ids, sheet order) and the trainer's advice.
+     */
+    public record TacticalAt(Rule rule, int left, List<Long> field, List<Long> bench, Advice advice) {
+        public static final TacticalAt NONE = new TacticalAt(Rule.NONE, 0, List.of(), List.of(), Advice.NONE);
+
+        /** @return true when the secretary may order a tactical substitution now */
+        public boolean open() {
+            return rule.reason() == SubstituteReason.ANY && left > 0 && !field.isEmpty() && !bench.isEmpty();
+        }
+    }
+
+    /**
+     * SUB-07: {@link TacticalAt} for one side of {@code fixture} {@code lead} goals up at half time; {@link
+     * TacticalAt#NONE} (nothing read) without a bench, and when the rule of the day is not {@code ANY}. Reads nothing
+     * random (the first half's substitutions on a throwaway stream, as {@link #atInterval}).
+     */
+    public static TacticalAt tacticalAt(MatchFixture fixture, boolean home, int lead) {
+        TeamSheet sheet = fixture == null ? null : home ? fixture.homeSheet() : fixture.awaySheet();
+        if (sheet == null || sheet.getBench().isEmpty()) {
+            return TacticalAt.NONE;
+        }
+        Rule rule = rule(fixture);
+        if (rule.reason() != SubstituteReason.ANY) {
+            return TacticalAt.NONE;
+        }
+        Club club = home ? fixture.home() : fixture.away();
+        List<MatchInjury> injuries = home ? fixture.homeInjuries() : fixture.awayInjuries();
+        return tacticalAt(rule, sheet, club, injuries, lead, quota(fixture, home));
+    }
+
+    /** SUB-07: {@link #tacticalAt(MatchFixture, boolean, int)} for a rule, sheet, club and injuries. */
+    public static TacticalAt tacticalAt(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries, int lead,
+            Quota quota) {
+        if (rule == null || rule.reason() != SubstituteReason.ANY || sheet == null || club == null) {
+            return TacticalAt.NONE;
+        }
+        List<MatchInjury> firstHalf = new ArrayList<>();
+        for (MatchInjury i : injuries != null ? injuries : List.<MatchInjury>of()) {
+            if (i != null && i.getMinute() != null && i.getMinute() <= HurtMen.HALF) {
+                firstHalf.add(i);
+            }
+        }
+        List<Substitution> made = decide(rule, sheet, club, firstHalf, () -> RandomSource.seeded(0),
+                deferred(injuries), Set.of(), quota);
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        Set<Long> cameOn = new LinkedHashSet<>();
+        for (Substitution s : made) {
+            cameOn.add(s.getOnId());
+        }
+        List<Long> bench = new ArrayList<>();
+        for (Long id : sheet.getBench()) {
+            if (squad.get(id) != null && !sheet.isSelected(id) && !cameOn.contains(id)) {
+                bench.add(id);
+            }
+        }
+        List<Long> field = new ArrayList<>();
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            if (id != null && squad.get(id) != null && onFieldAtHalf(sheet, made, id)) {
+                field.add(id);
+            }
+        }
+        for (Substitution s : made) {
+            if (s.getMinute() <= HurtMen.HALF && !field.contains(s.getOnId())) {
+                field.add(s.getOnId());
+            }
+        }
+        int left = Math.max(0, Math.min(rule.max() - made.size(), bench.size()));
+        Advice advice = left > 0 ? advice(rule, sheet, club, firstHalf, made, lead, quota) : Advice.NONE;
+        return new TacticalAt(rule, left, List.copyOf(field), List.copyOf(bench), advice);
+    }
+
+    /** SUB-07: what the trainer would do (no draw); {@link Advice#NONE} when the rule is not ANY or nobody is left. */
+    public static Advice advice(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            List<Substitution> made, int lead, Quota quota) {
+        List<Substitution> out = tactical(rule, sheet, club, injuries, made, lead, null, quota,
+                () -> RandomSource.seeded(0));
+        for (Substitution s : out) {
+            if (!made.contains(s)) {
+                return new Advice(Plan.of(lead), s.getOffId(), s.getOnId());
+            }
+        }
+        return rule != null && rule.reason() == SubstituteReason.ANY ? new Advice(Plan.of(lead), null, null)
+                : Advice.NONE;
     }
 
     /** 6.2: a man carried off or a passenger (before {@link #PASSENGER_LATEST}); a knock does not count. */
@@ -526,14 +818,19 @@ public final class InstantSubstitutes {
         return n;
     }
 
-    /** ANY: the fit outfield man of the eleven with the lowest condition (slot order on a tie), not already off. */
-    private static Player tiredest(TeamSheet sheet, Map<Long, Player> squad, List<Long> off, List<MatchInjury> hurt) {
+    /**
+     * ANY: the fit man of the eleven in a slot whose line {@code lines} takes, with the lowest condition below
+     * {@code below} (slot order on a tie), not already off; null when none.
+     */
+    private static Player tiredest(TeamSheet sheet, Map<Long, Player> squad, List<Long> off, List<MatchInjury> hurt,
+            Predicate<Position.Line> lines, double below) {
         Player best = null;
-        double low = Double.MAX_VALUE;
+        double low = below;
         for (int s = 1; s < TeamShape.SLOTS; s++) {
             Long id = sheet.getPlayerId(s);
             Player p = id != null ? squad.get(id) : null;
-            if (p == null || off.contains(id) || isHurt(p, hurt)) {
+            Position at = sheet.position(s);
+            if (p == null || off.contains(id) || isHurt(p, hurt) || at == null || !lines.test(at.getLine())) {
                 continue;
             }
             double c = p.getCondition() != null ? p.getCondition() : 100.0;

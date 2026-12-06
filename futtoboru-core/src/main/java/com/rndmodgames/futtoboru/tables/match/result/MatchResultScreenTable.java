@@ -162,10 +162,134 @@ public class MatchResultScreenTable extends VisTable {
         // MATCH-03: the call on the hurt man goes with the word (none asked: the trainer's advice)
         java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null
                 ? java.util.Map.of(hurtMan.getPersonId(), hurtCall) : java.util.Map.of();
-        engine.giveIntervalOrders(word, calls); // records the match; the menu may rebuild this screen
+        // SUB-07: the tactical substitution goes with the word (none chosen: the trainer's plan)
+        engine.giveIntervalOrders(word, calls, tacticalOrder); // records the match; the menu may rebuild this screen
         if (tickerFlow.pending()) {
             updateDynamicComponents();
         }
+    }
+
+    // ------------------------------------------------------------------ SUB-07: the tactical substitute (ANY)
+
+    /** SUB-07: names of the "who goes off" and "who comes on" choices of the interval panel. */
+    public static final String TACTICAL_OFF_NAME = "tactical-sub-off";
+    public static final String TACTICAL_ON_NAME = "tactical-sub-on";
+
+    /** SUB-07: the player's tactical choice at the change of ends ({@code NONE} when the rules allow none) */
+    private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt tactical =
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+    /** SUB-07: the order given (null: the trainer's plan; {@code Order.KEEP}: no change) */
+    private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order tacticalOrder;
+
+    /** SUB-07: the tactical choice the panel offers (tests). */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt tactical() {
+        return tactical;
+    }
+
+    /** SUB-07: the tactical substitution chosen, null for the trainer's plan. */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order tacticalOrder() {
+        return tacticalOrder;
+    }
+
+    /**
+     * SUB-07: chooses the tactical substitution (null: the trainer's plan); it acts when the word is given. Refused
+     * unless the rules of the day allow any substitution and both men are where the order says.
+     */
+    public void chooseTacticalSub(com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order order) {
+        if (!tactical.open()) {
+            return;
+        }
+        if (order != null && !order.keep()
+                && (!tactical.field().contains(order.offId()) || !tactical.bench().contains(order.onId()))) {
+            return;
+        }
+        tacticalOrder = order;
+    }
+
+    /**
+     * SUB-07: the tactical row of the interval panel where the rules of the day allow a substitute for any reason:
+     * who may come on, the trainer's plan in words (the "why"), and the choice: the trainer's way, keep the eleven, or
+     * a man taken off now (and, with more than one man left on the bench, who comes on).
+     */
+    private void fillTacticalRow(Match match, float wrap, int lead) {
+        FuttoboruGameEngine engine = game.getGameEngine();
+        tactical = engine != null ? engine.intervalTactical(lead)
+                : com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+        tacticalOrder = null;
+        if (!tactical.open()) {
+            return;
+        }
+        Club mine = game.getSession().getGame().getClubById(
+                engine.intervalHome() ? match.getHomeClubId() : match.getAwayClubId());
+        java.util.Map<Long, Player> squad = com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(mine);
+        List<String> benchNames = new ArrayList<>();
+        for (Long id : tactical.bench()) {
+            benchNames.add(surnameOf(squad.get(id)));
+        }
+        VisLabel line = new WrapLabel(LanguageModLoader.format("interval_sub_tactical_line",
+                String.join(", ", benchNames)));
+        line.setWrap(true);
+        intervalPanel.add(line).width(wrap).left().padTop(UiTheme.space("xs")).row();
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Advice advice = tactical.advice();
+        String adviceText = advice.offId() == null || advice.plan() == null
+                ? LanguageModLoader.getValue("sub_advice_none")
+                : LanguageModLoader.format(switch (advice.plan()) {
+                    case FORWARD -> "sub_advice_forward";
+                    case DEFENDER -> "sub_advice_defender";
+                    case TIRED -> "sub_advice_tired";
+                }, surnameOf(squad.get(advice.onId())), surnameOf(squad.get(advice.offId())));
+        VisLabel trainer = new WrapLabel(LanguageModLoader.format("interval_voice",
+                LanguageModLoader.getValue(MatchVoices.Voice.TRAINER.labelKey), adviceText));
+        trainer.setWrap(true);
+        intervalPanel.add(trainer).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+
+        List<Long> offIds = new ArrayList<>();
+        offIds.add(null); // the trainer's way
+        offIds.add(-1L); // keep the eleven
+        com.badlogic.gdx.utils.Array<String> offItems = new com.badlogic.gdx.utils.Array<>();
+        offItems.add(LanguageModLoader.getValue("sub_choice_trainer"));
+        offItems.add(LanguageModLoader.getValue("sub_choice_keep"));
+        for (Long id : tactical.field()) {
+            offIds.add(id);
+            offItems.add(LanguageModLoader.format("sub_choice_off", surnameOf(squad.get(id))));
+        }
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> off = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        off.setName(TACTICAL_OFF_NAME);
+        off.setItems(offItems);
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> on = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        on.setName(TACTICAL_ON_NAME);
+        com.badlogic.gdx.utils.Array<String> onItems = new com.badlogic.gdx.utils.Array<>();
+        for (String n : benchNames) {
+            onItems.add(LanguageModLoader.format("sub_choice_on", n));
+        }
+        on.setItems(onItems);
+        Runnable apply = () -> {
+            Long offId = offIds.get(Math.max(0, off.getSelectedIndex()));
+            Long onId = tactical.bench().get(Math.max(0, on.getSelectedIndex()));
+            chooseTacticalSub(offId == null ? null
+                    : offId == -1L ? com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order.KEEP
+                            : new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order(offId, onId));
+        };
+        com.badlogic.gdx.scenes.scene2d.utils.ChangeListener listener =
+                new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                        apply.run();
+                    }
+                };
+        off.addListener(listener);
+        on.addListener(listener);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(off, "tip_sub_tactical");
+        VisTable row = new VisTable(true);
+        row.add(off).pad(UiTheme.space("xxs"));
+        if (tactical.bench().size() > 1) {
+            row.add(on).pad(UiTheme.space("xxs")); // with one man on the bench the line names him
+        }
+        intervalPanel.add(row).center().padTop(UiTheme.space("xxs")).row();
+    }
+
+    private static String surnameOf(Player p) {
+        return p != null && MatchVoices.surname(p) != null ? MatchVoices.surname(p) : "?";
     }
 
     /** MATCH-03: the call on the hurt man the panel shows chosen (the trainer's advice until another is pressed). */
@@ -313,6 +437,7 @@ public class MatchResultScreenTable extends VisTable {
         orderLine.setWrap(true);
         intervalPanel.add(orderLine).width(wrap).left().padTop(UiTheme.space("xs")).row();
         fillHurtRow(match, wrap);
+        fillTacticalRow(match, wrap, mine - theirs);
         VisTable words = new VisTable(true);
         IntervalWord suggested = standing != null ? standing : IntervalWord.SILENT;
         for (IntervalWord word : IntervalWord.values()) {
