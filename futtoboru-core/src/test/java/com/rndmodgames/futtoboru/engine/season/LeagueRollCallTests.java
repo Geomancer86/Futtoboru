@@ -1,0 +1,114 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.autotest.PlayerBot;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * PROMO-91: the AI-only Scottish and Irish Leagues take their 1891-92 members from the season-1891-92 pack's editions
+ * at their rollover (Scotland 12: Clyde and Leith Athletic in, Cowlairs out; Ireland 10), a league the player's club
+ * plays in is left to the game's own rules, and a league with no edition for the season keeps its clubs.
+ */
+@Tag("slow") // a New Game world, ~5 s
+class LeagueRollCallTests extends BaseTest {
+
+    private static final LocalDateTime JUNE_1891 = LocalDateTime.of(1891, 6, 1, 0, 0);
+
+    @AfterAll
+    static void restore() {
+        DatabaseLoader.resetDatabaseLoaderInstance();
+    }
+
+    private static SaveGame world() {
+        PlayerBot.Strategy s = new PlayerBot.Strategy();
+        s.clubDataId = "stoke";
+        return PlayerBot.newGame(1888L, s).game();
+    }
+
+    /** a league of the game as its founding made it: the founders listed */
+    private static League league(SaveGame save, DatabaseLoader db, String dataId, String country, String... founders) {
+        League league = new League();
+        league.setId(save.getIdAllocator().nextId());
+        league.setName(dataId);
+        league.setDataId(dataId);
+        league.setCountryDataId(country);
+        league.setLeagueClubs(new ArrayList<>());
+        for (String id : founders) {
+            Club club = db.getClubByDataId(id);
+            Club inGame = club != null ? save.getClubById(club.getId()) : null;
+            club = inGame != null ? inGame : db.foundingClubFromRecord(id, 1890, save.getIdAllocator());
+            save.addClub(club);
+            Leagues.join(save, league, club);
+        }
+        return league;
+    }
+
+    private static List<String> ids(League league) {
+        List<String> out = new ArrayList<>();
+        for (Club c : league.getLeagueClubs()) {
+            out.add(c.getDataId());
+        }
+        return out;
+    }
+
+    @Test
+    void theScottishAndIrishLeaguesTakeTheirSourcedMembers() {
+        SaveGame save = world();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        League scotland = league(save, db, "scottish-league", "scotland", "abercorn", "cambuslang", "celtic",
+                "cowlairs", "dumbarton", "heart-of-midlothian", "rangers", "renton", "st-mirren", "third-lanark",
+                "vale-of-leven");
+        assertEquals(12, LeagueRollCall.members(db, scotland, 1891).size(), "the 1891-92 edition lists 12");
+        List<Club> joined = LeagueRollCall.apply(save, db, scotland, 1891, JUNE_1891, DatabaseLoader.getRandom());
+        List<String> now = ids(scotland);
+        assertEquals(12, now.size(), "a Scottish League of 12 in 1891-92: " + now);
+        assertTrue(now.contains("clyde") && now.contains("leith-athletic"), "Clyde and Leith Athletic elected");
+        assertFalse(now.contains("cowlairs"), "Cowlairs out");
+        assertEquals(2, joined.size(), "two joined");
+        for (Club c : joined) {
+            assertTrue(c.getPlayers().size() >= 11, c.getName() + " can field a side");
+            assertTrue(save.getClubById(c.getId()) != null, c.getName() + " is in the world");
+        }
+        Club cowlairs = save.getClubById(db.getClubByDataId("cowlairs").getId());
+        assertTrue(cowlairs != null && cowlairs.getCurrentLeague() == null, "Cowlairs stays in the world, in no league");
+
+        League ireland = league(save, db, "irish-league", "ireland", "clarence", "cliftonville", "distillery",
+                "glentoran", "linfield", "milford", "oldpark", "ulster");
+        LeagueRollCall.apply(save, db, ireland, 1891, JUNE_1891, DatabaseLoader.getRandom());
+        List<String> irish = ids(ireland);
+        assertEquals(10, irish.size(), "an Irish League of 10 in 1891-92: " + irish);
+        assertTrue(irish.contains("lancashire-fusiliers") && irish.contains("belfast-ymca"), "the newcomers");
+        assertFalse(irish.contains("clarence") || irish.contains("milford"), "Clarence and Milford gone");
+    }
+
+    @Test
+    void thePlayersLeagueAndASeasonWithoutAnEditionAreLeftAlone() {
+        SaveGame save = world();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        League ireland = league(save, db, "irish-league", "ireland", "clarence", "cliftonville", "distillery",
+                "glentoran", "linfield", "milford", "oldpark", "ulster");
+        League own = league(save, db, "irish-league", "ireland", "clarence", "cliftonville");
+        own.getLeagueClubs().add(save.getCurrentClub()); // listed only: the player's club is in it
+        assertTrue(LeagueRollCall.apply(save, db, own, 1891, JUNE_1891, DatabaseLoader.getRandom()).isEmpty(),
+                "the player's league follows the game's own votes");
+        assertEquals(3, own.getLeagueClubs().size(), "unchanged");
+        assertTrue(LeagueRollCall.members(db, ireland, 1889).isEmpty(), "no 1889-90 Irish edition");
+        League england = league(save, db, "football-league", "england", "stoke");
+        assertTrue(LeagueRollCall.members(db, england, 1891).isEmpty(), "a league the data did not found: no roll call");
+    }
+}

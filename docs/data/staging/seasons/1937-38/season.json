@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1937%E2%80%9338_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "calendar": {
     "league": {
@@ -293,6 +294,24 @@
         "notes": "Round 1 proper Sat 27 November 1937 (68 clubs, 34 ties); R2 11 December, R3 8 January 1938, R4 22 January, R5 12 February, R6 (quarter-finals) 5 March, SF 26 March, F 30 April 1938; qualifying rounds from Saturday 4 September 1937 (Wikipedia calendar). The page prints the date of some ties played on other days (R2 Crewe Alexandra v New Brighton and Mansfield Town v Lincoln City on 15 December; replays on printed dates)."
       },
       "notes": "Round 1 proper Sat 27 November 1937 (68 clubs, 34 ties); R2 11 December, R3 8 January 1938, R4 22 January, R5 12 February, R6 (quarter-finals) 5 March, SF 26 March, F 30 April 1938; qualifying rounds from Saturday 4 September 1937 (Wikipedia calendar). The page prints the date of some ties played on other days (R2 Crewe Alexandra v New Brighton and Mansfield Town v Lincoln City on 15 December; replays on printed dates). Qualifying rounds are not staged (no free per-tie source)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1937-38",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1937-38 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "asturias-mexico-city",
+        "marte-mexico-city",
+        "real-club-espana-mexico-city",
+        "club-america-mexico-city",
+        "atlante-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex38.html"
+      ],
+      "notes": "R-858: Six clubs (Marte back), 30 matches (10 each), 20 Mar-3 Jul 1938 (the page prints the year for round 1 only). Necaxa champions on 15 points, Asturias 14. Copa Mexico 1937-38 (America 3-1 Espana in the final, July 1938) not staged. 30 rows, all scored; the table checks the rows for all 6 clubs. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
-  ]
+  ],
+  "countryCalendars": []
 }

@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1931,1,alianza-lima,11,11,0,0,53,4,33,"champions; 3-2-1 points system (win 3, draw 2, loss 1, walkover 0)",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,2,sporting-tabaco-lima,11,8,1,2,35,19,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,3,atletico-chalaco,11,6,2,3,27,25,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,4,alianza-frigorifico-callao,11,7,0,4,15,18,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,5,universitario-de-deportes,11,5,1,5,23,15,21,printed: lost 1 point for a walkover; printed Federacion Universitaria = universitario-de-deportes,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,6,sportivo-tarapaca-ferrocarril-lima,11,4,2,5,20,25,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,7,escuela-de-hidroaviacion-lima,11,4,1,6,21,22,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,8,sportivo-union-lima,11,4,1,6,18,20,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,9,union-buenos-aires-lima,11,4,1,6,19,24,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,10,circolo-sportivo-italiano-lima,11,4,0,7,11,29,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,11,lawn-tennis-de-la-exposicion-lima,11,2,0,9,9,24,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1931,12,ciclista-lima,11,2,1,8,14,40,15,printed: lost 1 point for a walkover,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931;SRC:https://www.rsssf.org/tablesp/peruhist.html

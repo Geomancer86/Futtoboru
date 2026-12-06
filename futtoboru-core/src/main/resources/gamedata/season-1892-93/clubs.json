@@ -13,26 +13,11 @@
     "notes": "Founded 1871, Derby Turn, Burton upon Trent. Midland League 4th 1889-90, 6th 1890-91, 5th 1891-92. Football Alliance membership not confirmed."
   },
   {
-    "id": "clyde",
-    "name": "Clyde",
-    "fullName": "Clyde Football Club",
-    "founded": 1877,
-    "country": "scotland",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Clyde_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
-      "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/1912_Scottish_Cup_final"
-    ],
-    "notes": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven). | R-77: Division Two champions 1904-05, runners-up 1905-06, promoted 1906; Scottish Cup finalists 1910 (lost the second replay 1-2 to Dundee) and 1912 (0-2 v Celtic); third in Division One 1908-09 and 1911-12. | Colours 1877-1898 (R-456): white and blue (undated pattern), from SFA records quoted on the page"
-  },
-  {
     "id": "liverpool",
     "name": "Liverpool",
     "fullName": "Liverpool Football Club",
     "founded": 1892,
+    "foundedOn": "1892-03-15",
     "country": "england",
     "origin": "other",
     "sources": [

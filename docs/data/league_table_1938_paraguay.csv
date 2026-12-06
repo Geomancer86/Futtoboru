@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1938,1,olimpia-asuncion,,,,,,,35,"RSSSF prints no champion label and no column headers (one number per club, read as Pts); first in the table",SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,2,cerro-porteno,,,,,,,32,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,3,libertad-asuncion,,,,,,,24,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,4,atlantida-sport-club-asuncion,,,,,,,21,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,5,nacional-asuncion,,,,,,,19,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,5,atletico-corrales-asuncion,,,,,,,19,tied 5th (no position printed),SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,7,guarani-asuncion,,,,,,,17,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,7,sol-de-america-asuncion,,,,,,,17,tied 7th (no position printed),SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,9,river-plate-asuncion,,,,,,,14,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,10,presidente-hayes-asuncion,,,,,,,13,printed with the tag [inferred]: the page notes the club's points are not given and 13 are missing against a full 20-match programme,SRC:https://www.rsssf.org/tablesp/parahist.html
+1938,11,sportivo-luqueno,,,,,,,9,,SRC:https://www.rsssf.org/tablesp/parahist.html

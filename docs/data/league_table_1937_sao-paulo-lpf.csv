@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1937,1,sport-club-corinthians-paulista,14,10,2,2,33,14,22,champions (cumulative table of the 2nd turno),SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,2,palestra-italia-sao-paulo,14,10,1,3,35,12,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,3,portuguesa-santista-santos,14,8,3,3,27,18,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,4,estudantes-sao-paulo,14,7,1,6,33,22,15,,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,5,santos-futebol-clube,14,5,4,5,27,20,14,,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,6,juventus-sao-paulo,14,4,3,7,23,28,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,7,sao-paulo-futebol-clube,9,4,0,5,8,11,8,eliminated after the 1st turno,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,8,hespanha-sao-paulo,9,2,1,6,16,25,5,eliminated after the 1st turno,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,8,sao-paulo-railway-fc-sao-paulo,9,2,1,6,11,25,5,eliminated after the 1st turno,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm
+1937,10,lusitano-fc-sao-paulo,9,0,0,9,5,43,0,eliminated after the 1st turno,SRC:http://www.rsssfbrasil.com/tablessz/sp1937.htm

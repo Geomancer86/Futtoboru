@@ -2456,6 +2456,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
             nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
             nextEdition.setEndDate(own.leagueEnd());
+            // PROMO-91: an AI-only founded league takes the season's sourced members (Clyde, Leith Athletic in 1891-92)
+            com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
+                    league, startYear, currentDate, Futtoboru.randomOf(game));
         } else {
             nextEdition.setStartDate(nextSeasonStart(startYear));
             nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April

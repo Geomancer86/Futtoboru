@@ -879,13 +879,7 @@ public class ContractManager {
             return 0;
         }
         ContractBand band = bandOf(g, club, season);
-        LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
-        if (day != null && day.atStartOfDay().isBefore(start)) {
-            // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
-            // today, so their engagement runs from today to the end of that season, as the founders the data lists
-            // (DatabaseLoader.loadLaterClubs) - not from 1 May, which left them in the squad with no engagement
-            start = day.atStartOfDay();
-        }
+        LocalDateTime start = foundingStart(season, day);
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
         int signed = 0;
@@ -902,6 +896,42 @@ public class ContractManager {
             signed++;
         }
         return signed;
+    }
+
+    /** The first day of a founding club's engagements for {@code season}: 1 May, or {@code day} when it is earlier. */
+    private static LocalDateTime foundingStart(int season, LocalDate day) {
+        LocalDateTime start = ContractCalendar.nextSeasonStart(season - 1);
+        if (day != null && day.atStartOfDay().isBefore(start)) {
+            // CARRY-90: founded before its first season (the Irish League, 14 March 1890) its men are in the squad from
+            // today, so their engagement runs from today to the end of that season, as the founders the data lists
+            // (DatabaseLoader.loadLaterClubs) - not from 1 May, which left them in the squad with no engagement
+            start = day.atStartOfDay();
+        }
+        return start;
+    }
+
+    /**
+     * CLUB-ARRIVALS: a club that enters a running career (a later pack's club, on its founding day) engages the men
+     * its pack lists, each on his asking terms by the club's band (as any club signs), then signs the rest it needs
+     * by {@link #fillFoundingClub} (free agents, else generated local men). Seeded by season, club and man.
+     *
+     * @return how many men were engaged in all
+     */
+    public static int engageArrivingClub(SaveGame g, Club club, List<Player> men, int season, LocalDate day,
+            RandomSource root) {
+        if (g == null || club == null || root == null) {
+            return 0;
+        }
+        int engaged = 0;
+        if (men != null && !men.isEmpty()) {
+            ContractBand band = bandOf(g, club, season);
+            LocalDateTime start = foundingStart(season, day);
+            for (Player p : men) {
+                sign(g, club, p, band, season, start, root);
+                engaged++;
+            }
+        }
+        return engaged + fillFoundingClub(g, club, season, day, root);
     }
 
     /**

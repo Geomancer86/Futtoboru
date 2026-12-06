@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1940,1,cerro-porteno,,,,,,,34,"RSSSF prints no champion label and no column headers (one number per club, read as Pts); first in the table",SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,2,sol-de-america-asuncion,,,,,,,22,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,3,guarani-asuncion,,,,,,,21,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,4,libertad-asuncion,,,,,,,19,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,4,nacional-asuncion,,,,,,,19,tied 4th (no position printed),SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,4,sportivo-luqueno,,,,,,,19,tied 4th (no position printed),SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,4,atletico-corrales-asuncion,,,,,,,19,tied 4th (no position printed),SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,8,river-plate-asuncion,,,,,,,17,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,8,presidente-hayes-asuncion,,,,,,,17,tied 8th (no position printed),SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,10,olimpia-asuncion,,,,,,,16,"[*] Olimpia lost the points of a 2-1 win over Atlantida (14 points left them last, Atlantida 17 at season's end); in 1944 the points were restored, giving this table",SRC:https://www.rsssf.org/tablesp/parahist.html
+1940,11,atlantida-sport-club-asuncion,,,,,,,15,[*] see Olimpia; the page notes 2 points are missing against a full 20-match programme,SRC:https://www.rsssf.org/tablesp/parahist.html

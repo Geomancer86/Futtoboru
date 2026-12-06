@@ -37,6 +37,22 @@
     "notes": "Founded 24 April 1885 from the Bury Wesleyans and Bury Unitarians church teams, professional from the start; Gigg Lane from 1885-86 (first match 12 Sept 1885, 4-3 v Wigan). Lancashire League founder: 2nd 1889-90, champions 1890-91 and 1891-92. Lancashire Cup first won 1891-92; Shakers nickname from the 1892 cup final. Elected to the League 1894."
   },
   {
+    "id": "clyde",
+    "name": "Clyde",
+    "fullName": "Clyde Football Club",
+    "founded": 1877,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clyde_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1912_Scottish_Cup_final"
+    ],
+    "notes": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven). | R-77: Division Two champions 1904-05, runners-up 1905-06, promoted 1906; Scottish Cup finalists 1910 (lost the second replay 1-2 to Dundee) and 1912 (0-2 v Celtic); third in Division One 1908-09 and 1911-12. | Colours 1877-1898 (R-456): white and blue (undated pattern), from SFA records quoted on the page"
+  },
+  {
     "id": "heanor-town",
     "name": "Heanor Town",
     "fullName": "Heanor Town Football Club",
@@ -56,6 +72,30 @@
       }
     ],
     "notes": "CLUB-STAGE (unverified): Heanor, Derbyshire; established 1883 at a meeting at the Rays Arms Hotel. Founder member of the Midland Amateur Alliance in 1890, so an amateur club in this era (the page does not say amateur outright; status unverified). FA Cup first round proper 1891-92 (lost 1-4 at Aston Villa), again 1893-94 (0-1 at Nottingham Forest). Midland Amateur Alliance folded 1893; the club then won the Derbyshire Senior League at the first attempt. Whether the 1891-92 entrant is this club is not stated on the page (same name, same town: taken as the same). Ground in 1891: not found (the modern Town Ground, capacity 2,700, dates from 1953). Colours: black and white stripes known from 1896 only; 1891 not found. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page). Alias check: no staged or core id."
+  },
+  {
+    "id": "lancashire-fusiliers",
+    "name": "Lancashire Fusiliers",
+    "fullName": "1st Battalion Lancashire Fusiliers Football Club",
+    "founded": 1889,
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Fusiliers_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "British Army side of the 1st Battalion, Lancashire Fusiliers, begun 1889 while the battalion was in Glasgow, in Ireland from April 1891 (Victoria Barracks, Belfast). In the Irish League for 1891-92 only (2nd, 24 points, withdrew). Country is where the team played; founding year is the team's start, not the regiment's."
+  },
+  {
+    "id": "ligoniel",
+    "name": "Ligoniel",
+    "fullName": "Ligoniel Football Club",
+    "founded": 1881,
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1881 in the village of Ligoniel on the outskirts of Belfast ('the Reds'). Irish League 1891-92 (8th, 7 points), excluded 1892-93, back 1893-94; folded 1899 after losing its ground."
   },
   {
     "id": "luton-town",
@@ -82,6 +122,18 @@
       "https://en.wikipedia.org/wiki/Ayresome_Park"
     ],
     "notes": "Founded 20 October 1876; Albert Park, Breckon Hill, Linthorpe Road from 1882 (shared with the cricket club); professional 1889, amateur again 1892. Northern League: 6th 1889-90, 2nd 1890-91 and 1891-92. Ayresome Park only in 1903. | R-80: moved to Ayresome Park (ayresome-park) for 1903-04, built beside the old Ironopolis Paradise Ground; before that the Linthorpe Road cricket ground. Squads of 1903-04 or later belong at ayresome-park."
+  },
+  {
+    "id": "milltown",
+    "name": "Milltown",
+    "fullName": "Milltown Football Club",
+    "founded": 1886,
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milltown_F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1886 in Belfast, dissolved 1897. Irish League 1891-92 only (7th, 8 points; lost 0-16 to Ulster in the Irish Cup); excluded when the League shrank to six in 1892."
   },
   {
     "id": "newcastle-east-end",

@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1930-11-02,marte-mexico-city,club-america-mexico-city,4,2,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-02,necaxa-mexico-city,atlante-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-09,real-club-espana-mexico-city,club-mexico-city-1910,3,1,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-09,germania-fv-mexico-city,asturias-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-16,club-america-mexico-city,atlante-mexico-city,4,5,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-16,marte-mexico-city,necaxa-mexico-city,3,3,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-23,real-club-espana-mexico-city,asturias-mexico-city,3,3,,SRC:https://www.rsssf.org/tablesm/mex31.html
+1930-11-23,club-mexico-city-1910,germania-fv-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex31.html

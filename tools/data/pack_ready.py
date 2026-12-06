@@ -98,16 +98,19 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
 
 
 LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
-                 "argentine-aam-primera-division": "_argentina-aam", "uruguayan-fuf-primera-division": "_uruguay-fuf",
+                 "argentine-aam-primera-division": "_argentina-aam",
+                 "argentine-aaaf-primera-division-amateur": "_argentina-aaaf", "uruguayan-fuf-primera-division": "_uruguay-fuf",
 "uruguayan-primera-division": "_uruguay",
                  "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
                  "campeonato-paulista-apea": "_sao-paulo-apea", "campeonato-paulista-laf": "_sao-paulo-laf", "campeonato-carioca-afrj": "_rio-afrj",
                  "campeonato-carioca-amea": "_rio-amea", "campeonato-carioca-lcf": "_rio-lcf",
-                 "campeonato-carioca-fmd": "_rio-fmd", "campeonato-paulista-lpf-pro": "_sao-paulo-lpf", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
+                 "argentine-copa-de-honor": "_argentina-honor",
+                 "campeonato-carioca-fmd": "_rio-fmd", "campeonato-carioca-lfrj": "_rio-lfrj", "campeonato-paulista-lpf-pro": "_sao-paulo-lpf", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
                  "la-paz-football-association-championship": "_bolivia",
                  "football-association-of-chile-championship": "_chile",
                  "santiago-football-association-league": "_chile-santiago",
-                 "liga-central-de-football-de-santiago": "_chile-santiago", "venezuelan-primera-division": "_venezuela",
+                 "liga-central-de-football-de-santiago": "_chile-santiago",
+                 "chilean-primera-division": "_chile-pro", "venezuelan-primera-division": "_venezuela",
                  "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
 
 
@@ -133,16 +136,29 @@ def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     return [("football-league", "")]
 
 
-def table_problems(rows: list[dict]) -> list[str]:
-    """Internal checks of a reference table: P = W+D+L, points = 2W+D, goals for = goals against in total."""
+# points per win / draw / loss where a league printed another system than 2-1-0 (both are accepted for it):
+# Peru scored 3 a win, 2 a draw, 1 a loss (RSSSF peruhist; 1931-35 tables reproduce it)
+POINTS = {"peruvian-primera-division": (3, 2, 1)}
+
+
+def _deducted(note: str) -> bool:
+    """A sourced deduction is noted: "2 points deducted", "lost 1 point for a walkover"."""
+    n = note.lower()
+    return "deduct" in n or ("lost" in n and "point" in n and "lost the points" not in n)
+
+
+def table_problems(rows: list[dict], comp: str = "") -> list[str]:
+    """Internal checks of a reference table: P = W+D+L, points = 2W+D (or the league's POINTS system),
+    goals for = goals against in total."""
     out = []
+    alt = POINTS.get(comp)
     for r in rows:
         v = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
         if None in v:
             out.append(f"{r.get('club_id')} has a missing figure")
         elif v[0] != v[1] + v[2] + v[3]:
             out.append(f"{r.get('club_id')} played {v[0]} != W+D+L {v[1] + v[2] + v[3]}")
-        elif v[6] != 2 * v[1] + v[2] and "deduct" not in (r.get("note") or ""):  # a sourced deduction is noted
+        elif v[6] != 2 * v[1] + v[2] and not (alt and v[6] == alt[0] * v[1] + alt[1] * v[2] + alt[2] * v[3])                 and not _deducted(r.get("note") or ""):
             out.append(f"{r.get('club_id')} points {v[6]} != 2W+D {2 * v[1] + v[2]}")
     if rows and all(_int(r.get(k)) is not None for r in rows for k in ("gf", "ga"))             and not any("goals do not balance" in (r.get("note") or "") for r in rows)             and sum(_int(r["gf"]) for r in rows) != sum(_int(r["ga"]) for r in rows):
         out.append("goals for and against do not total the same")
@@ -205,7 +221,7 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
            # a row without goals that the source marks annulled / void / abandoned / suspended is not a match;
            # a row with a printed score always counts (an abandoned match whose score stood)
            "void_rows": sum(1 for r in results if _void_row(r))}
-    out["table_problems"] = table_problems(table_rows)
+    out["table_problems"] = table_problems(table_rows, label)
     if results and table_rows:
         calc = table_from_results(results)
         exc = table_exceptions(data, season, label)
@@ -218,6 +234,11 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
             want = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
             got = list(calc.get(r["club_id"], [0] * 7))
             got[6] += (adj or {}).get(r["club_id"], 0)  # sourced points deduction (history.json `adjustment`)
+            alt = POINTS.get(label)
+            if alt and want[6] is not None and want[6] != got[6] and want[:6] == got[:6]                     and want[6] == alt[0] * got[1] + alt[1] * got[2] + alt[2] * got[3]:
+                got[6] = want[6]  # the league's printed points system (POINTS)
+            if want[6] is not None and want[:6] == got[:6] and want[6] < got[6] and _deducted(r.get("note") or ""):
+                got[6] = want[6]  # a printed deduction noted on the table row (Banfield 1941: 2 points a match)
             if want != got and r["club_id"] in pinned:
                 out["exception_notes"].append(f"{label} {season}: printed conflict kept, {r['club_id']} table {want} "
                                               f"vs results {got}")

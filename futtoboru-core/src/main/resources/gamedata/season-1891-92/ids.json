@@ -3,14 +3,18 @@
     820000,
     829999
   ],
-  "next": 820085,
+  "next": 820094,
   "ids": {
     "continent": {},
     "country": {},
     "profession": {},
     "occupation": {},
     "competition": {},
-    "club": {},
+    "club": {
+      "lancashire-fusiliers": 820085,
+      "ligoniel": 820086,
+      "milltown": 820087
+    },
     "ground": {},
     "person": {
       "albert-vickers-1865": 820000,
@@ -97,11 +101,18 @@
       "william-marsden-1871": 820081,
       "william-paterson-1865": 820082,
       "william-ward-1865": 820083,
-      "william-wardrop-1865": 820084
+      "william-wardrop-1865": 820084,
+      "alex-sawers-1865": 820088,
+      "james-maxwell-1865": 820089,
+      "john-fortune-1865": 820090,
+      "thomas-mcinnes-1865": 820091
     },
     "region": {},
     "season": {},
-    "edition": {},
+    "edition": {
+      "irish-league-1891-92": 820092,
+      "scottish-league-1891-92": 820093
+    },
     "rule": {},
     "wage": {},
     "origin": {},

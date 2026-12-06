@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1931,1,deportivo-venezuela-caracas,7,4,2,1,10,5,10,primer turno (first round) only; champions of the year per the page,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)
+1931,2,centro-atletico-sport-club-caracas,6,2,2,2,9,4,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)
+1931,3,dos-caminos-sport-club-caracas,5,2,0,3,10,9,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)
+1931,4,alemania-fc-venezuela,5,1,0,4,6,7,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)
+1931,4,union-sport-club-caracas,1,1,0,0,1,0,2,printed as the other 4th place; 1 match played,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)

@@ -1,0 +1,37 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1934-09-16,ciclista-lima,union-carbone-peru,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-16,sucre-fbc-lima,circolo-sportivo-italiano-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-16,sport-boys,sportivo-tarapaca-ferrocarril-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-16,alianza-lima,sporting-tabaco-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-23,sport-boys,alianza-lima,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-23,sucre-fbc-lima,union-carbone-peru,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-23,circolo-sportivo-italiano-lima,sporting-tabaco-lima,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-23,universitario-de-deportes,sportivo-tarapaca-ferrocarril-lima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-30,sporting-tabaco-lima,universitario-de-deportes,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-30,sport-boys,sucre-fbc-lima,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-30,circolo-sportivo-italiano-lima,ciclista-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-09-30,sportivo-tarapaca-ferrocarril-lima,union-carbone-peru,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-07,universitario-de-deportes,sucre-fbc-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-07,sporting-tabaco-lima,ciclista-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-07,alianza-lima,union-carbone-peru,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-07,sportivo-tarapaca-ferrocarril-lima,circolo-sportivo-italiano-lima,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html;decided on points: awarded to Sportivo Tarapaca Ferrocarril (printed); no score printed
+1934-10-14,sport-boys,ciclista-lima,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-14,alianza-lima,sucre-fbc-lima,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-14,sporting-tabaco-lima,sportivo-tarapaca-ferrocarril-lima,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-14,universitario-de-deportes,circolo-sportivo-italiano-lima,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html;decided on points: awarded to Universitario de Deportes (printed); no score printed
+1934-10-21,union-carbone-peru,sporting-tabaco-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-21,sucre-fbc-lima,ciclista-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-21,universitario-de-deportes,sport-boys,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-21,alianza-lima,circolo-sportivo-italiano-lima,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html;decided on points: awarded to Alianza Lima (printed); no score printed
+1934-10-28,universitario-de-deportes,union-carbone-peru,6,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-28,sucre-fbc-lima,sportivo-tarapaca-ferrocarril-lima,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-28,alianza-lima,ciclista-lima,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-10-28,sport-boys,circolo-sportivo-italiano-lima,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html;decided on points: awarded to Sport Boys (printed); no score printed
+1934-11-04,sucre-fbc-lima,sporting-tabaco-lima,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-11-04,alianza-lima,sportivo-tarapaca-ferrocarril-lima,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-11-04,sport-boys,union-carbone-peru,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-11-04,universitario-de-deportes,ciclista-lima,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html;decided on points: credited side not printed; no score printed
+1934-11-18,sporting-tabaco-lima,sport-boys,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-11-18,sportivo-tarapaca-ferrocarril-lima,ciclista-lima,7,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-11-18,alianza-lima,universitario-de-deportes,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1934-11-18,union-carbone-peru,circolo-sportivo-italiano-lima,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934;SRC:https://www.rsssf.org/tablesp/peruhist.html;decided on points: awarded to Union Carbone (printed); no score printed
