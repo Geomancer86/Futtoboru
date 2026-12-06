@@ -107,8 +107,9 @@ public final class LeagueDetail {
         if (start == null && game != null && game.getOwner() != null && game.getOwner().getCurrentCountry() != null) {
             start = game.getOwner().getCurrentCountry().getDataId();
         }
-        return resolve(presets(data), WorldOptions.leagueDetail(game), WorldOptions.leagueDetailOverrides(game), start,
-                tiers(data), place, baseline(place.league(), place.country()));
+        return resolve(presets(data), WorldOptions.leagueDetail(game), WorldOptions.leagueDetailOverrides(game),
+                WorldOptions.leagueDetailPlayable(game), start, tiers(data), place,
+                baseline(place.league(), place.country()));
     }
 
     // ------------------------------------------------------------------------------------------------ at the build
@@ -139,6 +140,17 @@ public final class LeagueDetail {
      */
     public static Value resolve(DetailPresets presets, String presetId, Map<String, Detail> overrides,
             String startCountry, Map<String, String> tiers, Place place, Detail baseline) {
+        return resolve(presets, presetId, overrides, null, startCountry, tiers, place, baseline);
+    }
+
+    /**
+     * LD-06: as {@link #resolve(DetailPresets, String, Map, String, Map, Place, Detail)}, with the playable dial set by
+     * hand ({@link WorldOptions#leagueDetailPlayable}): an override's key that also has a playable entry sets it (still
+     * never above what the detail allows).
+     */
+    public static Value resolve(DetailPresets presets, String presetId, Map<String, Detail> overrides,
+            Map<String, Boolean> playable, String startCountry, Map<String, String> tiers, Place place,
+            Detail baseline) {
         Value v = new Value(baseline == null ? Detail.FULL : baseline, false, Source.PACK);
         DetailPresets.Preset preset = null;
         if (presets != null) {
@@ -162,9 +174,10 @@ public final class LeagueDetail {
             v = rule != null ? new Value(rule.detail(), rule.playable(), Source.START)
                     : new Value(Detail.FULL, true, Source.START);
         }
-        Detail hand = override(overrides, place);
-        if (hand != null) {
-            v = new Value(hand, v.playable(), Source.OVERRIDE);
+        String key = overrideKey(overrides, place);
+        if (key != null) {
+            Boolean play = playable != null ? playable.get(key) : null;
+            v = new Value(overrides.get(key), play != null ? play : v.playable(), Source.OVERRIDE);
         }
         return v.detail() != null && v.playable() && !v.detail().canBePlayable()
                 ? new Value(v.detail(), false, v.source())
@@ -199,16 +212,22 @@ public final class LeagueDetail {
         return all;
     }
 
-    private static Detail override(Map<String, Detail> overrides, Place place) {
+    /** the key of the hand change that applies to a place: its league id, else {@code country:level}, else the country */
+    private static String overrideKey(Map<String, Detail> overrides, Place place) {
         if (overrides == null || overrides.isEmpty()) {
             return null;
         }
-        Detail d = place.league() != null ? overrides.get(place.league()) : null;
-        if (d == null && place.country() != null) {
-            d = overrides.get(place.country() + ":" + place.level());
-            d = d != null ? d : overrides.get(place.country());
+        if (place.league() != null && overrides.get(place.league()) != null) {
+            return place.league();
         }
-        return d;
+        if (place.country() != null) {
+            String level = place.country() + ":" + place.level();
+            if (overrides.get(level) != null) {
+                return level;
+            }
+            return overrides.get(place.country()) != null ? place.country() : null;
+        }
+        return null;
     }
 
     /**

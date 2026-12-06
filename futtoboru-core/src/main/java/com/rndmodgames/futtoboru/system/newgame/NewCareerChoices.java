@@ -128,6 +128,13 @@ public final class NewCareerChoices {
         return leagueDetailOverrides;
     }
 
+    /** LD-06: the playable dial set by hand, per override key (only where it differs from what the level gets) */
+    private final java.util.Map<String, Boolean> leagueDetailPlayable = new java.util.TreeMap<>();
+
+    public java.util.Map<String, Boolean> leagueDetailPlayable() {
+        return leagueDetailPlayable;
+    }
+
     /** LD-02: true when the league detail differs from the default world (the summary badges it) */
     public boolean leagueDetailNonDefault() {
         return WorldOptions.nonDefaultLeagueDetail(leagueDetail, leagueDetailOverrides);

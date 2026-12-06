@@ -324,6 +324,94 @@ public final class NewCareerBuilder {
     }
 
     /**
+     * LD-06: the loaded league levels of the chosen countries (LEAGUE_DETAIL Q8: only what this world loads), one per
+     * country and level, its divisions' names, the first league's data id and the clubs that take part.
+     *
+     * @param names the country's shown name on the start day
+     */
+    public List<LeagueDetailPlan.Level> detailLevels(List<Country> countries,
+            java.util.function.Function<Country, String> names) {
+        List<LeagueDetailPlan.Level> out = new ArrayList<>();
+        GameData data = database().getGameData();
+        for (Country country : countries) {
+            if (country == null || country.getDataId() == null) {
+                continue;
+            }
+            java.util.TreeMap<Integer, List<Competition>> byLevel = new java.util.TreeMap<>();
+            for (Competition c : competitionsOf(Collections.singletonList(country))) {
+                if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType())) {
+                    byLevel.computeIfAbsent(levelOf(data, c), k -> new ArrayList<>()).add(c);
+                }
+            }
+            for (Map.Entry<Integer, List<Competition>> e : byLevel.entrySet()) {
+                List<String> divisions = new ArrayList<>();
+                Set<Long> clubs = new LinkedHashSet<>();
+                for (Competition c : e.getValue()) {
+                    divisions.add(c.getName());
+                    clubs.addAll(participants(c));
+                }
+                out.add(new LeagueDetailPlan.Level(country.getDataId(), names.apply(country), e.getKey(), divisions,
+                        e.getValue().get(0).getDataId(), clubs.size()));
+            }
+        }
+        return out;
+    }
+
+    /**
+     * LD-06: the league detail of the World step for these choices: the data's presets and tiers, the start country
+     * the resolver uses (the start season's first, else the chosen one), the chosen countries' loaded levels and the
+     * start club's level.
+     */
+    public LeagueDetailPlan leagueDetailPlan(NewCareerChoices choices,
+            java.util.function.Function<Country, String> names) {
+        GameData data = database().getGameData();
+        String start = LeagueDetail.startCountry(data);
+        if (start == null && choices.startingCountry() != null) {
+            start = choices.startingCountry().getDataId();
+        }
+        String clubKey = hasClub(choices.profession()) ? detailLevelOf(choices.club()) : null;
+        return new LeagueDetailPlan(LeagueDetail.presets(data), choices, start, LeagueDetail.tiers(data),
+                detailLevels(choices.countries(), names), clubKey);
+    }
+
+    /** LD-06: the level key ({@code england:1}) of the league a club plays in this world, or null (none, no club) */
+    public String detailLevelOf(Club club) {
+        if (club == null || club.getCountry() == null || club.getCountry().getDataId() == null) {
+            return null;
+        }
+        GameData data = database().getGameData();
+        Integer best = null;
+        for (Competition c : competitionsOf(Collections.singletonList(club.getCountry()))) {
+            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && club.getId() != null
+                    && participants(c).contains(club.getId())) {
+                int level = levelOf(data, c);
+                best = best == null ? level : Math.min(best, level);
+            }
+        }
+        return best == null ? null : club.getCountry().getDataId() + ":" + best;
+    }
+
+    private static int levelOf(GameData data, Competition c) {
+        if (c.getLevel() != null) {
+            return c.getLevel();
+        }
+        Integer level = data != null ? data.competitionLevel(c.getDataId()) : null;
+        return level != null ? level : 1;
+    }
+
+    private static Set<Long> participants(Competition c) {
+        Set<Long> out = new LinkedHashSet<>();
+        if (c.getEditions() != null) {
+            for (CompetitionEdition edition : c.getEditions()) {
+                if (edition != null && edition.getParticipantClubsIds() != null) {
+                    out.addAll(edition.getParticipantClubsIds());
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
      * The country the new-manager form starts on: the first country of the career (the starting one, England for
      * 1888-89), else the season's first, else the data's default country, else the first in the list.
      */
@@ -702,7 +790,8 @@ public final class NewCareerBuilder {
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
-        WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides()); // LD-02
+        WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),
+                choices.leagueDetailPlayable()); // LD-02, LD-06
         DifficultyOptions.record(currentGame, choices.difficulty(), choices.customMods()); // DIFF-01: Normal leaves no mark
         RpgPicks.applyAtStart(currentGame, choices.rpgPicks()); // DIFF-04: Custom only, nothing on any other level
         // W-05: Living History puts every later V law in the schedule as pending (meetings vote them in)

@@ -24,12 +24,15 @@ import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.DetailPresets;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetailPlan;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * LD-02 (D73), headless: the World step of New Career shows the league detail read-only (Historical world, its why
- * line, "No changes by hand"), inside the stage at 1280x720 and 960x540; another preset or a hand change shows its
- * word and stars and is badged in the summary.
+ * LD-02, LD-06 (D73), headless: the World step of New Career shows the league-detail dial and one row per loaded
+ * level (detail picker, playable toggle), World size and checks inside the stage at 1280x720 and 960x540; a hand
+ * change turns the dial to Custom, writes the overrides and says the start club's level must be playable;
+ * a hand change is badged in the summary.
  */
 class NewCareerLeagueDetailRowTest extends BaseTest {
 
@@ -86,39 +89,64 @@ class NewCareerLeagueDetailRowTest extends BaseTest {
     }
 
     @Test
-    void theWorldStepShowsTheLeagueDetailReadOnlyAndBadgesAChange() {
+    void theWorldStepShowsLevelRowsFlipsToCustomAndSaysWhatIsWrong() {
         NewCareerScreen screen = new NewCareerScreen(application, stage());
         try {
             for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
                 screen.buildStepNow(NewCareerScreen.WORLD, false);
                 layout(screen.stage(), size[0], size[1]);
-                assertNotNull(screen.stage().getRoot().findActor("league-detail-row"), "the league detail row");
-                for (String name : new String[] { "league-detail-preset", "league-detail-why", "league-detail-overrides",
-                        "league-detail-hint" }) {
-                    Label line = screen.stage().getRoot().findActor(name);
-                    assertNotNull(line, name);
-                    float right = line.localToStageCoordinates(new Vector2(line.getWidth(), 0)).x;
-                    assertTrue(right <= size[0] + EPS, size[0] + ": " + name + " ends at " + right);
-                    float left = line.localToStageCoordinates(new Vector2(0, 0)).x;
-                    assertTrue(left >= -EPS, size[0] + ": " + name + " starts at " + left);
+                assertNotNull(screen.stage().getRoot().findActor("league-detail-row"), "the league detail rows");
+                for (String name : new String[] { "league-detail-dial", "league-detail-why", "detail-row-england-1",
+                        "detail-england-1", "playable-england-1", "detail-why-england-1", "league-detail-size",
+                        "league-detail-clubs", "league-detail-hint" }) {
+                    inside(screen, name, size[0]);
                 }
             }
-            assertEquals(LanguageModLoader.getValue("league_detail_preset_tiers"), text(screen, "league-detail-preset"));
             assertEquals(LanguageModLoader.getValue("league_detail_preset_tiers_why"), text(screen, "league-detail-why"));
-            assertEquals(LanguageModLoader.getValue("league_detail_no_overrides"), text(screen, "league-detail-overrides"));
+            assertNull(screen.stage().getRoot().findActor("league-detail-check"), "the default world can start");
             assertNull(screen.stage().getRoot().findActor("league-detail-badge"), "the default is not badged");
+            assertTrue(text(screen, "league-detail-size").startsWith("World size: "), text(screen, "league-detail-size"));
+            com.kotcrab.vis.ui.widget.VisCheckBox playable = screen.stage().getRoot().findActor("playable-england-1");
+            assertTrue(playable.isChecked(), "the start country plays");
 
-            screen.choices().leagueDetail("deep");
-            screen.choices().leagueDetailOverrides().put("scotland:1", Detail.SQUADS);
-            screen.buildStepNow(NewCareerScreen.WORLD, false);
-            layout(screen.stage(), 1280, 720);
-            assertEquals(LanguageModLoader.getValue("league_detail_preset_deep"), text(screen, "league-detail-preset"));
-            String overrides = text(screen, "league-detail-overrides");
-            assertTrue(overrides.startsWith("Scotland, level 1: Squads"), overrides);
+            // a hand change: the dial turns to Custom, the overrides are written and the start club's level is not playable
+            screen.pickLevelDetail("england:1", Detail.SQUADS);
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                layout(screen.stage(), size[0], size[1]);
+                inside(screen, "league-detail-check", size[0]);
+                inside(screen, "detail-england-1", size[0]);
+            }
+            assertEquals(LeagueDetailPlan.CUSTOM, screen.choices().leagueDetail());
+            assertEquals(Detail.SQUADS, screen.choices().leagueDetailOverrides().get("england:1"));
+            assertEquals(LanguageModLoader.getValue("league_detail_preset_custom_why"), text(screen, "league-detail-why"));
+            com.rndmodgames.futtoboru.ui.shell.ShellChoice dial = screen.stage().getRoot().findActor("league-detail-dial");
+            assertEquals(dial.size() - 1, dial.selected(), "the dial stands on Custom");
+            assertTrue(text(screen, "league-detail-check").startsWith("Your club's league must be playable"),
+                    text(screen, "league-detail-check"));
+            playable = screen.stage().getRoot().findActor("playable-england-1");
+            assertTrue(playable.isDisabled(), "no playable toggle below Quick");
             assertNotNull(screen.stage().getRoot().findActor("league-detail-badge"), "a change is badged");
+
+            // back to Full and playable: the check goes; a preset clears the hand changes
+            screen.pickLevelDetail("england:1", Detail.FULL);
+            screen.pickLevelPlayable("england:1", true);
+            assertNull(screen.stage().getRoot().findActor("league-detail-check"));
+            screen.pickLeagueDetailPreset(0);
+            assertEquals(DetailPresets.TIERS, screen.choices().leagueDetail());
+            assertTrue(screen.choices().leagueDetailOverrides().isEmpty());
+            assertEquals(0, dial.selected());
         } finally {
             screen.dispose();
         }
+    }
+
+    private static void inside(NewCareerScreen screen, String name, int width) {
+        Actor actor = screen.stage().getRoot().findActor(name);
+        assertNotNull(actor, name);
+        float right = actor.localToStageCoordinates(new Vector2(actor.getWidth(), 0)).x;
+        assertTrue(right <= width + EPS, width + ": " + name + " ends at " + right);
+        float left = actor.localToStageCoordinates(new Vector2(0, 0)).x;
+        assertTrue(left >= -EPS, width + ": " + name + " starts at " + left);
     }
 
     private static String text(NewCareerScreen screen, String name) {
