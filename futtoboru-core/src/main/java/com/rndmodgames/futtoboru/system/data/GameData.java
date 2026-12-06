@@ -307,7 +307,9 @@ public class GameData {
                 "dissolved", "datetime", "parentFrom", "datetime", "parentUntil", "datetime", "confidence",
                 "enum:confidence", "notes", "str",
                 // ARG-PLAY-3 (D71 Q4): strict amateurism: no wages, fees or retain and transfer before this day
-                "amateurUntil", "datetime");
+                "amateurUntil", "datetime",
+                // SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
+                "amateurStartOnly", "bool");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "foundedOn", "date",
                 "country", "ref:country!",
@@ -350,7 +352,9 @@ public class GameData {
                 // START-89b: men released at the start season's retained lists, free on day one
                 "freeAgents", "refs:person",
                 // GATE-SCOPE2: history-only season flag; data only, the game ignores it
-                "historyOnly", "bool");
+                "historyOnly", "bool",
+                // SCOT-PLAY-1: the only countries a career may start in on this start season (empty = any selected)
+                "startCountries", "refs:country");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
                 "format", "obj:cup_format");

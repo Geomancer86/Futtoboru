@@ -42,9 +42,13 @@
     "parent": "ifab",
     "level": 2,
     "founded": "1873-03-13T00:00:00",
+    "amateurUntil": "1893-05-01T00:00:00",
+    "amateurStartOnly": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Scottish_Football_Association"
-    ]
+      "https://en.wikipedia.org/wiki/Scottish_Football_Association",
+      "https://en.wikipedia.org/wiki/Scotch_Professors"
+    ],
+    "notes": "SCOT-PLAY-1: amateur until the SFA allowed professionals in May 1893 (the month recruitment/rules.json sfa-professional-ban ends; the vote was at the May 1893 annual meeting, exact day not read). Applied only in a career that starts in Scotland (amateurStartOnly, DatabaseLoader.startPlays): in English careers the Scots keep their old rules until the producer extends it (placeholder scope)."
   },
   {
     "id": "fa-wales",
@@ -95,6 +99,8 @@
     "parentFrom": "1890-04-30T00:00:00",
     "level": 3,
     "founded": "1890-04-30T00:00:00",
+    "amateurUntil": "1893-05-01T00:00:00",
+    "amateurStartOnly": true,
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Scottish_Football_League",

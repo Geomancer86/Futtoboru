@@ -607,7 +607,11 @@ public class DatabaseLoader {
             if (r.str("parent", null) != null) {
                 parents.put(r.str("id"), r.str("parent"));
             }
-            if (r.str("amateurUntil", null) != null) { // ARG-PLAY-3: strict amateurism (no wages, fees, retain)
+            // ARG-PLAY-3: strict amateurism (no wages, fees, retain). SCOT-PLAY-1: a body marked amateurStartOnly (the
+            // SFA) holds it only in a career whose start season plays its country (a Scotland 1890-91 start); where the
+            // country enters later as background (the Scots of an English 1888 start) its clubs keep their old rules
+            if (r.str("amateurUntil", null) != null
+                    && (!r.bool("amateurStartOnly", false) || startPlays(data, r.ref("country")))) {
                 authorityAmateurUntil.put(r.str("id"), LocalDateTime.parse(r.str("amateurUntil")).toLocalDate());
             }
             if (r.str("dissolved", null) != null) { // ARG-PLAY-7: its league lapses (the 1891 Argentine league)
@@ -711,6 +715,21 @@ public class DatabaseLoader {
             }
         }
         return false;
+    }
+
+    /**
+     * SCOT-PLAY-1: true when the career's start season plays football of {@code country}: one of its countries or
+     * starting countries ({@code season.json} {@code countries}, {@code startCountries}), or an edition of a
+     * competition of it. Argentina 1891/1893 and Scotland 1890-91 do; no English start plays Scotland.
+     */
+    static boolean startPlays(GameData data, String country) {
+        DataRecord start = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
+        if (start == null || country == null) {
+            return false;
+        }
+        return start.refs("countries").contains(country)
+                || start.has("startCountries") && start.refs("startCountries").contains(country)
+                || data.playsCountry(start, country);
     }
 
     /** MC-01 (D58): an authority by its id in authorities.json, or null. */

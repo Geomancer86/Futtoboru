@@ -1,0 +1,71 @@
+package com.rndmodgames.futtoboru.autotest;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * SCOT-PLAY-1: the Scottish 1890-91 start leaves an English career as it was. A bot career at Nottingham Forest from
+ * 1 April 1888 (England only, seed 1888) is digested on its start day (every club, its men and wages, its balance) and
+ * after its first months (every match played to 30 September 1888 and the League's 1888-89 fixtures). Only existing
+ * APIs, so the same probe ran on plain develop (9cd8ccd1e): the pinned values come from there.
+ */
+@Tag("slow")
+class ScotlandStartEnglandUnchangedTest extends BaseTest {
+
+    static final LocalDate UNTIL = LocalDate.of(1888, 9, 30);
+
+    static final String START_DIGEST = "37edd75520ac828d/35/35";
+    static final String PLAYED_DIGEST = "d9a7ef70d99f4909/126/126";
+    static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
+
+    @AfterAll
+    static void finish() {
+        DatabaseLoader.resetDatabaseLoaderInstance();
+    }
+
+    @Test
+    void anEnglishCareerIsBitIdentical() {
+        PlayerBot.Strategy s = new PlayerBot.Strategy();
+        s.clubDataId = "nottingham-forest";
+        PlayerBot bot = PlayerBot.newGame(1888L, s);
+        SaveGame g = bot.game();
+        List<String> start = new ArrayList<>();
+        for (Club c : g.getAllClubs()) {
+            BigDecimal wages = BigDecimal.ZERO;
+            for (PlayerContract pc : c.getPlayerContracts()) {
+                if (pc.getWeeklyWage() != null) {
+                    wages = wages.add(pc.getWeeklyWage());
+                }
+            }
+            start.add(c.getDataId() + " " + c.getId() + " men " + c.getPlayers().size() + " wages "
+                    + wages.stripTrailingZeros().toPlainString() + " balance "
+                    + (c.getClubBalance() == null ? "-" : c.getClubBalance().stripTrailingZeros().toPlainString()));
+        }
+        for (int i = 0; i < 400 && g.getGameDate().toLocalDate().isBefore(UNTIL.plusDays(1)); i++) {
+            bot.playDay();
+        }
+        String startSha = EnglandDigest.sha(start);
+        String playedSha = EnglandDigest.sha(EnglandDigest.played(g, UNTIL));
+        String fixturesSha = EnglandDigest.sha(EnglandDigest.leagueFixtures(g, LocalDate.of(1888, 9, 1),
+                LocalDate.of(1889, 4, 30)));
+        System.out.println("ENGLAND-DIGEST start " + startSha + "/" + start.size() + " played " + playedSha + "/"
+                + EnglandDigest.played(g, UNTIL).size() + " fixtures " + fixturesSha);
+        assertEquals(START_DIGEST, startSha + "/" + start.size(), "the English start world");
+        assertEquals(PLAYED_DIGEST, playedSha + "/" + EnglandDigest.played(g, UNTIL).size(), "matches to " + UNTIL);
+        assertEquals(FIXTURES_DIGEST, fixturesSha, "the 1888-89 League fixtures");
+    }
+}

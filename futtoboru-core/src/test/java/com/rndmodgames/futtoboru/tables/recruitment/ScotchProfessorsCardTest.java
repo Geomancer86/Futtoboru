@@ -192,6 +192,45 @@ class ScotchProfessorsCardTest extends ScreenHarness {
         }
     }
 
+    /** SCOT-PLAY-1: the letter's three answers (plead his loyalty, work in town, let him go) fit at both sizes */
+    @Test
+    void aScottishClubsLetterOffersAPleaWorkInTownOrLetHimGo() {
+        ScotchApproach a = new ScotchApproach(mine.getId(), scot.getId(), scot.getPlayers().get(2).getId(), 600,
+                save.getGameDate(), save.getGameDate().plusDays(5));
+        a.setId(save.getIdAllocator().nextId());
+        save.getScotchApproaches().add(a);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                VisTable actions = ScotchProfessorsCard.letterActions(save, a, save.getGameDate(), () -> { });
+                place(stage, size, actions);
+                String where = where("scottish letter", size);
+                assertFits(stage, actions, where);
+                assertNotNull(actions.findActor("scotpro-plead"), where + ": plead his loyalty");
+                assertNotNull(actions.findActor("scotpro-job"), where + ": work in town");
+                assertNotNull(actions.findActor("scotpro-ride"), where + ": let him go");
+                assertEveryButtonListens(actions, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        Stage stage = stage();
+        try {
+            VisTable actions = ScotchProfessorsCard.letterActions(save, a, save.getGameDate(), () -> { });
+            place(stage, SIZES[0], actions);
+            BigDecimal before = scot.getClubBalance();
+            press((Button) actions.findActor("scotpro-plead"));
+            assertTrue(a.isPlea(), "his loyalty pleaded");
+            assertFalse(a.getCounter(), "no job found");
+            assertEquals(0, before.compareTo(scot.getClubBalance()), "a plea costs nothing");
+            VisTable done = ScotchProfessorsCard.letterActions(save, a, save.getGameDate(), () -> { });
+            assertTrue(text(done).contains(LanguageModLoader.getValue("scotplay_pleaded")));
+            assertNull(done.findActor("scotpro-plead"), "one answer per letter");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     private static List<Actor> named(Table root, String name) {
         List<Actor> out = new ArrayList<>();
         for (Actor a : collect(root, Actor.class)) {

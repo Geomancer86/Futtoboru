@@ -55,7 +55,7 @@ public final class MarronCard {
         }
         VisTable t = new VisTable(true);
         t.setName("marron-card");
-        VisLabel title = new WrapLabel(text("marron_card_title"));
+        VisLabel title = new WrapLabel(titleOf(club));
         title.setColor(UiTheme.color("text.heading"));
         t.add(title).left().colspan(5).row();
         String body = Amateurism.bodyName(save, club);
@@ -237,6 +237,22 @@ public final class MarronCard {
 
     private static String money(int pence) {
         return Money.format(Shortlists.pounds(pence));
+    }
+
+    /**
+     * SCOT-PLAY-1: the card's title in the club's country words when the bundles have them
+     * ({@code marron_card_title.scotland}: Scottish "shamateurism"), else the Argentine one
+     */
+    static String titleOf(Club club) {
+        String country = club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+        if (country != null) {
+            String key = "marron_card_title." + country;
+            String own = LanguageModLoader.getValue(key);
+            if (own != null && !own.isEmpty() && !own.equals(key)) {
+                return own;
+            }
+        }
+        return text("marron_card_title");
     }
 
     private static String text(String key) {

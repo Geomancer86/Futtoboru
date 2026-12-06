@@ -175,7 +175,7 @@ public final class ScotchProfessorsCard {
         VisTable t = new VisTable(true);
         if (!a.isOpen() || a.getCounter() != null) {
             String done = a.getCounter() == null ? journey(save, a)
-                    : text(a.getCounter() ? "scotpro_job_found" : "scotpro_let_it_ride");
+                    : text(a.getCounter() ? "scotpro_job_found" : a.isPlea() ? "scotplay_pleaded" : "scotpro_let_it_ride");
             t.add(muted(done)).left();
             return t;
         }
@@ -191,9 +191,15 @@ public final class ScotchProfessorsCard {
                 ScotchProfessors.counter(save, a, true, today);
             }
         }, refresh));
+        // SCOT-PLAY-1: plead his loyalty (free), find him work in town (the job), or let him go
+        VisTextButton plea = new VisTextButton(text("scotplay_plead"));
+        plea.setName("scotpro-plead");
+        UiTooltips.tipText(plea, text("scotplay_plead_tip"));
+        plea.addListener(changed(() -> ScotchProfessors.plead(save, a), refresh));
         VisTextButton ride = new VisTextButton(text("scotpro_let_ride"));
         ride.setName("scotpro-ride");
         ride.addListener(changed(() -> ScotchProfessors.counter(save, a, false, today), refresh));
+        t.add(plea).left();
         t.add(job).left();
         t.add(ride).left();
         return t;

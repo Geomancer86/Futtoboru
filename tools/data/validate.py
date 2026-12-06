@@ -295,7 +295,9 @@ SPECS = {
                   "parentUntil": ("datetime", False), "confidence": ("enum:confidence", False),
                   "notes": ("str", False),
                   # ARG-PLAY-3 (D71 Q4): the body allows no professionals (wages, fees, retain) before this day
-                  "amateurUntil": ("datetime", False)},
+                  "amateurUntil": ("datetime", False),
+                  # SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
+                  "amateurStartOnly": ("bool", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)
@@ -355,7 +357,9 @@ SPECS = {
                # START-89b: men free on the start day (released at the retained lists)
                "freeAgents": ("refs:person", False),
                # GATE-SCOPE2: a season shipped as history only (no start, no play); data only, the game ignores it
-               "historyOnly": ("bool", False)},
+               "historyOnly": ("bool", False),
+               # SCOT-PLAY-1: the only countries a career may start in on this start season (none = any selected)
+               "startCountries": ("refs:country", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
