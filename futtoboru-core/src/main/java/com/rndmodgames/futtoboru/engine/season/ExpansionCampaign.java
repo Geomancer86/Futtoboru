@@ -578,7 +578,7 @@ public final class ExpansionCampaign {
         }
         int rivals = aiActs(game).size();
         text.append("\n\n").append(LanguageModLoader.format("elect92_rivals", rivals));
-        LocalDate replyBy = LocalDate.of(today.getYear(), 5, 1);
+        LocalDate replyBy = LocalDate.of(today.getYear(), 5, 1); // SEASON-WINDOW-OK: 1892 Football League election canvass, England-only
         text.append("\n\n").append(LanguageModLoader.format("elect92_canvass_ask", GameFormat.mediumDate(replyBy)));
         Message m = base(today, MSG_CANVASS, LanguageModLoader.getValue("elect92_canvass_title"), text.toString());
         ReplyMarks.mark(m, replyBy);
@@ -599,7 +599,7 @@ public final class ExpansionCampaign {
                     .append(c.name() == null ? "" : c.name().replace('|', '/').replace(':', ' ')).append(':')
                     .append(c.why().replace('|', '/'));
         }
-        LocalDate replyBy = LocalDate.of(today.getYear(), 5, 1);
+        LocalDate replyBy = LocalDate.of(today.getYear(), 5, 1); // SEASON-WINDOW-OK: 1892 Football League election canvass, England-only
         text.append("\n\n").append(LanguageModLoader.format("elect92_ballot_ask", GameFormat.mediumDate(replyBy)));
         Message m = base(today, MSG_BALLOT, LanguageModLoader.getValue("elect92_ballot_title"), text.toString());
         game.getDelegateBook().put(K_BALLOT, ids.toString());
