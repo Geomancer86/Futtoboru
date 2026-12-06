@@ -302,6 +302,29 @@ def test_malformed_structure_blocks_are_rejected(pack):
     assert "structure[5]" not in out
 
 
+def test_last_link_kinds_validate_and_malformed_ones_are_rejected(pack):
+    """C2-14: promocion, round, closed and averages links validate; one missing its fields is caught."""
+    p = copy.deepcopy(PYRAMID)
+    p["links"] = [
+        {"from": "1921-22", "until": "1930-31", "upper": 1, "lower": 3,
+         "up": [{"kind": "promocion", "upperPlaces": [13, 14], "lowerPlaces": [2], "legs": 2}],
+         "down": [{"kind": "averages", "seasons": 3, "minSeasons": 1, "count": 2}]},
+        {"from": "1931-32", "until": "1940-41", "upper": 1, "lower": 3,
+         "up": [{"kind": "round", "qualify": 2, "groupSize": 5, "legs": 2, "count": 2}]},
+        {"from": "1941-42", "until": "1941-42", "upper": 1, "lower": 3,
+         "up": [{"kind": "closed"}], "down": [{"kind": "closed"}]}]
+    write(pack, pyramid=p)
+    assert errors(pack) == ""
+    del p["links"][0]["up"][0]["lowerPlaces"]
+    del p["links"][1]["up"][0]["groupSize"]
+    del p["links"][0]["down"][0]["seasons"]
+    write(pack, pyramid=p)
+    out = errors(pack)
+    assert "a `promocion` move needs `lowerPlaces`" in out
+    assert "a `round` move needs `groupSize`" in out
+    assert "a `averages` move needs `seasons`" in out
+
+
 def test_groups_structure_stage_validates_and_malformed_ones_are_rejected(pack):
     """C2-12: a `groups` stage (the Scottish League Cup sections) with `then`; missing fields and bad rounds caught."""
     cup = copy.deepcopy(FA_CUP_BLOCKS)

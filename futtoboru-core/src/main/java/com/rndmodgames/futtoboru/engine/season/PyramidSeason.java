@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Set;
+import java.util.function.Function;
 import java.util.function.ToDoubleFunction;
 
 import com.badlogic.gdx.utils.JsonValue;
@@ -38,6 +39,11 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * division with no rule of its own; {@code election}: {@link #electionMembers}; {@code expand}: {@link #expandTarget}),
  * a level's {@code formedBy} ({@link Formation}) and a pyramid's {@code lapses} ({@link Lapse}). {@link SecondDivision}
  * is the adapter for the 1892 founding meeting.
+ * <p>
+ * C2-14 adds the last link kinds: {@code promocion} ({@link #promocionTies}, {@link #promocionSwaps}), {@code round}
+ * ({@link #roundEntrants}, {@link #roundGroups}, {@link #roundFixtures}, {@link #roundPromoted}, {@link #upSwaps}),
+ * {@code closed} ({@link Link#closed()}: the link moves nobody) and {@code averages} ({@link #averagesRelegated}).
+ * Nothing in the shipped England/Scotland/Argentina data uses them yet; they run on test data.
  */
 public final class PyramidSeason {
 
@@ -46,6 +52,9 @@ public final class PyramidSeason {
 
     private PyramidSeason() {
     }
+
+    /** C2-14: the mechanism kind of a link with no movement between its levels. */
+    public static final String CLOSED = "closed";
 
     /** The mechanisms that play matches between the levels (C2-08: they block the close season by default). */
     public static final Set<String> MATCH_KINDS = Set.of("testMatches", "playoff", "promocion", "round");
@@ -59,11 +68,12 @@ public final class PyramidSeason {
      */
     public record Mechanism(String kind, Integer count, Integer perGroup, String by, Integer pairs, String pairing,
             Integer legs, List<String> tie, List<Integer> places, List<Integer> upperPlaces, String format,
-            Boolean blocking, String eraKey, String body, Integer chairs, Integer targetSize, List<String> fillFrom, Boolean held) {
+            Boolean blocking, String eraKey, String body, Integer chairs, Integer targetSize, List<String> fillFrom, Boolean held,
+            List<Integer> lowerPlaces, Integer groupSize, Integer qualify, Integer seasons, Integer minSeasons) {
 
         public Mechanism(String kind, Integer count, Integer perGroup, String by) {
             this(kind, count, perGroup, by, null, null, null, List.of(), List.of(), List.of(), null, null, null, null,
-                    null, null, List.of(), null);
+                    null, null, List.of(), null, List.of(), null, null, null, null);
         }
 
         /**
@@ -87,7 +97,9 @@ public final class PyramidSeason {
                     v.getString("format", null), b != null && b.isBoolean() ? b.asBoolean() : null,
                     v.getString("eraKey", null), v.getString("body", null), integer(v, "chairs"),
                     integer(v, "targetSize"), strings(v.get("fillFrom")),
-                    v.get("held") != null && v.get("held").isBoolean() ? v.get("held").asBoolean() : null);
+                    v.get("held") != null && v.get("held").isBoolean() ? v.get("held").asBoolean() : null,
+                    ints(v.get("lowerPlaces")), integer(v, "groupSize"), integer(v, "qualify"),
+                    integer(v, "seasons"), integer(v, "minSeasons"));
         }
 
         private static Integer integer(JsonValue v, String field) {
@@ -120,12 +132,20 @@ public final class PyramidSeason {
             return MATCH_KINDS.contains(kind);
         }
 
-        /** True when the next editions wait until this mechanism is applied: the data's flag, else matches/auto. */
+        /** C2-14: true for a mechanism that moves clubs between the levels (auto, averages or a match kind). */
+        public boolean moves() {
+            return "auto".equals(kind) || "averages".equals(kind) || playsMatches();
+        }
+
+        /**
+         * True when the next editions wait until this mechanism is applied: the data's flag, else matches, auto and
+         * averages (all three need the final tables).
+         */
         public boolean blocks() {
             if (blocking != null) {
                 return blocking;
             }
-            return playsMatches() || "auto".equals(kind);
+            return moves();
         }
 
         /** The tie rules of this mechanism's matches ({@code legs}, {@code tie}); {@code fallback} with no words. */
@@ -182,11 +202,19 @@ public final class PyramidSeason {
             return m != null ? m : down(kind);
         }
 
-        /** True when this link moves clubs between its levels (auto or a match mechanism). */
+        /** C2-14: true when the link is {@code closed}: no club moves between its levels that season. */
+        public boolean closed() {
+            return mechanism(CLOSED) != null;
+        }
+
+        /** True when this link moves clubs between its levels (auto, averages or a match mechanism; never closed). */
         public boolean moves() {
+            if (closed()) {
+                return false;
+            }
             for (List<Mechanism> side : List.of(up, down)) {
                 for (Mechanism m : side) {
-                    if ("auto".equals(m.kind()) || m.playsMatches()) {
+                    if (m.moves()) {
                         return true;
                     }
                 }
@@ -199,9 +227,12 @@ public final class PyramidSeason {
          * {@link Mechanism#blocks()}): the close season's "blocks" flag, per pyramid link.
          */
         public boolean blocks() {
+            if (closed()) {
+                return false;
+            }
             for (List<Mechanism> side : List.of(up, down)) {
                 for (Mechanism m : side) {
-                    if (("auto".equals(m.kind()) || m.playsMatches()) && m.blocks()) {
+                    if (m.moves() && m.blocks()) {
                         return true;
                     }
                 }
@@ -257,7 +288,7 @@ public final class PyramidSeason {
     static Link autoLink(List<Link> links, int upper, int lower, int year) {
         for (Link l : links) {
             if (l.upper() != null && l.upper() == upper && l.lower() != null && l.lower() == lower && l.holdsIn(year)
-                    && (l.up("auto") != null || l.down("auto") != null)) {
+                    && !l.closed() && (l.up("auto") != null || l.down("auto") != null)) {
                 return l;
             }
         }
@@ -586,7 +617,7 @@ public final class PyramidSeason {
     public static <T> List<Swap<T>> autoMoves(Link link, List<T> upper, List<List<T>> groups,
             ToDoubleFunction<T> latitude) {
         List<Swap<T>> out = new ArrayList<>();
-        if (link == null || upper == null || groups == null || groups.isEmpty()) {
+        if (link == null || link.closed() || upper == null || groups == null || groups.isEmpty()) {
             return out;
         }
         int ups = count(link.up("auto"), groups.size());
@@ -737,5 +768,253 @@ public final class PyramidSeason {
         for (Club club : clubs) {
             Leagues.join(game, division, club);
         }
+    }
+
+    // ------------------------------------------------------------------------------------------------ promocion
+
+    /**
+     * C2-14 {@code promocion} (Spain's two-legged play-off): the upper table's {@code upperPlaces} (1 = top) meet the
+     * lower groups' {@code lowerPlaces}, each place taken from every group in group order; the i-th upper entrant
+     * meets the i-th lower one. The upper club is side A. A place beyond a table is left out (and its pair with it).
+     */
+    public static <T> List<Tie<T>> promocionTies(Mechanism m, List<T> upper, List<List<T>> groups) {
+        List<Tie<T>> out = new ArrayList<>();
+        List<T> ups = promocionUppers(m, upper);
+        List<int[]> lows = promocionLowers(m, groups);
+        for (int i = 0; i < Math.min(ups.size(), lows.size()); i++) {
+            int[] at = lows.get(i);
+            out.add(new Tie<>(ups.get(i), groups.get(at[0]).get(at[1])));
+        }
+        return out;
+    }
+
+    private static <T> List<T> promocionUppers(Mechanism m, List<T> upper) {
+        List<T> out = new ArrayList<>();
+        if (m != null) {
+            pick(out, m.upperPlaces(), upper);
+        }
+        return out;
+    }
+
+    /** {group, index} of each lower entrant: place by place, group by group. */
+    private static <T> List<int[]> promocionLowers(Mechanism m, List<List<T>> groups) {
+        List<int[]> out = new ArrayList<>();
+        if (m == null || m.lowerPlaces() == null || groups == null) {
+            return out;
+        }
+        for (Integer p : m.lowerPlaces()) {
+            for (int g = 0; g < groups.size(); g++) {
+                List<T> t = groups.get(g);
+                if (p != null && t != null && p >= 1 && p <= t.size()) {
+                    out.add(new int[] { g, p - 1 });
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * C2-14: the moves a {@code promocion} makes once its ties are decided: each tie the lower club won is a swap (the
+     * upper club goes down into the winner's group). {@code winner} gives a tie's winner (through {@link #tieWinner};
+     * null while undecided: that tie moves nobody yet). The same for the player's club and the AI's (D31).
+     */
+    public static <T> List<Swap<T>> promocionSwaps(Mechanism m, List<T> upper, List<List<T>> groups,
+            Function<Tie<T>, T> winner) {
+        List<Swap<T>> out = new ArrayList<>();
+        List<T> ups = promocionUppers(m, upper);
+        List<int[]> lows = promocionLowers(m, groups);
+        for (int i = 0; i < Math.min(ups.size(), lows.size()); i++) {
+            int[] at = lows.get(i);
+            Tie<T> tie = new Tie<>(ups.get(i), groups.get(at[0]).get(at[1]));
+            T w = winner.apply(tie);
+            if (w != null && w.equals(tie.lower())) {
+                out.add(new Swap<>(tie.upper(), tie.lower(), at[0]));
+            }
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------------------------ round
+
+    /**
+     * C2-14 {@code round} (a promotion round such as the Regionalliga Aufstiegsrunde): the entrants are the top
+     * {@code qualify} clubs (default 1) of each regional league, the winners of every league first (league order),
+     * then the runners-up. Each entry is {@code {league, index}}.
+     */
+    public static <T> List<int[]> roundEntrants(Mechanism m, List<List<T>> leagues) {
+        List<int[]> out = new ArrayList<>();
+        if (m == null || leagues == null) {
+            return out;
+        }
+        int q = m.qualify() != null ? Math.max(1, m.qualify()) : 1;
+        for (int place = 0; place < q; place++) {
+            for (int g = 0; g < leagues.size(); g++) {
+                List<T> t = leagues.get(g);
+                if (t != null && place < t.size()) {
+                    out.add(new int[] { g, place });
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * C2-14: the round's groups: {@code entrants / groupSize} groups (at least one), the entrants dealt in turn (the
+     * first to group 1, the second to group 2...), so the league winners spread over the groups before the
+     * runners-up. Deterministic: the same entrants always make the same groups.
+     */
+    public static <T> List<List<T>> roundGroups(Mechanism m, List<T> entrants) {
+        List<List<T>> out = new ArrayList<>();
+        if (entrants == null || entrants.isEmpty()) {
+            return out;
+        }
+        int size = m != null && m.groupSize() != null ? Math.max(2, m.groupSize()) : entrants.size();
+        int n = Math.max(1, entrants.size() / size);
+        for (int g = 0; g < n; g++) {
+            out.add(new ArrayList<>());
+        }
+        for (int i = 0; i < entrants.size(); i++) {
+            out.get(i % n).add(entrants.get(i));
+        }
+        return out;
+    }
+
+    /**
+     * C2-14: a round group's matches, home side first ({@link Tie#upper()} is the home club), matchday by matchday
+     * (the circle method); with {@code legs: 2} (the default) the return matches follow, home and away swapped.
+     */
+    public static <T> List<Tie<T>> roundFixtures(Mechanism m, List<T> group) {
+        List<T> clubs = new ArrayList<>(group);
+        if (clubs.size() % 2 == 1) {
+            clubs.add(null); // a rest day
+        }
+        int k = clubs.size();
+        List<Tie<T>> first = new ArrayList<>();
+        for (int day = 0; day < k - 1; day++) {
+            for (int i = 0; i < k / 2; i++) {
+                T x = clubs.get(i);
+                T y = clubs.get(k - 1 - i);
+                if (x != null && y != null) {
+                    first.add(day % 2 == 0 ? new Tie<>(x, y) : new Tie<>(y, x));
+                }
+            }
+            clubs.add(1, clubs.remove(k - 1));
+        }
+        List<Tie<T>> out = new ArrayList<>(first);
+        if (m == null || m.legs() == null || m.legs() != 1) {
+            for (Tie<T> f : first) {
+                out.add(new Tie<>(f.lower(), f.upper()));
+            }
+        }
+        return out;
+    }
+
+    /**
+     * C2-14: who goes up from the round: the group winners in group order, then the runners-up, until {@code count}
+     * clubs (default one per group). Each table is a group's final order, top first.
+     */
+    public static <T> List<T> roundPromoted(Mechanism m, List<List<T>> groupTables) {
+        List<T> out = new ArrayList<>();
+        if (groupTables == null || groupTables.isEmpty()) {
+            return out;
+        }
+        int n = m != null && m.count() != null ? m.count() : groupTables.size();
+        for (int place = 0; out.size() < n; place++) {
+            boolean any = false;
+            for (List<T> t : groupTables) {
+                if (t != null && place < t.size() && out.size() < n) {
+                    out.add(t.get(place));
+                    any = true;
+                }
+            }
+            if (!any) {
+                break;
+            }
+        }
+        return out;
+    }
+
+    /**
+     * C2-14: the swaps when {@code promoted} clubs go up (a round's winners): as many of the upper level's bottom
+     * clubs go down, the bottom club first, each into the group its partner came from ({@code fromGroup}, -1 when the
+     * caller places it by {@code assign}). Never more than half the upper table.
+     */
+    public static <T> List<Swap<T>> upSwaps(List<T> upper, List<T> promoted, List<Integer> fromGroup) {
+        List<Swap<T>> out = new ArrayList<>();
+        if (upper == null || promoted == null) {
+            return out;
+        }
+        int n = Math.min(promoted.size(), upper.size() / 2);
+        for (int i = 0; i < n; i++) {
+            int g = fromGroup != null && i < fromGroup.size() && fromGroup.get(i) != null ? fromGroup.get(i) : -1;
+            out.add(new Swap<>(upper.get(upper.size() - 1 - i), promoted.get(i), g));
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------------------------ averages
+
+    /** C2-14: one season of a club at the level: its points and matches played. */
+    public record SeasonRecord(int points, int played) {
+    }
+
+    /** C2-14: the seasons {@code averages} counts: the era's value when it has one, else {@code seasons}, else 3. */
+    public static int averageSeasons(Mechanism m, Integer eraValue) {
+        if (eraValue != null && eraValue > 0) {
+            return eraValue;
+        }
+        return m != null && m.seasons() != null && m.seasons() > 0 ? m.seasons() : 3;
+    }
+
+    /**
+     * C2-14: a club's points average (points per game) over its last {@code seasons} seasons at the level, the
+     * current season first in {@code history}. A club with fewer seasons there (just promoted) is averaged over the
+     * seasons it has (Argentina's promedios). 0 with no game played.
+     */
+    public static double pointsAverage(List<SeasonRecord> history, int seasons) {
+        int points = 0;
+        int played = 0;
+        for (int i = 0; history != null && i < Math.min(seasons, history.size()); i++) {
+            SeasonRecord r = history.get(i);
+            if (r != null) {
+                points += r.points();
+                played += r.played();
+            }
+        }
+        return played > 0 ? (double) points / played : 0.0;
+    }
+
+    /**
+     * C2-14 {@code averages}: the {@code count} clubs (default 2, never more than half the table) of the final
+     * {@code table} with the lowest {@link #pointsAverage} go down, the lowest first; on an equal average the club
+     * lower in this season's table goes first. {@code minSeasons} is the data's note of the shortest record the rule
+     * averages; a club with fewer seasons is averaged over those it has. The same call for the player's club and the
+     * AI's (D31).
+     *
+     * @param history    a club's seasons at this level, the current one first
+     * @param eraSeasons the era's {@code league.averageSeasons} when it has one, else null
+     */
+    public static <T> List<T> averagesRelegated(Mechanism m, List<T> table, Function<T, List<SeasonRecord>> history,
+            Integer eraSeasons) {
+        List<T> out = new ArrayList<>();
+        if (table == null || table.isEmpty()) {
+            return out;
+        }
+        int seasons = averageSeasons(m, eraSeasons);
+        int n = Math.min(m != null && m.count() != null ? m.count() : 2, table.size() / 2);
+        List<Integer> order = new ArrayList<>();
+        double[] avg = new double[table.size()];
+        for (int i = 0; i < table.size(); i++) {
+            order.add(i);
+            avg[i] = pointsAverage(history.apply(table.get(i)), seasons);
+        }
+        order.sort((a, b) -> {
+            int c = Double.compare(avg[a], avg[b]);
+            return c != 0 ? c : Integer.compare(b, a); // lower in the table first
+        });
+        for (int i = 0; i < n; i++) {
+            out.add(table.get(order.get(i)));
+        }
+        return out;
     }
 }
