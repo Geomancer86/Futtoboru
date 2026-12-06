@@ -58,6 +58,20 @@ public final class WorldOptions {
     public static final String WORLD_MODE = "worldMode";
 
     /**
+     * LD-02 (D73, LEAGUE_DETAIL section 3.2): the league-detail preset id the world was made with
+     * ({@code detail/presets.json}); absent in older saves, which read as {@link DetailPresets#TIERS} (Historical
+     * world). Nothing in play reads it yet (LD-03).
+     */
+    public static final String LEAGUE_DETAIL = "leagueDetail";
+
+    /**
+     * LD-02: the hand changes over the preset, per league level: {@code key=detail} pairs joined by commas, the key a
+     * league or pyramid id and its level ({@code scotland:1=squads}), the detail one of the six {@link Detail} words.
+     * Absent = none.
+     */
+    public static final String LEAGUE_DETAIL_OVERRIDES = "leagueDetailOverrides";
+
+    /**
      * E06-PLUMB: the producer's switch (E-06): whether a new career plays on the ECS engine unless the player says
      * otherwise. E06-FLIP (D53 C-4, 3 Dec 2026): on; the instant result stays a mode the player can pick at New
      * Career and the fallback when the ECS engine cannot play a match.
@@ -160,6 +174,79 @@ public final class WorldOptions {
         }
     }
 
+    /**
+     * LD-02: writes the league-detail preset (null or blank = {@link DetailPresets#TIERS}) and its per-level hand changes
+     * (none leaves no overrides key).
+     */
+    public static void recordLeagueDetail(SaveGame game, String presetId, Map<String, Detail> overrides) {
+        if (game == null) {
+            return;
+        }
+        game.getWorld().put(LEAGUE_DETAIL, presetId == null || presetId.isBlank() ? DetailPresets.TIERS : presetId.trim());
+        String encoded = encodeOverrides(overrides);
+        if (encoded.isEmpty()) {
+            game.getWorld().remove(LEAGUE_DETAIL_OVERRIDES);
+        } else {
+            game.getWorld().put(LEAGUE_DETAIL_OVERRIDES, encoded);
+        }
+    }
+
+    /** LD-02: the game's league-detail preset id ({@link DetailPresets#TIERS} for a null game or an older save). */
+    public static String leagueDetail(SaveGame game) {
+        String id = game != null ? game.getWorld().get(LEAGUE_DETAIL) : null;
+        return id == null || id.isBlank() ? DetailPresets.TIERS : id;
+    }
+
+    /** LD-02: the game's per-level hand changes, sorted by key (empty for a null game or an older save). */
+    public static Map<String, Detail> leagueDetailOverrides(SaveGame game) {
+        return parseOverrides(game != null ? game.getWorld().get(LEAGUE_DETAIL_OVERRIDES) : null);
+    }
+
+    /** LD-02: true when a preset and its hand changes differ from the default world (Historical, no changes). */
+    public static boolean nonDefaultLeagueDetail(String presetId, Map<String, Detail> overrides) {
+        boolean preset = presetId != null && !presetId.isBlank() && !DetailPresets.TIERS.equals(presetId.trim());
+        return preset || !encodeOverrides(overrides).isEmpty();
+    }
+
+    /** LD-02: the overrides as saved text ({@code a:1=full,b:2=squads}, sorted; a blank key or null detail is dropped). */
+    public static String encodeOverrides(Map<String, Detail> overrides) {
+        if (overrides == null || overrides.isEmpty()) {
+            return "";
+        }
+        StringBuilder out = new StringBuilder();
+        for (Map.Entry<String, Detail> e : new TreeMap<>(overrides).entrySet()) {
+            String key = e.getKey() == null ? "" : e.getKey().trim();
+            if (key.isEmpty() || e.getValue() == null || key.contains(",") || key.contains("=")) {
+                continue;
+            }
+            if (out.length() > 0) {
+                out.append(',');
+            }
+            out.append(key).append('=').append(e.getValue().id());
+        }
+        return out.toString();
+    }
+
+    /** LD-02: reads saved overrides text; an unknown word or a malformed pair is skipped. */
+    public static Map<String, Detail> parseOverrides(String text) {
+        Map<String, Detail> out = new TreeMap<>();
+        if (text == null || text.isBlank()) {
+            return out;
+        }
+        for (String pair : text.split(",")) {
+            int eq = pair.indexOf('=');
+            if (eq <= 0) {
+                continue;
+            }
+            Detail detail = Detail.parse(pair.substring(eq + 1));
+            String key = pair.substring(0, eq).trim();
+            if (detail != null && !key.isEmpty()) {
+                out.put(key, detail);
+            }
+        }
+        return out;
+    }
+
     /** W-01: the game's world setting (Historical for a null game or an older save). */
     public static WorldMode worldMode(SaveGame game) {
         return game == null ? WorldMode.DEFAULT : WorldMode.parse(game.getWorld().get(WORLD_MODE));
@@ -217,6 +304,14 @@ public final class WorldOptions {
         }
         if (worldMode(game).nonDefault()) {
             out.put(WORLD_MODE, worldMode(game).id());
+        }
+        String detailPreset = leagueDetail(game);
+        if (!DetailPresets.TIERS.equals(detailPreset)) {
+            out.put(LEAGUE_DETAIL, detailPreset);
+        }
+        String overrides = encodeOverrides(leagueDetailOverrides(game));
+        if (!overrides.isEmpty()) {
+            out.put(LEAGUE_DETAIL_OVERRIDES, overrides);
         }
         if (anachronism(game)) {
             out.put(ANACHRONISM, "true");
