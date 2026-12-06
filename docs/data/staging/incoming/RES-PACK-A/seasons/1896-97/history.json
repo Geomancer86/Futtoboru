@@ -1,0 +1,58 @@
+[
+  {
+    "id": "history-southern-league-table-1896-97",
+    "kind": "other",
+    "date": "1897",
+    "clubs": [
+      "southampton",
+      "millwall-athletic",
+      "chatham-town",
+      "tottenham-hotspur",
+      "gravesend-united",
+      "swindon-town",
+      "reading",
+      "new-brompton",
+      "northfleet",
+      "sheppey-united",
+      "wolverton-lnwr",
+      "royal-ordnance-factories",
+      "dartford",
+      "retb-chatham",
+      "freemantle",
+      "uxbridge",
+      "wycombe-wanderers",
+      "chesham-town",
+      "southall",
+      "first-scots-guards",
+      "warmley",
+      "west-herts",
+      "old-st-stephens",
+      "maidenhead",
+      "first-coldstream-guards"
+    ],
+    "summary": "Champions: Southampton St. Mary's (Division One, unbeaten) and Dartford (Division Two, no promotion). Division One: 1 Southampton St.Mary's P20 W15 D5 L0 63-18 35 pts; 2 Millwall Athletic P20 W13 D5 L2 63-24 31 pts; 3 Chatham Town P20 W13 D1 L6 54-29 27 pts; 4 Tottenham Hotspur P20 W9 D4 L7 43-29 22 pts; 5 Gravesend United P20 W9 D4 L7 35-34 22 pts; 6 Swindon Town P20 W8 D3 L9 33-37 19 pts; 7 Reading P20 W8 D3 L9 31-49 19 pts; 8 New Brompton P20 W7 D2 L11 32-42 16 pts; 9 Northfleet P20 W5 D4 L11 24-46 14 pts; 10 Sheppey United P20 W5 D1 L14 34-47 11 pts; 11 Wolverton L&NWR P20 W2 D0 L18 17-74 4 pts; 12 Royal Ordnance Factories P7 W1 D4 L2 11-5 6 pts. Division Two: 1 Dartford P24 W16 D4 L4 83-19 36 pts; 2 RETB Chatham P24 W11 D9 L4 49-37 31 pts; 3 Freemantle P24 W12 D4 L8 58-40 28 pts; 4 Uxbridge P24 W11 D5 L8 62-37 27 pts; 5 Wycombe Wanderers P24 W10 D6 L8 37-54 26 pts; 6 Chesham P24 W11 D3 L10 41-55 25 pts; 7 Southall P24 W9 D6 L9 55-52 24 pts; 8 1st Scots Guards P24 W9 D6 L9 49-50 24 pts; 9 Warmley P24 W10 D3 L11 44-43 23 pts; 10 West Herts P24 W11 D1 L12 41-49 23 pts; 11 Old St.Stephen's P24 W5 D7 L12 36-52 17 pts; 12 Maidenhead P24 W4 D8 L12 33-64 16 pts; 13 1st Coldstream Guards P24 W3 D6 L15 30-66 12 pts.  Test matches (bottom three of Division One v top three of Division Two): Wolverton L&NWR 2-0 Dartford; Sheppey United 2-1 RETB Chatham; Freemantle 3-0 Northfleet. Freemantle won its match but withdrew from the league, so Northfleet stayed up. Royal Ordnance Factories resigned after seven matches and their record was expunged (the row is printed with 7 played; it is left out of the sums checked). Millwall Athletic and Tottenham Hotspur are said to have applied for Football League election and not been elected (the page text and its election section differ: only Millwall with one vote are listed). Southampton St. Mary's became Southampton at the end of the season. The page prints 12 clubs in Division One and 13 in Division Two. No ground names printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: copied from staged era event press-1897-southern-league-tables-1896-97 (tables checked in code there). Reference only (D17)."
+  },
+  {
+    "id": "history-test-matches-results-1896-97",
+    "kind": "other",
+    "date": "1897-04",
+    "clubs": [
+      "notts-county",
+      "sunderland",
+      "burnley",
+      "newton-heath"
+    ],
+    "summary": "Results file results_1896-97_test.csv (8 matches, as printed on the Football League test matches page; home/away not labelled there).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches"
+    ],
+    "notes": "RES-PACK-A. Single page read for this table; 1895-96 agrees with the staged history-test-matches-1896 (League season page), 1894-95 with the staged era events. The 1897 and 1898 scores/dates agree with the staged press-1897/1898-test-match-* event dates only; scores are single-source."
+  }
+]
