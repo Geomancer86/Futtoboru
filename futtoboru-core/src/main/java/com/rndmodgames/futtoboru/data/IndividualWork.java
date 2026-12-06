@@ -16,6 +16,11 @@ public class IndividualWork implements Serializable {
     private String kind;
     private LocalDateTime start;
     private LocalDateTime until;
+    /** DEPTH-INDIV: the sum of the kind's attributes when the work began, at the last weekly look, weeks without a
+     * step since (all optional: older saves have none) */
+    private Float base;
+    private Float last;
+    private Integer still;
 
     public IndividualWork() {
     }
@@ -48,5 +53,29 @@ public class IndividualWork implements Serializable {
     public boolean runsOn(java.time.LocalDate day) {
         return day != null && (start == null || !day.isBefore(start.toLocalDate()))
                 && (until == null || day.isBefore(until.toLocalDate()));
+    }
+
+    public Float getBase() {
+        return base;
+    }
+
+    public void setBase(Float base) {
+        this.base = base;
+    }
+
+    public Float getLast() {
+        return last;
+    }
+
+    public void setLast(Float last) {
+        this.last = last;
+    }
+
+    public int getStill() {
+        return still != null ? still : 0;
+    }
+
+    public void setStill(int still) {
+        this.still = still;
     }
 }
