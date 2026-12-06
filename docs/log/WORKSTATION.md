@@ -1655,3 +1655,5 @@
 
 - 2026-12-05 · DONE · ES-LEVERS · merged (23 fragments x sp_sp/sp_la/en_us) · CLAIM · ES-OLD (~30 older fragments, ~400 keys)
 - 2026-12-05 · NOTE · ARG-PLAY-4 researched (producer asked): Argentine football money was always pesos m$n, never a hard currency, until modern dollar-indexed contracts; recommendation pesos m$n + gold-premium era fact; R-ARG-GOLD posted
+
+- 2026-12-05 · DONE · ES-OLD · merged (30 fragments, 360 keys, no fragment English-only now); PM: W-06/W-13 Spanish drop the feminine article before the body name {0}
