@@ -13,7 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DEPTH-INDIV (individual training on TR-2) | WORKSTATION | `ws/DEPTH-INDIV` | 2026-12-05 |
 | DEPTH-PRESS (press relations + committee motions) | WORKSTATION | `ws/DEPTH-PRESS` | 2026-12-05 |
 | ARG-PLAY-2 (Argentina: engine season windows on the calendar year) | WORKSTATION | `ws/ARG-PLAY-2` | 2026-12-05 |
-| ES-LEVERS Spanish (sp_sp, sp_la) for SCOT-PRO, SCOT-PRO2, VOTE-91 fragments | WORKSTATION | `ws/ES-LEVERS` | 2026-12-05 |
+| ES-OLD Spanish for the ~30 older en_uk fragments still English-only | WORKSTATION | `ws/ES-OLD` | 2026-12-05 |
 | ELECT-92 Season 4 lever: 1892 League expansion / Second Division election campaign (canvass, AI clubs too) | WORKSTATION | `ws/ELECT-92` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
