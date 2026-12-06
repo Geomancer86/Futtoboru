@@ -70,6 +70,8 @@ public final class Signings {
     public static final String TOO_YOUNG = "too_young";
     public static final String WAITING = "waiting";
     public static final String NO_PROFESSIONALS = "no_professionals";
+    /** ARG-PLAY-3 (D71 Q4): the club's body is strictly amateur: no paid terms */
+    public static final String AMATEUR_BODY = "amateur_body";
     public static final String VOTED_DOWN = "voted_down";
     /** RULE-WAGE: a wage above the League's maximum wage; nothing sent */
     public static final String OVER_CAP = "over_cap";
@@ -207,7 +209,7 @@ public final class Signings {
     public static Offer draft(SaveGame game, Club club, Player p, LocalDateTime now) {
         LocalDate day = now.toLocalDate();
         ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
-        boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0;
+        boolean pro = Registrations.professionalsAllowed(game, club, day) && band.getSeasonWageMax().signum() > 0;
         Offer o = new Offer(club.getId(), p.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
         int mid = (ContractBand.shillings(band.getSeasonWageMin()) + ContractBand.shillings(band.getSeasonWageMax())) / 2;
         o.setWeeklyPence(Math.max(MIN_ASK_SHILLINGS, mid) * 12);
@@ -339,6 +341,9 @@ public final class Signings {
         }
         if (offer.isPaid() && !Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
+        }
+        if (offer.isPaid() && !Registrations.professionalsAllowed(game, club, day)) {
+            return AMATEUR_BODY; // ARG-PLAY-3: the body is strictly amateur (no wages)
         }
         if (offer.isPaid() && WageCap.over(Shortlists.pounds(offer.getWeeklyPence()), wageCap(game, club, day))) {
             return OVER_CAP; // RULE-WAGE: the League's rule, before any vote; nothing is stored
@@ -521,6 +526,7 @@ public final class Signings {
         answerDue(game, now, root);
         Poaching.daily(game, now, root);
         ScotchProfessors.daily(game, now, root); // SCOT-PRO: men sent north for a Scot before 1893
+        AmateurismoMarron.daily(game, now, root); // ARG-PLAY-3: money or a job under the table (amateur bodies)
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
             withdrawStale(game, now);
             WatchTrips.daily(game, now, root);
@@ -705,7 +711,7 @@ public final class Signings {
             Player best = ranked.get(0);
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
             Offer last = lastOffer(game, club.getId(), best.getId());
-            boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0
+            boolean pro = Registrations.professionalsAllowed(game, club, day) && band.getSeasonWageMax().signum() > 0
                     && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
                     && !gentleman(game, best);
             int s = 0;

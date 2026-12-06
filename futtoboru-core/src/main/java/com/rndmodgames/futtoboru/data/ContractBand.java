@@ -158,6 +158,20 @@ public class ContractBand {
         return b;
     }
 
+    /**
+     * ARG-PLAY-3 (D71 Q4): a copy of this band under a strictly amateur body: no professionals, no wage, no summer
+     * pay; the expenses and squad sizes stay. The band itself is static data and is never changed.
+     */
+    public ContractBand amateurOnly() {
+        if (professionalShare == 0 && seasonWageMax.signum() == 0 && summerWageMax.signum() == 0) {
+            return this;
+        }
+        ContractBand b = cappedAt(BigDecimal.ZERO);
+        b.professionalShare = 0;
+        b.summerPayShare = 0;
+        return b;
+    }
+
     public String getStanding() {
         return standing;
     }

@@ -88,6 +88,8 @@ public class DatabaseLoader {
     private HashMap<String, Competition> competitionsByDataId = new HashMap<>();
     private HashMap<String, Authority> authoritiesByDataId = new HashMap<>();
     private HashMap<String, String> competitionAuthorities = new HashMap<>(); // MC-03: competition data id -> authority id
+    /** ARG-PLAY-3 (D71 Q4): authority data id -> the day its strict amateurism ends (authorities.json amateurUntil) */
+    private HashMap<String, java.time.LocalDate> authorityAmateurUntil = new HashMap<>();
     /** SCO-1890: the leagues founded during the game (competitions.json {@code founded} + {@code founders}) */
     private List<com.rndmodgames.futtoboru.system.data.FoundedLeague> foundedLeagues = new ArrayList<>();
     /** SCO-1890: the founders' squads, built after the start world (their own date, ids after every start id) */
@@ -474,6 +476,7 @@ public class DatabaseLoader {
         authorities = new ArrayList<>();
         authoritiesByDataId = new HashMap<>();
         competitionAuthorities = new HashMap<>();
+        authorityAmateurUntil = new HashMap<>();
         foundedLeagues = new ArrayList<>();
         laterSquadSeasons = new ArrayList<>();
         laterClubs = new HashSet<>();
@@ -592,6 +595,9 @@ public class DatabaseLoader {
             if (r.str("parent", null) != null) {
                 parents.put(r.str("id"), r.str("parent"));
             }
+            if (r.str("amateurUntil", null) != null) { // ARG-PLAY-3: strict amateurism (no wages, fees, retain)
+                authorityAmateurUntil.put(r.str("id"), LocalDateTime.parse(r.str("amateurUntil")).toLocalDate());
+            }
             authorities.add(authority);
             authoritiesByDataId.put(authority.getDataId(), authority);
             if (mainAuthority == null) {
@@ -647,6 +653,39 @@ public class DatabaseLoader {
     /** FIX-DIV3: the authority id of a competition (competitions.json {@code authority}), or null. */
     public String getCompetitionAuthority(String competitionDataId) {
         return competitionDataId == null ? null : competitionAuthorities.get(competitionDataId);
+    }
+
+    /**
+     * ARG-PLAY-3 (D71 Q4): the first day an authority allows professionals again, when it is a strictly amateur body
+     * (authorities.json {@code amateurUntil}); null for a body with no such rule (England's).
+     */
+    public java.time.LocalDate getAmateurUntil(String authorityDataId) {
+        return authorityDataId == null ? null : authorityAmateurUntil.get(authorityDataId);
+    }
+
+    /**
+     * ARG-PLAY-3: the strictly amateur authorities of a country (data ids, in file order): the bodies that govern a
+     * club of that country outside any league (before its league is formed).
+     */
+    public List<String> getAmateurAuthoritiesOf(String countryDataId) {
+        List<String> out = new ArrayList<>();
+        for (Authority a : authorities) {
+            if (a.getDataId() != null && authorityAmateurUntil.containsKey(a.getDataId()) && a.getCountry() != null
+                    && countryDataId != null && countryDataId.equals(a.getCountry().getDataId())) {
+                out.add(a.getDataId());
+            }
+        }
+        return out;
+    }
+
+    /** ARG-PLAY-3: true when a strictly amateur body of the country allows no professionals on {@code day} */
+    private boolean strictAmateurCountry(String countryDataId, java.time.LocalDate day) {
+        for (String id : getAmateurAuthoritiesOf(countryDataId)) {
+            if (day.isBefore(authorityAmateurUntil.get(id))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** MC-01 (D58): an authority by its id in authorities.json, or null. */
@@ -1564,6 +1603,10 @@ public class DatabaseLoader {
             // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
             band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
                     com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
+            // ARG-PLAY-3 (D71 Q4): a club under a strictly amateur body starts with members only, no wages
+            if (club.getCountry() != null && strictAmateurCountry(club.getCountry().getDataId(), start.toLocalDate())) {
+                band = band.amateurOnly();
+            }
             Map<Player, String> placeholders = new LinkedHashMap<>();
             // RAT-E5 (D62): a squad with any evidence-scored entry (R) gives its unrated men the c = 0 prior, not the coin
             boolean evidencePack = ratings.values().stream().anyMatch(x -> x.r() != null);

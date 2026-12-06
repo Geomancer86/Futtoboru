@@ -192,6 +192,12 @@ public class CandidatesScreenTable extends VisTable {
         top.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
         this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
+        // ARG-PLAY-3: under a strictly amateur body (the AAFL), money or a clerkship slipped to a man of a rival club
+        VisTable marron = MarronCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
+                this::updateDynamicComponents);
+        if (marron != null) {
+            this.add(marron).left().padBottom(UiTheme.space("sm")).row();
+        }
         // SCOT-PRO: with a Scottish region, an English club may lure a man of a Scottish club south (before 1893)
         if ("scotland".equals(region.country())) {
             VisTable scots = ScotchProfessorsCard.card(save, currentClub, save.getGameDate(),

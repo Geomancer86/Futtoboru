@@ -269,6 +269,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
     /** SCOT-PRO: men sent north to lure a Scot south before 1893 (engine/recruitment/ScotchProfessors). Optional. */
     private List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> scotchApproaches = new ArrayList<>();
+    /** ARG-PLAY-3: "amateurismo marron" cases: money or a job slipped to a man under an amateur body. Optional. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.UnderTheTable> underTheTable = new ArrayList<>();
     /** SCOT-PRO2: the committee's letter pointing at the Scots has been sent (once per career). Optional. */
     private Boolean scotchPointerSent;
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
@@ -811,6 +813,14 @@ public class SaveGame implements Serializable {
         this.scotchPointerSent = sent ? Boolean.TRUE : null;
     }
 
+    /** @return the ARG-PLAY-3 under-the-table cases (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.UnderTheTable> getUnderTheTable() {
+        if (underTheTable == null) {
+            underTheTable = new ArrayList<>();
+        }
+        return underTheTable;
+    }
+
     /** @return the SCOT-PRO approaches to Scots (never null) */
     public List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> getScotchApproaches() {
         if (scotchApproaches == null) {
@@ -1261,4 +1271,4 @@ public class SaveGame implements Serializable {
         }
         return result;
     }
-}
+}

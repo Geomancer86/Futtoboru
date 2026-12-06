@@ -429,5 +429,36 @@
       "https://en.wikipedia.org/wiki/Amateur_Football_Association"
     ],
     "notes": "Formed May 1906 in London as the Amateur Football Defence Council, renamed Amateur Football Defence Federation September 1906, reconstituted as the AFA on 7 July 1907 (founded stores the 1907 date; the 1906 start is in this note). Renamed Alliance April 1934. Tried to join FIFA, not admitted; co-founded the UIAFA in March 1909. 'A county football association in England' (not geographical). Parent from 1914 is the FA; whether it was a member before 1907 is not printed."
+  },
+  {
+    "id": "argentine-association-football-league-1891",
+    "name": "Argentine Association Football League (1891)",
+    "shortName": "AAFL 1891",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1891-01-01T00:00:00",
+    "dissolved": "1892-01-01T00:00:00",
+    "amateurUntil": "1892-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "ARG-PLAY-3 (D71 Q4). Founded: only \"1891\" is printed, the first day of that period is stored. The first league of Argentina ran the 1891 championship only and lapsed after it (dissolved stores the year after); a different body from the 1893 league of the same name. Amateur for its whole life (amateurUntil = its end)."
+  },
+  {
+    "id": "argentine-association-football-league",
+    "name": "Argentine Association Football League",
+    "shortName": "AAFL",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1893-02-21T00:00:00",
+    "amateurUntil": "1931-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names not stored). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
   }
 ]

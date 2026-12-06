@@ -167,7 +167,7 @@ public final class Poaching {
             if (human && !open(game, own).isEmpty()) {
                 continue; // one approach at a time to the player's club
             }
-            Integer fee = fee(rival, p, offered * 12, day, root);
+            Integer fee = fee(game, rival, own, p, offered * 12, day, root);
             if (fee != null && fee < 0) {
                 continue; // RULE-FEE: it could not pay a fee for him on top of his wage
             }
@@ -218,7 +218,13 @@ public final class Poaching {
      * fee, and no draw), -1 when it cannot pay one.
      */
     static Integer fee(Club rival, Player p, int weeklyPence, LocalDate day, RandomSource root) {
-        if (!TransferFees.retainAndTransfer(day)) {
+        return fee(null, rival, null, p, weeklyPence, day, root);
+    }
+
+    static Integer fee(SaveGame game, Club rival, Club own, Player p, int weeklyPence, LocalDate day,
+            RandomSource root) {
+        // ARG-PLAY-3: no fee where either club's body is strictly amateur (no transfer fees under amateurism)
+        if (!TransferFees.retainAndTransfer(game, own, day) || !TransferFees.retainAndTransfer(game, rival, day)) {
             return null;
         }
         int fee = TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
@@ -302,7 +308,7 @@ public final class Poaching {
             if (!canPay(game, club, offered, day)) {
                 continue; // S-02: a club that could never pay him does not ask
             }
-            Integer fee = fee(club, p, offered * 12, day, root);
+            Integer fee = fee(game, club, mine, p, offered * 12, day, root);
             if (fee != null && fee < 0) {
                 continue; // RULE-FEE: nor one that could not pay the fee for him
             }

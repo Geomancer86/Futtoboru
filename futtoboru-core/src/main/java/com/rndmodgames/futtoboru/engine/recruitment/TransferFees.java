@@ -71,6 +71,19 @@ public final class TransferFees {
         return r.has(PARAM_RETAIN) && r.getBoolean(PARAM_RETAIN);
     }
 
+    /**
+     * ARG-PLAY-3 (D71 Q4): the same for one club: never under a strictly amateur body ({@code Amateurism}), whose men
+     * are members free to leave, whatever the English rule of the day says.
+     */
+    public static boolean retainAndTransfer(com.rndmodgames.futtoboru.system.SaveGame game, Club club, LocalDate day) {
+        return retainAndTransfer(day) && !com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day);
+    }
+
+    /** ARG-PLAY-3: the rollover rule for one club (never under a strictly amateur body) */
+    public static boolean holdsAtRollover(com.rndmodgames.futtoboru.system.SaveGame game, Club club, int season) {
+        return retainAndTransfer(game, club, ContractCalendar.seasonEnd(season).toLocalDate().plusDays(1));
+    }
+
     /** @return true when a League man retained at the rollover closing {@code season} is held by his club */
     public static boolean holdsAtRollover(int season) {
         return retainAndTransfer(ContractCalendar.seasonEnd(season).toLocalDate().plusDays(1));

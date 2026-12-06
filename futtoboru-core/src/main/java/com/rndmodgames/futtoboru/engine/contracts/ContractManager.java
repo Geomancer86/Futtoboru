@@ -809,8 +809,14 @@ public class ContractManager {
 
     /** RULE-FEE: true when {@code club} holds the men it retains at the rollover closing {@code season} (a League club, from 1893-94) */
     public static boolean retainsAtRollover(SaveGame g, Club club, int season) {
-        return com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season) && g != null
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(g, club, season) && g != null
                 && club != null && ContractBand.LEAGUE.equals(leagueStanding(g, club, season + 1, true));
+    }
+
+    /** ARG-PLAY-3 (D71 Q4): true when the club's body is strictly amateur at the rollover closing {@code season} */
+    static boolean amateurRollover(SaveGame g, Club club, int season) {
+        return com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
+                ContractCalendar.seasonEnd(season).toLocalDate().plusDays(1));
     }
 
     /** He leaves the club: off its squad and its books, into the free-agent pool. */
@@ -1332,6 +1338,11 @@ public class ContractManager {
         String standing = leagueStanding(g, club, season, false);
         ContractBand band = ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
                 club != null ? club.getDataId() : null, standing);
+        // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
+        if (club != null && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
+                ContractCalendar.nextSeasonStart(season - 1).toLocalDate())) {
+            return band.amateurOnly();
+        }
         // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
         return ContractBand.LEAGUE.equals(band.getStanding()) ? WageCap.capped(band, WageCap.forStanding(standing, season))
                 : band;
@@ -1581,7 +1592,9 @@ public class ContractManager {
         String deadline = formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
         String body = LanguageModLoader.format("contracts_retained_list_body", deadline, next)
                 // CARRY-93: the era's word on this rollover (1 May 1893 is still free: retain and transfer from 1 Sep)
-                + (!com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season)
+                + (amateurRollover(g, club, season) ? "\n\n" + LanguageModLoader.format(
+                        "contracts_retained_list_amateur", com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(g, club))
+                        : !com.rndmodgames.futtoboru.engine.recruitment.TransferFees.holdsAtRollover(season)
                         ? "\n\n" + LanguageModLoader.getValue("contracts_retained_list_free") : "");
         letter(club, MESSAGE_RETAINED_LIST, LanguageModLoader.format("contracts_retained_list_title", next), body, true,
                 ContractCalendar.seasonEnd(season).toLocalDate());
