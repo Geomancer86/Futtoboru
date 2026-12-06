@@ -3440,5 +3440,33 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
     ]
+  },
+  {
+    "season": "1939",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "nacional-uruguay",
+      "racing-club-montevideo"
+    ],
+    "reason": "Round 13 Nacional v Racing is printed as awarded to Racing (originally 6-1; Nacional fielded an ineligible player), so its row has no goals. The printed table equals the other rows plus that 6-1 (Nacional GF 60 GA 17, Racing GF 28 GA 45; rows alone give Nacional 54-16, Racing 27-39); W/D/L and points equal the rows with the match counted as a Racing win. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru39.html",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1940",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "montevideo-wanderers-uruguay",
+      "curcc"
+    ],
+    "reason": "Round 12 prints Montevideo Wanderers 3-9 Penarol (re-read verbatim). With that row Wanderers have 9W 7L GA 31 and Penarol 11W 7L GF 63; the printed table gives Wanderers 10W 6L GA 22 and Penarol 10W 8L GF 54, which fits a 3-0 Wanderers win (a misprint of the score in the round list or the table). Row and table kept as printed, neither chosen.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru40.html",
+      "https://www.rsssf.org/tablesu/uruhist.html"
+    ],
+    "kind": "conflict"
   }
 ]

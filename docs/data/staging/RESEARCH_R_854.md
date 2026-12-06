@@ -14,3 +14,12 @@ No new clubs: every id exists in staging clubs.json (Penarol = `curcc`). No ids 
 
 ## Not found / next
 Dates for every round 1936-40 (club pages, es Wikipedia season pages); the 1937 Defensor-Racing line; the 1940 round-12 score from a second source; the intermedia/Segunda tables for these seasons.
+
+## Fold (R-854, 2026-12-05)
+- `incoming/R-854/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1936/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
