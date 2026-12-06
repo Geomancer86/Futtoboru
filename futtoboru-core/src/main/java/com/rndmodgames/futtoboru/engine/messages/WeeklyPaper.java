@@ -1198,13 +1198,17 @@ public final class WeeklyPaper {
 
     // ------------------------------------------------------------------------------------------------ abroad (ARG-AI)
 
-    /** ARG-AI: the week's results of a league played abroad in the background (AI only), and its champions when it ended. */
+    /**
+     * ARG-AI: the week's results of the leagues played abroad in the background (AI only), and their champions when a
+     * season ended; W65-06: every running league of the foreign manifest, one cap on the result lines across them.
+     */
     private void abroad(StringBuilder out, LocalDate from) {
-        if (!com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.runs(game)) {
+        List<String> leagues = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.running(game);
+        if (leagues.isEmpty()) {
             return;
         }
         long seed = game.getSeed() == null ? 0L : game.getSeed();
-        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(seed, from, monday,
+        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
                 key -> t(key));
         if (lines.isEmpty()) {
             return;
