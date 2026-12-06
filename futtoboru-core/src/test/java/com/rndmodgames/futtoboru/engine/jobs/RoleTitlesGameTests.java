@@ -54,13 +54,18 @@ class RoleTitlesGameTests extends BaseTest {
         assertEquals("Secretary-manager", RoleTitles.postName(game, wolves, secretary));
         Profession trainer = DatabaseLoader.getInstance().getProfessionByDataId(Profession.TRAINER);
         assertEquals(trainer.getName(), RoleTitles.postName(game, wolves, trainer), "other posts keep their name");
-        // the same club before its sourced date reads as the lower rung
+        // the same club before its sourced date reads as the lower rung (MGR-03b: once it has not latched the higher)
         LocalDateTime today = game.getGameDate();
+        String latched = wolves.getRung();
+        assertEquals("secretary-manager", latched, "MGR-03b: Wolves latched their rung");
         game.setGameDate(LocalDateTime.of(1885, 7, 1, 12, 0));
         try {
+            assertEquals("Secretary-manager", RoleTitles.postName(game, wolves, secretary), "the latch never steps back");
+            wolves.setRung(null);
             assertEquals("Secretary", RoleTitles.postName(game, wolves, secretary));
         } finally {
             game.setGameDate(today);
+            wolves.setRung(latched);
         }
     }
 
@@ -69,7 +74,7 @@ class RoleTitlesGameTests extends BaseTest {
         Person owner = game.getOwner();
         Club mine = game.getCurrentClub();
         assertEquals(RoleTitles.shown(game, mine), PersonDisplay.postName(owner, owner, game));
-        Person wolvesMan = StaffRoles.secretaryOf(game, wolves);
+        Person wolvesMan = StaffRoles.topPostOf(game, wolves);
         assertNotNull(wolvesMan, "Wolves have a man in their top post");
         assertEquals("Secretary-manager", PersonDisplay.postName(wolvesMan, owner, game), "AI clubs read the same (D31)");
         Person trainer = StaffRoles.trainerOf(game, wolves);

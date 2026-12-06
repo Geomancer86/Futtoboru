@@ -112,6 +112,22 @@ public class Person implements Serializable {
     /** CAREER-12: since when he has had no post (first seen); optional */
     private LocalDateTime joblessSince;
 
+    /**
+     * MGR-03b (D73, MANAGER_CAREER §6): the title his engagement as a club's top post names, a ladder rung
+     * ({@code secretary}, {@code secretary-manager}, {@code manager}): his club's rung when he took the post (an old
+     * save's {@code manager} loads as {@code secretary-manager}). It changes only by a new engagement (MGR-07's letter
+     * later). Optional: null for a man who never held a top post.
+     */
+    private String contractTitle;
+
+    public String getContractTitle() {
+        return contractTitle;
+    }
+
+    public void setContractTitle(String contractTitle) {
+        this.contractTitle = contractTitle;
+    }
+
     public Long getPredecessorId() {
         return predecessorId;
     }

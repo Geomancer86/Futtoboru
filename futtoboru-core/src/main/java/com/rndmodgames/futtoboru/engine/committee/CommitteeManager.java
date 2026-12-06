@@ -25,7 +25,6 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
-import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
@@ -228,7 +227,8 @@ public final class CommitteeManager {
     /**
      * BUG-11: the man the committee judges, the club's secretary: the player at his own club, whatever his post is
      * called (a new career's secretary; an old save's manager or director); an AI club's secretary (R-09: every club
-     * has one; a job-market manager is not judged).
+     * has one). MGR-03b: the club's top post ({@code StaffRoles.topPostOf}), so while the secretary's post is empty
+     * an old save's manager (a secretary-manager) is judged.
      *
      * @return his id, or null (nobody to judge: the day after a dismissal)
      */
@@ -237,8 +237,8 @@ public final class CommitteeManager {
         if (owner != null && owner.getId() != null && club == game.getCurrentClub()) {
             return owner.getId();
         }
-        Profession post = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
-        return post != null && post.getId() != null ? club.getStaffId(post.getId()) : null;
+        Person top = com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club);
+        return top != null ? top.getId() : null;
     }
 
     // ------------------------------------------------------------------------------------------ the committee

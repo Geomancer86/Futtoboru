@@ -338,7 +338,7 @@ public class MatchSimulator {
     static java.util.function.ToDoubleFunction<com.rndmodgames.futtoboru.data.Club> roomShift(
             com.rndmodgames.futtoboru.system.SaveGame game) {
         return club -> game == null ? 0 : com.rndmodgames.futtoboru.engine.career.DressingRoom.adherenceShift(
-                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club));
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club));
     }
 
     /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */

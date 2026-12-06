@@ -356,6 +356,8 @@ public class ClubStaffManager {
             !person.getPrimaryProfession().getId().equals(profession.getId())) {
             person.setPrimaryProfession(profession);
         }
+        // MGR-03b: a man taking a club's top post is engaged under the club's rung today (player and AI alike)
+        com.rndmodgames.futtoboru.engine.club.TopPost.engaged(currentGame, club, profession, person);
 
         if (Profession.SECRETARY.equals(profession.getDataId())) {
             // CAREER-05: his old ways: the side starts nearer a style he has run

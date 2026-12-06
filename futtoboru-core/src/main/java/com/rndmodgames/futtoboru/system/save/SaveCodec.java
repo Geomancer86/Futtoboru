@@ -84,9 +84,13 @@ public final class SaveCodec {
      * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02;
      * 8: the game holds its governing bodies ({@code game.bodies}, the main authority first), C2-04;
      * 9: clubs have a {@code bookCurrency} and their books are written in it (an Argentine club's in pesos m$n), the
-     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05).
+     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05;
+     * 10: a club's committee wage band is in its book money, ECO-11;
+     * 11: clubs have an optional latched {@code rung} and a top post's person a {@code contractTitle}; an older save's
+     * {@code manager} loads as a secretary-manager and every club latches its rung on load
+     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b).
      */
-    public static final int SAVE_VERSION = 10;
+    public static final int SAVE_VERSION = 11;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
@@ -163,6 +167,8 @@ public final class SaveCodec {
         SavePruning.beforeSave(game);
         // ECO-05: every club keeps its books in a money (the player's and the AI's, D31)
         com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(game.getAllClubs(), game.getGameDate());
+        // MGR-03b: the same latch and titles the load gives, so save -> load -> save is identical
+        com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
         Writing w = collect(game);
         Json json = w.json;
 
@@ -549,6 +555,9 @@ public final class SaveCodec {
                         loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
                 // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
+                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
+                // top post gets his title (a current save has them already: the load stays idempotent)
+                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
                 // (a save the day loop kept up to date has none: the load stays idempotent)
                 if (loaded.getSeed() != null && loaded.getGameDate() != null) {

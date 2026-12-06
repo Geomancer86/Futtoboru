@@ -125,13 +125,13 @@ class CareerLanguagesTests extends BaseTest {
     void anAiClubOfTheSameRulesHiresAnInterpreterWhenItCanPay() {
         Club ai = null;
         for (Club c : game.getAllClubs()) {
-            if (c != mine && CareerLanguages.secretaryOf(game, c) != null) {
+            if (c != mine && CareerLanguages.topPostOf(game, c) != null) {
                 ai = c;
                 break;
             }
         }
         assertNotNull(ai, "an AI club has a secretary");
-        Person sec = CareerLanguages.secretaryOf(game, ai);
+        Person sec = CareerLanguages.topPostOf(game, ai);
         sec.setLanguages(new ArrayList<>());
         speaks(sec, "english", 4);
         ai.setClubBalance(new BigDecimal("500"));
@@ -206,12 +206,12 @@ class CareerLanguagesTests extends BaseTest {
     void anAiSecretaryAbroadLearnsToo() {
         Club ai = null;
         for (Club c : game.getAllClubs()) {
-            if (c != mine && CareerLanguages.secretaryOf(game, c) != null) {
+            if (c != mine && CareerLanguages.topPostOf(game, c) != null) {
                 ai = c;
                 break;
             }
         }
-        Person sec = CareerLanguages.secretaryOf(game, ai);
+        Person sec = CareerLanguages.topPostOf(game, ai);
         ai.setCountry(country("germany"));
         sec.setLanguages(new ArrayList<>());
         speaks(sec, "english", 4);

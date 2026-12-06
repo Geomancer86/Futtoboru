@@ -48,7 +48,7 @@ class SecretarySalaryTests extends BaseTest {
         assertEquals(0, ours.calculateTotal().compareTo(ours.getTotalExpenses()), "in the week's total");
 
         Club bolton = DatabaseLoader.getInstance().getClubByDataId("bolton-wanderers");
-        assertNotNull(StaffRoles.secretaryOf(game, bolton));
+        assertNotNull(StaffRoles.topPostOf(game, bolton));
         ClubExpenses theirs = calculator.calculateWeeklyExpenses(bolton, week);
         assertTrue(theirs.getSecretaryWage().signum() > 0, "an AI club's secretary is paid too (D31)");
         BigDecimal share = BigDecimal.valueOf(ClubEconomies.of(game, bolton, week.toLocalDate()).getOverheads());

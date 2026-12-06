@@ -936,7 +936,7 @@ public class ContractManager {
             regular = f.clubMatches() >= com.rndmodgames.futtoboru.engine.career.DressingRoom.REGULAR_MIN_MATCHES
                     && f.picked() >= f.clubMatches() * com.rndmodgames.futtoboru.engine.career.DressingRoom.REGULAR_SHARE;
         }
-        com.rndmodgames.futtoboru.engine.career.DressingRoom.retained(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(g, club), retained, fair,
+        com.rndmodgames.futtoboru.engine.career.DressingRoom.retained(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(g, club), retained, fair,
                 c.getAnswer() == PlayerContract.Answer.ACCEPTED, regular, day);
     }
 

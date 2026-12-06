@@ -52,7 +52,7 @@ class ScreensReadOnlyTests extends BaseTest {
 
         // what Club info reads
         StaffRoles.trainerOf(game, game.getCurrentClub());
-        StaffRoles.secretaryOf(game, game.getCurrentClub());
+        StaffRoles.topPostOf(game, game.getCurrentClub());
         // what Candidates reads
         var men = CandidatePools.inRegion(game, CandidatePools.regionOf(game.getCurrentClub()).dataId());
         assertFalse(men.isEmpty());

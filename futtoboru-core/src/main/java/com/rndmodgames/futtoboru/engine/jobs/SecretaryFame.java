@@ -14,6 +14,9 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * dice, so no random stream changes. Inputs: the league finish against the committee's target, a title, the cup
  * ties against what was expected, the books, the years in the post and the size of the club (a bigger club's step
  * counts more); a dismissal takes a fixed drop. Every number is a placeholder (D30).
+ *
+ * <p>MGR-03b (D73): the man judged is the club's top post (the committee's judged man,
+ * {@code CommitteeManager.judgedId} over {@code StaffRoles.topPostOf}), whatever its rung calls it: a secretary, a secretary-manager, a manager.
  */
 public final class SecretaryFame {
 
