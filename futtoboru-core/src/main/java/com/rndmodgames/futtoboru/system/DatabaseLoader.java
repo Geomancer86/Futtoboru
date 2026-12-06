@@ -610,9 +610,11 @@ public class DatabaseLoader {
             }
             // ARG-PLAY-3: strict amateurism (no wages, fees, retain). SCOT-PLAY-1: a body marked amateurStartOnly (the
             // SFA) holds it only in a career whose start season plays its country (a Scotland 1890-91 start); where the
-            // country enters later as background (the Scots of an English 1888 start) its clubs keep their old rules
-            if (r.str("amateurUntil", null) != null
-                    && (!r.bool("amateurStartOnly", false) || startPlays(data, r.ref("country")))) {
+            // country enters later as background (the Scots of an English 1888 start) its clubs keep their old rules.
+            // SCOT-PLAY-2: ... unless its clubs enter this career later (the Scottish League's founders and the
+            // league-less Scots arrive on 30 April 1890 in an 1888 or 1889 start): they come in under their body's rule
+            if (r.str("amateurUntil", null) != null && (!r.bool("amateurStartOnly", false)
+                    || startPlays(data, r.ref("country")) || entersLater(data, r.ref("country")))) {
                 authorityAmateurUntil.put(r.str("id"), LocalDateTime.parse(r.str("amateurUntil")).toLocalDate());
             }
             if (r.str("dissolved", null) != null) { // ARG-PLAY-7: its league lapses (the 1891 Argentine league)
@@ -731,6 +733,23 @@ public class DatabaseLoader {
         return start.refs("countries").contains(country)
                 || start.has("startCountries") && start.refs("startCountries").contains(country)
                 || data.playsCountry(start, country);
+    }
+
+    /**
+     * SCOT-PLAY-2: true when clubs of {@code country} enter this career after its start ({@link GameData#laterClubs}:
+     * the founders of a league founded after the start season begins, the Scots of an 1888-89 or 1889-90 start).
+     */
+    static boolean entersLater(GameData data, String country) {
+        if (data == null || data.startSeason() == null || country == null) {
+            return false;
+        }
+        for (String club : data.laterClubs(data.startSeason())) {
+            DataRecord r = data.get(GameData.CLUB, club);
+            if (r != null && country.equals(r.ref("country"))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** MC-01 (D58): an authority by its id in authorities.json, or null. */

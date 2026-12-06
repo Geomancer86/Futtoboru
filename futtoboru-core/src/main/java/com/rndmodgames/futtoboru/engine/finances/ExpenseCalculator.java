@@ -172,6 +172,9 @@ public class ExpenseCalculator {
         // Player wages (v1.0: from PlayerContract system)
         expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
                 calculatePlayerWages(club, gameDate), level)); // CRAM-POLISH: wages follow the price level
+        // SCOT-PLAY-2: a strictly amateur Scottish club's expenses to its men (broken time, travel), at its policy
+        expenses.setMenExpenses(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.weekly(
+                game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate()));
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match

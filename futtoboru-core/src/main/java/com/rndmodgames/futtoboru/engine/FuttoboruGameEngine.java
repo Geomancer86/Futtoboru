@@ -1425,6 +1425,9 @@ public class FuttoboruGameEngine {
             if (budgetManager != null) {
                 budgetManager.afterBooking(club, expenses, currentDate);
             }
+            // SCOT-PLAY-2: the men paid expenses feel the club's policy
+            com.rndmodgames.futtoboru.engine.era.AmateurExpenses.afterBooking(gameInstance.getCurrentGame(), club,
+                    expenses.getMenExpenses());
             // BUG-09: one snapshot a week for every club
             com.rndmodgames.futtoboru.engine.finances.FinancialSnapshots.weekly(club, expenses, currentDate);
         }

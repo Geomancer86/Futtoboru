@@ -429,6 +429,7 @@ public final class SavePruning {
         month.setStadiumRent(month.getStadiumRent().add(e.getStadiumRent()));
         month.setOtherExpenses(month.getOtherExpenses().add(e.getOtherExpenses()));
         month.setInterestExpenses(month.getInterestExpenses().add(e.getInterestExpenses()));
+        month.setMenExpenses(month.getMenExpenses().add(e.getMenExpenses())); // SCOT-PLAY-2
         month.setSubscriptions(month.getSubscriptions().add(e.getSubscriptions()));
         month.setOtherIncome(month.getOtherIncome().add(e.getOtherIncome()));
         if (e.getPeriodStart().isBefore(month.getPeriodStart())) {
@@ -453,6 +454,7 @@ public final class SavePruning {
         m.setStadiumRent(zeroed(m.getStadiumRent()));
         m.setOtherExpenses(zeroed(m.getOtherExpenses()));
         m.setInterestExpenses(zeroed(m.getInterestExpenses()));
+        m.setMenExpenses(zeroed(m.getMenExpenses()));
         m.setSubscriptions(zeroed(m.getSubscriptions()));
         m.setOtherIncome(zeroed(m.getOtherIncome()));
         m.setTotalExpenses(zeroed(m.getTotalExpenses()));
