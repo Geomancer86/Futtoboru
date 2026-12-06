@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "conflict",
+  "season": "1956",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "portuguesa-sao-paulo",
+   "ec-taubate"
+  ],
+  "reason": "The Serie Azul section prints Taubate 2-2 Corinthians on 21 Nov 1956 although Taubate and Corinthians also meet on 14 Oct and 23 Dec, and prints only one Corinthians-Portuguesa match (4 Nov) where every other pair meets twice. The printed Serie Azul table (Portuguesa 18 played, 5 W 5 D 8 L, 23-29; Taubate 18 played, 3-5-10, 23-41) and the final classification (Portuguesa 35 played, 15-7-13, 60-55, 37 points; Taubate 35 played, 9-10-16, 45-63, 28 points) fit the rows only if that 21 Nov row is a 2-2 of Portuguesa with Corinthians. The row is staged as printed (Taubate); without it Portuguesa has 34 rows and Taubate 36. No score or side is changed.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1956",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "sao-paulo-futebol-clube"
+  ],
+  "reason": "The printed final classification has Sao Paulo 114 GF and 46 GA; the rows (Torneio de Classificacao 56-24, Serie Azul 56-21, play-off 2-4 against Santos, re-read as printed) give 114 GF and 49 GA. The 4-2 play-off of 3 Jan 1957 is counted in the printed 36 games. pt Wikipedia prints no table. No row is changed.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1956",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "juventus-sao-paulo"
+  ],
+  "reason": "The printed final classification has Juventus 55 GF; the rows (Torneio 32-31, Serie Azul 24-38, both re-read as printed) give 56 GF. No row is changed.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1956",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "sao-bento-sao-caetano-do-sul"
+  ],
+  "reason": "The printed final classification has Sao Bento (SCS) 57 GF; the rows (Torneio 34-24, Serie Azul 25-41, re-read as printed) give 59 GF. No row is changed.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+  ]
+ }
+]

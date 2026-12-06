@@ -1,0 +1,64 @@
+{
+  "id": "1960",
+  "name": "1960 Season",
+  "description": "Staged pack for the 1960 season (calendar-year season): the Rio de Janeiro and Sao Paulo state championships (rules and reference; start state stays 1888-89).",
+  "start": "1960-01-01T04:00:00",
+  "sources": [
+    "http://www.rsssfbrasil.com/tablesr/rj1960.htm"
+  ],
+  "countries": [
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-24",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1960.htm",
+          "notes": "First match printed 1960-07-24 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1960.htm",
+          "notes": "Last match printed 1960-12-18 within the year (latest of the editions; later matches, if any, fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1960.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    }
+  ],
+  "editions": [
+    {
+      "id": "campeonato-carioca-lfrj-1960",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1960 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "america-football-club-rio",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "bangu-athletic-club",
+        "olaria-rio",
+        "canto-do-rio-niteroi",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "madureira-esporte-clube",
+        "sao-cristovao-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1960.htm"
+      ],
+      "notes": "R-877: 12 clubs, 132 rows (1960-07-24 to 1960-12-18); america-football-club-rio champions."
+    }
+  ]
+}
