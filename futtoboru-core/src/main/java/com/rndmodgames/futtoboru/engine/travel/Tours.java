@@ -204,7 +204,7 @@ public final class Tours {
         }
         BigDecimal need = Shortlists.pounds(ai ? (int) Math.round(offer.costPence() * rules.get("tour-ai-reserve-mul"))
                 : offer.costPence());
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         return balance.compareTo(need) < 0 ? Reason.POOR : Reason.NONE;
     }
 

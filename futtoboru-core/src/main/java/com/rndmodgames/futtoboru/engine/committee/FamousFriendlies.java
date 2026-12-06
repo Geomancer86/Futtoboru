@@ -97,7 +97,8 @@ public final class FamousFriendlies {
         if (plan == null) {
             return null;
         }
-        BigDecimal cost = Shortlists.pounds(guaranteePence);
+        // ECO-06: the guarantee in the club's own money, as its balance is
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(guaranteePence));
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         if (balance.compareTo(cost) < 0) {
             return null;
@@ -134,7 +135,8 @@ public final class FamousFriendlies {
                 || !host.getId().equals(match.getHomeClubId())) {
             return;
         }
-        BigDecimal cost = Shortlists.pounds(match.getGuaranteePence());
+        BigDecimal pounds = Shortlists.pounds(match.getGuaranteePence());
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(host, pounds); // ECO-06: as it was booked
         match.setGuaranteePence(null);
         boolean struck = host.getExpensesHistory() != null && host.getExpensesHistory().removeIf(e ->
                 Shortlists.ONE_OFF.equals(e.getPeriodType()) && match.getProposeDateTime() != null
@@ -147,7 +149,7 @@ public final class FamousFriendlies {
             host.setMonthExpenditure(host.getMonthExpenditure().subtract(cost));
         } else {
             // already rolled into a month by a save: handed back as income
-            Shortlists.receive(host, cost, match.getMatchDateTime() != null ? match.getMatchDateTime() : LocalDateTime.now());
+            Shortlists.receive(host, pounds, match.getMatchDateTime() != null ? match.getMatchDateTime() : LocalDateTime.now());
         }
     }
 }

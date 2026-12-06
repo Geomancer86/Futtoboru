@@ -8,7 +8,6 @@ import java.util.List;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
-import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.PressBook;
 import com.rndmodgames.futtoboru.data.SupportersMood;
@@ -16,7 +15,6 @@ import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.club.ClubStature;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.fans.Supporters;
-import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -218,7 +216,7 @@ public final class PressRelations {
         double[] move = rules.move(statement);
         PressBook book = c.press();
         PressBook.Entry e = book.entry(paper.id());
-        Person secretary = StaffRoles.secretaryOf(game, club);
+        Person secretary = StaffRoles.topPostOf(game, club);
         double factor = CraftEffects.pressFactor(secretary, move[0]);
         int delta = (int) Math.round(move[0] * attention(club, rules) * factor);
         if (game != null && secretary == game.getOwner()) {
@@ -308,8 +306,7 @@ public final class PressRelations {
             if (now.getDayOfMonth() > 7) {
                 continue;
             }
-            PoolRegion r = CandidatePools.regionOf(club);
-            Press.Paper own = press.forRegion(r == null ? null : r.dataId());
+            Press.Paper own = WeeklyPaper.paperOf(club, press); // ARG-PLAY-5: the club's country's press
             hearsOf(club, own, rules); // DEPTH-PRESS: every club alike, the player's too
             if (TeamSheets.isManaged(club, game)) {
                 continue;

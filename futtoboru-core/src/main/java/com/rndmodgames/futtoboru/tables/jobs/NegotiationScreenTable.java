@@ -104,7 +104,8 @@ public class NegotiationScreenTable extends VisTable {
         VisTable card = Cards.card();
         // QOL2-U6: the title is the breadcrumb's word; the club and the post are the line under it
         card.add(Cards.heading(LanguageModLoader.getValue("jobs_negotiate_offer"), "heading")).colspan(2).left().row();
-        String post = club != null && profession != null ? club.getName() + " - " + profession.getName()
+        String post = club != null && profession != null ? club.getName() + " - "
+                + com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession)
                 : club != null ? club.getName() : profession != null ? profession.getName() : null;
         if (post != null) {
             card.add(Cards.tinted(post, "text.secondary")).colspan(2).left().padBottom(UiTheme.space("xs")).row();
@@ -141,7 +142,7 @@ public class NegotiationScreenTable extends VisTable {
             buttonsTable.add(button("jobs_submit_counter_offer", UiTheme.style("button.primary"),this::submit));
         } else {
             card.add(Cards.prose(LanguageModLoader.getValue("jobs_no_more_rounds"), "text.secondary")).colspan(2).left()
-                    .width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
+                    .width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm"));
 

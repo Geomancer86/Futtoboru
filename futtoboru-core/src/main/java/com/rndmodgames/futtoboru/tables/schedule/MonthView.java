@@ -111,10 +111,10 @@ final class MonthView {
             left.add(hint).left().padTop(UiTheme.space("xs")).row();
         }
 
-        VisTable page = new VisTable();
-        page.top();
-        page.add(left).top().grow().minWidth(UiTheme.space("none"));
-        page.add(right).top().width(UiTheme.size("schedule.form.w")).padLeft(UiTheme.space("md"));
+        // FIX-FITPANE: the right-hand column moves under the month when the panel is too narrow for both (960x540);
+        // the month's own minimum width counts (a zero minimum let its navigation run past the panel's edge)
+        VisTable page = new com.rndmodgames.futtoboru.ui.SideBySide(left, right, UiTheme.space("md"),
+                UiTheme.size("schedule.form.w"), true);
         return UiScroll.vertical(page);
     }
 

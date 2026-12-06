@@ -291,7 +291,7 @@ public class PlayersListTable extends VisTable {
         if (k.isAmateur()) {
             return LanguageModLoader.getValue("signing_kind_amateur");
         }
-        return k.getWeeklyWage() != null ? Money.format(k.getWeeklyWage()) : "";
+        return k.getWeeklyWage() != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(k, k.getWeeklyWage()) : "";
     }
 
     /** QOL-04: the day his engagement ends; empty for an amateur or an engagement without an end. */

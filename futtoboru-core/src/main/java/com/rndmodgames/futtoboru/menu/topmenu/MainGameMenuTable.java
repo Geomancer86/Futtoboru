@@ -378,12 +378,37 @@ public class MainGameMenuTable extends VisTable {
         Label titleLabel = new WrapLabel(title, skin.headingTextStyle);
         titleLabel.setEllipsis(true);
         names.add(titleLabel).minWidth(UiTheme.size("col.short")).growX().row();
+        ownerLabel = null;
         if (club != null && owner != null) {
-            Label ownerLabel = new WrapLabel(owner, skin.smallDimStyle);
+            ownerLabel = new WrapLabel(ownerLine(owner, com.rndmodgames.futtoboru.engine.club.RoleTitles.shownFor(save,
+                    club, save.getOwner())), skin.smallDimStyle);
+            ownerLabel.setName("topbar-owner");
             ownerLabel.setEllipsis(true);
             names.add(ownerLabel).minWidth(UiTheme.size("col.short")).growX().row();
         }
         identity.add(names).left().growX();
+    }
+
+    /** MGR-03: the owner's line under the club, his name and his post by the club's rung today */
+    private Label ownerLabel;
+
+    /** MGR-03 (D73): "Test Manager, Secretary-manager": the owner and the title of his club's rung */
+    public static String ownerLine(String owner, String title) {
+        return title == null || title.isEmpty() ? owner : LanguageModLoader.format("topbar_owner_title", owner, title);
+    }
+
+    /** MGR-03: the owner line again after a day (his club may have reached a new rung) */
+    private void refreshOwnerLine() {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
+        String owner = save != null ? fullName(save.getOwner()) : null;
+        if (ownerLabel != null && club != null && owner != null) {
+            String line = ownerLine(owner,
+                    com.rndmodgames.futtoboru.engine.club.RoleTitles.shownFor(save, club, save.getOwner()));
+            if (!line.contentEquals(ownerLabel.getText())) {
+                ownerLabel.setText(line);
+            }
+        }
     }
 
     /** DESK-02: the balance and the next fixture, the two facts looked up most often */
@@ -422,7 +447,7 @@ public class MainGameMenuTable extends VisTable {
         }
         java.math.BigDecimal balance = club.getClubBalance();
         balanceLabel.setText(LanguageModLoader.format("topbar_balance",
-                com.rndmodgames.futtoboru.engine.finances.Money.format(balance)));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, balance))); // ECO-06: the books, in the club's own money
         balanceLabel.setColor(UiTheme.color(balance != null && balance.signum() < 0 ? "state.negative" : "text.primary"));
         com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture next =
                 com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextFixture(save, club, save.getGameDate());
@@ -430,13 +455,36 @@ public class MainGameMenuTable extends VisTable {
         if (next == null) {
             fixture = LanguageModLoader.getValue("topbar_no_fixture");
         } else {
-            String opponent = next.opponent() != null ? next.opponent() : LanguageModLoader.getValue("dashboard_opponent_tbd");
+            String opponent = next.opponent() != null ? barName(next.opponent())
+                    : LanguageModLoader.getValue("dashboard_opponent_tbd");
             fixture = LanguageModLoader.format("topbar_next_fixture",
                     com.rndmodgames.localization.GameFormat.date(next.date(), "topbar_date_pattern"), opponent,
                     LanguageModLoader.getValue(next.home() ? "topbar_home" : "topbar_away"));
         }
         fixtureLabel.setText(fixture);
         fixtureLabel.setColor(UiTheme.color(next != null && next.daysUntil() <= 1 ? "state.warning" : "text.secondary"));
+    }
+
+    /** FIX-ARG-MATCHDAY: the longest opponent name the next-fixture fact shows whole */
+    static final int FIXTURE_NAME_MAX = 20;
+
+    /**
+     * FIX-ARG-MATCHDAY: the opponent as the top bar's fact names it: whole up to {@link #FIXTURE_NAME_MAX} letters,
+     * else cut at a word and ended with "...". "Buenos Aires English High School" pushed Match Preview off the bar on
+     * match day (into the "..." menu, where the season tour never looks), so the run stood still.
+     */
+    static String barName(String name) {
+        if (name == null || name.length() <= FIXTURE_NAME_MAX) {
+            return name;
+        }
+        int cut = FIXTURE_NAME_MAX;
+        if (name.charAt(cut) != ' ') {
+            int space = name.lastIndexOf(' ', cut);
+            if (space > FIXTURE_NAME_MAX / 2) {
+                cut = space;
+            }
+        }
+        return name.substring(0, cut).trim() + "...";
     }
 
     /** the person's first and last name, or null */
@@ -610,6 +658,7 @@ public class MainGameMenuTable extends VisTable {
 
         // get next action from game engine
         refreshFacts(); // DESK-02: a day, a match or a draw may change the balance or the next fixture
+        refreshOwnerLine(); // MGR-03: a day may bring his club to a new rung
         int nextGameAction = ((Futtoboru)(game)).getGameEngine().getNextGameAction();
         
         Log.info(Log.UI_MENU, "SETTING NEXT GAME ACTION BUTTON: " + nextGameAction);
@@ -1099,27 +1148,79 @@ public class MainGameMenuTable extends VisTable {
         invalidateHierarchy();
     }
 
-    /** whether the bar has no room for all its actions beside the facts, the Find box and the date */
-    boolean needsOverflow() {
-        if (shown.size <= 1 || getWidth() <= 0f) {
-            return false;
+    /**
+     * FIX-TOPBAR: how far the bar gives way when it is short of room, in the order fixed by the PM. The balance, the
+     * next fixture, Forward and the primary action never shrink; first the Find box collapses to a search icon, then
+     * the date takes its short form, then the secondary actions go into the "..." menu.
+     */
+    static final int ROOM_FULL = 0;
+    static final int ROOM_FIND_ICON = 1;
+    static final int ROOM_SHORT_DATE = 2;
+    static final int ROOM_OVERFLOW = 3;
+    private int room = ROOM_FULL;
+
+    /** the step the bar is at now (tests) */
+    public int room() {
+        return room;
+    }
+
+    /** the first step at which the bar fits its width, from the bar's minimum width as laid out now */
+    int roomNeeded() {
+        if (getWidth() <= 0f) {
+            return ROOM_FULL;
         }
-        float others = getMinWidth() - mainButtonContainer.getMinWidth();
-        float buttons = 0f;
+        float findSaving = findBox.compactSaving();
+        float dateSaving = dateTimeWidget.shortSaving();
+        float buttonsNow = mainButtonContainer.getMinWidth();
+        // the bar without its actions, with the Find field and the usual date
+        float rest = getMinWidth() - buttonsNow + (findBox.isCompact() ? findSaving : 0f)
+                + (dateTimeWidget.isShortForm() ? dateSaving : 0f);
+        float all = 0f;
         for (VisTextButton b : shown) {
-            buttons += b.getPrefWidth() + UiTheme.space("sm");
+            all += b.getPrefWidth() + UiTheme.space("sm");
         }
-        return others + buttons > getWidth();
+        float few = all;
+        if (shown.size > 1) {
+            if (overflowed) {
+                few = buttonsNow;
+            } else if (autoAdvancing) {
+                few = continueToEventButton.getPrefWidth() + UiTheme.space("sm");
+            } else {
+                few = primaryAction.getPrefWidth() + moreButton.getPrefWidth() + 2 * UiTheme.space("sm");
+            }
+        }
+        float width = getWidth() + 0.5f;
+        if (rest + all <= width) {
+            return ROOM_FULL;
+        }
+        if (rest - findSaving + all <= width) {
+            return ROOM_FIND_ICON;
+        }
+        if (rest - findSaving - dateSaving + all <= width || few >= all) {
+            return ROOM_SHORT_DATE;
+        }
+        return ROOM_OVERFLOW;
     }
 
     @Override
     public void layout() {
-        boolean need = needsOverflow();
-        if (need != overflowed) {
-            overflowed = need;
+        int need = roomNeeded();
+        if (need != room) {
+            room = need;
+            findBox.setCompact(need >= ROOM_FIND_ICON);
+            dateTimeWidget.setShortForm(need >= ROOM_SHORT_DATE);
+        }
+        boolean over = need >= ROOM_OVERFLOW && shown.size > 1;
+        if (over != overflowed) {
+            overflowed = over;
             rebuildActions();
         }
         super.layout();
+    }
+
+    /** the Find box of the bar (tests) */
+    public com.rndmodgames.futtoboru.tables.main.FindBox findBox() {
+        return findBox;
     }
 
     /** the "..." menu: every action but the primary one */
@@ -1428,7 +1529,10 @@ public class MainGameMenuTable extends VisTable {
     public void setForwardButtonVisible(boolean visible) {
         forwardButton.setVisible(visible);
         if (forwardCell != null) { // a hidden Forward keeps no room in the bar (it is narrow at 1280)
-            forwardCell.width(visible ? com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth : com.badlogic.gdx.scenes.scene2d.ui.Value.zero)
+            // FIX-TOPBAR: shown, Forward never shrinks (its minimum is its whole width; the Find box and the date give way)
+            com.badlogic.gdx.scenes.scene2d.ui.Value w = visible ? com.badlogic.gdx.scenes.scene2d.ui.Value.prefWidth
+                    : com.badlogic.gdx.scenes.scene2d.ui.Value.zero;
+            forwardCell.width(w).minWidth(w)
                     .padLeft(visible ? UiTheme.space("xs") : 0f);
             dynamicMainGameMenuTable.invalidateHierarchy();
         }

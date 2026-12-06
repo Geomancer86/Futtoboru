@@ -60,7 +60,7 @@ import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -124,6 +124,8 @@ public class MatchPreviewScreenTable extends VisTable {
     private boolean showingOpposition;
     /** MD-01b: the match whose opposition card was read (step 1 is done for it) */
     private Match oppositionRead;
+    /** MGR-06: the match whose committee changes the player accepted (the choice's buttons go) */
+    private Match committeeAccepted;
     
     // Dynamic Components
     VisTable mainTable = new VisTable(true);
@@ -391,9 +393,11 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         boolean isHome = mine == home;
         TeamSheet sheet = isHome ? homeSheet : awaySheet;
-        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine) : null;
-        boolean night = sheet != null
-                && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
+        // TRF-06: a man the transfer deadline bars from this match is named too
+        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine, save, match) : null;
+        com.rndmodgames.futtoboru.data.CommitteeChange[] nights = sheet != null
+                ? TeamSheets.committeeChangesFor(match, mine, isHome, save, game.random()) : null;
+        boolean night = nights != null && (nights[0] != null || nights[1] != null); // MGR-06: the favourite too
         Player captainMan = null;
         if (sheet != null && sheet.getCaptainId() != null && sheet.isSelected(sheet.getCaptainId())) {
             captainMan = TeamSheets.squadById(mine).get(sheet.getCaptainId());
@@ -647,7 +651,7 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         VisLabel honest = CompetitionUi.dim(LanguageModLoader.getValue("orders_honest_note"));
         honest.setWrap(true);
-        card.add(honest).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+        card.add(honest).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         VisTable buttons = new VisTable(true);
         VisTextButton confirm = new VisTextButton(LanguageModLoader.getValue("orders_confirm"),
@@ -793,7 +797,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             VisLabel line = new WrapLabel(effect);
             line.setWrap(true);
-            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
+            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         return card;
     }
@@ -1259,20 +1263,27 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         }
         // D36-8b: the place the committee will change at kick-off (the player's club only), named before the match
-        com.rndmodgames.futtoboru.data.CommitteeChange night = club == save.getCurrentClub() && sheet != null
-                ? TeamSheets.committeeChangeFor(match, club, club.getId().equals(match.getHomeClubId()), save,
+        // MGR-06: with its favourite too, each with a why line, and the eve-of-match choice: stand firm or accept
+        com.rndmodgames.futtoboru.data.CommitteeChange[] nights = club == save.getCurrentClub() && sheet != null
+                ? TeamSheets.committeeChangesFor(match, club, club.getId().equals(match.getHomeClubId()), save,
                         game.random())
-                : null;
-        if (night != null) {
-            VisLabel note = new WrapLabel(TeamSheets.committeeNightLine(night, club, sheet));
-            note.setColor(UiTheme.color("state.warning"));
-            note.setWrap(true);
-            column.add(note).left().colspan(4).width(UiTheme.size("col.xwide"));
-            column.row();
+                : new com.rndmodgames.futtoboru.data.CommitteeChange[2];
+        if (club == save.getCurrentClub() && sheet != null) {
+            VisTable choice = CommitteeSelectionPanel.card(save, match, club, game.random(),
+                    committeeAccepted == match, () -> {
+                        committeeAccepted = match;
+                        updateDynamicComponents();
+                    }, this::updateDynamicComponents);
+            if (choice != null) {
+                column.add(choice).left().colspan(4).width(UiTheme.size("col.xwide"));
+                column.row();
+            }
         }
         int place = 0;
         for (MatchPreviewData.Line line : eleven) {
-            boolean marked = night != null && place++ == night.getSlot();
+            int slot = place++;
+            boolean marked = nights[0] != null && slot == nights[0].getSlot()
+                    || nights[1] != null && slot == nights[1].getSlot();
             column.add(swatch(shirt)).size(UiTheme.size("preview.swatch")).left();
             String shown = line.player() != null ? name(line.player())
                     : LanguageModLoader.getValue("preview_empty_place");
@@ -1301,6 +1312,20 @@ public class MatchPreviewScreenTable extends VisTable {
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
+            column.row();
+        }
+        // SUB-02: the bench, only when the match's rules name substitutes (none before 1965); our own club picks its
+        // men until kick-off, the other side's is the pick its committee would make
+        boolean frozen = (club.getId() != null && club.getId().equals(match.getHomeClubId()) ? match.getHomeSheet()
+                : match.getAwaySheet()) != null;
+        VisTable bench = com.rndmodgames.futtoboru.tables.squad.BenchSlots.rows(club, sheet,
+                com.rndmodgames.futtoboru.engine.team.Bench.size(match, save),
+                com.rndmodgames.futtoboru.engine.team.Bench.reason(match, save), own && !frozen,
+                this::updateDynamicComponents);
+        if (bench != null) {
+            column.add(section("preview_bench_heading")).left().colspan(4);
+            column.row();
+            column.add(bench).left().colspan(4);
             column.row();
         }
         sheets.add(column).top().left().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md"));

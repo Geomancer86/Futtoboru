@@ -80,20 +80,56 @@ public class CupBracketManager {
         // P2-7: the final is the bracket's last tie, not "round 5" (a 4-club bracket has its final in round 2)
         boolean isFinal = isBracketFinal(bracketMatch);
         
-        if (winner == null) {
+        // C2-10: a save on dated tie rules whose competition has a block goes through the generic resolver
+        TieRules tieRules = tieRulesFor(completedMatch);
+        Long tieRootId = null;
+        if (!tieRules.legacy()) {
+            List<Match> chain = tieChain(completedMatch);
+            Match root = chain.get(0);
+            TieResolver.Decision d = TieResolver.resolve(tieRules, played(chain), null, seasonYearOf(root),
+                    com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+            Log.info(Log.ENGINE_CUP, "CupBracketManager", "Tie " + root.getBracketPath() + " (" + tieRules + "): " + d);
+            switch (d.kind) {
+            case NEXT_LEG:
+                scheduleFollowUp(completedMatch, true, "L2", false);
+                return null;
+            case EXTRA_TIME:
+                playExtraTime(completedMatch);
+                return advanceWinner(completedMatch);
+            case REPLAY:
+                scheduleFollowUp(completedMatch, d.venue == TieRules.Venue.SWAP, "R",
+                        d.venue == TieRules.Venue.NEUTRAL);
+                return null;
+            case SHARED:
+                Log.info(Log.ENGINE_CUP, "CupBracketManager", "Tie " + root.getBracketPath()
+                        + " shared; the first-drawn club holds it on the record");
+                winner = currentGame.getClubById(root.getHomeClubId());
+                break;
+            default:
+                winner = currentGame.getClubById(d.aWins ? root.getHomeClubId() : root.getAwayClubId());
+            }
+            tieRootId = root.getId();
+            bracketMatch = root;
+            originalRound = root.getRound();
+            isFinal = isBracketFinal(root);
+        } else if (winner == null) {
             // Draw - schedule replay (unless this is already a replay, then we need extra time/penalties - for now, pick random winner)
             if (isReplay) {
                 // Replay also ended in draw - for now, pick random winner (future: implement extra time/penalties)
                 Log.info(Log.ENGINE_CUP, "CupBracketManager", "Replay also ended in draw - picking random winner (extra time/penalties not yet implemented)");
-                boolean homeWins = com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance)
-                        .fork("replay-decider:" + completedMatch.getId()).nextBoolean();
+                // C2-10: the legacy rules through the one resolver (the replay is the swapped second match)
+                List<TieResolver.Played> legacyTie = new java.util.ArrayList<>();
+                legacyTie.add(new TieResolver.Played(completedMatch.getParentMatch1Id(), true, 0, 0, false));
+                legacyTie.add(new TieResolver.Played(completedMatch.getId(), false, 0, 0, false));
+                TieResolver.Decision d = TieResolver.resolve(TieRules.LEGACY, legacyTie, null, 0,
+                        com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
                 Club homeClub = currentGame.getClubById(completedMatch.getHomeClubId());
                 Club awayClub = currentGame.getClubById(completedMatch.getAwayClubId());
                 if (homeClub == null || awayClub == null) {
                     Log.error(Log.ENGINE_CUP, "CupBracketManager", "Cannot resolve replay draw - clubs not found");
                     return null;
                 }
-                winner = homeWins ? homeClub : awayClub;
+                winner = d.aWins ? awayClub : homeClub; // side A (the first match's home side) is the replay's away side
                 Log.info(Log.ENGINE_CUP, "CupBracketManager: Replay draw resolved - winner: " + winner.getName() + 
                     " (Original match round: " + originalRound + ")");
                 
@@ -141,7 +177,9 @@ public class CupBracketManager {
         
         // If this is a replay, find the original match to determine which next round match to advance to
         Long parentMatchId = completedMatch.getId();
-        if (isReplay && completedMatch.getParentMatch1Id() != null) {
+        if (tieRootId != null) {
+            parentMatchId = tieRootId;
+        } else if (isReplay && completedMatch.getParentMatch1Id() != null) {
             // This is a replay - use the original match's ID to find next round match
             parentMatchId = completedMatch.getParentMatch1Id();
             Log.info(Log.ENGINE_CUP, "CupBracketManager: Replay completed, using original match ID: " + parentMatchId);
@@ -364,8 +402,107 @@ public class CupBracketManager {
     }
 
     private static boolean isReplayMatch(Match m) {
-        return m.getParentMatch1Id() != null && m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+        return m.getParentMatch1Id() != null && isFollowUp(m); // C2-10: a replay or a second leg
     }
+
+    // ------------------------------------------------------------------------------------------ C2-10 ties
+
+    /** C2-10: true for a later match of a tie (a replay {@code ...R}, a second leg {@code ...L2}), not a bracket slot */
+    public static boolean isFollowUp(Match m) {
+        String path = m != null ? m.getBracketPath() : null;
+        return path != null && (path.endsWith("R") || path.endsWith("L2"));
+    }
+
+    /** The tie rules of the match's competition on its day ({@link TieRules#LEGACY} for a legacy save). */
+    private TieRules tieRulesFor(Match match) {
+        if (TieRules.legacySave(currentGame)) {
+            return TieRules.LEGACY;
+        }
+        com.rndmodgames.futtoboru.data.Competition cup = getCupForEdition(match.getCompetitionEditionId());
+        java.time.LocalDateTime when = match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : currentGame.getGameDate();
+        return TieRules.at(currentGame, when != null ? when.toLocalDate() : null, cup != null ? cup.getDataId() : null,
+                roundToken(match));
+    }
+
+    /**
+     * C2-11: the match's round as a data token: {@code F}, {@code SF}, {@code QF} counted back from the edition's last
+     * round, else its number; null when unknown.
+     */
+    private String roundToken(Match match) {
+        if (match == null || match.getRound() == null || match.getCompetitionEditionId() == null) {
+            return null;
+        }
+        int lastRound = 0;
+        for (Match m : getAllMatchesForEdition(match.getCompetitionEditionId())) {
+            if (m.getRound() != null) {
+                lastRound = Math.max(lastRound, m.getRound());
+            }
+        }
+        // C2-11: an edition with qualifying rounds names them Q1.. and counts the rounds proper after them
+        int qualifying = 0;
+        com.rndmodgames.futtoboru.data.Competition cup = getCupForEdition(match.getCompetitionEditionId());
+        for (com.rndmodgames.futtoboru.data.CompetitionEdition e : cup != null && cup.getEditions() != null
+                ? cup.getEditions() : java.util.List.<com.rndmodgames.futtoboru.data.CompetitionEdition>of()) {
+            if (e != null && match.getCompetitionEditionId().equals(e.getId())) {
+                qualifying = e.getQualifyingRounds();
+            }
+        }
+        return CupStructure.token(match.getRound(), lastRound, qualifying);
+    }
+
+    /** The matches of the tie {@code last} belongs to, first match first. */
+    private List<Match> tieChain(Match last) {
+        java.util.LinkedList<Match> chain = new java.util.LinkedList<>();
+        Match m = last;
+        while (m != null) {
+            chain.addFirst(m);
+            if (!isFollowUp(m) || m.getParentMatch1Id() == null) {
+                break;
+            }
+            m = findMatchByIdInAllMatches(m.getParentMatch1Id());
+        }
+        return new java.util.ArrayList<>(chain);
+    }
+
+    /** The tie's matches from side A's (the first match's home side's) point of view. */
+    private static List<TieResolver.Played> played(List<Match> chain) {
+        Long a = chain.get(0).getHomeClubId();
+        List<TieResolver.Played> out = new java.util.ArrayList<>();
+        for (Match m : chain) {
+            boolean aHome = a != null && a.equals(m.getHomeClubId());
+            int home = m.getHomeGoals() != null ? m.getHomeGoals() : 0;
+            int away = m.getAwayGoals() != null ? m.getAwayGoals() : 0;
+            out.add(new TieResolver.Played(m.getId() != null ? m.getId() : 0L, aHome, aHome ? home : away,
+                    aHome ? away : home, Boolean.TRUE.equals(m.getExtraTime())));
+        }
+        return out;
+    }
+
+    private int seasonYearOf(Match m) {
+        java.time.LocalDateTime when = m.getMatchDateTime() != null ? m.getMatchDateTime() : currentGame.getGameDate();
+        return when != null ? com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.defaultStartYearOf(
+                when.toLocalDate()) : 0;
+    }
+
+    /**
+     * C2-10: thirty more minutes of a level match on the instant result. Placeholder (D30): each side scores once
+     * with chance 0.3 ({@code extra-time:<id>}); the goals join the match's score.
+     */
+    private void playExtraTime(Match match) {
+        com.rndmodgames.futtoboru.engine.random.RandomSource r = com.rndmodgames.futtoboru.game.Futtoboru
+                .randomOf(gameInstance).fork("extra-time:" + match.getId());
+        int home = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
+        int away = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
+        match.setHomeGoals((match.getHomeGoals() != null ? match.getHomeGoals() : 0) + home);
+        match.setAwayGoals((match.getAwayGoals() != null ? match.getAwayGoals() : 0) + away);
+        match.setExtraTime(Boolean.TRUE);
+        Log.info(Log.ENGINE_CUP, "CupBracketManager", match.getBracketPath() + " after extra time: "
+                + match.getHomeGoals() + "-" + match.getAwayGoals());
+    }
+
+    /** Placeholder (D30): the chance a side scores in extra time on the instant result. */
+    static final double EXTRA_TIME_GOAL_CHANCE = 0.3;
 
     /**
      * Determine winner of a completed match
@@ -392,13 +529,22 @@ public class CupBracketManager {
      * CRITICAL: Always schedules replay in the future (current date + 7 days minimum)
      */
     private Match scheduleReplay(Match originalMatch) {
+        return scheduleFollowUp(originalMatch, true, "R", false);
+    }
+
+    /**
+     * C2-10: schedules the next match of a tie after {@code originalMatch}: a replay (suffix {@code R}) or a second leg
+     * ({@code L2}), home and away swapped when {@code swap}, on a neutral ground when {@code neutral} (the tie's own
+     * neutral ground, else one of the round's neutral grounds, else the same ground: placeholder).
+     */
+    private Match scheduleFollowUp(Match originalMatch, boolean swap, String suffix, boolean neutral) {
         if (originalMatch == null || originalMatch.getHomeClubId() == null || originalMatch.getAwayClubId() == null) {
             Log.error(Log.ENGINE_CUP, "CupBracketManager", "Cannot schedule replay: invalid match");
             return null;
         }
         
         // Check if replay already exists (to prevent duplicate replays)
-        Match existingReplay = findExistingReplay(originalMatch);
+        Match existingReplay = findExistingReplay(originalMatch, suffix);
         if (existingReplay != null) {
             Log.info(Log.ENGINE_CUP, "CupBracketManager: Replay already exists for " + originalMatch.getBracketPath() + 
                 " - ID: " + existingReplay.getId() + ", Date: " + existingReplay.getMatchDateTime());
@@ -410,8 +556,8 @@ public class CupBracketManager {
         replayMatch.setId(currentGame.getIdAllocator().nextId()); // runtime id from the game (P2-4)
         
         // Swap home/away for replay
-        replayMatch.setHomeClubId(originalMatch.getAwayClubId());
-        replayMatch.setAwayClubId(originalMatch.getHomeClubId());
+        replayMatch.setHomeClubId(swap ? originalMatch.getAwayClubId() : originalMatch.getHomeClubId());
+        replayMatch.setAwayClubId(swap ? originalMatch.getHomeClubId() : originalMatch.getAwayClubId());
         // P2-14: a tie at a neutral ground is replayed there (the 1889 semi-final replay was at Crewe again)
         replayMatch.setVenue(originalMatch.getVenue());
         replayMatch.setCharity(originalMatch.getCharity()); // CHARITY-01: a charity tie's replay is for the charity too
@@ -428,7 +574,7 @@ public class CupBracketManager {
         if (originalPath == null) {
             originalPath = "R" + originalMatch.getRound() + "M" + originalMatch.getBracketPosition();
         }
-        replayMatch.setBracketPath(originalPath + "R"); // Add "R" for Replay
+        replayMatch.setBracketPath(originalPath + suffix); // Add "R" for Replay (C2-10: "L2" for a second leg)
         
         // Link to original match (for tracking)
         replayMatch.setParentMatch1Id(originalMatch.getId());
@@ -439,8 +585,8 @@ public class CupBracketManager {
         java.time.LocalDateTime currentDate = currentGame.getGameDate();
         java.time.LocalDateTime tieDate = originalMatch.getMatchDateTime() != null
                 ? originalMatch.getMatchDateTime() : currentDate;
-        java.time.LocalDateTime nextRound = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forCupDate(tieDate)
-                .nextCupDateAfter(tieDate.toLocalDate());
+        java.time.LocalDateTime nextRound = NationalCups.calendarOfMatch(currentGame, originalMatch,
+                tieDate.toLocalDate()).nextCupDateAfter(tieDate.toLocalDate()); // SCO-CUP: the cup's own calendar
         java.time.LocalDate before = nextRound != null ? nextRound.toLocalDate() : null;
         // the edition's own next round, when its dates are not the era calendar's (a replay on that day left the next
         // round's tie unplayed on its day, waiting for the replay's winner)
@@ -457,6 +603,18 @@ public class CupBracketManager {
                 currentGame, originalMatch, currentDate.toLocalDate(), before);
         
         replayMatch.setMatchDateTime(replayDate);
+        if (neutral && !NeutralVenues.isNeutral(replayMatch)) {
+            List<Match> editionMatches = getAllMatchesForEdition(replayMatch.getCompetitionEditionId());
+            int lastRound = 0;
+            for (Match m : editionMatches) {
+                lastRound = Math.max(lastRound, m.getRound() != null ? m.getRound() : 0);
+            }
+            if (!NeutralVenues.assign(currentGame, getCupForEdition(replayMatch.getCompetitionEditionId()), replayMatch,
+                    editionMatches, lastRound, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance))) {
+                Log.warn(Log.ENGINE_CUP, "CupBracketManager", "No neutral ground for the replay "
+                        + replayMatch.getBracketPath() + ": played at the same ground (placeholder)");
+            }
+        }
         replayMatch.setIsProposed(false);
         replayMatch.setIsAccepted(true);
         replayMatch.setIsPlayed(false);
@@ -544,7 +702,7 @@ public class CupBracketManager {
     /**
      * Find existing replay for a match (to prevent duplicate replays)
      */
-    private Match findExistingReplay(Match originalMatch) {
+    private Match findExistingReplay(Match originalMatch, String suffix) {
         if (originalMatch == null || originalMatch.getId() == null) {
             return null;
         }
@@ -558,7 +716,7 @@ public class CupBracketManager {
                 for (Match match : club.getScheduledMatches()) {
                     if (match != null && match.getParentMatch1Id() != null && 
                         match.getParentMatch1Id().equals(originalMatch.getId()) &&
-                        match.getBracketPath() != null && match.getBracketPath().endsWith("R")) {
+                        match.getBracketPath() != null && match.getBracketPath().endsWith(suffix)) {
                         return match;
                     }
                 }
@@ -569,7 +727,7 @@ public class CupBracketManager {
                 for (Match match : club.getPlayedMatches()) {
                     if (match != null && match.getParentMatch1Id() != null && 
                         match.getParentMatch1Id().equals(originalMatch.getId()) &&
-                        match.getBracketPath() != null && match.getBracketPath().endsWith("R")) {
+                        match.getBracketPath() != null && match.getBracketPath().endsWith(suffix)) {
                         return match;
                     }
                 }

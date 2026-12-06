@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.season.GroundPlaces;
 import com.rndmodgames.futtoboru.engine.training.Fatigue;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -246,7 +247,7 @@ public final class Travel {
         }
         if (chosen == null || !allowed(rules, j, chosen.mode())) {
             long pence = club != null && club.getClubBalance() != null
-                    ? club.getClubBalance().multiply(BigDecimal.valueOf(240)).longValue() : 0;
+                    ? com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).multiply(BigDecimal.valueOf(240)).longValue() : 0;
             chosen = aiPlan(rules, j, pence);
         }
         return chosen;
@@ -307,7 +308,7 @@ public final class Travel {
 
     /** Books the cost once: off the balance, into the season's and month's expenditure and the expense history. */
     static void book(Club club, int pence, LocalDateTime now) {
-        BigDecimal cost = Shortlists.pounds(pence);
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(pence)); // ECO-06: in the club's own money
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, Shortlists.ONE_OFF);
         e.setOtherExpenses(cost);
         e.calculateTotal();

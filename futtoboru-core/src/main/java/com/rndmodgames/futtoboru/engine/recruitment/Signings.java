@@ -70,9 +70,15 @@ public final class Signings {
     public static final String TOO_YOUNG = "too_young";
     public static final String WAITING = "waiting";
     public static final String NO_PROFESSIONALS = "no_professionals";
+    /** ARG-PLAY-3 (D71 Q4): the club's body is strictly amateur: no paid terms */
+    public static final String AMATEUR_BODY = "amateur_body";
     public static final String VOTED_DOWN = "voted_down";
     /** RULE-WAGE: a wage above the League's maximum wage; nothing sent */
     public static final String OVER_CAP = "over_cap";
+    /** TRF-08: more on signing than the club's market allows; nothing sent */
+    public static final String SIGNING_ON_OVER_CAP = "signing_on_over_cap";
+    /** TRF-10: a man registered with a club abroad whose move the three gates refuse; nothing sent */
+    public static final String GATE = "gate";
 
     // refusal reasons (bundle keys signing_reason_<id>)
     public static final String REASON_WAGE = "wage";
@@ -83,6 +89,8 @@ public final class Signings {
     public static final String REASON_WANTS_WAGE = "wants_wage";
     public static final String REASON_SFA_BAN = "sfa_ban";
     public static final String REASON_ENGAGED = "engaged";
+    /** TRF-08: less money on signing than he expects ({@link Offer#getSigningOnWantedPence()} names it) */
+    public static final String REASON_SIGNING_ON = "signing_on";
 
     /** Jobs a club can find a man (bundle keys signing_job_<id>) and their weekly wage in pence (placeholders). */
     public static final List<String> JOBS = List.of("mill", "works", "pub", "shop");
@@ -207,7 +215,7 @@ public final class Signings {
     public static Offer draft(SaveGame game, Club club, Player p, LocalDateTime now) {
         LocalDate day = now.toLocalDate();
         ContractBand band = ContractManager.bandOf(game, club, CandidatePools.poolSeason(game, day));
-        boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0;
+        boolean pro = Registrations.professionalsAllowed(game, club, day) && band.getSeasonWageMax().signum() > 0;
         Offer o = new Offer(club.getId(), p.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
         int mid = (ContractBand.shillings(band.getSeasonWageMin()) + ContractBand.shillings(band.getSeasonWageMax())) / 2;
         o.setWeeklyPence(Math.max(MIN_ASK_SHILLINGS, mid) * 12);
@@ -225,6 +233,14 @@ public final class Signings {
             o.setJob(last.getJob());
             o.setJobPence(last.getJobPence());
             o.setSigningOnPence(last.getSigningOnPence());
+        } else if (last != null && REASON_SIGNING_ON.equals(last.getReason()) && last.getSigningOnWantedPence() != null) {
+            // TRF-08: refused for the money on signing: the same terms with the sum he named
+            o.setKind(last.getKind());
+            o.setWeeklyPence(last.getWeeklyPence());
+            o.setSummerPence(last.getSummerPence());
+            o.setJob(last.getJob());
+            o.setJobPence(last.getJobPence());
+            o.setSigningOnPence(TransferTerms.clamp(club, now.toLocalDate(), last.getSigningOnWantedPence()));
         }
         return o;
     }
@@ -253,6 +269,12 @@ public final class Signings {
 
     public static void stepSigningOn(Offer o, int shillings) {
         o.setSigningOnPence(Math.max(0, o.getSigningOnPence() + shillings * 12));
+    }
+
+    /** TRF-08: the same, never past the limit binding the club on {@code day} (none: as above). */
+    public static void stepSigningOn(Offer o, int shillings, Club club, LocalDate day) {
+        stepSigningOn(o, shillings);
+        o.setSigningOnPence(TransferTerms.clamp(club, day, o.getSigningOnPence()));
     }
 
     public static void toggleSummer(Offer o) {
@@ -340,8 +362,17 @@ public final class Signings {
         if (offer.isPaid() && !Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
         }
+        if (offer.isPaid() && !Registrations.professionalsAllowed(game, club, day)) {
+            return AMATEUR_BODY; // ARG-PLAY-3: the body is strictly amateur (no wages)
+        }
         if (offer.isPaid() && WageCap.over(Shortlists.pounds(offer.getWeeklyPence()), wageCap(game, club, day))) {
             return OVER_CAP; // RULE-WAGE: the League's rule, before any vote; nothing is stored
+        }
+        if (offer.isPaid() && TransferTerms.overCap(club, day, offer.getSigningOnPence())) {
+            return SIGNING_ON_OVER_CAP; // TRF-08: the signing-on limit, before any vote; nothing is stored
+        }
+        if (gateRefuses(game, club, p, day)) {
+            return GATE; // TRF-10: the three gates of a move abroad (a free man at home never asks them)
         }
         Offer last = lastOffer(game, club.getId(), p.getId());
         offer.setClub(club.getId());
@@ -369,12 +400,12 @@ public final class Signings {
             if (vote.voted() && Shortlists.isHuman(game, club)) {
                 String body = vote.shortOfMoney()
                         ? LanguageModLoader.format(vote.approved() ? "signing_vote_money_yes_body" : "signing_vote_money_no_body",
-                                CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
-                                Money.format(club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
-                                vote.yes(), vote.no(), Money.format(needed(club, weekly)))
+                                CandidateSources.name(p.getPerson()), money(club.getId(), offer.getWeeklyPence()),
+                                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
+                                vote.yes(), vote.no(), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, needed(club, weekly)))
                         : LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                                CandidateSources.name(p.getPerson()), money(offer.getWeeklyPence()),
-                                Money.format(vote.bandWeekly()), vote.yes(), vote.no());
+                                CandidateSources.name(p.getPerson()), money(club.getId(), offer.getWeeklyPence()),
+                                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, vote.bandWeekly()), vote.yes(), vote.no());
                 post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
                         CandidateSources.name(p.getPerson())), body);
             }
@@ -391,6 +422,13 @@ public final class Signings {
         offer.setStatus(Offer.SENT);
         game.getOffers().add(offer);
         return SENT;
+    }
+
+    /** TRF-10: true when the man is held by a club abroad and the three gates refuse his move to {@code club} */
+    static boolean gateRefuses(SaveGame game, Club club, Player p, LocalDate day) {
+        Long held = Registrations.registeredElsewhere(game, p, club, CandidatePools.poolSeason(game, day));
+        Club from = held != null ? game.getClubById(held) : null;
+        return from != null && !TransferGates.allowed(p, from, club, day);
     }
 
     // ------------------------------------------------------------------------------------------------ why not (WHYNOT)
@@ -440,7 +478,10 @@ public final class Signings {
     }
 
     /** His answer to an offer (status, reason, the wage he asks). */
-    public record Answer(String status, String reason, Integer askedPence) {
+    public record Answer(String status, String reason, Integer askedPence, Integer signingOnWantedPence) {
+        public Answer(String status, String reason, Integer askedPence) {
+            this(status, reason, askedPence, null);
+        }
     }
 
     /**
@@ -494,6 +535,12 @@ public final class Signings {
         double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
         double r = worth / wanted * talks;
         if (r >= 1 - 0.1 * u) {
+            // TRF-08: terms that suit him otherwise, but less on signing than he expects: he says so (no term before
+            // the club's market names a signing-on limit: nothing changes)
+            int signOn = TransferTerms.expectedPence(club, p, day, want, root);
+            if (signOn > 0 && o.getSigningOnPence() < signOn) {
+                return new Answer(Offer.REFUSED, REASON_SIGNING_ON, null, signOn);
+            }
             return new Answer(Offer.ACCEPTED, null, null);
         }
         if (r >= ASK_FLOOR && o.getRound() <= w.patience()) {
@@ -521,6 +568,7 @@ public final class Signings {
         answerDue(game, now, root);
         Poaching.daily(game, now, root);
         ScotchProfessors.daily(game, now, root); // SCOT-PRO: men sent north for a Scot before 1893
+        AmateurismoMarron.daily(game, now, root); // ARG-PLAY-3: money or a job under the table (amateur bodies)
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
             withdrawStale(game, now);
             WatchTrips.daily(game, now, root);
@@ -554,6 +602,7 @@ public final class Signings {
             o.setStatus(a.status());
             o.setReason(a.reason());
             o.setAskedPence(a.askedPence());
+            o.setSigningOnWantedPence(a.signingOnWantedPence());
             Registration reg = null;
             if (Offer.ACCEPTED.equals(a.status())) {
                 reg = sign(game, club, o, p, now, root);
@@ -576,9 +625,9 @@ public final class Signings {
         c.setId(game.getIdAllocator().nextId());
         c.setPlayerId(p.getId());
         c.setClubId(club.getId());
-        c.setSeason(season);
+        c.setSeason(ContractCalendar.contractSeason(club, season, day)); // FIX-CAL-COUNTRY
         c.setStartDate(now);
-        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setEndDate(ContractCalendar.seasonEnd(club, c.getSeason()));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
         if (o.isPaid()) {
             c.setContractType(o.isSemiProfessional() ? ContractType.SEMI_PROFESSIONAL : ContractType.PROFESSIONAL);
@@ -595,6 +644,10 @@ public final class Signings {
             c.setWeeklyExpenses(Shortlists.pounds(o.getExpensesPence()));
         }
         c.setIsActive(true);
+        // TRF-04: the era's term for him (one season before the multi-season era), every club alike
+        com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, club, p, day);
+        Residency.arrive(game, p, from != null ? game.getClubById(from) : null, club, day); // TRF-12/13
+        StateFootball.turnedPro(p, club, o.isPaid(), day); // TRF-15: a strict amateur paid abroad is lost to his side
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);
@@ -607,7 +660,9 @@ public final class Signings {
         if (p.getPosition() == null) {
             PositionAssigner.fillMissing(club.getPlayers());
         }
-        Shortlists.book(club, o.getSigningOnPence(), now);
+        // ECO-11: the signing-on present is in the club's own money already
+        Shortlists.pay(club, Shortlists.pounds(o.getSigningOnPence()), now,
+                com.rndmodgames.futtoboru.data.ClubExpenses::setAdministrativeExpenses);
         if (gentleman(game, p)) {
             p.setGentlemanAmateur(true); // AMATEUR-PRO-2: kept after the candidate record goes
         }
@@ -681,6 +736,9 @@ public final class Signings {
             if (club.getId() == null || Shortlists.isHuman(game, club)) {
                 continue;
             }
+            if (TransferDeadline.passed(game, club, day)) {
+                continue; // TRF-06: past its league's transfer deadline a man signed could not play: it stops buying
+            }
             ContractBand band = ContractManager.bandOf(game, club, season);
             int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);
             int size = club.getPlayers().size();
@@ -705,9 +763,11 @@ public final class Signings {
             Player best = ranked.get(0);
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
             Offer last = lastOffer(game, club.getId(), best.getId());
-            boolean pro = Registrations.professionalsAllowed(day) && band.getSeasonWageMax().signum() > 0
+            boolean pro = Registrations.professionalsAllowed(game, club, day) && band.getSeasonWageMax().signum() > 0
                     && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
-                    && !gentleman(game, best);
+                    && !gentleman(game, best)
+                    // FIX-LINDEBT2 (D31): last year's books carry no wage: the committee asks him as an amateur
+                    && !com.rndmodgames.futtoboru.engine.contracts.StartingTerms.booksBare(club, season, day);
             int s = 0;
             if (pro) {
                 s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12
@@ -745,6 +805,12 @@ public final class Signings {
                     int j = rng.nextInt(JOBS.size());
                     o.setJob(JOBS.get(j));
                     o.setJobPence(JOB_PENCE[j]);
+                }
+                // TRF-08 (D31): the money on signing he expects, within the limit, when the club has it in hand
+                int signOn = TransferTerms.expectedPence(club, best, day, s, root);
+                if (signOn > 0 && com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club)
+                        .subtract(Shortlists.pounds(signOn)).compareTo(needed(club, Shortlists.pounds(s * 12))) >= 0) {
+                    o.setSigningOnPence(signOn);
                 }
             } else {
                 o.setExpensesPence(pence(band.getAmateurExpenses()));
@@ -895,7 +961,7 @@ public final class Signings {
      * spend on strengthening (fares, papers, a man it does not need), so more signings never put it in debt.
      */
     static boolean inCredit(Club club) {
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(club); // ECO-11
         return balance.signum() > 0 && balance.compareTo(
                 ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS))) > 0;
     }
@@ -922,7 +988,7 @@ public final class Signings {
         return shortfall(club, Shortlists.pounds(weeklyPence)) <= 0;
     }
 
-    /** @return the money in hand that S-02 asks for a new man at {@code weekly} (pounds): his season's wage and the reserve */
+    /** @return the money in hand that S-02 asks for a new man at {@code weekly} (the club's money): his season's wage and the reserve */
     public static BigDecimal needed(Club club, BigDecimal weekly) {
         return weekly.multiply(BigDecimal.valueOf(ContractCalendar.SEASON_WEEKS))
                 .add(ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(RESERVE_WEEKS)));
@@ -937,7 +1003,7 @@ public final class Signings {
         if (club == null || weekly == null || weekly.signum() <= 0) {
             return 0;
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(club); // ECO-11
         BigDecimal needed = needed(club, weekly);
         if (balance.compareTo(needed) >= 0 || needed.signum() <= 0) {
             return 0;
@@ -967,10 +1033,9 @@ public final class Signings {
             body = LanguageModLoader.format("signing_answer_accepted_body", name, club.getName(), terms(o),
                     Registrations.whenText(reg));
         } else if (Offer.ASKED.equals(o.getStatus())) {
-            body = LanguageModLoader.format("signing_answer_asked_body", name, money(o.getAskedPence()), terms(o));
+            body = LanguageModLoader.format("signing_answer_asked_body", name, money(o.getClub(), o.getAskedPence()), terms(o));
         } else {
-            body = LanguageModLoader.format("signing_answer_refused_body", name,
-                    LanguageModLoader.getValue(reasonKey(o.getReason())));
+            body = LanguageModLoader.format("signing_answer_refused_body", name, reasonText(o));
         }
         post(game, club, now, MSG_OFFER, title, body);
     }
@@ -978,19 +1043,19 @@ public final class Signings {
     /** "45s a week, 20s in summer, a job at the mill, £2 on signing" style text of an offer */
     public static String terms(Offer o) {
         if (!o.isPaid()) {
-            return LanguageModLoader.format("signing_terms_amateur", money(o.getExpensesPence()));
+            return LanguageModLoader.format("signing_terms_amateur", money(o.getClub(), o.getExpensesPence()));
         }
         StringBuilder b = new StringBuilder(LanguageModLoader.format(
-                o.isSemiProfessional() ? "signing_terms_semi_wage" : "signing_terms_wage", money(o.getWeeklyPence())));
+                o.isSemiProfessional() ? "signing_terms_semi_wage" : "signing_terms_wage", money(o.getClub(), o.getWeeklyPence())));
         if (o.getSummerPence() > 0) {
-            b.append(LanguageModLoader.format("signing_terms_summer", money(o.getSummerPence())));
+            b.append(LanguageModLoader.format("signing_terms_summer", money(o.getClub(), o.getSummerPence())));
         }
         if (o.getJob() != null) {
             b.append(LanguageModLoader.format("signing_terms_job", LanguageModLoader.getValue(jobKey(o.getJob())),
-                    money(o.getJobPence())));
+                    money(o.getClub(), o.getJobPence())));
         }
         if (o.getSigningOnPence() > 0) {
-            b.append(LanguageModLoader.format("signing_terms_signing_on", money(o.getSigningOnPence())));
+            b.append(LanguageModLoader.format("signing_terms_signing_on", money(o.getClub(), o.getSigningOnPence())));
         }
         return b.toString();
     }
@@ -1004,14 +1069,13 @@ public final class Signings {
             case Offer.SENT:
                 return LanguageModLoader.format("signing_status_sent", GameFormat.mediumDate(o.getDue().toLocalDate()));
             case Offer.ASKED:
-                return LanguageModLoader.format("signing_status_asked", money(o.getAskedPence()));
+                return LanguageModLoader.format("signing_status_asked", money(o.getClub(), o.getAskedPence()));
             case Offer.VOTED_DOWN:
                 return LanguageModLoader.getValue("signing_status_voted_down");
             case Offer.WITHDRAWN:
                 return LanguageModLoader.getValue("offer_withdraw_status");
             case Offer.REFUSED:
-                return LanguageModLoader.format("signing_status_refused",
-                        LanguageModLoader.getValue(reasonKey(o.getReason())));
+                return LanguageModLoader.format("signing_status_refused", reasonText(o));
             default:
                 return LanguageModLoader.getValue("signing_status_accepted");
         }
@@ -1021,6 +1085,14 @@ public final class Signings {
     static final String REASON_KEY = "signing_reason_";
     static final String JOB_KEY = "signing_job_";
     static final String RESULT_KEY = "signing_result_";
+
+    /** The refusal's reason line; TRF-08: a refusal for the money on signing names the sum ("he wants £10 to sign"). */
+    public static String reasonText(Offer o) {
+        if (REASON_SIGNING_ON.equals(o.getReason()) && o.getSigningOnWantedPence() != null) {
+            return LanguageModLoader.format("trf08_reason_signing_on_sum", money(o.getSigningOnWantedPence()));
+        }
+        return LanguageModLoader.getValue(reasonKey(o.getReason()));
+    }
 
     public static String reasonKey(String reason) {
         return REASON_KEY + (reason != null ? reason : REASON_ENGAGED); // WHY-AUDIT: never a missing key
@@ -1036,6 +1108,12 @@ public final class Signings {
 
     public static String money(Integer pence) {
         return Money.format(Shortlists.pounds(pence != null ? pence : 0));
+    }
+
+    /** ECO-11: terms pence of the club {@code clubId} (its own money's 1/240) as money text in that money */
+    public static String money(Long clubId, Integer pence) {
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsText(clubId,
+                Shortlists.pounds(pence != null ? pence : 0));
     }
 
     public static int pence(BigDecimal pounds) {

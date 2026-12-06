@@ -150,6 +150,11 @@ public final class ContractTerms {
      * expenses.
      */
     public static BigDecimal weeklyPay(PlayerContract c, LocalDate day) {
+        return weeklyPay(null, c, day);
+    }
+
+    /** FIX-CAL-COUNTRY: the same at a club, its close season on its country's calendar (null = the career's) */
+    public static BigDecimal weeklyPay(com.rndmodgames.futtoboru.data.Club club, PlayerContract c, LocalDate day) {
         if (c == null || day == null || !Boolean.TRUE.equals(c.getIsActive())) {
             return BigDecimal.ZERO;
         }
@@ -159,13 +164,16 @@ public final class ContractTerms {
         if (c.getEndDate() != null && day.isAfter(c.getEndDate().toLocalDate())) {
             return BigDecimal.ZERO;
         }
-        if (ContractCalendar.isCloseSeason(day)) {
+        if (ContractCalendar.isCloseSeason(club, day)) {
             return c.getSummerWage();
         }
         return c.getWeeklyWage().add(c.getWeeklyExpenses());
     }
 
-    /** The club's weekly bill for its engagements, in the playing season ({@code summer} false) or the close season */
+    /**
+     * The club's weekly bill for its engagements, in the playing season ({@code summer} false) or the close season, in
+     * the club's own money (ECO-11: its terms are kept in it)
+     */
     public static BigDecimal wageBill(Club club, boolean summer) {
         BigDecimal total = BigDecimal.ZERO;
         if (club == null) {
@@ -400,7 +408,7 @@ public final class ContractTerms {
     public static Odds odds(SaveGame g, Club club, Player p, PlayerContract c, BigDecimal asking, LocalDate day) {
         Odds base = odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
                 standingOf(g, club, p, day));
-        Person secretary = StaffRoles.secretaryOf(g, club);
+        Person secretary = StaffRoles.topPostOf(g, club);
         return withRoom(withHand(base, secretary), secretary);
     }
 

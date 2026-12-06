@@ -195,7 +195,15 @@ public final class GameFormat {
      * changed; the one place every finance label goes through.
      */
     public static String money(java.math.BigDecimal amount) {
-        if (com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL) {
+        // ARG-PLAY-4 (D71 Q3): a career in a country with its own money shows it ("$1,250.50 m$n"); £ careers below
+        com.rndmodgames.futtoboru.data.Currency own = com.rndmodgames.futtoboru.engine.finances.CareerCurrency.active();
+        if (own != null) {
+            return com.rndmodgames.futtoboru.engine.finances.CareerCurrency.format(amount, own);
+        }
+        // ECO-09: from Decimal Day (15 Feb 1971) the pound is shown decimal, whatever the chosen style
+        if (com.rndmodgames.futtoboru.system.GameOptions.moneyFormat() == com.rndmodgames.futtoboru.system.GameOptions.MoneyFormat.DECIMAL
+                || com.rndmodgames.futtoboru.engine.finances.Money.decimalPounds(
+                        com.rndmodgames.futtoboru.engine.finances.Money.displayDay())) {
             return com.rndmodgames.futtoboru.engine.finances.Money.formatDecimal(amount);
         }
         // FIN-WORDS: the ledger "£3 4s 6d" or the short "£3/4/6"

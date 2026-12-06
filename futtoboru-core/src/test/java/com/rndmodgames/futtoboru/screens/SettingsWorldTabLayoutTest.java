@@ -292,6 +292,10 @@ class SettingsWorldTabLayoutTest extends BaseTest {
                     assertTrue(texts.contains(LanguageModLoader.format("settings_world_seed_typed", "42")),
                             where + ": the typed seed");
                     assertTrue(texts.contains(LanguageModLoader.getValue("match_engine_new")), where + ": engine");
+                    // LD-02: no league detail in the save reads as the historical world
+                    assertTrue(texts.contains(LanguageModLoader.getValue("league_detail_label")), where + ": detail row");
+                    assertTrue(texts.contains(LanguageModLoader.getValue("league_detail_preset_tiers")),
+                            where + ": Historical world");
                     assertTrue(texts.contains(LanguageModLoader.format("settings_world_set", "1 April 1888"))
                             || texts.stream().anyMatch(t -> t.startsWith("Set when the career began")),
                             where + ": set-when line");

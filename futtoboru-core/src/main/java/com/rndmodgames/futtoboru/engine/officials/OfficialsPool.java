@@ -21,7 +21,12 @@ public final class OfficialsPool {
     /** classpath resource of the pool */
     static final String PATH = "officials/officials.json";
 
+    /** ARG-PLAY-5: a country's own pool, {@code officials/<country id>.json} (e.g. {@code officials/argentina.json}) */
+    static final String COUNTRY_PATH = "officials/%s.json";
+
     private static volatile OfficialsPool standard;
+    /** ARG-PLAY-5: the pools read per country (a country with no file of its own maps to the standard pool) */
+    private static final java.util.Map<String, OfficialsPool> BY_COUNTRY = new java.util.concurrent.ConcurrentHashMap<>();
 
     private final List<Official> referees;
     private final List<Official> umpires;
@@ -50,6 +55,25 @@ public final class OfficialsPool {
             }
         }
         return p;
+    }
+
+    /**
+     * ARG-PLAY-5: the pool of a country's matches: its own file ({@link #COUNTRY_PATH}; the British community men of
+     * Buenos Aires for Argentina), else the {@link #standard()} pool (England, and every country with no file yet).
+     */
+    public static OfficialsPool forCountry(String countryId) {
+        if (countryId == null || countryId.isBlank() || !countryId.matches("[a-z0-9-]+")) {
+            return standard();
+        }
+        return BY_COUNTRY.computeIfAbsent(countryId, id -> {
+            OfficialsPool own = read(String.format(COUNTRY_PATH, id), false);
+            return own != null ? own : standard();
+        });
+    }
+
+    /** ARG-PLAY-5: the pool of a club's matches (its country's), the standard pool for a club with no country */
+    public static OfficialsPool forClub(com.rndmodgames.futtoboru.data.Club club) {
+        return forCountry(club == null || club.getCountry() == null ? null : club.getCountry().getDataId());
     }
 
     /** W-10b: this pool without the referees {@code banned} (ids); never empty (all banned: the pool as it is) */
@@ -95,17 +119,25 @@ public final class OfficialsPool {
     }
 
     private static OfficialsPool load() {
+        OfficialsPool p = read(PATH, true);
+        return p != null ? p : of(List.of(), List.of());
+    }
+
+    /** reads a pool file; null when it is missing ({@code warn}: logged) or broken (always logged) */
+    private static OfficialsPool read(String path, boolean warnMissing) {
         ClassLoader cl = Thread.currentThread().getContextClassLoader();
         ClassLoader loader = cl != null ? cl : OfficialsPool.class.getClassLoader();
-        try (InputStream in = loader.getResourceAsStream(PATH)) {
+        try (InputStream in = loader.getResourceAsStream(path)) {
             if (in == null) {
-                Log.warn(Log.DATA_LOADING, "OfficialsPool", "No " + PATH + ": stand-in officials");
-                return of(List.of(), List.of());
+                if (warnMissing) {
+                    Log.warn(Log.DATA_LOADING, "OfficialsPool", "No " + path + ": stand-in officials");
+                }
+                return null;
             }
             return parse(new String(in.readAllBytes(), StandardCharsets.UTF_8));
         } catch (IOException | SerializationException e) {
-            Log.warn(Log.DATA_LOADING, "OfficialsPool", "Bad " + PATH + " (" + e.getMessage() + "): stand-in officials");
-            return of(List.of(), List.of());
+            Log.warn(Log.DATA_LOADING, "OfficialsPool", "Bad " + path + " (" + e.getMessage() + "): stand-in officials");
+            return null;
         }
     }
 

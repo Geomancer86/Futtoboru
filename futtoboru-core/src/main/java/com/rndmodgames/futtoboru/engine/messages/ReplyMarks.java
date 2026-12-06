@@ -101,6 +101,9 @@ public final class ReplyMarks {
                     com.rndmodgames.futtoboru.engine.morale.UnrestRequests.ofLetter(game, m);
             return r == null || !r.isOpen(); // MOR-02: answered once the secretary chose
         }
+        if (com.rndmodgames.futtoboru.engine.contracts.WageRush.MSG_CLAIM.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.contracts.WageRush.answered(game, m); // TRF-17: accepted / met / refused
+        }
         if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
             return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
         }
@@ -134,6 +137,9 @@ public final class ReplyMarks {
                 || (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_RESULT.equals(type)
                         && com.rndmodgames.futtoboru.engine.season.ReElectionManager.voteOfLetter(game, m) != null)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionManager.answered(game, m); // ALL-01d: apply / not
+        }
+        if (com.rndmodgames.futtoboru.engine.club.Handover.MSG_LETTER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.club.Handover.answered(game, m); // MGR-07: accept / refuse
         }
         if (com.rndmodgames.futtoboru.engine.season.AllianceFounding.MSG_INVITATION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.AllianceFounding.answered(game, m); // ALL-01b: join / decline

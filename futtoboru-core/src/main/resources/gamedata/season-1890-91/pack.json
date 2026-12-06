@@ -1,12 +1,14 @@
 {
   "id": "season-1890-91",
-  "name": "Season 1890-91 (follow-on season)",
+  "name": "Season 1890-91 (follow-on season; a Scottish start season)",
   "version": 1,
   "dataVersion": 1,
   "seasons": [
     "1890-91"
   ],
-  "startSeasons": [],
+  "startSeasons": [
+    "1890-91"
+  ],
   "files": [
     "clubs.json",
     "competitions.json",

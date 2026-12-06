@@ -36,10 +36,18 @@ public final class MatchInjuries {
      * is a foul (1892), else 1 (null date: 1888-89).
      */
     public static double lawKnockFactor(java.time.LocalDate date) {
+        return lawKnockFactor(date, null);
+    }
+
+    /**
+     * ER65-01: {@link #lawKnockFactor(java.time.LocalDate)} read for the match's competition data id (its country's
+     * rules only; null: a friendly, no country-scoped rule).
+     */
+    public static double lawKnockFactor(java.time.LocalDate date, String competition) {
         if (date == null) {
             return 1.0;
         }
-        return lawKnockFactor(com.rndmodgames.futtoboru.engine.era.EraRules.at(date));
+        return lawKnockFactor(com.rndmodgames.futtoboru.engine.era.EraRules.at(date, competition));
     }
 
     /** As {@link #lawKnockFactor(java.time.LocalDate)} for one resolved day of the era data. */

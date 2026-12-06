@@ -86,7 +86,11 @@ pipeline {
 
     // GitHub webhooks can't reach the LAN Jenkins: poll develop instead (cheap, no build when nothing changed)
     triggers {
-        pollSCM(env.BRANCH_NAME ? '' : 'H/15 * * * *')
+        // INF-WIN (producer 6 Dec): "Futtoboru Windows" is nightly only (the cron below); polling it every 15 min
+        // re-ran the fast tier on the TOSHIBA laptop for each develop commit, red for 36 builds (heap), 12 min each
+        // INF-NIGHTLY (producer 6 Dec): "do all the dev and less testing on Jenkins": no per-commit polling on any job;
+        // develop is checked by the nightly cron below (lanes still run their own tests + the nine guards before push)
+        pollSCM('')
         // GATE-01 / INF-03: the daily verdict on develop, early morning (TimerTrigger cause -> tier daily)
         cron(env.BRANCH_NAME ? '' : 'H 3 * * *')
     }
@@ -172,7 +176,8 @@ pipeline {
                                 python3 tools/test_tiers.py || echo "WARNING: an untagged test class over 5 s (tools/test_tiers.py)"
                             '''
                         } else {
-                            bat "mvnw.cmd -B -ntp clean verify ${env.MVN_PROFILES}"
+                            // INF-WIN: the forked test JVM ran out of heap on TOSHIBA (default = 1/4 of its RAM); fix it at 4 GB
+                            bat "mvnw.cmd -B -ntp clean verify ${env.MVN_PROFILES} \"-DargLine=-Xmx4g\""
                         }
                     }
                 }

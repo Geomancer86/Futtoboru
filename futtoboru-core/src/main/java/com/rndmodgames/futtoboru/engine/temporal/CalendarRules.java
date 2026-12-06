@@ -274,6 +274,23 @@ public final class CalendarRules {
         return countryDataId != null && byCountry.containsKey(countryDataId);
     }
 
+    /**
+     * SCO-CUP: true when one of the country's own calendars lists the cup (Scotland's lists the Scottish Cup; Ireland's
+     * lists the FA Cup only to keep its days clear, which is not the FA Cup's country)
+     */
+    public static boolean countryListsCup(String countryDataId, String competitionDataId) {
+        NavigableMap<Integer, CalendarRules> own = countryDataId == null ? null : byCountry.get(countryDataId);
+        if (own == null || competitionDataId == null) {
+            return false;
+        }
+        for (CalendarRules r : own.values()) {
+            if (r.cups.containsKey(competitionDataId)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** The rules of the season starting in {@code startYear}: its own, else the latest earlier season's, else defaults */
     public static CalendarRules forSeason(int startYear) {
         Map.Entry<Integer, CalendarRules> e = bySeason.floorEntry(startYear);

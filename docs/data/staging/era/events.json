@@ -9075,7 +9075,7 @@
   },
   {
     "id": "fa-1895-cup-semi-finals",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1895-03-16",
     "effective": "1895-03-16",
@@ -9723,7 +9723,7 @@
   },
   {
     "id": "ifab-1895-referee-full-power",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1895-06-01",
     "effective": "1895-09-01",
@@ -10719,7 +10719,7 @@
   },
   {
     "id": "fa-1896-cup-semi-finals",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "fa",
     "announced": "1896-03-21",
     "effective": "1896-03-21",

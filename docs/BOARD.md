@@ -9,17 +9,33 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| PACK-91b / W65-11 / TRF-16 / FIX-LEAGUE-ENTRY (research PM lanes) | WORKSTATION | `ws/PACK-91b`, `ws/W65-11`, `ws/TRF-16`, `ws/FIX-LEAGUE-ENTRY` | 2026-12-06 |
+| ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
+| PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| ARG-PLAY-3 (D71 Q4: AAFL body + strict amateurism + under-the-table lever) | WORKSTATION | `ws/ARG-PLAY-3` | 2026-12-05 |
-| ARG-PLAY-4 (D71 Q3: pesos m$n + £ line + gold premium era fact) | WORKSTATION | `ws/ARG-PLAY-4` | 2026-12-05 |
+| FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots). **WS note 6 Dec (research PM, from PACK-91b):** the same test also fails on clean develop with a double registration: player 1003383 registered with club 29 and club 800014 in 1889 (theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
+| NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
+| ECO-16 (B3 next 2; ECONOMY_1965): Bank Rate continued 1892-1971 (placeholder) + per-country overdraft rates (Argentina its own series) | BOOK3PRO | `b3/ECO-16` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | PT4-FIX (2.5 R7) | leftovers of the 4 Dec playtest triage + re-verify the recruit/counter-offer fix | Sonnet | BOOK3PRO.md:522 |
+| 3 | CONT-01+03 | continental schema + loader (european-cup history only); confederations as bodies (organiser resolves) | Sonnet | GBH-02, W65-03; CONTINENTAL_CUPS (then CONT-07 fixture tag) |
+| 4 | TRF-18 | market words + stars: eligibility, willingness, converted fee (original on hover); layout test 960x540 | Sonnet | TRF-11; TRANSFERS_ABROAD |
+| 5 | TRF-15 | STATE/STRICT countries: no exits, defector bar, amateur loss to the national side | Sonnet | TRF-03, TRF-10; TRANSFERS_ABROAD |
+| 6 | TRF-17 | 1961 wage rush: after the max wage ends men ask for new terms; seeded, AI alike | Sonnet | TRF-01, TRF-04; TRANSFERS_ABROAD |
+| 7 | TRF-14a/b | a: 1948 Argentine strike + Colombia outside FIFA 1949-54 (outlaw bars); b: Pact of Lima amnesty + AI | Sonnet | TRF-03/10/13; TRANSFERS_ABROAD |
+| 8 | W65-14 | Competitions screen grouped by confederation with a tier badge; layout test 960x540 | Sonnet | W65-06; WORLD_1965 |
+| 9 | MGR-12 | Argentine comision directiva elections can dismiss the coach (risk from socios); seeded or confidence-only as a setting (D73 Q7) | Opus | MGR-04/07, ECO-15; MANAGER_CAREER |
+| 10 | C2-15a/b | a: no competition code reads ContractCalendar.country(); b: England + Argentina both live in one 1893 career (test). Run alone; check WS C2-09/13/17 call sites first | Opus | C2-04, C2-07; COMPETITIONS_V2 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
+**1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
+| Card | What | Model | Needs / source |
+|---|---|---|---|
+| RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
+
 **Fix first (red):**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
@@ -35,7 +51,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | ARG-PLAY-5..8 | Argentina (D71), after ARG-PLAY-3/4: **5** New Game card line, English default text with Spanish available (D71 Q7), Buenos Aires press (The Standard, Buenos Aires Herald) and officials; **6** pack manifest + gates to L2, squads of 16+; **7** START-ARG91: 1891 first-league start from staged R-16 (D71 Q1); **8** ARG-PRE: pre-league "beginnings" start with full club growing + jump-ahead-with-digest (D71 Q2/Q5), after research R-ARG-PRE (1867-1890: clubs, schools, railway/works sides, matches, tours) | Sonnet (8: Opus design) | D71, ARGENTINA_PLAYABLE.md |
-| SCOT-PLAY-1 | playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | Sonnet | after PACK-89 |
 
 **Gameplay:**
 | Card | What | Model | Needs / source |

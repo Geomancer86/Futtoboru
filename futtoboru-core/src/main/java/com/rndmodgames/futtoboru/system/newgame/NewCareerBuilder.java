@@ -195,7 +195,8 @@ public final class NewCareerBuilder {
 
     /**
      * The countries of the world step: every country with clubs in the data (selectable), then the countries the
-     * season lists that have none (shown, not selectable). Data order.
+     * season lists that have none (shown, not selectable). Data order; only the states that exist on the start day
+     * ({@link com.rndmodgames.futtoboru.system.data.StatesByDate}, W65-02).
      */
     public List<CountryOption> countries(Season season) {
         List<CountryOption> out = new ArrayList<>();
@@ -212,10 +213,103 @@ public final class NewCareerBuilder {
                 }
             }
         }
+        // W65-02: only the states of the start day (no West Germany in 1888, no Russia beside the USSR in 1965)
+        List<Country> offered = com.rndmodgames.futtoboru.system.data.StatesByDate.offered(database().getCountries(),
+                startDay(season));
         for (Country country : listed) {
-            out.add(countryOption(country));
+            if (offered.contains(country)) {
+                out.add(countryOption(country));
+            }
         }
         return out;
+    }
+
+    /** W65-02: the season's first day, or null when it has none */
+    public static java.time.LocalDate startDay(Season season) {
+        return season == null || season.getStartDate() == null ? null : season.getStartDate().toLocalDate();
+    }
+
+    /**
+     * SCOT-PLAY-1: the only countries a career may start in on this start season ({@code season.json}
+     * {@code startCountries}: Scotland for 1890-91, the first Scottish League season), in data order; empty when any
+     * selected country may be the starting one (every other start).
+     */
+    public List<Country> startCountries(Season season) {
+        GameData data = database().getGameData();
+        DataRecord r = data == null || season == null || season.getDataId() == null ? null
+                : data.get(GameData.SEASON, season.getDataId());
+        List<Country> out = new ArrayList<>();
+        if (r == null || !r.has("startCountries")) {
+            return out;
+        }
+        for (String id : r.refs("startCountries")) {
+            Country c = database().getCountryByDataId(id);
+            if (c != null) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * SCOT-PLAY-1: the countries the start step offers as the starting one: the selected countries, only those of
+     * {@link #startCountries} when the season names some (Scotland on the 1890-91 card).
+     */
+    public List<Country> startingCountries(Season season, List<Country> selected) {
+        List<Country> only = startCountries(season);
+        if (only.isEmpty() || selected == null) {
+            return selected == null ? new ArrayList<>() : new ArrayList<>(selected);
+        }
+        List<Country> out = new ArrayList<>();
+        for (Country c : selected) {
+            if (only.contains(c)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * FIX-ARG-WORLD: the countries the world step ticks before the player touches it. A calendar-year start
+     * (Argentina 1893, {@link #calendarYearStart}) ticks only the start season's own countries: the British clubs
+     * loaded by the other packs stay out of the career (the Argentine league abroad runs as background, ARG-AI), so
+     * no English cup draw, body or letter reaches it. Any other start ticks every country with clubs, as before.
+     */
+    public List<Country> defaultCountries(Season season, List<CountryOption> options) {
+        List<Country> available = new ArrayList<>();
+        for (CountryOption option : options) {
+            if (option.available()) {
+                available.add(option.country());
+            }
+        }
+        if (!calendarYearStart(season)) {
+            return available;
+        }
+        List<Country> own = new ArrayList<>();
+        for (Country country : available) {
+            if (season.getCountries().contains(country)) {
+                own.add(country);
+            }
+        }
+        return own.isEmpty() ? available : own;
+    }
+
+    /**
+     * FIX-ARG-WORLD: true when the season's first country plays a calendar-year season on its start date (the same
+     * test the loader makes for the engagements' year, {@code DatabaseLoader.useContractYear})
+     */
+    public static boolean calendarYearStart(Season season) {
+        if (season == null || season.getStartDate() == null || season.getCountries() == null
+                || season.getCountries().isEmpty() || season.getCountries().get(0) == null) {
+            return false;
+        }
+        String country = season.getCountries().get(0).getDataId();
+        if (!com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(country)) {
+            return false;
+        }
+        int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                .startYearOf(season.getStartDate().toLocalDate(), country);
+        return com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeason(year, country).isInverted();
     }
 
     CountryOption countryOption(Country country) {
@@ -227,6 +321,93 @@ public final class NewCareerBuilder {
                     .add(competition.getName());
         }
         return new CountryOption(country, clubs.size(), playersOf(clubs), leagues, cups);
+    }
+
+    /**
+     * LD-06: the loaded league levels of the chosen countries (LEAGUE_DETAIL Q8: only what this world loads), one per
+     * country and level, its divisions' names, the first league's data id and the clubs that take part.
+     *
+     * @param names the country's shown name on the start day
+     */
+    public List<LeagueDetailPlan.Level> detailLevels(List<Country> countries,
+            java.util.function.Function<Country, String> names) {
+        List<LeagueDetailPlan.Level> out = new ArrayList<>();
+        GameData data = database().getGameData();
+        for (Country country : countries) {
+            if (country == null || country.getDataId() == null) {
+                continue;
+            }
+            java.util.TreeMap<Integer, List<Competition>> byLevel = new java.util.TreeMap<>();
+            for (Competition c : competitionsOf(Collections.singletonList(country))) {
+                if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType())) {
+                    byLevel.computeIfAbsent(levelOf(data, c), k -> new ArrayList<>()).add(c);
+                }
+            }
+            for (Map.Entry<Integer, List<Competition>> e : byLevel.entrySet()) {
+                List<String> divisions = new ArrayList<>();
+                Set<Long> clubs = new LinkedHashSet<>();
+                for (Competition c : e.getValue()) {
+                    divisions.add(c.getName());
+                    clubs.addAll(participants(c));
+                }
+                out.add(new LeagueDetailPlan.Level(country.getDataId(), names.apply(country), e.getKey(), divisions,
+                        e.getValue().get(0).getDataId(), clubs.size()));
+            }
+        }
+        return out;
+    }
+
+    /**
+     * LD-06: the league detail of the World step for these choices: the data's presets and tiers, the start country
+     * the resolver uses (FIX-LDSTART: the chosen starting country, else the start season's own), the chosen countries'
+     * loaded levels and the start club's level.
+     */
+    public LeagueDetailPlan leagueDetailPlan(NewCareerChoices choices,
+            java.util.function.Function<Country, String> names) {
+        GameData data = database().getGameData();
+        Country chosen = choices.startingCountry();
+        String start = chosen != null && chosen.getDataId() != null ? chosen.getDataId()
+                : LeagueDetail.startCountry(data);
+        String clubKey = hasClub(choices.profession()) ? detailLevelOf(choices.club()) : null;
+        return new LeagueDetailPlan(LeagueDetail.presets(data), choices, start, LeagueDetail.tiers(data),
+                detailLevels(choices.countries(), names), clubKey);
+    }
+
+    /** LD-06: the level key ({@code england:1}) of the league a club plays in this world, or null (none, no club) */
+    public String detailLevelOf(Club club) {
+        if (club == null || club.getCountry() == null || club.getCountry().getDataId() == null) {
+            return null;
+        }
+        GameData data = database().getGameData();
+        Integer best = null;
+        for (Competition c : competitionsOf(Collections.singletonList(club.getCountry()))) {
+            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && club.getId() != null
+                    && participants(c).contains(club.getId())) {
+                int level = levelOf(data, c);
+                best = best == null ? level : Math.min(best, level);
+            }
+        }
+        return best == null ? null : club.getCountry().getDataId() + ":" + best;
+    }
+
+    private static int levelOf(GameData data, Competition c) {
+        if (c.getLevel() != null) {
+            return c.getLevel();
+        }
+        Integer level = data != null ? data.competitionLevel(c.getDataId()) : null;
+        return level != null ? level : 1;
+    }
+
+    private static Set<Long> participants(Competition c) {
+        Set<Long> out = new LinkedHashSet<>();
+        if (c.getEditions() != null) {
+            for (CompetitionEdition edition : c.getEditions()) {
+                if (edition != null && edition.getParticipantClubsIds() != null) {
+                    out.addAll(edition.getParticipantClubsIds());
+                }
+            }
+        }
+        return out;
     }
 
     /**
@@ -379,6 +560,74 @@ public final class NewCareerBuilder {
      */
     public List<Club> clubsFor(Profession profession, Country country) {
         return hasClub(profession) ? clubsOf(country) : Collections.emptyList();
+    }
+
+    /**
+     * LD-05 (D73): the clubs the start step offers: {@link #clubsFor(Profession, Country)} of the starting country,
+     * only those whose level is playable in the chosen world ({@link #detailOf}). The Historical world keeps today's
+     * list: the starting country plays Full and playable.
+     */
+    public List<Club> clubsFor(NewCareerChoices choices) {
+        List<Club> out = new ArrayList<>();
+        for (Club club : clubsFor(choices.profession(), choices.startingCountry())) {
+            if (detailOf(club, choices).playable()) {
+                out.add(club);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * LD-05: the "why" lines of the levels the start step leaves out ("Scottish League: AI only in this world"), one
+     * per level, in club order; empty when every club of the starting country is offered.
+     */
+    public List<String> hiddenWhy(NewCareerChoices choices) {
+        Set<String> out = new LinkedHashSet<>();
+        GameData data = database().getGameData();
+        for (Club club : clubsFor(choices.profession(), choices.startingCountry())) {
+            if (!detailOf(club, choices).playable()) {
+                String league = leagueAtStart(data, choices, club);
+                DataRecord c = league != null && data != null ? data.get(GameData.COMPETITION, league) : null;
+                String where = c != null ? c.str("name", league)
+                        : club.getCountry() != null ? club.getCountry().getNameOn(startDay(choices.season()))
+                                : club.getName();
+                out.add(LeagueDetail.whyLine(where));
+            }
+        }
+        return new ArrayList<>(out);
+    }
+
+    /**
+     * LD-05: the league-detail dials of a club's level for a new career with these choices (preset, overrides, the
+     * starting country): its league in the start season, else (a club outside every league) its country's top level.
+     */
+    public LeagueDetail.Value detailOf(Club club, NewCareerChoices choices) {
+        GameData data = database().getGameData();
+        String league = leagueAtStart(data, choices, club);
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        Integer level = league != null && data != null ? data.competitionLevel(league) : null;
+        Country start = choices.startingCountry();
+        return LeagueDetail.resolve(LeagueDetail.presets(data), choices.leagueDetail(), choices.leagueDetailOverrides(),
+                start != null ? start.getDataId() : null, LeagueDetail.tiers(data),
+                new LeagueDetail.Place(league, country, level == null ? 1 : level), LeagueDetail.baseline(league, country));
+    }
+
+    /** LD-05: the league (data id) a club plays in on the start season (an edition of a LEAGUE lists it), or null */
+    private static String leagueAtStart(GameData data, NewCareerChoices choices, Club club) {
+        Season season = choices.season();
+        DataRecord r = data == null || season == null || season.getDataId() == null || club.getDataId() == null ? null
+                : data.get(GameData.SEASON, season.getDataId());
+        if (r == null) {
+            return null;
+        }
+        for (DataRecord edition : r.children()) {
+            String competition = edition.ref("competition");
+            DataRecord c = competition != null ? data.get(GameData.COMPETITION, competition) : null;
+            if (c != null && "LEAGUE".equals(c.str("type", null)) && edition.refs("participants").contains(club.getDataId())) {
+                return competition;
+            }
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------------ managers
@@ -535,6 +784,21 @@ public final class NewCareerBuilder {
      * @return the started game
      * @throws IllegalStateException when a choice or the database is missing something (nothing is shown then)
      */
+    /**
+     * MGR-10 (D73): the post the chosen start gives the player, for the New Game card: his club's rung on the start
+     * day in the chosen world and seed ("Manager" at an English club in 1965, "Secretary" in 1888), or null without a
+     * club or for a background that is not a club's top post.
+     */
+    public com.rndmodgames.futtoboru.engine.club.StartPost.Card startPost(NewCareerChoices choices) {
+        if (choices == null || choices.club() == null || choices.season() == null
+                || !com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(choices.profession())) {
+            return null;
+        }
+        long seed = choices.seed() != null ? choices.seed() : app.getSeed();
+        return com.rndmodgames.futtoboru.engine.club.StartPost.preview(choices.club(), startDay(choices.season()),
+                choices.worldMode(), seed);
+    }
+
     public SaveGame start(NewCareerChoices choices) {
 
         applySeed(choices);
@@ -602,12 +866,17 @@ public final class NewCareerBuilder {
         }
         currentGame.setGameStartDate(startingSeason.getStartDate());
         currentGame.setGameDate(startingSeason.getStartDate());
+        currentGame.setTieRules(com.rndmodgames.futtoboru.engine.cup.TieRules.DATED); // C2-10: a new career reads dated tie rules
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(startingSeason.getStartDate().toLocalDate());
         WorldOptions.record(currentGame, startingSeason, WorldOptions.engineOf(choices.ecsEngine(),
                 com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId()));
         WorldOptions.recordSeed(currentGame, choices.seedTyped());
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
+        WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),
+                choices.leagueDetailPlayable()); // LD-02, LD-06
+        WorldOptions.recordStartCountry(currentGame, startingCountry.getDataId()); // LD-05: the resolver's start country
         DifficultyOptions.record(currentGame, choices.difficulty(), choices.customMods()); // DIFF-01: Normal leaves no mark
         RpgPicks.applyAtStart(currentGame, choices.rpgPicks()); // DIFF-04: Custom only, nothing on any other level
         // W-05: Living History puts every later V law in the schedule as pending (meetings vote them in)
@@ -694,6 +963,10 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(currentGame, database().getGameData());
         // FIX-RED460: the load fitted wages before stature; every club starts within the means its votes will read
         com.rndmodgames.futtoboru.engine.contracts.StartingTerms.refitToMeans(currentGame);
+        // MGR-10 (D73): every club latches its rung on the start day (stature read above); the player starts in his
+        // club's rung (a 1965 English club: Manager), every AI top post takes its title too (D31)
+        String startRung = com.rndmodgames.futtoboru.engine.club.StartPost.assign(currentGame);
+        Log.info(Log.UI_MENU, TAG, "start post: " + (startRung != null ? startRung : "none"));
 
         // Step 12b2 (START-AUG, D57 Q-G6): an August start plays the close season with the committee in charge of
         // the club (as the AI runs every club), then the career begins on 1 August; April changes nothing here
@@ -721,8 +994,12 @@ public final class NewCareerBuilder {
         try {
             if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
                 MessageManager messageManager = app.getGameEngine().getMessageManager();
+                // MGR-10: a top post is welcomed by its title on the start day ("Manager"), not the background
+                String post = startRung != null && currentGame.getCurrentClub() != null
+                        ? com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, currentGame.getCurrentClub())
+                        : null;
                 Message welcome = messageManager.createWelcomeMessage(currentGame.getOwner(), primaryProfession,
-                        startingCountry, assignedClub, currentGame.getGameStartDate());
+                        startingCountry, assignedClub, currentGame.getGameStartDate(), post);
                 if (welcome != null) {
                     messageManager.deliverMessage(welcome);
                 }
@@ -732,6 +1009,10 @@ public final class NewCareerBuilder {
         } catch (Exception e) {
             Log.error(Log.UI_MENU, TAG, "ERROR creating the welcome letter:", e);
         }
+
+        // ECO-05 (D31): every club, the player's and the AI's, keeps its books in its country's money on the day
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(currentGame.getAllClubs(),
+                currentGame.getGameDate());
 
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
@@ -910,7 +1191,8 @@ public final class NewCareerBuilder {
         for (Map.Entry<String, String> e : world.entrySet()) {
             String key = e.getKey();
             if (!WorldOptions.START_SEASON.equals(key) && !StartDate.WORLD_KEY.equals(key)
-                    && !WorldOptions.SEED.equals(key) && !WorldOptions.SEED_TYPED.equals(key)) {
+                    && !WorldOptions.SEED.equals(key) && !WorldOptions.SEED_TYPED.equals(key)
+                    && !WorldOptions.START_COUNTRY.equals(key)) { // LD-05: the new start's own country
                 fresh.getWorld().put(key, e.getValue());
             }
         }

@@ -61,7 +61,7 @@ public final class HurtMen {
         return switch (call) {
             case KEEP -> passenger;
             case WING -> WING_WORTH;
-            case SHORT -> 0;
+            case SHORT, SUBSTITUTE -> 0;
         };
     }
 
@@ -70,7 +70,7 @@ public final class HurtMen {
         return switch (call) {
             case KEEP -> KEEP_RISK;
             case WING -> WING_RISK;
-            case SHORT -> 0;
+            case SHORT, SUBSTITUTE -> 0;
         };
     }
 
@@ -83,6 +83,15 @@ public final class HurtMen {
             return HurtCall.KEEP;
         }
         return condition >= ADVICE_WING_FROM ? HurtCall.WING : HurtCall.SHORT;
+    }
+
+    /**
+     * SUB-04 (D73, ERA_RULES_1946_1966 6.3): the trainer's advice when the rules allow a substitute for the man
+     * ({@code substitute}): he prefers it for any man hurt and standing (a passenger is worth less than a fit man);
+     * else {@link #advice(double)}.
+     */
+    public static HurtCall advice(double condition, boolean substitute) {
+        return substitute ? HurtCall.SUBSTITUTE : advice(condition);
     }
 
     /**
@@ -126,7 +135,8 @@ public final class HurtMen {
         if (MatchInjuries.leftForGood(i) && i.getMinute() <= minute) {
             return true;
         }
-        if (i.getCallEnum() == HurtCall.SHORT && minute > HALF) {
+        HurtCall call = i.getCallEnum();
+        if ((call == HurtCall.SHORT || call == HurtCall.SUBSTITUTE) && minute > HALF) {
             return true;
         }
         return i.getWorsenedMinute() != null && i.getWorsenedMinute() <= minute;

@@ -69,6 +69,13 @@ public class SaveGame implements Serializable {
      *  - TODO: when the game is being played we have to make sure we always use the most recent/updated data version and not the original static data from the DatabaseLoader
      */
     private Authority mainAuthority;
+
+    /**
+     * C2-04 (D73, COMPETITIONS_V2 §3, §4.3): every live governing body that runs leagues, the main authority first
+     * ({@link #getBodies}). {@link com.rndmodgames.futtoboru.engine.season.Leagues#all} iterates these, not one body's
+     * list. A save of version 7 or older gets {@code [mainAuthority]} from its migration (SAVE_VERSION 8).
+     */
+    private List<Authority> bodies = new ArrayList<>();
     
     /**
      * Competitions
@@ -200,6 +207,13 @@ public class SaveGame implements Serializable {
     private Long seed;
 
     /**
+     * C2-10 (D73 Q4): {@code dated} when the career's cup ties follow each competition's dated tie rules
+     * ({@link com.rndmodgames.futtoboru.engine.cup.TieRules}); null or {@code legacy} (every older save) keeps the
+     * pre-C2-10 path: one replay, then the coin.
+     */
+    private String tieRules;
+
+    /**
      * G-04: men without a club (not retained, or declined their club's terms) at a season rollover. Before
      * retain and transfer (1893-94) any club may sign them; clubs short of men sign from here first.
      */
@@ -259,6 +273,9 @@ public class SaveGame implements Serializable {
     /** MOR-02: unhappy men's requests of every club (engine/morale/UnrestRequests). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.UnrestRequest> unrestRequests = new ArrayList<>();
 
+    /** TRF-17: the claims for new terms after the maximum wage went (engine/contracts/WageRush). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.WageClaim> wageClaims = new ArrayList<>();
+
     /** MED-01: the treatment of every man hurt in a match, every club (engine/injuries/Treatments). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.Treatment> treatments = new ArrayList<>();
 
@@ -267,8 +284,12 @@ public class SaveGame implements Serializable {
 
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
+    /** TRF-07: men lent between clubs from 1966-67 (engine/recruitment/Loans), kept after the return. Optional. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Loan> loans = new ArrayList<>();
     /** SCOT-PRO: men sent north to lure a Scot south before 1893 (engine/recruitment/ScotchProfessors). Optional. */
     private List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> scotchApproaches = new ArrayList<>();
+    /** ARG-PLAY-3: "amateurismo marron" cases: money or a job slipped to a man under an amateur body. Optional. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.UnderTheTable> underTheTable = new ArrayList<>();
     /** SCOT-PRO2: the committee's letter pointing at the Scots has been sent (once per career). Optional. */
     private Boolean scotchPointerSent;
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
@@ -603,6 +624,14 @@ public class SaveGame implements Serializable {
         return seed;
     }
 
+    public String getTieRules() {
+        return tieRules;
+    }
+
+    public void setTieRules(String tieRules) {
+        this.tieRules = tieRules;
+    }
+
     public void setSeed(Long seed) {
         this.seed = seed;
     }
@@ -754,6 +783,14 @@ public class SaveGame implements Serializable {
         return treatments;
     }
 
+    /** @return TRF-17: the claims for new terms after the maximum wage went (never null) */
+    public List<com.rndmodgames.futtoboru.data.WageClaim> getWageClaims() {
+        if (wageClaims == null) {
+            wageClaims = new ArrayList<>();
+        }
+        return wageClaims;
+    }
+
     /** @return the unhappy men's requests (never null) */
     public List<com.rndmodgames.futtoboru.data.UnrestRequest> getUnrestRequests() {
         if (unrestRequests == null) {
@@ -811,12 +848,28 @@ public class SaveGame implements Serializable {
         this.scotchPointerSent = sent ? Boolean.TRUE : null;
     }
 
+    /** @return the ARG-PLAY-3 under-the-table cases (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.UnderTheTable> getUnderTheTable() {
+        if (underTheTable == null) {
+            underTheTable = new ArrayList<>();
+        }
+        return underTheTable;
+    }
+
     /** @return the SCOT-PRO approaches to Scots (never null) */
     public List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> getScotchApproaches() {
         if (scotchApproaches == null) {
             scotchApproaches = new ArrayList<>();
         }
         return scotchApproaches;
+    }
+
+    /** TRF-07: @return the loans, running and returned (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Loan> getLoans() {
+        if (loans == null) {
+            loans = new ArrayList<>();
+        }
+        return loans;
     }
 
     /** @return the close-season approaches (never null) */
@@ -935,6 +988,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> trainerSearches = new ArrayList<>();
     /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */
     private java.util.Map<String, Integer> trainerWages = new java.util.TreeMap<>();
+    /** SCOT-PLAY-2: a human club's men's-expenses policy (engine/era/AmateurExpenses), by club id. Optional. */
+    private java.util.Map<String, String> expensesPolicies = new java.util.TreeMap<>();
 
     /** JOB-02: AI secretaries who moved to another club's post, recent ones (engine/jobs/SecretaryMoves). Optional. */
     private List<com.rndmodgames.futtoboru.data.jobs.SecretaryMove> secretaryMoves = new ArrayList<>();
@@ -1005,6 +1060,14 @@ public class SaveGame implements Serializable {
             trainerSearches = new ArrayList<>();
         }
         return trainerSearches;
+    }
+
+    /** SCOT-PLAY-2: the men's-expenses policy a human club chose, by club id (never null; absent = strict) */
+    public java.util.Map<String, String> getExpensesPolicies() {
+        if (expensesPolicies == null) {
+            expensesPolicies = new java.util.TreeMap<>();
+        }
+        return expensesPolicies;
     }
 
     /** @return the weekly wage in pence agreed with the club's engaged trainer, by club id (never null) */
@@ -1089,8 +1152,43 @@ public class SaveGame implements Serializable {
         return mainAuthority;
     }
 
+    /** Sets the main authority; it becomes (or replaces the old main authority as) the first of {@link #getBodies}. */
     public void setMainAuthority(Authority mainAuthority) {
+        Authority old = this.mainAuthority;
         this.mainAuthority = mainAuthority;
+        if (bodies == null) {
+            bodies = new ArrayList<>();
+        }
+        if (old != null && old != mainAuthority) {
+            bodies.remove(old);
+        }
+        firstBody();
+    }
+
+    /**
+     * C2-04: the governing bodies that run leagues in this game (never null), the main authority first. A game whose
+     * main authority was set without {@link #setMainAuthority} gets it put first here.
+     */
+    public List<Authority> getBodies() {
+        if (bodies == null) {
+            bodies = new ArrayList<>();
+        }
+        firstBody();
+        return bodies;
+    }
+
+    /** C2-04: adds a governing body after the ones already held (no duplicates). */
+    public void addBody(Authority body) {
+        if (body != null && !getBodies().contains(body)) {
+            bodies.add(body);
+        }
+    }
+
+    private void firstBody() {
+        if (mainAuthority != null && (bodies.isEmpty() || bodies.get(0) != mainAuthority)) {
+            bodies.remove(mainAuthority);
+            bodies.add(0, mainAuthority);
+        }
     }
 
     /** CHARITY-01: the charity cup records, made on first use (an older save has none). */

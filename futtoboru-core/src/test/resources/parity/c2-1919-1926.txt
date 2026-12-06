@@ -1,0 +1,2298 @@
+# C2-02 parity: seed 1919, start 1919-20, huddersfield-town, England + Scotland, instant result
+
+== season 1919-20 (on 1920-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-city, bradford-park-avenue, burnley, chelsea, clapton-orient, derby-county, everton, liverpool, middlesbrough, newcastle-united, newton-heath, notts-county, oldham-athletic, royal-arsenal, sheffield-united, sheffield-wednesday, sunderland
+  edition football-league-1919-20 1919-04-01 clubs 22 champions royal-arsenal runners-up sheffield-wednesday
+     1 royal-arsenal                42 26  5 11 130-86   57
+     2 sheffield-wednesday          42 24  5 13 117-85   53
+     3 chelsea                      42 21  7 14 125-109  49
+     4 newcastle-united             42 22  4 16 112-105  48
+     5 blackburn-rovers             42 22  4 16 105-108  48
+     6 aston-villa                  42 16 13 13  98-98   45
+     7 bolton-wanderers             42 18  8 16 112-96   44
+     8 sunderland                   42 19  6 17 114-118  44
+     9 bradford-city                42 18  8 16  84-92   44
+    10 bradford-park-avenue         42 20  3 19 118-90   43
+    11 middlesbrough                42 19  5 18 123-120  43
+    12 ardwick                      42 19  4 19  92-93   42
+    13 oldham-athletic              42 19  3 20 110-99   41
+    14 notts-county                 42 18  5 19 104-106  41
+    15 liverpool                    42 18  4 20 114-108  40
+    16 everton                      42 15  9 18 100-108  39
+    17 derby-county                 42 15  7 20  85-101  37
+    18 newton-heath                 42 17  3 22  95-118  37
+    19 sheffield-united             42 12 12 18  89-118  36
+    20 burnley                      42 12  9 21  83-95   33
+    21 preston-north-end            42 13  7 22  89-122  33
+    22 west-bromwich-albion         42 10  7 25  98-122  27
+    moves automatic applied true
+      west-bromwich-albion (22) v clapton-orient (1) at null -> clapton-orient matches 0
+      preston-north-end (21) v blackpool (2) at null -> blackpool matches 0
+-- league football-league-second level 2
+  members (22): barnsley, bristol-city, burslem-port-vale, bury, coventry-city, fulham, grimsby-town, huddersfield-town, hull-city, leicester-fosse, lincoln-city, nottingham-forest, preston-north-end, rotherham-county, small-heath, south-shields, stockport-county, stoke, tottenham-hotspur, west-bromwich-albion, west-ham-united, wolverhampton-wanderers
+  edition football-league-second-1919-20 1919-04-01 clubs 22 champions clapton-orient runners-up blackpool
+     1 clapton-orient               42 25  6 11 129-84   56
+     2 blackpool                    42 24  7 11 105-91   55
+     3 small-heath                  42 24  4 14 115-88   52
+     4 bury                         42 23  5 14 114-96   51
+     5 rotherham-county             42 22  5 15 118-100  49
+     6 nottingham-forest            42 17 13 12  93-92   47
+     7 burslem-port-vale            42 18  9 15 101-96   45
+     8 tottenham-hotspur            42 21  3 18 109-120  45
+     9 coventry-city                42 18  8 16 118-112  44
+    10 fulham                       42 16 11 15 105-87   43
+    11 west-ham-united              42 18  7 17  87-98   43
+    12 barnsley                     42 19  4 19 109-117  42
+    13 bristol-city                 42 18  5 19 106-112  41
+    14 leicester-fosse              42 17  6 19 116-96   40
+    15 south-shields                42 17  4 21 113-107  38
+    16 grimsby-town                 42 16  6 20  98-96   38
+    17 stockport-county             42 17  4 21 110-112  38
+    18 wolverhampton-wanderers      42 14  6 22  87-122  34
+    19 lincoln-city                 42 14  5 23  92-120  33
+    20 stoke                        42 12  8 22  90-116  32
+    21 hull-city                    42 11  8 23 102-115  30
+    22 huddersfield-town            42 12  4 26  80-120  28
+    re-election held true places 4 meeting 1920-05-11
+      retiring: lincoln-city, stoke, hull-city, huddersfield-town
+      applicants: castleford-town, rochdale, millwall-athletic
+      votes: [16, 10, 16, 15, 7, 2, 6]
+      elected: lincoln-city, hull-city, huddersfield-town, stoke
+      second candidates:  votes [] elected 
+-- league football-league-third level 3
+  members (22): brentford, brighton-and-hove-albion, bristol-rovers, castleford-town, crystal-palace, exeter-city, luton-town, merthyr-town, millwall-athletic, new-brompton, newport-county, northampton-town, norwich-city, plymouth-argyle, portsmouth, queens-park-rangers, reading, southampton, southend-united, swansea-town, swindon-town, watford
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1919-20 1919-09-06 clubs 8 champions glentoran runners-up milford
+     1 glentoran                    14  9  2  3  57-31   20
+     2 milford                      14  7  3  4  46-39   17
+     3 oldpark                      14  6  4  4  39-27   16
+     4 clarence                     14  6  2  6  44-42   14
+     5 ulster                       14  5  3  6  32-36   13
+     6 distillery                   14  5  2  7  39-47   12
+     7 linfield                     14  4  3  7  38-53   11
+     8 cliftonville                 14  4  1  9  26-46    9
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1919-20 1919-08-16 clubs 11 champions third-lanark runners-up rangers
+     1 third-lanark                 20 11  2  7  58-40   24
+     2 rangers                      20 11  2  7  50-53   24
+     3 st-mirren                    20 11  1  8  67-51   23
+     4 renton                       20  9  5  6  53-45   23
+     5 abercorn                     20 11  0  9  64-52   22
+     6 celtic                       20 10  2  8  49-48   22
+     7 heart-of-midlothian          20  7  5  8  43-41   19
+     8 dumbarton                    20  8  3  9  55-70   19
+     9 cowlairs                     20  7  3 10  43-51   17
+    10 cambuslang                   20  7  1 12  46-43   15
+    11 vale-of-leven                20  6  0 14  37-71   12
+-- cup charity-glasgow-charity-cup 1919-05-03 entrants 4 winner cowlairs runner-up rangers
+    R1 R1M1 1919-05-03 celtic 1-1 rangers
+    R1 R1M2 1919-05-03 third-lanark 2-3 cowlairs
+    R1 R1M1R 1919-05-07 rangers 2-0 celtic
+    R2 R2M1 1919-05-10 rangers 3-5 cowlairs
+-- cup fa-cup 1919-09-06 entrants 64 winner liverpool runner-up leicester-fosse
+    R1 R1M1 1920-02-14 sheffield-united 5-4 tottenham-hotspur
+    R1 R1M10 1920-02-14 millwall-athletic 5-1 bristol-rovers
+    R1 R1M11 1920-02-14 wolverhampton-wanderers 1-2 middlesbrough
+    R1 R1M12 1920-02-14 southampton 3-1 notts-county
+    R1 R1M13 1920-02-14 oldham-athletic 5-0 queens-park-rangers
+    R1 R1M14 1920-02-14 chelsea 2-0 southend-united
+    R1 R1M15 1920-02-14 darlington 4-3 blackpool
+    R1 R1M16 1920-02-14 west-ham-united 6-1 aston-villa
+    R1 R1M17 1920-02-14 bradford-park-avenue 5-5 fulham
+    R1 R1M18 1920-02-14 luton-town 0-4 hednesford-town
+    R1 R1M2 1920-02-14 bury 3-2 new-brompton
+    R1 R1M20 1920-02-14 grimsby-town 1-1 nottingham-forest
+    R1 R1M21 1920-02-14 royal-arsenal 3-3 preston-north-end
+    R1 R1M22 1920-02-14 bradford-city 5-2 west-stanley
+    R1 R1M23 1920-02-14 newcastle-united 1-2 blackburn-rovers
+    R1 R1M24 1920-02-14 leicester-fosse 4-1 swindon-town
+    R1 R1M25 1920-02-14 bolton-wanderers 1-1 huddersfield-town
+    R1 R1M26 1920-02-14 burnley 7-0 ardwick
+    R1 R1M28 1920-02-14 plymouth-argyle 2-1 cardiff-city
+    R1 R1M29 1920-02-14 castleford-town 2-2 south-shields
+    R1 R1M3 1920-02-14 coventry-city 5-1 brentford
+    R1 R1M30 1920-02-14 everton 4-0 newton-heath
+    R1 R1M32 1920-02-14 portsmouth 1-6 clapton-orient
+    R1 R1M4 1920-02-14 derby-county 3-2 sheffield-wednesday
+    R1 R1M5 1920-02-14 small-heath 2-1 reading
+    R1 R1M6 1920-02-14 liverpool 5-2 burslem-port-vale
+    R1 R1M7 1920-02-14 sunderland 2-2 west-bromwich-albion
+    R1 R1M8 1920-02-14 lincoln-city 6-1 barnsley
+    R1 R1M9 1920-02-14 rochdale 2-1 crystal-palace
+    R1 R1M27 1920-02-16 stockport-county 2-4 hull-city
+    R1 R1M31 1920-02-16 bristol-city 5-1 newport-county
+    R1 R1M19 1920-02-17 thornycrofts-woolston 1-3 stoke
+    R1 R1M17R 1920-02-18 fulham 5-3 bradford-park-avenue
+    R1 R1M20R 1920-02-18 nottingham-forest 3-2 grimsby-town
+    R1 R1M21R 1920-02-18 preston-north-end 4-2 royal-arsenal
+    R1 R1M29R 1920-02-18 south-shields 4-2 castleford-town
+    R1 R1M7R 1920-02-18 west-bromwich-albion 6-2 sunderland
+    R1 R1M25R 1920-02-19 huddersfield-town 2-1 bolton-wanderers
+    R2 R2M1 1920-02-28 everton 5-2 southampton
+    R2 R2M10 1920-02-28 rochdale 1-3 leicester-fosse
+    R2 R2M11 1920-02-28 coventry-city 3-2 derby-county
+    R2 R2M12 1920-02-28 millwall-athletic 0-5 bristol-city
+    R2 R2M13 1920-02-28 lincoln-city 4-1 oldham-athletic
+    R2 R2M14 1920-02-28 south-shields 1-9 clapton-orient
+    R2 R2M15 1920-02-28 nottingham-forest 5-0 middlesbrough
+    R2 R2M16 1920-02-28 liverpool 3-2 bury
+    R2 R2M2 1920-02-28 huddersfield-town 5-1 burnley
+    R2 R2M3 1920-02-28 plymouth-argyle 0-4 west-bromwich-albion
+    R2 R2M4 1920-02-28 small-heath 2-3 fulham
+    R2 R2M5 1920-02-28 darlington 1-3 west-ham-united
+    R2 R2M6 1920-02-28 sheffield-united 3-1 preston-north-end
+    R2 R2M7 1920-02-28 stoke 5-1 hull-city
+    R2 R2M8 1920-02-28 chelsea 3-4 hednesford-town
+    R2 R2M9 1920-02-28 blackburn-rovers 2-3 bradford-city
+    R3 R3M1 1920-03-13 fulham 1-1 huddersfield-town
+    R3 R3M2 1920-03-13 stoke 3-3 hednesford-town
+    R3 R3M3 1920-03-13 bradford-city 1-2 nottingham-forest
+    R3 R3M4 1920-03-13 everton 1-5 leicester-fosse
+    R3 R3M5 1920-03-13 west-bromwich-albion 4-3 coventry-city
+    R3 R3M6 1920-03-13 clapton-orient 4-1 bristol-city
+    R3 R3M7 1920-03-13 west-ham-united 1-2 liverpool
+    R3 R3M8 1920-03-13 lincoln-city 3-5 sheffield-united
+    R3 R3M1R 1920-03-17 huddersfield-town 1-1 fulham
+    R3 R3M2R 1920-03-17 hednesford-town 4-1 stoke
+    R4 R4M1 1920-03-27 liverpool 7-2 nottingham-forest
+    R4 R4M2 1920-03-27 leicester-fosse 4-2 hednesford-town
+    R4 R4M3 1920-03-27 clapton-orient 0-5 fulham
+    R4 R4M4 1920-03-27 west-bromwich-albion 7-2 sheffield-united
+    R5 R5M1 1920-04-10 west-bromwich-albion 3-5 leicester-fosse at bramall-lane
+    R5 R5M2 1920-04-10 fulham 1-3 liverpool at alexandra-recreation-ground
+    R6 R6M1 1920-04-24 leicester-fosse 3-7 liverpool at kennington-oval
+-- cup scottish-cup 1919-08-02 entrants 11 winner renton runner-up cowlairs
+    R1 R1M1 1920-01-03 vale-of-leven 1-5 cowlairs
+    R1 R1M2 1920-01-03 rangers 0-0 third-lanark
+    R1 R1M3 1920-01-03 heart-of-midlothian 0-1 cambuslang
+    R1 R1M2R 1920-01-08 third-lanark 7-5 rangers
+    R2 R2M1 1920-01-24 cowlairs 1-1 celtic
+    R2 R2M2 1920-01-24 abercorn 6-4 third-lanark
+    R2 R2M3 1920-01-24 renton 3-1 cambuslang
+    R2 R2M4 1920-01-24 dumbarton 4-5 st-mirren
+    R2 R2M1R 1920-01-28 celtic 0-3 cowlairs
+    R3 R3M1 1920-02-14 abercorn 0-2 renton
+    R3 R3M2 1920-02-14 cowlairs 9-0 st-mirren
+    R4 R4M1 1920-03-06 renton 3-1 cowlairs
+-- letters
+  1919-04-18 LEAGUE LEAGUE_CREATION: English Football League Created
+  1919-04-18 LEAGUE LEAGUE_DRAW: League Fixture Draw - Football League
+  1919-04-18 LEAGUE FIXTURE_RELEASE: League Fixtures Released
+  1919-04-18 LEAGUE LEAGUE_CREATION: Football League Second Division Created
+  1919-04-18 LEAGUE LEAGUE_WELCOME: Welcome to the Football League Second Division
+  1919-04-18 LEAGUE LEAGUE_DRAW: League Fixture Draw - Football League Second Division
+  1919-04-18 LEAGUE FIXTURE_RELEASE: League Fixtures Released
+  1919-06-01 AUTHORITY ERA_EVENT: The Second Division grows to twenty-two
+  1919-06-01 AUTHORITY ERA_EVENT: The League resumes with twenty-two clubs
+  1919-08-02 CUP CUP_OPENS_ABROAD: Cup entry: Scottish Cup 1919-20
+  1919-09-06 CUP null: FA Cup Created
+  1919-11-10 CUP CUP_ROUND_DRAWN: Scottish Cup 1919-20: First Round drawn
+  1920-01-05 CUP CUP_DRAW_RESULT: FA Cup First Round
+  1920-01-05 CUP CUP_DRAW: 1919-20 FA Cup Draw - First Round
+  1920-01-09 CUP CUP_ROUND_DRAWN: Scottish Cup 1919-20: Quarter-Final drawn
+  1920-01-29 CUP CUP_ROUND_DRAWN: Scottish Cup 1919-20: Semi-Final drawn
+  1920-02-16 CUP CUP_ROUND_DRAWN: Scottish Cup 1919-20: Final drawn
+  1920-02-20 CUP CUP_DRAW_RESULT: FA Cup Second Round
+  1920-03-01 CUP CUP_DRAW_RESULT: FA Cup Third Round
+  1920-03-06 CUP CUP_COMPLETE: Scottish Cup 1919-20 Complete
+  1920-03-18 CUP CUP_DRAW_RESULT: FA Cup Quarter-Final
+  1920-03-29 CUP CUP_DRAW_RESULT: FA Cup Semi-Final
+  1920-04-12 CUP CUP_DRAW_RESULT: FA Cup Final
+  1920-04-24 CUP CUP_COMPLETE: 1919-20 FA Cup Complete
+  1920-05-02 LEAGUE LEAGUE_COMPLETE: Irish League 1919-20 - Season Complete
+  1920-05-02 LEAGUE LEAGUE_COMPLETE: 1919-20 Football League First Division - Season Complete
+  1920-05-02 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! Royal Arsenal win the 1919-20 Football League First Division
+  1920-05-02 LEAGUE LEAGUE_TOP_SCORER: Golden Boot 1919-20 Football League First Division: Charlie Freeman
+  1920-05-02 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock 1919-20 Football League First Division: Sheffield Wednesday's Defense
+  1920-05-04 LEAGUE LEAGUE_COMPLETE: 1919-20 Football League Second Division - Season Complete
+  1920-05-04 AUTHORITY REELECTION_CALL: Re-election: 1919-20 Football League Second Division
+  1920-05-04 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1919-20
+  1920-05-11 AUTHORITY REELECTION_MEETING: Annual meeting: 1919-20 Football League Second Division
+  1920-05-16 LEAGUE LEAGUE_COMPLETE: Scottish League 1919-20 - Season Complete
+  1920-06-01 AUTHORITY ERA_EVENT: No offside from a throw-in
+  1920-06-01 AUTHORITY ERA_EVENT: A Third Division is formed
+  1920-06-01 AUTHORITY ERA_EVENT: The maximum wage rises to nine pounds
+  1920-06-01 AUTHORITY LEAGUE_FOUNDED: The Football League Third Division is founded (1920)
+-- streams
+  charity-draw:glasgow-charity-cup:1918 x1
+  charity-draw:glasgow-charity-cup:1919 x1
+  cup-draw:1958:1002304 x1
+  cup-draw:1958:1002304:R2 x1
+  cup-draw:1958:1002304:R3 x1
+  cup-draw:1958:1002304:R4 x1
+  cup-draw:36:301389 x1
+  cup-draw:36:301389:R2 x1
+  cup-draw:36:301389:R3 x1
+  cup-draw:36:301389:R4 x1
+  cup-draw:36:301389:R5 x1
+  cup-draw:36:301389:R6 x1
+  cup-entry:301389 x1
+  reelection:apply:301388:300008 x1
+  reelection:apply:301388:300013 x1
+  reelection:apply:301388:300023 x1
+  reelection:apply:301388:300036 x1
+  reelection:apply:301388:300041 x1
+  reelection:apply:301388:300045 x1
+  reelection:apply:301388:300046 x1
+  reelection:apply:301388:400006 x1
+  reelection:apply:301388:400008 x1
+  reelection:apply:301388:400013 x1
+  reelection:apply:301388:400025 x1
+  reelection:apply:301388:400027 x1
+  reelection:apply:301388:400028 x1
+  reelection:apply:301388:400031 x1
+  reelection:apply:301388:500011 x1
+  reelection:apply:301388:500013 x1
+  reelection:apply:301388:500014 x1
+  reelection:apply:301388:600004 x1
+  reelection:apply:301388:700015 x1
+  reelection:canvass:301388:12 x1
+  reelection:canvass:301388:300008 x1
+  reelection:canvass:301388:300024 x1
+  reelection:canvass:301388:300036 x1
+  reelection:canvass:301388:400017 x1
+  reelection:canvass:301388:500011 x1
+  reelection:canvass:301388:800022 x1
+  reelection:vote:301388:1 x1
+  reelection:vote:301388:17 x1
+  reelection:vote:301388:23 x1
+  reelection:vote:301388:3 x1
+  reelection:vote:301388:300011 x1
+  reelection:vote:301388:300037 x1
+  reelection:vote:301388:300040 x1
+  reelection:vote:301388:33 x1
+  reelection:vote:301388:400015 x1
+  reelection:vote:301388:400035 x1
+  reelection:vote:301388:500001 x1
+  reelection:vote:301388:500002 x1
+  reelection:vote:301388:500016 x1
+  reelection:vote:301388:6 x1
+  reelection:vote:301388:600000 x1
+  reelection:vote:301388:600005 x1
+  reelection:vote:301388:800005 x1
+  reelection:vote:301388:800020 x1
+  replay-decider:1004122 x1
+  venue:1003620 x1
+  venue:1003621 x1
+  venue:1003622 x1
+
+== season 1920-21 (on 1921-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-park-avenue, burnley, chelsea, clapton-orient, derby-county, everton, leicester-fosse, liverpool, middlesbrough, newcastle-united, newton-heath, notts-county, oldham-athletic, royal-arsenal, sheffield-wednesday, sunderland, tottenham-hotspur
+  edition Football League 1920-21 1920-09-01 clubs 22 champions bolton-wanderers runners-up blackpool
+     1 bolton-wanderers             42 23  9 10 106-80   55
+     2 blackpool                    42 23  7 12 109-65   53
+     3 aston-villa                  42 22  5 15 116-102  49
+     4 everton                      42 21  7 14 124-111  49
+     5 blackburn-rovers             42 21  5 16  99-104  47
+     6 royal-arsenal                42 21  4 17 101-82   46
+     7 notts-county                 42 19  8 15 109-103  46
+     8 ardwick                      42 20  5 17 119-117  45
+     9 oldham-athletic              42 20  5 17 112-111  45
+    10 bradford-park-avenue         42 18  7 17 116-98   43
+    11 sheffield-wednesday          42 20  3 19 109-96   43
+    12 burnley                      42 18  6 18 116-114  42
+    13 sunderland                   42 18  6 18 126-125  42
+    14 derby-county                 42 20  0 22 133-131  40
+    15 clapton-orient               42 15  9 18 111-117  39
+    16 newcastle-united             42 16  7 19  97-111  39
+    17 middlesbrough                42 17  5 20  98-115  39
+    18 newton-heath                 42 14  9 19 110-130  37
+    19 liverpool                    42 14  6 22 121-129  34
+    20 chelsea                      42 12  8 22  84-130  32
+    21 sheffield-united             42 12  7 23 111-128  31
+    22 bradford-city                42 11  6 25  92-120  28
+    moves automatic applied true
+      bradford-city (22) v leicester-fosse (1) at null -> leicester-fosse matches 0
+      sheffield-united (21) v tottenham-hotspur (2) at null -> tottenham-hotspur matches 0
+-- league football-league-second level 2
+  members (22): barnsley, bradford-city, bristol-city, burslem-port-vale, coventry-city, fulham, grimsby-town, huddersfield-town, hull-city, lincoln-city, nottingham-forest, preston-north-end, rotherham-county, sheffield-united, small-heath, south-shields, stockport-county, stoke, swansea-town, west-bromwich-albion, west-ham-united, wolverhampton-wanderers
+  edition Football League Second Division 1920-21 1920-09-01 clubs 22 champions leicester-fosse runners-up tottenham-hotspur
+     1 leicester-fosse              42 24  6 12 127-90   54
+     2 tottenham-hotspur            42 23  4 15 135-117  50
+     3 fulham                       42 22  5 15 118-96   49
+     4 wolverhampton-wanderers      42 22  5 15 117-102  49
+     5 bristol-city                 42 22  4 16 102-81   48
+     6 nottingham-forest            42 19  9 14 130-118  47
+     7 lincoln-city                 42 18 11 13 117-109  47
+     8 burslem-port-vale            42 19  8 15 120-95   46
+     9 small-heath                  42 21  4 17 118-106  46
+    10 west-bromwich-albion         42 19  6 17 129-117  44
+    11 rotherham-county             42 21  2 19 111-112  44
+    12 huddersfield-town            42 17  9 16 118-113  43
+    13 west-ham-united              42 18  6 18 113-121  42
+    14 preston-north-end            42 15  9 18 120-123  39
+    15 stockport-county             42 17  5 20  97-109  39
+    16 stoke                        42 15  6 21 113-135  36
+    17 grimsby-town                 42 16  4 22  97-132  36
+    18 south-shields                42 13  9 20 109-109  35
+    19 hull-city                    42 16  3 23 100-124  35
+    20 coventry-city                42 14  7 21  96-124  35
+    21 barnsley                     42 13  6 23  81-105  32
+    22 bury                         42 11  6 25  98-128  28
+    moves automatic applied true
+      bury (22) v swansea-town (1) at football-league-third -> swansea-town matches 0
+-- league football-league-third-north level 3
+  members (18): accrington-stanley, ashington, barrow, bury, chesterfield-fc, crewe-alexandra, darlington, durham-city, halifax-town, hartlepools-united, nelson, rochdale, southport-central, stalybridge-celtic, tranmere-rovers, walsall, wigan-borough, wrexham
+-- league football-league-third-south level 3
+  members (23): aberdare-athletic, brentford, brighton-and-hove-albion, bristol-rovers, castleford-town, charlton-athletic, crystal-palace, exeter-city, luton-town, merthyr-town, millwall-athletic, new-brompton, newport-county, northampton-town, norwich-city, plymouth-argyle, portsmouth, queens-park-rangers, reading, southampton, southend-united, swindon-town, watford
+  edition Football League Third Division 1920-21 1920-09-04 clubs 22 champions swansea-town runners-up exeter-city
+     1 swansea-town                 42 29  5  8 124-62   63
+     2 exeter-city                  42 26  6 10 141-72   58
+     3 merthyr-town                 42 23  7 12 123-87   53
+     4 castleford-town              42 23  5 14 111-88   51
+     5 southampton                  42 19  9 14 115-93   47
+     6 bristol-rovers               42 21  5 16  94-100  47
+     7 northampton-town             42 20  6 16 118-93   46
+     8 plymouth-argyle              42 19  7 16 118-124  45
+     9 watford                      42 18  8 16 116-112  44
+    10 newport-county               42 20  3 19 121-101  43
+    11 brighton-and-hove-albion     42 17  9 16 101-98   43
+    12 reading                      42 18  6 18 102-106  42
+    13 luton-town                   42 16  8 18 116-117  40
+    14 norwich-city                 42 17  4 21 101-98   38
+    15 millwall-athletic            42 16  5 21  87-95   37
+    16 queens-park-rangers          42 16  4 22  82-97   36
+    17 new-brompton                 42 15  5 22 110-137  35
+    18 southend-united              42 15  5 22  79-104  35
+    19 brentford                    42 12  8 22  88-136  32
+    20 crystal-palace               42 12  7 23 103-138  31
+    21 swindon-town                 42 11  8 23  91-124  30
+    22 portsmouth                   42 11  6 25  91-150  28
+    re-election held true places 2 meeting 1921-05-10
+      retiring: swindon-town, portsmouth
+      applicants: west-stanley
+      votes: [16, 18, 6]
+      elected: portsmouth, swindon-town
+      second candidates:  votes [] elected 
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1920-21 1920-09-11 clubs 8 champions ulster runners-up oldpark
+     1 ulster                       14  8  3  3  41-29   19
+     2 oldpark                      14  8  2  4  35-28   18
+     3 clarence                     14  6  4  4  40-34   16
+     4 glentoran                    14  6  2  6  39-40   14
+     5 linfield                     14  6  1  7  34-29   13
+     6 milford                      14  6  1  7  38-39   13
+     7 distillery                   14  4  2  8  31-45   10
+     8 cliftonville                 14  4  1  9  32-46    9
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1920-21 1920-08-21 clubs 11 champions dumbarton runners-up renton
+     1 dumbarton                    20 13  2  5  55-32   28
+     2 renton                       20 10  5  5  61-39   25
+     3 abercorn                     20 10  4  6  37-33   24
+     4 rangers                      20  9  5  6  44-31   23
+     5 st-mirren                    20  9  3  8  34-34   21
+     6 heart-of-midlothian          20  7  6  7  40-49   20
+     7 vale-of-leven                20  8  3  9  38-44   19
+     8 cambuslang                   20  5  7  8  35-47   17
+     9 cowlairs                     20  6  3 11  42-49   15
+    10 third-lanark                 20  5  5 10  37-52   15
+    11 celtic                       20  5  3 12  32-45   13
+-- cup charity-glasgow-charity-cup 1920-05-01 entrants 2 winner third-lanark runner-up rangers
+    R1 R1M1 1920-05-01 third-lanark 5-2 rangers
+-- cup fa-cup 1920-09-04 entrants 72 winner blackpool runner-up royal-arsenal
+    R1 R1M1 1920-10-16 exeter-city 1-4 stockport-county
+    R1 R1M2 1920-10-16 bristol-rovers 1-0 grimsby-town
+    R1 R1M3 1920-10-16 thornycrofts-woolston 2-4 wolverhampton-wanderers
+    R1 R1M4 1920-10-16 northampton-town 2-2 castleford-town
+    R1 R1M5 1920-10-16 west-stanley 1-2 merthyr-town
+    R1 R1M6 1920-10-16 reading 4-5 south-shields
+    R1 R1M7 1920-10-16 swansea-town 6-2 southend-united
+    R1 R1M8 1920-10-16 newport-county 1-2 blackpool
+    R1 R1M4R 1920-10-21 castleford-town 2-3 northampton-town
+    R2 R2M1 1921-02-12 blackpool 2-1 lincoln-city
+    R2 R2M10 1921-02-12 liverpool 3-5 burslem-port-vale
+    R2 R2M12 1921-02-12 coventry-city 1-2 west-ham-united
+    R2 R2M13 1921-02-12 fulham 5-1 crystal-palace
+    R2 R2M14 1921-02-12 wolverhampton-wanderers 3-2 clapton-orient
+    R2 R2M15 1921-02-12 southampton 5-1 brentford
+    R2 R2M16 1921-02-12 bristol-rovers 3-0 blackburn-rovers
+    R2 R2M17 1921-02-12 huddersfield-town 5-1 west-bromwich-albion
+    R2 R2M18 1921-02-12 swansea-town 3-3 portsmouth
+    R2 R2M19 1921-02-12 aston-villa 5-0 small-heath
+    R2 R2M2 1921-02-12 luton-town 1-4 cardiff-city
+    R2 R2M20 1921-02-12 stockport-county 0-1 bolton-wanderers
+    R2 R2M21 1921-02-12 sheffield-united 1-1 new-brompton
+    R2 R2M23 1921-02-12 south-shields 9-3 brighton-and-hove-albion
+    R2 R2M24 1921-02-12 rochdale 2-1 norwich-city
+    R2 R2M25 1921-02-12 bradford-park-avenue 3-0 plymouth-argyle
+    R2 R2M26 1921-02-12 royal-arsenal 2-0 bury
+    R2 R2M27 1921-02-12 sunderland 6-1 hednesford-town
+    R2 R2M28 1921-02-12 stoke 3-4 everton
+    R2 R2M29 1921-02-12 rotherham-county 5-2 derby-county
+    R2 R2M3 1921-02-12 tottenham-hotspur 3-0 bradford-city
+    R2 R2M30 1921-02-12 watford 2-3 millwall-athletic
+    R2 R2M31 1921-02-12 barnsley 4-2 ardwick
+    R2 R2M32 1921-02-12 chelsea 1-2 preston-north-end
+    R2 R2M4 1921-02-12 bristol-city 6-1 northampton-town
+    R2 R2M5 1921-02-12 notts-county 0-5 hull-city
+    R2 R2M6 1921-02-12 leicester-fosse 4-2 oldham-athletic
+    R2 R2M7 1921-02-12 darlington 0-2 merthyr-town
+    R2 R2M8 1921-02-12 queens-park-rangers 6-1 nottingham-forest
+    R2 R2M9 1921-02-12 middlesbrough 5-4 swindon-town
+    R2 R2M11 1921-02-14 newcastle-united 6-1 newton-heath
+    R2 R2M22 1921-02-14 burnley 2-1 sheffield-wednesday
+    R2 R2M18R 1921-02-16 portsmouth 1-4 swansea-town
+    R2 R2M21R 1921-02-16 new-brompton 1-4 sheffield-united
+    R3 R3M1 1921-02-26 everton 3-1 middlesbrough
+    R3 R3M10 1921-02-26 swansea-town 0-5 tottenham-hotspur
+    R3 R3M11 1921-02-26 bolton-wanderers 2-2 burnley
+    R3 R3M12 1921-02-26 wolverhampton-wanderers 1-2 rotherham-county
+    R3 R3M13 1921-02-26 west-ham-united 1-4 burslem-port-vale
+    R3 R3M14 1921-02-26 south-shields 5-0 rochdale
+    R3 R3M15 1921-02-26 preston-north-end 2-1 huddersfield-town
+    R3 R3M16 1921-02-26 newcastle-united 3-1 southampton
+    R3 R3M2 1921-02-26 bristol-rovers 0-2 cardiff-city
+    R3 R3M3 1921-02-26 sunderland 4-2 queens-park-rangers
+    R3 R3M4 1921-02-26 sheffield-united 2-1 merthyr-town
+    R3 R3M5 1921-02-26 bradford-park-avenue 1-5 barnsley
+    R3 R3M6 1921-02-26 fulham 2-0 hull-city
+    R3 R3M7 1921-02-26 bristol-city 3-1 millwall-athletic
+    R3 R3M8 1921-02-26 leicester-fosse 1-2 royal-arsenal
+    R3 R3M9 1921-02-26 blackpool 4-1 aston-villa
+    R3 R3M11R 1921-03-02 burnley 0-0 bolton-wanderers
+    R4 R4M1 1921-03-12 everton 1-2 newcastle-united
+    R4 R4M2 1921-03-12 fulham 1-4 royal-arsenal
+    R4 R4M3 1921-03-12 sheffield-united 1-4 south-shields
+    R4 R4M4 1921-03-12 sunderland 6-1 burnley
+    R4 R4M5 1921-03-12 tottenham-hotspur 1-1 bristol-city
+    R4 R4M7 1921-03-12 burslem-port-vale 1-1 blackpool
+    R4 R4M8 1921-03-12 rotherham-county 1-3 cardiff-city
+    R4 R4M6 1921-03-14 barnsley 4-3 preston-north-end
+    R4 R4M5R 1921-03-16 bristol-city 2-3 tottenham-hotspur
+    R4 R4M7R 1921-03-16 blackpool 2-0 burslem-port-vale
+    R5 R5M1 1921-03-26 south-shields 3-1 tottenham-hotspur
+    R5 R5M2 1921-03-26 blackpool 3-2 barnsley
+    R5 R5M3 1921-03-26 royal-arsenal 3-2 sunderland
+    R5 R5M4 1921-03-26 cardiff-city 1-1 newcastle-united
+    R5 R5M4R 1921-03-30 newcastle-united 7-0 cardiff-city
+    R6 R6M1 1921-04-09 royal-arsenal 2-1 south-shields at alexandra-recreation-ground
+    R6 R6M2 1921-04-09 blackpool 5-2 newcastle-united at bramall-lane
+    R7 R7M1 1921-04-23 royal-arsenal 2-5 blackpool at kennington-oval
+-- cup scottish-cup 1920-08-07 entrants 11 winner st-mirren runner-up rangers
+    R1 R1M1 1921-01-08 rangers 2-1 cowlairs
+    R1 R1M2 1921-01-08 celtic 3-3 st-mirren
+    R1 R1M3 1921-01-08 cambuslang 2-0 renton
+    R1 R1M2R 1921-01-12 st-mirren 2-2 celtic
+    R2 R2M1 1921-01-29 abercorn 5-2 third-lanark
+    R2 R2M2 1921-01-29 rangers 3-2 dumbarton
+    R2 R2M3 1921-01-29 cambuslang 1-1 heart-of-midlothian
+    R2 R2M4 1921-01-29 st-mirren 2-1 vale-of-leven
+    R2 R2M3R 1921-02-02 heart-of-midlothian 5-1 cambuslang
+    R3 R3M1 1921-02-19 rangers 5-3 heart-of-midlothian
+    R3 R3M2 1921-02-19 st-mirren 2-1 abercorn
+    R4 R4M1 1921-03-12 rangers 3-5 st-mirren
+-- letters
+  1920-09-05 CUP CUP_DRAW_RESULT: FA Cup Qualifying Round 1
+  1920-11-15 CUP CUP_ROUND_DRAWN: Scottish Cup 1920-21: First Round drawn
+  1921-01-13 CUP CUP_ROUND_DRAWN: Scottish Cup 1920-21: Quarter-Final drawn
+  1921-02-03 CUP CUP_ROUND_DRAWN: Scottish Cup 1920-21: Semi-Final drawn
+  1921-02-21 CUP CUP_ROUND_DRAWN: Scottish Cup 1920-21: Final drawn
+  1921-03-12 CUP CUP_COMPLETE: Scottish Cup 1920-21 Complete
+  1921-04-23 CUP CUP_COMPLETE: FA Cup 1920-21 Complete
+  1921-05-01 LEAGUE LEAGUE_COMPLETE: Irish League 1920-21 - Season Complete
+  1921-05-01 LEAGUE LEAGUE_COMPLETE: Football League 1920-21 - Season Complete
+  1921-05-01 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! Bolton Wanderers win the Football League 1920-21
+  1921-05-01 LEAGUE LEAGUE_TOP_SCORER: Golden Boot Football League 1920-21: Jimmy Gill
+  1921-05-01 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock Football League 1920-21: Blackpool's Defense
+  1921-05-03 LEAGUE LEAGUE_COMPLETE: Football League Second Division 1920-21 - Season Complete
+  1921-05-03 LEAGUE LEAGUE_COMPLETE: Football League Third Division 1920-21 - Season Complete
+  1921-05-03 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division 1920-21
+  1921-05-03 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1920-21
+  1921-05-03 AUTHORITY THIRD_DIVISION_MOVES: Promotion and relegation with the Third Division, 1920-21
+  1921-05-10 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division 1920-21
+  1921-05-22 LEAGUE LEAGUE_COMPLETE: Scottish League 1920-21 - Season Complete
+  1921-06-01 AUTHORITY LEAGUE_FOUNDED: The Football League Third Division North is founded (1921)
+  1921-06-01 AUTHORITY LEAGUE_FOUNDED: The Football League Third Division becomes the Football League Third Division South
+  1921-08-01 AUTHORITY ERA_EVENT: A Third Division North is formed
+-- streams
+  charity-draw:glasgow-charity-cup:1920 x1
+  cup-draw:1958:1008698 x1
+  cup-draw:1958:1008698:R2 x1
+  cup-draw:1958:1008698:R3 x1
+  cup-draw:1958:1008698:R4 x1
+  cup-draw:36:1008929 x1
+  cup-draw:36:1008929:R2 x1
+  cup-draw:36:1008929:R3 x1
+  cup-draw:36:1008929:R4 x1
+  cup-draw:36:1008929:R5 x1
+  cup-draw:36:1008929:R6 x1
+  cup-draw:36:1008929:R7 x1
+  reelection:apply:1007031:300013 x1
+  reelection:apply:1007031:300023 x1
+  reelection:apply:1007031:300036 x1
+  reelection:apply:1007031:300045 x1
+  reelection:apply:1007031:300046 x1
+  reelection:canvass:1007031:300046 x1
+  reelection:canvass:1007031:400027 x1
+  reelection:canvass:1007031:400031 x1
+  reelection:vote:1007031:300008 x1
+  reelection:vote:1007031:300016 x1
+  reelection:vote:1007031:300031 x1
+  reelection:vote:1007031:300033 x1
+  reelection:vote:1007031:300041 x1
+  reelection:vote:1007031:400006 x1
+  reelection:vote:1007031:400007 x1
+  reelection:vote:1007031:400008 x1
+  reelection:vote:1007031:400013 x1
+  reelection:vote:1007031:400022 x1
+  reelection:vote:1007031:400023 x1
+  reelection:vote:1007031:400025 x1
+  reelection:vote:1007031:400028 x1
+  reelection:vote:1007031:400034 x1
+  reelection:vote:1007031:500011 x1
+  reelection:vote:1007031:500013 x1
+  reelection:vote:1007031:500014 x1
+  reelection:vote:1007031:600000 x1
+  reelection:vote:1007031:600004 x1
+  reelection:vote:1007031:700015 x1
+  replay-decider:1010145 x1
+  replay-decider:1010493 x1
+  venue:1009000 x1
+  venue:1009001 x1
+  venue:1009002 x1
+
+== season 1921-22 (on 1922-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-park-avenue, chelsea, clapton-orient, derby-county, everton, leicester-fosse, liverpool, middlesbrough, newton-heath, notts-county, oldham-athletic, rotherham-county, royal-arsenal, sheffield-wednesday, sunderland, tottenham-hotspur, west-bromwich-albion
+  edition Football League 1921-22 1921-09-01 clubs 22 champions sheffield-wednesday runners-up sunderland
+     1 sheffield-wednesday          42 25  3 14 122-80   53
+     2 sunderland                   42 24  3 15 112-99   51
+     3 leicester-fosse              42 23  4 15 139-105  50
+     4 oldham-athletic              42 21  7 14 118-101  49
+     5 aston-villa                  42 21  5 16 116-90   47
+     6 middlesbrough                42 21  5 16 116-107  47
+     7 everton                      42 21  4 17  90-101  46
+     8 ardwick                      42 17 10 15 104-98   44
+     9 chelsea                      42 21  2 19  98-95   44
+    10 derby-county                 42 19  6 17 100-100  44
+    11 royal-arsenal                42 19  5 18 110-109  43
+    12 blackburn-rovers             42 19  4 19 114-114  42
+    13 liverpool                    42 18  6 18 108-111  42
+    14 bolton-wanderers             42 16  9 17 100-96   41
+    15 bradford-park-avenue         42 18  5 19  96-101  41
+    16 clapton-orient               42 17  6 19 103-97   40
+    17 tottenham-hotspur            42 16  7 19 104-118  39
+    18 blackpool                    42 15  9 18  77-94   39
+    19 notts-county                 42 14 10 18  87-111  38
+    20 newton-heath                 42 14  7 21 100-117  35
+    21 newcastle-united             42 12  3 27  95-124  27
+    22 burnley                      42  8  6 28  90-131  22
+    moves automatic applied true
+      burnley (22) v west-bromwich-albion (1) at null -> west-bromwich-albion matches 0
+      newcastle-united (21) v rotherham-county (2) at null -> rotherham-county matches 0
+-- league football-league-second level 2
+  members (22): barnsley, bradford-city, bristol-city, bristol-rovers, burnley, burslem-port-vale, coventry-city, durham-city, fulham, huddersfield-town, hull-city, lincoln-city, newcastle-united, nottingham-forest, sheffield-united, small-heath, south-shields, stockport-county, stoke, swansea-town, west-ham-united, wolverhampton-wanderers
+  edition Football League Second Division 1921-22 1921-09-01 clubs 22 champions west-bromwich-albion runners-up rotherham-county
+     1 west-bromwich-albion         42 22  9 11 120-95   53
+     2 rotherham-county             42 21  8 13 141-108  50
+     3 sheffield-united             42 23  3 16 135-111  49
+     4 bradford-city                42 22  5 15 115-100  49
+     5 south-shields                42 19 11 12 114-101  49
+     6 wolverhampton-wanderers      42 20  8 14 138-109  48
+     7 nottingham-forest            42 19 10 13 110-96   48
+     8 swansea-town                 42 20  6 16 122-108  46
+     9 stockport-county             42 20  5 17 106-107  45
+    10 lincoln-city                 42 18  8 16 111-98   44
+    11 small-heath                  42 18  7 17 123-103  43
+    12 bristol-city                 42 18  6 18  93-100  42
+    13 fulham                       42 15 11 16  96-98   41
+    14 coventry-city                42 18  4 20 117-119  40
+    15 barnsley                     42 17  6 19  93-117  40
+    16 hull-city                    42 14 10 18  99-102  38
+    17 burslem-port-vale            42 15  7 20  96-122  37
+    18 huddersfield-town            42 14  8 20 110-110  36
+    19 west-ham-united              42 13  9 20  98-123  35
+    20 stoke                        42 12  9 21 107-133  33
+    21 grimsby-town                 42 12  9 21  88-120  33
+    22 preston-north-end            42  9  7 26  68-120  25
+    moves automatic applied true
+      preston-north-end (22) v durham-city (1) at football-league-third-north -> durham-city matches 0
+      grimsby-town (21) v bristol-rovers (1) at football-league-third-south -> bristol-rovers matches 0
+-- league football-league-third-north level 3
+  members (18): accrington-stanley, ashington, barrow, bury, chesterfield-fc, crewe-alexandra, darlington, halifax-town, hartlepools-united, nelson, preston-north-end, rochdale, southport-central, stalybridge-celtic, tranmere-rovers, walsall, wigan-borough, wrexham
+  edition Football League Third Division North 1921-22 1921-09-03 clubs 18 champions durham-city runners-up accrington-stanley
+     1 durham-city                  34 21  3 10  98-69   45
+     2 accrington-stanley           34 22  1 11 109-80   45
+     3 barrow                       34 17  6 11  82-67   40
+     4 rochdale                     34 17  5 12  76-84   39
+     5 walsall                      34 17  4 13  91-72   38
+     6 bury                         34 15  8 11  81-73   38
+     7 tranmere-rovers              34 17  2 15  88-88   36
+     8 chesterfield-fc              34 17  1 16  66-86   35
+     9 nelson                       34 12  9 13  85-76   33
+    10 ashington                    34 16  1 17  88-86   33
+    11 southport-central            34 14  5 15  70-72   33
+    12 darlington                   34 13  7 14  79-89   33
+    13 halifax-town                 34 13  5 16  81-63   31
+    14 hartlepools-united           34 12  6 16  67-67   30
+    15 wrexham                      34 12  6 16  93-107  30
+    16 stalybridge-celtic           34 12  5 17  74-85   29
+    17 wigan-borough                34 10  3 21  72-89   23
+    18 crewe-alexandra              34 10  1 23  74-121  21
+    re-election held true places 2 meeting 1922-05-09
+      retiring: wigan-borough, crewe-alexandra
+      applicants: west-stanley
+      votes: [15, 11, 6]
+      elected: wigan-borough, crewe-alexandra
+      second candidates:  votes [] elected 
+-- league football-league-third-south level 3
+  members (23): aberdare-athletic, brentford, brighton-and-hove-albion, castleford-town, charlton-athletic, crystal-palace, exeter-city, grimsby-town, luton-town, merthyr-town, millwall-athletic, new-brompton, newport-county, northampton-town, norwich-city, plymouth-argyle, portsmouth, queens-park-rangers, reading, southampton, southend-united, swindon-town, watford
+  edition Football League Third Division South 1921-22 1921-09-01 clubs 23 champions bristol-rovers runners-up merthyr-town
+     1 bristol-rovers               44 27  7 10 114-88   61
+     2 merthyr-town                 44 26  3 15 129-83   55
+     3 newport-county               44 26  3 15 132-87   55
+     4 brighton-and-hove-albion     44 22  9 13 107-79   53
+     5 luton-town                   44 24  5 15 115-98   53
+     6 new-brompton                 44 23  5 16 118-97   51
+     7 southend-united              44 20  9 15 104-103  49
+     8 charlton-athletic            44 22  4 18  92-100  48
+     9 exeter-city                  44 20  5 19 118-100  45
+    10 northampton-town             44 18  8 18 104-105  44
+    11 millwall-athletic            44 19  5 20 103-100  43
+    12 aberdare-athletic            44 20  3 21 104-104  43
+    13 queens-park-rangers          44 20  3 21 109-114  43
+    14 reading                      44 20  3 21 118-132  43
+    15 watford                      44 17  8 19 117-112  42
+    16 castleford-town              44 18  5 21  88-99   41
+    17 portsmouth                   44 16  8 20 105-125  40
+    18 crystal-palace               44 16  7 21 110-94   39
+    19 norwich-city                 44 15  7 22  91-116  37
+    20 southampton                  44 13  9 22 100-129  35
+    21 brentford                    44 12  9 23  77-105  33
+    22 swindon-town                 44 12  6 26  91-130  30
+    23 plymouth-argyle              44 12  5 27  94-140  29
+    re-election held true places 2 meeting 1922-05-14
+      retiring: swindon-town, plymouth-argyle
+      applicants: 
+      votes: [21, 21]
+      elected: swindon-town, plymouth-argyle
+      second candidates:  votes [] elected 
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1921-22 1921-09-10 clubs 8 champions linfield runners-up glentoran
+     1 linfield                     14  9  2  3  55-21   20
+     2 glentoran                    14  9  0  5  34-22   18
+     3 oldpark                      14  8  2  4  33-27   18
+     4 cliftonville                 14  5  2  7  26-35   12
+     5 ulster                       14  5  2  7  27-40   12
+     6 distillery                   14  5  2  7  34-51   12
+     7 clarence                     14  4  3  7  34-41   11
+     8 milford                      14  4  1  9  27-33    9
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1921-22 1921-08-20 clubs 11 champions heart-of-midlothian runners-up dumbarton
+     1 heart-of-midlothian          20 11  5  4  59-43   27
+     2 dumbarton                    20 11  2  7  51-33   24
+     3 renton                       20  9  4  7  43-36   22
+     4 cambuslang                   20 10  2  8  45-42   22
+     5 st-mirren                    20  9  3  8  42-41   21
+     6 celtic                       20  8  4  8  39-48   20
+     7 cowlairs                     20  8  3  9  42-41   19
+     8 vale-of-leven                20  7  4  9  47-48   18
+     9 abercorn                     20  7  3 10  37-56   17
+    10 third-lanark                 20  5  6  9  42-52   16
+    11 rangers                      20  6  2 12  33-40   14
+-- cup charity-glasgow-charity-cup 1921-05-07 entrants 2 winner third-lanark runner-up rangers
+    R1 R1M1 1921-05-07 third-lanark 3-0 rangers
+-- cup fa-cup 1921-09-03 entrants 89 winner barnsley runner-up burnley
+    R1 R1M1 1921-10-15 stalybridge-celtic 2-1 bury
+    R1 R1M10 1921-10-15 west-stanley 2-4 swansea-town
+    R1 R1M11 1921-10-15 hull-city 6-1 brighton-and-hove-albion
+    R1 R1M12 1921-10-15 hednesford-town 0-0 portsmouth
+    R1 R1M13 1921-10-15 hartlepools-united 3-3 southend-united
+    R1 R1M14 1921-10-15 luton-town 2-6 west-bromwich-albion
+    R1 R1M15 1921-10-15 tranmere-rovers 2-2 merthyr-town
+    R1 R1M16 1921-10-15 wolverhampton-wanderers 9-2 watford
+    R1 R1M17 1921-10-15 wrexham 2-1 leicester-fosse
+    R1 R1M18 1921-10-15 brentford 0-2 durham-city
+    R1 R1M19 1921-10-15 crystal-palace 3-2 rochdale
+    R1 R1M2 1921-10-15 stockport-county 5-1 southport-central
+    R1 R1M20 1921-10-15 queens-park-rangers 5-4 grimsby-town
+    R1 R1M21 1921-10-15 ashington 3-2 huddersfield-town
+    R1 R1M22 1921-10-15 nelson 2-2 norwich-city
+    R1 R1M23 1921-10-15 aberdare-athletic 8-2 chesterfield-fc
+    R1 R1M24 1921-10-15 small-heath 7-0 accrington-stanley
+    R1 R1M25 1921-10-15 northampton-town 1-2 walsall
+    R1 R1M26 1921-10-15 wigan-borough 1-7 charlton-athletic
+    R1 R1M27 1921-10-15 lincoln-city 2-3 nottingham-forest
+    R1 R1M28 1921-10-15 west-ham-united 2-0 swindon-town
+    R1 R1M29 1921-10-15 darlington 0-0 millwall-athletic
+    R1 R1M3 1921-10-15 new-brompton 4-4 halifax-town
+    R1 R1M4 1921-10-15 plymouth-argyle 6-2 crewe-alexandra
+    R1 R1M5 1921-10-15 coventry-city 7-0 southampton
+    R1 R1M6 1921-10-15 newport-county 8-2 stoke
+    R1 R1M7 1921-10-15 barrow 1-2 castleford-town
+    R1 R1M8 1921-10-15 bristol-rovers 2-2 thornycrofts-woolston
+    R1 R1M9 1921-10-15 exeter-city 4-3 reading
+    R1 R1M12R 1921-10-20 portsmouth 4-1 hednesford-town
+    R1 R1M13R 1921-10-20 southend-united 1-1 hartlepools-united
+    R1 R1M15R 1921-10-20 merthyr-town 3-3 tranmere-rovers
+    R1 R1M22R 1921-10-20 norwich-city 2-2 nelson
+    R1 R1M29R 1921-10-20 millwall-athletic 4-2 darlington
+    R1 R1M3R 1921-10-20 halifax-town 2-0 new-brompton
+    R1 R1M8R 1921-10-20 thornycrofts-woolston 2-1 bristol-rovers
+    R2 R2M1 1922-02-25 castleford-town 5-1 aberdare-athletic
+    R2 R2M11 1922-02-25 rotherham-county 4-0 newcastle-united
+    R2 R2M12 1922-02-25 portsmouth 4-0 stalybridge-celtic
+    R2 R2M13 1922-02-25 oldham-athletic 3-2 wolverhampton-wanderers
+    R2 R2M14 1922-02-25 derby-county 1-4 aston-villa
+    R2 R2M16 1922-02-25 clapton-orient 4-0 wrexham
+    R2 R2M17 1922-02-25 thornycrofts-woolston 2-2 blackburn-rovers
+    R2 R2M18 1922-02-25 hull-city 3-2 sunderland
+    R2 R2M19 1922-02-25 ashington 0-0 barnsley
+    R2 R2M20 1922-02-25 queens-park-rangers 3-1 bristol-city
+    R2 R2M21 1922-02-25 crystal-palace 0-2 durham-city
+    R2 R2M22 1922-02-25 liverpool 5-1 millwall-athletic
+    R2 R2M23 1922-02-25 nottingham-forest 2-3 sheffield-united
+    R2 R2M24 1922-02-25 newport-county 3-2 bolton-wanderers
+    R2 R2M25 1922-02-25 fulham 8-3 ardwick
+    R2 R2M27 1922-02-25 plymouth-argyle 3-6 bradford-park-avenue
+    R2 R2M28 1922-02-25 cardiff-city 2-1 west-bromwich-albion
+    R2 R2M29 1922-02-25 merthyr-town 5-0 newton-heath
+    R2 R2M3 1922-02-25 middlesbrough 1-0 halifax-town
+    R2 R2M30 1922-02-25 royal-arsenal 9-1 swansea-town
+    R2 R2M4 1922-02-25 bradford-city 2-1 everton
+    R2 R2M5 1922-02-25 west-ham-united 6-1 small-heath
+    R2 R2M6 1922-02-25 south-shields 4-0 burslem-port-vale
+    R2 R2M7 1922-02-25 walsall 1-6 blackpool
+    R2 R2M8 1922-02-25 norwich-city 4-3 notts-county
+    R2 R2M9 1922-02-25 sheffield-wednesday 1-3 burnley
+    R2 R2M10 1922-02-27 stockport-county 3-1 preston-north-end
+    R2 R2M15 1922-02-27 hartlepools-united 3-2 coventry-city
+    R2 R2M2 1922-02-28 chelsea 2-0 tottenham-hotspur
+    R2 R2M26 1922-02-28 exeter-city 3-1 charlton-athletic
+    R2 R2M17R 1922-03-01 blackburn-rovers 4-1 thornycrofts-woolston
+    R2 R2M19R 1922-03-01 barnsley 6-2 ashington
+    R3 R3M1 1922-03-11 oldham-athletic 4-2 portsmouth
+    R3 R3M10 1922-03-11 exeter-city 3-3 liverpool
+    R3 R3M11 1922-03-11 blackburn-rovers 3-1 newport-county
+    R3 R3M12 1922-03-11 aston-villa 6-2 fulham
+    R3 R3M13 1922-03-11 barnsley 5-2 clapton-orient
+    R3 R3M14 1922-03-11 cardiff-city 8-1 chelsea
+    R3 R3M2 1922-03-11 west-ham-united 0-2 south-shields
+    R3 R3M3 1922-03-11 sheffield-united 0-5 durham-city
+    R3 R3M4 1922-03-11 rotherham-county 6-1 stockport-county
+    R3 R3M5 1922-03-11 castleford-town 3-1 norwich-city
+    R3 R3M6 1922-03-11 hull-city 6-1 middlesbrough
+    R3 R3M7 1922-03-11 burnley 5-2 bradford-park-avenue
+    R3 R3M8 1922-03-11 hartlepools-united 2-1 blackpool
+    R3 R3M9 1922-03-11 royal-arsenal 7-1 queens-park-rangers
+    R3 R3M15 1922-03-13 bradford-city 4-1 merthyr-town
+    R3 R3M10R 1922-03-15 liverpool 2-3 exeter-city
+    R4 R4M1 1922-03-25 barnsley 1-1 hull-city
+    R4 R4M2 1922-03-25 royal-arsenal 2-2 blackburn-rovers
+    R4 R4M3 1922-03-25 rotherham-county 2-0 castleford-town
+    R4 R4M4 1922-03-25 exeter-city 2-5 burnley
+    R4 R4M5 1922-03-25 cardiff-city 1-1 hartlepools-united
+    R4 R4M6 1922-03-25 aston-villa 7-0 oldham-athletic
+    R4 R4M7 1922-03-25 south-shields 3-3 durham-city
+    R4 R4M1R 1922-03-29 hull-city 0-3 barnsley
+    R4 R4M2R 1922-03-29 blackburn-rovers 0-1 royal-arsenal
+    R4 R4M5R 1922-03-29 hartlepools-united 5-0 cardiff-city
+    R4 R4M7R 1922-03-29 durham-city 3-3 south-shields
+    R5 R5M1 1922-04-08 royal-arsenal 1-2 burnley at alexandra-recreation-ground
+    R5 R5M2 1922-04-08 barnsley 4-3 aston-villa at bramall-lane
+    R5 R5M3 1922-04-08 rotherham-county 3-3 hartlepools-united at bramall-lane
+    R5 R5M3R 1922-04-12 hartlepools-united 2-3 rotherham-county at bramall-lane
+    R6 R6M1 1922-04-22 barnsley 5-0 burnley at kennington-oval
+-- cup scottish-cup 1921-08-06 entrants 11 winner cambuslang runner-up renton
+    R1 R1M1 1922-01-07 cowlairs 5-1 abercorn
+    R1 R1M2 1922-01-07 rangers 3-0 st-mirren
+    R1 R1M3 1922-01-07 cambuslang 1-1 celtic
+    R1 R1M3R 1922-01-11 celtic 0-3 cambuslang
+    R2 R2M1 1922-01-28 third-lanark 5-2 rangers
+    R2 R2M2 1922-01-28 cambuslang 7-0 heart-of-midlothian
+    R2 R2M3 1922-01-28 cowlairs 3-2 vale-of-leven
+    R2 R2M4 1922-01-30 renton 2-1 dumbarton
+    R3 R3M1 1922-02-18 cowlairs 2-3 renton
+    R3 R3M2 1922-02-18 cambuslang 4-1 third-lanark
+    R4 R4M1 1922-03-11 cambuslang 8-3 renton
+-- letters
+  1921-11-14 CUP CUP_ROUND_DRAWN: Scottish Cup 1921-22: First Round drawn
+  1922-01-12 CUP CUP_ROUND_DRAWN: Scottish Cup 1921-22: Quarter-Final drawn
+  1922-02-01 CUP CUP_ROUND_DRAWN: Scottish Cup 1921-22: Semi-Final drawn
+  1922-02-20 CUP CUP_ROUND_DRAWN: Scottish Cup 1921-22: Final drawn
+  1922-03-11 CUP CUP_COMPLETE: Scottish Cup 1921-22 Complete
+  1922-03-30 CUP CUP_DRAW_RESULT: FA Cup Fourth Round
+  1922-04-22 CUP CUP_COMPLETE: FA Cup 1921-22 Complete
+  1922-04-30 LEAGUE LEAGUE_COMPLETE: Irish League 1921-22 - Season Complete
+  1922-04-30 LEAGUE LEAGUE_COMPLETE: Football League 1921-22 - Season Complete
+  1922-04-30 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! Sheffield Wednesday win the Football League 1921-22
+  1922-04-30 LEAGUE LEAGUE_TOP_SCORER: Golden Boot Football League 1921-22: George Wilson
+  1922-04-30 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock Football League 1921-22: Sheffield Wednesday's Defense
+  1922-04-30 LEAGUE LEAGUE_COMPLETE: Football League Second Division 1921-22 - Season Complete
+  1922-04-30 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1921-22
+  1922-05-02 LEAGUE LEAGUE_COMPLETE: Football League Third Division North 1921-22 - Season Complete
+  1922-05-02 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division North 1921-22
+  1922-05-07 LEAGUE LEAGUE_COMPLETE: Football League Third Division South 1921-22 - Season Complete
+  1922-05-07 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division South 1921-22
+  1922-05-07 AUTHORITY THIRD_DIVISION_MOVES: Promotion and relegation with the Third Division, 1921-22
+  1922-05-09 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division North 1921-22
+  1922-05-14 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division South 1921-22
+  1922-05-23 LEAGUE LEAGUE_COMPLETE: Scottish League 1921-22 - Season Complete
+  1922-06-01 AUTHORITY ERA_EVENT: The maximum wage is cut to eight pounds
+-- streams
+  charity-draw:glasgow-charity-cup:1921 x1
+  cup-draw:1958:1015964 x1
+  cup-draw:1958:1015964:R2 x1
+  cup-draw:1958:1015964:R3 x1
+  cup-draw:1958:1015964:R4 x1
+  cup-draw:36:1016213 x1
+  cup-draw:36:1016213:R2 x1
+  cup-draw:36:1016213:R3 x1
+  cup-draw:36:1016213:R4 x1
+  cup-draw:36:1016213:R5 x1
+  cup-draw:36:1016213:R6 x1
+  reelection:apply:1013614:300023 x1
+  reelection:apply:1013614:300045 x1
+  reelection:apply:1013614:300046 x1
+  reelection:apply:1014906:300023 x1
+  reelection:apply:1014906:300045 x1
+  reelection:apply:1014906:300046 x1
+  reelection:canvass:1013614:200026 x1
+  reelection:canvass:1013614:26 x1
+  reelection:canvass:1013614:300046 x1
+  reelection:canvass:1014906:400025 x1
+  reelection:canvass:1014906:400031 x1
+  reelection:vote:1013614:1 x1
+  reelection:vote:1013614:16 x1
+  reelection:vote:1013614:200003 x1
+  reelection:vote:1013614:200009 x1
+  reelection:vote:1013614:200024 x1
+  reelection:vote:1013614:200025 x1
+  reelection:vote:1013614:300001 x1
+  reelection:vote:1013614:300013 x1
+  reelection:vote:1013614:300019 x1
+  reelection:vote:1013614:300021 x1
+  reelection:vote:1013614:300036 x1
+  reelection:vote:1013614:34 x1
+  reelection:vote:1013614:400003 x1
+  reelection:vote:1013614:500015 x1
+  reelection:vote:1013614:600000 x1
+  reelection:vote:1013614:600003 x1
+  reelection:vote:1014906:200000 x1
+  reelection:vote:1014906:200008 x1
+  reelection:vote:1014906:23 x1
+  reelection:vote:1014906:300008 x1
+  reelection:vote:1014906:300016 x1
+  reelection:vote:1014906:300031 x1
+  reelection:vote:1014906:300033 x1
+  reelection:vote:1014906:300041 x1
+  reelection:vote:1014906:400006 x1
+  reelection:vote:1014906:400007 x1
+  reelection:vote:1014906:400013 x1
+  reelection:vote:1014906:400022 x1
+  reelection:vote:1014906:400023 x1
+  reelection:vote:1014906:400027 x1
+  reelection:vote:1014906:400028 x1
+  reelection:vote:1014906:400034 x1
+  reelection:vote:1014906:500011 x1
+  reelection:vote:1014906:500013 x1
+  reelection:vote:1014906:500014 x1
+  reelection:vote:1014906:600004 x1
+  reelection:vote:1014906:700015 x1
+  replay-decider:1016722 x1
+  replay-decider:1016726 x1
+  replay-decider:1016727 x1
+  replay-decider:1018270 x1
+  venue:1016296 x1
+  venue:1016297 x1
+  venue:1016298 x1
+  venue:1016299 x1
+
+== season 1922-23 (on 1923-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-park-avenue, chelsea, clapton-orient, derby-county, everton, leicester-fosse, liverpool, newton-heath, nottingham-forest, notts-county, oldham-athletic, rotherham-county, royal-arsenal, sheffield-wednesday, south-shields, tottenham-hotspur, west-bromwich-albion
+  edition Football League 1922-23 1922-09-01 clubs 22 champions bolton-wanderers runners-up west-bromwich-albion
+     1 bolton-wanderers             42 24  8 10 125-86   56
+     2 west-bromwich-albion         42 25  5 12 127-95   55
+     3 blackburn-rovers             42 24  4 14 119-95   52
+     4 ardwick                      42 23  4 15 146-104  50
+     5 clapton-orient               42 24  2 16 120-92   50
+     6 sheffield-wednesday          42 21  8 13  96-81   50
+     7 leicester-fosse              42 19  9 14 113-91   47
+     8 aston-villa                  42 19  9 14 104-101  47
+     9 bradford-park-avenue         42 20  5 17 117-96   45
+    10 everton                      42 21  2 19 115-109  44
+    11 royal-arsenal                42 18  6 18  94-96   42
+    12 oldham-athletic              42 17  7 18  90-101  41
+    13 blackpool                    42 17  5 20 101-93   39
+    14 liverpool                    42 18  2 22 101-113  38
+    15 notts-county                 42 18  2 22  85-117  38
+    16 rotherham-county             42 16  5 21 111-117  37
+    17 derby-county                 42 13 10 19  96-119  36
+    18 newton-heath                 42 13  9 20  83-107  35
+    19 tottenham-hotspur            42 14  4 24 117-126  32
+    20 chelsea                      42 14  4 24  83-124  32
+    21 middlesbrough                42 13  3 26  92-125  29
+    22 sunderland                   42 11  7 24  82-129  29
+    moves automatic applied true
+      sunderland (22) v nottingham-forest (1) at null -> nottingham-forest matches 0
+      middlesbrough (21) v south-shields (2) at null -> south-shields matches 0
+-- league football-league-second level 2
+  members (22): bradford-city, bristol-city, bristol-rovers, burnley, burslem-port-vale, coventry-city, durham-city, exeter-city, fulham, hull-city, lincoln-city, middlesbrough, newcastle-united, preston-north-end, sheffield-united, small-heath, stockport-county, stoke, sunderland, swansea-town, west-ham-united, wolverhampton-wanderers
+  edition Football League Second Division 1922-23 1922-09-01 clubs 22 champions nottingham-forest runners-up south-shields
+     1 nottingham-forest            42 26  6 10 134-90   58
+     2 south-shields                42 25  6 11 133-96   56
+     3 hull-city                    42 21 10 11 116-92   52
+     4 burslem-port-vale            42 21  8 13 129-109  50
+     5 burnley                      42 21  8 13 128-119  50
+     6 wolverhampton-wanderers      42 22  4 16 120-102  48
+     7 west-ham-united              42 20  7 15 110-96   47
+     8 swansea-town                 42 20  4 18 118-113  44
+     9 sheffield-united             42 21  1 20 129-116  43
+    10 fulham                       42 18  7 17 114-110  43
+    11 coventry-city                42 18  6 18 120-103  42
+    12 small-heath                  42 18  6 18 126-114  42
+    13 bristol-city                 42 20  0 22 100-107  40
+    14 bradford-city                42 17  6 19 110-125  40
+    15 lincoln-city                 42 16  7 19 119-115  39
+    16 stockport-county             42 16  7 19 107-122  39
+    17 bristol-rovers               42 13  9 20  95-124  35
+    18 newcastle-united             42 14  6 22 117-135  34
+    19 stoke                        42 14  4 24 103-135  32
+    20 durham-city                  42 12  7 23 111-135  31
+    21 huddersfield-town            42 13  5 24 109-143  31
+    22 barnsley                     42 12  4 26  96-143  28
+    moves automatic applied true
+      barnsley (22) v preston-north-end (1) at football-league-third-north -> preston-north-end matches 0
+      huddersfield-town (21) v exeter-city (1) at football-league-third-south -> exeter-city matches 0
+-- league football-league-third-north level 3
+  members (18): accrington-stanley, ashington, barnsley, barrow, bury, chesterfield-fc, crewe-alexandra, darlington, halifax-town, hartlepools-united, nelson, rochdale, southport-central, stalybridge-celtic, tranmere-rovers, walsall, wigan-borough, wrexham
+  edition Football League Third Division North 1922-23 1922-09-01 clubs 18 champions preston-north-end runners-up walsall
+     1 preston-north-end            34 22  4  8 123-80   48
+     2 walsall                      34 17  8  9 123-90   42
+     3 halifax-town                 34 17  6 11 107-87   40
+     4 ashington                    34 17  5 12  97-81   39
+     5 hartlepools-united           34 15  8 11  82-82   38
+     6 wigan-borough                34 17  4 13  89-90   38
+     7 tranmere-rovers              34 16  5 13  83-73   37
+     8 rochdale                     34 16  4 14  98-79   36
+     9 wrexham                      34 14  6 14  87-82   34
+    10 barrow                       34 13  8 13  84-91   34
+    11 accrington-stanley           34 14  5 15  91-95   33
+    12 crewe-alexandra              34 13  7 14  86-92   33
+    13 chesterfield-fc              34 13  6 15  91-102  32
+    14 nelson                       34 13  4 17  84-102  30
+    15 darlington                   34 14  1 19  89-106  29
+    16 bury                         34  9  6 19  77-95   24
+    17 southport-central            34 10  3 21  70-99   23
+    18 stalybridge-celtic           34  9  4 21  71-106  22
+    re-election held true places 2 meeting 1923-05-06
+      retiring: southport-central, stalybridge-celtic
+      applicants: thornycrofts-woolston
+      votes: [16, 10, 6]
+      elected: southport-central, stalybridge-celtic
+      second candidates:  votes [] elected 
+-- league football-league-third-south level 3
+  members (23): aberdare-athletic, brentford, brighton-and-hove-albion, castleford-town, charlton-athletic, crystal-palace, grimsby-town, huddersfield-town, luton-town, merthyr-town, millwall-athletic, new-brompton, newport-county, northampton-town, norwich-city, plymouth-argyle, portsmouth, queens-park-rangers, reading, southampton, southend-united, swindon-town, watford
+  edition Football League Third Division South 1922-23 1922-09-01 clubs 23 champions exeter-city runners-up merthyr-town
+     1 exeter-city                  44 26  9  9 137-86   61
+     2 merthyr-town                 44 27  5 12 153-95   59
+     3 newport-county               44 26  5 13 144-107  57
+     4 aberdare-athletic            44 23  6 15 141-105  52
+     5 southend-united              44 20 10 14 109-92   50
+     6 charlton-athletic            44 19 12 13  90-84   50
+     7 millwall-athletic            44 20  7 17  98-88   47
+     8 norwich-city                 44 19  8 17 113-100  46
+     9 northampton-town             44 19  7 18 125-117  45
+    10 grimsby-town                 44 20  4 20 113-97   44
+    11 watford                      44 16 12 16 125-114  44
+    12 portsmouth                   44 18  8 18 114-136  44
+    13 luton-town                   44 17  9 18 109-118  43
+    14 crystal-palace               44 18  6 20 113-108  42
+    15 brentford                    44 17  8 19 110-109  42
+    16 reading                      44 17  7 20 113-121  41
+    17 castleford-town              44 18  5 21 108-131  41
+    18 new-brompton                 44 16  8 20 109-134  40
+    19 brighton-and-hove-albion     44 18  0 26  93-113  36
+    20 plymouth-argyle              44 15  5 24  95-126  35
+    21 southampton                  44 12 10 22 103-157  34
+    22 swindon-town                 44 13  4 27  90-131  30
+    23 queens-park-rangers          44 11  7 26  91-127  29
+    re-election held true places 2 meeting 1923-05-13
+      retiring: swindon-town, queens-park-rangers
+      applicants: 
+      votes: [21, 21]
+      elected: queens-park-rangers, swindon-town
+      second candidates:  votes [] elected 
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1922-23 1922-09-09 clubs 8 champions glentoran runners-up linfield
+     1 glentoran                    14  9  2  3  38-29   20
+     2 linfield                     14  8  2  4  46-27   18
+     3 clarence                     14  7  2  5  33-28   16
+     4 milford                      14  5  5  4  45-38   15
+     5 distillery                   14  6  2  6  28-28   14
+     6 ulster                       14  5  2  7  31-37   12
+     7 oldpark                      14  4  2  8  37-43   10
+     8 cliftonville                 14  2  3  9  16-44    7
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1922-23 1922-08-19 clubs 11 champions renton runners-up st-mirren
+     1 renton                       20 10  5  5  70-49   25
+     2 st-mirren                    20 11  1  8  42-41   23
+     3 third-lanark                 20  9  4  7  52-43   22
+     4 rangers                      20  9  4  7  49-42   22
+     5 vale-of-leven                20  9  4  7  48-54   22
+     6 cambuslang                   20 10  1  9  52-42   21
+     7 abercorn                     20  8  3  9  50-51   19
+     8 dumbarton                    20  7  4  9  44-48   18
+     9 heart-of-midlothian          20  8  2 10  39-48   18
+    10 cowlairs                     20  8  1 11  51-61   17
+    11 celtic                       20  5  3 12  44-62   13
+-- cup charity-glasgow-charity-cup 1922-05-06 entrants 2 winner third-lanark runner-up rangers
+    R1 R1M1 1922-05-06 third-lanark 3-1 rangers
+-- cup fa-cup 1922-09-02 entrants 87 winner ardwick runner-up walsall
+    R1 R1M1 1922-10-14 brentford 1-2 rochdale
+    R1 R1M10 1922-10-14 preston-north-end 4-7 small-heath
+    R1 R1M11 1922-10-14 bristol-rovers 2-2 wrexham
+    R1 R1M12 1922-10-14 grimsby-town 3-2 lincoln-city
+    R1 R1M13 1922-10-14 crystal-palace 5-2 northampton-town
+    R1 R1M14 1922-10-14 burslem-port-vale 3-2 swansea-town
+    R1 R1M15 1922-10-14 bristol-city 6-0 southampton
+    R1 R1M16 1922-10-14 aberdare-athletic 2-1 crewe-alexandra
+    R1 R1M17 1922-10-14 stoke 8-0 ashington
+    R1 R1M18 1922-10-14 hednesford-town 4-2 plymouth-argyle
+    R1 R1M19 1922-10-14 bury 2-2 huddersfield-town
+    R1 R1M2 1922-10-14 brighton-and-hove-albion 0-2 southend-united
+    R1 R1M20 1922-10-14 millwall-athletic 1-3 coventry-city
+    R1 R1M21 1922-10-14 reading 4-3 wigan-borough
+    R1 R1M22 1922-10-14 barrow 1-2 darlington
+    R1 R1M23 1922-10-14 charlton-athletic 0-3 halifax-town
+    R1 R1M3 1922-10-14 west-bromwich-albion 4-2 nelson
+    R1 R1M4 1922-10-14 luton-town 2-3 tranmere-rovers
+    R1 R1M5 1922-10-14 chesterfield-fc 1-5 nottingham-forest
+    R1 R1M6 1922-10-14 wolverhampton-wanderers 6-1 new-brompton
+    R1 R1M7 1922-10-14 stalybridge-celtic 5-3 accrington-stanley
+    R1 R1M8 1922-10-14 walsall 3-2 watford
+    R1 R1M9 1922-10-14 southport-central 3-2 swindon-town
+    R1 R1M11R 1922-10-19 wrexham 4-2 bristol-rovers
+    R1 R1M19R 1922-10-19 huddersfield-town 5-1 bury
+    R2 R2M1 1923-02-10 nottingham-forest 3-3 west-ham-united
+    R2 R2M10 1923-02-10 hartlepools-united 4-1 portsmouth
+    R2 R2M11 1923-02-10 sunderland 3-4 bolton-wanderers
+    R2 R2M12 1923-02-10 burnley 1-1 west-bromwich-albion
+    R2 R2M13 1923-02-10 everton 2-2 liverpool
+    R2 R2M14 1923-02-10 bradford-city 2-2 derby-county
+    R2 R2M15 1923-02-10 aston-villa 3-2 leicester-fosse
+    R2 R2M16 1923-02-10 bradford-park-avenue 2-1 oldham-athletic
+    R2 R2M17 1923-02-10 bristol-city 1-5 ardwick
+    R2 R2M18 1923-02-10 cardiff-city 3-1 grimsby-town
+    R2 R2M19 1923-02-10 stalybridge-celtic 2-4 stoke
+    R2 R2M2 1923-02-10 tranmere-rovers 5-3 wolverhampton-wanderers
+    R2 R2M20 1923-02-10 hednesford-town 3-6 tottenham-hotspur
+    R2 R2M22 1923-02-10 queens-park-rangers 4-2 stockport-county
+    R2 R2M23 1923-02-10 halifax-town 4-1 blackpool
+    R2 R2M24 1923-02-10 sheffield-united 5-0 wrexham
+    R2 R2M25 1923-02-10 barnsley 1-2 merthyr-town
+    R2 R2M26 1923-02-10 sheffield-wednesday 4-0 exeter-city
+    R2 R2M27 1923-02-10 fulham 3-0 coventry-city
+    R2 R2M28 1923-02-10 huddersfield-town 1-4 chelsea
+    R2 R2M29 1923-02-10 newport-county 5-2 rochdale
+    R2 R2M3 1923-02-10 durham-city 1-3 royal-arsenal
+    R2 R2M30 1923-02-10 blackburn-rovers 7-1 burslem-port-vale
+    R2 R2M31 1923-02-10 walsall 1-1 newton-heath
+    R2 R2M32 1923-02-10 darlington 5-0 small-heath
+    R2 R2M4 1923-02-10 south-shields 9-2 reading
+    R2 R2M5 1923-02-10 middlesbrough 7-5 castleford-town
+    R2 R2M6 1923-02-10 rotherham-county 4-1 newcastle-united
+    R2 R2M7 1923-02-10 norwich-city 2-1 crystal-palace
+    R2 R2M8 1923-02-10 clapton-orient 5-0 southport-central
+    R2 R2M9 1923-02-10 aberdare-athletic 2-0 notts-county
+    R2 R2M21 1923-02-12 hull-city 5-3 southend-united
+    R2 R2M12R 1923-02-14 west-bromwich-albion 9-2 burnley
+    R2 R2M13R 1923-02-14 liverpool 4-1 everton
+    R2 R2M14R 1923-02-14 derby-county 2-2 bradford-city
+    R2 R2M31R 1923-02-14 newton-heath 2-4 walsall
+    R2 R2M1R 1923-02-15 west-ham-united 2-1 nottingham-forest
+    R3 R3M1 1923-02-24 west-bromwich-albion 5-1 aston-villa
+    R3 R3M10 1923-02-24 newport-county 2-3 darlington
+    R3 R3M11 1923-02-24 walsall 4-1 fulham
+    R3 R3M12 1923-02-24 royal-arsenal 1-5 derby-county
+    R3 R3M13 1923-02-24 tranmere-rovers 2-2 merthyr-town
+    R3 R3M14 1923-02-24 aberdare-athletic 2-2 south-shields
+    R3 R3M15 1923-02-24 hull-city 2-3 hartlepools-united
+    R3 R3M16 1923-02-24 norwich-city 5-1 middlesbrough
+    R3 R3M2 1923-02-24 ardwick 5-3 west-ham-united
+    R3 R3M3 1923-02-24 bradford-park-avenue 3-0 cardiff-city
+    R3 R3M4 1923-02-24 sheffield-united 8-3 queens-park-rangers
+    R3 R3M5 1923-02-24 sheffield-wednesday 3-1 tottenham-hotspur
+    R3 R3M7 1923-02-24 bolton-wanderers 2-3 stoke
+    R3 R3M8 1923-02-24 liverpool 0-3 halifax-town
+    R3 R3M9 1923-02-24 blackburn-rovers 5-4 clapton-orient
+    R3 R3M6 1923-02-27 chelsea 4-1 rotherham-county
+    R3 R3M13R 1923-02-28 merthyr-town 1-2 tranmere-rovers
+    R3 R3M14R 1923-02-28 south-shields 3-0 aberdare-athletic
+    R4 R4M1 1923-03-10 darlington 2-2 tranmere-rovers
+    R4 R4M2 1923-03-10 sheffield-united 2-0 sheffield-wednesday
+    R4 R4M3 1923-03-10 derby-county 1-6 ardwick
+    R4 R4M4 1923-03-10 walsall 4-1 bradford-park-avenue
+    R4 R4M5 1923-03-10 hartlepools-united 2-3 south-shields
+    R4 R4M6 1923-03-10 blackburn-rovers 3-1 chelsea
+    R4 R4M7 1923-03-10 halifax-town 2-4 stoke
+    R4 R4M8 1923-03-10 west-bromwich-albion 5-2 norwich-city
+    R4 R4M1R 1923-03-14 tranmere-rovers 4-4 darlington
+    R5 R5M1 1923-03-24 south-shields 1-2 tranmere-rovers
+    R5 R5M2 1923-03-24 walsall 4-3 west-bromwich-albion
+    R5 R5M3 1923-03-24 stoke 1-3 ardwick
+    R5 R5M4 1923-03-24 sheffield-united 2-1 blackburn-rovers
+    R6 R6M1 1923-04-07 ardwick 3-1 sheffield-united at alexandra-recreation-ground
+    R6 R6M2 1923-04-07 tranmere-rovers 1-5 walsall at bramall-lane
+    R7 R7M1 1923-04-21 walsall 1-7 ardwick at kennington-oval
+-- cup scottish-cup 1922-08-05 entrants 11 winner heart-of-midlothian runner-up third-lanark
+    R1 R1M1 1923-01-06 heart-of-midlothian 4-2 cowlairs
+    R1 R1M3 1923-01-06 renton 1-3 cambuslang
+    R1 R1M2 1923-01-08 st-mirren 4-2 rangers
+    R2 R2M1 1923-01-27 abercorn 3-3 third-lanark
+    R2 R2M2 1923-01-27 vale-of-leven 8-1 dumbarton
+    R2 R2M3 1923-01-27 st-mirren 1-2 heart-of-midlothian
+    R2 R2M4 1923-01-27 cambuslang 1-0 celtic
+    R2 R2M1R 1923-01-31 third-lanark 4-0 abercorn
+    R3 R3M1 1923-02-17 third-lanark 5-1 vale-of-leven
+    R3 R3M2 1923-02-17 heart-of-midlothian 4-1 cambuslang
+    R4 R4M1 1923-03-10 heart-of-midlothian 3-3 third-lanark
+    R4 R4M1R 1923-03-15 third-lanark 2-3 heart-of-midlothian
+-- letters
+  1922-11-13 CUP CUP_ROUND_DRAWN: Scottish Cup 1922-23: First Round drawn
+  1923-01-10 CUP CUP_ROUND_DRAWN: Scottish Cup 1922-23: Quarter-Final drawn
+  1923-02-01 CUP CUP_ROUND_DRAWN: Scottish Cup 1922-23: Semi-Final drawn
+  1923-02-19 CUP CUP_ROUND_DRAWN: Scottish Cup 1922-23: Final drawn
+  1923-03-15 CUP CUP_COMPLETE: Scottish Cup 1922-23 Complete
+  1923-04-21 CUP CUP_COMPLETE: FA Cup 1922-23 Complete
+  1923-04-29 LEAGUE LEAGUE_COMPLETE: Irish League 1922-23 - Season Complete
+  1923-04-29 LEAGUE LEAGUE_COMPLETE: Football League 1922-23 - Season Complete
+  1923-04-29 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! Bolton Wanderers win the Football League 1922-23
+  1923-04-29 LEAGUE LEAGUE_TOP_SCORER: Golden Boot Football League 1922-23: Joby Godfrey
+  1923-04-29 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock Football League 1922-23: Sheffield Wednesday's Defense
+  1923-04-29 LEAGUE LEAGUE_COMPLETE: Football League Second Division 1922-23 - Season Complete
+  1923-04-29 LEAGUE LEAGUE_COMPLETE: Football League Third Division North 1922-23 - Season Complete
+  1923-04-29 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division North 1922-23
+  1923-04-29 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1922-23
+  1923-05-06 LEAGUE LEAGUE_COMPLETE: Football League Third Division South 1922-23 - Season Complete
+  1923-05-06 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division South 1922-23
+  1923-05-06 AUTHORITY THIRD_DIVISION_MOVES: Promotion and relegation with the Third Division, 1922-23
+  1923-05-06 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division North 1922-23
+  1923-05-13 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division South 1922-23
+  1923-05-20 LEAGUE LEAGUE_COMPLETE: Scottish League 1922-23 - Season Complete
+-- streams
+  charity-draw:glasgow-charity-cup:1922 x1
+  cup-draw:1958:1023264 x1
+  cup-draw:1958:1023264:R2 x1
+  cup-draw:1958:1023264:R3 x1
+  cup-draw:1958:1023264:R4 x1
+  cup-draw:36:1023483 x1
+  cup-draw:36:1023483:R2 x1
+  cup-draw:36:1023483:R3 x1
+  cup-draw:36:1023483:R4 x1
+  cup-draw:36:1023483:R5 x1
+  cup-draw:36:1023483:R6 x1
+  cup-draw:36:1023483:R7 x1
+  reelection:apply:1021526:300023 x1
+  reelection:apply:1021526:300045 x1
+  reelection:apply:1021526:300046 x1
+  reelection:apply:1021853:300023 x1
+  reelection:apply:1021853:300045 x1
+  reelection:apply:1021853:300046 x1
+  reelection:canvass:1021526:200024 x1
+  reelection:canvass:1021526:300045 x1
+  reelection:canvass:1021526:500015 x1
+  reelection:canvass:1021853:400028 x1
+  reelection:canvass:1021853:400031 x1
+  reelection:vote:1021526:16 x1
+  reelection:vote:1021526:200003 x1
+  reelection:vote:1021526:200009 x1
+  reelection:vote:1021526:200025 x1
+  reelection:vote:1021526:200026 x1
+  reelection:vote:1021526:26 x1
+  reelection:vote:1021526:300001 x1
+  reelection:vote:1021526:300013 x1
+  reelection:vote:1021526:300019 x1
+  reelection:vote:1021526:300021 x1
+  reelection:vote:1021526:300036 x1
+  reelection:vote:1021526:34 x1
+  reelection:vote:1021526:400003 x1
+  reelection:vote:1021526:500001 x1
+  reelection:vote:1021526:600000 x1
+  reelection:vote:1021526:600003 x1
+  reelection:vote:1021853:200000 x1
+  reelection:vote:1021853:200008 x1
+  reelection:vote:1021853:23 x1
+  reelection:vote:1021853:300008 x1
+  reelection:vote:1021853:300024 x1
+  reelection:vote:1021853:300031 x1
+  reelection:vote:1021853:300033 x1
+  reelection:vote:1021853:300041 x1
+  reelection:vote:1021853:400006 x1
+  reelection:vote:1021853:400007 x1
+  reelection:vote:1021853:400013 x1
+  reelection:vote:1021853:400022 x1
+  reelection:vote:1021853:400023 x1
+  reelection:vote:1021853:400025 x1
+  reelection:vote:1021853:400027 x1
+  reelection:vote:1021853:400034 x1
+  reelection:vote:1021853:500011 x1
+  reelection:vote:1021853:500013 x1
+  reelection:vote:1021853:500014 x1
+  reelection:vote:1021853:600004 x1
+  reelection:vote:1021853:700015 x1
+  replay-decider:1025127 x1
+  replay-decider:1025378 x1
+  venue:1023568 x1
+  venue:1023569 x1
+  venue:1023570 x1
+
+== season 1923-24 (on 1924-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-park-avenue, burslem-port-vale, chelsea, clapton-orient, everton, leicester-fosse, liverpool, newton-heath, nottingham-forest, notts-county, oldham-athletic, rotherham-county, sheffield-wednesday, south-shields, tottenham-hotspur, west-bromwich-albion, wolverhampton-wanderers
+  edition Football League 1923-24 1923-09-01 clubs 22 champions blackburn-rovers runners-up nottingham-forest
+     1 blackburn-rovers             42 22  8 12 133-87   52
+     2 nottingham-forest            42 23  6 13 122-97   52
+     3 bolton-wanderers             42 22  7 13 107-84   51
+     4 leicester-fosse              42 21  8 13 108-96   50
+     5 aston-villa                  42 22  5 15 130-112  49
+     6 newton-heath                 42 21  7 14  91-93   49
+     7 west-bromwich-albion         42 23  2 17 112-104  48
+     8 south-shields                42 18 11 13  98-80   47
+     9 sheffield-wednesday          42 20  6 16 111-80   46
+    10 clapton-orient               42 19  8 15 110-98   46
+    11 notts-county                 42 17 10 15 101-90   44
+    12 blackpool                    42 18  7 17 119-114  43
+    13 ardwick                      42 20  3 19 101-102  43
+    14 rotherham-county             42 18  6 18 102-107  42
+    15 liverpool                    42 16 10 16 104-116  42
+    16 everton                      42 17  7 18  98-103  41
+    17 chelsea                      42 15  7 20 102-131  37
+    18 tottenham-hotspur            42 14  7 21 103-115  35
+    19 oldham-athletic              42 15  4 23 100-103  34
+    20 bradford-park-avenue         42 11  8 23  70-114  30
+    21 royal-arsenal                42 10  5 27  70-98   25
+    22 derby-county                 42  6  6 30  57-125  18
+    moves automatic applied true
+      derby-county (22) v burslem-port-vale (1) at null -> burslem-port-vale matches 0
+      royal-arsenal (21) v wolverhampton-wanderers (2) at null -> wolverhampton-wanderers matches 0
+-- league football-league-second level 2
+  members (22): bradford-city, bristol-city, bristol-rovers, burnley, coventry-city, derby-county, durham-city, exeter-city, fulham, hull-city, merthyr-town, middlesbrough, nelson, preston-north-end, royal-arsenal, sheffield-united, small-heath, stockport-county, stoke, sunderland, swansea-town, west-ham-united
+  edition Football League Second Division 1923-24 1923-09-01 clubs 22 champions burslem-port-vale runners-up wolverhampton-wanderers
+     1 burslem-port-vale            42 23  4 15 115-91   50
+     2 wolverhampton-wanderers      42 22  5 15 117-99   49
+     3 bristol-city                 42 22  5 15 101-87   49
+     4 sheffield-united             42 19 10 13 121-94   48
+     5 small-heath                  42 22  4 16 129-112  48
+     6 durham-city                  42 21  6 15 106-101  48
+     7 burnley                      42 19  9 14 125-103  47
+     8 middlesbrough                42 22  3 17 111-102  47
+     9 swansea-town                 42 20  6 16 117-98   46
+    10 hull-city                    42 20  3 19 118-111  43
+    11 preston-north-end            42 17  9 16 112-106  43
+    12 bradford-city                42 17  8 17 108-115  42
+    13 coventry-city                42 17  8 17  97-108  42
+    14 stockport-county             42 17  7 18 119-103  41
+    15 west-ham-united              42 16  8 18 115-111  40
+    16 stoke                        42 16  7 19 103-113  39
+    17 fulham                       42 17  4 21  98-123  38
+    18 exeter-city                  42 14  9 19  81-98   37
+    19 sunderland                   42 16  3 23  94-130  35
+    20 bristol-rovers               42 14  5 23  91-119  33
+    21 lincoln-city                 42 13  5 24  94-120  31
+    22 newcastle-united             42 12  4 26 103-131  28
+    moves automatic applied true
+      newcastle-united (22) v nelson (1) at football-league-third-north -> nelson matches 0
+      lincoln-city (21) v merthyr-town (1) at football-league-third-south -> merthyr-town matches 0
+-- league football-league-third-north level 3
+  members (18): accrington-stanley, ashington, barnsley, barrow, bury, chesterfield-fc, crewe-alexandra, darlington, halifax-town, hartlepools-united, newcastle-united, rochdale, southport-central, stalybridge-celtic, tranmere-rovers, walsall, wigan-borough, wrexham
+  edition Football League Third Division North 1923-24 1923-09-01 clubs 18 champions nelson runners-up tranmere-rovers
+     1 nelson                       34 21  7  6 119-71   49
+     2 tranmere-rovers              34 22  2 10 107-71   46
+     3 barnsley                     34 21  1 12 103-71   43
+     4 walsall                      34 18  4 12 114-79   40
+     5 crewe-alexandra              34 17  5 12 101-84   39
+     6 stalybridge-celtic           34 18  3 13 105-103  39
+     7 wigan-borough                34 15  8 11 106-86   38
+     8 hartlepools-united           34 14  8 12  92-95   36
+     9 accrington-stanley           34 15  4 15  85-84   34
+    10 barrow                       34 16  2 16  92-95   34
+    11 halifax-town                 34 16  2 16  88-94   34
+    12 wrexham                      34 14  4 16  77-69   32
+    13 chesterfield-fc              34 14  3 17  79-94   31
+    14 ashington                    34 14  1 19  92-93   29
+    15 bury                         34 12  4 18  74-93   28
+    16 rochdale                     34 12  3 19  89-115  27
+    17 southport-central            34 10  6 18  56-98   26
+    18 darlington                   34  2  3 29  42-126   7
+    re-election held true places 2 meeting 1924-05-04
+      retiring: southport-central, darlington
+      applicants: 
+      votes: [16, 16]
+      elected: southport-central, darlington
+      second candidates:  votes [] elected 
+-- league football-league-third-south level 3
+  members (23): aberdare-athletic, brentford, brighton-and-hove-albion, castleford-town, charlton-athletic, crystal-palace, grimsby-town, huddersfield-town, lincoln-city, luton-town, millwall-athletic, new-brompton, newport-county, northampton-town, norwich-city, plymouth-argyle, portsmouth, queens-park-rangers, reading, southampton, southend-united, swindon-town, watford
+  edition Football League Third Division South 1923-24 1923-09-01 clubs 23 champions merthyr-town runners-up castleford-town
+     1 merthyr-town                 44 22 11 11 132-93   55
+     2 castleford-town              44 23  5 16 118-97   51
+     3 new-brompton                 44 22  6 16 134-117  50
+     4 southend-united              44 21  8 15 118-109  50
+     5 luton-town                   44 20  9 15 123-108  49
+     6 brentford                    44 20  9 15  96-86   49
+     7 queens-park-rangers          44 21  6 17 134-112  48
+     8 newport-county               44 22  4 18 132-117  48
+     9 grimsby-town                 44 20  8 16 112-109  48
+    10 watford                      44 21  5 18 127-129  47
+    11 charlton-athletic            44 20  7 17 105-112  47
+    12 norwich-city                 44 18  9 17 104-93   45
+    13 huddersfield-town            44 17 11 16 110-100  45
+    14 reading                      44 18  9 17 110-116  45
+    15 northampton-town             44 18  5 21 115-109  41
+    16 southampton                  44 17  7 20 105-124  41
+    17 brighton-and-hove-albion     44 16  8 20 108-108  40
+    18 plymouth-argyle              44 16  8 20 115-129  40
+    19 millwall-athletic            44 16  7 21 102-123  39
+    20 aberdare-athletic            44 14  9 21  98-116  37
+    21 crystal-palace               44 16  4 24  90-106  36
+    22 portsmouth                   44 13  8 23 129-148  34
+    23 swindon-town                 44 10  7 27  82-138  27
+    re-election held true places 2 meeting 1924-05-11
+      retiring: portsmouth, swindon-town
+      applicants: hednesford-town
+      votes: [17, 13, 12]
+      elected: portsmouth, swindon-town
+      second candidates:  votes [] elected 
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1923-24 1923-09-08 clubs 8 champions oldpark runners-up clarence
+     1 oldpark                      14  9  1  4  47-25   19
+     2 clarence                     14  7  3  4  40-32   17
+     3 linfield                     14  7  2  5  40-22   16
+     4 cliftonville                 14  6  2  6  36-40   14
+     5 glentoran                    14  5  3  6  33-31   13
+     6 distillery                   14  6  1  7  28-37   13
+     7 ulster                       14  5  1  8  27-43   11
+     8 milford                      14  4  1  9  22-43    9
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1923-24 1923-08-18 clubs 11 champions celtic runners-up third-lanark
+     1 celtic                       20 11  4  5  71-52   26
+     2 third-lanark                 20 11  3  6  61-50   25
+     3 renton                       20 10  2  8  63-45   22
+     4 dumbarton                    20  9  2  9  52-57   20
+     5 st-mirren                    20  8  3  9  51-51   19
+     6 vale-of-leven                20  9  1 10  51-53   19
+     7 cambuslang                   20  7  5  8  47-55   19
+     8 cowlairs                     20  7  4  9  60-63   18
+     9 rangers                      20  8  2 10  48-53   18
+    10 heart-of-midlothian          20  8  2 10  38-52   18
+    11 abercorn                     20  5  6  9  58-69   16
+-- cup charity-glasgow-charity-cup 1923-05-05 entrants 2 winner third-lanark runner-up rangers
+    R1 R1M1 1923-05-05 rangers 0-6 third-lanark
+-- cup fa-cup 1923-09-01 entrants 64 winner clapton-orient runner-up merthyr-town
+    R1 R1M1 1924-02-09 liverpool 0-1 stoke
+    R1 R1M10 1924-02-09 aberdare-athletic 3-2 preston-north-end
+    R1 R1M11 1924-02-09 crewe-alexandra 4-3 fulham
+    R1 R1M12 1924-02-09 clapton-orient 4-2 wolverhampton-wanderers
+    R1 R1M13 1924-02-09 notts-county 1-2 stalybridge-celtic
+    R1 R1M15 1924-02-09 castleford-town 2-3 bristol-rovers
+    R1 R1M16 1924-02-09 huddersfield-town 1-1 nottingham-forest
+    R1 R1M17 1924-02-09 burnley 0-3 blackburn-rovers
+    R1 R1M18 1924-02-09 sheffield-united 3-1 oldham-athletic
+    R1 R1M2 1924-02-09 rochdale 4-2 derby-county
+    R1 R1M20 1924-02-09 tranmere-rovers 0-1 wrexham
+    R1 R1M21 1924-02-09 chesterfield-fc 2-2 sunderland
+    R1 R1M22 1924-02-09 bradford-park-avenue 1-4 west-bromwich-albion
+    R1 R1M23 1924-02-09 ardwick 0-1 royal-arsenal
+    R1 R1M24 1924-02-09 merthyr-town 4-2 bradford-city
+    R1 R1M25 1924-02-09 blackpool 5-0 exeter-city
+    R1 R1M26 1924-02-09 sheffield-wednesday 3-1 hull-city
+    R1 R1M27 1924-02-09 small-heath 3-0 tottenham-hotspur
+    R1 R1M28 1924-02-09 hartlepools-united 2-1 bolton-wanderers
+    R1 R1M29 1924-02-09 charlton-athletic 1-4 brentford
+    R1 R1M3 1924-02-09 grimsby-town 0-1 newton-heath
+    R1 R1M30 1924-02-09 chelsea 3-1 ashington
+    R1 R1M31 1924-02-09 halifax-town 5-4 swansea-town
+    R1 R1M32 1924-02-09 aston-villa 4-3 wigan-borough
+    R1 R1M4 1924-02-09 norwich-city 0-1 coventry-city
+    R1 R1M5 1924-02-09 middlesbrough 2-1 durham-city
+    R1 R1M6 1924-02-09 rotherham-county 1-2 southend-united
+    R1 R1M7 1924-02-09 newport-county 1-3 walsall
+    R1 R1M8 1924-02-09 leicester-fosse 4-2 south-shields
+    R1 R1M9 1924-02-09 barrow 4-1 accrington-stanley
+    R1 R1M14 1924-02-11 everton 2-0 crystal-palace
+    R1 R1M19 1924-02-11 brighton-and-hove-albion 2-0 darlington
+    R1 R1M16R 1924-02-13 nottingham-forest 3-2 huddersfield-town
+    R1 R1M21R 1924-02-13 sunderland 3-2 chesterfield-fc
+    R2 R2M1 1924-02-23 chelsea 2-2 merthyr-town
+    R2 R2M10 1924-02-23 crewe-alexandra 1-5 stalybridge-celtic
+    R2 R2M12 1924-02-23 wrexham 3-2 newton-heath
+    R2 R2M13 1924-02-23 rochdale 0-0 sunderland
+    R2 R2M14 1924-02-23 stoke 1-3 clapton-orient
+    R2 R2M15 1924-02-23 walsall 7-2 brighton-and-hove-albion
+    R2 R2M16 1924-02-23 aston-villa 6-3 middlesbrough
+    R2 R2M3 1924-02-23 brentford 3-2 southend-united
+    R2 R2M4 1924-02-23 leicester-fosse 6-1 bristol-rovers
+    R2 R2M5 1924-02-23 barrow 2-3 west-bromwich-albion
+    R2 R2M6 1924-02-23 nottingham-forest 5-2 aberdare-athletic
+    R2 R2M7 1924-02-23 sheffield-united 3-3 coventry-city
+    R2 R2M8 1924-02-23 blackburn-rovers 3-0 royal-arsenal
+    R2 R2M9 1924-02-23 hartlepools-united 3-2 small-heath
+    R2 R2M11 1924-02-25 blackpool 3-1 sheffield-wednesday
+    R2 R2M2 1924-02-25 everton 3-0 halifax-town
+    R2 R2M13R 1924-02-27 sunderland 6-3 rochdale
+    R2 R2M1R 1924-02-27 merthyr-town 6-1 chelsea
+    R2 R2M7R 1924-02-27 coventry-city 1-3 sheffield-united
+    R3 R3M1 1924-03-08 clapton-orient 4-2 hartlepools-united
+    R3 R3M2 1924-03-08 everton 0-1 wrexham
+    R3 R3M3 1924-03-08 blackpool 1-2 sheffield-united
+    R3 R3M4 1924-03-08 blackburn-rovers 3-1 stalybridge-celtic
+    R3 R3M5 1924-03-08 merthyr-town 3-2 nottingham-forest
+    R3 R3M6 1924-03-08 sunderland 0-1 aston-villa
+    R3 R3M7 1924-03-08 brentford 3-5 leicester-fosse
+    R3 R3M8 1924-03-08 walsall 4-1 west-bromwich-albion
+    R4 R4M1 1924-03-22 blackburn-rovers 1-3 walsall
+    R4 R4M2 1924-03-22 leicester-fosse 2-2 aston-villa
+    R4 R4M3 1924-03-22 merthyr-town 1-1 wrexham
+    R4 R4M4 1924-03-22 clapton-orient 3-2 sheffield-united
+    R4 R4M2R 1924-03-26 aston-villa 3-2 leicester-fosse
+    R4 R4M3R 1924-03-26 wrexham 3-4 merthyr-town
+    R5 R5M1 1924-04-05 walsall 3-4 clapton-orient at alexandra-recreation-ground
+    R5 R5M2 1924-04-05 aston-villa 2-5 merthyr-town at bramall-lane
+    R6 R6M1 1924-04-19 merthyr-town 1-2 clapton-orient at kennington-oval
+-- cup scottish-cup 1923-08-04 entrants 11 winner cowlairs runner-up dumbarton
+    R1 R1M1 1924-01-05 abercorn 4-4 vale-of-leven
+    R1 R1M2 1924-01-05 cowlairs 6-0 st-mirren
+    R1 R1M3 1924-01-05 dumbarton 6-2 third-lanark
+    R1 R1M1R 1924-01-09 vale-of-leven 1-1 abercorn
+    R2 R2M1 1924-01-26 heart-of-midlothian 6-0 rangers
+    R2 R2M2 1924-01-26 cowlairs 3-2 cambuslang
+    R2 R2M3 1924-01-26 dumbarton 4-1 celtic
+    R2 R2M4 1924-01-26 abercorn 5-2 renton
+    R3 R3M1 1924-02-16 cowlairs 4-3 heart-of-midlothian
+    R3 R3M2 1924-02-16 dumbarton 2-0 abercorn
+    R4 R4M1 1924-03-08 dumbarton 1-2 cowlairs
+-- letters
+  1923-11-12 CUP CUP_ROUND_DRAWN: Scottish Cup 1923-24: First Round drawn
+  1924-01-07 CUP CUP_DRAW: FA Cup 1923-24 Draw - First Round
+  1924-01-10 CUP CUP_ROUND_DRAWN: Scottish Cup 1923-24: Quarter-Final drawn
+  1924-01-28 CUP CUP_ROUND_DRAWN: Scottish Cup 1923-24: Semi-Final drawn
+  1924-02-18 CUP CUP_ROUND_DRAWN: Scottish Cup 1923-24: Final drawn
+  1924-03-08 CUP CUP_COMPLETE: Scottish Cup 1923-24 Complete
+  1924-04-19 CUP CUP_COMPLETE: FA Cup 1923-24 Complete
+  1924-04-27 LEAGUE LEAGUE_COMPLETE: Football League 1923-24 - Season Complete
+  1924-04-27 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! Blackburn Rovers win the Football League 1923-24
+  1924-04-27 LEAGUE LEAGUE_TOP_SCORER: Golden Boot Football League 1923-24: Ted Richardson
+  1924-04-27 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock Football League 1923-24: South Shields's Defense
+  1924-04-27 LEAGUE LEAGUE_COMPLETE: Football League Second Division 1923-24 - Season Complete
+  1924-04-27 LEAGUE LEAGUE_COMPLETE: Football League Third Division North 1923-24 - Season Complete
+  1924-04-27 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division North 1923-24
+  1924-04-27 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1923-24
+  1924-05-04 LEAGUE LEAGUE_COMPLETE: Irish League 1923-24 - Season Complete
+  1924-05-04 LEAGUE LEAGUE_COMPLETE: Football League Third Division South 1923-24 - Season Complete
+  1924-05-04 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division South 1923-24
+  1924-05-04 AUTHORITY THIRD_DIVISION_MOVES: Promotion and relegation with the Third Division, 1923-24
+  1924-05-04 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division North 1923-24
+  1924-05-11 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division South 1923-24
+  1924-05-18 LEAGUE LEAGUE_COMPLETE: Scottish League 1923-24 - Season Complete
+  1924-06-01 AUTHORITY ERA_EVENT: A goal may be scored from a corner
+-- streams
+  charity-draw:glasgow-charity-cup:1923 x1
+  cup-draw:1958:1030430 x1
+  cup-draw:1958:1030430:R2 x1
+  cup-draw:1958:1030430:R3 x1
+  cup-draw:1958:1030430:R4 x1
+  cup-draw:36:1030622 x1
+  cup-draw:36:1030622:R2 x1
+  cup-draw:36:1030622:R3 x1
+  cup-draw:36:1030622:R4 x1
+  cup-draw:36:1030622:R5 x1
+  cup-draw:36:1030622:R6 x1
+  reelection:apply:1026543:300023 x1
+  reelection:apply:1026543:300045 x1
+  reelection:apply:1026543:300046 x1
+  reelection:apply:1027364:300023 x1
+  reelection:apply:1027364:300045 x1
+  reelection:apply:1027364:300046 x1
+  reelection:canvass:1026543:300013 x1
+  reelection:canvass:1026543:500015 x1
+  reelection:canvass:1027364:300023 x1
+  reelection:canvass:1027364:400027 x1
+  reelection:canvass:1027364:400031 x1
+  reelection:vote:1026543:16 x1
+  reelection:vote:1026543:200003 x1
+  reelection:vote:1026543:200009 x1
+  reelection:vote:1026543:200024 x1
+  reelection:vote:1026543:200025 x1
+  reelection:vote:1026543:200026 x1
+  reelection:vote:1026543:26 x1
+  reelection:vote:1026543:300001 x1
+  reelection:vote:1026543:300019 x1
+  reelection:vote:1026543:300021 x1
+  reelection:vote:1026543:300036 x1
+  reelection:vote:1026543:34 x1
+  reelection:vote:1026543:400003 x1
+  reelection:vote:1026543:500001 x1
+  reelection:vote:1026543:600000 x1
+  reelection:vote:1026543:700020 x1
+  reelection:vote:1027364:200000 x1
+  reelection:vote:1027364:200008 x1
+  reelection:vote:1027364:23 x1
+  reelection:vote:1027364:300008 x1
+  reelection:vote:1027364:300024 x1
+  reelection:vote:1027364:300033 x1
+  reelection:vote:1027364:300041 x1
+  reelection:vote:1027364:400006 x1
+  reelection:vote:1027364:400007 x1
+  reelection:vote:1027364:400013 x1
+  reelection:vote:1027364:400022 x1
+  reelection:vote:1027364:400023 x1
+  reelection:vote:1027364:400025 x1
+  reelection:vote:1027364:400028 x1
+  reelection:vote:1027364:400034 x1
+  reelection:vote:1027364:500011 x1
+  reelection:vote:1027364:500013 x1
+  reelection:vote:1027364:500014 x1
+  reelection:vote:1027364:600004 x1
+  reelection:vote:1027364:700015 x1
+  reelection:vote:1027364:800022 x1
+  replay-decider:1031810 x1
+  venue:1031871 x1
+  venue:1031872 x1
+  venue:1031873 x1
+
+== season 1924-25 (on 1925-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-park-avenue, burnley, burslem-port-vale, clapton-orient, everton, leicester-fosse, liverpool, merthyr-town, newton-heath, nottingham-forest, notts-county, rotherham-county, sheffield-wednesday, south-shields, tottenham-hotspur, west-bromwich-albion, wolverhampton-wanderers
+  edition Football League 1924-25 1924-09-01 clubs 22 champions west-bromwich-albion runners-up wolverhampton-wanderers
+     1 west-bromwich-albion         42 27  4 11 146-92   58
+     2 wolverhampton-wanderers      42 25  5 12 112-80   55
+     3 aston-villa                  42 23  5 14 117-95   51
+     4 ardwick                      42 23  4 15 119-97   50
+     5 clapton-orient               42 20  7 15 120-105  47
+     6 liverpool                    42 23  1 18 115-109  47
+     7 nottingham-forest            42 19  9 14  96-97   47
+     8 sheffield-wednesday          42 21  4 17 110-88   46
+     9 south-shields                42 21  4 17  93-97   46
+    10 blackpool                    42 19  7 16  99-93   45
+    11 blackburn-rovers             42 18  5 19 107-107  41
+    12 tottenham-hotspur            42 15 10 17 101-113  40
+    13 bradford-park-avenue         42 16  7 19 117-116  39
+    14 bolton-wanderers             42 17  5 20  85-93   39
+    15 everton                      42 17  4 21 104-113  38
+    16 burslem-port-vale            42 15  7 20  84-94   37
+    17 notts-county                 42 13 11 18  89-108  37
+    18 leicester-fosse              42 15  5 22 116-105  35
+    19 rotherham-county             42 11 11 20  89-129  33
+    20 newton-heath                 42 12  7 23  90-111  31
+    21 chelsea                      42 15  1 26  94-130  31
+    22 oldham-athletic              42 11  9 22  74-105  31
+    moves automatic applied true
+      oldham-athletic (22) v burnley (1) at null -> burnley matches 0
+      chelsea (21) v merthyr-town (2) at null -> merthyr-town matches 0
+-- league football-league-second level 2
+  members (22): bradford-city, bristol-city, chelsea, coventry-city, derby-county, durham-city, exeter-city, fulham, huddersfield-town, hull-city, middlesbrough, oldham-athletic, preston-north-end, royal-arsenal, sheffield-united, small-heath, stockport-county, stoke, sunderland, swansea-town, walsall, west-ham-united
+  edition Football League Second Division 1924-25 1924-09-01 clubs 22 champions burnley runners-up merthyr-town
+     1 burnley                      42 25  5 12 131-95   55
+     2 merthyr-town                 42 23  8 11 131-78   54
+     3 stockport-county             42 20 11 11 130-110  51
+     4 sunderland                   42 20 10 12 119-110  50
+     5 swansea-town                 42 18 11 13 124-98   47
+     6 hull-city                    42 20  6 16 111-96   46
+     7 preston-north-end            42 19  7 16 116-117  45
+     8 stoke                        42 17  8 17 120-110  42
+     9 derby-county                 42 20  2 20 108-128  42
+    10 sheffield-united             42 17  7 18 131-120  41
+    11 small-heath                  42 17  7 18 123-113  41
+    12 exeter-city                  42 18  5 19 108-115  41
+    13 fulham                       42 17  7 18  92-101  41
+    14 bradford-city                42 16  8 18 105-107  40
+    15 royal-arsenal                42 18  4 20 102-104  40
+    16 west-ham-united              42 17  6 19  89-102  40
+    17 coventry-city                42 16  6 20 109-107  38
+    18 middlesbrough                42 16  5 21 112-121  37
+    19 durham-city                  42 13 10 19  93-113  36
+    20 bristol-city                 42 14  7 21 104-124  35
+    21 bristol-rovers               42 12  8 22  84-127  32
+    22 nelson                       42 12  6 24  99-145  30
+    moves automatic applied true
+      nelson (22) v walsall (1) at football-league-third-north -> walsall matches 0
+      bristol-rovers (21) v huddersfield-town (1) at football-league-third-south -> huddersfield-town matches 0
+-- league football-league-third-north level 3
+  members (18): accrington-stanley, ashington, barnsley, barrow, bury, chesterfield-fc, crewe-alexandra, darlington, halifax-town, hartlepools-united, nelson, newcastle-united, rochdale, southport-central, stalybridge-celtic, tranmere-rovers, wigan-borough, wrexham
+  edition Football League Third Division North 1924-25 1924-09-01 clubs 18 champions walsall runners-up newcastle-united
+     1 walsall                      34 22  5  7 117-63   49
+     2 newcastle-united             34 21  4  9  90-71   46
+     3 stalybridge-celtic           34 18  9  7  96-76   45
+     4 hartlepools-united           34 18  8  8 106-85   44
+     5 ashington                    34 17  5 12 106-84   39
+     6 halifax-town                 34 16  7 11 104-86   39
+     7 tranmere-rovers              34 16  5 13  95-78   37
+     8 barnsley                     34 14  9 11  96-87   37
+     9 wigan-borough                34 14  8 12  80-74   36
+    10 wrexham                      34 14  5 15  93-86   33
+    11 chesterfield-fc              34 12  8 14  89-100  32
+    12 bury                         34 12  5 17  90-88   29
+    13 rochdale                     34 12  3 19  82-90   27
+    14 barrow                       34  9  9 16  75-105  27
+    15 southport-central            34  9  9 16  71-114  27
+    16 crewe-alexandra              34 10  4 20  72-95   24
+    17 accrington-stanley           34  8  8 18  74-100  24
+    18 darlington                   34  6  5 23  54-108  17
+    re-election held true places 2 meeting 1925-05-17
+      retiring: accrington-stanley, darlington
+      applicants: chilton-colliery-recreation, leeds-united
+      votes: [14, 11, 3, 4]
+      elected: accrington-stanley, darlington
+      second candidates:  votes [] elected 
+-- league football-league-third-south level 3
+  members (23): aberdare-athletic, brentford, bristol-rovers, castleford-town, charlton-athletic, crystal-palace, doncaster-rovers, grimsby-town, lincoln-city, luton-town, millwall-athletic, new-brighton, new-brompton, newport-county, northampton-town, norwich-city, portsmouth, queens-park-rangers, reading, southampton, southend-united, swindon-town, watford
+  edition Football League Third Division South 1924-25 1924-09-01 clubs 23 champions huddersfield-town runners-up brentford
+     1 huddersfield-town            44 25  6 13 128-94   56
+     2 brentford                    44 22  9 13  92-77   53
+     3 northampton-town             44 25  3 16 112-112  53
+     4 queens-park-rangers          44 23  6 15 113-85   52
+     5 charlton-athletic            44 21 10 13 135-109  52
+     6 newport-county               44 21 10 13 109-91   52
+     7 new-brompton                 44 24  2 18 123-93   50
+     8 southend-united              44 20 10 14 107-104  50
+     9 watford                      44 21  7 16 114-99   49
+    10 millwall-athletic            44 21  6 17 136-112  48
+    11 portsmouth                   44 22  4 18 123-104  48
+    12 aberdare-athletic            44 20  8 16 126-118  48
+    13 lincoln-city                 44 18  9 17 130-114  45
+    14 reading                      44 19  4 21 120-122  42
+    15 southampton                  44 18  6 20 122-132  42
+    16 swindon-town                 44 16  9 19  88-105  41
+    17 norwich-city                 44 17  6 21 102-99   40
+    18 crystal-palace               44 13 11 20  95-120  37
+    19 luton-town                   44 14  5 25 101-126  33
+    20 grimsby-town                 44 12  8 24  93-114  32
+    21 castleford-town              44 13  6 25  98-136  32
+    22 brighton-and-hove-albion     44 11  7 26  87-126  29
+    23 plymouth-argyle              44 12  4 28  93-155  28
+    re-election held true places 2 meeting 1925-05-24
+      retiring: brighton-and-hove-albion, plymouth-argyle
+      applicants: new-brighton, hednesford-town, thornycrofts-woolston, clapton, doncaster-rovers
+      votes: [7, 6, 12, 4, 2, 3, 8]
+      elected: new-brighton, doncaster-rovers
+      second candidates:  votes [] elected 
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1924-25 1924-09-06 clubs 8 champions linfield runners-up glentoran
+     1 linfield                     14  9  1  4  38-31   19
+     2 glentoran                    14  9  0  5  46-31   18
+     3 clarence                     14  8  0  6  43-40   16
+     4 distillery                   14  7  1  6  40-34   15
+     5 milford                      14  6  3  5  36-33   15
+     6 cliftonville                 14  7  0  7  33-30   14
+     7 oldpark                      14  4  3  7  28-41   11
+     8 ulster                       14  2  0 12  18-42    4
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1924-25 1924-08-16 clubs 11 champions dumbarton runners-up abercorn
+     1 dumbarton                    20 12  7  1  64-36   31
+     2 abercorn                     20 12  3  5  65-42   27
+     3 rangers                      20 11  4  5  46-35   26
+     4 vale-of-leven                20 10  3  7  48-30   23
+     5 st-mirren                    20 11  0  9  48-47   22
+     6 celtic                       20  8  3  9  48-51   19
+     7 renton                       20  6  4 10  40-47   16
+     8 cambuslang                   20  6  3 11  44-58   15
+     9 third-lanark                 20  5  4 11  38-56   14
+    10 cowlairs                     20  6  2 12  33-51   14
+    11 heart-of-midlothian          20  5  3 12  30-51   13
+-- cup charity-glasgow-charity-cup 1924-05-03 entrants 2 winner rangers runner-up third-lanark
+    R1 R1M1 1924-05-03 rangers 2-0 third-lanark
+-- cup fa-cup 1924-09-06 entrants 64 winner small-heath runner-up chesterfield-fc
+    R1 R1M1 1925-02-07 fulham 1-1 blackburn-rovers
+    R1 R1M10 1925-02-07 bradford-park-avenue 0-0 wigan-borough
+    R1 R1M12 1925-02-07 aberdare-athletic 4-1 darlington
+    R1 R1M13 1925-02-07 chesterfield-fc 6-3 swansea-town
+    R1 R1M14 1925-02-07 castleford-town 5-3 sheffield-wednesday
+    R1 R1M15 1925-02-07 aston-villa 2-1 south-shields
+    R1 R1M16 1925-02-07 burnley 2-1 tranmere-rovers
+    R1 R1M17 1925-02-07 brentford 2-5 tottenham-hotspur
+    R1 R1M18 1925-02-07 burslem-port-vale 5-1 exeter-city
+    R1 R1M19 1925-02-07 newton-heath 2-1 hull-city
+    R1 R1M2 1925-02-07 wrexham 5-0 coventry-city
+    R1 R1M20 1925-02-07 rochdale 1-1 preston-north-end
+    R1 R1M21 1925-02-07 blackpool 3-3 bolton-wanderers
+    R1 R1M22 1925-02-07 halifax-town 2-0 ardwick
+    R1 R1M23 1925-02-07 royal-arsenal 1-2 small-heath
+    R1 R1M24 1925-02-07 west-bromwich-albion 2-1 derby-county
+    R1 R1M27 1925-02-07 newport-county 2-3 chelsea
+    R1 R1M28 1925-02-07 barrow 1-3 durham-city
+    R1 R1M29 1925-02-07 sheffield-united 1-1 crystal-palace
+    R1 R1M3 1925-02-07 notts-county 3-4 bradford-city
+    R1 R1M30 1925-02-07 rotherham-county 0-2 sunderland
+    R1 R1M31 1925-02-07 nottingham-forest 3-1 stalybridge-celtic
+    R1 R1M32 1925-02-07 liverpool 1-1 stoke
+    R1 R1M5 1925-02-07 southend-united 1-2 crewe-alexandra
+    R1 R1M6 1925-02-07 brighton-and-hove-albion 3-3 everton
+    R1 R1M7 1925-02-07 clapton-orient 7-0 walsall
+    R1 R1M8 1925-02-07 accrington-stanley 0-6 oldham-athletic
+    R1 R1M9 1925-02-07 charlton-athletic 6-4 leicester-fosse
+    R1 R1M11 1925-02-09 merthyr-town 3-1 huddersfield-town
+    R1 R1M26 1925-02-09 grimsby-town 2-1 ashington
+    R1 R1M4 1925-02-09 bristol-rovers 0-5 wolverhampton-wanderers
+    R1 R1M25 1925-02-10 hartlepools-united 3-0 northampton-town
+    R1 R1M10R 1925-02-11 wigan-borough 5-4 bradford-park-avenue
+    R1 R1M1R 1925-02-11 blackburn-rovers 6-4 fulham
+    R1 R1M20R 1925-02-11 preston-north-end 0-0 rochdale
+    R1 R1M21R 1925-02-11 bolton-wanderers 5-1 blackpool
+    R1 R1M29R 1925-02-11 crystal-palace 3-3 sheffield-united
+    R1 R1M6R 1925-02-11 everton 5-0 brighton-and-hove-albion
+    R1 R1M32R 1925-02-12 stoke 1-1 liverpool
+    R2 R2M1 1925-02-21 chelsea 3-4 durham-city
+    R2 R2M10 1925-02-21 sheffield-united 4-3 charlton-athletic
+    R2 R2M12 1925-02-21 nottingham-forest 3-4 small-heath
+    R2 R2M13 1925-02-21 tottenham-hotspur 3-0 newton-heath
+    R2 R2M14 1925-02-21 merthyr-town 4-1 everton
+    R2 R2M15 1925-02-21 aston-villa 4-1 burslem-port-vale
+    R2 R2M16 1925-02-21 preston-north-end 0-4 blackburn-rovers
+    R2 R2M2 1925-02-21 grimsby-town 3-2 crewe-alexandra
+    R2 R2M3 1925-02-21 wigan-borough 1-3 halifax-town
+    R2 R2M4 1925-02-21 oldham-athletic 2-5 wolverhampton-wanderers
+    R2 R2M5 1925-02-21 stoke 3-5 chesterfield-fc
+    R2 R2M6 1925-02-21 bolton-wanderers 2-1 sunderland
+    R2 R2M8 1925-02-21 burnley 3-2 clapton-orient
+    R2 R2M9 1925-02-21 aberdare-athletic 6-2 bradford-city
+    R2 R2M11 1925-02-23 castleford-town 2-4 west-bromwich-albion
+    R2 R2M7 1925-02-23 hartlepools-united 8-2 wrexham
+    R3 R3M1 1925-03-07 aberdare-athletic 3-1 grimsby-town
+    R3 R3M2 1925-03-07 small-heath 4-1 hartlepools-united
+    R3 R3M3 1925-03-07 chesterfield-fc 2-0 west-bromwich-albion
+    R3 R3M4 1925-03-07 halifax-town 1-1 bolton-wanderers
+    R3 R3M6 1925-03-07 aston-villa 6-2 durham-city
+    R3 R3M7 1925-03-07 burnley 7-2 wolverhampton-wanderers
+    R3 R3M8 1925-03-07 merthyr-town 0-2 tottenham-hotspur
+    R3 R3M5 1925-03-09 sheffield-united 1-1 blackburn-rovers
+    R3 R3M4R 1925-03-11 bolton-wanderers 4-1 halifax-town
+    R3 R3M5R 1925-03-16 blackburn-rovers 0-6 sheffield-united
+    R4 R4M1 1925-03-21 small-heath 3-1 aston-villa
+    R4 R4M2 1925-03-21 burnley 2-3 tottenham-hotspur
+    R4 R4M3 1925-03-21 bolton-wanderers 2-5 chesterfield-fc
+    R4 R4M4 1925-03-21 sheffield-united 2-2 aberdare-athletic
+    R4 R4M4R 1925-03-25 aberdare-athletic 6-2 sheffield-united
+    R5 R5M1 1925-04-04 small-heath 5-2 aberdare-athletic at alexandra-recreation-ground
+    R5 R5M2 1925-04-04 chesterfield-fc 4-0 tottenham-hotspur at bramall-lane
+    R6 R6M1 1925-04-18 chesterfield-fc 2-2 small-heath at kennington-oval
+    R6 R6M1R 1925-04-22 small-heath 2-1 chesterfield-fc at kennington-oval
+-- cup scottish-cup 1924-08-02 entrants 11 winner third-lanark runner-up cambuslang
+    R1 R1M1 1925-01-03 st-mirren 1-2 dumbarton
+    R1 R1M2 1925-01-03 celtic 3-2 heart-of-midlothian
+    R1 R1M3 1925-01-03 rangers 0-1 third-lanark
+    R2 R2M1 1925-01-24 celtic 0-2 dumbarton
+    R2 R2M2 1925-01-24 cambuslang 3-1 vale-of-leven
+    R2 R2M3 1925-01-24 third-lanark 2-1 abercorn
+    R2 R2M4 1925-01-24 cowlairs 1-0 renton
+    R3 R3M1 1925-02-14 cowlairs 2-4 third-lanark
+    R3 R3M2 1925-02-16 cambuslang 3-1 dumbarton
+    R4 R4M1 1925-03-07 third-lanark 2-1 cambuslang
+-- letters
+  1924-11-10 CUP CUP_ROUND_DRAWN: Scottish Cup 1924-25: First Round drawn
+  1925-01-01 AUTHORITY ERA_EVENT: Boots with studs that can be replaced
+  1925-01-05 CUP CUP_DRAW: FA Cup 1924-25 Draw - First Round
+  1925-01-05 CUP CUP_ROUND_DRAWN: Scottish Cup 1924-25: Quarter-Final drawn
+  1925-01-26 CUP CUP_ROUND_DRAWN: Scottish Cup 1924-25: Semi-Final drawn
+  1925-02-18 CUP CUP_ROUND_DRAWN: Scottish Cup 1924-25: Final drawn
+  1925-03-07 CUP CUP_COMPLETE: Scottish Cup 1924-25 Complete
+  1925-04-01 AUTHORITY CLUB_ARRIVED: 9 new clubs come forward
+  1925-04-22 CUP CUP_COMPLETE: FA Cup 1924-25 Complete
+  1925-04-26 LEAGUE LEAGUE_COMPLETE: Football League 1924-25 - Season Complete
+  1925-04-26 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! West Bromwich Albion win the Football League 1924-25
+  1925-04-26 LEAGUE LEAGUE_TOP_SCORER: Golden Boot Football League 1924-25: Jonathan Brown
+  1925-04-26 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock Football League 1924-25: Wolverhampton Wanderers's Defense
+  1925-04-26 LEAGUE LEAGUE_COMPLETE: Football League Second Division 1924-25 - Season Complete
+  1925-04-26 LEAGUE LEAGUE_COMPLETE: Football League Third Division North 1924-25 - Season Complete
+  1925-04-26 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division North 1924-25
+  1925-04-26 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1924-25
+  1925-05-03 LEAGUE LEAGUE_COMPLETE: Irish League 1924-25 - Season Complete
+  1925-05-17 LEAGUE LEAGUE_COMPLETE: Scottish League 1924-25 - Season Complete
+  1925-05-17 LEAGUE LEAGUE_COMPLETE: Football League Third Division South 1924-25 - Season Complete
+  1925-05-17 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division South 1924-25
+  1925-05-17 AUTHORITY THIRD_DIVISION_MOVES: Promotion and relegation with the Third Division, 1924-25
+  1925-05-17 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division North 1924-25
+  1925-05-24 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division South 1924-25
+  1925-06-01 AUTHORITY ERA_EVENT: The offside law is changed
+-- streams
+  arrival:afc-bournemouth x1
+  arrival:boston-town x1
+  arrival:chilton-colliery-recreation x1
+  arrival:clapton x1
+  arrival:corinthians x1
+  arrival:doncaster-rovers x1
+  arrival:leeds-united x1
+  arrival:new-brighton x1
+  arrival:rotherham-united x1
+  charity-draw:glasgow-charity-cup:1924 x1
+  cup-draw:1958:1037350 x1
+  cup-draw:1958:1037350:R2 x1
+  cup-draw:1958:1037350:R3 x1
+  cup-draw:1958:1037350:R4 x1
+  cup-draw:36:1037605 x1
+  cup-draw:36:1037605:R2 x1
+  cup-draw:36:1037605:R3 x1
+  cup-draw:36:1037605:R4 x1
+  cup-draw:36:1037605:R5 x1
+  cup-draw:36:1037605:R6 x1
+  reelection:apply:1033465:200001 x1
+  reelection:apply:1033465:200007 x1
+  reelection:apply:1033465:200010 x1
+  reelection:apply:1033465:200020 x1
+  reelection:apply:1033465:200022 x1
+  reelection:apply:1033465:300023 x1
+  reelection:apply:1033465:300028 x1
+  reelection:apply:1033465:300045 x1
+  reelection:apply:1033465:300046 x1
+  reelection:apply:1033465:800008 x1
+  reelection:apply:1033465:800010 x1
+  reelection:apply:1033465:800014 x1
+  reelection:apply:1034302:200001 x1
+  reelection:apply:1034302:200007 x1
+  reelection:apply:1034302:200010 x1
+  reelection:apply:1034302:200020 x1
+  reelection:apply:1034302:200022 x1
+  reelection:apply:1034302:300023 x1
+  reelection:apply:1034302:300028 x1
+  reelection:apply:1034302:300045 x1
+  reelection:apply:1034302:300046 x1
+  reelection:apply:1034302:800008 x1
+  reelection:apply:1034302:800010 x1
+  reelection:apply:1034302:800014 x1
+  reelection:canvass:1033465:200010 x1
+  reelection:canvass:1033465:300001 x1
+  reelection:canvass:1033465:300013 x1
+  reelection:canvass:1033465:300028 x1
+  reelection:canvass:1034302:200020 x1
+  reelection:canvass:1034302:300023 x1
+  reelection:canvass:1034302:300045 x1
+  reelection:canvass:1034302:400007 x1
+  reelection:canvass:1034302:400025 x1
+  reelection:canvass:1034302:800008 x1
+  reelection:canvass:1034302:800014 x1
+  reelection:vote:1033465:16 x1
+  reelection:vote:1033465:200003 x1
+  reelection:vote:1033465:200009 x1
+  reelection:vote:1033465:200024 x1
+  reelection:vote:1033465:200025 x1
+  reelection:vote:1033465:200026 x1
+  reelection:vote:1033465:26 x1
+  reelection:vote:1033465:300019 x1
+  reelection:vote:1033465:300021 x1
+  reelection:vote:1033465:300036 x1
+  reelection:vote:1033465:400003 x1
+  reelection:vote:1033465:500001 x1
+  reelection:vote:1033465:500015 x1
+  reelection:vote:1033465:600000 x1
+  reelection:vote:1033465:600003 x1
+  reelection:vote:1033465:700020 x1
+  reelection:vote:1034302:200000 x1
+  reelection:vote:1034302:200008 x1
+  reelection:vote:1034302:23 x1
+  reelection:vote:1034302:300008 x1
+  reelection:vote:1034302:300033 x1
+  reelection:vote:1034302:300041 x1
+  reelection:vote:1034302:400006 x1
+  reelection:vote:1034302:400008 x1
+  reelection:vote:1034302:400013 x1
+  reelection:vote:1034302:400022 x1
+  reelection:vote:1034302:400023 x1
+  reelection:vote:1034302:400027 x1
+  reelection:vote:1034302:400028 x1
+  reelection:vote:1034302:400031 x1
+  reelection:vote:1034302:400034 x1
+  reelection:vote:1034302:500011 x1
+  reelection:vote:1034302:500013 x1
+  reelection:vote:1034302:500014 x1
+  reelection:vote:1034302:600004 x1
+  reelection:vote:1034302:700015 x1
+  reelection:vote:1034302:800022 x1
+  replay-decider:1039160 x1
+  replay-decider:1039161 x1
+  replay-decider:1039163 x1
+  venue:1038870 x1
+  venue:1038871 x1
+  venue:1038872 x1
+
+== season 1925-26 (on 1926-08-01)
+-- league football-league level 1
+  members (22): ardwick, aston-villa, blackburn-rovers, blackpool, bolton-wanderers, bradford-park-avenue, burnley, burslem-port-vale, clapton-orient, leicester-fosse, liverpool, merthyr-town, nottingham-forest, notts-county, rotherham-county, sheffield-wednesday, small-heath, south-shields, stoke, tottenham-hotspur, west-bromwich-albion, wolverhampton-wanderers
+  edition Football League 1925-26 1925-08-29 clubs 22 champions aston-villa runners-up liverpool
+     1 aston-villa                  42 25  4 13 146-101  54
+     2 liverpool                    42 22  9 11 107-83   53
+     3 bolton-wanderers             42 25  3 14 126-110  53
+     4 blackburn-rovers             42 24  3 15 119-88   51
+     5 sheffield-wednesday          42 19 11 12 121-79   49
+     6 clapton-orient               42 21  7 14 104-103  49
+     7 merthyr-town                 42 18  9 15  97-100  45
+     8 ardwick                      42 19  6 17 124-97   44
+     9 blackpool                    42 19  6 17 104-118  44
+    10 nottingham-forest            42 17  9 16 112-99   43
+    11 rotherham-county             42 18  6 18  88-103  42
+    12 bradford-park-avenue         42 17  7 18  91-84   41
+    13 west-bromwich-albion         42 18  5 19 107-115  41
+    14 wolverhampton-wanderers      42 16  7 19  88-99   39
+    15 burslem-port-vale            42 15  7 20  93-96   37
+    16 tottenham-hotspur            42 16  5 21  99-120  37
+    17 south-shields                42 15  7 20  92-112  37
+    18 leicester-fosse              42 13 10 19  87-100  36
+    19 notts-county                 42 14  5 23 102-125  33
+    20 burnley                      42 13  7 22  91-121  33
+    21 newton-heath                 42 14  4 24  78-100  32
+    22 everton                      42 13  5 24  94-117  31
+    moves automatic applied true
+      everton (22) v stoke (1) at null -> stoke matches 0
+      newton-heath (21) v small-heath (2) at null -> small-heath matches 0
+-- league football-league-second level 2
+  members (22): bradford-city, brentford, bristol-city, chelsea, coventry-city, derby-county, everton, exeter-city, fulham, huddersfield-town, hull-city, middlesbrough, newton-heath, oldham-athletic, preston-north-end, royal-arsenal, stockport-county, sunderland, swansea-town, walsall, west-ham-united, wrexham
+  edition Football League Second Division 1925-26 1925-08-29 clubs 22 champions stoke runners-up small-heath
+     1 stoke                        42 30  3  9 138-84   63
+     2 small-heath                  42 27  3 12 148-77   57
+     3 walsall                      42 23  5 14 128-82   51
+     4 stockport-county             42 20 10 12 135-89   50
+     5 swansea-town                 42 20  7 15 123-116  47
+     6 bradford-city                42 20  6 16 104-94   46
+     7 middlesbrough                42 20  5 17 107-101  45
+     8 preston-north-end            42 20  4 18 136-112  44
+     9 chelsea                      42 19  5 18 119-105  43
+    10 west-ham-united              42 19  5 18 105-107  43
+    11 bristol-city                 42 21  1 20 119-127  43
+    12 huddersfield-town            42 20  1 21 105-108  41
+    13 coventry-city                42 18  5 19  93-102  41
+    14 exeter-city                  42 16  8 18  85-109  40
+    15 derby-county                 42 17  4 21 109-114  38
+    16 sunderland                   42 16  5 21 111-133  37
+    17 hull-city                    42 17  3 22 108-134  37
+    18 fulham                       42 14  7 21  90-116  35
+    19 royal-arsenal                42 13  6 23 105-135  32
+    20 oldham-athletic              42 13  6 23  77-116  32
+    21 sheffield-united             42 13  5 24  79-115  31
+    22 durham-city                  42 13  2 27  76-124  28
+    moves automatic applied true
+      durham-city (22) v wrexham (1) at football-league-third-north -> wrexham matches 0
+      sheffield-united (21) v brentford (1) at football-league-third-south -> brentford matches 0
+-- league football-league-third-north level 3
+  members (18): accrington-stanley, ashington, barnsley, barrow, bury, chesterfield-fc, crewe-alexandra, darlington, durham-city, halifax-town, hartlepools-united, nelson, newcastle-united, rochdale, southport-central, stalybridge-celtic, tranmere-rovers, wigan-borough
+  edition Football League Third Division North 1925-26 1925-08-29 clubs 18 champions wrexham runners-up wigan-borough
+     1 wrexham                      34 20  6  8  96-79   46
+     2 wigan-borough                34 19  5 10  99-61   43
+     3 newcastle-united             34 18  6 10 107-72   42
+     4 stalybridge-celtic           34 16  6 12  80-74   38
+     5 barnsley                     34 14  8 12  99-90   36
+     6 hartlepools-united           34 16  4 14  98-94   36
+     7 halifax-town                 34 15  4 15  99-88   34
+     8 barrow                       34 16  2 16  84-82   34
+     9 nelson                       34 15  3 16  83-82   33
+    10 ashington                    34 13  7 14  86-87   33
+    11 tranmere-rovers              34 16  1 17  81-93   33
+    12 rochdale                     34 14  5 15  84-105  33
+    13 crewe-alexandra              34 14  4 16  93-92   32
+    14 chesterfield-fc              34 13  5 16  85-97   31
+    15 accrington-stanley           34 13  3 18  89-102  29
+    16 bury                         34 11  7 16  79-95   29
+    17 southport-central            34 10  7 17  79-106  27
+    18 darlington                   34  9  5 20  78-100  23
+    re-election held true places 2 meeting 1926-05-30
+      retiring: southport-central, darlington
+      applicants: rotherham-united, brighton-and-hove-albion, plymouth-argyle, clapton, corinthians
+      votes: [12, 7, 3, 1, 4, 1, 4]
+      elected: southport-central, darlington
+      second candidates:  votes [] elected 
+-- league football-league-third-south level 3
+  members (23): aberdare-athletic, bristol-rovers, castleford-town, charlton-athletic, crystal-palace, doncaster-rovers, grimsby-town, lincoln-city, luton-town, millwall-athletic, new-brighton, new-brompton, newport-county, northampton-town, norwich-city, portsmouth, queens-park-rangers, reading, sheffield-united, southampton, southend-united, swindon-town, watford
+  edition Football League Third Division South 1925-26 1925-08-29 clubs 23 champions brentford runners-up charlton-athletic
+     1 brentford                    44 27  4 13 116-73   58
+     2 charlton-athletic            44 24  6 14 139-96   54
+     3 newport-county               44 24  5 15 117-87   53
+     4 grimsby-town                 44 24  4 16 123-94   52
+     5 new-brompton                 44 21  7 16 138-106  49
+     6 millwall-athletic            44 22  5 17 116-107  49
+     7 reading                      44 21  7 16  99-100  49
+     8 lincoln-city                 44 21  6 17 125-104  48
+     9 northampton-town             44 21  4 19 103-110  46
+    10 queens-park-rangers          44 18  8 18 124-111  44
+    11 swindon-town                 44 19  6 19 113-107  44
+    12 southend-united              44 18  7 19 105-96   43
+    13 bristol-rovers               44 18  7 19  98-110  43
+    14 luton-town                   44 19  5 20  94-111  43
+    15 castleford-town              44 16 10 18 111-107  42
+    16 watford                      44 18  6 20 127-124  42
+    17 southampton                  44 18  6 20  91-129  42
+    18 aberdare-athletic            44 18  5 21 125-107  41
+    19 crystal-palace               44 19  3 22  96-118  41
+    20 norwich-city                 44 17  6 21  97-120  40
+    21 doncaster-rovers             44 16  4 24 100-110  36
+    22 portsmouth                   44 14  5 25 117-133  33
+    23 new-brighton                 44  9  2 33  84-198  20
+    re-election held true places 2 meeting 1926-06-06
+      retiring: portsmouth, new-brighton
+      applicants: chilton-colliery-recreation, rotherham-united, leeds-united, west-stanley, clapton
+      votes: [8, 16, 5, 4, 1, 6, 2]
+      elected: new-brighton, portsmouth
+      second candidates:  votes [] elected 
+-- league irish-league level 1
+  members (8): clarence, cliftonville, distillery, glentoran, linfield, milford, oldpark, ulster
+  edition Irish League 1925-26 1925-09-05 clubs 8 champions milford runners-up glentoran
+     1 milford                      14  9  1  4  29-19   19
+     2 glentoran                    14  9  0  5  38-32   18
+     3 linfield                     14  8  0  6  40-20   16
+     4 clarence                     14  6  1  7  29-35   13
+     5 oldpark                      14  6  1  7  21-26   13
+     6 ulster                       14  6  0  8  37-38   12
+     7 distillery                   14  5  2  7  29-41   12
+     8 cliftonville                 14  4  1  9  23-35    9
+-- league scottish-league level 1
+  members (11): abercorn, cambuslang, celtic, cowlairs, dumbarton, heart-of-midlothian, rangers, renton, st-mirren, third-lanark, vale-of-leven
+  edition Scottish League 1925-26 1925-08-15 clubs 11 champions cambuslang runners-up abercorn
+     1 cambuslang                   20 13  1  6  60-38   27
+     2 abercorn                     20 11  1  8  66-50   23
+     3 rangers                      20  9  4  7  48-43   22
+     4 dumbarton                    20  9  3  8  55-42   21
+     5 heart-of-midlothian          20  8  5  7  51-42   21
+     6 celtic                       20  9  3  8  48-47   21
+     7 st-mirren                    20 10  1  9  52-60   21
+     8 cowlairs                     20 10  0 10  37-48   20
+     9 renton                       20  7  3 10  47-54   17
+    10 vale-of-leven                20  6  3 11  35-44   15
+    11 third-lanark                 20  5  2 13  30-61   12
+-- cup charity-glasgow-charity-cup 1925-05-02 entrants 3 winner third-lanark runner-up rangers
+    R1 R1M1 1925-05-02 third-lanark 1-0 celtic
+    R2 R2M1 1925-05-11 third-lanark 2-1 rangers
+-- cup fa-cup 1925-09-05 entrants 96 winner rochdale runner-up aston-villa
+    R1 R1M1 1925-09-23 chilton-colliery-recreation 0-2 southampton
+    R1 R1M10 1925-09-23 bradford-city 5-2 accrington-stanley
+    R1 R1M11 1925-09-23 bristol-rovers 1-0 bury
+    R1 R1M12 1925-09-23 swindon-town 6-1 west-stanley
+    R1 R1M13 1925-09-23 plymouth-argyle 2-4 fulham
+    R1 R1M14 1925-09-23 new-brompton 4-0 rotherham-united
+    R1 R1M15 1925-09-23 walsall 4-2 coventry-city
+    R1 R1M16 1925-09-23 brighton-and-hove-albion 1-2 northampton-town
+    R1 R1M17 1925-09-23 lincoln-city 1-1 derby-county
+    R1 R1M18 1925-09-23 brentford 3-2 exeter-city
+    R1 R1M19 1925-09-23 tranmere-rovers 0-0 darlington
+    R1 R1M2 1925-09-23 hednesford-town 3-3 norwich-city
+    R1 R1M20 1925-09-23 clapton 5-1 leeds-united
+    R1 R1M21 1925-09-23 crewe-alexandra 4-3 bristol-city
+    R1 R1M22 1925-09-23 barnsley 3-3 newcastle-united
+    R1 R1M23 1925-09-23 wrexham 5-2 west-ham-united
+    R1 R1M24 1925-09-23 afc-bournemouth 1-4 stockport-county
+    R1 R1M25 1925-09-23 middlesbrough 5-1 millwall-athletic
+    R1 R1M26 1925-09-23 nelson 3-0 newport-county
+    R1 R1M27 1925-09-23 cardiff-city 3-5 stalybridge-celtic
+    R1 R1M28 1925-09-23 wigan-borough 7-0 thornycrofts-woolston
+    R1 R1M3 1925-09-23 crystal-palace 0-4 swansea-town
+    R1 R1M30 1925-09-23 watford 4-4 stoke
+    R1 R1M31 1925-09-23 preston-north-end 3-0 southend-united
+    R1 R1M32 1925-09-23 sunderland 2-0 queens-park-rangers
+    R1 R1M4 1925-09-23 charlton-athletic 6-0 doncaster-rovers
+    R1 R1M5 1925-09-23 portsmouth 7-3 huddersfield-town
+    R1 R1M6 1925-09-23 hull-city 1-2 luton-town
+    R1 R1M7 1925-09-23 royal-arsenal 4-0 southport-central
+    R1 R1M8 1925-09-23 barrow 1-0 reading
+    R1 R1M9 1925-09-23 castleford-town 0-3 rochdale
+    R1 R1M29 1925-09-24 boston-town 3-6 ashington
+    R1 R1M17R 1925-09-27 derby-county 2-1 lincoln-city
+    R1 R1M19R 1925-09-27 darlington 2-4 tranmere-rovers
+    R1 R1M22R 1925-09-27 newcastle-united 2-3 barnsley
+    R1 R1M2R 1925-09-27 norwich-city 1-1 hednesford-town
+    R1 R1M30R 1925-09-27 stoke 3-0 watford
+    R2 R2M1 1926-02-13 derby-county 6-0 wolverhampton-wanderers
+    R2 R2M10 1926-02-13 clapton-orient 4-3 charlton-athletic
+    R2 R2M11 1926-02-13 wigan-borough 3-1 bristol-rovers
+    R2 R2M12 1926-02-13 bolton-wanderers 0-3 chesterfield-fc
+    R2 R2M14 1926-02-13 stockport-county 2-2 walsall
+    R2 R2M15 1926-02-13 swindon-town 3-1 hartlepools-united
+    R2 R2M16 1926-02-13 tottenham-hotspur 4-2 middlesbrough
+    R2 R2M18 1926-02-13 chelsea 7-0 newton-heath
+    R2 R2M19 1926-02-13 bradford-park-avenue 9-1 nelson
+    R2 R2M2 1926-02-13 merthyr-town 4-3 south-shields
+    R2 R2M20 1926-02-13 barnsley 1-2 norwich-city
+    R2 R2M21 1926-02-13 aberdare-athletic 1-1 rochdale
+    R2 R2M22 1926-02-13 grimsby-town 2-5 leicester-fosse
+    R2 R2M23 1926-02-13 tranmere-rovers 2-4 nottingham-forest
+    R2 R2M24 1926-02-13 ardwick 1-0 sunderland
+    R2 R2M25 1926-02-13 stalybridge-celtic 2-1 blackburn-rovers
+    R2 R2M26 1926-02-13 stoke 5-2 bradford-city
+    R2 R2M27 1926-02-13 everton 4-1 brentford
+    R2 R2M28 1926-02-13 rotherham-county 4-1 blackpool
+    R2 R2M29 1926-02-13 barrow 3-2 southampton
+    R2 R2M3 1926-02-13 west-bromwich-albion 2-4 aston-villa
+    R2 R2M30 1926-02-13 crewe-alexandra 2-1 preston-north-end
+    R2 R2M31 1926-02-13 luton-town 1-3 northampton-town
+    R2 R2M4 1926-02-13 burnley 1-0 notts-county
+    R2 R2M6 1926-02-13 durham-city 5-4 halifax-town
+    R2 R2M8 1926-02-13 wrexham 0-4 clapton
+    R2 R2M9 1926-02-13 royal-arsenal 6-4 new-brompton
+    R2 R2M13 1926-02-15 liverpool 3-2 sheffield-united
+    R2 R2M17 1926-02-15 sheffield-wednesday 0-2 burslem-port-vale
+    R2 R2M32 1926-02-15 fulham 1-1 oldham-athletic
+    R2 R2M5 1926-02-15 small-heath 2-1 ashington
+    R2 R2M7 1926-02-15 swansea-town 1-3 portsmouth
+    R2 R2M14R 1926-02-17 walsall 8-1 stockport-county
+    R2 R2M21R 1926-02-17 rochdale 2-1 aberdare-athletic
+    R2 R2M32R 1926-02-22 oldham-athletic 3-3 fulham
+    R3 R3M1 1926-02-27 derby-county 1-4 norwich-city
+    R3 R3M10 1926-02-27 chelsea 4-3 clapton-orient
+    R3 R3M11 1926-02-27 small-heath 4-2 burslem-port-vale
+    R3 R3M12 1926-02-27 chesterfield-fc 4-3 merthyr-town
+    R3 R3M13 1926-02-27 nottingham-forest 2-0 royal-arsenal
+    R3 R3M14 1926-02-27 clapton 2-3 fulham
+    R3 R3M15 1926-02-27 durham-city 4-0 bradford-park-avenue
+    R3 R3M16 1926-02-27 portsmouth 3-1 liverpool
+    R3 R3M2 1926-02-27 ardwick 2-1 northampton-town
+    R3 R3M3 1926-02-27 aston-villa 6-0 crewe-alexandra
+    R3 R3M4 1926-02-27 leicester-fosse 5-4 walsall
+    R3 R3M5 1926-02-27 barrow 1-1 wigan-borough
+    R3 R3M6 1926-02-27 stalybridge-celtic 3-2 rotherham-county
+    R3 R3M7 1926-02-27 stoke 0-1 tottenham-hotspur
+    R3 R3M8 1926-02-27 swindon-town 0-2 rochdale
+    R3 R3M9 1926-02-27 burnley 2-3 everton
+    R3 R3M5R 1926-03-03 wigan-borough 6-1 barrow
+    R4 R4M1 1926-03-13 nottingham-forest 1-1 wigan-borough
+    R4 R4M2 1926-03-13 fulham 8-1 norwich-city
+    R4 R4M3 1926-03-13 chelsea 2-0 ardwick
+    R4 R4M4 1926-03-13 aston-villa 5-3 stalybridge-celtic
+    R4 R4M5 1926-03-13 durham-city 4-0 portsmouth
+    R4 R4M6 1926-03-13 small-heath 7-3 everton
+    R4 R4M7 1926-03-13 chesterfield-fc 2-2 tottenham-hotspur
+    R4 R4M8 1926-03-13 leicester-fosse 2-3 rochdale
+    R4 R4M1R 1926-03-17 wigan-borough 3-3 nottingham-forest
+    R4 R4M7R 1926-03-17 tottenham-hotspur 6-3 chesterfield-fc
+    R5 R5M1 1926-03-27 rochdale 4-0 tottenham-hotspur
+    R5 R5M2 1926-03-27 small-heath 7-1 durham-city
+    R5 R5M3 1926-03-27 fulham 1-4 chelsea
+    R5 R5M4 1926-03-27 aston-villa 2-1 wigan-borough
+    R6 R6M1 1926-04-10 small-heath 3-3 rochdale at alexandra-recreation-ground
+    R6 R6M2 1926-04-10 chelsea 1-5 aston-villa at bramall-lane
+    R6 R6M1R 1926-04-14 rochdale 4-3 small-heath at alexandra-recreation-ground
+    R7 R7M1 1926-04-24 rochdale 3-2 aston-villa at kennington-oval
+-- cup scottish-cup 1925-08-01 entrants 11 winner renton runner-up dumbarton
+    R1 R1M1 1926-01-02 cambuslang 7-2 abercorn
+    R1 R1M2 1926-01-02 cowlairs 1-2 celtic
+    R1 R1M3 1926-01-02 rangers 3-2 vale-of-leven
+    R2 R2M1 1926-01-23 rangers 2-0 third-lanark
+    R2 R2M2 1926-01-23 heart-of-midlothian 1-2 dumbarton
+    R2 R2M3 1926-01-23 renton 2-0 cambuslang
+    R2 R2M4 1926-01-23 st-mirren 3-4 celtic
+    R3 R3M1 1926-02-13 celtic 2-3 renton
+    R3 R3M2 1926-02-13 rangers 3-3 dumbarton
+    R3 R3M2R 1926-02-17 dumbarton 4-2 rangers
+    R4 R4M1 1926-03-06 dumbarton 3-5 renton
+-- letters
+  1925-11-09 CUP CUP_ROUND_DRAWN: Scottish Cup 1925-26: First Round drawn
+  1926-01-04 CUP CUP_ROUND_DRAWN: Scottish Cup 1925-26: Quarter-Final drawn
+  1926-01-25 CUP CUP_ROUND_DRAWN: Scottish Cup 1925-26: Semi-Final drawn
+  1926-02-18 CUP CUP_ROUND_DRAWN: Scottish Cup 1925-26: Final drawn
+  1926-03-06 CUP CUP_COMPLETE: Scottish Cup 1925-26 Complete
+  1926-04-24 CUP CUP_COMPLETE: FA Cup 1925-26 Complete
+  1926-05-02 LEAGUE LEAGUE_COMPLETE: Irish League 1925-26 - Season Complete
+  1926-05-02 LEAGUE LEAGUE_COMPLETE: Football League 1925-26 - Season Complete
+  1926-05-02 LEAGUE LEAGUE_CHAMPION: CHAMPIONS! Aston Villa win the Football League 1925-26
+  1926-05-02 LEAGUE LEAGUE_TOP_SCORER: Golden Boot Football League 1925-26: Wilson Allen
+  1926-05-02 LEAGUE LEAGUE_BEST_DEFENSE: Solid Rock Football League 1925-26: Sheffield Wednesday's Defense
+  1926-05-02 LEAGUE LEAGUE_COMPLETE: Football League Second Division 1925-26 - Season Complete
+  1926-05-02 LEAGUE LEAGUE_COMPLETE: Football League Third Division North 1925-26 - Season Complete
+  1926-05-02 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division North 1925-26
+  1926-05-02 AUTHORITY PROMOTION_AUTOMATIC: Promotion and relegation, 1925-26
+  1926-05-16 LEAGUE LEAGUE_COMPLETE: Scottish League 1925-26 - Season Complete
+  1926-05-30 LEAGUE LEAGUE_COMPLETE: Football League Third Division South 1925-26 - Season Complete
+  1926-05-30 AUTHORITY REELECTION_CALL: Re-election: Football League Third Division South 1925-26
+  1926-05-30 AUTHORITY THIRD_DIVISION_MOVES: Promotion and relegation with the Third Division, 1925-26
+  1926-05-30 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division North 1925-26
+  1926-06-06 AUTHORITY REELECTION_MEETING: Annual meeting: Football League Third Division South 1925-26
+-- streams
+  charity-draw:glasgow-charity-cup:1925 x1
+  cup-draw:1958:1044727 x1
+  cup-draw:1958:1044727:R2 x1
+  cup-draw:1958:1044727:R3 x1
+  cup-draw:1958:1044727:R4 x1
+  cup-draw:36:1045086 x1
+  cup-draw:36:1045086:R2 x1
+  cup-draw:36:1045086:R3 x1
+  cup-draw:36:1045086:R4 x1
+  cup-draw:36:1045086:R5 x1
+  cup-draw:36:1045086:R6 x1
+  cup-draw:36:1045086:R7 x1
+  reelection:apply:1040827:200001 x1
+  reelection:apply:1040827:200007 x1
+  reelection:apply:1040827:200010 x1
+  reelection:apply:1040827:200022 x1
+  reelection:apply:1040827:300023 x1
+  reelection:apply:1040827:300028 x1
+  reelection:apply:1040827:300045 x1
+  reelection:apply:1040827:300046 x1
+  reelection:apply:1040827:400007 x1
+  reelection:apply:1040827:400025 x1
+  reelection:apply:1040827:800008 x1
+  reelection:apply:1040827:800010 x1
+  reelection:apply:1041653:200001 x1
+  reelection:apply:1041653:200007 x1
+  reelection:apply:1041653:200010 x1
+  reelection:apply:1041653:200022 x1
+  reelection:apply:1041653:300023 x1
+  reelection:apply:1041653:300028 x1
+  reelection:apply:1041653:300045 x1
+  reelection:apply:1041653:300046 x1
+  reelection:apply:1041653:400007 x1
+  reelection:apply:1041653:400025 x1
+  reelection:apply:1041653:800008 x1
+  reelection:apply:1041653:800010 x1
+  reelection:canvass:1040827:200022 x1
+  reelection:canvass:1040827:300013 x1
+  reelection:canvass:1040827:400007 x1
+  reelection:canvass:1040827:400025 x1
+  reelection:canvass:1040827:500015 x1
+  reelection:canvass:1040827:800008 x1
+  reelection:canvass:1040827:800010 x1
+  reelection:canvass:1041653:200010 x1
+  reelection:canvass:1041653:200020 x1
+  reelection:canvass:1041653:300028 x1
+  reelection:canvass:1041653:300046 x1
+  reelection:canvass:1041653:400027 x1
+  reelection:vote:1040827:200003 x1
+  reelection:vote:1040827:200009 x1
+  reelection:vote:1040827:200024 x1
+  reelection:vote:1040827:200025 x1
+  reelection:vote:1040827:200026 x1
+  reelection:vote:1040827:26 x1
+  reelection:vote:1040827:300001 x1
+  reelection:vote:1040827:300015 x1
+  reelection:vote:1040827:300019 x1
+  reelection:vote:1040827:300021 x1
+  reelection:vote:1040827:300036 x1
+  reelection:vote:1040827:400003 x1
+  reelection:vote:1040827:500001 x1
+  reelection:vote:1040827:600000 x1
+  reelection:vote:1040827:600003 x1
+  reelection:vote:1040827:700020 x1
+  reelection:vote:1041653:200000 x1
+  reelection:vote:1041653:200008 x1
+  reelection:vote:1041653:23 x1
+  reelection:vote:1041653:300008 x1
+  reelection:vote:1041653:300033 x1
+  reelection:vote:1041653:300041 x1
+  reelection:vote:1041653:400008 x1
+  reelection:vote:1041653:400013 x1
+  reelection:vote:1041653:400022 x1
+  reelection:vote:1041653:400023 x1
+  reelection:vote:1041653:400028 x1
+  reelection:vote:1041653:400031 x1
+  reelection:vote:1041653:400034 x1
+  reelection:vote:1041653:500011 x1
+  reelection:vote:1041653:500013 x1
+  reelection:vote:1041653:500014 x1
+  reelection:vote:1041653:600004 x1
+  reelection:vote:1041653:700015 x1
+  reelection:vote:1041653:800014 x1
+  reelection:vote:1041653:800022 x1
+  reelection:vote:1041653:800035 x1
+  replay-decider:1045389 x1
+  replay-decider:1046951 x1
+  replay-decider:1047129 x1
+  venue:1045179 x1
+  venue:1045180 x1
+  venue:1045181 x1

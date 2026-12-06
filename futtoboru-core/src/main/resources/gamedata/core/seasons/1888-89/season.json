@@ -133,8 +133,42 @@
         ],
         "notes": "SCO-1890 (D58, D60 P2): Scotland's own calendar. The season ran 16 August 1890 to 21 May 1891, so it turns (and the Scottish League rolls over to its next season) on 1 June, after the play-off; the June annual meeting day itself is a placeholder (1892: 3 June). The League was founded on 30 April 1890 (docs/data/staging/RESEARCH_SCOTLAND_IRELAND.md)."
       },
-      "cups": [],
-      "notes": "SCO-1890: no Scottish cup is played in the game yet (the Scottish Cup and the charity cups are later work), so no cup dates block League Saturdays."
+      "cups": [
+        {
+          "competition": "scottish-cup",
+          "opens": {
+            "onOrAfter": "08-01",
+            "weekday": "saturday",
+            "confidence": "placeholder",
+            "notes": "Not found: the day entries closed. The first Saturday of August, after the 1 June rollover and before the first round; the real 1890-91 first round was on 6 Sep 1890 (docs/data/scottishcup_1890-91.csv)."
+          },
+          "firstDraw": {
+            "onOrAfter": "10-20",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "Not found: the day the round of the last 32 was drawn. The game's entry starts at the last 32, the real fourth round (24 clubs, 8 Nov 1890), drawn after the third round of 18 Oct 1890: the first Monday on or after 20 October (placeholder, D30)."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "final": {
+            "onOrBefore": "02-07",
+            "weekday": "saturday",
+            "confidence": "unverified",
+            "source": "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final",
+            "notes": "The 1891 final was on Saturday 7 Feb 1891 (Hearts 1-0 Dumbarton; docs/data/scottishcup_1890-91.csv)."
+          },
+          "properFrom": "09-06",
+          "daysBetweenRounds": 21,
+          "earlyRoundsOn": "wednesday",
+          "maxEarlyRounds": 0,
+          "sources": [
+            "https://en.wikipedia.org/wiki/Scottish_Cup",
+            "https://en.wikipedia.org/wiki/1891_Scottish_Cup_final"
+          ],
+          "notes": "SCO-CUP: rounds on Saturdays three weeks apart back from the final (real 1890-91 rounds: R1 6 Sep, R2 4-11 Oct, R3 18 Oct, R4 8 Nov, R5 29 Nov, QF 20 Dec, SF 17 Jan, final 7 Feb: gaps of 21 to 28 days); the game's entry (Scotland's clubs in the world, about thirty) plays the last five rounds, the stage the real last 32 reached. No midweek early rounds (`maxEarlyRounds` 0): Scotland's cup was played on Saturdays. Each round is drawn after the round before (open draw), two days after it at the earliest (placeholder). The dates come from these rules, never from the real fixture list (D17)."
+        }
+      ],
+      "notes": "SCO-1890: Scotland's own calendar. SCO-CUP: the Scottish Cup plays on it from its first season in the game (1890-91); its Saturdays and the four days after them are kept free of Scottish League fixtures, as the FA Cup's are in England."
     }
   ],
   "calendar": {

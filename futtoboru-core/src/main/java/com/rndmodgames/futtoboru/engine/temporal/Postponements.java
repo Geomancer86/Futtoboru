@@ -332,7 +332,7 @@ public final class Postponements {
         if (game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null || from == null) {
             return;
         }
-        for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
+        for (com.rndmodgames.futtoboru.data.League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getEditions() == null || !lists(league, match.getHomeClubId())
                     || !lists(league, match.getAwayClubId())) {
                 continue;
@@ -428,7 +428,7 @@ public final class Postponements {
     static LocalDate nextRoundDay(SaveGame game, Match tie) {
         Set<Long> ids = new java.util.HashSet<>();
         for (Match m = tie; m != null && m.getId() != null && ids.add(m.getId()); ) {
-            boolean replay = m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+            boolean replay = com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m); // C2-10: or a second leg
             m = replay && m.getParentMatch1Id() != null ? matchOf(game, m, m.getParentMatch1Id()) : null;
         }
         for (Club club : game.getAllClubs()) {
@@ -438,7 +438,7 @@ public final class Postponements {
             for (Match m : club.getScheduledMatches()) {
                 if (m != null && m.getMatchDateTime() != null && !Boolean.TRUE.equals(m.getIsPlayed())
                         && !ids.contains(m.getId())
-                        && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R")) // a replay of the tie
+                        && !com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m) // a replay of the tie
                         && (ids.contains(m.getParentMatch1Id()) || ids.contains(m.getParentMatch2Id()))) {
                     return m.getMatchDateTime().toLocalDate();
                 }

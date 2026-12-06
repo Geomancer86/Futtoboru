@@ -84,7 +84,7 @@ public class SquadDepthTable extends VisTable {
         VisLabel intro = new WrapLabel(LanguageModLoader.getValue("squad_depth_intro"));
         intro.setColor(UiTheme.color("text.secondary"));
         intro.setWrap(true);
-        add(intro).left().width(UiTheme.size("text.wrap")).padBottom(UiTheme.space("sm")).row();
+        add(intro).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padBottom(UiTheme.space("sm")).row();
 
         MainMenuManager menu = game != null && game.getGameEngine() != null
                 ? game.getGameEngine().getMainMenuManager() : null;

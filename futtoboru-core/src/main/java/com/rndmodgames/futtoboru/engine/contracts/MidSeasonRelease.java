@@ -45,8 +45,9 @@ public final class MidSeasonRelease {
     }
 
     /**
-     * @return what he is paid on the day he is released, in pence: the weeks left in the month (a week at least) of his
-     *         wage, the summer pay in the close season; 0 for an amateur
+     * @return what he is paid on the day he is released, in pence of his club's money (ECO-11: his terms are in it):
+     *         the weeks left in the month (a week at least) of his wage, the summer pay in the close season; 0 for an
+     *         amateur
      */
     public static int payUpPence(PlayerContract c, LocalDate today) {
         if (c == null || today == null || c.isAmateur()) {
@@ -65,6 +66,9 @@ public final class MidSeasonRelease {
         }
         if (club.getContractForPlayer(ContractManager.idOf(p)) == null) {
             return "release_no_contract";
+        }
+        if (club.getContractForPlayer(ContractManager.idOf(p)).isOnLoan()) {
+            return "trf07_release_on_loan"; // TRF-07: a lent man goes back to his club at the season's end
         }
         if (club.getPlayers().size() <= MIN_MEN) {
             return "release_short_squad";
@@ -85,10 +89,13 @@ public final class MidSeasonRelease {
         }
         PlayerContract c = club.getContractForPlayer(ContractManager.idOf(p));
         int pence = payUpPence(c, now.toLocalDate());
-        if (checkMeans && !CandidateSources.canAfford(club, pence)) {
+        // ECO-11: the pay-up is in the club's own money; the means check reads engine pence
+        BigDecimal booked = Shortlists.pounds(pence);
+        if (checkMeans && !CandidateSources.canAfford(club,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(club, pence))) {
             return false;
         }
-        Shortlists.book(club, pence, now);
+        Shortlists.pay(club, booked, now, com.rndmodgames.futtoboru.data.ClubExpenses::setAdministrativeExpenses);
         ContractManager.leave(game, club, p, c);
         if (club.getTeamSheet() != null) {
             TeamSheets.standing(club); // the standing sheet forgets him

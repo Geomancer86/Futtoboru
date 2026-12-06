@@ -48,6 +48,12 @@ def rating_for(pid: str, season: str) -> dict:
     return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
 
 
+def squad_target(manifest: dict | None) -> int:
+    """The one source of truth for a pack's squad size: its pack.json `squadTarget` (int >= 1), else MEN_TARGET (11)."""
+    v = (manifest or {}).get("squadTarget")
+    return v if isinstance(v, int) and not isinstance(v, bool) and v >= 1 else MEN_TARGET
+
+
 def topup_count(sourced: int, target: int = MEN_TARGET) -> int:
     return max(0, target - sourced)
 

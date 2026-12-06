@@ -115,6 +115,8 @@ public class Club implements Serializable {
     /** FAN-01: the supporters' mood and its last causes ({@code engine.fans.Supporters}); optional in saves. */
     private SupportersMood supporters;
     private ClubRecords records;
+    /** ECO-15: socios and dues (member clubs) or directors' loans and dividend (board clubs); optional in saves. */
+    private ClubMembership membership;
 
     /**
      * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
@@ -142,7 +144,48 @@ public class Club implements Serializable {
      * Club Finances
      */
     private BigDecimal clubBalance;
-    
+
+    /**
+     * ECO-05 (D73, ECONOMY_1965 §2.5): the id of the money the club keeps its books in ({@code currencies.json}),
+     * from its country's dated money ({@code BookMoney}). The save holds the books in this money; the engine still
+     * reckons in pounds until ECO-06 (the save codec converts at its boundary).
+     */
+    private String bookCurrency;
+
+    /**
+     * MGR-03b (D73, MANAGER_CAREER §5): the highest rung of the role ladder the club has reached ({@code secretary},
+     * {@code secretary-manager}, {@code manager}), latched by {@code TopPost.latch}; {@code ClubRoles.rungOf} never
+     * reads a lower one once it is set, so a club never steps back. Optional: null until the first latch.
+     */
+    private String rung;
+
+    /** MGR-07 (D73, MANAGER_CAREER §6.1-2): the top post's last step up the ladder and its answer; optional */
+    private RungHandover handover;
+
+    public RungHandover getHandover() {
+        return handover;
+    }
+
+    public void setHandover(RungHandover handover) {
+        this.handover = handover;
+    }
+
+    public String getRung() {
+        return rung;
+    }
+
+    public void setRung(String rung) {
+        this.rung = rung;
+    }
+
+    public String getBookCurrency() {
+        return bookCurrency;
+    }
+
+    public void setBookCurrency(String bookCurrency) {
+        this.bookCurrency = bookCurrency;
+    }
+
     /**
      * Financial History Tracking (v1.0)
      * 
@@ -534,6 +577,15 @@ public class Club implements Serializable {
 
     public void setStature(Double stature) {
         this.stature = stature;
+    }
+
+    /** ECO-15: the club's membership books, or null before the first month ({@code engine.finances.MemberClubs}). */
+    public ClubMembership getMembership() {
+        return membership;
+    }
+
+    public void setMembership(ClubMembership membership) {
+        this.membership = membership;
     }
 
     public ClubRecords getRecords() {

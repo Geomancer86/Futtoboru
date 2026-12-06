@@ -209,22 +209,7 @@ public class MatchSimulator {
 
     /** E-19d: data id of the match's competition (null: a friendly, or a competition made without one). */
     static String competitionDataId(SaveGame game, Match match) {
-        Long id = match.getCompetitionId();
-        if (id == null || game == null) {
-            return null;
-        }
-        for (List<com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(game.getAllLeagues(),
-                game.getAllCups())) {
-            if (list == null) {
-                continue;
-            }
-            for (com.rndmodgames.futtoboru.data.Competition c : list) {
-                if (c != null && id.equals(c.getId())) {
-                    return c.getDataId();
-                }
-            }
-        }
-        return null;
+        return com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match);
     }
 
     /**
@@ -304,7 +289,8 @@ public class MatchSimulator {
         RandomSource injuries = root.fork("injuries:" + matchKey);
         // RULE-EFF1: dangerous play a foul from 1892, a little fewer knocks (1 before: the same draws as ever)
         double lawKnocks = MatchInjuries.lawKnockFactor(
-                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null);
+                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
+                competitionDataId(currentGame, match)); // ER65-01: the scoped read
         match.setHomeInjuries(MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, homeClub), injuryRules,
                 injuries.fork("home"), lawKnocks));
         match.setAwayInjuries(MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, awayClub), injuryRules,
@@ -352,7 +338,7 @@ public class MatchSimulator {
     static java.util.function.ToDoubleFunction<com.rndmodgames.futtoboru.data.Club> roomShift(
             com.rndmodgames.futtoboru.system.SaveGame game) {
         return club -> game == null ? 0 : com.rndmodgames.futtoboru.engine.career.DressingRoom.adherenceShift(
-                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club));
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club));
     }
 
     /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */
@@ -375,8 +361,17 @@ public class MatchSimulator {
      */
     public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        return computeAtInterval(p, said, calls, null);
+    }
+
+    /**
+     * SUB-07: as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map)}
+     * with the secretary's tactical substitution ({@code sub}; null: the trainer's plan).
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, roomShift(currentGame)));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)));
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
@@ -584,8 +579,29 @@ public class MatchSimulator {
         match.setHomeInjuries(outcome.homeInjuries() != null ? outcome.homeInjuries() : p.fixture.homeInjuries());
         match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
         groundRiskKnocks(p, match);
+        // SUB-03: the substitutions made (none before the era allows them; an abandoned match keeps those before it)
+        for (com.rndmodgames.futtoboru.data.Substitution s : outcome.substitutions()) {
+            if (abandon <= 0 || s.getMinute() < abandon) {
+                match.addSubstitution(s);
+            }
+        }
+        // FIX-UI65: the men the foreigners-per-sheet limit kept on at the interval (FIX-QUOTA2), for the report
+        match.setSubsRefused(abandon > 0 && abandon <= 45 ? null : outcome.subsRefused());
         // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
         IntervalDecisions interval = outcome.interval();
+        // FIX-SUBORDER: a secretary's tactical order the referee never saw carried out (the one substitute already on
+        // for a hurt man), for the report; nothing when the match was abandoned before the interval
+        java.util.List<com.rndmodgames.futtoboru.data.Substitution> dropped = new java.util.ArrayList<>();
+        if (interval != null && !(abandon > 0 && abandon <= 45)) {
+            for (com.rndmodgames.futtoboru.data.Substitution d : new com.rndmodgames.futtoboru.data.Substitution[] {
+                    InstantSubstitutes.dropped(match.getHomeClubId(), outcome.substitutions(), interval.homeSub()),
+                    InstantSubstitutes.dropped(match.getAwayClubId(), outcome.substitutions(), interval.awaySub()) }) {
+                if (d != null) {
+                    dropped.add(d);
+                }
+            }
+        }
+        match.setSubOrdersDropped(dropped);
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);
         match.setAwayIntervalWord(interval != null && interval.awayWord() != null ? interval.awayWord().name() : null);
         // MATCH-04: the toss and the ends chosen (the instant result; null from the ECS engine)

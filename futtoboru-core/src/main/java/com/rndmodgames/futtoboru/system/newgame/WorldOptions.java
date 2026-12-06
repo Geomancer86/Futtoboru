@@ -58,6 +58,25 @@ public final class WorldOptions {
     public static final String WORLD_MODE = "worldMode";
 
     /**
+     * LD-02 (D73, LEAGUE_DETAIL section 3.2): the league-detail preset id the world was made with
+     * ({@code detail/presets.json}); absent in older saves, which read as {@link DetailPresets#TIERS} (Historical
+     * world). Nothing in play reads it yet (LD-03).
+     */
+    public static final String LEAGUE_DETAIL = "leagueDetail";
+
+    /**
+     * LD-02: the hand changes over the preset, per league level: {@code key=detail} pairs joined by commas, the key a
+     * league or pyramid id and its level ({@code scotland:1=squads}), the detail one of the six {@link Detail} words.
+     * LD-06: a word may carry the playable dial after a slash ({@code scotland:1=full/play}, {@code england:2=quick/ai})
+     * when the hand change sets it apart from what the level would get. Absent = none.
+     */
+    public static final String LEAGUE_DETAIL_OVERRIDES = "leagueDetailOverrides";
+
+    /** LD-06: the playable dial's marks after an override's word */
+    private static final String PLAY = "/play";
+    private static final String AI = "/ai";
+
+    /**
      * E06-PLUMB: the producer's switch (E-06): whether a new career plays on the ECS engine unless the player says
      * otherwise. E06-FLIP (D53 C-4, 3 Dec 2026): on; the instant result stays a mode the player can pick at New
      * Career and the fallback when the ECS engine cannot play a match.
@@ -160,6 +179,146 @@ public final class WorldOptions {
         }
     }
 
+    /**
+     * LD-02: writes the league-detail preset (null or blank = {@link DetailPresets#TIERS}) and its per-level hand changes
+     * (none leaves no overrides key).
+     */
+    public static void recordLeagueDetail(SaveGame game, String presetId, Map<String, Detail> overrides) {
+        recordLeagueDetail(game, presetId, overrides, null);
+    }
+
+    /** LD-06: as {@link #recordLeagueDetail(SaveGame, String, Map)}, with the playable dial set by hand per key */
+    public static void recordLeagueDetail(SaveGame game, String presetId, Map<String, Detail> overrides,
+            Map<String, Boolean> playable) {
+        if (game == null) {
+            return;
+        }
+        game.getWorld().put(LEAGUE_DETAIL, presetId == null || presetId.isBlank() ? DetailPresets.TIERS : presetId.trim());
+        String encoded = encodeOverrides(overrides, playable);
+        if (encoded.isEmpty()) {
+            game.getWorld().remove(LEAGUE_DETAIL_OVERRIDES);
+        } else {
+            game.getWorld().put(LEAGUE_DETAIL_OVERRIDES, encoded);
+        }
+    }
+
+    /** LD-05: the world key of the career's start country (data id); older saves have none */
+    public static final String START_COUNTRY = "startCountry";
+
+    /** LD-05: records the country the career starts in (the league-detail resolver's start country) */
+    public static void recordStartCountry(SaveGame game, String countryDataId) {
+        if (game == null) {
+            return;
+        }
+        if (countryDataId == null || countryDataId.isBlank()) {
+            game.getWorld().remove(START_COUNTRY);
+        } else {
+            game.getWorld().put(START_COUNTRY, countryDataId);
+        }
+    }
+
+    /** LD-05: the career's start country (data id), or null for a null game or a save from before LD-05 */
+    public static String startCountry(SaveGame game) {
+        String id = game != null ? game.getWorld().get(START_COUNTRY) : null;
+        return id == null || id.isBlank() ? null : id;
+    }
+
+    /** LD-02: the game's league-detail preset id ({@link DetailPresets#TIERS} for a null game or an older save). */
+    public static String leagueDetail(SaveGame game) {
+        String id = game != null ? game.getWorld().get(LEAGUE_DETAIL) : null;
+        return id == null || id.isBlank() ? DetailPresets.TIERS : id;
+    }
+
+    /** LD-02: the game's per-level hand changes, sorted by key (empty for a null game or an older save). */
+    public static Map<String, Detail> leagueDetailOverrides(SaveGame game) {
+        return parseOverrides(game != null ? game.getWorld().get(LEAGUE_DETAIL_OVERRIDES) : null);
+    }
+
+    /** LD-06: the game's playable dial set by hand per key (empty for a null game, an older save or none). */
+    public static Map<String, Boolean> leagueDetailPlayable(SaveGame game) {
+        return parsePlayableOverrides(game != null ? game.getWorld().get(LEAGUE_DETAIL_OVERRIDES) : null);
+    }
+
+    /** LD-02: true when a preset and its hand changes differ from the default world (Historical, no changes). */
+    public static boolean nonDefaultLeagueDetail(String presetId, Map<String, Detail> overrides) {
+        boolean preset = presetId != null && !presetId.isBlank() && !DetailPresets.TIERS.equals(presetId.trim());
+        return preset || !encodeOverrides(overrides).isEmpty();
+    }
+
+    /** LD-02: the overrides as saved text ({@code a:1=full,b:2=squads}, sorted; a blank key or null detail is dropped). */
+    public static String encodeOverrides(Map<String, Detail> overrides) {
+        return encodeOverrides(overrides, null);
+    }
+
+    /**
+     * LD-06: the overrides as saved text with the playable dial of a key after a slash where it is set
+     * ({@code england:2=quick/ai,scotland:1=full/play}); a playable entry without a detail is dropped.
+     */
+    public static String encodeOverrides(Map<String, Detail> overrides, Map<String, Boolean> playable) {
+        if (overrides == null || overrides.isEmpty()) {
+            return "";
+        }
+        StringBuilder out = new StringBuilder();
+        for (Map.Entry<String, Detail> e : new TreeMap<>(overrides).entrySet()) {
+            String key = e.getKey() == null ? "" : e.getKey().trim();
+            if (key.isEmpty() || e.getValue() == null || key.contains(",") || key.contains("=")) {
+                continue;
+            }
+            if (out.length() > 0) {
+                out.append(',');
+            }
+            out.append(key).append('=').append(e.getValue().id());
+            Boolean play = playable != null ? playable.get(e.getKey()) : null;
+            if (play != null) {
+                out.append(play ? PLAY : AI);
+            }
+        }
+        return out.toString();
+    }
+
+    /** LD-02: reads saved overrides text; an unknown word or a malformed pair is skipped. */
+    public static Map<String, Detail> parseOverrides(String text) {
+        Map<String, Detail> out = new TreeMap<>();
+        if (text == null || text.isBlank()) {
+            return out;
+        }
+        for (String pair : text.split(",")) {
+            int eq = pair.indexOf('=');
+            if (eq <= 0) {
+                continue;
+            }
+            String word = pair.substring(eq + 1);
+            int slash = word.indexOf('/');
+            Detail detail = Detail.parse(slash >= 0 ? word.substring(0, slash) : word);
+            String key = pair.substring(0, eq).trim();
+            if (detail != null && !key.isEmpty()) {
+                out.put(key, detail);
+            }
+        }
+        return out;
+    }
+
+    /** LD-06: the playable dial of saved overrides ({@code key=word/play} true, {@code /ai} false); others absent. */
+    public static Map<String, Boolean> parsePlayableOverrides(String text) {
+        Map<String, Boolean> out = new TreeMap<>();
+        if (text == null || text.isBlank()) {
+            return out;
+        }
+        for (String pair : text.split(",")) {
+            int eq = pair.indexOf('=');
+            int slash = eq <= 0 ? -1 : pair.indexOf('/', eq);
+            if (slash < 0 || Detail.parse(pair.substring(eq + 1, slash)) == null) {
+                continue;
+            }
+            String key = pair.substring(0, eq).trim();
+            String dial = pair.substring(slash).trim().toLowerCase(java.util.Locale.ROOT);
+            if (!key.isEmpty() && (PLAY.equals(dial) || AI.equals(dial))) {
+                out.put(key, PLAY.equals(dial));
+            }
+        }
+        return out;
+    }
+
     /** W-01: the game's world setting (Historical for a null game or an older save). */
     public static WorldMode worldMode(SaveGame game) {
         return game == null ? WorldMode.DEFAULT : WorldMode.parse(game.getWorld().get(WORLD_MODE));
@@ -217,6 +376,14 @@ public final class WorldOptions {
         }
         if (worldMode(game).nonDefault()) {
             out.put(WORLD_MODE, worldMode(game).id());
+        }
+        String detailPreset = leagueDetail(game);
+        if (!DetailPresets.TIERS.equals(detailPreset)) {
+            out.put(LEAGUE_DETAIL, detailPreset);
+        }
+        String overrides = encodeOverrides(leagueDetailOverrides(game), leagueDetailPlayable(game));
+        if (!overrides.isEmpty()) {
+            out.put(LEAGUE_DETAIL_OVERRIDES, overrides);
         }
         if (anachronism(game)) {
             out.put(ANACHRONISM, "true");

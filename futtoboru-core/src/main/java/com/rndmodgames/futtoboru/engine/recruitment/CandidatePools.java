@@ -33,7 +33,7 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.system.generators.LanguageGenerator;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
-import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -163,13 +163,40 @@ public final class CandidatePools {
                 inSquads.add(c.getPlayer().getPerson().getDataId()); // a kept real man is not drawn twice
             }
         }
-        for (PoolRegion region : data.getPools().values()) {
+        List<PoolRegion> regions = regions(game);
+        for (PoolRegion region : regions) {
             game.getCandidates().addAll(buildRegion(game, region, season, now, root, inSquads));
         }
         game.setCandidatePoolSeason(season);
         game.setCandidateArrivalsMonth(month(now.toLocalDate()));
         Log.info(Log.ENGINE_GAME, "CandidatePools", game.getCandidates().size() + " candidates in "
-                + data.getPools().size() + " regions for " + ContractCalendar.seasonName(season));
+                + regions.size() + " regions for " + ContractCalendar.seasonName(season));
+    }
+
+    /**
+     * ARG-POOL: the pool regions this career builds, in file order: a region with {@code careerCountries} only when
+     * the game's countries include one of them (the Argentine regions only in a career with Argentina).
+     */
+    public static List<PoolRegion> regions(SaveGame game) {
+        RecruitmentData data = data();
+        List<PoolRegion> out = new ArrayList<>();
+        if (data == null) {
+            return out;
+        }
+        Set<String> countries = new HashSet<>();
+        if (game != null && game.getSelectedCountries() != null) {
+            for (Country c : game.getSelectedCountries()) {
+                if (c != null && c.getDataId() != null) {
+                    countries.add(c.getDataId());
+                }
+            }
+        }
+        for (PoolRegion r : data.getPools().values()) {
+            if (r.builtFor(countries)) {
+                out.add(r);
+            }
+        }
+        return out;
     }
 
     /** One region's pool: its real men first, then generated men up to its size. */
@@ -197,7 +224,7 @@ public final class CandidatePools {
     public static void arrivals(SaveGame game, int season, LocalDateTime now, RandomSource root) {
         String month = month(now.toLocalDate());
         Set<Long> held = Shortlists.held(game); // R-05: a man some club is looking at does not leave
-        for (PoolRegion region : data().getPools().values()) {
+        for (PoolRegion region : regions(game)) {
             for (int n = 0; n < region.monthly(); n++) {
                 game.getCandidates().add(generated(game, region, season, now,
                         root.fork("recruit:cand:" + season + ":" + region.dataId() + ":" + month + ":" + n)));
@@ -247,6 +274,24 @@ public final class CandidatePools {
     public static PoolRegion regionOf(Club club) {
         RecruitmentData data = data();
         return data == null || club == null ? null : data.poolOfClub(club.getDataId());
+    }
+
+    /**
+     * FIX-ARG-WORLD: the region a screen opens on for a club: its own region, else the first region of its country,
+     * else null (the caller picks)
+     */
+    public static PoolRegion homeRegionOf(Club club) {
+        PoolRegion own = regionOf(club);
+        RecruitmentData data = data();
+        if (own != null || data == null || club == null || club.getCountry() == null) {
+            return own;
+        }
+        for (PoolRegion r : data.getPools().values()) {
+            if (club.getCountry().getDataId() != null && club.getCountry().getDataId().equals(r.country())) {
+                return r;
+            }
+        }
+        return null;
     }
 
     /** @return his age on {@code day} */
@@ -330,8 +375,9 @@ public final class CandidatePools {
                     origin.getOccupations().get(rng.nextInt(origin.getOccupations().size())));
         }
 
-        // the man
-        Country nameCountry = DatabaseLoader.getInstance().getCountryByDataId(born);
+        // the man; ARG-POOL: born here in a community abroad, he takes the community's names and home language
+        String heritage = !foreign && region.community() != null ? region.community() : born;
+        Country nameCountry = DatabaseLoader.getInstance().getCountryByDataId(heritage);
         if (nameCountry == null || DatabaseLoader.getInstance().getFirstNames(nameCountry).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(nameCountry).size() < 2) {
             nameCountry = DatabaseLoader.getInstance().getCountryByDataId("england");
@@ -374,7 +420,10 @@ public final class CandidatePools {
                 player.getPositioning(), player.getTeamwork(), player.getConcentration()));
         player.setPosition(PositionAssigner.forGenerated(player));
 
-        languages(person, region, born, arrived, origin, rng.fork("lang"));
+        languages(person, region, heritage, arrived, origin, rng.fork("lang"));
+        if (!heritage.equals(born)) {
+            person.setBirthArea(null); // born abroad of the community: no area of the community's country
+        }
 
         Candidate c = base(region, season, now, player, kind);
         c.setOrigin(origin != null ? origin.getDataId() : null);

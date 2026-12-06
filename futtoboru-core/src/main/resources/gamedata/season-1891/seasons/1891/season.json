@@ -1,0 +1,61 @@
+{
+  "id": "1891",
+  "name": "Argentina 1891",
+  "description": "The 1891 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
+  "start": "1891-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1891.html",
+    "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-first-league-1891",
+      "competition": "argentine-first-league",
+      "name": "1891 Argentine Association Football League",
+      "participants": [
+        "st-andrews-athletic-ar",
+        "old-caledonians",
+        "buenos-aires-and-rosario-railway",
+        "buenos-aires-football-club",
+        "belgrano-football-club"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1891.html",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "ARG-PLAY-7 (D71 Q1). The first Argentine league championship, run by Alexander Lamont's Argentine Association Football League (founded 7 March 1891, dissolved after this one season): five clubs as printed by en Wikipedia (Hurlingham registered and played no match, left out), each to play the others twice, 12 April to 13 September 1891. St. Andrew's and Old Caledonians finished level on 13 points and were joint champions; St. Andrew's won the 13 September playoff 3-1 after extra time (the AFA lists only St. Andrew's). Game format (accepted simplification): a plain double round robin, equal points ranked by goal average; the playoff is not modelled. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "rollover": "01-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "04-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+          "notes": "First matches 12 April 1891 (en Wikipedia). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+          "notes": "The playoff of 13 September 1891 is the last match printed; the last league round was 30 August."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1891.html",
+          "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed. No founding day: the league exists from the 1 January start (its body was founded 7 March 1891, staged era event press-1891-argentine-association-football-league-founded)."
+      },
+      "notes": "Calendar-year season: label 1891, every month in the start year (inverted). ARG-PLAY-7: the 1891 league dissolved after its season (authorities.json argentine-association-football-league-1891, dissolved 1892), so no 1892 season is drawn: in 1892 the clubs play friendlies, and the 1893 league (argentine-primera-division, founded 21 February 1893) is founded by its own data on its day with its five founders."
+    }
+  ]
+}

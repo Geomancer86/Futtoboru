@@ -147,7 +147,7 @@ public final class ReserveScouting {
     private static void letter(SaveGame game, Club club, Player man, Trial t, LocalDate day) {
         String who = CandidateSources.name(man.getPerson());
         List<String> judges = new ArrayList<>();
-        if (StaffRoles.secretaryOf(game, club) != null) {
+        if (StaffRoles.topPostOf(game, club) != null) {
             judges.add(LanguageModLoader.getValue("trial_judge_secretary"));
         }
         if (StaffRoles.trainerOf(game, club) != null) {

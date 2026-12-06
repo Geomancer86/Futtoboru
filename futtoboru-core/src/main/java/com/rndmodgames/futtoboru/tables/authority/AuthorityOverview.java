@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 
 /**
@@ -33,6 +34,61 @@ public final class AuthorityOverview {
     public static final int MAX_CIRCULARS = 8;
 
     private AuthorityOverview() {
+    }
+
+    /**
+     * FIX-ARG-WORLD: the bodies the screen lists for a club of {@code country}: the bodies of that country in the
+     * file ({@code era/bodies.json}, the AAFL for Argentina), or {@link #BODIES} when the country is one of theirs,
+     * has no body of its own, or is unknown (England's careers unchanged).
+     */
+    public static List<String> bodiesFor(LivingHistoryData data, String country) {
+        if (data == null || country == null) {
+            return BODIES;
+        }
+        List<String> own = new ArrayList<>();
+        for (LivingHistoryData.Body b : data.bodies()) {
+            if (country.equals(countryOf(data, b))) {
+                if (BODIES.contains(b.id())) {
+                    return BODIES;
+                }
+                own.add(b.id());
+            }
+        }
+        return own.isEmpty() ? BODIES : own;
+    }
+
+    /**
+     * FIX-ARG-WORLD: the country of a body: its own, else its first parent's (the Football League sits under the FA,
+     * England); null for an international body
+     */
+    public static String countryOf(LivingHistoryData data, LivingHistoryData.Body body) {
+        if (body == null) {
+            return null;
+        }
+        if (body.country() != null) {
+            return body.country();
+        }
+        if (data != null && body.parents() != null) {
+            for (LivingHistoryData.Parent p : body.parents()) {
+                LivingHistoryData.Body parent = data.body(p.id());
+                if (parent != null && parent != body && parent.country() != null) {
+                    return parent.country();
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * FIX-ARG-WORLD: true when the offices of the League committee and the FA council (GB-2/GB-3) are the player's to
+     * seek: his club is in their country, or he has no club or country
+     */
+    public static boolean officesInCountry(LivingHistoryData data, String country, String officeBody) {
+        if (country == null || data == null) {
+            return true;
+        }
+        String own = countryOf(data, data.body(officeBody));
+        return own == null || own.equals(country);
     }
 
     /** A circular: the era event, and whether its change already holds on the day. */

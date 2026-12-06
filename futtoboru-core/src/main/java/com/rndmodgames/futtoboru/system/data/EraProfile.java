@@ -59,6 +59,24 @@ public final class EraProfile {
 
     private static final List<String> ACTIVATIONS = List.of("Q", "V", "T", "E", "S");
 
+    /**
+     * ER65-02 (D73, ERA_RULES_1946_1966 2.1): the words the 1946-66 text parameters may hold, in the baseline and in a
+     * {@code set} effect ({@code tools/data/validate.py} ERA_WORDS checks the same, and the older words too).
+     */
+    public static final Map<String, List<String>> WORDS = Map.of(
+            "rules.substituteReason", List.of("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
+            "league.titleTie", List.of("TIEBREAK", "PLAYOFF"),
+            "league.relegation", List.of("PLACES", "AVERAGES", "NONE"));
+
+    /** ER65-02: the word problem of one value, or null (a parameter without a word list is checked by type only). */
+    static String wordProblem(String param, Object value) {
+        List<String> words = WORDS.get(param);
+        if (words == null || !(value instanceof String) || words.contains(value)) {
+            return null;
+        }
+        return "`" + param + "` `" + value + "` is not one of " + String.join(", ", words);
+    }
+
     /** The parameters on one date, and the ids of the events that produced them. */
     public static final class Resolved {
 
@@ -167,7 +185,13 @@ public final class EraProfile {
         Map<String, Object> values = new LinkedHashMap<>();
         for (JsonValue group = b.get("parameters").child; group != null; group = group.next) {
             for (JsonValue p = group.child; p != null; p = p.next) {
-                values.put(group.name + "." + p.name, scalar(p));
+                String param = group.name + "." + p.name;
+                Object value = scalar(p);
+                String problem = wordProblem(param, value);
+                if (problem != null) {
+                    throw new IllegalArgumentException("era baseline: " + problem);
+                }
+                values.put(param, value);
             }
         }
         List<Event> events = new ArrayList<>();
@@ -196,6 +220,10 @@ public final class EraProfile {
                     : base instanceof Double && value instanceof Double;
             if (!ok) {
                 throw new IllegalArgumentException("event `" + id + "`: value of `" + param + "` has the wrong type");
+            }
+            String problem = op == Op.SET ? wordProblem(param, value) : null;
+            if (problem != null) {
+                throw new IllegalArgumentException("event `" + id + "`: " + problem);
             }
             JsonValue ad = f.get("adoption");
             int seasons = ad == null ? 0 : ad.getInt("seasons");
@@ -293,13 +321,45 @@ public final class EraProfile {
      * lists contain the given id; a null id means "not filtered by that dimension" (every scoped event applies).
      */
     public Resolved at(LocalDate date, String country, String competition) {
+        return resolve(date, country, competition, null, false);
+    }
+
+    /**
+     * ER65-01 (D73 Q4): the parameters on {@code date} for one match or competition read. An event scoped to
+     * countries applies only when they contain {@code country}; a null country (unknown) matches no country-scoped
+     * event, never every one. An event scoped to competitions applies when they contain {@code competition} or its
+     * scope {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
+     */
+    public Resolved scoped(LocalDate date, String country, String competition, String family) {
+        return scoped(date, country, competition, family, null);
+    }
+
+    /**
+     * FIX-SCOPE65: as {@link #scoped(LocalDate, String, String, String)}; on a country read with no competition, an
+     * event scoped to competitions applies only when one of them belongs to {@code country} ({@code competitionCountry}
+     * gives a competition's country; null keeps the unfiltered behaviour). England's League substitute rule no longer
+     * reaches an Argentine read.
+     */
+    public Resolved scoped(LocalDate date, String country, String competition, String family,
+            java.util.function.Function<String, String> competitionCountry) {
+        return resolve(date, country, competition, family, true, competitionCountry);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry) {
+        return resolve(date, country, competition, family, strictCountry, null);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry, java.util.function.Function<String, String> competitionCountry) {
         Map<String, Object> values = new LinkedHashMap<>(baseline);
         List<String> applied = new ArrayList<>();
         for (Event e : events) {
             if (e.effective().isAfter(date)) {
                 break; // sorted
             }
-            if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition)) {
+            if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)
+                    || !competitionsInCountry(e, country, competition, competitionCountry)) {
                 continue; // folded into the baseline, or not for this country / competition
             }
             for (Effect f : e.effects()) {
@@ -409,9 +469,26 @@ public final class EraProfile {
         return out;
     }
 
-    private static boolean inScope(Event e, String country, String competition) {
-        return (country == null || e.countries().isEmpty() || e.countries().contains(country))
-                && (competition == null || e.competitions().isEmpty() || e.competitions().contains(competition));
+    /** FIX-SCOPE65: a country read without a competition takes competition-scoped events of that country only. */
+    private static boolean competitionsInCountry(Event e, String country, String competition,
+            java.util.function.Function<String, String> competitionCountry) {
+        if (competitionCountry == null || competition != null || country == null || e.competitions().isEmpty()) {
+            return true;
+        }
+        for (String c : e.competitions()) {
+            if (country.equals(competitionCountry.apply(c))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static boolean inScope(Event e, String country, String competition, String family,
+            boolean strictCountry) {
+        boolean countryOk = e.countries().isEmpty()
+                || (country == null ? !strictCountry : e.countries().contains(country));
+        return countryOk && (competition == null || e.competitions().isEmpty() || e.competitions().contains(competition)
+                || (family != null && e.competitions().contains(family)));
     }
 
     private static void apply(Map<String, Object> values, Effect f, LocalDate effective, LocalDate date) {

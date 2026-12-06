@@ -178,7 +178,7 @@ class ScheduleAndPlayerFlowTest extends SaveScreenHarness {
         Club rival = null;
         for (Club c : game.getAllClubs()) {
             if (c != null && c != mine && !com.rndmodgames.futtoboru.engine.season.Leagues.lists(
-                    com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(game), c)) {
+                    com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL), c)) {
                 rival = c;
                 break;
             }
@@ -213,6 +213,48 @@ class ScheduleAndPlayerFlowTest extends SaveScreenHarness {
         assertTrue(text(stage().getRoot()).contains(rival.getName()) && text(stage().getRoot())
                 .contains(warning), "the card warns of the Alliance fine");
         assertSound("schedule on an Alliance match day");
+    }
+
+    /**
+     * FIX-FLOODTIME: at a lit ground in the floodlit era the arrange card shows a weekday friendly at 19:30 (the kick-off
+     * {@code Floodlights.kickOff} gives the match) and a Saturday at 15:00; the open-Saturday list says 15:00 too.
+     */
+    @Test
+    void aWeekdayAtALitGroundShowsTheEveningKickOffAndSaturdayTheAfternoon() {
+        Club mine = game.getCurrentClub();
+        mine.getCommittee().getGroundBuilt().add(new com.rndmodgames.futtoboru.data.GroundWork(
+                com.rndmodgames.futtoboru.engine.grounds.GroundWorks.FLOODLIGHTS, null, null, 0, 0));
+        java.time.LocalDateTime before = game.getGameDate();
+        game.setGameDate(java.time.LocalDateTime.of(1957, 9, 2, 4, 0));
+        try {
+            openScreen(SIZES[0][0], SIZES[0][1]);
+            open(GameScreenId.SCHEDULE);
+            List<com.rndmodgames.futtoboru.tables.schedule.ArrangeFriendlyTable> cards = visible(stage().getRoot(),
+                    com.rndmodgames.futtoboru.tables.schedule.ArrangeFriendlyTable.class);
+            assertEquals(1, cards.size(), "the arrange card");
+            String evening = com.rndmodgames.localization.GameFormat.time(java.time.LocalTime.of(19, 30));
+            String afternoon = com.rndmodgames.localization.GameFormat.time(java.time.LocalTime.of(15, 0));
+            java.time.LocalDate wednesday = java.time.LocalDate.of(1957, 9, 18);
+            cards.get(0).setSelectedDate(wednesday.atStartOfDay()); // as the calendar does
+            cards.get(0).updateDynamicComponents();
+            frame();
+            assertTrue(text(stage().getRoot()).contains(cards.get(0).describeDay(wednesday)), "the day is shown");
+            assertTrue(cards.get(0).describeDay(wednesday).contains(evening), "a weekday under lights: 19:30");
+            java.time.LocalDate saturday = java.time.LocalDate.of(1957, 9, 21);
+            cards.get(0).setSelectedDate(saturday.atStartOfDay());
+            cards.get(0).updateDynamicComponents();
+            frame();
+            assertTrue(cards.get(0).describeDay(saturday).contains(afternoon), "a Saturday: 15:00");
+            assertTrue(text(stage().getRoot()).contains(cards.get(0).describeDay(saturday)), "the Saturday is shown");
+            VisSelectBox<String> openDays = boxStarting(t("friendly_open_choose"));
+            assertNotNull(openDays);
+            assertTrue(openDays.getItems().size > 1 && openDays.getItems().get(1).contains(afternoon),
+                    "the open Saturdays carry their 15:00 kick-off");
+            assertSound("schedule, lit ground, 1957");
+        } finally {
+            game.setGameDate(before);
+            mine.getCommittee().getGroundBuilt().clear();
+        }
     }
 
     // ============================================================================================ player page

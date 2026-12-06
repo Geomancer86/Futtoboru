@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeNight;
+import com.rndmodgames.futtoboru.engine.committee.CommitteeSelection;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -86,6 +87,16 @@ public final class TeamSheets {
     }
 
     /**
+     * MGR-07b: true when the player's own sheet is the one his club plays: his club, unless the top post holds
+     * selection on the day and that post is the man appointed over him (he refused it): then that man picks the side
+     * as an AI club's top post does.
+     */
+    public static boolean playerPicks(Club club, SaveGame game, LocalDateTime day) {
+        return isManaged(club, game) && !com.rndmodgames.futtoboru.engine.club.ClubPowers.overThePlayer(game, club,
+                CommitteeSelection.POWER, day != null ? day.toLocalDate() : null);
+    }
+
+    /**
      * The club's standing sheet, made on first use (the committee's best sheet, no dice) and pruned of men who are
      * no longer in the squad.
      */
@@ -150,6 +161,29 @@ public final class TeamSheets {
     }
 
     /**
+     * FIX-QUOTA: the editor's Auto-pick for {@code match} (null: as {@link #autoPick(Club)}): never more foreigners
+     * than the match's rule allows, nor a man its residency rule keeps out ({@code ForeignSheet}).
+     */
+    public static void autoPick(Club club, SaveGame game, Match match) {
+        autoPick(club);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+    }
+
+    /** FIX-QUOTA: {@link #applyMode(Club, com.rndmodgames.futtoboru.data.SelectionMode)} within the match's foreign rules. */
+    public static void applyMode(Club club, com.rndmodgames.futtoboru.data.SelectionMode mode, SaveGame game,
+            Match match) {
+        applyMode(club, mode);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+    }
+
+    /** FIX-QUOTA: {@link #bestSuggestion(Club)} within the foreign rules of {@code match} (null: no rule read). */
+    public static TeamSheet bestSuggestion(Club club, SaveGame game, Match match) {
+        TeamSheet suggestion = bestSuggestion(club);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(suggestion, club, game, match);
+        return suggestion;
+    }
+
+    /**
      * The sheet a side will play {@code match} with, as it stands now (the Match Preview): the frozen one once
      * played; for the player's club its standing sheet as it is (still editable); for an AI club the pick it makes
      * at kick-off (same seed, same pick while the squad does not change).
@@ -159,7 +193,7 @@ public final class TeamSheets {
         if (frozen != null) {
             return frozen;
         }
-        if (isManaged(club, game)) {
+        if (playerPicks(club, game, dayOf(match, game))) {
             return standing(club);
         }
         return aiPick(match, club, game, root);
@@ -177,8 +211,21 @@ public final class TeamSheets {
         }
         frozen = beforeCommittee(match, club, game, root, true);
         // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
-        CommitteeChange change = committeeChange(match, club, frozen, game, root);
+        // MGR-06: only where the committee holds selection; it may also put in a favourite, and the secretary may
+        // have stood firm on a man (an AI secretary decides here, by the same rule)
+        CommitteeChange[] night = committeeChanges(match, club, home, frozen, game, root, true);
+        CommitteeChange change = night[0];
+        CommitteeChange favour = night[1];
         CommitteeNight.apply(frozen, change);
+        CommitteeNight.apply(frozen, favour);
+        // TRF-06: a man signed after the competition's transfer deadline may not play in it this season (every club)
+        com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforce(frozen, match, club, game);
+        // TRF-12: residency and foreigners per sheet (every club alike, D31; nothing read before a rule)
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.enforce(frozen, match, club, game);
+        // SUB-01: the bench the era names (rules.substitutesNamed; none before 1965), frozen with the eleven
+        Bench.freeze(frozen, match, club, game);
+        com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforceBench(frozen, match, club, game);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.enforceBench(frozen, match, club, game);
         // MATCH-05: under the 1891 laws the sheet names its penalty man: the one chosen when he plays, else the best
         // by attributes (every club by the same rule, D31); nothing is named before the laws have the kick
         LocalDateTime day = match.getMatchDateTime() != null ? match.getMatchDateTime()
@@ -198,10 +245,12 @@ public final class TeamSheets {
         if (home) {
             match.setHomeSheet(frozen);
             match.setHomeCommitteeChange(change);
+            match.setHomeCommitteeFavour(favour);
             match.setHomeOutIds(outIds);
         } else {
             match.setAwaySheet(frozen);
             match.setAwayCommitteeChange(change);
+            match.setAwayCommitteeFavour(favour);
             match.setAwayOutIds(outIds);
         }
         return frozen;
@@ -210,9 +259,60 @@ public final class TeamSheets {
     /** The change the committee makes to {@code frozen} for {@code match} (null for none), on its own stream. */
     private static CommitteeChange committeeChange(Match match, Club club, TeamSheet frozen, SaveGame game,
             RandomSource root) {
-        return CommitteeNight.evaluate(club, frozen,
-                match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null,
-                root, matchKey(match));
+        return CommitteeNight.evaluate(club, frozen, dayOf(match, game), root, matchKey(match));
+    }
+
+    private static LocalDateTime dayOf(Match match, SaveGame game) {
+        return match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null;
+    }
+
+    /**
+     * MGR-06: the committee's changes to {@code sheet} for {@code match}: [D36-8a's better man, the favourite], each
+     * null for none. Nothing where the top post holds selection. A change on the man the secretary stood firm on is
+     * dropped. {@code atKickOff}: an AI secretary decides now whether to stand firm on the favourite (and pays).
+     */
+    private static CommitteeChange[] committeeChanges(Match match, Club club, boolean home, TeamSheet sheet,
+            SaveGame game, RandomSource root, boolean atKickOff) {
+        LocalDateTime day = dayOf(match, game);
+        if (!CommitteeSelection.committeeSelects(game, club, day != null ? day.toLocalDate() : null)) {
+            return new CommitteeChange[2];
+        }
+        CommitteeChange change = committeeChange(match, club, sheet, game, root);
+        java.util.Map<String, Double> rules = CommitteeSelection.rules();
+        CommitteeChange favour = CommitteeSelection.favourChange(rules, club, sheet, day, root, matchKey(match),
+                change, SecondEleven.chosenOn(club, day != null ? day.toLocalDate() : null));
+        if (atKickOff && favour != null && !isManaged(club, game)
+                && CommitteeSelection.stoodFirm(match, home) == null && CommitteeSelection.aiStandsFirm(rules, club,
+                        sheet, favour, CommitteeSelection.standFirmCost(rules, club.getId(), matchKey(match), root))) {
+            CommitteeSelection.standFirm(rules, match, club, favour.getOutPlayerId(), day, root);
+        }
+        Long firm = CommitteeSelection.stoodFirm(match, home);
+        if (firm != null) {
+            if (change != null && firm.equals(change.getOutPlayerId())) {
+                change = null;
+            }
+            if (favour != null && firm.equals(favour.getOutPlayerId())) {
+                favour = null;
+            }
+        }
+        return new CommitteeChange[] { change, favour };
+    }
+
+    /**
+     * MGR-06: the committee's changes (or those it would make at kick-off with the sheet as it stands now) for
+     * {@code club}'s side of {@code match}: [better man, favourite], nulls for none. Nothing is stored or paid.
+     */
+    public static CommitteeChange[] committeeChangesFor(Match match, Club club, boolean home, SaveGame game,
+            RandomSource root) {
+        if (match == null || club == null) {
+            return new CommitteeChange[2];
+        }
+        if ((home ? match.getHomeSheet() : match.getAwaySheet()) != null) {
+            return home ? new CommitteeChange[] { match.getHomeCommitteeChange(), match.getHomeCommitteeFavour() }
+                    : new CommitteeChange[] { match.getAwayCommitteeChange(), match.getAwayCommitteeFavour() };
+        }
+        TeamSheet pending = beforeCommittee(match, club, game, root, false);
+        return committeeChanges(match, club, home, pending, game, root, false);
     }
 
     /**
@@ -228,8 +328,7 @@ public final class TeamSheets {
         if ((home ? match.getHomeSheet() : match.getAwaySheet()) != null) {
             return home ? match.getHomeCommitteeChange() : match.getAwayCommitteeChange();
         }
-        TeamSheet pending = beforeCommittee(match, club, game, root, false);
-        return committeeChange(match, club, pending, game, root);
+        return committeeChangesFor(match, club, home, game, root)[0];
     }
 
     /**
@@ -238,7 +337,7 @@ public final class TeamSheets {
      */
     private static TeamSheet beforeCommittee(Match match, Club club, SaveGame game, RandomSource root, boolean store) {
         TeamSheet frozen;
-        if (isManaged(club, game)) {
+        if (playerPicks(club, game, dayOf(match, game))) {
             frozen = standing(club).copy();
             // RES-01: the men on the player's second-eleven sheet that day are not the first eleven's
             LocalDateTime on = match.getMatchDateTime() != null ? match.getMatchDateTime()
@@ -301,6 +400,11 @@ public final class TeamSheets {
         return AiTactics.choose(game, match, club, fit, TeamSelector.form(fit, rng), rng);
     }
 
+    /** MGR-06: {@link #matchKey} for other packages (the stand-firm stream). */
+    public static String matchKeyOf(Match match) {
+        return matchKey(match);
+    }
+
     /** The match's stream key, as {@code MatchSimulator} builds it. */
     static String matchKey(Match match) {
         return match.getId() != null ? String.valueOf(match.getId())
@@ -352,6 +456,11 @@ public final class TeamSheets {
      * before the match's own injuries are applied (the recorder), so the reasons are those of kick-off.
      */
     public static List<Swap> swaps(Match match, Club club) {
+        return swaps(match, club, null);
+    }
+
+    /** TRF-06: {@link #swaps(Match, Club)}, also naming the men the transfer deadline barred from the match. */
+    public static List<Swap> swaps(Match match, Club club, SaveGame game) {
         List<Swap> out = new ArrayList<>();
         if (match == null || club == null || club.getId() == null || club.getTeamSheet() == null) {
             return out;
@@ -366,13 +475,28 @@ public final class TeamSheets {
             return out;
         }
         Map<Long, Player> squad = squadById(club);
+        java.util.Set<Long> barred = game != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
+        // TRF-12: men the foreign rules kept out (residency, foreigners beyond the sheet's limit)
+        java.util.Set<Long> foreign = game != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
+        List<Integer> overQuota = game != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.overQuota(standing, club, game, match)
+                : java.util.Collections.emptyList();
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player was = standing.getPlayerId(s) != null ? squad.get(standing.getPlayerId(s)) : null;
-            if (was == null || isAvailable(was) || was.getId().equals(frozen.getPlayerId(s))) {
+            boolean deadline = was != null && isAvailable(was) && barred.contains(was.getId());
+            boolean foreignOut = was != null && isAvailable(was) && !deadline
+                    && (foreign.contains(was.getId()) || overQuota.contains(s));
+            if (was == null || (isAvailable(was) && !deadline && !foreignOut)
+                    || was.getId().equals(frozen.getPlayerId(s))) {
                 continue;
             }
             Player in = frozen.getPlayerId(s) != null ? squad.get(frozen.getPlayerId(s)) : null;
-            out.add(new Swap(s, was, reasonOut(was), in));
+            out.add(new Swap(s, was, deadline ? Availability.Reason.DEADLINE
+                    : foreignOut ? Availability.Reason.FOREIGN : reasonOut(was), in));
         }
         return out;
     }
@@ -388,7 +512,7 @@ public final class TeamSheets {
         if (game == null || !isManaged(club, game)) {
             return null;
         }
-        List<Swap> swaps = swaps(match, club);
+        List<Swap> swaps = swaps(match, club, game);
         if (swaps.isEmpty()) {
             return null;
         }
@@ -429,11 +553,13 @@ public final class TeamSheets {
         Player out = squad.get(change.getOutPlayerId());
         Player in = squad.get(change.getInPlayerId());
         Position place = sheet != null ? sheet.position(change.getSlot()) : null;
-        String reasonKey = CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
+        // MGR-06: a favourite's reason names the committee's bias ("they would rather a local man than Jones")
+        String reasonKey = CommitteeSelection.isFavour(change) ? "committee_night_reason_" + change.getReason()
+                : CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
                 ? "committee_night_reason_out_of_position" : "committee_night_reason_weaker";
         return LanguageModLoader.format("committee_night_line", in != null ? nameOf(in) : "",
                 place != null ? LanguageModLoader.getValue(place.labelKey()) : "",
-                LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : ""));
+                LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : "", in != null ? nameOf(in) : ""));
     }
 
     /**
@@ -446,7 +572,8 @@ public final class TeamSheets {
         }
         boolean home = club.getId().equals(match.getHomeClubId());
         CommitteeChange change = home ? match.getHomeCommitteeChange() : match.getAwayCommitteeChange();
-        if (change == null) {
+        CommitteeChange favour = home ? match.getHomeCommitteeFavour() : match.getAwayCommitteeFavour();
+        if (change == null && favour == null) {
             return null;
         }
         Long opponentId = home ? match.getAwayClubId() : match.getHomeClubId();
@@ -456,7 +583,12 @@ public final class TeamSheets {
         m.setMessageType(MSG_COMMITTEE_NIGHT);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("committee_night_title", opponent != null ? opponent.getName() : ""));
-        m.setPlainTextMessage(committeeNightLine(change, club, home ? match.getHomeSheet() : match.getAwaySheet()));
+        TeamSheet played = home ? match.getHomeSheet() : match.getAwaySheet();
+        StringBuilder text = new StringBuilder(committeeNightLine(change, club, played));
+        if (favour != null) { // MGR-06: one why line per change
+            text.append(text.length() > 0 ? " " : "").append(committeeNightLine(favour, club, played));
+        }
+        m.setPlainTextMessage(text.toString());
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
@@ -497,6 +629,24 @@ public final class TeamSheets {
 
     /** Checks {@code sheet} against the club's squad. */
     public static Check check(TeamSheet sheet, Club club) {
+        return check(sheet, club, null, null);
+    }
+
+    /**
+     * TRF-06: {@link #check(TeamSheet, Club)} for {@code match} (the club's next match; null: no match read): a man
+     * signed after its competition's transfer deadline is named as one who cannot play, and is not counted fit.
+     */
+    public static Check check(TeamSheet sheet, Club club, SaveGame game, Match match) {
+        java.util.Set<Long> barred = game != null && match != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
+        // TRF-12: men the foreign rules keep out of the match (residency, foreigners beyond the sheet's limit)
+        java.util.Set<Long> foreign = game != null && match != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
+        List<Integer> overQuota = game != null && match != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.overQuota(sheet, club, game, match)
+                : java.util.Collections.emptyList();
         Map<Long, Player> squad = squadById(club);
         List<Integer> out = new ArrayList<>();
         List<Unavailable> unavailable = new ArrayList<>();
@@ -509,13 +659,23 @@ public final class TeamSheets {
             filled++;
             if (!isAvailable(p)) {
                 unavailable.add(new Unavailable(s, p, reasonOut(p)));
+            } else if (barred.contains(p.getId())) {
+                unavailable.add(new Unavailable(s, p, Availability.Reason.DEADLINE));
+            } else if (foreign.contains(p.getId()) || overQuota.contains(s)) {
+                unavailable.add(new Unavailable(s, p, Availability.Reason.FOREIGN));
             }
             if (TeamRatings.outOfPosition(p, sheet.position(s))) {
                 out.add(s);
             }
         }
         boolean noCaptain = sheet.getCaptainId() == null || !sheet.isSelected(sheet.getCaptainId());
-        return new Check(filled, available(club).size(), Collections.unmodifiableList(out), noCaptain,
+        int fit = 0;
+        for (Player p : available(club)) {
+            if (!barred.contains(p.getId()) && !foreign.contains(p.getId())) {
+                fit++;
+            }
+        }
+        return new Check(filled, fit, Collections.unmodifiableList(out), noCaptain,
                 Collections.unmodifiableList(unavailable));
     }
 

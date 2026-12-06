@@ -1,5 +1,5 @@
 {
-  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar. GBH-02/03 (GOVERNING_BODIES 5.1): optional `kind`, `authority` (authorities.json id), `parents`, dated `members`, `powers` (the fixed list, dated), `offices`, `dissolved`, `founding`, and `majority` as a share or {default, <power>: share}. A body with no `meets` never holds a yearly meeting (sfa, faw, ifa and scottish-league sit nowhere yet: no V event names them).",
+  "description": "W-05 (WORLD_SETTINGS 4.2): the bodies that vote V-class era events in Living History. Body id = the events' `authority`. meets: month-day of the yearly meeting. Members: listed seats with weights, or memberClubs (the clubs of the competitions whose data id starts with it; `*` = every club of the body's `country`, else of the world), falling back to `seats` anonymous equal votes. Sourced for 1888-1893; later years reuse the same calendar. GBH-02/03 (GOVERNING_BODIES 5.1): optional `kind`, `authority` (authorities.json id), `parents`, dated `members`, `powers` (the fixed list, dated), `offices`, `dissolved`, `founding`, and `majority` as a share or {default, <power>: share}. A body with no `meets` never holds a yearly meeting (sfa, faw, ifa and scottish-league sit nowhere yet: no V event names them). W65-04 (D73, WORLD_1965 4.2): kinds `world` and `confederation` (FIFA, CONMEBOL, UEFA, CONCACAF; members = association bodies, one dated seat per spell), the T1/T2 associations with dated FIFA/confederation parents (from countries.json `memberships`), the CONMEBOL + Mexico associations as identity bodies, and an optional `nameHistory` [{from, until?, name}] (the AAFL that is today's AFA).",
   "bodies": [
     {
       "id": "ifab",
@@ -151,6 +151,24 @@
         {
           "id": "ifab",
           "from": "1886-06-02"
+        },
+        {
+          "id": "fifa",
+          "from": "1905-04-14",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1946-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
         }
       ],
       "powers": [
@@ -377,6 +395,24 @@
         {
           "id": "ifab",
           "from": "1886-06-02"
+        },
+        {
+          "id": "fifa",
+          "from": "1910-01-01",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1946-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
         }
       ],
       "memberClubs": "*",
@@ -436,6 +472,24 @@
         {
           "id": "ifab",
           "from": "1886-06-02"
+        },
+        {
+          "id": "fifa",
+          "from": "1910-01-01",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1946-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
         }
       ],
       "memberClubs": "*",
@@ -495,6 +549,24 @@
         {
           "id": "ifab",
           "from": "1886-06-02"
+        },
+        {
+          "id": "fifa",
+          "from": "1911-01-01",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "fifa",
+          "from": "1946-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
         }
       ],
       "memberClubs": "*",
@@ -586,6 +658,849 @@
         "https://en.wikipedia.org/wiki/Scottish_Football_League"
       ],
       "notes": "GBH-03 (D68): founded 30 April 1890 by the eleven founders of competitions.json `scottish-league` (sourced). No yearly meeting yet (no `meets`; the June re-election meeting is research, R-730). Seats, majority and powers are D30 placeholders."
+    },
+    {
+      "id": "aafl",
+      "name": "Argentine Association Football League",
+      "from": "1893-02-21",
+      "kind": "league",
+      "country": "argentina",
+      "authority": "argentine-association-football-league",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1912-07-01"
+        },
+        {
+          "id": "conmebol",
+          "from": "1916-07-09"
+        }
+      ],
+      "memberClubs": "argentine-primera-division",
+      "seats": 5,
+      "majority": 0.667,
+      "powers": [
+        {
+          "power": "competition",
+          "from": "1893-02-21",
+          "note": "the league championship (placeholder)"
+        },
+        {
+          "power": "eligibility",
+          "from": "1893-02-21",
+          "note": "ARG-PLAY-3 (D71 Q4): strict amateurism until 1931 (authorities.json amateurUntil): members only, no professionals"
+        },
+        {
+          "power": "wages-transfers",
+          "from": "1893-02-21",
+          "note": "ARG-PLAY-3: no wages, no transfer fees, no retain and transfer under amateurism; inquiries into men paid under the table"
+        },
+        {
+          "power": "discipline",
+          "from": "1893-02-21",
+          "note": "ARG-PLAY-3: fines, points and bans after an inquiry (placeholder)"
+        }
+      ],
+      "offices": [
+        {
+          "id": "committee",
+          "seats": 0
+        },
+        {
+          "id": "president",
+          "seats": 1
+        }
+      ],
+      "founding": {
+        "anchor": "1893-02-21",
+        "by": "clubs",
+        "pressure": null
+      },
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+      ],
+      "notes": "ARG-PLAY-3 (D71 Q4): the Argentine league as a body, founded on its authorities.json date (21 February 1893, Alexander Watson Hutton). It ran the game itself, with no national association above it (W65-04: FIFA from 1 July 1912 and CONMEBOL from 9 July 1916 as dated parents). No yearly meeting yet (no `meets`). Seats, majority and powers are D30 placeholders; the amateur rule is the authority's `amateurUntil`. W65-04: the same body is today's AFA, id unchanged; `nameHistory` from the AFA page's names list (1903, 1912, the 1927 merger season, 1931, and the merger of 3 November 1934 that formed the Asociacion del Futbol Argentino).",
+      "nameHistory": [
+        {
+          "from": "1893-02-21",
+          "name": "Argentine Association Football League"
+        },
+        {
+          "from": "1903",
+          "name": "Argentine Football Association"
+        },
+        {
+          "from": "1912",
+          "name": "Asociacion Argentina de Football"
+        },
+        {
+          "from": "1927",
+          "name": "Asociacion Amateur Argentina de Football"
+        },
+        {
+          "from": "1931",
+          "name": "Asociacion de Football Amateur y Profesionales"
+        },
+        {
+          "from": "1934-11-03",
+          "name": "Asociacion del Futbol Argentino"
+        }
+      ]
+    },
+    {
+      "id": "fifa",
+      "name": "Federation Internationale de Football Association",
+      "from": "1904-05-21",
+      "kind": "world",
+      "authority": "fifa",
+      "parents": [],
+      "members": [
+        {
+          "id": "fa",
+          "weight": 1,
+          "from": "1905-04-14",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "fa",
+          "weight": 1,
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "fa",
+          "weight": 1,
+          "from": "1946-01-01"
+        },
+        {
+          "id": "sfa",
+          "weight": 1,
+          "from": "1910-01-01",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "sfa",
+          "weight": 1,
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "sfa",
+          "weight": 1,
+          "from": "1946-01-01"
+        },
+        {
+          "id": "faw",
+          "weight": 1,
+          "from": "1910-01-01",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "faw",
+          "weight": 1,
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "faw",
+          "weight": 1,
+          "from": "1946-01-01"
+        },
+        {
+          "id": "ifa",
+          "weight": 1,
+          "from": "1911-01-01",
+          "until": "1921-01-01"
+        },
+        {
+          "id": "ifa",
+          "weight": 1,
+          "from": "1924-01-01",
+          "until": "1929-01-01"
+        },
+        {
+          "id": "ifa",
+          "weight": 1,
+          "from": "1946-01-01"
+        },
+        {
+          "id": "aafl",
+          "weight": 1,
+          "from": "1912-07-01"
+        },
+        {
+          "id": "fai",
+          "weight": 1,
+          "from": "1923-01-01"
+        },
+        {
+          "id": "figc",
+          "weight": 1,
+          "from": "1905-01-01"
+        },
+        {
+          "id": "rfef",
+          "weight": 1,
+          "from": "1914-01-01"
+        },
+        {
+          "id": "fff",
+          "weight": 1,
+          "from": "1919-04-07"
+        },
+        {
+          "id": "dfb",
+          "weight": 1,
+          "from": "1904-05-21",
+          "until": "1940-01-01"
+        },
+        {
+          "id": "dfb-1950",
+          "weight": 1,
+          "from": "1950-09-22",
+          "until": "1990-10-03"
+        },
+        {
+          "id": "knvb",
+          "weight": 1,
+          "from": "1904-05-21"
+        },
+        {
+          "id": "fpf",
+          "weight": 1,
+          "from": "1923-01-01"
+        }
+      ],
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/FIFA"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): the world body (authorities.json fifa). Members = the association bodies stored here, one dated seat per FIFA spell of their country (countries.json `memberships`, clipped to the body's own life: France from the FFF of 1919, the DFB to 1940 and the DFB of 1950 from 22 September 1950). No powers yet (the World Cup and the IFAB seat from 1913 wait for NATIONAL_SIDES); no `meets`. Majority is a D30 placeholder."
+    },
+    {
+      "id": "conmebol",
+      "name": "South American Football Confederation",
+      "from": "1916-07-09",
+      "kind": "confederation",
+      "authority": "conmebol",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1916-07-09"
+        }
+      ],
+      "members": [
+        {
+          "id": "aafl",
+          "weight": 1,
+          "from": "1916-07-09"
+        },
+        {
+          "id": "cbd",
+          "weight": 1,
+          "from": "1916-07-09"
+        },
+        {
+          "id": "auf",
+          "weight": 1,
+          "from": "1916-07-09"
+        },
+        {
+          "id": "ffch",
+          "weight": 1,
+          "from": "1916-07-09"
+        },
+        {
+          "id": "apf",
+          "weight": 1,
+          "from": "1921-01-01"
+        },
+        {
+          "id": "fpf-peru",
+          "weight": 1,
+          "from": "1925-01-01"
+        },
+        {
+          "id": "fbf",
+          "weight": 1,
+          "from": "1926-01-01"
+        },
+        {
+          "id": "fef",
+          "weight": 1,
+          "from": "1927-01-01"
+        },
+        {
+          "id": "fcf",
+          "weight": 1,
+          "from": "1936-01-01"
+        },
+        {
+          "id": "fvf",
+          "weight": 1,
+          "from": "1953-01-01"
+        }
+      ],
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CONMEBOL"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): a confederation under FIFA (authorities.json, W65-03). Members = the association bodies stored here, dated by their country's `memberships`. No powers yet (the continental cups are CONT-xx); no `meets`. Majority is a D30 placeholder. AFC, CAF and OFC wait for their first stored member association (T4, NATIONAL_SIDES)."
+    },
+    {
+      "id": "uefa",
+      "name": "Union of European Football Associations",
+      "from": "1954-06-15",
+      "kind": "confederation",
+      "authority": "uefa",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1954-06-15"
+        }
+      ],
+      "members": [
+        {
+          "id": "fa",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "sfa",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "faw",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "ifa",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "fai",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "figc",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "rfef",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "fff",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "dfb-1950",
+          "weight": 1,
+          "from": "1954-06-15",
+          "until": "1990-10-03"
+        },
+        {
+          "id": "knvb",
+          "weight": 1,
+          "from": "1954-06-15"
+        },
+        {
+          "id": "fpf",
+          "weight": 1,
+          "from": "1954-06-15"
+        }
+      ],
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UEFA"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): a confederation under FIFA (authorities.json, W65-03). Members = the association bodies stored here, dated by their country's `memberships`. No powers yet (the continental cups are CONT-xx); no `meets`. Majority is a D30 placeholder. AFC, CAF and OFC wait for their first stored member association (T4, NATIONAL_SIDES)."
+    },
+    {
+      "id": "concacaf",
+      "name": "Confederation of North, Central America and Caribbean Association Football",
+      "from": "1961-09-18",
+      "kind": "confederation",
+      "authority": "concacaf",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1961-09-18"
+        }
+      ],
+      "members": [
+        {
+          "id": "fmf",
+          "weight": 1,
+          "from": "1961-09-18"
+        }
+      ],
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CONCACAF"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): a confederation under FIFA (authorities.json, W65-03). Members = the association bodies stored here, dated by their country's `memberships`. No powers yet (the continental cups are CONT-xx); no `meets`. Majority is a D30 placeholder. AFC, CAF and OFC wait for their first stored member association (T4, NATIONAL_SIDES)."
+    },
+    {
+      "id": "fai",
+      "name": "Football Association of Ireland",
+      "from": "1921-09-02",
+      "kind": "national",
+      "country": "republic-of-ireland",
+      "nameHistory": [
+        {
+          "from": "1921-09-02",
+          "name": "Football Association of Ireland"
+        },
+        {
+          "from": "1923",
+          "name": "Football Association of the Irish Free State"
+        },
+        {
+          "from": "1936",
+          "name": "Football Association of Ireland"
+        }
+      ],
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1923-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): founded in Dublin on 2 September 1921 by the Leinster FA; admitted to FIFA in 1923 as the Football Association of the Irish Free State, the FAI name again from 1936; UEFA 15 June 1954 (sourced). T3: identity and parents only, no powers. Seats and majority are D30 placeholders."
+    },
+    {
+      "id": "figc",
+      "name": "Federazione Italiana Giuoco Calcio",
+      "from": "1898-03-26",
+      "kind": "national",
+      "country": "italy",
+      "authority": "figc",
+      "nameHistory": [
+        {
+          "from": "1898-03-26",
+          "name": "Federazione Italiana del Football"
+        },
+        {
+          "from": "1909",
+          "name": "Federazione Italiana Giuoco Calcio"
+        }
+      ],
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1905-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): founded in Turin on 26 March 1898 as the Federazione Italiana del Football, renamed FIGC in 1909; FIFA 1905 (sourced). T2: powers dated from the founding are D30 placeholders, as are seats and majority."
+    },
+    {
+      "id": "rfef",
+      "name": "Real Federacion Espanola de Futbol",
+      "from": "1913-09-29",
+      "kind": "national",
+      "country": "spain",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1914-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): official founding 29 September 1913 (the constitutive assembly of 1 September chose 'Real Federacion Espanola de Football'; the Football-to-Futbol spelling change carries no printed date, so one name is stored); provisional FIFA member 1913, full 1914 (sourced). The predecessor FECF of 1909 is not stored. T2: powers, seats and majority are D30 placeholders."
+    },
+    {
+      "id": "fff",
+      "name": "Federation Francaise de Football",
+      "from": "1919-04-07",
+      "kind": "national",
+      "country": "france",
+      "authority": "fff",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1919-04-07"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): formed 7 April 1919 from the Comite Francais Interfederal as the FFFA (sourced); France's FIFA seat was held by the USFSA from 1904 and the CFI from 1907 (authorities usfsa, cfi; not bodies), so the FIFA edge starts at the founding. The short name FFF carries no printed date. T2: powers, seats and majority are D30 placeholders."
+    },
+    {
+      "id": "dfb",
+      "name": "Deutscher Fussball-Bund",
+      "from": "1900-01-28",
+      "kind": "national",
+      "country": "germany",
+      "authority": "dfb",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1904-05-21",
+          "until": "1940-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "dissolved": "1940-01-01",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/German_Football_Association"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): founded in Leipzig on 28 January 1900 by 86 clubs; under the Nazi Reichsbund from 1933, formally dissolved in 1940 (only the year is printed: its first day, as on the authority). The DFB refounded in 1950 is `dfb-1950`. T2 powers to the dissolution are D30 placeholders, as are seats and majority."
+    },
+    {
+      "id": "dfb-1950",
+      "name": "Deutscher Fussball-Bund",
+      "from": "1950-01-21",
+      "kind": "national",
+      "country": "west-germany",
+      "authority": "dfb",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1950-09-22",
+          "until": "1990-10-03"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15",
+          "until": "1990-10-03"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/German_Football_Association"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): legally refounded in Stuttgart on 21 January 1950 by the West German regional associations; full FIFA membership again 22 September 1950 (sourced). Its country is `west-germany` (D73 Q1 B), so its edges end with that state on 2 October 1990; after reunification it is Germany's association again (a country move for bodies is a later card). T2: powers, seats and majority are D30 placeholders."
+    },
+    {
+      "id": "knvb",
+      "name": "Koninklijke Nederlandse Voetbalbond",
+      "from": "1889-12-08",
+      "kind": "national",
+      "country": "netherlands",
+      "authority": "knvb",
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1904-05-21"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): founded 8 December 1889 as the Nederlandsche Voetbal- en Athletiek Bond; a FIFA founder 21 May 1904 (sourced). The later names (NVB, the royal KNVB) carry no printed dates on the source: one name stored. T2: powers, seats and majority are D30 placeholders."
+    },
+    {
+      "id": "fpf",
+      "name": "Federacao Portuguesa de Futebol",
+      "from": "1914-03-31",
+      "kind": "national",
+      "country": "portugal",
+      "nameHistory": [
+        {
+          "from": "1914-03-31",
+          "name": "Uniao Portuguesa de Futebol"
+        },
+        {
+          "from": "1926-05-28",
+          "name": "Federacao Portuguesa de Futebol"
+        }
+      ],
+      "parents": [
+        {
+          "id": "fifa",
+          "from": "1923-01-01"
+        },
+        {
+          "id": "uefa",
+          "from": "1954-06-15"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 20,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portuguese_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): founded 31 March 1914 as the Uniao Portuguesa de Futebol; the Federation name approved 28 May 1926 (statutes in force 3 December 1938); FIFA 1923 (sourced). T2: powers, seats and majority are D30 placeholders."
+    },
+    {
+      "id": "cbd",
+      "name": "Confederacao Brasileira de Desportos",
+      "from": "1914-06-08",
+      "kind": "national",
+      "country": "brazil",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1916-07-09"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brazilian_Football_Confederation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The CBD (today's CBF) as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "auf",
+      "name": "Asociacion Uruguaya de Futbol",
+      "from": "1900-03-30",
+      "kind": "national",
+      "country": "uruguay",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1916-07-09"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The AUF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "ffch",
+      "name": "Federacion de Futbol de Chile",
+      "from": "1895-06-19",
+      "kind": "national",
+      "country": "chile",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1916-07-09"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Federation_of_Chile"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The Chilean federation as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "apf",
+      "name": "Asociacion Paraguaya de Futbol",
+      "from": "1906-06-18",
+      "kind": "national",
+      "country": "paraguay",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1921-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paraguayan_Football_Association"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The APF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fpf-peru",
+      "name": "Federacion Peruana de Futbol",
+      "from": "1922-08-23",
+      "kind": "national",
+      "country": "peru",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1925-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peruvian_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The Peruvian federation as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fbf",
+      "name": "Federacion Boliviana de Futbol",
+      "from": "1925-09-12",
+      "kind": "national",
+      "country": "bolivia",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1926-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bolivian_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The FBF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fef",
+      "name": "Federacion Ecuatoriana de Futbol",
+      "from": "1925-05-30",
+      "kind": "national",
+      "country": "ecuador",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1927-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ecuadorian_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The FEF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fcf",
+      "name": "Federacion Colombiana de Futbol",
+      "from": "1924-10-12",
+      "kind": "national",
+      "country": "colombia",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1936-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Colombian_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The FCF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fvf",
+      "name": "Federacion Venezolana de Futbol",
+      "from": "1926-12-01",
+      "kind": "national",
+      "country": "venezuela",
+      "parents": [
+        {
+          "id": "conmebol",
+          "from": "1953-01-01"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Venezuelan_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The FVF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fmf",
+      "name": "Federacion Mexicana de Futbol",
+      "from": "1927-08-23",
+      "kind": "national",
+      "country": "mexico",
+      "parents": [
+        {
+          "id": "concacaf",
+          "from": "1961-09-18"
+        }
+      ],
+      "memberClubs": "*",
+      "seats": 10,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mexican_Football_Federation"
+      ],
+      "notes": "W65-04 (D73, WORLD_1965 4.2): The FMF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
     }
   ]
 }

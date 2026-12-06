@@ -4,8 +4,12 @@ import java.time.LocalDate;
 import java.util.Map;
 import java.util.Objects;
 
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
@@ -93,21 +97,115 @@ public final class EraRules {
         return p;
     }
 
-    /** Every parameter on {@code date} (all scoped events apply); a null date is the baseline (1888-89). */
+    /**
+     * Every parameter on {@code date} with every scoped event applied; a null date is the baseline (1888-89).
+     * ER65-01: never for a match or competition read (an Italy-only rule would reach an English match): those use
+     * {@link #at(LocalDate, String)} or {@link #at(LocalDate, String, String)}.
+     */
     public static EraProfile.Resolved at(LocalDate date) {
         EraProfile p = profile();
         return date == null ? p.baseline() : p.at(date);
     }
 
-    /** Every parameter on {@code date} for a competition data id (null: every scoped event applies). */
+    /**
+     * ER65-01: every parameter on {@code date} for a competition data id, the country taken from the competition's
+     * own record ({@code competitions.json} {@code country}); see {@link #at(LocalDate, String, String)}.
+     */
     public static EraProfile.Resolved at(LocalDate date, String competition) {
-        EraProfile p = profile();
-        return p.at(date == null ? p.baselineDate() : date, null, competition);
+        return at(date, null, competition);
     }
 
-    /** True when goal nets are fitted on {@code date} ({@code rules.goalNets}, League clubs from 1891-92). */
+    /**
+     * ER65-01 (D73 Q4): every parameter on {@code date} for a match or competition read. A null {@code country} is
+     * the competition's own ({@code competitions.json}); still null (a friendly, an unknown id), no country-scoped
+     * event applies. An event scoped to competitions reaches {@code competition} and the competitions of its
+     * {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
+     */
+    public static EraProfile.Resolved at(LocalDate date, String country, String competition) {
+        EraProfile p = profile();
+        String[] scope = competitionScope(competition);
+        return p.scoped(date == null ? p.baselineDate() : date, country != null ? country : scope[0], competition,
+                scope[1], id -> competitionScope(id)[0]);
+    }
+
+    /** ER65-01: the competition's {@code country} and {@code family} from the loaded data, else the shipped core. */
+    public static String[] competitionScope(String competition) {
+        if (competition == null) {
+            return new String[2];
+        }
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        if (data != null) {
+            DataRecord c = data.get(GameData.COMPETITION, competition);
+            if (c != null) {
+                return new String[] { c.str("country", null), c.str("family", null) };
+            }
+        }
+        String[] shippedScope = shippedCompetitions().get(competition);
+        return shippedScope != null ? shippedScope.clone() : new String[2];
+    }
+
+    private static volatile Map<String, String[]> shippedCompetitions;
+
+    /**
+     * The shipped {@code competitions.json} of every pack in {@code gamedata/index.txt} (core first; ER65-01b: the
+     * season packs too, e.g. the Second Division of 1892-93): id to {country, family} (unit tests, tools: no database).
+     */
+    private static Map<String, String[]> shippedCompetitions() {
+        Map<String, String[]> m = shippedCompetitions;
+        if (m != null) {
+            return m;
+        }
+        m = new java.util.HashMap<>();
+        String index = resource("gamedata/index.txt");
+        java.util.List<String> packs = new java.util.ArrayList<>();
+        packs.add("core");
+        if (index != null) {
+            for (String line : index.split("\\R")) {
+                String pack = line.trim();
+                if (!pack.isEmpty() && !pack.startsWith("#") && !packs.contains(pack)) {
+                    packs.add(pack);
+                }
+            }
+        }
+        for (String pack : packs) {
+            String json = resource("gamedata/" + pack + "/competitions.json");
+            if (json == null) {
+                continue;
+            }
+            JsonValue root = new JsonReader().parse(json);
+            for (JsonValue c = root.child; c != null; c = c.next) {
+                m.putIfAbsent(c.getString("id"),
+                        new String[] { c.getString("country", null), c.getString("family", null) });
+            }
+        }
+        shippedCompetitions = m;
+        return m;
+    }
+
+    /** A classpath resource as text, or null when absent or unreadable. */
+    private static String resource(String path) {
+        try (java.io.InputStream in = EraRules.class.getClassLoader().getResourceAsStream(path)) {
+            return in == null ? null : new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8);
+        } catch (java.io.IOException e) {
+            return null;
+        }
+    }
+
+    /**
+     * True when goal nets are fitted on {@code date} ({@code rules.goalNets}, from 1891-92): the scoped read with no
+     * competition, which no competition scope filters. Match code passes its competition: {@link #goalNets(LocalDate,
+     * String)}.
+     */
     public static boolean goalNets(LocalDate date) {
-        return at(date).getBoolean("rules.goalNets");
+        return goalNets(date, null);
+    }
+
+    /**
+     * ER65-01b: true when goal nets are fitted on {@code date} in {@code competition} (a data id; null: a friendly,
+     * not filtered). The League (and its family) and the British cups and leagues have them from 1891-92.
+     */
+    public static boolean goalNets(LocalDate date, String competition) {
+        return at(date, competition).getBoolean("rules.goalNets");
     }
 
     /**
@@ -115,7 +213,37 @@ public final class EraRules {
      * rules.officials} not {@code UMPIRES_AND_REFEREE}; IFAB June 1891, from 1891-92). A null date is 1888-89: false.
      */
     public static boolean refereeOnField(LocalDate date) {
-        return date != null && !"UMPIRES_AND_REFEREE".equals(at(date).getString("rules.officials"));
+        return refereeOnField(date, null);
+    }
+
+    /** ER65-01b: {@link #refereeOnField(LocalDate)} for {@code competition}'s country and family (scoped read). */
+    public static boolean refereeOnField(LocalDate date, String competition) {
+        return date != null && !"UMPIRES_AND_REFEREE".equals(at(date, competition).getString("rules.officials"));
+    }
+
+    /** ER65-01b: data id of {@code match}'s competition in the game being played (null: a friendly or no game). */
+    public static String competitionOf(com.rndmodgames.futtoboru.data.Match match) {
+        return competitionOf(game, match);
+    }
+
+    /** ER65-01b: data id of {@code match}'s competition in {@code save} (null: a friendly, no game, no data id). */
+    public static String competitionOf(SaveGame save, com.rndmodgames.futtoboru.data.Match match) {
+        Long id = match != null ? match.getCompetitionId() : null;
+        if (id == null || save == null) {
+            return null;
+        }
+        for (java.util.List<? extends com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(
+                save.getAllLeagues(), save.getAllCups())) {
+            if (list == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                if (c != null && id.equals(c.getId())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
     }
 
     /** RULE-90: the era parameter of the penalty kick proposed but not yet law (McCrum, IFAB June 1890, put off). */

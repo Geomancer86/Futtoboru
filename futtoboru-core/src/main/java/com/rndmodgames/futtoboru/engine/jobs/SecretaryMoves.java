@@ -87,6 +87,16 @@ public final class SecretaryMoves {
         return person.getReputation() + SERVING_BONUS * (1 + rank(game, club));
     }
 
+    /**
+     * What a secretary serving {@code own} weighs with {@code club}'s committee: {@link #weighed}, less what distance
+     * takes off his name (MGR-11) and what he lacks of its language (CAREER-11). The player and AI men alike (D31).
+     */
+    static int weighedAt(SaveGame game, Person person, Club own, Club club) {
+        return weighed(game, person, own)
+                - com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameShort(game, person, club)
+                + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, person);
+    }
+
     /** what a club's own pick weighs: a stranger's standing (a generated man), at least the club's minimum */
     static int pickWeight(SaveGame game, Club club, Person pick) {
         if (pick != null) {
@@ -125,13 +135,25 @@ public final class SecretaryMoves {
                     || rank(game, other) >= rank) {
                 continue;
             }
-            Person man = staff.getPersonById(other.getStaffId(post.getId()));
+            // MGR-03b: for a top post, the other club's top post (its secretary, a legacy secretary-manager too)
+            Person man = com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(post)
+                    ? com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, other)
+                    : staff.getPersonById(other.getStaffId(post.getId()));
             if (man == null || man == owner || man.getId() == null || !other.getId().equals(man.getCurrentClubId())
                     || Committee.hasDismissed(club, man.getId())) {
                 continue;
             }
+            // MGR-08 (D73): two rungs up wants a name, for AI men as for the player
+            if (com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(post)
+                    && !com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(game, man, club)) {
+                continue;
+            }
             // BUG-10's minimum asks what the committee weighs him at; CAREER-11: a club abroad adds his fit in its language
-            int weight = weighed(game, man, other) + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, man);
+            // MGR-11 (D73): a foreign man where the era bars one never applies; abroad his name is heard less
+            if (!com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(game, man, club)) {
+                continue;
+            }
+            int weight = weighedAt(game, man, other, club);
             if (weight <= pickWeight || (min != null && weight < min)) {
                 continue;
             }

@@ -65,7 +65,7 @@ public final class LimitedCompanies {
     }
 
     private static BigDecimal balance(Club club) {
-        return club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club) /* ECO-06: weighed against pounds */;
     }
 
     /** @return true when the club is a limited company */

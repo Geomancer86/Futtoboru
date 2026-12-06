@@ -368,8 +368,15 @@ class FullSeasonTests extends BaseTest {
                 .CommitteeManager.MSG_EXPECTATIONS.equals(m.getMessageType())).count();
         long reviews = first.save.getAllMessages().stream().filter(m -> com.rndmodgames.futtoboru.engine.committee
                 .CommitteeManager.MSG_REVIEW.equals(m.getMessageType())).count();
-        if (first.save.getCurrentClub() != null) {
-            assertEquals(2, expectations, "1888-89 and 1889-90");
+        Club own = first.save.getCurrentClub();
+        if (own != null) {
+            // FIX-FULLSEASON: re-pinned from 2 on purpose. CLUB-ARRIVALS (b2024ee5b @ 9ff6d361) brings Darwen and
+            // Sunderland Albion in at the 1 April 1889 handover; seed 1888 elects them on 28 April over Preston (bottom
+            // four) and Derby. A club outside the League sets its expectations on 1 August (readyForExpectations), after
+            // this run ends on 1 May: one letter then, two while the player's club stays in the League.
+            boolean stays = first.league.getLeagueClubs().contains(own);
+            assertEquals(stays ? 2 : 1, expectations, stays ? "1888-89 and 1889-90" : "1888-89 (voted out: 1 August next)");
+            assertEquals(stays ? 1889 : 1888, own.getCommittee().getSeasonYear().intValue());
         }
         assertEquals(1, reviews, "the 1888-89 review");
         assertEquals(committees(first), committees(second));
@@ -431,7 +438,9 @@ class FullSeasonTests extends BaseTest {
         }
         assertEquals("football-league-1888-89", first.leagueEdition.getDataId());
         for (Competition c : first.save.getAllLeagues()) {
-            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType())) {
+            // FIX-DEVREDS2: a league the pyramid holds before it is founded (the Second Division of 1892, in the world
+            // since C2-03's pyramid data) has no edition yet: nothing to count twice
+            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && !c.getEditions().isEmpty()) {
                 int editions = 0;
                 for (CompetitionEdition e : c.getEditions()) {
                     editions += e.getName() != null && e.getName().contains("1888-89") ? 1 : 0;
@@ -764,6 +773,11 @@ class FullSeasonTests extends BaseTest {
         assertTrue(clubs.size() >= first.clubsAtStart, "clubs at the start " + first.clubsAtStart + ", now " + clubs.size());
         int weeks = -1;
         for (Club c : clubs) {
+            if (!first.clubIdsAtStart.contains(c.getId())) {
+                // FIX-DEVREDS2: CLUB-ARRIVALS (9ff6d361) brings a club founded during the year into the running game
+                // (Sheffield United, March 1889): it pays from the week it arrives, not the whole season
+                continue;
+            }
             Set<LocalDateTime> periods = new HashSet<>();
             for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
                 if (com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())) {
@@ -859,6 +873,8 @@ class FullSeasonTests extends BaseTest {
         int drawsRead;
         /** P2-13: clubs the new game lists (each once). */
         int clubsAtStart;
+        /** FIX-DEVREDS2: the ids of those clubs (a club arriving later, CLUB-ARRIVALS, is not among them) */
+        Set<Long> clubIdsAtStart = new HashSet<>();
         int days;
         long millis;
         List<String> errors = new ArrayList<>();
@@ -970,6 +986,9 @@ class FullSeasonTests extends BaseTest {
             com.rndmodgames.futtoboru.system.NewGameClubs.addTo(save, DatabaseLoader.getInstance().getCompetitions(),
                     save.getSelectedCountries());
             clubsAtStart = save.getAllClubs().size();
+            for (Club c : save.getAllClubs()) {
+                clubIdsAtStart.add(c.getId());
+            }
             owner.setCurrentClubId(startingClub.getId());
             save.getGameScripts().addAll(season.getSeasonScripts());
 

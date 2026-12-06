@@ -58,7 +58,27 @@ public final class GroundPlaces {
             Map.entry("renton", new double[] { 55.97, -4.59 }),
             Map.entry("st-mirren", new double[] { 55.85, -4.43 }),
             Map.entry("third-lanark", new double[] { 55.83, -4.25 }),
-            Map.entry("vale-of-leven", new double[] { 55.98, -4.58 }));
+            Map.entry("vale-of-leven", new double[] { 55.98, -4.58 }),
+            // FIX-RED486 (PACK-89): the league-less Scottish clubs of the start world
+            Map.entry("leith-athletic", new double[] { 55.97, -3.17 }),
+            Map.entry("hibernian", new double[] { 55.96, -3.17 }),
+            Map.entry("kilmarnock", new double[] { 55.61, -4.50 }),
+            Map.entry("mossend-swifts", new double[] { 55.85, -3.57 }),
+            Map.entry("queens-park", new double[] { 55.83, -4.25 }),
+            Map.entry("partick-thistle", new double[] { 55.87, -4.31 }),
+            Map.entry("east-stirlingshire", new double[] { 56.00, -3.78 }),
+            Map.entry("kilbirnie", new double[] { 55.75, -4.69 }),
+            Map.entry("montrose", new double[] { 56.71, -2.47 }),
+            Map.entry("hurlford", new double[] { 55.60, -4.46 }),
+            Map.entry("greenock-morton", new double[] { 55.95, -4.76 }),
+            Map.entry("motherwell", new double[] { 55.79, -3.99 }),
+            Map.entry("raith-rovers", new double[] { 56.11, -3.16 }),
+            Map.entry("ayr", new double[] { 55.47, -4.62 }),
+            Map.entry("alloa-athletic", new double[] { 56.12, -3.79 }),
+            Map.entry("linthouse", new double[] { 55.86, -4.32 }),
+            Map.entry("royal-albert", new double[] { 55.74, -3.97 }),
+            Map.entry("moffat", new double[] { 55.33, -3.44 }),
+            Map.entry("dykebar", new double[] { 55.85, -4.43 }));
 
     private GroundPlaces() {
     }

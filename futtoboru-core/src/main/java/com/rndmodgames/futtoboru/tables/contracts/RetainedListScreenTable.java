@@ -7,6 +7,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
@@ -39,7 +40,6 @@ import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.tables.club.Cards;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
@@ -104,7 +104,7 @@ public class RetainedListScreenTable extends VisTable {
             this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
-        int season = manager.runningSeason(save);
+        int season = manager.runningSeason(save, currentClub);
         RetainedListState listState = manager.retainedListState();
         readAdvice(save, season);
         if (!listState.offersActions()) {
@@ -115,7 +115,7 @@ public class RetainedListScreenTable extends VisTable {
         selected = pickSelected(ending);
 
         VisLabel title = new WrapLabel(LanguageModLoader.format("contracts_retained_list_title",
-                ContractCalendar.seasonName(season + 1)));
+                ContractCalendar.seasonName(currentClub, season + 1)));
         title.setFontScale(UiTheme.fontScale("heading"));
         com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "contracts_retained_list_title"); // QOL-06
         this.add(title).left().row();
@@ -124,7 +124,7 @@ public class RetainedListScreenTable extends VisTable {
 
         // RET-02d header: the deadline, the counts and the money line, all moved by every press
         LocalDate today = save.getGameDate().toLocalDate();
-        LocalDate end = ContractCalendar.seasonEnd(season).toLocalDate();
+        LocalDate end = ContractCalendar.seasonEnd(currentClub, season).toLocalDate();
         VisLabel stateLabel = new WrapLabel(LanguageModLoader.format("retained_open_deadline",
                 ContractManager.formatDate(end), Math.max(0, java.time.temporal.ChronoUnit.DAYS.between(today, end))));
         stateLabel.setColor(UiTheme.color("state.positive"));
@@ -137,8 +137,8 @@ public class RetainedListScreenTable extends VisTable {
         this.add(countsLabel).left().row();
 
         VisLabel bill = new WrapLabel(LanguageModLoader.format("retained_open_bill",
-                Money.format(ContractTerms.wageBill(currentClub, false)), ContractCalendar.seasonName(season + 1),
-                Money.format(RetainedTerms.billAsListStands(currentClub, season))));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, false)), ContractCalendar.seasonName(currentClub, season + 1),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedTerms.billAsListStands(currentClub, season))));
         bill.setName("bill-line");
         this.add(bill).left().row();
 
@@ -157,13 +157,13 @@ public class RetainedListScreenTable extends VisTable {
             retain.setName("retain-rule");
             retain.setWrap(true);
             retain.setColor(UiTheme.color("text.secondary"));
-            this.add(retain).left().width(UiTheme.size("text.wrap")).row();
+            this.add(retain).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
 
         VisLabel hint = new WrapLabel(text("retained_open_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).row();
+        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
         this.add(bulkBar(manager)).left().row();
 
@@ -198,7 +198,7 @@ public class RetainedListScreenTable extends VisTable {
             statusLabel.setColor(UiTheme.color("text.muted"));
             statusLabel.setText(text("retained_status_idle"));
         }
-        bottom.add(statusLabel).left().width(UiTheme.size("text.wrap"));
+        bottom.add(statusLabel).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         this.add(bottom).left().row();
         this.align(Align.top);
     }
@@ -210,30 +210,30 @@ public class RetainedListScreenTable extends VisTable {
     private void buildRegister(ContractManager manager, SaveGame save, int season, RetainedListState listState) {
         LocalDate today = save.getGameDate().toLocalDate();
         VisLabel title = new WrapLabel(LanguageModLoader.format("retained_books_title",
-                ContractCalendar.seasonName(season)));
+                ContractCalendar.seasonName(currentClub, season)));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
         this.addSeparator();
         this.row();
 
-        String end = ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
+        String end = ContractManager.formatDate(ContractCalendar.seasonEnd(currentClub, season).toLocalDate());
         String banner;
         if (listState == RetainedListState.SETTLED) {
-            banner = LanguageModLoader.format("retained_books_settled", end, ContractCalendar.seasonName(season + 1));
+            banner = LanguageModLoader.format("retained_books_settled", end, ContractCalendar.seasonName(currentClub, season + 1));
         } else {
             banner = LanguageModLoader.format("retained_books_banner", end,
-                    ContractManager.formatDate(ContractCalendar.retainedListOpens(season)),
-                    RetainedListState.daysUntilOpen(season, today), ContractCalendar.seasonName(season + 1));
+                    ContractManager.formatDate(ContractCalendar.retainedListOpens(currentClub, season)),
+                    RetainedListState.daysUntilOpen(currentClub, season, today), ContractCalendar.seasonName(currentClub, season + 1));
         }
         VisTable card = Cards.card(); // a banner card, not a grey line (RETAINED_LIST.md 3.1)
         VisLabel bannerLabel = new WrapLabel(banner);
         bannerLabel.setWrap(true);
-        card.add(bannerLabel).left().width(UiTheme.size("text.wrap"));
+        card.add(bannerLabel).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         this.add(card).left().row();
 
         this.add(new WrapLabel(LanguageModLoader.format("contracts_wage_bill",
-                Money.format(ContractTerms.wageBill(currentClub, false)),
-                Money.format(ContractTerms.wageBill(currentClub, true))))).left().row();
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, false)),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, true))))).left().row();
 
         rows.clear();
         // RET-02e: from 1 May until the next list, the settled summary heads the register (inside the scroll)
@@ -263,19 +263,51 @@ public class RetainedListScreenTable extends VisTable {
             rows.add(new WrapLabel(String.valueOf(ContractTerms.age(p, today)))).left();
             rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();
             rows.add(new WrapLabel(ContractManager.terms(c))).left();
-            rows.add(new WrapLabel(Money.format(RetainedListState.yearCost(c)))).left();
+            rows.add(new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedListState.yearCost(c)))).left();
             rows.add(new WrapLabel(c.getEndDate() != null ? ContractManager.formatDate(c.getEndDate().toLocalDate())
                     : end)).left();
             rows.add(trainerWord(p, advice.get(c))).left(); // RET-02c: the trainer's word only
             rows.row();
         }
-        content.add(rows).left().top();
+        content.add(rows).left().top().row();
+        VisLabel runningOn = runningOnLine(season);
+        if (runningOn != null) {
+            content.add(runningOn).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
         UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         UiFit.open(scroll);
         this.add(scroll).grow().row();
         this.align(Align.top);
+    }
+
+    /**
+     * TRF-04: the men engaged beyond this season, each with the seasons left ("Engaged beyond this season: Smith (3
+     * seasons left), ..."); null when there are none (always before the multi-season era).
+     */
+    private VisLabel runningOnLine(int season) {
+        List<String> men = new ArrayList<>();
+        List<PlayerContract> all = new ArrayList<>(currentClub.getPlayerContracts());
+        all.sort(java.util.Comparator.comparing(PlayerContract::getPlayerId,
+                java.util.Comparator.nullsLast(java.util.Comparator.naturalOrder())));
+        for (PlayerContract c : all) {
+            if (!com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.runsOn(c, season)) {
+                continue;
+            }
+            Player p = ContractManager.playerOf(currentClub, c);
+            if (p != null) {
+                men.add(LanguageModLoader.format("trf04_man_left", lastName(p),
+                        com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.leftLine(c, season)));
+            }
+        }
+        if (men.isEmpty()) {
+            return null;
+        }
+        VisLabel line = new WrapLabel(LanguageModLoader.format("trf04_running_on", String.join(", ", men)));
+        line.setWrap(true);
+        line.setName("books-running-on");
+        return line;
     }
 
     /**
@@ -287,7 +319,7 @@ public class RetainedListScreenTable extends VisTable {
             int season, RetainedListState listState) {
         VisTable card = Cards.card();
         card.setName("settled-summary");
-        String next = ContractCalendar.seasonName(settled.getSeason());
+        String next = ContractCalendar.seasonName(currentClub, settled.getSeason());
         card.add(PerceptionCard.strong(LanguageModLoader.format("retained_settled_title", next))).left().row();
         settledPart(card, "retained_settled_stayed", settled.getStayed(), "settled-stayed", "state.positive");
         settledPart(card, "retained_settled_left", settled.getLeft(), "settled-left", "state.negative");
@@ -296,7 +328,7 @@ public class RetainedListScreenTable extends VisTable {
         }
         BigDecimal bill = listState == RetainedListState.SETTLED ? RetainedTerms.billAsListStands(currentClub, season)
                 : ContractTerms.wageBill(currentClub, false);
-        VisLabel billLine = new WrapLabel(LanguageModLoader.format("retained_settled_bill", next, Money.format(bill)));
+        VisLabel billLine = new WrapLabel(LanguageModLoader.format("retained_settled_bill", next, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(bill)));
         billLine.setName("settled-bill");
         card.add(billLine).left().padTop(UiTheme.space("xs")).row();
         return card;
@@ -314,7 +346,7 @@ public class RetainedListScreenTable extends VisTable {
             label.setName(name);
             label.setWrap(true);
             label.setColor(UiTheme.color(colour));
-            card.add(label).left().width(UiTheme.size("text.wrap")).row();
+            card.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
     }
 
@@ -363,7 +395,7 @@ public class RetainedListScreenTable extends VisTable {
     /** RET-01: the weekly wage he asks for next season (his asking wage in next season's band) */
     private BigDecimal asking(ContractManager manager, Player p) {
         SaveGame save = game.getSession().getGame();
-        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save) + 1);
+        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save, currentClub) + 1);
         return ContractTerms.askingWage(p, band, save.getGameDate().toLocalDate());
     }
 
@@ -380,14 +412,14 @@ public class RetainedListScreenTable extends VisTable {
         rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();
         rows.add(new WrapLabel(ContractManager.terms(c))).left();
         rows.add(new WrapLabel(c.isAmateur() || asking.signum() <= 0 ? text("contracts_terms_amateur_short")
-                : Money.format(asking))).left();
+                : com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(asking))).left();
 
         VisTable buttons = new VisTable(true);
         buttons.setName("actions");
         int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
         // ROLL-FLOW: the presses stack in the column (three side by side ran past the right edge at 1280x720,
         // "Offer what he asks" cut off on an undecided man)
-        for (RetainedTerms.Action action : RetainedTerms.actions(c, more)) {
+        for (RetainedTerms.Action action : RetainedTerms.actions(c, more, manager.eastham(currentClub))) {
             buttons.add(actionButton(manager, p, c, action)).left().fillX().row();
         }
         rows.add(buttons).left();
@@ -398,12 +430,12 @@ public class RetainedListScreenTable extends VisTable {
         sentence.setName("row-state");
         sentence.setWrap(true);
         sentence.setColor(UiTheme.color(stateColour(state)));
-        rows.add(sentence).colspan(columns).left().width(UiTheme.size("text.wrap")).row();
+        rows.add(sentence).colspan(columns).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
     }
 
     /** The row's sentence for his state ("Offer ready: 28s a week, 14s in summer. Likely answer: may refuse.") */
     String rowSentence(Player p, PlayerContract c, BigDecimal asking, LocalDate today) {
-        int season = contracts().runningSeason(game.getSession().getGame());
+        int season = contracts().runningSeason(game.getSession().getGame(), currentClub);
         switch (RetainedTerms.stateOf(c)) {
             case DRAFTED:
                 return LanguageModLoader.format("retained_row_drafted", offerTerms(c),
@@ -415,9 +447,13 @@ public class RetainedListScreenTable extends VisTable {
             case ACCEPTED:
             case DECLINED:
                 return ContractManager.replyLine(p, c); // RET-02e: the replies letter's sentence, word for word
+            case LISTED: // TRF-05
+                return LanguageModLoader.format("trf05_row_listed",
+                        com.rndmodgames.futtoboru.engine.recruitment.Signings.money(c.getListedFeePence()),
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getWeeklyWage()));
             case NOT_RETAINED:
                 return LanguageModLoader.format("retained_row_not_retained",
-                        ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
+                        ContractManager.formatDate(ContractCalendar.seasonEnd(currentClub, season).toLocalDate()));
             default:
                 RetainedAdvice.Advice a = advice.get(c);
                 return a == null ? text("retained_row_undecided_plain")
@@ -480,7 +516,7 @@ public class RetainedListScreenTable extends VisTable {
                         int added = manager.meetHisTerms(currentClub, c);
                         selected = c;
                         afterPress(added > 0, LanguageModLoader.format("retained_status_met", man,
-                                Money.format(ContractBand.ofShillings(added)), offerTerms(c), nextSeason(),
+                                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractBand.ofShillings(added)), offerTerms(c), nextSeason(),
                                 nextBill()));
                         break;
                     case KEEP_AFTER_ALL:
@@ -489,13 +525,19 @@ public class RetainedListScreenTable extends VisTable {
                         afterPress(true, LanguageModLoader.format("retained_status_kept", man, offerTerms(c),
                                 nextSeason(), nextBill()));
                         break;
+                    case LIST: // TRF-05
+                        manager.list(currentClub, c);
+                        selected = c;
+                        afterPress(true, LanguageModLoader.format("trf05_status_listed", man,
+                                com.rndmodgames.futtoboru.engine.recruitment.Signings.money(c.getListedFeePence())));
+                        break;
                     case LET_GO:
                         SpendConfirm.release(button.getStage(), // BUG-06: asks first
                                 p.getPerson().getName() + " " + p.getPerson().getLastname(), () -> {
                                     manager.release(c);
                                     afterPress(false, LanguageModLoader.format("retained_status_let_go", man,
                                             ContractManager.formatDate(ContractCalendar
-                                                    .seasonEnd(manager.runningSeason(game.getSession().getGame()))
+                                                    .seasonEnd(currentClub, manager.runningSeason(game.getSession().getGame(), currentClub))
                                                     .toLocalDate()),
                                             nextSeason(), nextBill()));
                                 });
@@ -520,12 +562,12 @@ public class RetainedListScreenTable extends VisTable {
     }
 
     private String nextSeason() {
-        return ContractCalendar.seasonName(contracts().runningSeason(game.getSession().getGame()) + 1);
+        return ContractCalendar.seasonName(currentClub, contracts().runningSeason(game.getSession().getGame(), currentClub) + 1);
     }
 
     private String nextBill() {
-        return Money.format(RetainedTerms.billAsListStands(currentClub,
-                contracts().runningSeason(game.getSession().getGame())));
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedTerms.billAsListStands(currentClub,
+                contracts().runningSeason(game.getSession().getGame(), currentClub)));
     }
 
     private static String lastName(Player p) {
@@ -573,12 +615,12 @@ public class RetainedListScreenTable extends VisTable {
         RetainedTerms.RowState state = RetainedTerms.stateOf(c);
         if (c.isAmateur()) {
             panel.add(new WrapLabel(LanguageModLoader.format("retained_terms_amateur",
-                    Money.format(c.getWeeklyExpenses())))).left().colspan(2).row();
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getWeeklyExpenses())))).left().colspan(2).row();
         } else {
             BandBar bar = new BandBar(RetainedTerms.marks(manager.bandOf(currentClub, season + 1), asks, c));
             panel.add(bar).left();
-            VisLabel askLine = new WrapLabel(LanguageModLoader.format("retained_terms_ask", Money.format(asks),
-                    Money.format(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage())));
+            VisLabel askLine = new WrapLabel(LanguageModLoader.format("retained_terms_ask", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(asks),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage())));
             askLine.setName("terms-ask");
             panel.add(askLine).left().padLeft(UiTheme.space("sm")).row();
         }
@@ -593,7 +635,7 @@ public class RetainedListScreenTable extends VisTable {
             more.setName("wage-more");
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(more, "tip_ux_retained_wage_more");
             more.addListener(termsChange(() -> manager.changeOfferedWage(currentClub, c, 1), p, c));
-            VisLabel offered = new WrapLabel(Money.format(c.getOfferedWage()));
+            VisLabel offered = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getOfferedWage()));
             offered.setName("terms-offer");
             stepper.add(less);
             stepper.add(offered).width(UiTheme.size("col.value"));
@@ -612,6 +654,14 @@ public class RetainedListScreenTable extends VisTable {
             });
             stepper.add(summer).padLeft(UiTheme.space("sm"));
             panel.add(stepper).left().colspan(2).row();
+            if (manager.eastham(currentClub)) { // TRF-05: why the stepper stops at his present terms
+                VisLabel floor = new WrapLabel(LanguageModLoader.format("trf05_floor_line",
+                        ContractManager.terms(c)));
+                floor.setName("terms-no-worse");
+                floor.setColor(UiTheme.color("text.muted"));
+                panel.add(floor).left().colspan(2).row();
+            }
+            termStepper(manager, panel, p, c, today);
         } else {
             VisLabel why = new WrapLabel(text(lockedKey(state, c)));
             why.setName("terms-why");
@@ -622,9 +672,9 @@ public class RetainedListScreenTable extends VisTable {
         if (state != RetainedTerms.RowState.NOT_RETAINED) {
             BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
             VisLabel cost = new WrapLabel(LanguageModLoader.format("retained_terms_cost",
-                    Money.format(RetainedTerms.yearCost(c)),
-                    Money.format(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage()),
-                    Money.format(summer != null ? summer : BigDecimal.ZERO)));
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedTerms.yearCost(c)),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage()),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(summer != null ? summer : BigDecimal.ZERO)));
             cost.setName("terms-cost");
             panel.add(cost).left().colspan(2).row();
             panel.add(new WrapLabel(changeLine(c, season))).left().colspan(2).row();
@@ -645,16 +695,42 @@ public class RetainedListScreenTable extends VisTable {
         return panel;
     }
 
+    /**
+     * TRF-04: in a multi-season era, the seasons offered (the era's term for him until changed), a stepper inside the
+     * era's longest term. Before the era there is one season only and nothing is drawn.
+     */
+    private void termStepper(ContractManager manager, VisTable panel, Player p, PlayerContract c, LocalDate today) {
+        int max = com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.maxSeasons(currentClub, today);
+        if (max <= 1 || c.isAmateur()) {
+            return;
+        }
+        VisTable term = new VisTable(true);
+        term.add(new WrapLabel(text("trf04_term"))).left();
+        VisTextButton shorter = new VisTextButton(text("contracts_less"));
+        shorter.setName("term-less");
+        shorter.addListener(termsChange(() -> manager.changeOfferedSeasons(currentClub, c, -1), p, c));
+        VisTextButton longer = new VisTextButton(text("contracts_more"));
+        longer.setName("term-more");
+        longer.addListener(termsChange(() -> manager.changeOfferedSeasons(currentClub, c, 1), p, c));
+        int offered = com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.offered(c, currentClub, p, today);
+        VisLabel value = new WrapLabel(com.rndmodgames.localization.GameFormat.plural("trf04_seasons", offered));
+        value.setName("term-offer");
+        term.add(shorter);
+        term.add(value).width(UiTheme.size("col.value"));
+        term.add(longer);
+        panel.add(term).left().colspan(2).row();
+    }
+
     /** "3s a week more than he has now; the wage bill for 1889-90 stands at £14 2s a week." */
     private String changeLine(PlayerContract c, int season) {
         BigDecimal change = RetainedTerms.weeklyChange(c);
-        String bill = Money.format(RetainedTerms.billAsListStands(currentClub, season));
-        String next = ContractCalendar.seasonName(season + 1);
+        String bill = com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedTerms.billAsListStands(currentClub, season));
+        String next = ContractCalendar.seasonName(currentClub, season + 1);
         if (change.signum() == 0) {
             return LanguageModLoader.format("retained_terms_same", next, bill);
         }
         return LanguageModLoader.format(change.signum() > 0 ? "retained_terms_more" : "retained_terms_less",
-                Money.format(change.abs()), next, bill);
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(change.abs()), next, bill);
     }
 
     /** Why the panel offers no stepper: undecided, with him, settled, let go, or an amateur */
@@ -669,6 +745,8 @@ public class RetainedListScreenTable extends VisTable {
                 return "retained_terms_why_accepted";
             case NOT_RETAINED:
                 return "retained_terms_why_let_go";
+            case LISTED:
+                return "trf05_terms_why_listed";
             default:
                 return "retained_terms_why_undecided";
         }
@@ -778,13 +856,13 @@ public class RetainedListScreenTable extends VisTable {
         cell.add(qualityWord(quality)).left().padRight(gap);
         cell.add(PerceptionCard.stars(quality)).left().padRight(gap);
         cell.add(wrapped(AdviceWords.advice(a.trainer(), REASONS_SHOWN, facts, asks), verdictColour(a.trainer())))
-                .left().width(UiTheme.size("text.wrap"));
+                .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         cell.row();
         cell.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(text("retained_voice_committee"))).left()
                 .width(UiTheme.size("col.long")).padRight(gap);
         cell.add().colspan(2);
         cell.add(wrapped(AdviceWords.advice(a.committee(), REASONS_SHOWN, facts, asks), verdictColour(a.committee())))
-                .left().width(UiTheme.size("text.wrap"));
+                .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         cell.row();
         if (a.disagree()) {
             VisLabel mark = new WrapLabel(text("retained_advice_disagree"));

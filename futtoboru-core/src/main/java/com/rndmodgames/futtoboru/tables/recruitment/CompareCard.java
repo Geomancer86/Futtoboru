@@ -72,7 +72,7 @@ final class CompareCard {
         if (ours == null || ours.getPerson() == null) {
             VisLabel none = new WrapLabel(LanguageModLoader.getValue("compare_none"));
             none.setWrap(true);
-            card.add(none).left().width(UiTheme.size("text.wrap")).colspan(3).row();
+            card.add(none).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).colspan(3).row();
             return card;
         }
         LocalDateTime today = save.getGameDate() != null ? save.getGameDate() : LocalDateTime.now();

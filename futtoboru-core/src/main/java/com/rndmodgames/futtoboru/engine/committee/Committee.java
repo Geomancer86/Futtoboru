@@ -56,7 +56,7 @@ public final class Committee {
     }
 
     /**
-     * May the secretary offer this weekly wage (pounds, like {@code PlayerContract.getWeeklyWage()})? With no game:
+     * May the secretary offer this weekly wage (the club's money, like {@code PlayerContract.getWeeklyWage()}, ECO-11)? With no game:
      * a preview ({@link #previewWage}), the band alone, nothing made or stored.
      *
      * @return approved without a vote when within the band; otherwise the members' vote (a majority approves)
@@ -108,7 +108,9 @@ public final class Committee {
      * without a committee gets it from the game's seed as for {@link #approveWage(SaveGame, Club, BigDecimal)}.
      */
     public static WageDecision approveStaffWage(SaveGame game, Club club, BigDecimal weekly) {
-        return decide(game, club, weekly, false, true, false);
+        // ECO-11: a staff wage is reckoned in pounds, the band in the club's own money
+        return decide(game, club, com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, weekly), false, true,
+                false);
     }
 
     /**
@@ -182,7 +184,8 @@ public final class Committee {
         }
         double excess = Math.max(weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue(), 0)
                 + overMeans + shortfall;
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        // ECO-11: the wage and the band are in the club's own money, as its books are
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balanceBooks(club);
         // a year of the extra wage the club can carry: easier; a club in debt: harder
         double money = balance.signum() < 0 ? -0.25
                 : balance.compareTo(weekly.subtract(band).multiply(BigDecimal.valueOf(52))) >= 0 ? 0.1 : -0.1;
@@ -199,7 +202,24 @@ public final class Committee {
                 no++;
             }
         }
-        return new WageDecision(yes > no, true, yes, no, band, shortOfMoney, men);
+        return new WageDecision(carried(members, yes, no, mood), true, yes, no, band, shortOfMoney, men);
+    }
+
+    /**
+     * MGR-04: a majority carries the vote; on a tie the chairman (the president, under every kind of body) gives his
+     * casting vote the way he voted. A body with no chairman leaves a tie lost, as before.
+     */
+    static boolean carried(List<CommitteeMember> members, int yes, int no, double mood) {
+        if (yes != no) {
+            return yes > no;
+        }
+        CommitteeMember chair = CommitteeBodies.chair(members);
+        return chair != null && chair.getGenerosity() + mood >= 0.5;
+    }
+
+    /** MGR-04: true when the vote was tied and the chairman's casting vote decided it. */
+    public static boolean castingVote(WageDecision d) {
+        return d != null && d.voted() && d.yes() > 0 && d.yes() == d.no();
     }
 
     /**
@@ -213,15 +233,24 @@ public final class Committee {
         return StartingTerms.engagingMeans(game, club, ContractCalendar.seasonOf(day), day);
     }
 
-    /** @return the weekly wage (pounds) the secretary may agree without a vote */
+    /**
+     * @return the weekly wage the secretary may agree without a vote, in the club's own money (pounds for a £ club;
+     *         ECO-11: the committee's band is kept in it, the default turned into it)
+     */
     public static BigDecimal bandWeekly(Club club) {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         int pence = committee != null && committee.getWageBandPence() != null ? committee.getWageBandPence()
-                : DEFAULT_BAND_PENCE;
+                : defaultBandPence(club);
         if (com.rndmodgames.futtoboru.engine.grounds.GroundLeases.patronSays(club)) { // GRD-03a: a patron's say in signings
             pence = (int) Math.round(pence * com.rndmodgames.futtoboru.engine.grounds.GroundLeases.SAY_BAND);
         }
         return BigDecimal.valueOf(pence).divide(PENCE_PER_POUND, 2, RoundingMode.HALF_UP);
+    }
+
+    private static int defaultBandPence(Club club) {
+        BigDecimal rate = com.rndmodgames.futtoboru.engine.finances.BookMoney.rate(club);
+        return rate == null ? DEFAULT_BAND_PENCE
+                : BigDecimal.valueOf(DEFAULT_BAND_PENCE).multiply(rate).setScale(0, RoundingMode.HALF_UP).intValueExact();
     }
 
     /** @return true when this club's committee dismissed that person (it does not take him back) */

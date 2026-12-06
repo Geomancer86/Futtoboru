@@ -134,6 +134,10 @@ public class MatchResultScreenTable extends VisTable {
     private com.rndmodgames.futtoboru.data.MatchInjury hurtMan;
     private com.rndmodgames.futtoboru.data.HurtCall hurtCall;
     private VisTable hurtButtons;
+    /** SUB-04: true when the rules allow the substitute for the hurt man the panel asks about */
+    private boolean substituteOffered;
+    /** FIX-SUBORDER: the hurt man's surname, for the tactical row's "why" line */
+    private String hurtName = "?";
 
     private VisTable intervalPanel;
     private boolean intervalShown;
@@ -160,10 +164,184 @@ public class MatchResultScreenTable extends VisTable {
         // MATCH-03: the call on the hurt man goes with the word (none asked: the trainer's advice)
         java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null
                 ? java.util.Map.of(hurtMan.getPersonId(), hurtCall) : java.util.Map.of();
-        engine.giveIntervalOrders(word, calls); // records the match; the menu may rebuild this screen
+        // SUB-07: the tactical substitution goes with the word (none chosen: the trainer's plan)
+        engine.giveIntervalOrders(word, calls, tacticalBlocked() ? null : tacticalOrder); // records the match; the menu may rebuild this screen
         if (tickerFlow.pending()) {
             updateDynamicComponents();
         }
+    }
+
+    // ------------------------------------------------------------------ SUB-07: the tactical substitute (ANY)
+
+    /** SUB-07: names of the "who goes off" and "who comes on" choices of the interval panel. */
+    public static final String TACTICAL_OFF_NAME = "tactical-sub-off";
+    public static final String TACTICAL_ON_NAME = "tactical-sub-on";
+
+    /** SUB-07: the player's tactical choice at the change of ends ({@code NONE} when the rules allow none) */
+    private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt tactical =
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+    /** SUB-07: the order given (null: the trainer's plan; {@code Order.KEEP}: no change) */
+    private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order tacticalOrder;
+    /** FIX-SUBORDER: the tactical row's choices and its "why" line (null when the row is not shown) */
+    private com.kotcrab.vis.ui.widget.VisSelectBox<String> tacticalOff;
+    private com.kotcrab.vis.ui.widget.VisSelectBox<String> tacticalOn;
+    private VisTable tacticalWhy;
+    /** FIX-SUBORDER: name of the tactical row's "why" line (the single substitute goes on for the hurt man) */
+    public static final String TACTICAL_WHY_NAME = "tactical-sub-why";
+
+    /**
+     * FIX-SUBORDER: true while the substitute is sent on for the hurt man and that uses the last one allowed: no
+     * tactical change can be made this half, the secretary's or the trainer's.
+     */
+    public boolean tacticalBlocked() {
+        return tactical.open() && tactical.left() <= 1 && hurtMan != null && substituteOffered
+                && hurtCall == com.rndmodgames.futtoboru.data.HurtCall.SUBSTITUTE;
+    }
+
+    /** FIX-SUBORDER: the tactical row as the hurt man's call leaves it: disabled with its "why" line, or open. */
+    private void refreshTacticalBlock() {
+        if (tacticalOff == null || tacticalWhy == null) {
+            return;
+        }
+        boolean blocked = tacticalBlocked();
+        if (blocked) {
+            tacticalOrder = null;
+            tacticalOff.setSelectedIndex(0); // the trainer's way, which has nobody left either
+        }
+        tacticalOff.setDisabled(blocked);
+        if (tacticalOn != null) {
+            tacticalOn.setDisabled(blocked);
+        }
+        tacticalWhy.clear();
+        if (blocked) {
+            VisLabel why = CompetitionUi.dim(LanguageModLoader.format("interval_sub_used_line", hurtName));
+            why.setWrap(true);
+            why.setName(TACTICAL_WHY_NAME);
+            tacticalWhy.add(why).width(tacticalWrap).left();
+        }
+    }
+
+    private float tacticalWrap;
+
+    /** SUB-07: the tactical choice the panel offers (tests). */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt tactical() {
+        return tactical;
+    }
+
+    /** SUB-07: the tactical substitution chosen, null for the trainer's plan. */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order tacticalOrder() {
+        return tacticalOrder;
+    }
+
+    /**
+     * SUB-07: chooses the tactical substitution (null: the trainer's plan); it acts when the word is given. Refused
+     * unless the rules of the day allow any substitution and both men are where the order says.
+     */
+    public void chooseTacticalSub(com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order order) {
+        if (!tactical.open() || order != null && tacticalBlocked()) {
+            return; // FIX-SUBORDER: the one substitute goes on for the hurt man
+        }
+        if (order != null && !order.keep()
+                && (!tactical.field().contains(order.offId()) || !tactical.bench().contains(order.onId()))) {
+            return;
+        }
+        tacticalOrder = order;
+    }
+
+    /**
+     * SUB-07: the tactical row of the interval panel where the rules of the day allow a substitute for any reason:
+     * who may come on, the trainer's plan in words (the "why"), and the choice: the trainer's way, keep the eleven, or
+     * a man taken off now (and, with more than one man left on the bench, who comes on).
+     */
+    private void fillTacticalRow(Match match, float wrap, int lead) {
+        FuttoboruGameEngine engine = game.getGameEngine();
+        tactical = engine != null ? engine.intervalTactical(lead)
+                : com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+        tacticalOrder = null;
+        tacticalOff = null;
+        tacticalOn = null;
+        tacticalWhy = null;
+        if (!tactical.open()) {
+            return;
+        }
+        Club mine = game.getSession().getGame().getClubById(
+                engine.intervalHome() ? match.getHomeClubId() : match.getAwayClubId());
+        java.util.Map<Long, Player> squad = com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(mine);
+        List<String> benchNames = new ArrayList<>();
+        for (Long id : tactical.bench()) {
+            benchNames.add(surnameOf(squad.get(id)));
+        }
+        VisLabel line = new WrapLabel(LanguageModLoader.format("interval_sub_tactical_line",
+                String.join(", ", benchNames)));
+        line.setWrap(true);
+        intervalPanel.add(line).width(wrap).left().padTop(UiTheme.space("xs")).row();
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Advice advice = tactical.advice();
+        String adviceText = advice.offId() == null || advice.plan() == null
+                ? LanguageModLoader.getValue("sub_advice_none")
+                : LanguageModLoader.format(switch (advice.plan()) {
+                    case FORWARD -> "sub_advice_forward";
+                    case DEFENDER -> "sub_advice_defender";
+                    case TIRED -> "sub_advice_tired";
+                }, surnameOf(squad.get(advice.onId())), surnameOf(squad.get(advice.offId())));
+        VisLabel trainer = new WrapLabel(LanguageModLoader.format("interval_voice",
+                LanguageModLoader.getValue(MatchVoices.Voice.TRAINER.labelKey), adviceText));
+        trainer.setWrap(true);
+        intervalPanel.add(trainer).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+
+        List<Long> offIds = new ArrayList<>();
+        offIds.add(null); // the trainer's way
+        offIds.add(-1L); // keep the eleven
+        com.badlogic.gdx.utils.Array<String> offItems = new com.badlogic.gdx.utils.Array<>();
+        offItems.add(LanguageModLoader.getValue("sub_choice_trainer"));
+        offItems.add(LanguageModLoader.getValue("sub_choice_keep"));
+        for (Long id : tactical.field()) {
+            offIds.add(id);
+            offItems.add(LanguageModLoader.format("sub_choice_off", surnameOf(squad.get(id))));
+        }
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> off = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        off.setName(TACTICAL_OFF_NAME);
+        off.setItems(offItems);
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> on = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        on.setName(TACTICAL_ON_NAME);
+        com.badlogic.gdx.utils.Array<String> onItems = new com.badlogic.gdx.utils.Array<>();
+        for (String n : benchNames) {
+            onItems.add(LanguageModLoader.format("sub_choice_on", n));
+        }
+        on.setItems(onItems);
+        Runnable apply = () -> {
+            Long offId = offIds.get(Math.max(0, off.getSelectedIndex()));
+            Long onId = tactical.bench().get(Math.max(0, on.getSelectedIndex()));
+            chooseTacticalSub(offId == null ? null
+                    : offId == -1L ? com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order.KEEP
+                            : new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order(offId, onId));
+        };
+        com.badlogic.gdx.scenes.scene2d.utils.ChangeListener listener =
+                new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                        apply.run();
+                    }
+                };
+        off.addListener(listener);
+        on.addListener(listener);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(off, "tip_sub_tactical");
+        VisTable row = new VisTable(true);
+        row.add(off).pad(UiTheme.space("xxs"));
+        if (tactical.bench().size() > 1) {
+            row.add(on).pad(UiTheme.space("xxs")); // with one man on the bench the line names him
+        }
+        intervalPanel.add(row).center().padTop(UiTheme.space("xxs")).row();
+        // FIX-SUBORDER: with the one substitute sent on for the hurt man the row is disabled and says why
+        tacticalOff = off;
+        tacticalOn = on;
+        tacticalWrap = wrap;
+        tacticalWhy = new VisTable();
+        intervalPanel.add(tacticalWhy).width(wrap).left().row();
+        refreshTacticalBlock();
+    }
+
+    private static String surnameOf(Player p) {
+        return p != null && MatchVoices.surname(p) != null ? MatchVoices.surname(p) : "?";
     }
 
     /** MATCH-03: the call on the hurt man the panel shows chosen (the trainer's advice until another is pressed). */
@@ -173,11 +351,13 @@ public class MatchResultScreenTable extends VisTable {
 
     /** MATCH-03: chooses what becomes of the hurt man; it acts when the word is given. */
     public void chooseHurtCall(com.rndmodgames.futtoboru.data.HurtCall call) {
-        if (hurtMan == null || call == null) {
+        if (hurtMan == null || call == null
+                || call == com.rndmodgames.futtoboru.data.HurtCall.SUBSTITUTE && !substituteOffered) {
             return;
         }
         hurtCall = call;
         fillHurtButtons();
+        refreshTacticalBlock(); // FIX-SUBORDER
     }
 
     /**
@@ -189,6 +369,7 @@ public class MatchResultScreenTable extends VisTable {
         List<com.rndmodgames.futtoboru.data.MatchInjury> hurt = engine != null ? engine.intervalHurt() : List.of();
         hurtMan = hurt.isEmpty() ? null : hurt.get(0);
         hurtCall = null;
+        substituteOffered = false;
         hurtButtons = null;
         if (hurtMan == null) {
             return;
@@ -198,8 +379,14 @@ public class MatchResultScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.Player man =
                 com.rndmodgames.futtoboru.engine.simulation.IntervalWords.playerOf(mine, hurtMan.getPersonId());
         String name = man != null && MatchVoices.surname(man) != null ? MatchVoices.surname(man) : "?";
-        hurtCall = com.rndmodgames.futtoboru.engine.simulation.IntervalWords.trainerCall(mine, hurtMan.getPersonId());
-        VisLabel line = new WrapLabel(LanguageModLoader.format("interval_hurt_line", name, hurtMan.getMinute()));
+        hurtName = name;
+        // SUB-04: the substitute is a call only where the rules of the day allow him for this man
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval bench = engine.intervalBench();
+        substituteOffered = bench.offers(hurtMan.getPersonId());
+        hurtCall = com.rndmodgames.futtoboru.engine.simulation.IntervalWords.trainerCall(mine, hurtMan.getPersonId(),
+                substituteOffered);
+        VisLabel line = new WrapLabel(LanguageModLoader.format(
+                bench.rule().allows() ? "interval_hurt_line_subs" : "interval_hurt_line", name, hurtMan.getMinute()));
         line.setWrap(true);
         intervalPanel.add(line).width(wrap).left().padTop(UiTheme.space("xs")).row();
         VisLabel advice = new WrapLabel(LanguageModLoader.format("interval_voice",
@@ -207,6 +394,12 @@ public class MatchResultScreenTable extends VisTable {
                 LanguageModLoader.format(adviceKey(hurtCall), name)));
         advice.setWrap(true);
         intervalPanel.add(advice).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        String whyNot = bench.whyNotKey(hurtMan.getPersonId());
+        if (whyNot != null) {
+            VisLabel why = CompetitionUi.dim(LanguageModLoader.getValue(whyNot));
+            why.setWrap(true);
+            intervalPanel.add(why).width(wrap).left().padTop(UiTheme.space("xxs")).row();
+        }
         hurtButtons = new VisTable(true);
         fillHurtButtons();
         intervalPanel.add(hurtButtons).center().padTop(UiTheme.space("xxs")).row();
@@ -218,6 +411,7 @@ public class MatchResultScreenTable extends VisTable {
             case KEEP -> "hurt_advice_keep";
             case WING -> "hurt_advice_wing";
             case SHORT -> "hurt_advice_short";
+            case SUBSTITUTE -> "hurt_advice_substitute";
         };
     }
 
@@ -228,6 +422,9 @@ public class MatchResultScreenTable extends VisTable {
         }
         hurtButtons.clear();
         for (com.rndmodgames.futtoboru.data.HurtCall call : com.rndmodgames.futtoboru.data.HurtCall.values()) {
+            if (call == com.rndmodgames.futtoboru.data.HurtCall.SUBSTITUTE && !substituteOffered) {
+                continue; // SUB-04: no substitute allowed for him
+            }
             VisTextButton b = call == hurtCall
                     ? new VisTextButton(LanguageModLoader.getValue(call.labelKey()), UiTheme.style("button.primary"))
                     : new VisTextButton(LanguageModLoader.getValue(call.labelKey()));
@@ -294,6 +491,7 @@ public class MatchResultScreenTable extends VisTable {
         orderLine.setWrap(true);
         intervalPanel.add(orderLine).width(wrap).left().padTop(UiTheme.space("xs")).row();
         fillHurtRow(match, wrap);
+        fillTacticalRow(match, wrap, mine - theirs);
         VisTable words = new VisTable(true);
         IntervalWord suggested = standing != null ? standing : IntervalWord.SILENT;
         for (IntervalWord word : IntervalWord.values()) {
@@ -339,6 +537,11 @@ public class MatchResultScreenTable extends VisTable {
     private static Scoreboard scoreboard(Club homeClub, Club awayClub, Color[] chips) {
         return new Scoreboard(homeClub.getName(), chips[0], awayClub.getName(), chips[1],
                 Scoreboard.nameWidthFor(cardInner()));
+    }
+
+    private static float prefWidthOf(com.badlogic.gdx.scenes.scene2d.Actor actor) {
+        return actor instanceof com.badlogic.gdx.scenes.scene2d.utils.Layout
+                ? ((com.badlogic.gdx.scenes.scene2d.utils.Layout) actor).getPrefWidth() : actor.getWidth();
     }
 
     /** MD-01f: both chips of a match: the kit-clash rule of the pitch, then never two alike */
@@ -623,16 +826,23 @@ public class MatchResultScreenTable extends VisTable {
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("md"));
         // MD-01f: the scoreboard strip at full time, both chips after the kit-clash rule (MD-02b) and told apart
-        Scoreboard board = scoreboard(homeClub, awayClub, chips(homeClub, awayClub, match));
-        board.setName("result-scoreboard");
-        board.set(homeGoals, awayGoals, Scoreboard.clockText(MinuteTicker.MINUTES, true, true));
         // DESK-ART: each club's crest either side of the scoreboard
         java.time.LocalDate crestDay = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         int crestScale = (int) UiTheme.size("crest.fixture.scale");
+        com.badlogic.gdx.scenes.scene2d.Actor homeCrest = MatchPreviewScreenTable.crest(homeClub, crestDay, crestScale);
+        com.badlogic.gdx.scenes.scene2d.Actor awayCrest = MatchPreviewScreenTable.crest(awayClub, crestDay, crestScale);
+        // FIX-SPILL: the strip's names are fitted to the room the crests leave (they were fitted to the whole card, so
+        // the row of crests and strip spilled ~85 px past the card)
+        float crestRoom = prefWidthOf(homeCrest) + prefWidthOf(awayCrest) + 2 * UiTheme.space("sm");
+        Color[] boardChips = chips(homeClub, awayClub, match);
+        Scoreboard board = new Scoreboard(homeClub.getName(), boardChips[0], awayClub.getName(), boardChips[1],
+                Scoreboard.nameWidthFor(cardInner() - crestRoom));
+        board.setName("result-scoreboard");
+        board.set(homeGoals, awayGoals, Scoreboard.clockText(MinuteTicker.MINUTES, true, true));
         VisTable boardRow = new VisTable();
-        boardRow.add(MatchPreviewScreenTable.crest(homeClub, crestDay, crestScale)).padRight(UiTheme.space("sm"));
+        boardRow.add(homeCrest).padRight(UiTheme.space("sm"));
         boardRow.add(board).center();
-        boardRow.add(MatchPreviewScreenTable.crest(awayClub, crestDay, crestScale)).padLeft(UiTheme.space("sm"));
+        boardRow.add(awayCrest).padLeft(UiTheme.space("sm"));
         card.add(boardRow).center().row();
 
         // Result
@@ -747,6 +957,13 @@ public class MatchResultScreenTable extends VisTable {
         } else {
             this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_men_heading"))).width(column).padTop(UiTheme.space("md")).row();
             this.add(MenCountTable.of(game, match, homeClub, awayClub, men)).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
+        // SUB-06: the substitutes of both sides (who came on, for whom, the minute; a named man who did not), only
+        // when either side named one (1965-66 on)
+        if (com.rndmodgames.futtoboru.engine.report.SubstituteWords.hasBench(match)) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("match_sub_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(substitutesTable(match)).width(column).padTop(UiTheme.space("xs")).row();
         }
 
         // F-12 / MD-01i: the full-time panel: what the match has a count of (an instant match: the goals and the men
@@ -1039,6 +1256,38 @@ public class MatchResultScreenTable extends VisTable {
             table.add(note).colspan(3).padTop(UiTheme.space("xs")).row();
         }
         return table;
+    }
+
+    /** SUB-06: the Substitutes block's name (tests) */
+    static final String SUBSTITUTES_NAME = "result-substitutes";
+
+    /** SUB-06: the home side's substitutes left, the away side's right ("Peacock for Charlton 43'", "Sub: Bailey (12)"). */
+    private VisTable substitutesTable(Match match) {
+        VisTable table = new VisTable(true);
+        table.setName(SUBSTITUTES_NAME);
+        SaveGame save = game.getSession().getGame();
+        List<String> home = com.rndmodgames.futtoboru.engine.report.SubstituteWords.lineUp(save, match, true,
+                LanguageModLoader::getValue);
+        List<String> away = com.rndmodgames.futtoboru.engine.report.SubstituteWords.lineUp(save, match, false,
+                LanguageModLoader::getValue);
+        float half = (cardInner() - UiTheme.space("md")) / 2f;
+        int rows = Math.max(Math.max(home.size(), away.size()), 1);
+        for (int i = 0; i < rows; i++) {
+            table.add(subCell(home, i)).width(half).left().top();
+            table.add(subCell(away, i)).width(half).left().top().row();
+        }
+        return table;
+    }
+
+    private static VisLabel subCell(List<String> lines, int i) {
+        if (lines.isEmpty() && i == 0) {
+            VisLabel none = CompetitionUi.dim(LanguageModLoader.getValue("match_sub_none"));
+            none.setWrap(true);
+            return none;
+        }
+        VisLabel label = new WrapLabel(i < lines.size() ? lines.get(i) : "");
+        label.setWrap(true);
+        return label;
     }
 
     /** F-06: one line per place, the home XI left and the away XI right, each "Name (7.4)"; the best man in gold. */

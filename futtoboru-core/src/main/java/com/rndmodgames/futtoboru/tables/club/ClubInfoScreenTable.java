@@ -72,7 +72,7 @@ public class ClubInfoScreenTable extends VisTable {
         ClubFacts.clubFacts(clubCard, club);
         if (club.getClubBalance() != null) {
             Cards.section(clubCard, LanguageModLoader.getValue("club_finances"), 2);
-            Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), Money.format(club.getClubBalance()),
+            Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance()),
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
         }
         if (currentGame.getGameDate() != null) { // DEPTH-TICKETS: the season tickets sold
@@ -82,7 +82,7 @@ public class ClubInfoScreenTable extends VisTable {
         }
         Cards.section(clubCard, LanguageModLoader.getValue("club_staff"), 2);
         com.rndmodgames.futtoboru.data.Person secretary =
-                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(currentGame, club);
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(currentGame, club);
         String secretaryName = secretary == null ? LanguageModLoader.getValue("club_post_vacant")
                 : secretary == currentGame.getOwner()
                         ? LanguageModLoader.format("club_secretary_you", fullName(secretary)) : fullName(secretary);

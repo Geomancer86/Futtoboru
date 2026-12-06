@@ -10,6 +10,9 @@
     "england",
     "ireland"
   ],
+  "startCountries": [
+    "scotland"
+  ],
   "editions": [
     {
       "id": "football-league-1890-91",
@@ -113,6 +116,61 @@
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
       ],
       "notes": "R-813: the first Irish League season, 8 clubs, 14 games each. Printed table in docs/data/irish_table_1890-91.csv; 49 played results in docs/data/irish_results_1890-91.csv (R-473). Seven fixtures are printed as goalless awards (Milford resigned 20 Jan 1891 with five games to play; Clarence v Milford, Distillery v Milford, Oldpark v Clarence home wins; Milford v Clarence, Cliftonville, Oldpark and Glentoran v Ulster away wins) and are not result rows. The grid reproduces the printed table except Ulster GA (39 printed, 37 grid), Distillery GF (46, 45), Glentoran GF (39, 38): kept as printed."
+    },
+    {
+      "id": "scottish-cup-1890-91",
+      "competition": "scottish-cup",
+      "name": "1890-91 Scottish Cup",
+      "participants": [
+        "abercorn",
+        "alloa-athletic",
+        "ayr",
+        "cambuslang",
+        "celtic",
+        "cowlairs",
+        "dumbarton",
+        "dykebar",
+        "east-stirlingshire",
+        "greenock-morton",
+        "heart-of-midlothian",
+        "hurlford",
+        "kilbirnie",
+        "kilmarnock",
+        "leith-athletic",
+        "linthouse",
+        "moffat",
+        "montrose",
+        "mossend-swifts",
+        "motherwell",
+        "partick-thistle",
+        "queens-park",
+        "raith-rovers",
+        "rangers",
+        "renton",
+        "royal-albert",
+        "st-mirren",
+        "third-lanark",
+        "vale-of-leven"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 0,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "count": 0,
+          "confidence": "medium",
+          "notes": "Sourced (docs/data/scottishcup_1890-91.csv): no club was exempt; every entrant was drawn in the first round (84 ties). `round` is unused with a count of 0."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup"
+        ],
+        "notes": "SCO-CUP, sourced (docs/data/scottishcup_1890-91.csv, Wikipedia 1890-91 Scottish Cup): one open draw for every entrant, no preliminary rounds: R1 84 ties (6 Sep 1890), R2 43, R3 22, R4 12, R5 4, quarter-finals, semi-finals, final 7 Feb 1891 (Hearts 1-0 Dumbarton). The game's entry plays the last 32 (`properClubs`), byes for the rest."
+      },
+      "notes": "Participants: 29 of the 30 Scottish clubs of the game's data, all of which played in the real 1890-91 Scottish Cup (reference, D17; the real entry was 173 clubs). Hibernian entered too but stays off this reference list: two of its 1890-91 men (James Blessington, Mick McKeown) are also in the Leith Athletic and Celtic squads with no sourced move yet. The game enters Hibernian by rule like every Scottish club. A running career enters its own Scottish clubs by rule."
     }
   ],
   "calendar": {

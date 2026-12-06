@@ -33,11 +33,20 @@ import com.rndmodgames.futtoboru.system.data.SeasonPackFixture;
 class SeasonPackRolloverTests extends BaseTest {
 
     static FullSeasonTests.SeasonRun shipped;
+    /**
+     * FIX-PACKROLL (producer's pick "Compare core-only runs"): the comparison base is the core-only run, the same men
+     * and clubs as {@link #withPack} without its later pack. The shipped data is no base since CLUB-ARRIVALS
+     * (9ff6d361): its later packs' clubs enter the 1888-89 career (Sheffield United 22 Mar 1889, the 1 Apr 1889
+     * handover clubs) and apply in the vote, by design; ClubArrivalsTests covers those arrivals.
+     */
+    static FullSeasonTests.SeasonRun coreOnly;
     static FullSeasonTests.SeasonRun withPack;
 
     @BeforeAll
     static void play() {
         shipped = FullSeasonTests.SeasonRun.play(FullSeasonTests.SEED);
+        coreOnly = FullSeasonTests.SeasonRun.play(FullSeasonTests.SEED,
+                () -> com.rndmodgames.futtoboru.system.data.GameData.load(SeasonPackFixture.coreOnly()));
         withPack = FullSeasonTests.SeasonRun.play(FullSeasonTests.SEED, SeasonPackFixture::load);
     }
 
@@ -49,9 +58,9 @@ class SeasonPackRolloverTests extends BaseTest {
     @Test
     void theFirstSeasonPlaysTheSameWithALaterSeasonPack() {
         assertEquals(List.of(), withPack.errors, "no error logged");
-        assertEquals(shipped.clubsAtStart, withPack.clubsAtStart);
-        assertEquals(table(shipped), table(withPack), "the same 1888-89 final table");
-        assertEquals(shipped.cupEdition.getChampionsId(), withPack.cupEdition.getChampionsId());
+        assertEquals(coreOnly.clubsAtStart, withPack.clubsAtStart);
+        assertEquals(table(coreOnly), table(withPack), "the same 1888-89 final table");
+        assertEquals(coreOnly.cupEdition.getChampionsId(), withPack.cupEdition.getChampionsId());
     }
 
     @Test
@@ -63,14 +72,15 @@ class SeasonPackRolloverTests extends BaseTest {
         for (Club c : withPack.league.getLeagueClubs()) {
             members.add(c.getId());
         }
+        assertNotNull(nextLeagueSeason(coreOnly), "the core-only run generated 1889-90");
         assertEquals(members, new LinkedHashSet<>(next.getParticipantClubsIds()), "the save's members after the vote");
         assertEquals(LocalDateTime.of(1889, 9, 7, 0, 0), next.getStartDate(), "the pack's calendar opens the season");
         // START-89: the shipped season-1889-90 pack carries the same 1889-90 calendar (its rules apply to every career)
         assertEquals(LocalDateTime.of(1889, 9, 7, 0, 0), nextLeagueSeason(shipped).getStartDate(),
                 "the shipped 1889-90 calendar opens the season");
-        // the shipped run's vote, the same men and clubs: the same members
-        Set<Long> shippedMembers = new LinkedHashSet<>(nextLeagueSeason(shipped).getParticipantClubsIds());
-        assertEquals(shippedMembers, new LinkedHashSet<>(next.getParticipantClubsIds()));
+        // the core-only run's vote, the same men and clubs: the same members (FIX-PACKROLL base, see coreOnly)
+        Set<Long> coreMembers = new LinkedHashSet<>(nextLeagueSeason(coreOnly).getParticipantClubsIds());
+        assertEquals(coreMembers, new LinkedHashSet<>(next.getParticipantClubsIds()));
     }
 
     @Test

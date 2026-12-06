@@ -49,6 +49,12 @@ public final class RecruitmentLetterActions {
         if (scot != null) {
             return ScotchProfessorsCard.letterActions(game, scot, game.getGameDate(), refresh);
         }
+        // ARG-PLAY-3: a rival slipping one of our men money or a job (Money / A clerkship / Let it ride)
+        com.rndmodgames.futtoboru.data.recruitment.UnderTheTable lure =
+                com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.ofLetter(game, letter.getId());
+        if (lure != null) {
+            return MarronCard.letterActions(game, lure, game.getGameDate(), root, refresh);
+        }
         List<ShortlistEntry> entries = Shortlists.ofLetter(game, letter.getId());
         if (entries.isEmpty()) {
             return null;

@@ -1,16 +1,5 @@
 [
   {
-    "id": "football-league-second",
-    "name": "Football League Second Division",
-    "longName": "The Football League, Second Division",
-    "type": "LEAGUE",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_Second_Division"
-    ],
-    "notes": "SJ-91: the Second Division of 12 clubs from 1892-93 (docs/design/LEAGUE_1892.md, LG-1892a); the First Division stays `football-league`. Staged so the 1892-93 season.json edition resolves; core from 16 Dec (D42). Re-election, test-match and level fields follow in LG-1892a."
-  },
-  {
     "id": "lancashire-combination",
     "name": "Lancashire Combination",
     "longName": "The Lancashire Combination",
@@ -297,7 +286,34 @@
       "https://en.wikipedia.org/wiki/FAI_Cup",
       "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
     ],
-    "notes": "R-569. First held 14 January to 8 April 1922 (final 17 March 1922 at Dalymount Park, replay 8 April), 11 entrants; the page says the cup was known as the Free State Cup from 1923 to 1936. Early editions had a Belfast Falls and District League club until the FAI joined FIFA in 1923."
+    "notes": "R-569. First held 14 January to 8 April 1922 (final 17 March 1922 at Dalymount Park, replay 8 April), 11 entrants; the page says the cup was known as the Free State Cup from 1923 to 1936. Early editions had a Belfast Falls and District League club until the FAI joined FIFA in 1923.",
+    "ties": [
+      {
+        "from": "1921-22",
+        "tie": [
+          "REPLAY:SAME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-11: a drawn tie replayed (the 1922 final was replayed at Dalymount Park, the same ground); later replays placeholder."
+      }
+    ]
+  },
+  {
+    "id": "argentine-first-league",
+    "name": "Argentine Association Football League",
+    "longName": "The championship of the first Argentine Association Football League (1891)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league-1891",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-7 (D71 Q1). The 1891 championship, the first Argentine league season, run by Alexander Lamont's Argentine Association Football League, which lapsed after it (no 1892 season). A competition of its own, not the 1893 league's (argentine-primera-division, a different body of the same name founded 21 February 1893); the AFA counts 1891 as the first Primera Division season."
   },
   {
     "id": "argentine-primera-division",
@@ -308,7 +324,17 @@
       "https://www.rsssf.org/tablesa/arg1893.html",
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'."
+    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'. ARG-PLAY-7: founded 21 February 1893 (es Wikipedia infobox) by its five founders, the members of its 1893 season: a career that started in Argentina before then (1891) sees the league founded on its day (LeagueFoundingDay); an 1893 start opens it by its edition.",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "founded": "1893-02-21T00:00:00",
+    "founders": [
+      "lomas-athletic",
+      "flores-athletic",
+      "quilmes-club",
+      "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"
+    ]
   },
   {
     "id": "football-league-fourth",
@@ -686,6 +712,221 @@
     "notes": "R-856. 1936 only: 18 clubs, one round robin of 17 rounds (5 Apr to 26 Jul 1936), San Lorenzo de Almagro winners. RSSSF arg36 states the season was divided in three cups; the Copa Campeonato was the traditional championship trophy (argentine-primera-division); RSSSF arghist prints the Copa de Honor as a league table too. The Copa de Oro (River Plate 4-2 San Lorenzo, per arghist) is not staged: no match row is printed."
   },
   {
+    "id": "football-league-cup",
+    "name": "League Cup",
+    "longName": "The Football League Cup",
+    "type": "CUP",
+    "country": "england",
+    "authority": "football-league",
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "notes": "C2-11 (D73): staged for C2-18 (the 1965 data) with its tie rules only; no entry, stages or editions yet. Founded 1960-61; entry optional for League clubs (several First Division clubs stayed out until it was made compulsory, verify). RP-16a: the 1965-66 edition is single matches with replays, two-legged semi-finals and a two-legged final; nine League clubs did not enter that year.",
+    "ties": [
+      {
+        "from": "1960-61",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/EFL_Cup#History"
+        ],
+        "confidence": "placeholder",
+        "notes": "Rounds before the semi-finals: one match, a draw replayed at the other ground with extra time, then neutral replays."
+      },
+      {
+        "from": "1960-61",
+        "rounds": "SF",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two-legged semi-finals decided on aggregate; level: a replay (venue placeholder: neutral)."
+      },
+      {
+        "from": "1960-61",
+        "until": "1965-66",
+        "rounds": "F",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_Football_League_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "The final was two-legged, home and away, up to 1966 (West Bromwich Albion 5-3 West Ham United on aggregate in 1965-66). Level on aggregate: a replay (placeholder)."
+      },
+      {
+        "from": "1966-67",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final",
+          "https://en.wikipedia.org/wiki/1977_Football_League_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "One final at Wembley from 1967; a draw after extra time replayed on neutral grounds (1977: two replays)."
+      }
+    ]
+  },
+  {
+    "id": "european-cup",
+    "name": "European Cup",
+    "longName": "The European Champion Clubs' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "C2-11 (D73): staged for the qualification graph (C2-13) and the 1965 data with its tie rules only; no entry or editions yet. First held 1955-56.",
+    "ties": [
+      {
+        "from": "1955-56",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "PLAYOFF_NEUTRAL",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two legs on aggregate; level: a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, quarter-final 1964-65)."
+      },
+      {
+        "from": "1967-68",
+        "legs": 2,
+        "awayGoalsFrom": "1967-68",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "PLAYOFF_NEUTRAL",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Away_goals_rule"
+        ],
+        "confidence": "medium",
+        "notes": "Away goals count in the European Cup from 1967-68 (the Cup Winners' Cup had them from 1965-66; verify the year)."
+      },
+      {
+        "from": "1970-71",
+        "legs": 2,
+        "awayGoalsFrom": "1967-68",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Away_goals_rule",
+          "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+        ],
+        "confidence": "medium",
+        "notes": "Play-offs and coins give way to extra time in the second leg and penalties from 1970-71 (seeded lot until shoot-outs are played)."
+      },
+      {
+        "from": "1955-56",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1974_European_Cup_final"
+        ],
+        "confidence": "medium",
+        "notes": "One final on a neutral ground; a draw after extra time replayed (1974, the only replayed final)."
+      },
+      {
+        "from": "1974-75",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+        ],
+        "confidence": "medium",
+        "notes": "Final level after extra time: penalties (first in 1984)."
+      }
+    ]
+  },
+  {
+    "id": "european-cup-winners-cup",
+    "name": "Cup Winners' Cup",
+    "longName": "The European Cup Winners' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/Away_goals_rule"
+    ],
+    "notes": "C2-11 (D73): staged for the qualification graph (C2-13) and the 1965 data with its tie rules only. First held 1960-61; the first competition to use away goals (1965-66, COMPETITIONS_V2 gap page).",
+    "ties": [
+      {
+        "from": "1960-61",
+        "legs": 2,
+        "awayGoalsFrom": "1965-66",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "PLAYOFF_NEUTRAL",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Away_goals_rule"
+        ],
+        "confidence": "medium",
+        "notes": "Two legs on aggregate; away goals decide a level tie from 1965-66 only (before: straight to the play-off); a drawn play-off to the coin."
+      },
+      {
+        "from": "1970-71",
+        "legs": 2,
+        "awayGoalsFrom": "1965-66",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+        ],
+        "confidence": "medium",
+        "notes": "Extra time in the second leg and penalties replace the play-off from 1970-71."
+      },
+      {
+        "from": "1960-61",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "One final from 1961-62 (1961 was two-legged: verify); a draw after extra time replayed."
+      }
+    ]
+  },
+  {
     "id": "guayaquil-professional-championship",
     "name": "Guayaquil Professional Championship",
     "longName": "Campeonato de Futbol del Guayas (Division de Honor, Campeonato de Guayaquil)",
@@ -729,18 +970,6 @@
     "notes": "RP-06: the Scottish League's second tier in 1965-66: 19 clubs, 36 games each (home and away), 2 points a win; Ayr United and Airdrieonians promoted as printed. The First Division stays `scottish-league`."
   },
   {
-    "id": "scottish-cup",
-    "name": "Scottish Cup",
-    "longName": "The Scottish Football Association Challenge Cup",
-    "type": "CUP",
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
-      "https://en.wikipedia.org/wiki/Scottish_Cup"
-    ],
-    "notes": "RP-06: the 1965-66 edition: two preliminary rounds, first round, second round, quarter-finals, semi-finals and final (Rangers 0-0 Celtic, replay Rangers 1-0 Celtic). Wikipedia prints no third round; londonhearts.com labels the quarter-finals R3."
-  },
-  {
     "id": "scottish-league-cup",
     "name": "Scottish League Cup",
     "longName": "The Scottish League Cup",
@@ -751,18 +980,6 @@
       "https://en.wikipedia.org/wiki/Scottish_League_Cup"
     ],
     "notes": "RP-06: the 1965-66 edition has nine group sections (eight of four clubs, home and away, plus one of five clubs with four matches each), a supplementary round (Ayr United v Third Lanark, two legs), two-legged quarter-finals, single-match semi-finals (one replay) and a final at Hampden Park (Celtic 2-1 Rangers, 23 October 1965). C2-12 group-stage design reads these sections."
-  },
-  {
-    "id": "football-league-cup",
-    "name": "Football League Cup",
-    "longName": "The Football League Cup",
-    "type": "CUP",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
-      "https://en.wikipedia.org/wiki/EFL_Cup"
-    ],
-    "notes": "RP-16a: knockout cup of the Football League clubs from 1960-61; the 1965-66 edition is single matches with replays, two-legged semi-finals and a two-legged final. Nine League clubs did not enter that year."
   },
   {
     "id": "fa-charity-shield",
@@ -787,7 +1004,19 @@
       "https://en.wikipedia.org/wiki/Southern_Football_League",
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
     ],
-    "notes": "RES-PACK-A: founded 1894 on Millwall Athletic's initiative (era event press-1894-southern-league-founded; day and month not found, year only). First season 1894-95: Division One of nine clubs, two divisions of 16 clubs in all; run by its own clubs, AI only (not the Football League, not the FA). `founded` is not set: only the year is printed (D30, never invent a day). Level 2 is a placeholder (no source ranks it under the Football League). Millwall Athletic declined an invitation to the Football League (page prints travel as the reason)."
+    "notes": "RES-PACK-A: founded 1894 on Millwall Athletic's initiative (era event press-1894-southern-league-founded; day and month not found, year only). First season 1894-95: Division One of nine clubs, two divisions of 16 clubs in all; run by its own clubs, AI only (not the Football League, not the FA). `founded` is not set: only the year is printed (D30, never invent a day). Level 2 is a placeholder (no source ranks it under the Football League). Millwall Athletic declined an invitation to the Football League (page prints travel as the reason). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "chatham-town",
+      "clapton",
+      "ilford",
+      "luton-town",
+      "millwall-athletic",
+      "reading",
+      "royal-ordnance-factories",
+      "southampton",
+      "swindon-town"
+    ]
   },
   {
     "id": "southern-league-second",
@@ -799,7 +1028,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
     ],
-    "notes": "RES-PACK-A: the second division of the Southern League from 1894-95 (seven clubs in 1894-95). Level 3 is a placeholder. Test matches between the bottom three of Division One and the top three of Division Two ended each season (page prints results, no dates)."
+    "notes": "RES-PACK-A: the second division of the Southern League from 1894-95 (seven clubs in 1894-95). Level 3 is a placeholder. Test matches between the bottom three of Division One and the top three of Division Two ended each season (page prints results, no dates). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "bromley",
+      "chesham-town",
+      "maidenhead",
+      "new-brompton",
+      "old-st-stephens",
+      "sheppey-united",
+      "uxbridge"
+    ]
   },
   {
     "id": "football-league-test-matches",

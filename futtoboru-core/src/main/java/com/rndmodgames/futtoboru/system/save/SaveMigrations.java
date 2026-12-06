@@ -41,6 +41,16 @@ public final class SaveMigrations {
         STEPS.put(5, SaveMigrations::addTactics);
         // CAREER-02: v6 -> v7 adds the optional Person.fameLog; the fame backfill runs after the load (SaveCodec)
         STEPS.put(6, UnaryOperator.identity());
+        STEPS.put(7, SaveMigrations::addBodies);
+        // ECO-05: v8 -> v9 tags each club with its book money and turns an Argentine club's books into pesos once
+        STEPS.put(8, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrate(root,
+                DatabaseLoader.getInstance().getGameData()));
+        // ECO-11: v9 -> v10 turns a club's committee wage band into its book money (its terms are in it now)
+        STEPS.put(9, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrateTerms(root,
+                DatabaseLoader.getInstance().getGameData()));
+        // MGR-03b: v10 -> v11 adds the optional Club.rung and Person.contractTitle; the legacy manager's title, the
+        // latch and the titles are given after the load (TopPost.ensure, SaveCodec)
+        STEPS.put(10, UnaryOperator.identity());
     }
 
     private SaveMigrations() {
@@ -271,6 +281,26 @@ public final class SaveMigrations {
         if (value != null) {
             o.addChild(field, new JsonValue(value));
         }
+    }
+
+    /**
+     * v7 -> v8 (C2-04, COMPETITIONS_V2 §4.3): the game gets {@code bodies}, its governing bodies, built from the one
+     * body an older save holds: {@code [mainAuthority]} (its runtime id), with every league it lists, in the same
+     * order, so {@code Leagues.all} sees the same leagues as before and the career plays on identically. A save without
+     * a main authority gets an empty list; a tree that already has {@code bodies} is left as it is.
+     */
+    static JsonValue addBodies(JsonValue root) {
+        JsonValue game = root == null ? null : root.get("game");
+        if (game == null || !game.isObject() || game.has("bodies")) {
+            return root;
+        }
+        JsonValue list = new JsonValue(JsonValue.ValueType.array);
+        JsonValue main = game.get("mainAuthority");
+        if (main != null && main.isLong()) {
+            list.addChild(new JsonValue(main.asLong()));
+        }
+        game.addChild("bodies", list);
+        return root;
     }
 
     private static JsonValue child(JsonValue v, String field) {

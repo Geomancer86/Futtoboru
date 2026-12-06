@@ -196,7 +196,7 @@ public final class HomeDashboard {
     }
 
     /** The club's next match not yet played, from today on (null when there is none); shared by the fixture widgets. */
-    static Match nextMatch(Club club, LocalDateTime today) {
+    public static Match nextMatch(Club club, LocalDateTime today) {
         Match next = null;
         for (Match match : nonNull(club.getScheduledMatches())) {
             if (match == null || match.getMatchDateTime() == null || Boolean.TRUE.equals(match.getIsPlayed())) {
@@ -356,7 +356,7 @@ public final class HomeDashboard {
             return league;
         }
         if (game.getMainAuthority() != null) {
-            for (League candidate : nonNull(game.getMainAuthority().getLeagues())) {
+            for (League candidate : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
                 if (candidate != null && contains(candidate, club)) {
                     return candidate;
                 }
@@ -416,7 +416,7 @@ public final class HomeDashboard {
             }
         }
         if (game.getMainAuthority() != null) {
-            for (League league : nonNull(game.getMainAuthority().getLeagues())) {
+            for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
                 if (league != null && competitionId.equals(league.getId())) {
                     return league.getName();
                 }

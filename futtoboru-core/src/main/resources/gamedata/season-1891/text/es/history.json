@@ -1,0 +1,24 @@
+{
+  "club": {
+    "old-caledonians": {
+      "hook": "Escoceses constructores del Palacio de Aguas Corrientes que compartieron el primer título.",
+      "history": [
+        "Old Caledonians se fundó en 1890 en Barracas por escoceses que trabajaban para Batman, Parsons & Bateman en la obra del Palacio de Aguas Corrientes. En 1891 igualó con St. Andrew's y perdió el desempate. Se disolvió en 1894, al terminar las obras."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "st-andrews-athletic-ar": {
+      "hook": "El equipo del colegio escocés que ganó el título de 1891.",
+      "history": [
+        "St. Andrew's nació en 1890 en Barracas, vinculado al St Andrew's Scots School y a trabajadores ferroviarios. En 1891 igualó en 13 puntos con Old Caledonians y ganó el desempate 3-1 en tiempo suplementario, el 13 de septiembre en Flores; Charles Moffatt marcó tres goles. Se disolvió hacia 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    }
+  }
+}

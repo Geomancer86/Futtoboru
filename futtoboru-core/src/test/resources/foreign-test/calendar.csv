@@ -1,0 +1,21 @@
+# W65-08 test league (foreign-test/calendars.json): one real season keyed 1964, its spring matches in 1965 (an AM/SJ season is keyed by its start year)
+n,cal-a,Cal Alpha
+n,cal-b,Cal Beta
+n,cal-c,Cal Gamma
+n,cal-d,Cal Delta
+m,1964,1964-11-01,cal-a,cal-b,2,1
+m,1964,1964-11-01,cal-c,cal-d,0,0
+m,1964,1964-11-08,cal-a,cal-c,1,0
+m,1964,1964-11-08,cal-b,cal-d,3,1
+m,1964,1964-11-15,cal-a,cal-d,2,2
+m,1964,1964-11-15,cal-b,cal-c,1,2
+m,1964,1965-03-07,cal-b,cal-a,0,1
+m,1964,1965-03-07,cal-d,cal-c,1,1
+m,1964,1965-03-14,cal-c,cal-a,0,3
+m,1964,1965-03-14,cal-d,cal-b,2,0
+m,1964,1965-03-21,cal-d,cal-a,0,1
+m,1964,1965-03-21,cal-c,cal-b,1,1
+t,1964,1,cal-a,6,5,1,0,10,3,11
+t,1964,2,cal-d,6,1,3,2,6,7,5
+t,1964,3,cal-c,6,1,3,2,4,7,5
+t,1964,4,cal-b,6,1,1,4,6,9,3

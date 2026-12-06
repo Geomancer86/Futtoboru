@@ -132,9 +132,9 @@ public class SquadScreenTable extends VisTable{
         // U-20: the summary as one compact row of label: value pairs on the left (it was a two-column grid
         // whose value column the wide players list pushed out of sight)
         VisTable summary = new VisTable();
-        summaryPair(summary, nameLabel, clubNameValueLabel);
-        summaryPair(summary, playersAtClubLabel, playersCountValueLabel);
-        summaryPair(summary, averageAgeLabel, averagePlayerAgeValueLabel);
+        summaryPair(summary, nameLabel, clubNameValueLabel, true);
+        summaryPair(summary, playersAtClubLabel, playersCountValueLabel, false);
+        summaryPair(summary, averageAgeLabel, averagePlayerAgeValueLabel, false);
         this.add(summary).left().padBottom(UiTheme.space("xs"));
         this.row();
 
@@ -184,11 +184,17 @@ public class SquadScreenTable extends VisTable{
     }
 
     /** a dim "Label:" and its value, the pairs spaced apart in one row */
-    private static void summaryPair(VisTable summary, VisLabel label, VisLabel value) {
+    private static void summaryPair(VisTable summary, VisLabel label, VisLabel value, boolean givesWay) {
         label.setText(LanguageModLoader.format("label_with_colon", label.getText().toString()));
         label.setColor(UiTheme.color("text.secondary"));
         summary.add(label).left().padRight(UiTheme.space("xs"));
-        summary.add(value).left().padRight(UiTheme.space("lg"));
+        // FIX-FITPANE: a long value (the club's name) gives way (ellipsis) instead of pinning the screen wider than the
+        // content panel at 960x540; a table shrinks only the cells whose minimum is below their preference
+        com.badlogic.gdx.scenes.scene2d.ui.Cell<VisLabel> cell = summary.add(value).left().padRight(UiTheme.space("lg"));
+        if (givesWay) {
+            value.setEllipsis(true);
+            cell.minWidth(UiTheme.space("none"));
+        }
     }
 
     /** G-01: shows the team sheet tab. */
@@ -232,6 +238,9 @@ public class SquadScreenTable extends VisTable{
                 teamSheetEditor.setLawsDate(today != null ? today.toLocalDate() : null);
                 SaveGame save = game.getSession().getGame(); // RES-01: the second eleven's last opponent by name
                 teamSheetEditor.setGame(save);
+                // SUB-02: the bench follows the rules of the club's next match
+                teamSheetEditor.setBenchMatch(
+                        com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextMatch(displayedClub, today));
                 teamSheetEditor.setGameData(game.getSession().database() == null ? null
                         : game.getSession().database().getGameData()); // FILLER-MARK
                 teamSheetEditor.setClubNames(id -> {

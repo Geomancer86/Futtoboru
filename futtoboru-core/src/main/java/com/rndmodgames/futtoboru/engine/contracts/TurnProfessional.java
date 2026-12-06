@@ -51,6 +51,8 @@ public final class TurnProfessional {
     public static final String NOT_AMATEUR = "turnpro_not_amateur";
     public static final String NO_PROFESSIONALS = "turnpro_no_professionals";
     public static final String TOO_SOON = "turnpro_too_soon";
+    /** ARG-PLAY-3 (D71 Q4): the club's governing body is strictly amateur */
+    public static final String AMATEUR_BODY = "turnpro_amateur_body";
     public static final String IN_RETAINED_LIST = "turnpro_retained";
     /** a gentleman amateur refuses pay on principle (AMATEUR-PRO-2) */
     public static final String GENTLEMAN = "turnpro_gentleman";
@@ -102,6 +104,9 @@ public final class TurnProfessional {
         }
         if (!Registrations.professionalsAllowed(day)) {
             return NO_PROFESSIONALS;
+        }
+        if (!Registrations.professionalsAllowed(game, club, day)) {
+            return AMATEUR_BODY; // ARG-PLAY-3 (D71 Q4): a strictly amateur body: members only
         }
         if (Signings.gentleman(game, p)) {
             return GENTLEMAN;
@@ -196,8 +201,8 @@ public final class TurnProfessional {
             Signings.post(game, club, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
                     LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                            CandidateSources.name(p.getPerson()), Money.format(t.weekly()),
-                            Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
+                            CandidateSources.name(p.getPerson()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(t.weekly()),
+                            com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {
             return new Result(VOTED_DOWN, null, vote.yes(), vote.no());
@@ -235,9 +240,9 @@ public final class TurnProfessional {
     /** "semi-professional, 12s a week" / "professional, 25s a week, 11s in summer" */
     public static String terms(Terms t) {
         String wage = LanguageModLoader.format(t.semi() ? "signing_terms_semi_wage" : "signing_terms_wage",
-                Money.format(t.weekly()));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(t.weekly()));
         return t.summer() != null && t.summer().signum() > 0
-                ? wage + LanguageModLoader.format("signing_terms_summer", Money.format(t.summer())) : wage;
+                ? wage + LanguageModLoader.format("signing_terms_summer", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(t.summer())) : wage;
     }
 
     /** The answer in words (the dialog's text). */
@@ -248,7 +253,7 @@ public final class TurnProfessional {
             case REFUSED:
                 return LanguageModLoader.getValue(REFUSED_KEY + (r.reason() != null ? r.reason() : "elsewhere"));
             case VOTED_DOWN:
-                return LanguageModLoader.format("terms_result_voted_down", Money.format(t.weekly()));
+                return LanguageModLoader.format("terms_result_voted_down", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(t.weekly()));
             default:
                 return LanguageModLoader.getValue(r.code());
         }

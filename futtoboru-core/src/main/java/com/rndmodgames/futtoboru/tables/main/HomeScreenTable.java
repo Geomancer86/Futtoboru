@@ -206,7 +206,8 @@ public class HomeScreenTable extends VisTable {
         if (save == null || contracts == null || !contracts.isRetainedListOpen()) {
             return null;
         }
-        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(contracts.runningSeason(save)).toLocalDate();
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(
+                save.getCurrentClub(), contracts.runningSeason(save, save.getCurrentClub())).toLocalDate();
     }
 
     private static String deskLine(DeskData.Item item) {
@@ -295,6 +296,7 @@ public class HomeScreenTable extends VisTable {
             if (view != null) {
                 VisLabel lead = new WrapLabel(text("dashboard_opponent_label"));
                 lead.setColor(UiTheme.color("text.secondary"));
+                lead.setWrap(true); // FIX-FITPANE: one line pinned the card (and the three columns) 250 wide
                 card.add(lead).left().growX().padBottom(UiTheme.space("xxs"));
                 card.row();
                 card.add(PerceptionCard.verdict(text(view.wordKey()), view.rating(), null, false)).left()
@@ -331,7 +333,8 @@ public class HomeScreenTable extends VisTable {
                 VisLabel rank = new WrapLabel(format("dashboard_table_rank", row.position(), row.club()));
                 rank.setColor(UiTheme.color(row.mine() ? (row.position() == 1 ? "state.winner" : "text.primary")
                         : "text.secondary"));
-                rows.add(rank).growX().left();
+                rank.setEllipsis(true); // FIX-FITPANE: a long club name gives way, the card narrows with the panel
+                rows.add(rank).growX().left().minWidth(UiTheme.size("col.long"));
                 VisLabel pts = new WrapLabel(format("dashboard_table_pts", row.points()));
                 pts.setColor(UiTheme.color(row.mine() ? "text.primary" : "text.secondary"));
                 rows.add(pts).right().padLeft(UiTheme.space("md"));
@@ -364,17 +367,17 @@ public class HomeScreenTable extends VisTable {
     private VisTable balanceCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_balance");
         BigDecimal balance = dashboard.getBalance();
-        line(card, Money.format(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
+        line(card, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
         // HOME-WIDGETS: two reading cues - the week's direction and wages against income (figures only on the dial)
         HomeDashboard.BalanceCue cue = dashboard.getBalanceCue();
         if (cue != null) {
             String trend = cue.trendSign() != 0 && GameOptions.showFigures() && cue.periodNet() != null
-                    ? format("stars_word_figure", text(cue.trendKey()), Money.format(cue.periodNet()))
+                    ? format("stars_word_figure", text(cue.trendKey()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(cue.periodNet()))
                     : text(cue.trendKey());
             line(card, trend, cue.trendSign() > 0 ? "state.positive"
                     : cue.trendSign() < 0 ? "state.negative" : "text.secondary");
             if (cue.wageBill() != null && cue.wageBill().signum() > 0 && GameOptions.showFigures()) {
-                line(card, format("dashboard_wage_bill", Money.format(cue.wageBill())), "text.secondary");
+                line(card, format("dashboard_wage_bill", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(cue.wageBill())), "text.secondary");
             }
             if (cue.wageKey() != null) {
                 line(card, text(cue.wageKey()),

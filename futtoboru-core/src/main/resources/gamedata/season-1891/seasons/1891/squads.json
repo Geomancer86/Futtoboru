@@ -1,0 +1,717 @@
+[
+  {
+    "club": "st-andrews-athletic-ar",
+    "ground": "montes-de-oca-barracas",
+    "players": [
+      "charles-douglas-moffatt-1870",
+      "alec-lamont-1865",
+      "fv-carter-1865",
+      "nc-penman-1865",
+      "william-a-waters-1865",
+      "f-francis-1865",
+      "alexander-buchanan-1865",
+      "wyke-smith-1865",
+      "john-younger-caldwell-1865",
+      "h-downes-1865",
+      "edward-morgan-1865",
+      "w-brown-st-andrews-1865",
+      "h-barnes-1865",
+      "james-buchanan-1865",
+      "andrew-edwards-1862",
+      "amos-king-1867"
+    ],
+    "notes": "Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "andrew-edwards-1862": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "amos-king-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "charles-douglas-moffatt-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alec-lamont-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fv-carter-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nc-penman-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-a-waters-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "f-francis-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alexander-buchanan-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "wyke-smith-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-younger-caldwell-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "h-downes-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "edward-morgan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "w-brown-st-andrews-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "h-barnes-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-buchanan-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "andrew-edwards-1862": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "amos-king-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30
+  },
+  {
+    "club": "old-caledonians",
+    "ground": "estacion-sola-barracas",
+    "players": [
+      "e-wilson-old-caledonians-1865",
+      "f-edmonds-1865",
+      "edward-reloar-gifford-1865",
+      "m-scott-1865",
+      "w-angus-1865",
+      "r-phillips-1865",
+      "r-smith-old-caledonians-1865",
+      "r-cordner-1865",
+      "h-white-1865",
+      "r-sutherland-1865",
+      "j-riggs-1865",
+      "w-gibson-old-caledonians-1865",
+      "j-clark-old-caledonians-1865",
+      "finnarty-1865",
+      "anthony-brown-1867",
+      "isaiah-brown-1865"
+    ],
+    "notes": "Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "anthony-brown-1867": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "isaiah-brown-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "e-wilson-old-caledonians-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "f-edmonds-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edward-reloar-gifford-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "m-scott-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "w-angus-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "r-phillips-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "r-smith-old-caledonians-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "r-cordner-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "h-white-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "r-sutherland-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "j-riggs-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "w-gibson-old-caledonians-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "j-clark-old-caledonians-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "finnarty-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "anthony-brown-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaiah-brown-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30
+  },
+  {
+    "club": "buenos-aires-and-rosario-railway",
+    "players": [
+      "frederick-archer-1865",
+      "jonas-edwards-1868",
+      "jacob-harris-1866",
+      "samuel-cook-1870",
+      "alfred-watson-1868",
+      "tom-hill-1867",
+      "edmund-davies-1861",
+      "moses-robinson-1868",
+      "daniel-james-1864",
+      "abel-phillips-1867",
+      "elias-harrison-1867",
+      "solomon-ward-1869",
+      "roger-thompson-1871",
+      "lawrence-lee-1867",
+      "josiah-thompson-1865",
+      "joseph-shaw-1865"
+    ],
+    "notes": "Only the league's top scorer is named. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "jonas-edwards-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jacob-harris-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "samuel-cook-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alfred-watson-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "tom-hill-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edmund-davies-1861": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "moses-robinson-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "daniel-james-1864": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "abel-phillips-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "elias-harrison-1867": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "solomon-ward-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roger-thompson-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "lawrence-lee-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "josiah-thompson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "joseph-shaw-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "frederick-archer-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jonas-edwards-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jacob-harris-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "samuel-cook-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfred-watson-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tom-hill-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edmund-davies-1861": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "moses-robinson-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "daniel-james-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "abel-phillips-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "elias-harrison-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "solomon-ward-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roger-thompson-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "lawrence-lee-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "josiah-thompson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-shaw-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30,
+    "ground": "buenos-aires-and-rosario-railway-ground"
+  },
+  {
+    "club": "buenos-aires-football-club",
+    "ground": "flores-old-ground",
+    "players": [
+      "robert-davies-1868",
+      "thomas-williams-1869",
+      "philip-cook-1864",
+      "griffith-james-1864",
+      "leonard-turner-1868",
+      "tom-brown-1870",
+      "squire-moore-1871",
+      "isaac-jones-1866",
+      "griffith-martin-1859",
+      "edmund-griffiths-1866",
+      "walter-thompson-1872",
+      "lawrence-shaw-1867",
+      "morgan-hill-1863",
+      "israel-phillips-1866",
+      "dennis-evans-1865",
+      "wilson-hill-1864"
+    ],
+    "notes": "ARG-PLAY-7: no man of the 1891 Buenos Aires F.C. is named on the cited pages; its home is given as Flores Old Ground (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "robert-davies-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "thomas-williams-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "philip-cook-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "griffith-james-1864": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "leonard-turner-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "tom-brown-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "squire-moore-1871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "isaac-jones-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "griffith-martin-1859": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "edmund-griffiths-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "walter-thompson-1872": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "lawrence-shaw-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "morgan-hill-1863": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "israel-phillips-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-evans-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "wilson-hill-1864": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "robert-davies-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "thomas-williams-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "philip-cook-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "griffith-james-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "leonard-turner-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tom-brown-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "squire-moore-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaac-jones-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "griffith-martin-1859": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edmund-griffiths-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "walter-thompson-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "lawrence-shaw-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "morgan-hill-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "israel-phillips-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-evans-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "wilson-hill-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30
+  },
+  {
+    "club": "belgrano-football-club",
+    "ground": "highfield-belgrano",
+    "players": [
+      "ambrose-johnson-1866",
+      "michael-robinson-1871",
+      "nathaniel-cooper-1869",
+      "ellis-thompson-1864",
+      "wilson-carter-1871",
+      "wilson-phillips-1869",
+      "peter-hall-1861",
+      "edgar-turner-1866",
+      "luke-shaw-1866",
+      "john-cook-1870",
+      "abraham-bennett-1869",
+      "peter-parker-1871",
+      "tom-turner-1865",
+      "jonas-griffiths-1869",
+      "frederic-clarke-1866",
+      "peter-hughes-1867"
+    ],
+    "notes": "ARG-PLAY-7: no man of Belgrano F.C. is named on the cited pages; its field Highfield (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "ambrose-johnson-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "michael-robinson-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nathaniel-cooper-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ellis-thompson-1864": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "wilson-carter-1871": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "wilson-phillips-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "peter-hall-1861": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "edgar-turner-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luke-shaw-1866": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-cook-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "abraham-bennett-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "peter-parker-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "tom-turner-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jonas-griffiths-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frederic-clarke-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "peter-hughes-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ambrose-johnson-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "michael-robinson-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nathaniel-cooper-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ellis-thompson-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "wilson-carter-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "wilson-phillips-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "peter-hall-1861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edgar-turner-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luke-shaw-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-cook-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "abraham-bennett-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "peter-parker-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tom-turner-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonas-griffiths-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "frederic-clarke-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "peter-hughes-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30
+  }
+]

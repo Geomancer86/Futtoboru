@@ -62,6 +62,25 @@ public class Person implements Serializable {
      * optional in saves (null reads as empty); see {@code engine/jobs/FameLog}.
      */
     private List<String> fameLog;
+
+    /** TRF-03: the bars laid on him (an SFA ban, later strike, outlaw and defector bans); optional in saves (null: none) */
+    private List<PersonBar> bars;
+
+    /**
+     * TRF-12: the country (a data id) he lives in and the day he arrived there, set when he moves to a club abroad (the
+     * residency clock of {@code engine/recruitment/Residency}); optional in saves (null: he has always lived where he
+     * plays, the clock is not running).
+     */
+    private String residentIn;
+    private LocalDateTime residentSince;
+
+    /**
+     * TRF-15: the country (a data id) whose national side he was lost to, and the day: a strict amateur of that body
+     * who turned professional abroad ({@code engine/recruitment/StateFootball#turnedPro}); optional in saves (null:
+     * never lost). The national side's call-ups read it ({@code engine/internationals/CallUps}).
+     */
+    private String amateurLostTo;
+    private LocalDateTime amateurLostSince;
     
     /**
      * Job Applications (v1.0)
@@ -108,6 +127,22 @@ public class Person implements Serializable {
     private Integer retirementLetter;
     /** CAREER-12: since when he has had no post (first seen); optional */
     private LocalDateTime joblessSince;
+
+    /**
+     * MGR-03b (D73, MANAGER_CAREER §6): the title his engagement as a club's top post names, a ladder rung
+     * ({@code secretary}, {@code secretary-manager}, {@code manager}): his club's rung when he took the post (an old
+     * save's {@code manager} loads as {@code secretary-manager}). It changes only by a new engagement (MGR-07's letter
+     * later). Optional: null for a man who never held a top post.
+     */
+    private String contractTitle;
+
+    public String getContractTitle() {
+        return contractTitle;
+    }
+
+    public void setContractTitle(String contractTitle) {
+        this.contractTitle = contractTitle;
+    }
 
     public Long getPredecessorId() {
         return predecessorId;
@@ -507,5 +542,54 @@ public class Person implements Serializable {
             honours = new ArrayList<>();
         }
         return honours;
+    }
+
+    /** TRF-03: the bars laid on him, oldest first (see {@code engine/recruitment/Bars}) */
+    public List<PersonBar> getBars() {
+        if (bars == null) {
+            bars = new ArrayList<>();
+        }
+        return bars;
+    }
+
+    /** @return true when he carries any bar at all, without making the list */
+    public boolean hasBars() {
+        return bars != null && !bars.isEmpty();
+    }
+
+    /** TRF-12: the country he lives in since {@link #getResidentSince()}; null when no move abroad set it */
+    public String getResidentIn() {
+        return residentIn;
+    }
+
+    public void setResidentIn(String residentIn) {
+        this.residentIn = residentIn;
+    }
+
+    /** TRF-12: the day he arrived in {@link #getResidentIn()}; null when no move abroad set it */
+    public LocalDateTime getResidentSince() {
+        return residentSince;
+    }
+
+    public void setResidentSince(LocalDateTime residentSince) {
+        this.residentSince = residentSince;
+    }
+
+    /** TRF-15: the national side he was lost to by turning professional abroad (a country data id), or null */
+    public String getAmateurLostTo() {
+        return amateurLostTo;
+    }
+
+    public void setAmateurLostTo(String amateurLostTo) {
+        this.amateurLostTo = amateurLostTo;
+    }
+
+    /** TRF-15: the day he was lost to {@link #getAmateurLostTo()}; null when never lost */
+    public LocalDateTime getAmateurLostSince() {
+        return amateurLostSince;
+    }
+
+    public void setAmateurLostSince(LocalDateTime amateurLostSince) {
+        this.amateurLostSince = amateurLostSince;
     }
 }

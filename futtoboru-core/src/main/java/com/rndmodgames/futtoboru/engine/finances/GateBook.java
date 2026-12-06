@@ -105,8 +105,8 @@ public final class GateBook {
         minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
         long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));
         int days = (int) Math.min(SELLING_DAYS, until + 1);
-        BigDecimal admission = ClubEconomy.pounds(GatePrice.matchPence(home, economy, match))
-                .multiply(BigDecimal.valueOf(ExhibitionGate.admissionFactorOf(match))); // E-05: admission x2
+        // FIX-ECORATE: the very price the sale charges (ECO-12's table from 1946, E-05, PRESS-01)
+        BigDecimal admission = GatePrice.salePounds(home, economy, match, day);
         // GATE-02: the season-ticket holders pass a League gate free, so that many fewer pay on the days left
         int holders = SeasonTickets.holdersAt(home, match);
         int free = holders <= 0 ? 0 : (int) Math.round((double) holders * days / SELLING_DAYS);

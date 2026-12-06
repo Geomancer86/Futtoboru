@@ -249,6 +249,20 @@ public class Player implements Serializable {
         this.faBanUntil = faBanUntil;
     }
 
+    /**
+     * TRF-15: a defector's bar (FIFA's, on a man who left a body without its leave); he cannot play until the end of
+     * the day before this one. The bar itself, with its why line, is on his person ({@code PersonBar}). Optional in saves.
+     */
+    private java.time.LocalDateTime defectorBarUntil;
+
+    public java.time.LocalDateTime getDefectorBarUntil() {
+        return defectorBarUntil;
+    }
+
+    public void setDefectorBarUntil(java.time.LocalDateTime defectorBarUntil) {
+        this.defectorBarUntil = defectorBarUntil;
+    }
+
     /** MOR-02: the day his spirits first fell under the low line, still under it; null when not low. Optional in saves. */
     private java.time.LocalDateTime lowSince;
 
@@ -733,14 +747,19 @@ public class Player implements Serializable {
         this.gentlemanAmateur = gentlemanAmateur ? Boolean.TRUE : null;
     }
 
-    /** SCOT-PRO: barred by the SFA (went south as a professional before 1893): no Scottish club, no Scotland cap. Optional in saves. */
+    /**
+     * SCOT-PRO (legacy): the old single SFA flag, read only from saves written before TRF-03. Load turns it into one SFA
+     * bar on his person ({@code Bars.migrate}) and clears it; nothing else reads it. Optional in saves.
+     */
     private Boolean sfaBanned;
 
-    public boolean isSfaBanned() {
+    /** @return the legacy flag as read from an old save (TRF-03 migration only) */
+    public boolean legacySfaBanned() {
         return Boolean.TRUE.equals(sfaBanned);
     }
 
-    public void setSfaBanned(boolean sfaBanned) {
+    /** Sets or clears the legacy flag (the migration clears it; tests set it to stand for an old save). */
+    public void setLegacySfaBanned(boolean sfaBanned) {
         this.sfaBanned = sfaBanned ? Boolean.TRUE : null;
     }
 }

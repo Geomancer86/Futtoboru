@@ -30,7 +30,7 @@ public class EmptyState extends VisTable {
         defaults().left();
         add(Cards.heading(title, "subheading")).left().row();
         if (why != null && !why.isBlank()) {
-            add(Cards.prose(why, "text.secondary")).left().width(UiTheme.size("text.wrap"))
+            add(Cards.prose(why, "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                     .padTop(UiTheme.space("xs")).row();
         }
         if (action != null && onPick != null) {

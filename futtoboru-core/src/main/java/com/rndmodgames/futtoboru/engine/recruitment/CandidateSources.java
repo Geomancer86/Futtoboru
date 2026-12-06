@@ -34,7 +34,8 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -174,18 +175,26 @@ public final class CandidateSources {
         }
     }
 
+    /**
+     * MGR-09: the chance a letter comes from beyond the club's own pool: {@link #LETTER_ELSEWHERE}, widened by a chief
+     * scout (the same draw, so a club without one is as before)
+     */
+    public static double elsewhereChance(SaveGame game, Club club) {
+        return Math.min(1, LETTER_ELSEWHERE * com.rndmodgames.futtoboru.engine.jobs.StaffPosts.reachFactor(game, club));
+    }
+
     /** the club's own pool, else (now and then) a region the secretary knows or a Scottish one */
     private static String letterRegion(SaveGame game, Club club, RandomSource rng) {
         PoolRegion own = CandidatePools.regionOf(club);
         double u = rng.nextDouble();
         double v = rng.nextDouble();
         int pick = rng.nextInt(1 << 16);
-        if (own != null && u >= LETTER_ELSEWHERE) {
+        if (own != null && u >= elsewhereChance(game, club)) {
             return own.dataId();
         }
         List<String> regions = new ArrayList<>();
         boolean scottishClub = own != null && SCOTLAND.equals(own.country());
-        for (PoolRegion r : data().getPools().values()) {
+        for (PoolRegion r : CandidatePools.regions(game)) { // ARG-POOL: the regions this career builds
             boolean scottish = SCOTLAND.equals(r.country());
             if (r != own && (v < LETTER_SCOTTISH ? scottish && !scottishClub : !scottish)) {
                 regions.add(r.dataId());
@@ -270,13 +279,13 @@ public final class CandidateSources {
 
     /** BUG-06: the club's balance once {@code pence} is paid (it may be negative) */
     public static BigDecimal balanceAfter(Club club, int pence) {
-        BigDecimal balance = club != null && club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         return balance.subtract(Shortlists.pounds(pence));
     }
 
     private static BigDecimal facilityOf(Club club) {
         return club.getBudget() != null && club.getBudget().getFacilityLimit() != null
-                ? club.getBudget().getFacilityLimit() : BigDecimal.ZERO;
+                ? com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club, club.getBudget().getFacilityLimit()) : BigDecimal.ZERO;
     }
 
     /**
@@ -399,7 +408,7 @@ public final class CandidateSources {
         }
         Newspaper paper = aiPaper(club, now, root.fork("recruit:src:ai-advert-for:" + clubKey(club) + ":"
                 + now.toLocalDate()));
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         if (paper == null || balance.compareTo(Shortlists.pounds(paper.costPence())) < 0) {
             return null;
         }

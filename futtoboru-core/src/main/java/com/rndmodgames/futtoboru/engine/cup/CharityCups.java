@@ -64,6 +64,8 @@ public final class CharityCups {
     static final int DEBT_LEVEL = 2;
     /** The weeks after the first round an AI club's fixtures are counted for congestion. */
     static final int CONGESTION_DAYS = 28;
+    /** How far past a round's base day the draw looks for a day all its clubs are free (FIX-DEVREDS). */
+    static final int MAX_SEARCH_DAYS = 366;
 
     private CharityCups() {
     }
@@ -381,8 +383,11 @@ public final class CharityCups {
             if (previous != null && base.isBefore(previous.plusDays(3))) {
                 base = previous.plusDays(3);
             }
+            // FIX-DEVREDS (D31): the search used to stop after 21 days and then book the round on its base day anyway,
+            // a double booking for every club busy there. It now runs on to the first day all the clubs are free (the
+            // summer is empty, so a day is always found well within a year).
             LocalDate pick = null;
-            for (int offset = 0; offset < 21 && pick == null; offset++) {
+            for (int offset = 0; offset < MAX_SEARCH_DAYS && pick == null; offset++) {
                 LocalDate d = base.plusDays(offset);
                 if (d.getDayOfWeek() != DayOfWeek.SUNDAY && allFree(game, clubs, d)) {
                     pick = d;
@@ -390,6 +395,8 @@ public final class CharityCups {
             }
             if (pick == null) {
                 pick = base;
+                Log.warn(Log.ENGINE_CUP, "CharityCups", "no free day for a round within " + MAX_SEARCH_DAYS
+                        + " days of " + base + ": booked on it");
             }
             out.add(pick.atTime(SeasonCalendar.KICK_OFF));
             previous = pick;
@@ -463,16 +470,19 @@ public final class CharityCups {
         rec.getBooked().add(match.getId());
         Rules rules = CharityCupData.rules(data, rec.getSeason());
         BigDecimal cost = ClubEconomy.pounds(rules.expensePence());
-        home.setClubBalance(home.getClubBalance().subtract(cost));
-        home.setSeasonExpenditure(home.getSeasonExpenditure().add(cost));
-        home.setMonthExpenditure(home.getMonthExpenditure().add(cost));
+        // ECO-06: the club books its costs in its own money; the charity's record keeps engine pounds
+        // FIX-ECOSEASON (D31): booked as a match-day record too, not only off the balance (the books explain it)
+        LocalDateTime at = game.getGameDate() != null ? game.getGameDate() : match.getMatchDateTime();
+        BigDecimal booked = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, cost);
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(home, booked, at,
+                com.rndmodgames.futtoboru.data.ClubExpenses::setMatchdayExpenses);
         rec.setExpenses(rec.getExpenses().add(cost));
         // DEPTH-TICKETS: the season-ticket holders the perk let in free are paid for by the club, to the charity
         BigDecimal holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.charityDue(game, home, match);
         if (holders.signum() > 0) {
-            home.setClubBalance(home.getClubBalance().subtract(holders));
-            home.setSeasonExpenditure(home.getSeasonExpenditure().add(holders));
-            home.setMonthExpenditure(home.getMonthExpenditure().add(holders));
+            BigDecimal paid = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, holders);
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pay(home, paid, at,
+                    com.rndmodgames.futtoboru.data.ClubExpenses::setMatchdayExpenses);
             rec.setRaised(rec.getRaised().add(holders));
         }
         Club mine = game.getCurrentClub();

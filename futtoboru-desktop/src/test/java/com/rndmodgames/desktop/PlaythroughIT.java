@@ -24,7 +24,8 @@ import org.junit.jupiter.api.Test;
 @Tag("smoke")
 class PlaythroughIT {
 
-    private static final long TIMEOUT_MINUTES = 20;
+    /** a season tour (ARG-PLAYTOUR) plays months: -Dfuttoboru.playthrough.timeoutMinutes sets both this and the tour's */
+    private static final long TIMEOUT_MINUTES = Long.getLong("futtoboru.playthrough.timeoutMinutes", 20L);
 
     @Test
     void aPlayerStartsBothWaysGetsAJobAndWatchesTheFirstMatch() throws IOException, InterruptedException {
@@ -38,9 +39,21 @@ class PlaythroughIT {
         File testClasses = new File(module, "target/test-classes");
 
         String java = System.getProperty("java.home") + File.separator + "bin" + File.separator + "java";
-        ProcessBuilder builder = new ProcessBuilder(java, "-cp",
-                testClasses.getAbsolutePath() + File.pathSeparator + jar.getAbsolutePath(),
-                PlaythroughTour.class.getName());
+        java.util.List<String> command = new java.util.ArrayList<>();
+        command.add(java);
+        // ARG-PLAYTOUR: the tour's -Dfuttoboru.playthrough.* (start season, club, until, seed...) go to its JVM
+        for (String name : System.getProperties().stringPropertyNames()) {
+            if (name.startsWith(SeasonTourPlan.PREFIX)) {
+                command.add("-D" + name + "=" + System.getProperty(name));
+            }
+        }
+        if (System.getProperty(SeasonTourPlan.REPORT_DIR) == null) {
+            command.add("-D" + SeasonTourPlan.REPORT_DIR + "=" + new File(module, "target/playthrough").getAbsolutePath());
+        }
+        command.add("-cp");
+        command.add(testClasses.getAbsolutePath() + File.pathSeparator + jar.getAbsolutePath());
+        command.add(PlaythroughTour.class.getName());
+        ProcessBuilder builder = new ProcessBuilder(command);
         builder.directory(module.getAbsoluteFile().getParentFile()); // the repo root, as run-game does
         builder.redirectErrorStream(true);
         File log = new File(module, "target/playthrough.log");

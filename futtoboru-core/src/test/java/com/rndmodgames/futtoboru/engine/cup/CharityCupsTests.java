@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.cup.CharityCupData.Def;
 import com.rndmodgames.futtoboru.engine.cup.CharityCupData.Rules;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.engine.fans.Supporters;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
@@ -247,6 +248,28 @@ class CharityCupsTests extends BaseTest {
         }
     }
 
+    /** FIX-DEVREDS: a club busy every day for over three weeks pushed the round onto its base day, a double booking. */
+    @Test
+    void aRoundWaitsPastALongBusySpellInsteadOfDoubleBooking() {
+        Club busyClub = world.club(1);
+        for (int d = 0; d < 30; d++) {
+            Match m = new Match();
+            m.setId(world.game.getIdAllocator().nextId());
+            m.setMatchType(Match.FRIENDLY_MATCH);
+            m.setHomeClubId(busyClub.getId());
+            m.setAwayClubId(world.club(2).getId());
+            m.setMatchDateTime(FIRST.plusDays(d).atTime(15, 0));
+            busyClub.getScheduledMatches().add(m);
+        }
+        List<Long> clubs = List.of(world.club(0).getId(), busyClub.getId());
+        List<LocalDateTime> dates = CharityCups.roundDates(world.game, clubs, FIRST, 2, 7);
+        assertEquals(FIRST.plusDays(30), dates.get(0).toLocalDate(), "the first day the busy club is free");
+        assertTrue(dates.get(1).toLocalDate().isAfter(dates.get(0).toLocalDate().plusDays(2)), "rounds apart");
+        for (LocalDateTime d : dates) {
+            assertTrue(SeasonCalendar.isFree(world.game, busyClub.getId(), d.toLocalDate()), "never on a busy day: " + d);
+        }
+    }
+
     @Test
     void tooFewClubsAndTheCupIsNotHeld() {
         for (int i = 1; i < 6; i++) { // every AI club in debt
@@ -293,6 +316,14 @@ class CharityCupsTests extends BaseTest {
         assertEquals(0, balance.subtract(cost).compareTo(home.getClubBalance()), "the home club pays its costs");
         CharityCups.afterMatch(world.game, null, messages, tie, home, away);
         assertEquals(0, balance.subtract(cost).compareTo(home.getClubBalance()), "once");
+        // FIX-ECOSEASON (D31): the cost has its record in the books, once
+        BigDecimal booked = BigDecimal.ZERO;
+        for (com.rndmodgames.futtoboru.data.ClubExpenses e : home.getExpensesHistory()) {
+            if (e.getMatchdayExpenses() != null) {
+                booked = booked.add(e.getMatchdayExpenses());
+            }
+        }
+        assertEquals(0, cost.compareTo(booked), "the costs are booked as a match-day record");
         assertEquals(0, cost.compareTo(rec.getExpenses()));
         // an ordinary match: nothing taken for charity
         Match league = world.leagueMatch(world.club(0), world.club(1));

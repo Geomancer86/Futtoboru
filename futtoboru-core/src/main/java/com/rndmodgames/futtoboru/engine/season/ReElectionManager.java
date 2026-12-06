@@ -308,7 +308,7 @@ public class ReElectionManager {
 
     /** LG-1892h: true unless the club owes more than {@link #INSOLVENT_DEBT} (1892: St George's did not apply). */
     static boolean solvent(Club club) {
-        return club.getClubBalance() == null || club.getClubBalance().compareTo(INSOLVENT_DEBT.negate()) >= 0;
+        return club.getClubBalance() == null || com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).compareTo(INSOLVENT_DEBT.negate()) >= 0;
     }
 
     /**
@@ -463,8 +463,8 @@ public class ReElectionManager {
             }
             ReElectionRule r = rules.apply(l);
             if (r != null && r.getAfterCompetition() != null
-                    && (r.getAfterCompetition().equals(id) || (id == null && Leagues.isFootballLeague(save(), league)
-                            && Leagues.FOOTBALL_LEAGUE.equals(r.getAfterCompetition())))) {
+                    && (r.getAfterCompetition().equals(id) || (id == null && Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)
+                            && Pyramids.tops(Leagues.ENGLAND_FL).contains(r.getAfterCompetition())))) {
                 return l;
             }
         }
@@ -572,7 +572,7 @@ public class ReElectionManager {
             Club c = save().getClubById(id);
             return c != null && !Leagues.lists(league, c);
         });
-        boolean lower = !Leagues.isFootballLeague(save(), league);
+        boolean lower = !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL);
         if (lower) {
             vote.getApplicantIds().removeIf(id -> {
                 Club c = save().getClubById(id);
@@ -653,7 +653,7 @@ public class ReElectionManager {
         if (save() == null || save().getAllClubs() == null) {
             return new ArrayList<>();
         }
-        boolean lower = !Leagues.isFootballLeague(save(), league);
+        boolean lower = !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL);
         int year = bandYear();
         for (Club c : save().getAllClubs()) {
             if (c == null || c.getId() == null || members.contains(c.getId()) || out.containsKey(c.getId())) {
@@ -834,7 +834,11 @@ public class ReElectionManager {
             Club in = clubs.get(id);
             if (in != null && !vote.getRetiringIds().contains(id)) {
                 Leagues.join(save(), league, in); // ALL-01a: the one-league rule, it leaves any other league
-                Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", in.getName() + " elected to " + league.getName());
+                // FIX-FULLSEASON (D31): elected after the rollover, it signs the men its League band needs
+                int signed = com.rndmodgames.futtoboru.engine.contracts.ContractManager.topUpJoiningClub(save(), in,
+                        now.toLocalDate(), game.random().fork("reelection:join:" + season.getId()));
+                Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", in.getName() + " elected to " + league.getName()
+                        + (signed > 0 ? "; signed " + signed + " men for its League side" : ""));
             }
         }
 
@@ -866,7 +870,7 @@ public class ReElectionManager {
      */
     public ExpansionCampaign.Field campaignField(LocalDate today) {
         SaveGame s = save();
-        League league = s != null ? Leagues.footballLeague(s) : null;
+        League league = s != null ? Leagues.topOf(s, Leagues.ENGLAND_FL) : null;
         if (league == null || today == null || league.isLapsed() || Leagues.byDataId(s, SecondDivision.DATA_ID) != null) {
             return null;
         }
@@ -1061,7 +1065,7 @@ public class ReElectionManager {
         double gates = gates(club, season);
         double strength = strength(club);
         double money = club.getClubBalance() == null ? 0.0
-                : Math.max(0.0, Math.min(1.0, club.getClubBalance().doubleValue() / 1000.0));
+                : Math.max(0.0, Math.min(1.0, com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).doubleValue() / 1000.0));
         double bonus = member ? MEMBER_BONUS : other != null ? ALLIANCE_BONUS : 0.0;
         return new Parts(record, gates, strength, money, bonus, other);
     }
@@ -1069,7 +1073,7 @@ public class ReElectionManager {
     /** ALL-01d: the other league an applicant to the Football League plays in (the Alliance), or null. */
     private League otherLeague(Club club, League league) {
         SaveGame save = save();
-        if (save == null || league == null || !Leagues.isFootballLeague(save, league)) {
+        if (save == null || league == null || !Leagues.isTopOf(save, league, Leagues.ENGLAND_FL)) {
             return null;
         }
         League other = Leagues.of(save, club);
@@ -1209,7 +1213,7 @@ public class ReElectionManager {
             return rule;
         }
         boolean second = SecondDivision.DATA_ID.equals(dataId);
-        if (!second && !Leagues.FOOTBALL_LEAGUE.equals(dataId)) {
+        if (!second && !Pyramids.tops(Leagues.ENGLAND_FL).contains(dataId)) { // C2-05a: the pyramid's top
             return rule;
         }
         Integer places = second && era.has(SecondDivision.REELECTION)
@@ -1226,11 +1230,21 @@ public class ReElectionManager {
         if (SecondDivision.DATA_ID.equals(dataId)) {
             return secondDivisionSize(EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
         }
-        if (!Leagues.isFootballLeague(save(), league)) {
-            return null;
+        if (!Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
+            return expandFromPyramid(dataId, day.getYear());
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
         return era.has(TOP_DIVISION_CLUBS) ? era.getInt(TOP_DIVISION_CLUBS) : null;
+    }
+
+    /**
+     * C2-09: any other division's size for the season starting in {@code year}: its pyramid's {@code expand}
+     * ({@code targetSize}), or null (no rule: its size stays). The meeting's vote fills the new chairs (LG-14).
+     */
+    static Integer expandFromPyramid(String dataId, int year) {
+        String pyramid = Pyramids.ofDivision(dataId);
+        Integer level = Pyramids.levelOf(pyramid, dataId);
+        return level == null ? null : PyramidSeason.expandTarget(Pyramids.links(pyramid), level, year, null);
     }
 
     /**
@@ -1255,7 +1269,7 @@ public class ReElectionManager {
     /** LG-1892b: the Football League's Second Division and Cup-holder rule on a day; none when the era says nothing. */
     private Divisions divisionsFromEra(League league, LocalDate day) {
         String dataId = dataIdOf(league);
-        if (dataId == null || day == null || !Leagues.isFootballLeague(save(), league)) {
+        if (dataId == null || day == null || !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
             return Divisions.NONE;
         }
         return divisionsOf(EraRules.at(day, dataId));
@@ -1323,7 +1337,7 @@ public class ReElectionManager {
 
     private Message callMessage(League league, CompetitionEdition season, ReElection vote) {
         // ALL-01c: another league's call names its own meeting, and the chairs it has empty
-        boolean fl = Leagues.isFootballLeague(save(), league);
+        boolean fl = Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL);
         int vacant = vote.getPlaces() - vote.getRetiringIds().size() - vote.getExtraPlaces();
         String text = (vote.getRetiringIds().isEmpty() ? ""
                 : LanguageModLoader.format(fl ? "msg_reelection_call_text" : "msg_reelection_call_text_own",

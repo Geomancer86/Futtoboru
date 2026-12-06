@@ -1,0 +1,169 @@
+[
+  {
+    "id": "argentine-primera-division",
+    "country": "argentina",
+    "resource": "foreign/argentina.csv",
+    "calendar": "CY",
+    "firstYear": 1893,
+    "detail": "scores",
+    "textKey": "foreign_argentina_name",
+    "depth": [
+      {
+        "from": "1893",
+        "depth": "digest",
+        "confidence": "placeholder",
+        "notes": "C2-16: a digest of this resource in every career that does not hold the league; C2-15/C2-18 make it full (D72 T1)"
+      }
+    ],
+    "notes": "ARG-AI: real seasons from the resource, generated after its last year (D65); W65-05 manifest"
+  },
+  {
+    "id": "uruguayan-primera-division",
+    "country": "uruguay",
+    "resource": "foreign/uruguayan-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1900,
+    "detail": "scores",
+    "textKey": "foreign_uruguayan-primera-division_name",
+    "data": [
+      "uruguay"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "paraguayan-primera-division",
+    "country": "paraguay",
+    "resource": "foreign/paraguayan-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1906,
+    "detail": "scores",
+    "textKey": "foreign_paraguayan-primera-division_name",
+    "data": [
+      "paraguay"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "peruvian-primera-division",
+    "country": "peru",
+    "resource": "foreign/peruvian-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1912,
+    "detail": "scores",
+    "textKey": "foreign_peruvian-primera-division_name",
+    "data": [
+      "peru"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "chilean-primera-division",
+    "country": "chile",
+    "resource": "foreign/chilean-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1933,
+    "detail": "scores",
+    "textKey": "foreign_chilean-primera-division_name",
+    "data": [
+      "chile-pro"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "guayaquil-amateur-championship",
+    "country": "ecuador",
+    "resource": "foreign/guayaquil-amateur-championship.csv",
+    "calendar": "CY",
+    "firstYear": 1936,
+    "detail": "scores",
+    "textKey": "foreign_guayaquil-amateur-championship_name",
+    "data": [
+      "ecuador"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "liga-mexicana-de-football-amateur-association",
+    "country": "mexico",
+    "resource": "foreign/liga-mexicana-de-football-amateur-association.csv",
+    "calendar": "AM",
+    "firstYear": 1902,
+    "detail": "scores",
+    "textKey": "foreign_liga-mexicana-de-football-amateur-association_name",
+    "data": [
+      "mexico"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "la-paz-football-association-championship",
+    "country": "bolivia",
+    "resource": "foreign/la-paz-football-association-championship.csv",
+    "calendar": "CY",
+    "firstYear": 1914,
+    "detail": "scores",
+    "textKey": "foreign_la-paz-football-association-championship_name",
+    "data": [
+      "bolivia"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "venezuelan-primera-division",
+    "country": "venezuela",
+    "resource": "foreign/venezuelan-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1931,
+    "detail": "scores",
+    "textKey": "foreign_venezuelan-primera-division_name",
+    "data": [
+      "venezuela"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "colombian-primera-division",
+    "country": "colombia",
+    "resource": "foreign/colombian-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1948,
+    "detail": "scores",
+    "textKey": "foreign_colombian-primera-division_name",
+    "data": [
+      "colombia"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "campeonato-paulista",
+    "country": "brazil",
+    "resource": "foreign/campeonato-paulista.csv",
+    "calendar": "CY",
+    "firstYear": 1902,
+    "detail": "scores",
+    "textKey": "foreign_campeonato-paulista_name",
+    "data": [
+      "sao-paulo",
+      "sao-paulo-lpf",
+      "sao-paulo-apea"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "campeonato-carioca",
+    "country": "brazil",
+    "resource": "foreign/campeonato-carioca.csv",
+    "calendar": "CY",
+    "firstYear": 1906,
+    "detail": "scores",
+    "textKey": "foreign_campeonato-carioca_name",
+    "data": [
+      "rio",
+      "rio-amea",
+      "rio-lfrj",
+      "rio-lcf",
+      "rio-fmd"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  }
+]

@@ -24,6 +24,12 @@ public class League implements Serializable {
     private String name;
     private Integer level;
     /**
+     * C2-05a (D73): the id of the pyramid (pyramids.json, {@code england-fl}) the league is a division of, or null for
+     * a league outside every pyramid (the Alliance, the Scottish League until its pyramid is data). Additive save
+     * field: null in an older save ({@code Leagues.pyramidOf} then reads it from the league's data id).
+     */
+    private String pyramidId;
+    /**
      * LG-1892e: the year the league lapsed (the Alliance absorbed by the League's Second Division in 1892), or null
      * while it plays. A lapsed league keeps its history but has no clubs, seasons or meetings. Additive save field.
      */
@@ -109,6 +115,14 @@ public class League implements Serializable {
 
     public void setCountry(Country country) {
         this.country = country;
+    }
+
+    public String getPyramidId() {
+        return pyramidId;
+    }
+
+    public void setPyramidId(String pyramidId) {
+        this.pyramidId = pyramidId;
     }
 
     public Integer getLevel() {

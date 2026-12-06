@@ -39,6 +39,9 @@ class OfficialsHistoryLayoutTest extends ScreenHarness {
         save = NewGameFixture.newGame(application);
         // a career begun in 1893: the seasons before it are history, with the real officials of each
         save.setGameStartDate(LocalDateTime.of(1893, 1, 1, 9, 0));
+        // FIX-UXWALK: and today is in 1893 too (since PACK-AR93 a reference season is history only once it has ended
+        // on the career's current date; the new game's date is still 1888, so no season had ended)
+        save.setGameDate(save.getGameStartDate());
     }
 
     @Test

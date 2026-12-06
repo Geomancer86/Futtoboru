@@ -256,7 +256,16 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new WrapLabel(retired)).left();
             infoTable.row();
         }
-        
+        // TRF-03: a bar on the man says who laid it, since when and why
+        java.util.List<String> bars = PlayerDetailData.barLines(currentPlayer, futtoboru.getSession().getGame().getGameDate());
+        if (!bars.isEmpty()) {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("trf03_bars_label"))).left().width(UiTheme.size("col.label"));
+            WrapLabel barsLabel = new WrapLabel(String.join("\n", bars));
+            barsLabel.setColor(UiTheme.color("state.injured"));
+            infoTable.add(barsLabel).left().growX();
+            infoTable.row();
+        }
+
         // G-02: fit, or the injury with the days left and the day he is back
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_fitness"))).left().width(UiTheme.size("col.label"));
         com.rndmodgames.futtoboru.engine.injuries.Availability.Status fitness =
@@ -449,22 +458,33 @@ public class PlayerDetailScreenTable extends VisTable {
                 contractTable.add(new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(
                         contract.getSeason()))).left();
                 contractTable.row();
+                if (contract.getTermSeasons() > 1 || !contract.endsWith(contract.getSeason())) {
+                    // TRF-04: a multi-season engagement: its term, its last season and the seasons left
+                    contractTable.add(Cards.dim(LanguageModLoader.getValue("trf04_player_term"))).left().width(UiTheme.size("col.label"));
+                    VisLabel term = new WrapLabel(LanguageModLoader.format("trf04_player_term_value",
+                            com.rndmodgames.localization.GameFormat.plural("trf04_seasons", contract.getTermSeasons()),
+                            com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(contract.getLastSeason()),
+                            com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.leftLine(contract, contract.getSeason())));
+                    term.setName("contract-term");
+                    contractTable.add(term).left();
+                    contractTable.row();
+                }
             }
 
             if (contract.isAmateur()) {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));
                 contractTable.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(new WrapLabel(LanguageModLoader.format("player_amateur_expenses",
-                        com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getWeeklyExpenses()))), "player_amateur_expenses")).left();
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(contract, contract.getWeeklyExpenses()))), "player_amateur_expenses")).left();
                 contractTable.row();
             } else {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));
                 contractTable.add(new WrapLabel(LanguageModLoader.format("player_wage_in_season",
-                        com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getWeeklyWage())))).left();
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(contract, contract.getWeeklyWage())))).left();
                 contractTable.row();
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_summer_pay"))).left().width(UiTheme.size("col.label"));
                 contractTable.add(new WrapLabel(contract.hasSummerPay()
                         ? LanguageModLoader.format("player_summer_pay_weekly",
-                                com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getSummerWage()))
+                                com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(contract, contract.getSummerWage()))
                         : LanguageModLoader.getValue("player_summer_pay_none"))).left();
                 contractTable.row();
             }
@@ -683,7 +703,8 @@ public class PlayerDetailScreenTable extends VisTable {
         VisTextButton release = new VisTextButton(LanguageModLoader.getValue("release_button"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(release, "tip_ux_release");
         String reason = why != null ? LanguageModLoader.getValue(why)
-                : com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.whyNot(mine, pence);
+                : com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.whyNot(mine,
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(mine, pence)); // ECO-11
         release.setDisabled(reason != null);
         release.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
@@ -692,7 +713,8 @@ public class PlayerDetailScreenTable extends VisTable {
                     return;
                 }
                 com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.releaseMidSeason(release.getStage(), mine,
-                        man.getPerson().getName() + " " + man.getPerson().getLastname(), pence, () -> {
+                        man.getPerson().getName() + " " + man.getPerson().getLastname(),
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(mine, pence), () -> {
                             com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.release(save, mine, man,
                                     save.getGameDate(), true);
                             // HL-B3b: he is no longer ours (no contract to look up): the squad, not his page again
@@ -732,7 +754,7 @@ public class PlayerDetailScreenTable extends VisTable {
         String why = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.whyNot(save, mine, man,
                 save.getGameDate().toLocalDate()); // RULE-WAGE: also the League's maximum wage
         VisTextButton terms = new VisTextButton(LanguageModLoader.format("terms_button",
-                com.rndmodgames.futtoboru.engine.finances.Money.format(
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(
                         com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(newPence))));
         terms.setDisabled(why != null);
         terms.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
@@ -787,7 +809,7 @@ public class PlayerDetailScreenTable extends VisTable {
             final boolean semi = terms.semi();
             VisTextButton b = new VisTextButton(LanguageModLoader.format(
                     semi ? "turnpro_button_semi" : "turnpro_button_pro",
-                    com.rndmodgames.futtoboru.engine.finances.Money.format(terms.weekly())));
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(terms.weekly())));
             b.setDisabled(why != null || terms.weekly().signum() <= 0);
             b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
@@ -1227,7 +1249,7 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new WrapLabel(LanguageModLoader.getValue("player_bio"))).left().top().width(UiTheme.size("col.label"));
             VisLabel bio = new WrapLabel(h.bio);
             bio.setWrap(true);
-            infoTable.add(bio).left().width(UiTheme.size("text.wrap.narrow"));
+            infoTable.add(bio).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         }
     }
 
@@ -1313,7 +1335,8 @@ public class PlayerDetailScreenTable extends VisTable {
         field.setMaxLength(com.rndmodgames.futtoboru.system.SaveGame.NOTE_MAX);
         field.setMessageText(LanguageModLoader.getValue("player_note_hint"));
         field.setTextFieldListener((f, c) -> save.setPlayerNote(player.getId(), f.getText()));
-        line.add(field).left().width(UiTheme.size("col.wide") * 3);
+        // SUB-06: 2.5 columns, not 3, so the header card fits a 960x540 window (it ran 5 px past the panel)
+        line.add(field).left().width(UiTheme.size("col.wide") * 2.5f);
         return line;
     }
 
@@ -1341,7 +1364,7 @@ public class PlayerDetailScreenTable extends VisTable {
         block.row();
         PlayerDetailData.Season season = PlayerDetailData.season(club, currentPlayer, save.getGameDate().toLocalDate());
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_apps"))).left().width(UiTheme.size("col.label"));
-        block.add(new WrapLabel(String.valueOf(season.apps))).left().colspan(2);
+        block.add(new WrapLabel(PlayerDetailData.appsText(season.apps, season.subApps, LanguageModLoader::getValue))).left().colspan(2); // SUB-06
         block.row();
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_goals"))).left().width(UiTheme.size("col.label"));
         block.add(new WrapLabel(String.valueOf(season.goals))).left().colspan(2);
@@ -1465,7 +1488,7 @@ public class PlayerDetailScreenTable extends VisTable {
             }
             block.add(season).left().width(UiTheme.size("col.number"));
             block.add(new WrapLabel(row.club)).left().width(UiTheme.size("col.club"));
-            block.add(new WrapLabel(String.valueOf(row.apps))).left().width(UiTheme.size("col.short"));
+            block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(UiTheme.size("col.short")); // SUB-06
             block.add(new WrapLabel(String.valueOf(row.goals))).left().width(UiTheme.size("col.short"));
             if (row.average > 0) {
                 // D46: the word of his average mark with stars as sure as our view of him

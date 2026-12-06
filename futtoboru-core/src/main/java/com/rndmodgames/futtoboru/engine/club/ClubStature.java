@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -194,6 +195,17 @@ public final class ClubStature {
         }
     }
 
+    /**
+     * FIX-PACKROLL: sets the stature of one club that has none (a club entering a running career), leaving every other
+     * club as it is, so a later pack's club arriving never moves the clubs already in the world.
+     */
+    public static void ensure(SaveGame game, Club club, GameData data) {
+        if (game == null || club == null || club.getStature() != null) {
+            return;
+        }
+        club.setStature(initial(game, club, ceiling(data, seasonOf(game))));
+    }
+
     /** @return the first stature of a club, from today's signals, kept under {@code ceiling} */
     public static double initial(SaveGame game, Club club, double ceiling) {
         String standing = CommitteeManager.standingOf(game, club);
@@ -291,7 +303,7 @@ public final class ClubStature {
         }
         if (place != null && size > 0) {
             double frac = size == 1 ? 1 : clamp01((double) (size - place) / (size - 1));
-            int level = league.getLevel() != null ? league.getLevel() : 1;
+            int level = com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, league); // C2-05b: per pyramid (a missing level read 1)
             double target = level <= 1 ? 40 + 60 * frac : 10 + 50 * frac;
             d += PLACE_PULL * (target - now);
         }
@@ -349,7 +361,7 @@ public final class ClubStature {
     }
 
     private static BigDecimal balance(Club club) {
-        return club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club) /* ECO-06: weighed against pounds */;
     }
 
     private static double clampStep(double v, double step) {

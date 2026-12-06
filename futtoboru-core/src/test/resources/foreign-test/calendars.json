@@ -1,0 +1,40 @@
+[
+  {
+    "id": "am-league",
+    "country": "england",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "AM",
+    "firstYear": 1964,
+    "detail": "scores",
+    "notes": "W65-08: AM on the calendar's default rules"
+  },
+  {
+    "id": "sj-league",
+    "country": "italy",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "SJ",
+    "firstYear": 1964,
+    "detail": "scores",
+    "opening": {"month": 9, "day": 5, "weekday": "SATURDAY"},
+    "points": {"win": 2, "draw": 1},
+    "tieBreak": "goal-difference",
+    "notes": "W65-08: SJ with its own opening, points and tie-break"
+  },
+  {
+    "id": "cy-league",
+    "country": "argentina",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "CY",
+    "firstYear": 1964,
+    "detail": "scores",
+    "notes": "W65-08: CY on the default rules (ARG-AI's)"
+  },
+  {
+    "id": "three-league",
+    "country": "soviet-union",
+    "resource": "foreign-test/calendar.csv",
+    "firstYear": 1964,
+    "points": {"win": 3, "draw": 1},
+    "notes": "W65-08: no calendar (the country's, CY) and three points a win"
+  }
+]

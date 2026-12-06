@@ -37,6 +37,27 @@ public class Approach implements Serializable {
     private Integer feePence;
     /** RULE-FEE: the fee the secretary asks instead (pence), or null */
     private Integer askedFeePence;
+    /**
+     * TRF-09 (D73, TRANSFERS_ABROAD 2.3): a fee that crossed moneys keeps its conversion as it passed, so a later rate
+     * never rewrites it: the countries, the buyer's money and the fee in it, the seller's money and the rate on the
+     * day (seller's units per buyer's unit). All null for a fee in one money (optional, no save step).
+     */
+    private String fromCountry;
+    private String toCountry;
+    private String feeCurrency;
+    private java.math.BigDecimal feeOriginal;
+    private String feeReceivedCurrency;
+    private java.math.BigDecimal feeRate;
+    /**
+     * ECO-10 (D73 Q4): the fee as recorded across moneys: its record money (US$ when both moneys reach it, else the
+     * seller's), the sum in it, the seller's quote in its own money, the agreement day, and the payments (each
+     * converted on its own pay day). Null / empty for a fee in one money (optional, no save step).
+     */
+    private String feeRecordCurrency;
+    private java.math.BigDecimal feeRecordAmount;
+    private java.math.BigDecimal feeQuoted;
+    private LocalDateTime feeAgreed;
+    private java.util.List<FeeInstalment> feeInstalments = new java.util.ArrayList<>();
 
     public Approach() {
     }
@@ -132,6 +153,104 @@ public class Approach implements Serializable {
 
     public void setAskedFeePence(Integer askedFeePence) {
         this.askedFeePence = askedFeePence;
+    }
+
+    public String getFromCountry() {
+        return fromCountry;
+    }
+
+    public void setFromCountry(String fromCountry) {
+        this.fromCountry = fromCountry;
+    }
+
+    public String getToCountry() {
+        return toCountry;
+    }
+
+    public void setToCountry(String toCountry) {
+        this.toCountry = toCountry;
+    }
+
+    public String getFeeCurrency() {
+        return feeCurrency;
+    }
+
+    public void setFeeCurrency(String feeCurrency) {
+        this.feeCurrency = feeCurrency;
+    }
+
+    public java.math.BigDecimal getFeeOriginal() {
+        return feeOriginal;
+    }
+
+    public void setFeeOriginal(java.math.BigDecimal feeOriginal) {
+        this.feeOriginal = feeOriginal;
+    }
+
+    public String getFeeReceivedCurrency() {
+        return feeReceivedCurrency;
+    }
+
+    public void setFeeReceivedCurrency(String feeReceivedCurrency) {
+        this.feeReceivedCurrency = feeReceivedCurrency;
+    }
+
+    public java.math.BigDecimal getFeeRate() {
+        return feeRate;
+    }
+
+    public void setFeeRate(java.math.BigDecimal feeRate) {
+        this.feeRate = feeRate;
+    }
+
+    public String getFeeRecordCurrency() {
+        return feeRecordCurrency;
+    }
+
+    public void setFeeRecordCurrency(String feeRecordCurrency) {
+        this.feeRecordCurrency = feeRecordCurrency;
+    }
+
+    public java.math.BigDecimal getFeeRecordAmount() {
+        return feeRecordAmount;
+    }
+
+    public void setFeeRecordAmount(java.math.BigDecimal feeRecordAmount) {
+        this.feeRecordAmount = feeRecordAmount;
+    }
+
+    public java.math.BigDecimal getFeeQuoted() {
+        return feeQuoted;
+    }
+
+    public void setFeeQuoted(java.math.BigDecimal feeQuoted) {
+        this.feeQuoted = feeQuoted;
+    }
+
+    public LocalDateTime getFeeAgreed() {
+        return feeAgreed;
+    }
+
+    public void setFeeAgreed(LocalDateTime feeAgreed) {
+        this.feeAgreed = feeAgreed;
+    }
+
+    /** @return the payments of a fee across moneys (never null) */
+    public java.util.List<FeeInstalment> getFeeInstalments() {
+        if (feeInstalments == null) {
+            feeInstalments = new java.util.ArrayList<>();
+        }
+        return feeInstalments;
+    }
+
+    /** @return true while a payment of the fee is still to come */
+    public boolean feeOwing() {
+        for (FeeInstalment i : getFeeInstalments()) {
+            if (!i.isPaid()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override

@@ -44,6 +44,12 @@ public final class StartingTerms {
 
     private static final BigDecimal PENCE_PER_POUND = BigDecimal.valueOf(240);
 
+    /** ECO-11: {@link #MIN_WAGE_SHILLINGS} in the club's own money (whole twentieths of it; the same for a £ club) */
+    public static int minWageShillings(Club club) {
+        return ContractBand.shillings(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club,
+                ContractBand.ofShillings(MIN_WAGE_SHILLINGS)));
+    }
+
     private StartingTerms() {
     }
 
@@ -160,6 +166,7 @@ public final class StartingTerms {
         for (Club club : g.getAllClubs()) {
             BigDecimal means = club != null && club.getPlayerContracts() != null ? meansOf(g, club, season) : null;
             if (means != null) {
+                means = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, means); // ECO-11: its money
                 cutToMeans(club, means);
             }
         }
@@ -211,10 +218,34 @@ public final class StartingTerms {
      * club, the player's and the AI's alike.
      */
     public static BigDecimal engagingMeans(SaveGame g, Club club, int season, java.time.LocalDate day) {
-        BigDecimal ground = meansOf(g, club, season);
+        // ECO-11: in the club's own money, as its terms and wage bill are (the ground's means are reckoned in pounds)
+        BigDecimal ground = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, meansOf(g, club, season));
         BigDecimal books = ClubBooks.means(club, day);
         BigDecimal means = ground == null ? books : books == null ? ground : ground.min(books);
         return WageRelief.withGrant(means, club, season); // MEANS-01 rule 3: the committee's grant for wages
+    }
+
+    /**
+     * FIX-LINDEBT2 (D31): true when the club's last year of books ({@link ClubBooks#means}: the year's receipts less
+     * every cost it booked, rent, ground, staff, secretary, admin, fares and the debt to pay down, with the committee's
+     * grant for wages, MEANS-01 rule 3) leaves less than one {@link #MIN_WAGE_SHILLINGS} wage a playing week. Such a
+     * committee pays no professional: it keeps its men and engages new ones on amateur terms (expenses only), as a
+     * period committee did when the gates did not cover the ground. Before it a club whose rent and running costs ate
+     * its gates kept men at the least wage on the overdraft, and the debt grew every season (Linfield: 92, 140, 227).
+     * Amateur terms are open to every club of the game's associations (the IFA was amateur to 1894, the SFA to 1893,
+     * and English clubs always kept amateurs), so no club is left out. Null books (under a year of them, a game's first
+     * season) never bind. Any club, the player's and the AI's alike: for the player's club it is the committee's advice
+     * on the retained list and its terms for the men it engages, the secretary's own decisions stay his.
+     *
+     * @param season the season the men would be engaged for (its grant)
+     */
+    public static boolean booksBare(Club club, int season, java.time.LocalDate day) {
+        BigDecimal books = club != null && day != null ? ClubBooks.means(club, day) : null;
+        if (books == null) {
+            return false;
+        }
+        BigDecimal means = WageRelief.withGrant(books, club, season);
+        return ContractBand.shillings(means) < minWageShillings(club);
     }
 
     /**
@@ -230,11 +261,11 @@ public final class StartingTerms {
         int homeGames = 0;
         double crowd = 1.0;
         if (ContractManager.hasLeagueClubs(g)) { // ALL-01a: the Football League's clubs, by id
-            League league = com.rndmodgames.futtoboru.engine.season.Leagues.footballLeague(g);
+            League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(g, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
             if (com.rndmodgames.futtoboru.engine.season.Leagues.lists(league, club)) {
                 homeGames = league.getLeagueClubs().size() - 1;
             } else { // ALL-01e: an Alliance club's means are its Alliance gates, at its league's share
-                League other = com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club);
+                League other = com.rndmodgames.futtoboru.engine.season.Leagues.otherLeagueOf(g, club, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
                 if (other != null && other.getLeagueClubs() != null) {
                     homeGames = other.getLeagueClubs().size() - 1;
                     crowd = com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(g, other);

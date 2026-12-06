@@ -68,7 +68,36 @@ public final class ReElectionRule {
             return null;
         }
         ReElectionRule fromData = data != null ? of(data.get(GameData.COMPETITION, competitionDataId)) : null;
-        return fromData != null ? fromData : of(RuleFile.of(competitionDataId)); // ALL-01c: a league founded in play
+        if (fromData != null) {
+            return fromData;
+        }
+        ReElectionRule fromFile = of(RuleFile.of(competitionDataId)); // ALL-01c: a league founded in play
+        return fromFile != null ? fromFile : ofPyramid(competitionDataId);
+    }
+
+    /**
+     * C2-09: a division with no rule of its own takes its pyramid's {@code exit} link of kind {@code reElection}: the
+     * bottom {@code count} seek re-election in the link's seasons ({@code from}..{@code until}), the meeting a week
+     * after the season (placeholder D30), its {@code chairs} if the data gives them. Null when the data has none.
+     */
+    static ReElectionRule ofPyramid(String divisionId) {
+        String pyramid = Pyramids.ofDivision(divisionId);
+        Integer level = Pyramids.levelOf(pyramid, divisionId);
+        if (level == null) {
+            return null;
+        }
+        for (PyramidSeason.Link l : Pyramids.links(pyramid)) {
+            PyramidSeason.Mechanism m = l.lower() != null && l.lower().equals(level) ? l.exit("reElection") : null;
+            if (m != null && m.count() != null && m.isHeld()) { // C2-17: a vote not held yet is marks only
+                return of(m, l);
+            }
+        }
+        return null;
+    }
+
+    /** C2-09: the rule of a {@code reElection} exit mechanism of a link (package-private for tests). */
+    static ReElectionRule of(PyramidSeason.Mechanism m, PyramidSeason.Link l) {
+        return new ReElectionRule(m.count(), l.from(), l.until(), 7, null, m.chairs());
     }
 
     /** @return true when the season starting in this year ends with a re-election */

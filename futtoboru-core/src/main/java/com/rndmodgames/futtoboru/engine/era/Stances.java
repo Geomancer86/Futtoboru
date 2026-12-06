@@ -17,7 +17,9 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -84,7 +86,7 @@ final class Stances {
                 }
             }
             int[] pos = table.get(c.getId());
-            out.put(c.getId(), new ClubState(c.getClubBalance() == null ? 0 : c.getClubBalance().doubleValue(),
+            out.put(c.getId(), new ClubState(com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(c).doubleValue(),
                     wageShare, fill, matches == 0 ? Double.NaN : days / matches, pos == null ? 0 : pos[0],
                     pos == null ? 0 : pos[1], matches));
         }

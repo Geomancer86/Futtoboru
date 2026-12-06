@@ -370,7 +370,16 @@ public class FuttoboruGameEngine {
             boolean matchDay = scheduler.checkClubMatchDay(currentClub);
             
             if (matchDay) {
-                return MATCH_PREVIEW_ACTION;
+                // FIX-ARG-MATCHDAY: "match day" only with a match the preview and the result can open; otherwise
+                // Continue (the day goes on) and a warning, never a bar with nothing to press
+                Match open = nextPlayerMatch();
+                if (open != null && currentGame.getClubById(open.getHomeClubId()) != null
+                        && currentGame.getClubById(open.getAwayClubId()) != null
+                        && resultRecorder().isPlayable(open)) {
+                    return MATCH_PREVIEW_ACTION;
+                }
+                Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "Match day without a match to open ("
+                        + (open == null ? "none" : "match " + open.getId()) + "): Continue instead");
             }
         }
 
@@ -654,13 +663,36 @@ public class FuttoboruGameEngine {
      */
     public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        giveIntervalOrders(word, calls, null);
+    }
+
+    /**
+     * SUB-07: as {@link #giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map)} with the
+     * secretary's tactical substitution ({@code sub}; null: the trainer's plan; refused unless the rule is ANY).
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
         }
         atInterval = null;
-        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls);
-        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls));
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls
+                + ", substitution: " + sub);
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub));
+    }
+
+    /**
+     * SUB-07: the player's tactical choice at the change of ends, his side {@code lead} goals up; {@code
+     * TacticalAt.NONE} when no match waits or the rule of the day is not ANY.
+     */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt intervalTactical(int lead) {
+        if (atInterval == null) {
+            return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+        }
+        return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.tacticalAt(atInterval.prepared.fixture(),
+                intervalHome(), lead);
     }
 
     /**
@@ -672,8 +704,36 @@ public class FuttoboruGameEngine {
             return java.util.List.of();
         }
         com.rndmodgames.futtoboru.engine.simulation.MatchFixture f = atInterval.prepared.fixture();
-        return com.rndmodgames.futtoboru.engine.injuries.HurtMen
-                .standingAtInterval(intervalHome() ? f.homeInjuries() : f.awayInjuries());
+        java.util.List<com.rndmodgames.futtoboru.data.MatchInjury> standing = com.rndmodgames.futtoboru.engine.injuries
+                .HurtMen.standingAtInterval(intervalHome() ? f.homeInjuries() : f.awayInjuries());
+        // SUB-04: a man already replaced by the substitute is not asked about
+        java.util.Set<Long> replaced = intervalBench().replaced();
+        standing.removeIf(i -> replaced.contains(i.getPersonId()));
+        return standing;
+    }
+
+    /**
+     * SUB-04: the player's bench at the change of ends (whether the substitute may come on for each hurt man, and
+     * why not); {@code AtInterval.NONE} when no match waits or the rules allow none.
+     */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval intervalBench() {
+        if (atInterval == null) {
+            return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval.NONE;
+        }
+        com.rndmodgames.futtoboru.engine.simulation.MatchFixture f = atInterval.prepared.fixture();
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval at =
+                com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.atInterval(f, intervalHome());
+        if (at.rule().allows()) {
+            return at;
+        }
+        // no bench named: the rule still shows, with nobody to send on (the panel's "why" line)
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Rule rule =
+                com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.rule(
+                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition());
+        return rule.allows() ? new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval(rule, 0,
+                java.util.Set.of(), java.util.Set.of(),
+                rule.reason() == com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.GOALKEEPER_INJURY)
+                : at;
     }
 
     /** MATCH-02: a match left at the interval is recorded as it stands (the standing order); nothing when none. */
@@ -921,6 +981,7 @@ public class FuttoboruGameEngine {
          */
         LocalDateTime newDate = current.plusDays(1);
         gameInstance.getCurrentGame().setGameDate(newDate);
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(newDate.toLocalDate()); // FIX-ECORATE: the day's rate
 
         // W-05: Living History bodies meet on their day; a law they carry is announced now (the past year's window:
         // its announcement moved with its date; ids already sent are skipped). Historical and Sandbox return at once.
@@ -1011,6 +1072,12 @@ public class FuttoboruGameEngine {
         step("preseason", () -> com.rndmodgames.futtoboru.engine.preseason.Preseason.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
 
+        // ECO-09: a redenomination (new franc 1960, cruzeiro novo 1967, peso ley 1970) divides the books of every club
+        // in the old money, the player's and the AI's alike, and switches its money; Decimal Day's news line (1971)
+        step("money.redenominate", () -> com.rndmodgames.futtoboru.engine.finances.Redenominations.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
             step("jobs.openings", gameInstance.getJobManager()::updateJobOpenings);
@@ -1019,11 +1086,17 @@ public class FuttoboruGameEngine {
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
         if (newDate.getDayOfMonth() == 1) {
             step("money.monthReset", this::resetMonthTotals);
+            // ECO-15: member clubs book their socios' dues, board clubs their directors' loans and dividend
+            step("money.members", () -> com.rndmodgames.futtoboru.engine.finances.MemberClubs.daily(
+                    gameInstance.getCurrentGame(), newDate.toLocalDate()));
             // W-04: Living History measures the world's pressures once a month (Historical returns at once)
             step("era.pressures", () -> com.rndmodgames.futtoboru.engine.era.PressureLedger.monthly(
                     gameInstance.getCurrentGame(), newDate.toLocalDate()));
         }
 
+        // TRF-07: loans end at the season's end (before the retained lists open); on Mondays AI clubs lend and borrow
+        step("loans", () -> com.rndmodgames.futtoboru.engine.recruitment.Loans.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
         step("contracts", () -> contractManager.afterDay(newDate));
 
@@ -1101,6 +1174,9 @@ public class FuttoboruGameEngine {
 
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
         step("unrest", () -> com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(),
+                newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // TRF-17: the weeks after the maximum wage is abolished (Jan 1961), men ask for new terms (AI clubs by their means)
+        step("wage.rush", () -> com.rndmodgames.futtoboru.engine.contracts.WageRush.daily(gameInstance.getCurrentGame(),
                 newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
@@ -1416,6 +1492,9 @@ public class FuttoboruGameEngine {
             if (budgetManager != null) {
                 budgetManager.afterBooking(club, expenses, currentDate);
             }
+            // SCOT-PLAY-2: the men paid expenses feel the club's policy
+            com.rndmodgames.futtoboru.engine.era.AmateurExpenses.afterBooking(gameInstance.getCurrentGame(), club,
+                    expenses.getMenExpenses());
             // BUG-09: one snapshot a week for every club
             com.rndmodgames.futtoboru.engine.finances.FinancialSnapshots.weekly(club, expenses, currentDate);
         }

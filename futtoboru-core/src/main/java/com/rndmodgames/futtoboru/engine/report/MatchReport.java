@@ -190,6 +190,10 @@ public final class MatchReport {
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
         MatchReport report = write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()),
                 MatchFacts.penalties(game, match), MatchOfficials.of(game, match), text);
+        // SUB-06: who came on, for whom and when (no draw; nothing for a match without substitutions)
+        for (String line : SubstituteWords.reportLines(game, match, text)) {
+            report = report.withLine(line);
+        }
         // TRAVEL-01: one line when the away side's long journey ran late (no draw: the minutes were rolled at kick-off)
         Integer late = match.getAwayLateMinutes();
         if (late != null && late > 0 && game != null) {
@@ -322,7 +326,8 @@ public final class MatchReport {
                 Function<String, String> text) {
             this.f = facts;
             this.crew = crew;
-            this.linesmen = crew != null ? crew.linesmen() : EraRules.refereeOnField(facts.date());
+            this.linesmen = crew != null ? crew.linesmen()
+                    : EraRules.refereeOnField(facts.date(), facts.competitionId());
             this.text = text;
             this.random = RandomSource.seeded(facts.seed()).fork("report:" + facts.matchKey());
             this.toss = toss;
@@ -873,7 +878,7 @@ public final class MatchReport {
 
         private boolean beforeNets() {
             // G-11: goal nets from the era profile (League-wide 1891-92, ERA_TIMELINE.md): no "was it in?" after
-            return f.date() == null || !EraRules.goalNets(f.date());
+            return f.date() == null || !EraRules.goalNets(f.date(), f.competitionId());
         }
 
         private String variant(String group) {

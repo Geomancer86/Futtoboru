@@ -58,6 +58,8 @@ public class AuthorityScreenTable extends VisTable {
     public static final String MEETING_CARD_NAME = "authority-meeting-card";
     /** GB-2: the offices card */
     public static final String OFFICES_CARD_NAME = "authority-offices-card";
+    /** FIX-ARG-WORLD: the prefix of a body's row (its data id follows), for the headless tests */
+    public static final String BODY_ROW_PREFIX = "authority-body-";
     /** W-11: the name of the Sandbox rule book (headless tests find it). */
     public static final String RULE_BOOK_NAME = "authority-rule-book";
     /** the suffixes of an era event's message keys */
@@ -113,7 +115,10 @@ public class AuthorityScreenTable extends VisTable {
         content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
 
         section(text("authority_bodies"));
-        for (String body : AuthorityOverview.BODIES) {
+        // FIX-ARG-WORLD: the bodies of the player's own country (the AAFL for an Argentine club)
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData bodies = com.rndmodgames.futtoboru.engine.era.Meetings.data();
+        String country = clubCountry(currentGame);
+        for (String body : AuthorityOverview.bodiesFor(bodies, country)) {
             content.add(bodyRow(body, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
                 .padLeft(pad()).padBottom(UiTheme.space("xs")).row();
         }
@@ -129,7 +134,9 @@ public class AuthorityScreenTable extends VisTable {
             content.add(cardTable).growX().padLeft(pad()).row();
         }
 
-        if (!com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)) { // GB-2: the offices he holds
+        // GB-2: the offices he holds; FIX-ARG-WORLD: only in the country of the League committee and the FA council
+        if (!com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)
+                && AuthorityOverview.officesInCountry(bodies, country, Council.BODY)) {
             section(text("gb_offices"));
             VisTable offices = officesCard(today);
             offices.setName(OFFICES_CARD_NAME);
@@ -204,15 +211,35 @@ public class AuthorityScreenTable extends VisTable {
     /** one body: its name, what it does, how many circulars it has sent. */
     private VisTable bodyRow(String body, int circulars) {
         VisTable t = new VisTable();
-        VisLabel name = wrapped(new WrapLabel(text(BODY_KEY + body)));
+        t.setName(BODY_ROW_PREFIX + body);
+        VisLabel name = wrapped(new WrapLabel(bodyText(BODY_KEY, body)));
         name.setColor(UiTheme.color("text.heading"));
-        t.add(name).width(UiTheme.size("col.wide")).left().top();
-        VisLabel role = new WrapLabel(text(ROLE_KEY + body));
+        name.setAlignment(com.badlogic.gdx.utils.Align.topLeft); // ARG-PLAYTEST: a long name (the AAFL) wraps flush left
+        t.add(name).width(UiTheme.size("col.wide")).left().top().padRight(UiTheme.space("md"));
+        VisLabel role = new WrapLabel(bodyText(ROLE_KEY, body));
         role.setWrap(true);
-        t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).left().top();
+        t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
             .padLeft(UiTheme.space("lg"));
         return t;
+    }
+
+    /**
+     * FIX-ARG-WORLD: a body's name or role from the bundle, else from {@code era/bodies.json} (its name; "Founded
+     * on ..." for its role), so a body with no text of its own still reads
+     */
+    private static String bodyText(String prefix, String body) {
+        String value = text(prefix + body);
+        if (!value.equals(prefix + body)) {
+            return value;
+        }
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b = com.rndmodgames.futtoboru.engine.era.Meetings
+                .data().body(body);
+        if (b == null) {
+            return body;
+        }
+        return BODY_KEY.equals(prefix) ? b.name()
+                : LanguageModLoader.format("authority_role_founded", GameFormat.mediumDate(b.from()));
     }
 
     private static VisLabel sub(String text) {
@@ -297,17 +324,17 @@ public class AuthorityScreenTable extends VisTable {
         t.defaults().left();
         Integer since = Committee.since(currentGame, Committee.BODY, Committee.OFFICE);
         if (since != null) {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_committee_seat", bodyName(Committee.BODY), since))).row();
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_committee_seat", bodyName(Committee.BODY), since))).row();
         } else {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_committee_none", bodyName(Committee.BODY),
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_committee_none", bodyName(Committee.BODY),
                     Committee.threshold()))).row();
         }
         // GB-3: the FA council (the Association route) and the county FA rung below it (ceremonial, D64-8)
         Integer council = Council.FA.since(currentGame);
         if (council != null) {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
         } else {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
                     Council.FA.bar(currentGame)))).row();
         }
         Integer county = Council.countySince(currentGame);
@@ -333,7 +360,7 @@ public class AuthorityScreenTable extends VisTable {
             }
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year,
                     names.toString())));
-            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
         }
         int councilYear = today == null || council == null ? 0
                 : Council.FA.lastElection(currentGame, today.getYear());
@@ -345,7 +372,7 @@ public class AuthorityScreenTable extends VisTable {
             }
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
                     names.toString())));
-            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
         }
         return t;
     }
@@ -382,7 +409,7 @@ public class AuthorityScreenTable extends VisTable {
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("authority_meeting_last_line",
                     com.rndmodgames.futtoboru.engine.era.Delegate.titleOf(e.eventId()),
                     com.rndmodgames.futtoboru.engine.era.Minutes.outcomeText(e))));
-            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().row();
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().row();
         }
         return t;
     }
@@ -410,7 +437,7 @@ public class AuthorityScreenTable extends VisTable {
                     + GameFormat.mediumDate(e.announced()) + "  |  " + status)).left().row();
             VisLabel body = new WrapLabel(LanguageModLoader.format(e.messageKey() + BODY, args));
             body.setWrap(true);
-            t.add(body).width(CompetitionUi.PARAGRAPH_WIDTH).left().padBottom(UiTheme.space("sm")).row();
+            t.add(body).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("sm")).row();
         }
         return t;
     }
@@ -440,7 +467,8 @@ public class AuthorityScreenTable extends VisTable {
         if (shown == 0) {
             t.add(CompetitionUi.dim(text("authority_no_rules"))).row();
         }
-        return t;
+        // FIX-FITPANE: the four wrapped columns (~810 px) were cut off by the content panel at 960x540; they shrink
+        return com.rndmodgames.futtoboru.ui.UiFit.fit(t);
     }
 
     private static VisLabel wrapped(VisLabel label) {
@@ -518,12 +546,28 @@ public class AuthorityScreenTable extends VisTable {
      *         founded (April 1888)
      */
     static League topLeague(SaveGame game) {
-        League fl = Leagues.footballLeague(game);
-        if (fl != null) {
+        // FIX-ARG-WORLD: the top league of the player's own country (an Argentine club reads the AAFL's season)
+        String country = clubCountry(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        if (fl != null && (country == null || fl.getCountryDataId() == null || country.equals(fl.getCountryDataId()))) {
             return fl;
         }
         List<League> all = Leagues.all(game);
+        if (country != null) {
+            for (League league : all) {
+                if (league != null && country.equals(league.getCountryDataId())) {
+                    return league;
+                }
+            }
+            return null; // his country has no league yet: the season of the date, not a league abroad
+        }
         return all.isEmpty() ? null : all.get(0);
+    }
+
+    /** FIX-ARG-WORLD: the data id of the player's club's country, or null without a club or a country */
+    static String clubCountry(SaveGame game) {
+        Club club = game == null ? null : game.getCurrentClub();
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
     }
 
     /**
@@ -544,13 +588,18 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     /** "1888-89": the current league season, or the season of the game date before there is a league. */
-    static String seasonLabel(SaveGame game) {
+    public static String seasonLabel(SaveGame game) {
         CompetitionEdition edition = currentEdition(topLeague(game));
         if (edition != null) {
             return HistoryProvider.season(edition);
         }
         if (game == null || game.getGameDate() == null) {
             return "-";
+        }
+        String country = clubCountry(game);
+        if (country != null && com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(country)) {
+            // FIX-ARG-WORLD: a country with its own calendar names its season its way ("1893", a calendar year)
+            return SeasonCalendar.forDate(game.getGameDate().toLocalDate(), country).label();
         }
         int year = SeasonCalendar.forDate(game.getGameDate()).getStartYear();
         return Season.label(year);

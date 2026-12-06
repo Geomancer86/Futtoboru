@@ -112,27 +112,43 @@ public class ExpenseCalculator {
         // little: no paid trainer or groundsman) and takes its members' subscriptions (economy.json)
         ClubEconomy economy = ClubEconomies.of(game != null ? game.getCurrentGame() : null, club,
                 gameDate.toLocalDate());
-        // CRAM-INFLATION: running costs drift with the season's price level (1.0 unless the world has inflation)
+        // CRAM-INFLATION, ECO-08: running costs are figures of their base year (rules.json `baseYear`/`currency`, 1888
+        // pounds by default), carried to the season's price level by the index ratio (1.0 in 1888-89 or without a mode)
+        FinanceRules.Base costBase = FinanceRules.base(FinanceRules.ADMIN_MIN);
         BigDecimal level = com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(
-                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate());
+                game != null ? game.getCurrentGame() : null, gameDate.toLocalDate(), costBase.baseYear(),
+                costBase.currency());
         BigDecimal share = BigDecimal.valueOf(economy.getOverheads()).multiply(level);
 
         // FIX-ECO: the close season (May-August) costs only what a club paid without football; every draw is still
         // made, so the playing season's figures and the month's stream stay as they were
-        boolean closeSeason = ContractCalendar.isCloseSeason(gameDate.toLocalDate());
+        boolean closeSeason = ContractCalendar.isCloseSeason(club, gameDate.toLocalDate());
         boolean tenant = stadium != null && !stadium.isOwned();
 
         // Calculate each expense category
         BigDecimal stadiumUpkeep = calculateStadiumMaintenance(rules, stadiumValue, monthlyRandom);
         BigDecimal pitchUpkeep = calculatePitchMaintenance(rules, stadiumValue, gameDate, monthlyRandom,
                 com.rndmodgames.futtoboru.engine.temporal.Climate.countryOf(club));
-        BigDecimal equipment = calculateMaterialsEquipment(rules, rosterSize, monthlyRandom);
+        // ARG-PLAY-4 (D71 Q3): balls and kit are imported; a paper-money country pays the gold premium on them
+        BigDecimal equipment = GoldPremium.importCost(calculateMaterialsEquipment(rules, rosterSize, monthlyRandom),
+                club.getCountry(), gameDate.toLocalDate());
         BigDecimal[] staff = calculateStaffWages(rules, stadiumCapacity, monthlyRandom);
         // TRN-01: a trainer the committee engaged is paid the wage it agreed (the draw above is still made)
         Integer agreedPence = game != null && game.getCurrentGame() != null
                 ? game.getCurrentGame().getTrainerWages().get(String.valueOf(club.getId())) : null;
         if (agreedPence != null) {
             staff[0] = BigDecimal.valueOf(agreedPence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
+        }
+        // MGR-09: the coaching staff it engaged are paid the wages agreed, on top
+        if (game != null && game.getCurrentGame() != null) {
+            for (String post : com.rndmodgames.futtoboru.engine.jobs.StaffPosts.POSTS) {
+                Integer pence = game.getCurrentGame().getTrainerWages()
+                        .get(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.wageKey(club, post));
+                if (pence != null) {
+                    staff[0] = staff[0].add(BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4,
+                            RoundingMode.HALF_UP));
+                }
+            }
         }
         BigDecimal admin = calculateAdministrativeExpenses(rules, rosterSize, monthlyRandom);
         BigDecimal[] other = calculateOtherExpenses(rules, monthlyRandom);
@@ -165,11 +181,27 @@ public class ExpenseCalculator {
         expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share));
         expenses.setStadiumRent(rent);
         expenses.setOtherExpenses(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share));
-        expenses.setSubscriptions(economy.weeklySubscriptions());
+        // FIX-DUES: a member club (MemberClubs counts its socios) takes their monthly dues instead of the weekly
+        // members' subscriptions, from the day its country's member row is in force; other clubs keep them
+        expenses.setSubscriptions(MemberClubs.memberRow(game != null ? game.getCurrentGame() : null, club,
+                gameDate.toLocalDate()) != null ? BigDecimal.ZERO : economy.weeklySubscriptions());
         
         // Player wages (v1.0: from PlayerContract system)
-        expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
-                calculatePlayerWages(club, gameDate), level)); // CRAM-POLISH: wages follow the price level
+        // CRAM-POLISH: wages follow the price level; ECO-08: a contract's wage is money of the game's own days, so it
+        // drifts from the career start only (a 1965 start's wages do not take the jump from the 1888 base year)
+        BigDecimal playerWages = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                calculatePlayerWages(club, gameDate).add(com.rndmodgames.futtoboru.engine.recruitment.Loans
+                        .wageAdjustment(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())),
+                com.rndmodgames.futtoboru.system.newgame.Inflation.drift(
+                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate())); // TRF-07: a loan's wage share
+        // ECO-11: the contract terms are in the club's own money already; the rest of the week converts below
+        boolean ownMoney = BookMoney.rate(club) != null;
+        expenses.setPlayerWages(ownMoney ? BigDecimal.ZERO : playerWages);
+        // SCOT-PLAY-2: a strictly amateur Scottish club's expenses to its men (broken time, travel), at its policy;
+        // worked out in engine pounds like the lines above, booked in the club's own money by weekToBooks below
+        expenses.setMenExpenses(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                com.rndmodgames.futtoboru.engine.era.AmateurExpenses.weekly(game != null ? game.getCurrentGame() : null,
+                        club, gameDate.toLocalDate()), level)); // running costs follow the price level
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match
@@ -179,17 +211,23 @@ public class ExpenseCalculator {
         
         // Calculate total
         expenses.setTotalExpenses(expenses.calculateTotal());
+        // ECO-06: worked out in engine pounds, booked in the club's own money (an Argentine club's in pesos m$n)
+        BookMoney.weekToBooks(club, expenses);
+        if (ownMoney) {
+            expenses.setPlayerWages(playerWages.setScale(2, RoundingMode.HALF_UP));
+            expenses.setTotalExpenses(expenses.calculateTotal());
+        }
         
         return expenses;
     }
     
     /**
-     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#secretaryOf}: the player at his own club,
+     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#topPostOf}: the player at his own club,
      * an AI club's secretary), {@code wage} ({@code secretary-wage}, CAL-01e) times the club's overhead share;
      * nothing while the post is empty (the day after a dismissal).
      */
     static BigDecimal secretaryWage(SaveGame save, Club club, BigDecimal share, BigDecimal wage) {
-        if (save == null || club == null || StaffRoles.secretaryOf(save, club) == null) {
+        if (save == null || club == null || StaffRoles.topPostOf(save, club) == null) {
             return BigDecimal.ZERO;
         }
         return scaled(wage, share);
@@ -352,7 +390,7 @@ public class ExpenseCalculator {
         }
         BigDecimal totalWages = BigDecimal.ZERO;
         for (PlayerContract contract : club.getPlayerContracts()) {
-            totalWages = totalWages.add(ContractTerms.weeklyPay(contract, gameDate.toLocalDate()));
+            totalWages = totalWages.add(ContractTerms.weeklyPay(club, contract, gameDate.toLocalDate()));
         }
         return totalWages.setScale(2, RoundingMode.HALF_UP);
     }

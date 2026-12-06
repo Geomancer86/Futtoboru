@@ -80,6 +80,18 @@ public class Match implements Serializable {
      */
     private java.util.List<Long> homeOutIds;
     private java.util.List<Long> awayOutIds;
+    /** SUB-01: the substitutions made in the match, both sides, in order (optional; null = none, as every old save). */
+    private java.util.List<Substitution> substitutions;
+    /**
+     * FIX-UI65: the person ids of the men (both sides) whose substitute at the interval the foreigners-per-sheet limit refused
+     * (FIX-QUOTA2): they stayed on. Optional; null = none, as every old save.
+     */
+    private java.util.List<Long> subsRefused;
+    /**
+     * FIX-SUBORDER: the secretaries' tactical substitutions given at the interval that were not carried out (the one
+     * substitute already gone on for a hurt man, or refused), both sides. Optional; null = none, as every old save.
+     */
+    private java.util.List<Substitution> subOrdersDropped;
 
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
@@ -111,6 +123,12 @@ public class Match implements Serializable {
     // D36-8a: the one place the committee changed on each side's sheet at kick-off (optional, null when none)
     private CommitteeChange homeCommitteeChange;
     private CommitteeChange awayCommitteeChange;
+    /** MGR-06: the favourite the committee put in per side at kick-off (optional in saves). */
+    private CommitteeChange homeCommitteeFavour;
+    private CommitteeChange awayCommitteeFavour;
+    /** MGR-06: the man the side's secretary stood firm on for this match (optional in saves). */
+    private Long homeStoodFirmId;
+    private Long awayStoodFirmId;
 
     // Basic attendance stats to avoid overselling a Match
     private Integer attendance = 0;
@@ -138,6 +156,9 @@ public class Match implements Serializable {
      * TestMatches): a one-off tie (cup type, no cup edition) on a neutral ground. Null in older saves and other matches.
      */
     private Boolean testMatch;
+
+    /** C2-10: true when extra time was played (its goals are in the score); null otherwise and in older saves. */
+    private Boolean extraTime;
 
     /**
      * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
@@ -386,6 +407,42 @@ public class Match implements Serializable {
         this.awayCommitteeChange = awayCommitteeChange;
     }
 
+    /** MGR-06: the favourite the committee put in on the home side's sheet at kick-off; null when none. */
+    public CommitteeChange getHomeCommitteeFavour() {
+        return homeCommitteeFavour;
+    }
+
+    public void setHomeCommitteeFavour(CommitteeChange homeCommitteeFavour) {
+        this.homeCommitteeFavour = homeCommitteeFavour;
+    }
+
+    /** MGR-06: the favourite the committee put in on the away side's sheet at kick-off; null when none. */
+    public CommitteeChange getAwayCommitteeFavour() {
+        return awayCommitteeFavour;
+    }
+
+    public void setAwayCommitteeFavour(CommitteeChange awayCommitteeFavour) {
+        this.awayCommitteeFavour = awayCommitteeFavour;
+    }
+
+    /** MGR-06: the man the home secretary stood firm on (the committee gave way on him); null when none. */
+    public Long getHomeStoodFirmId() {
+        return homeStoodFirmId;
+    }
+
+    public void setHomeStoodFirmId(Long homeStoodFirmId) {
+        this.homeStoodFirmId = homeStoodFirmId;
+    }
+
+    /** MGR-06: the man the away secretary stood firm on; null when none. */
+    public Long getAwayStoodFirmId() {
+        return awayStoodFirmId;
+    }
+
+    public void setAwayStoodFirmId(Long awayStoodFirmId) {
+        this.awayStoodFirmId = awayStoodFirmId;
+    }
+
     /** MD-01d: the home secretary's word to his men before kick-off; null when none was said. */
     public String getHomeWord() {
         return homeWord;
@@ -548,6 +605,49 @@ public class Match implements Serializable {
 
     public void setAwaySheet(TeamSheet awaySheet) {
         this.awaySheet = awaySheet;
+    }
+
+    /**
+     * SUB-01: the substitutions made in the match (both sides, {@link Substitution#getClubId()} tells which), in the
+     * order they were made, a read-only view; empty for every match so far (no era before 1965 names a substitute).
+     * Never null; engines add through {@link #addSubstitution}.
+     */
+    public java.util.List<Substitution> getSubstitutions() {
+        return substitutions != null ? java.util.Collections.unmodifiableList(substitutions)
+                : java.util.Collections.emptyList();
+    }
+
+    /** SUB-01: records a substitution (the list is created on the first, so a match with none saves nothing new). */
+    public void addSubstitution(Substitution substitution) {
+        if (substitution == null) {
+            return;
+        }
+        if (substitutions == null) {
+            substitutions = new java.util.ArrayList<>();
+        }
+        substitutions.add(substitution);
+    }
+
+    /** FIX-UI65: the men whose substitute the foreigners-per-sheet limit refused, a read-only view; never null. */
+    public java.util.List<Long> getSubsRefused() {
+        return subsRefused != null ? java.util.Collections.unmodifiableList(subsRefused)
+                : java.util.Collections.emptyList();
+    }
+
+    /** FIX-UI65: records the refused men (null or empty stores nothing, so a match with none saves nothing new). */
+    public void setSubsRefused(java.util.List<Long> refused) {
+        this.subsRefused = refused == null || refused.isEmpty() ? null : new java.util.ArrayList<>(refused);
+    }
+
+    /** FIX-SUBORDER: the tactical orders given at the interval and not carried out, a read-only view; never null. */
+    public java.util.List<Substitution> getSubOrdersDropped() {
+        return subOrdersDropped != null ? java.util.Collections.unmodifiableList(subOrdersDropped)
+                : java.util.Collections.emptyList();
+    }
+
+    /** FIX-SUBORDER: records the dropped orders (null or empty stores nothing). */
+    public void setSubOrdersDropped(java.util.List<Substitution> dropped) {
+        this.subOrdersDropped = dropped == null || dropped.isEmpty() ? null : new java.util.ArrayList<>(dropped);
     }
 
     /** G-03: the minute of each home goal, ascending (empty when unknown). Never null. */
@@ -720,6 +820,14 @@ public class Match implements Serializable {
 
     public Boolean getTestMatch() {
         return testMatch;
+    }
+
+    public Boolean getExtraTime() {
+        return extraTime;
+    }
+
+    public void setExtraTime(Boolean extraTime) {
+        this.extraTime = extraTime;
     }
 
     public void setTestMatch(Boolean testMatch) {

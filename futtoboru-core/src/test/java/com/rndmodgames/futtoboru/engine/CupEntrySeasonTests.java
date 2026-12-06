@@ -93,7 +93,7 @@ class CupEntrySeasonTests extends BaseTest {
             }
         }
         assertEquals(entrants.size(), eligible, "only clubs with an XI and a ground");
-        for (Club c : Leagues.footballLeague(run.save).getLeagueClubs()) {
+        for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
             if (CupEntry.eligible(c)) {
                 assertTrue(entrants.contains(c.getId()), c.getName() + " (League) entered");
             }
@@ -119,7 +119,23 @@ class CupEntrySeasonTests extends BaseTest {
         }
         assertEquals(16, lastSixteen.size(), "1888-89's last sixteen in this save");
         assertFalse(next.getExemptClubsIds().isEmpty());
-        assertTrue(lastSixteen.containsAll(next.getExemptClubsIds()), "exempt only by this save's run");
+        // START-89 (dc174d127) put the 1889-90 entry rule in the data: 22 exempt, the League plus the previous run (GD-PACK2).
+        // The run's last sixteen are all exempt; the places the run cannot fill go to League clubs by last table.
+        assertTrue(next.getExemptClubsIds().containsAll(lastSixteen), "this save's last sixteen are exempt");
+        Set<Long> league = new HashSet<>();
+        for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
+            league.add(c.getId());
+        }
+        // the top-up reads the League's last final table (1888-89): a club voted out at the 1889 re-election is
+        // still in it (the seeded vote may elect another club in its place)
+        for (CompetitionEdition e : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getEditions()) {
+            for (com.rndmodgames.futtoboru.data.LeagueStandingRow row : e.getFinalStandings()) {
+                league.add(row.getClubId());
+            }
+        }
+        for (Long id : next.getExemptClubsIds()) {
+            assertTrue(lastSixteen.contains(id) || league.contains(id), "exempt by this save's run or as a League club: " + id);
+        }
         assertTrue(next.getExemptClubsIds().contains(run.cupEdition.getChampionsId()), "the holders are exempt");
     }
 

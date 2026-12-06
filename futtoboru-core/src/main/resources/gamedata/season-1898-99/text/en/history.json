@@ -24,65 +24,6 @@
         "https://en.wikipedia.org/wiki/1931_Mitropa_Cup",
         "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
       ]
-    },
-    "kettering": {
-      "hook": "The Poppies of Kettering: Northamptonshire's club since 1872.",
-      "history": [
-        "Kettering FC was founded in 1872 and played at North Park and then Green Lane; the move to Rockingham Road came in 1897. It won the Northamptonshire Senior Cup in 1883-84 and joined the Midland League in the early 1890s, taking its title in 1895-96."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
-      ]
-    },
-    "millwall-athletic": {
-      "hook": "The Isle of Dogs works side that started the Southern League and won its first two titles.",
-      "history": [
-        "Millwall Rovers were founded in 1885 by workers at J.T. Morton's canning factory on the Isle of Dogs; the first home match, on waste ground at Glengall Road, was won 2-1 against St Luke's. They moved to the Lord Nelson Ground for 1886-87 and dropped 'Rovers' for 'Athletic' in April 1889.",
-        "In 1894 Millwall Athletic took the initiative in founding the Southern League and won it at once, unbeaten, with 12 wins and 4 draws in 16 games; they won again in 1895-96 with 75 goals in 18 games. They were invited into the Football League but declined, put off by the cost of travelling north.",
-        "Southampton took over at the top from 1896-97, and Millwall were runners-up in 1896-97 and third in 1898-99. In 1901 the dock company wanted the land for a timber yard and the club had to move to North Greenwich."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Millwall_F.C.",
-        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League",
-        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
-      ]
-    },
-    "new-brompton": {
-      "hook": "The Kent club that won the second division in 1895 and later became Gillingham.",
-      "history": [
-        "New Brompton were formed on 18 May 1893 and played their first match at Priestfield on 2 September 1893, losing 5-1 to Woolwich Arsenal's reserves before about 2,000.",
-        "Founder members of the Southern League in 1894, they won Division Two in 1894-95 with 11 wins in 12 games (57 goals to 10) and beat Swindon Town 5-1 in the test match to go up. They stayed in Division One to 1901 and were renamed Gillingham in 1912."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Gillingham_F.C.",
-        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
-      ]
-    },
-    "southampton": {
-      "hook": "A church team from St Mary's that won the Southern League three years running from the Antelope Ground to The Dell.",
-      "history": [
-        "Southampton began on 21 November 1885 as St Mary's Young Men's Association, a church side, and played at the Antelope Ground from 1887. They joined the Southern League in 1894 as Southampton St Mary's, finishing third in the first season.",
-        "In 1896-97 they won the title unbeaten, with 15 wins and 5 draws, then dropped 'St Mary's', became a limited company and left the Antelope Ground for the County Cricket Ground. In September 1898 they opened The Dell, built by the fish merchant George Thomas and leased to the club, with a 4-1 win over Brighton United.",
-        "They won the title again in 1897-98 and 1898-99 and took a fourth in 1900-01. They also reached the FA Cup final in 1900 as a Southern League side, beaten 4-0 by Bury."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Southampton_F.C.",
-        "https://en.wikipedia.org/wiki/The_Dell,_Southampton",
-        "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
-      ]
-    },
-    "tottenham-hotspur": {
-      "hook": "Schoolboys' cricket-club team that won the Southern League in 1900 and the FA Cup in 1901 as a non-League side.",
-      "history": [
-        "Hotspur F.C. was formed on 5 September 1882 by schoolboys led by Bobby Buckle, who also played for the Hotspur Cricket Club; the Tottenham was added in April 1884. They played on Tottenham Marshes and, from 1888, on a rented pitch in Northumberland Park, where they charged 3d. They turned professional on 20 December 1895.",
-        "In summer 1896 they were admitted to Division One of the Southern League and finished fourth. In 1899 the club moved a short way to White Hart Lane, a former nursery behind the pub, opened with a 4-1 friendly win over Notts County on 4 September.",
-        "In 1899-1900 Spurs won the Southern League with 20 wins in 28 games, their first trophy. In April 1901 they drew 2-2 with Sheffield United at Crystal Palace and won the replay 3-1 at Bolton: the only non-League club to win the Cup since the Football League began."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
-        "https://en.wikipedia.org/wiki/White_Hart_Lane",
-        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-      ]
     }
   }
 }

@@ -113,7 +113,7 @@ runs what the merge brought).
 ## The gate (D40, replaces D35 and D36-1 net 1)
 This is the one statement of the gate rule; CLAUDE.md "Tests: the whole rule" says the same.
 1. **While coding:** only the tests for the code you wrote, by name (`-Dtest=...` on `futtoboru-core`, or `tools/test-changed`).
-2. **Once before push:** your tests + `UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest` in one `-Dtest` run; data changes also `tools/data/validate.py` + `pytest tools/data`; docs nothing.
+2. **Once before push:** your tests + `UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest` in one `-Dtest` run; data changes also `tools/data/validate.py` + the `tools/data` pytest files they touch (the PM runs the full `pytest tools/data` once per merge batch, D74); docs nothing.
 3. **No local fast tier** (`./mvnw verify`, `tools/test_level.py --run`), no slow/full/smoke/soak, no playthrough on the desktop, no re-test after merging develop. The PM merges at once (guards only after a code conflict) and checks the latest Jenkins develop build once per batch; red is fixed first (D31).
 4. **Jenkins** runs the fast tier on every develop commit, unattended; nobody waits for it. Full + smoke + `PlaythroughIT` + soak run unattended in the **daily verdict** (GATE-01, below) and once before a 0.x.0 release, plus the hand-played script [PLAYTEST.md](PLAYTEST.md) for a 0.x.0 tag.
 5. **Daily verdict (GATE-01 / INF-03):** "Futtoboru DEV" runs on develop every morning (cron `H 3 * * *`, tier `daily`):

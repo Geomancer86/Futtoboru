@@ -37,6 +37,8 @@ public class ScotchApproach implements Serializable {
     private Long letter;
     /** a human Scottish club's choice: true = a job found for him, false = let it ride, null = not answered */
     private Boolean counter;
+    /** SCOT-PLAY-1: the Scottish club pleaded his loyalty (free: his fear of leaving grows); false when not */
+    private boolean plea;
 
     public ScotchApproach() {
     }
@@ -109,5 +111,13 @@ public class ScotchApproach implements Serializable {
 
     public void setCounter(Boolean counter) {
         this.counter = counter;
+    }
+
+    public boolean isPlea() {
+        return plea;
+    }
+
+    public void setPlea(boolean plea) {
+        this.plea = plea;
     }
 }

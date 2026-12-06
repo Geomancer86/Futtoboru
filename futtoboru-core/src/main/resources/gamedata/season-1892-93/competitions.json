@@ -1,13 +1,1 @@
-[
-  {
-    "id": "football-league-second",
-    "name": "Football League Second Division",
-    "longName": "The Football League, Second Division",
-    "type": "LEAGUE",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
-      "https://en.wikipedia.org/wiki/Football_League_Second_Division"
-    ],
-    "notes": "SJ-91: the Second Division of 12 clubs from 1892-93 (docs/design/LEAGUE_1892.md, LG-1892a); the First Division stays `football-league`. Staged so the 1892-93 season.json edition resolves; core from 16 Dec (D42). Re-election, test-match and level fields follow in LG-1892a."
-  }
-]
+[]

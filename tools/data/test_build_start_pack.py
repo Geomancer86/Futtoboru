@@ -82,12 +82,12 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
 
 
 def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_history():
-    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1894-95..1897-98 as history
+    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1896-97..1897-98 as history (1894-95 and 1895-96 are follow-on packs since PACK-94/95)
     (season, history, real results with every played match dated)."""
     pack = validate.DEFAULT_ROOT / "season-1898-99"
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1898-99"]
-    assert manifest["seasons"] == ["1894-95", "1895-96", "1896-97", "1897-98", "1898-99"]
+    assert manifest["seasons"] == ["1896-97", "1897-98", "1898-99"]
     rec = json.loads((pack / "seasons/1898-99/season.json").read_text(encoding="utf-8"))
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes["football-league"] == 18 and sizes["football-league-second"] == 18
@@ -290,13 +290,15 @@ FOLLOW = validate.DEFAULT_ROOT / "season-1890-91"
 
 def test_the_1890_pack_is_a_follow_on_season_with_its_rules_and_the_irish_league():
     manifest = json.loads((FOLLOW / "pack.json").read_text(encoding="utf-8"))
-    assert manifest["startSeasons"] == [] and manifest["seasons"] == ["1890-91"], "PACK-90: L1 follow-on, no start"
+    # SCOT-PLAY-1: also the Scottish start season (season.json startCountries: only Scotland starts there)
+    assert manifest["startSeasons"] == ["1890-91"] and manifest["seasons"] == ["1890-91"], "PACK-90 follow-on, SCOT-PLAY-1 start"
     order = (validate.DEFAULT_ROOT / "index.txt").read_text(encoding="utf-8").split()
     assert order.index("season-1889-90") < order.index("season-1890-91") < order.index("season-1892-93")
     rec = json.loads((FOLLOW / "seasons/1890-91/season.json").read_text(encoding="utf-8"))
     assert rec.get("calendar") and rec["countryCalendars"][0]["country"] == "ireland"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
-    assert sizes == {"football-league": 12, "fa-cup": 32, "irish-league": 8}
+    # SCO-CUP: the 1890-91 Scottish Cup's reference edition (29 of the game's 30 Scottish clubs; Hibernian off the list)
+    assert sizes == {"football-league": 12, "fa-cup": 32, "irish-league": 8, "scottish-cup": 29}
     irish = json.loads((FOLLOW / "competitions.json").read_text(encoding="utf-8"))[0]
     assert irish["id"] == "irish-league" and irish["founded"].startswith("1890-03-14") and len(irish["founders"]) == 8
     people = json.loads((FOLLOW / "people.json").read_text(encoding="utf-8"))
@@ -340,7 +342,8 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
     assert rec["countryCalendars"][0]["country"] == "scotland"
     assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
-    assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12}, "PROMO-91"
+    assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12,
+                     "scottish-cup": 35}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
     ireland = next(c for c in rec["countryCalendars"] if c["country"] == "ireland")
     assert ireland["league"]["opens"]["onOrAfter"] == "09-05", "PROMO-91: R-859's sourced Irish opening"
     assert [c["competition"] for c in ireland["cups"]] == ["fa-cup"], "Irish clubs keep the FA Cup days free"
@@ -411,3 +414,18 @@ def test_the_1891_pack_carries_sourced_positions_and_evidence_ratings():
     assert len(linked) >= 180 and len(rated) >= 100, (len(linked), len(rated))
     held = set(bsp.HELD["1891-92"])
     assert not any(pid in held for sq in squads for pid in (sq.get("ratings") or {})), "POS-91: ties stay staged"
+
+
+def test_a_follow_on_rebuild_keeps_the_scottish_cup_edition_and_calendar(tmp_path):
+    """SCO-CUP2: the Scottish Cup editions (and Scotland's cup calendar) come from staging, so a rebuild keeps them."""
+    import shutil
+    root = tmp_path / "gamedata"
+    shutil.copytree(validate.DEFAULT_ROOT, root)
+    for season in ("1890-91", "1891-92"):
+        shipped = json.loads((validate.DEFAULT_ROOT / f"season-{season}/seasons/{season}/season.json").read_text(encoding="utf-8"))
+        bsp.build(season, f"season-{season}", root, bsp.DEFAULT_STAGING, follow_on=True)
+        rebuilt = json.loads((root / f"season-{season}/seasons/{season}/season.json").read_text(encoding="utf-8"))
+        ids = [e["id"] for e in rebuilt["editions"]]
+        assert f"scottish-cup-{season}" in ids, f"{season}: the Scottish Cup edition survives a --follow-on rebuild"
+        assert rebuilt["editions"] == shipped["editions"], f"{season}: editions equal the shipped pack"
+        assert rebuilt["countryCalendars"] == shipped["countryCalendars"], f"{season}: calendars equal the shipped pack"

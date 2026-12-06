@@ -59,7 +59,11 @@ public final class LeagueFoundingDay {
         }
     }
 
-    /** The day step ({@code leagues.founding}): every league whose founding day has come and that the game lacks. */
+    /**
+     * The day step ({@code leagues.founding}): every league whose founding day has come and that the game lacks.
+     * FIX-ARG-DOUBLE: a career whose start season opens the league by its own edition (Argentina 1893, founded 21
+     * February 1893) never founds it again: the edition's league is it, under its season name.
+     */
     public static List<League> daily(Context ctx, LocalDateTime now) {
         List<League> out = new ArrayList<>();
         if (ctx == null || ctx.game() == null || ctx.database() == null || now == null
@@ -69,6 +73,7 @@ public final class LeagueFoundingDay {
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
                     || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || opensByEdition(ctx.database(), f.competitionDataId()) // FIX-ARG-DOUBLE: started with it
                     || replacedBy(ctx.database(), f.competitionDataId(), now)) { // FOUND-DIV3: taken over
                 continue;
             }
@@ -78,6 +83,9 @@ public final class LeagueFoundingDay {
                 out.add(league);
             }
         }
+        // SCO-CUP: a country's own cup (the Scottish Cup) joins the game once its clubs are in the world; an older
+        // save that has them already gets it the same way
+        com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database());
         return out;
     }
 
@@ -106,6 +114,7 @@ public final class LeagueFoundingDay {
                 out.add(league);
             }
         }
+        com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database()); // SCO-CUP
         return out;
     }
 
@@ -157,9 +166,13 @@ public final class LeagueFoundingDay {
         league.setId(save.getIdAllocator().nextId());
         league.setName(data.getName());
         league.setDataId(f.competitionDataId());
-        Integer dataLevel = Leagues.dataLevel(f.competitionDataId()); // FOUND-DIV3: the Third Division is level 3
+        // FOUND-DIV3 / C2-05a: the division's level and pyramid from pyramids.json (the Third Division level 3)
+        Integer dataLevel = Leagues.pyramidLevel(f.competitionDataId());
+        league.setPyramidId(Leagues.pyramidOfDivision(f.competitionDataId()));
         league.setLevel(dataLevel != null ? dataLevel : 1);
-        league.setRules(CompetitionRules.createHistoricalRules()); // 2-1-0; equal points by goal average (placeholder)
+        // C2-06: the competition's dated `table` block; 2-1-0 and goal average (placeholder) without one
+        league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(now.toLocalDate(),
+                f.competitionDataId(), CompetitionRules.createHistoricalRules()));
         league.setLeagueClubs(new ArrayList<>());
         league.setCountryDataId(f.countryDataId());
         league.setCountry(ctx.database().getCountryByDataId(f.countryDataId()));
@@ -276,9 +289,7 @@ public final class LeagueFoundingDay {
                 AiTactics.ensure(club, now, identities);
             }
         }
-        for (Club club : founders) {
-            Leagues.join(save, league, club);
-        }
+        PyramidSeason.assignByData(save, league, founders); // C2-07: `assign by: data`, the record's clubs
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(save, ctx.database().getGameData());
         return founders;
     }
@@ -430,7 +441,8 @@ public final class LeagueFoundingDay {
         String was = league.getName();
         league.setName(data.getName());
         league.setDataId(f.competitionDataId());
-        Integer dataLevel = Leagues.dataLevel(f.competitionDataId());
+        league.setPyramidId(Leagues.pyramidOfDivision(f.competitionDataId())); // C2-05a
+        Integer dataLevel = Leagues.pyramidLevel(f.competitionDataId());
         if (dataLevel != null) {
             league.setLevel(dataLevel);
         }
@@ -475,7 +487,8 @@ public final class LeagueFoundingDay {
         for (FoundedLeague f : db.getFoundedLeagues()) {
             if (!f.founded().isAfter(game.getGameStartDate()) || now.toLocalDate().isAfter(f.founded().toLocalDate())
                     || now.isBefore(f.founded().minusDays(HOLD_DAYS))
-                    || Leagues.byDataId(game, f.competitionDataId()) != null) {
+                    || Leagues.byDataId(game, f.competitionDataId()) != null
+                    || opensByEdition(db, f.competitionDataId())) { // FIX-ARG-DOUBLE: never founded again
                 continue;
             }
             if (id != null && id.equals(f.replaces())) {

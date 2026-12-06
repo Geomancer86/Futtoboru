@@ -191,9 +191,12 @@ public final class CallUps {
                 if (!country.equals(nationality(p)) || !Availability.of(p, when).isAvailable()) {
                     continue;
                 }
-                if ("scotland".equals(country) && p.isSfaBanned()
+                if ("scotland".equals(country) && com.rndmodgames.futtoboru.engine.recruitment.Bars.sfaBarred(p, fixture.date())
                         && com.rndmodgames.futtoboru.engine.recruitment.Registrations.scottishBan(fixture.date())) {
                     continue; // SCOT-PRO: a man the SFA barred for going south is never capped while barred
+                }
+                if (com.rndmodgames.futtoboru.engine.recruitment.StateFootball.lostTo(p, country)) {
+                    continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
                 }
                 double s = score(p, country);
                 if (s >= SCORE_MIN) {

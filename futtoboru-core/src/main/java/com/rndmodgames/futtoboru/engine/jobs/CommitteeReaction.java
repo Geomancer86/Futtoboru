@@ -67,7 +67,9 @@ public final class CommitteeReaction {
 
     /** whether {@code club} could pay {@code monthly} to a man (its means and its committee's band) */
     static boolean affordable(SaveGame game, Club club, BigDecimal monthly) {
-        return Committee.previewWage(game, club, weekly(monthly), true).approved();
+        // ECO-11: a salary in pounds, weighed in the club's own money
+        return Committee.previewWage(game, club,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, weekly(monthly)), true).approved();
     }
 
     /**

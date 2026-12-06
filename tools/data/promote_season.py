@@ -202,7 +202,8 @@ def _plan_renames(staged: dict, ids: list, taken: set) -> dict:
 
 
 def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False,
-                   fresh: bool = True, generate: bool = True) -> Result:
+                   fresh: bool = True, generate: bool = True,
+                   squad_target: int | None = None) -> Result:
     """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it.
     `fresh=False` (chained runs) promotes into the copy a previous season already built, copying nothing from `root`."""
     res = Result()
@@ -210,6 +211,8 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
     if not (season_dir / "season.json").exists():
         res.blockers.append(f"no staged season `{season}` ({season_dir / 'season.json'} missing)")
         return res
+    if squad_target is None:  # the season's shipped pack says how many men a squad holds (pack.json `squadTarget`, default 11)
+        squad_target = _pack_squad_target(root, season)
     if fresh:
         if out.exists():
             shutil.rmtree(out)
@@ -296,7 +299,8 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
         _write(core / "text" / "en" / "history.json", core_text)
 
     if generate:
-        _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res)
+        _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res, squad_target,
+                  shipped=shipped_fillers(root, season))
         _generate_capacity(core, staging, season, res)
     res.numbered = len(assign_ids.assign(out, write=True, strict=False))
     before = season_rules.STRICT_SQUAD_DUPLICATES
@@ -309,10 +313,58 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
     return res
 
 
-def _generate(core: Path, season: str, added: set, res: Result) -> None:
+def _pack_squad_target(root: Path, season: str) -> int:
+    """`squadTarget` of the shipped pack under `root` that lists `season` (gen_fill.squad_target: default 11)."""
+    for pj in sorted(root.glob("*/pack.json")):
+        try:
+            man = _read(pj)
+        except ValueError:
+            continue
+        if season in (man.get("seasons") or []):
+            return gen_fill.squad_target(man)
+    return gen_fill.MEN_TARGET
+
+
+# the note every squad generator writes: "Generated filler for <club> <season> (" (here, fill_pack_squads) and
+# "Generated man for <club> <season> (" (build_start_pack)
+_FILLER_NOTE = re.compile(r"^Generated (?:filler|man) for (\S+) (\S+) \(")
+_GEN_NUM = re.compile(r"-g(\d+)$")
+
+
+def shipped_fillers(root: Path, season: str) -> dict[str, list[dict]]:
+    """FIX-FILLER-IDS: the generated fillers the shipped packs under `root` (core and season-*) already hold for `season`,
+    by club, in slot order (their order in the shipped squads.json, then people.json order). A re-promotion reuses them,
+    so a filler keeps his id (ids.json stays append-only without churn; a save naming him still finds him)."""
+    recs: dict[str, tuple] = {}  # id -> (record, club)
+    for pp in sorted(root.glob("*/people.json")):
+        for p in _read(pp):
+            m = _FILLER_NOTE.match(str(p.get("notes", ""))) if isinstance(p, dict) and p.get("generated") else None
+            if m and m.group(2) == season:
+                recs.setdefault(p["id"], (p, m.group(1)))
+    out: dict[str, list[dict]] = {}
+    seen: set = set()
+
+    def add(club, pid):
+        if pid in recs and pid not in seen and recs[pid][1] == club:
+            seen.add(pid)
+            out.setdefault(club, []).append(recs[pid][0])
+
+    for sp in sorted(root.glob(f"*/seasons/{season}/squads.json")):
+        for sq in _read(sp):
+            for pid in (sq.get("players") or []) if isinstance(sq, dict) else []:
+                add(sq.get("club"), pid)
+    for pid, (_, club) in recs.items():  # a shipped filler no shipped squad lists keeps his slot, after the listed ones
+        add(club, pid)
+    return out
+
+
+def _generate(core: Path, season: str, added: set, res: Result, squad_target: int = gen_fill.MEN_TARGET,
+              shipped: dict | None = None) -> None:
     """GATE-GEN (D65): label-and-fill the promoted season. A man added by this promotion without an exact birth gets a
     generated one (`generated: true`), a squad man without a rating gets a generated rating, and a squad with fewer than
-    11 sourced men is topped up with generated men (fill_squad's name pool). Sourced values are never overwritten."""
+    `squad_target` men (pack.json `squadTarget`, default 11) is topped up with generated men (fill_squad's name pool). Sourced values are never overwritten.
+    FIX-FILLER-IDS: the top-up first reuses the club's shipped fillers for the season (`shipped`, from shipped_fillers)
+    slot by slot, so their ids never change; only slots beyond them get new ids (`-g<n>`, n above every -g number taken)."""
     people = _read(core / "people.json")
     by_id = {p["id"]: p for p in people}
     sq_path = core / "seasons" / season / "squads.json"
@@ -321,6 +373,13 @@ def _generate(core: Path, season: str, added: set, res: Result) -> None:
     squads = _read(sq_path)
     clubs = {c["id"]: c for c in _read(core / "clubs.json")}
     taken = set(by_id)
+    ids_path = core / "ids.json"
+    if ids_path.exists():  # a numbered or retired id is never minted again
+        reg = _read(ids_path)
+        taken |= set((reg.get("ids") or {}).get("person") or {}) | set((reg.get("retired") or {}).get("person") or [])
+    shipped = shipped or {}
+    taken |= {p["id"] for men in shipped.values() for p in men}
+    next_g = 1 + max((int(m.group(1)) for m in map(_GEN_NUM.search, taken) if m), default=0)
     for sq in squads:
         # men counted toward the 11: those not already generated, taken BEFORE a generated birth marks a real man
         sourced = [pid for pid in sq.get("players") or [] if not (by_id.get(pid) or {}).get("generated")]
@@ -332,18 +391,28 @@ def _generate(core: Path, season: str, added: set, res: Result) -> None:
                 p["generated"] = True
                 p["notes"] = (p.get("notes", "") + " " + gen_fill.BIRTH_NOTE).strip()
                 res.generated["births"] += 1
-        need = gen_fill.topup_count(len(sq.get("players") or []))  # GEN-WAR2: staged generated men count too
+        need = gen_fill.topup_count(len(sq.get("players") or []), squad_target)  # GEN-WAR2: staged generated men count too
         crec = clubs.get(sq.get("club")) or {}
         country = crec.get("country", "england")
         try:
             firsts, lasts = fill_squad.name_pool(country) if need else ([], [])
         except SystemExit:
             need = 0
+        reuse = [p for p in shipped.get(sq.get("club"), []) if p["id"] not in (sq.get("players") or [])][:need]
+        for p in reuse:  # FIX-FILLER-IDS: the shipped filler of this slot keeps his id and record
+            if p["id"] not in by_id:
+                rec = json.loads(json.dumps(p))
+                people.append(rec)
+                by_id[rec["id"]] = rec
+            sq.setdefault("players", []).append(p["id"])
+            res.generated["men"] += 1
+        need -= len(reuse)
         rng = random.Random(f"gen_topup|{sq.get('club')}|{season}")
         for _ in range(need):
             while True:
                 first, last = rng.choice(firsts), rng.choice(lasts)
-                pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-g{len(taken)}"
+                pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-g{next_g}"
+                next_g += 1
                 if pid not in taken:
                     break
             taken.add(pid)
@@ -428,12 +497,13 @@ def render(season: str, res: Result, out: Path) -> list[str]:
     return lines
 
 
-def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False, generate: bool = True) -> int:
+def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False, generate: bool = True,
+        squad_target: int | None = None) -> int:
     """`season` may be one season or a comma list (`1889-90,1890-91,1892-93`): chained in order on ONE copy."""
     seasons = [x.strip() for x in season.split(",") if x.strip()]
     bad = 0
     for i, s in enumerate(seasons):
-        res = promote_season(s, staging, root, out, strict, fresh=(i == 0), generate=generate)
+        res = promote_season(s, staging, root, out, strict, fresh=(i == 0), generate=generate, squad_target=squad_target)
         print("\n".join(render(s, res, out)))
         bad |= 1 if res.blockers or res.errors else 0
     if (out / "core" / "clubs.json").exists():
@@ -449,9 +519,10 @@ def main(argv=None) -> int:
     ap.add_argument("--staging", type=Path, default=DEFAULT_STAGING)
     ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT, help="the gamedata folder holding core")
     ap.add_argument("--strict", action="store_true", help="STRICT_SQUAD_DUPLICATES on for the validation")
+    ap.add_argument("--squad-target", type=int, default=None, help="men per squad (default: pack.json squadTarget of the shipped pack, else 11)")
     ap.add_argument("--no-generate", action="store_true", help="skip the D65 generated fill (births, ratings, 11 men)")
     a = ap.parse_args(argv)
-    return run(a.season, a.staging, a.root, a.out, a.strict, not a.no_generate)
+    return run(a.season, a.staging, a.root, a.out, a.strict, not a.no_generate, a.squad_target)
 
 
 if __name__ == "__main__":

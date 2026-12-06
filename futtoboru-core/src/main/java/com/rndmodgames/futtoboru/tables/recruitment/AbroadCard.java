@@ -1,0 +1,157 @@
+package com.rndmodgames.futtoboru.tables.recruitment;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.List;
+
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.MarketVerdict;
+import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
+import com.rndmodgames.futtoboru.engine.recruitment.StateFootball;
+import com.rndmodgames.futtoboru.engine.recruitment.TransferMoney;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * TRF-11: the list the Candidates screen shows with its Abroad filter on: men of clubs in other countries whose three
+ * gates pass today ({@link Poaching#abroad}), each with his club, its country, the line saying how he would weigh our
+ * offer (wage, language, distance) and an Approach button (the same approach AI clubs make, D31).
+ */
+public final class AbroadCard {
+
+    /** the most men listed */
+    static final int LISTED = 12;
+    public static final String NAME = "trf11-abroad";
+    public static final String ROW = "trf11-row";
+    public static final String WHY = "trf11-why";
+    public static final String APPROACH = "trf11-approach";
+    public static final String NONE = "trf11-none";
+    public static final String RESULT = "trf11-result";
+    /** TRF-15: the why line of a body that lets no man go abroad (state football) */
+    public static final String CLOSED = "trf15-closed";
+
+    /** the last answer of a button (shown on the card; not saved) */
+    private static String lastResult;
+
+    private AbroadCard() {
+    }
+
+    /** @return the card: a title, a line of intro, the men (or a line saying none may come) */
+    public static VisTable card(SaveGame save, Club club, LocalDateTime today, RandomSource root, Runnable refresh) {
+        VisTable t = new VisTable(true);
+        t.setName(NAME);
+        VisLabel title = new WrapLabel(text("trf11_abroad_title"));
+        title.setColor(UiTheme.color("text.heading"));
+        t.add(title).left().colspan(4).row();
+        t.add(muted(text("trf11_abroad_intro"))).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        LocalDate day = today != null ? today.toLocalDate() : null;
+        List<Poaching.AbroadMan> men = Poaching.abroad(save, club, day, root, LISTED);
+        if (lastResult != null) {
+            VisLabel r = new WrapLabel(lastResult);
+            r.setWrap(true);
+            r.setName(RESULT);
+            r.setColor(UiTheme.color("accent"));
+            t.add(r).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        // TRF-15: the bodies that let no man go (their men are never listed): one why line each
+        for (String line : StateFootball.closedExits(save, club, day)) {
+            VisLabel closed = muted(line);
+            closed.setName(CLOSED);
+            t.add(closed).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        if (men.isEmpty()) {
+            VisLabel none = muted(text("trf11_abroad_none"));
+            none.setName(NONE);
+            t.add(none).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            return t;
+        }
+        t.add(head("trf11_abroad_col_name")).left().width(UiTheme.size("col.club"));
+        t.add(head("trf11_abroad_col_club")).left().width(UiTheme.size("col.club"));
+        t.add(head("trf11_abroad_col_country")).left();
+        t.add().row();
+        for (Poaching.AbroadMan m : men) {
+            row(t, save, club, m, today, root, refresh);
+        }
+        return t;
+    }
+
+    private static void row(VisTable t, SaveGame save, Club club, Poaching.AbroadMan m, LocalDateTime today,
+            RandomSource root, Runnable refresh) {
+        Player p = m.man();
+        String name = CandidateSourcesText.name(p.getPerson());
+        VisLabel who = new WrapLabel(name);
+        who.setEllipsis(true);
+        who.setName(ROW);
+        t.add(who).left().width(UiTheme.size("col.club"));
+        VisLabel at = new WrapLabel(m.club().getName());
+        at.setEllipsis(true);
+        t.add(at).left().width(UiTheme.size("col.club"));
+        String country = m.club().getCountry() != null && m.club().getCountry().getCommonName() != null
+                ? m.club().getCountry().getCommonName() : m.country();
+        t.add(new WrapLabel(country)).left();
+        VisTextButton go = new VisTextButton(text("trf11_abroad_approach"));
+        go.setName(APPROACH);
+        go.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                String result = Poaching.approachAbroad(save, club, m.club(), p, today, root);
+                lastResult = Poaching.abroadAnswer(result, name, today.toLocalDate().plusDays(Poaching.ANSWER_DAYS));
+                refresh.run();
+            }
+        });
+        t.add(go).left().row();
+        VisLabel why = muted(m.answer().why());
+        why.setName(WHY);
+        t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        // TRF-18 (D46): eligibility, willingness in words and stars (as sure as our knowledge of him), fee in our money
+        LocalDate day = today.toLocalDate();
+        MarketVerdict.Verdict v = m.verdict(club, day);
+        double spread = MarketVerdict.spread(MarketVerdict.seenMinutes(save, club, p, root));
+        Integer fee = Poaching.abroadFee(save, club, m.club(), p, day, root);
+        t.add(MarketWords.line(v, spread, feeText(club, m.club(), fee, day), fee != null && fee >= 0
+                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null)).left().colspan(4)
+                .padBottom(UiTheme.space("xs")).row();
+    }
+
+    /** TRF-18: the fee our approach would carry, in our money (none, or beyond our means) */
+    static String feeText(Club mine, Club seller, Integer fee, LocalDate day) {
+        if (fee == null) {
+            return text("trf18_fee_none");
+        }
+        if (fee < 0) {
+            return text("trf18_fee_beyond");
+        }
+        return LanguageModLoader.format("trf18_fee", TransferMoney.buyerText(mine, seller, fee, day));
+    }
+
+    private static VisLabel head(String key) {
+        VisLabel l = new WrapLabel(text(key));
+        l.setColor(UiTheme.color("text.secondary"));
+        return l;
+    }
+
+    private static VisLabel muted(String s) {
+        VisLabel l = new WrapLabel(s);
+        l.setWrap(true);
+        l.setColor(UiTheme.color("text.muted"));
+        return l;
+    }
+
+    private static String text(String key) {
+        return LanguageModLoader.getValue(key);
+    }
+
+    /** tests: forget the last answer */
+    static void reset() {
+        lastResult = null;
+    }
+}

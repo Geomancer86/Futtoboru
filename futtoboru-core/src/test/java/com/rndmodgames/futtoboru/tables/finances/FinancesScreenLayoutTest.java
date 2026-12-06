@@ -77,6 +77,58 @@ class FinancesScreenLayoutTest extends BaseTest {
     @AfterEach
     void resetOptions() {
         GameOptions.reset();
+        com.rndmodgames.futtoboru.engine.finances.CareerCurrency.useGame(null); // ARG-PLAY-4: no peso career leaks
+    }
+
+    /**
+     * ARG-PLAY-4 (D71 Q3): an Argentine career's accounts read in pesos m$n with a faint "(about £X)" under the balance
+     * and the wage bill and the day's gold premium as one line; an English career shows neither.
+     */
+    @Test
+    void anArgentineCareerReadsInPesosWithTheSterlingLineAndTheGoldNote() {
+        Stage stage = stage();
+        try {
+            FinancesScreenTable screen = screen(stage, SIZES[0]);
+            assertTrue(screen.findActor("finance-pound-line") == null, "no £ line in a £ career");
+            assertTrue(screen.findActor("finance-gold-line") == null, "no gold note in England");
+        } finally {
+            stage.dispose();
+        }
+        world.club(0).setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("argentina"));
+        world.club(0).setBookCurrency("ars-mn"); // ECO-06: its books (the figures set above) are pesos
+        // the world's season stays 1888-89 (the chart spans the season): Oct 1888 is in the sourced 1888 premium (Williams 1920: 48 per cent)
+        BigDecimal premium = com.rndmodgames.futtoboru.engine.finances.GoldPremium.on(world.club(0).getCountry(),
+                world.game.getGameDate().toLocalDate());
+        assertEquals(0, new BigDecimal("1.48").compareTo(premium));
+        for (float[] size : SIZES) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                String all = text(screen);
+                assertTrue(all.contains("m$n"), where + ": pesos");
+                assertFalse(all.contains("£500"), where + ": no pounds as the main figure");
+                Label pound = screen.findActor("finance-pound-line");
+                assertNotNull(pound, where + ": the £ line under the balance");
+                assertTrue(pound.getText().toString().contains("£"), where);
+                assertNotNull(screen.findActor("finance-wage-pound-line"), where + ": the £ line under the wage bill");
+                Label gold = screen.findActor("finance-gold-line");
+                assertNotNull(gold, where + ": the gold note");
+                assertEquals(com.rndmodgames.futtoboru.engine.finances.GoldPremium.note(premium),
+                        gold.getText().toString(), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        GameOptions.setPoundLine(false);
+        stage = stage();
+        try {
+            FinancesScreenTable screen = screen(stage, SIZES[0]);
+            assertTrue(screen.findActor("finance-pound-line") == null, "the setting hides the £ line");
+        } finally {
+            stage.dispose();
+        }
     }
 
     private static Object defaultOf(Class<?> type) {

@@ -50,6 +50,25 @@
     "renton": 0.6,
     "st-mirren": 0.8,
     "third-lanark": 0.9,
-    "vale-of-leven": 0.6
+    "vale-of-leven": 0.6,
+    "leith-athletic": 0.75,
+    "hibernian": 0.8,
+    "kilmarnock": 0.75,
+    "mossend-swifts": 0.6,
+    "queens-park": 0.9,
+    "partick-thistle": 0.9,
+    "east-stirlingshire": 0.85,
+    "kilbirnie": 0.65,
+    "montrose": 0.3,
+    "hurlford": 0.6,
+    "greenock-morton": 0.8,
+    "motherwell": 0.9,
+    "raith-rovers": 0.7,
+    "ayr": 0.5,
+    "alloa-athletic": 0.7,
+    "linthouse": 0.9,
+    "royal-albert": 0.75,
+    "moffat": 0.2,
+    "dykebar": 0.8
   }
 }

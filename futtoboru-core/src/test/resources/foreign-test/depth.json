@@ -1,0 +1,26 @@
+[
+  {
+    "id": "argentine-primera-division",
+    "country": "argentina",
+    "resource": "foreign/argentina.csv",
+    "calendar": "CY",
+    "firstYear": 1893,
+    "detail": "scores",
+    "textKey": "foreign_argentina_name",
+    "depth": [{"from": "1893", "depth": "digest"}]
+  },
+  {
+    "id": "digest-two",
+    "country": "uruguay",
+    "resource": "foreign-test/digest-two.csv",
+    "calendar": "CY",
+    "firstYear": 1901,
+    "detail": "scores",
+    "textKey": "foreign_digest-two_name",
+    "depth": [
+      {"from": "1901", "until": "1903", "depth": "digest"},
+      {"from": "1904", "depth": "quick"},
+      {"from": "1906", "until": "1906", "depth": "digest"}
+    ]
+  }
+]

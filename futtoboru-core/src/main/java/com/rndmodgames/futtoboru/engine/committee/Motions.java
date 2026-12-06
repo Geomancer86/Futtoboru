@@ -169,7 +169,7 @@ public final class Motions {
             if (FamousFriendlies.plan(game, club, now, numbers().getInt(PressRules.FAMOUS_NOTICE_DAYS)) == null) {
                 return "motion_no_famous";
             }
-            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
             return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
         }
         if (CommitteeMotion.WAGE_MEANS.equals(kind)) {
@@ -201,7 +201,7 @@ public final class Motions {
             if (Training.bookedFor(club, tie) != null) {
                 return "motion_week_booked";
             }
-            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
             return balance.compareTo(Shortlists.pounds(costOf(game, club, kind, now))) >= 0 ? null : "motion_no_money";
         }
         return "motion_no_committee";
@@ -244,7 +244,7 @@ public final class Motions {
         int season = ContractCalendar.seasonOf(day);
         com.rndmodgames.futtoboru.data.ContractBand band = ContractManager.bandOf(game, club, season);
         BigDecimal means = StartingTerms.engagingMeans(game, club, season, day);
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         if (means == null || band.getSeasonWageMax() == null || balance.signum() < 0
                 || club.getPlayers().size() >= band.getSquadSize()) {
             return false;
@@ -349,7 +349,7 @@ public final class Motions {
         if (c == null) {
             return votes;
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         BigDecimal cost = Shortlists.pounds(costPence);
         double mood = (c.getConfidence() - 50) / 100.0;
         double money;

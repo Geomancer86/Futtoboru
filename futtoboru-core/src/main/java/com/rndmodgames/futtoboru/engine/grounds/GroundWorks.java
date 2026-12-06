@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -41,6 +42,8 @@ public final class GroundWorks {
     public static final String TURNSTILES = "ground_turnstiles";
     /** WEATHER-01: drains and straw cover: a frozen or flooded ground is found unfit less often (Postponements) */
     public static final String DRAINAGE = "ground_drainage";
+    /** ECO-14: floodlights: offered once the era allows matches under lights; weekday evening friendlies (Floodlights) */
+    public static final String FLOODLIGHTS = "ground_floodlights";
 
     /**
      * One line of the price list.
@@ -63,8 +66,10 @@ public final class GroundWorks {
             // Everton fitted them 1889-90; the turnstiles' own price is a placeholder)
             new Work(TURNSTILES, 60 * 240, 0, 3),
             // WEATHER-01: drains and cover (placeholder price, D30); adds no room
-            new Work(DRAINAGE, 120 * 240, 0, 4));
-    public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES, DRAINAGE);
+            new Work(DRAINAGE, 120 * 240, 0, 4),
+            // ECO-14: floodlights (placeholder price, D30: "tens of thousands of pounds" in the 1950s, verify); no room
+            new Work(FLOODLIGHTS, 12000 * 240, 0, 12));
+    public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES, DRAINAGE, FLOODLIGHTS);
 
     /** a ground is not built past this many people (placeholder) */
     public static final int MAX_CAPACITY = 40000;
@@ -87,7 +92,8 @@ public final class GroundWorks {
         return STAND.equals(kind) ? "motion_kind_ground_stand" : BANKING.equals(kind) ? "motion_kind_ground_banking"
                 : FENCING.equals(kind) ? "motion_kind_ground_fencing"
                 : TURNSTILES.equals(kind) ? "motion_kind_ground_turnstiles"
-                : DRAINAGE.equals(kind) ? "motion_kind_ground_drainage" : "motion_kind_ground_press";
+                : DRAINAGE.equals(kind) ? "motion_kind_ground_drainage"
+                : FLOODLIGHTS.equals(kind) ? "motion_kind_ground_floodlights" : "motion_kind_ground_press";
     }
 
     /** @return the bundle key naming a side of the ground ({@code GroundBuilt#getSide}) */
@@ -127,6 +133,9 @@ public final class GroundWorks {
         if (w == null || ground == null || ground.getCapacity() == null) {
             return "motion_ground_none";
         }
+        if (FLOODLIGHTS.equals(kind) && !Floodlights.allowed(club, now != null ? now.toLocalDate() : null)) {
+            return "motion_ground_dark"; // ECO-14: no matches under lights in this era yet
+        }
         if (!closeSeason(now)) {
             return "motion_ground_season";
         }
@@ -142,7 +151,7 @@ public final class GroundWorks {
         if (ground.getCapacity() + w.places() > capacityCap(club)) { // D60 P6: the club's stature scales the cap
             return "motion_ground_full";
         }
-        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         if (balance.compareTo(Shortlists.pounds(w.costPence())) >= 0) {
             return null;
         }
@@ -166,7 +175,7 @@ public final class GroundWorks {
 
     /** @return the bundle key of why no loan can meet {@code w} (the purse is short), or null when the committee would lend */
     private static String loanWhyNot(Club club, Work w) {
-        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         ClubCommittee c = club.getCommittee();
         if (balance.signum() < 0) {
             return "motion_no_money"; // a club already in debt to the bank is not lent to
@@ -186,7 +195,7 @@ public final class GroundWorks {
         if (w == null || club == null) {
             return 0;
         }
-        java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO;
+        java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         java.math.BigDecimal short1 = Shortlists.pounds(w.costPence()).subtract(balance);
         if (short1.signum() <= 0) {
             return 0;
@@ -233,7 +242,7 @@ public final class GroundWorks {
                 sum = sum.add(i.getTicketRevenue());
             }
         }
-        return sum;
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club, sum); // ECO-06: the gates are books, the loan pounds
     }
 
     /** @return true when the club's last year of gates, at the repaying share, would clear {@code pence} within a year */
@@ -467,8 +476,7 @@ public final class GroundWorks {
             }
             List<String> may = new ArrayList<>();
             for (Work w : PRICES) {
-                java.math.BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance()
-                        : java.math.BigDecimal.ZERO;
+                java.math.BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
                 if (whyNot(club, w.kind(), now) != null || Motions.whyNot(game, club, w.kind(), now) != null) {
                     continue;
                 }

@@ -70,7 +70,7 @@ class AllianceScreensLayoutTest extends SaveScreenHarness {
         open(GameScreenId.COMPETITIONS);
         String page = text(stage().getRoot());
         assertTrue(page.contains("Football Alliance"), page);
-        assertTrue(page.contains(Leagues.footballLeague(game).getName()), page);
+        assertTrue(page.contains(Leagues.topOf(game, Leagues.ENGLAND_FL).getName()), page);
         assertTrue(page.contains("Your club plays in the " + Leagues.of(game, game.getCurrentClub()).getName()), page);
         assertSound("Competitions, two leagues");
     }
@@ -79,7 +79,7 @@ class AllianceScreensLayoutTest extends SaveScreenHarness {
     void theLeaguePageSwitchesToTheAlliance() {
         withAlliance();
         openScreen(1280, 720);
-        screen.menuManager.setSelectedLeague(Leagues.footballLeague(game));
+        screen.menuManager.setSelectedLeague(Leagues.topOf(game, Leagues.ENGLAND_FL));
         open(GameScreenId.LEAGUE_DETAIL);
         assertTrue(text(stage().getRoot()).contains("Other leagues"), "the switch line");
         LinkLabel to = null;

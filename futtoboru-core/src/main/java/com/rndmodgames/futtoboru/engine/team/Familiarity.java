@@ -190,6 +190,8 @@ public final class Familiarity {
         Map<String, Double> weights = new TreeMap<>();
         double detail = book.value(DETAIL_KEY);
         boolean detailUsed = false;
+        // MGR-09: a coach makes the side learn faster (1 without one: nothing moves)
+        double coach = com.rndmodgames.futtoboru.engine.jobs.StaffPosts.familiarityFactor(game, club);
         for (Segment s : segments) {
             if (s == null || s.tactic() == null || s.minutes() <= 0) {
                 continue;
@@ -199,11 +201,11 @@ public final class Familiarity {
             for (String key : layerKeys(s.tactic())) {
                 weights.merge(key, w + bonus, Double::sum);
             }
-            detail = detailLearnt(book, detail, s.tactic(), w + bonus);
+            detail = detailLearnt(book, detail, s.tactic(), (w + bonus) * coach);
             detailUsed = true;
         }
         for (Map.Entry<String, Double> e : weights.entrySet()) {
-            put(book, e.getKey(), grow(book.value(e.getKey()), e.getValue()), now);
+            put(book, e.getKey(), grow(book.value(e.getKey()), e.getValue() * coach), now);
         }
         if (detailUsed) {
             put(book, DETAIL_KEY, detail, now);
@@ -234,6 +236,7 @@ public final class Familiarity {
         }
         Tactic tactic = inForce(club);
         Book book = load(game, club);
+        share *= com.rndmodgames.futtoboru.engine.jobs.StaffPosts.familiarityFactor(game, club); // MGR-09: a coach
         for (String key : layerKeys(tactic)) {
             put(book, key, grow(book.value(key), share), book.matches);
         }

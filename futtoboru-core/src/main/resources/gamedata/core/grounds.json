@@ -800,7 +800,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
     ],
-    "notes": "R-29: no capacity, landlord or rent found."
+    "notes": "R-29: no capacity, landlord or rent found. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2000
   },
   {
     "id": "links-park-1887",
@@ -810,7 +811,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Montrose_F.C."
     ],
-    "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent."
+    "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2500
   },
   {
     "id": "somerset-park",
@@ -821,7 +823,8 @@
       "https://en.wikipedia.org/wiki/Ayr_F.C.",
       "https://en.wikipedia.org/wiki/Ayr_United_F.C."
     ],
-    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185."
+    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
   },
   {
     "id": "langlands-park",
@@ -830,7 +833,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Linthouse_F.C."
     ],
-    "notes": "R-38: opening year, capacity and rent not given."
+    "notes": "R-38: opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2500
   },
   {
     "id": "raploch-park",
@@ -839,7 +843,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
     ],
-    "notes": "R-38: opening year and capacity not given; 5,000 is a crowd, not a capacity."
+    "notes": "R-38: opening year and capacity not given; 5,000 is a crowd, not a capacity. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 5000
   },
   {
     "id": "well-village-cricket-field",
@@ -848,7 +853,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Moffat_F.C."
     ],
-    "notes": "R-38: opening year, capacity and rent not given."
+    "notes": "R-38: opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2000
   },
   {
     "id": "thistle-park-paisley",
@@ -857,7 +863,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Dykebar_F.C."
     ],
-    "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given."
+    "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 5000
   },
   {
     "id": "alloa-athletic-ground",

@@ -38,7 +38,7 @@ public final class ReserveTableCard {
         all.add(CompetitionUi.heading(LanguageModLoader.getValue("reserve_comp_heading"))).growX().row();
         VisLabel text = CompetitionUi.dim(LanguageModLoader.getValue("reserve_comp_text"));
         text.setWrap(true);
-        all.add(text).left().width(UiTheme.size("text.wrap")).row();
+        all.add(text).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         for (Edition e : editions) {
             all.add(table(game, e)).left().padTop(UiTheme.space("sm")).row();
         }

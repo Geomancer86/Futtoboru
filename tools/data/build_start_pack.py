@@ -369,7 +369,9 @@ def season_results(season: str, root: Path, editions: set, participants: dict | 
              (f"results_{season}_third_south.csv", f"football-league-third-south-{season}", False),
              (f"facup_{season}.csv", f"fa-cup-{season}", True),
              # PACK-AR93: the Argentine league of a calendar-year season
-             (f"results_{season}_argentina.csv", f"argentine-primera-division-{season}", False)]
+             (f"results_{season}_argentina.csv", f"argentine-primera-division-{season}", False),
+             # ARG-PLAY-6: the 1891 Argentine League (competition argentine-first-league)
+             (f"results_{season}_argentina-first.csv", f"argentine-first-league-{season}", False)]
     for name, edition, cup in files:
         path = rc.DOCS / name
         if edition not in editions or not path.exists():
@@ -519,6 +521,28 @@ HELD = {"1891-92": ("joe-lofthouse-1864", "george-haworth-1863", "john-mclellan-
                     "john-stevenson-1862")}
 
 
+def carry_unowned(season_rec: dict, prev: dict | None) -> None:
+    """SCO-CUP2: a rebuilt follow-on pack keeps what staging does not own. An edition of a competition that has no
+    edition in the staged season (the Scottish Cup, added by hand to the pack), and the cups a country calendar lists
+    for a competition the staged calendar does not list, carry over from the pack's previous season.json."""
+    if not isinstance(prev, dict):
+        return
+    staged = {e.get("competition") for e in season_rec.get("editions") or []}
+    for e in prev.get("editions") or []:
+        if e.get("competition") not in staged:
+            season_rec.setdefault("editions", []).append(e)
+    for pc in prev.get("countryCalendars") or []:
+        for sc in season_rec.get("countryCalendars") or []:
+            if sc.get("country") != pc.get("country"):
+                continue
+            have = {c.get("competition") for c in sc.get("cups") or []}
+            extra = [c for c in pc.get("cups") or [] if c.get("competition") not in have]
+            if extra:
+                sc["cups"] = (sc.get("cups") or []) + extra
+                if pc.get("notes"):
+                    sc["notes"] = pc["notes"]
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -540,6 +564,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for tf in sorted((out / "text").glob("*/history.json")) if (out / "text").is_dir() else []:
             prev_text[tf.parent.name] = _read(tf) or {}
     prev_squads = _read(out / "seasons" / season / "squads.json") or []
+    prev_season = _read(out / "seasons" / season / "season.json") if follow_on else None
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -556,6 +581,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         season_rec["name"] = f"{country} {season}"
         season_rec["description"] = (f"The {season} season in {country}, January to December: a career may start "
                                      f"here (PACK-AR93). Its league members, squads and money are the start state.")
+    carry_unowned(season_rec, prev_season)
     start = datetime.date.fromisoformat(season_rec["start"][:10])
     squads = _read(sdir / "squads.json") or []
     history = _read(sdir / "history.json")

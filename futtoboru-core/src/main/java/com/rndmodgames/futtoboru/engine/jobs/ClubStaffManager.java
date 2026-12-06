@@ -232,6 +232,12 @@ public class ClubStaffManager {
         return candidate;
     }
 
+    /** MGR-11 (D73): BUG-10's standing test on his name as the club hears it (discounted by distance abroad) */
+    private boolean lacksStandingAt(Person person, Club club, Integer min) {
+        return min != null && min > 0
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, person, club) < min;
+    }
+
     /**
      * JOB-02: the man {@link #appointCandidate} would appoint, not yet hired (a generated man is already among the
      * game's persons, out of work), so the club can weigh him against other clubs' secretaries who apply
@@ -245,6 +251,9 @@ public class ClubStaffManager {
         }
         Person owner = currentGame.getOwner();
         Integer min = JobManager.minStanding(currentGame, club);
+        // MGR-08 (D73): a top post's rung today; a man two rungs below it needs the name (PostAdvert)
+        String rung = com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(profession)
+                ? com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(currentGame, club) : null;
         List<Person> pool = new ArrayList<>();
         for (Person person : currentGame.getAllPersons()) {
             if (person != null && person != owner && person.getId() != null && person.getCurrentClubId() == null
@@ -252,7 +261,10 @@ public class ClubStaffManager {
                     && person.getPrimaryProfession() != null
                     && profession.getId().equals(person.getPrimaryProfession().getId())
                     && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())
-                    && !JobManager.lacksStanding(person, min)) {
+                    && !lacksStandingAt(person, club, min)
+                    && (rung == null || com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(person, rung))
+                    && (rung == null || com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(currentGame,
+                            person, club))) { // MGR-11 (D73): the foreign-coach era rule, as for the player
                 pool.add(person); // G-05: never the man this club's committee dismissed; BUG-10: a man of its standing
             }
         }
@@ -356,6 +368,8 @@ public class ClubStaffManager {
             !person.getPrimaryProfession().getId().equals(profession.getId())) {
             person.setPrimaryProfession(profession);
         }
+        // MGR-03b: a man taking a club's top post is engaged under the club's rung today (player and AI alike)
+        com.rndmodgames.futtoboru.engine.club.TopPost.engaged(currentGame, club, profession, person);
 
         if (Profession.SECRETARY.equals(profession.getDataId())) {
             // CAREER-05: his old ways: the side starts nearer a style he has run

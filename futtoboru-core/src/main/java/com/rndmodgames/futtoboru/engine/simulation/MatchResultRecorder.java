@@ -176,6 +176,10 @@ public class MatchResultRecorder {
 
         // G-13: the visitors of a friendly get their guarantee or share of the gate (booked once, on the match)
         com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee.book(game, match, homeClub, awayClub);
+        // SUB-06: a man named as substitute who did not come on is paid his fee (both clubs, D31; none before 1965)
+        com.rndmodgames.futtoboru.engine.finances.SubstituteFees.book(match, homeClub, awayClub);
+        // SUB-06: the first substitute in the country's game, and a club's first, are news (once each)
+        com.rndmodgames.futtoboru.engine.era.FirstSubstitutes.afterMatch(game, match, messageManager);
 
         Club manager = game.getCurrentClub();
         // CHARITY-01: a charity cup tie: the home club pays its own costs, the gate went to the charity
@@ -366,7 +370,7 @@ public class MatchResultRecorder {
                 return named;
             }
         }
-        for (League league : game.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getLeagueClubs() == null) {
                 continue;
             }

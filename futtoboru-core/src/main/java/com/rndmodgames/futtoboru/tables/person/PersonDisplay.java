@@ -4,8 +4,12 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.temporal.ChronoUnit;
 
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.club.RoleTitles;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /** PT-E01: null-safe texts of a person's optional fields ("Unknown" when the field is not there, e.g. an old save). */
@@ -40,6 +44,22 @@ public final class PersonDisplay {
         }
         return orUnknown(person == null || person.getPrimaryProfession() == null ? null
                 : person.getPrimaryProfession().getName());
+    }
+
+    /**
+     * MGR-03 (D73): the post a person is shown with, by his club's rung today. The player, and the man in an AI club's
+     * top post (D31), read the dated title of the club's rung ("Secretary", "Secretary-manager", "Coach
+     * (entrenador)"); anyone else, or a man with no club, reads as {@link #postName(Person, Person)}.
+     */
+    public static String postName(Person person, Person owner, SaveGame game) {
+        if (game != null && person != null) {
+            Club club = person == owner ? game.getCurrentClub()
+                    : person.getCurrentClubId() != null ? game.getClubById(person.getCurrentClubId()) : null;
+            if (club != null && (person == owner || StaffRoles.topPostOf(game, club) == person)) {
+                return RoleTitles.shownFor(game, club, person); // MGR-07b: his own post under a man over him
+            }
+        }
+        return postName(person, owner);
     }
 
     /** @return the age in years on {@code day}, or -1 when the birth date or the day is missing */

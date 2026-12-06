@@ -43,7 +43,7 @@ public final class RulesOfGamePanel extends VisTable {
         float w = UiTheme.size("newcareer.content.w");
         WrapLabel intro = new WrapLabel(LanguageModLoader.getValue("rules_intro"), skin.smallDimStyle);
         intro.setWrap(true);
-        add(intro).width(w).left().padBottom(UiTheme.space("xs")).row();
+        add(intro).width(w).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
         if (rows.isEmpty()) {
             add(new WrapLabel(LanguageModLoader.getValue("rules_none"), skin.smallDimStyle)).left().row();
             return;
@@ -54,7 +54,7 @@ public final class RulesOfGamePanel extends VisTable {
             t.defaults().left();
             WrapLabel name = new WrapLabel(r.name(), skin.textStyle);
             name.setWrap(true);
-            t.add(name).width(w).row();
+            t.add(name).width(w).minWidth(WrapLabel.narrowest()).row();
             line(t, r.when(), skin.smallAccentStyle, w);
             String how = r.howText();
             if (!how.isEmpty()) {
@@ -65,7 +65,7 @@ public final class RulesOfGamePanel extends VisTable {
                 line(t, pressure.isEmpty() ? LanguageModLoader.getValue("rules_pressure_none") : pressure,
                         skin.smallDimStyle, w);
             }
-            add(t).width(w).left().padBottom(UiTheme.space("sm")).row();
+            add(t).width(w).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("sm")).row();
         }
     }
 
@@ -73,6 +73,6 @@ public final class RulesOfGamePanel extends VisTable {
             float w) {
         WrapLabel l = new WrapLabel(text, style);
         l.setWrap(true);
-        t.add(l).width(w).left().row();
+        t.add(l).width(w).minWidth(WrapLabel.narrowest()).left().row();
     }
 }

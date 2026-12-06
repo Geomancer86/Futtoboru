@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.simulation;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.MatchInjury;
+import com.rndmodgames.futtoboru.data.Substitution;
 
 /**
  * Result of {@link MatchEngine#play}: the score and the scorers in goal order (person ids of each side's players;
@@ -32,12 +33,40 @@ import com.rndmodgames.futtoboru.data.MatchInjury;
  *
  * E-19d: the ECS engine names the clock it played at ({@code tickProfile}, {@code TickProfile.encode} form; null for
  * the instant result), saved on the match so "watch again" replays at that rate.
+ *
+ * SUB-03: the substitutions the instant result made ({@code substitutions}, both sides, minute order), recorded on the
+ * match; empty when the era allows none or the bench is empty (and from the ECS engine until SUB-05b).
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
         String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
         List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
-        List<PenaltyKicks.Kick> penalties) {
+        List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions, List<Long> subsRefused) {
+
+    /**
+     * SUB-03: with the substitutions, nobody's substitute refused. FIX-UI65: {@code subsRefused} names the men (both
+     * sides) whose substitute at the interval the foreigners-per-sheet limit refused (FIX-QUOTA2), for the report.
+     */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
+            List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile, toss, penalties,
+                substitutions, null);
+    }
+
+    /** MATCH-05: with penalty kicks, no substitutions. */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
+            List<PenaltyKicks.Kick> penalties) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile, toss, penalties,
+                null);
+    }
 
     /** MATCH-04: with a toss, no penalty kicks. */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
@@ -127,6 +156,8 @@ public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerId
         }
         homeGoalMinutes = homeGoalMinutes == null ? List.of() : List.copyOf(homeGoalMinutes);
         penalties = penalties == null ? List.of() : List.copyOf(penalties);
+        substitutions = substitutions == null ? List.of() : List.copyOf(substitutions);
+        subsRefused = subsRefused == null ? List.of() : List.copyOf(subsRefused);
         awayGoalMinutes = awayGoalMinutes == null ? List.of() : List.copyOf(awayGoalMinutes);
         if ((!homeGoalMinutes.isEmpty() && homeGoalMinutes.size() != homeGoals)
                 || (!awayGoalMinutes.isEmpty() && awayGoalMinutes.size() != awayGoals)) {

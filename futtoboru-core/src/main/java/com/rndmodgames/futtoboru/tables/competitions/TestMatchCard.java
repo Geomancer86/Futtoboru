@@ -22,11 +22,11 @@ public final class TestMatchCard {
         card.top().left();
         card.add(CompetitionUi.heading(LanguageModLoader.format("test_card_title", series.season()))).growX().left().row();
         card.add(wrapped(LanguageModLoader.format("test_card_text", series.firstDivision().getName(),
-                series.secondDivision().getName()), "text.secondary")).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xxs")).row();
+                series.secondDivision().getName()), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
         for (TestMatchReport.Tie tie : series.ties()) {
             card.add(wrapped(LanguageModLoader.format("test_card_tie", tie.first(), tie.tie().getFirstPlace(),
                     series.firstDivision().getName(), tie.second(), tie.tie().getSecondPlace(),
-                    series.secondDivision().getName(), tie.ground()), "text.primary")).left().width(UiTheme.size("text.wrap"))
+                    series.secondDivision().getName(), tie.ground()), "text.primary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                     .padTop(UiTheme.space("sm")).row();
             for (TestMatchReport.Game g : tie.games()) {
                 String line = g.played() ? LanguageModLoader.format("test_card_game_played", g.when(), g.score())
@@ -34,14 +34,14 @@ public final class TestMatchCard {
                 if (g.replay()) {
                     line = LanguageModLoader.getValue("test_card_replay") + ", " + line;
                 }
-                card.add(wrapped(line, "text.secondary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                card.add(wrapped(line, "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
             }
             if (tie.meaning() != null) {
-                card.add(wrapped(tie.meaning(), "state.winner")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                card.add(wrapped(tie.meaning(), "state.winner")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
             }
         }
         if (series.applied()) {
-            card.add(wrapped(LanguageModLoader.getValue("test_card_applied"), "text.muted")).left().width(UiTheme.size("text.wrap"))
+            card.add(wrapped(LanguageModLoader.getValue("test_card_applied"), "text.muted")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                     .padTop(UiTheme.space("xs")).row();
         }
         return card;

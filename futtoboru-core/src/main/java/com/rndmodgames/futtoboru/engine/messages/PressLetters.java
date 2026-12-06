@@ -10,9 +10,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.PressBook;
-import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.recruitment.CandidatePools;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -68,8 +66,7 @@ public final class PressLetters {
             if (lost == null || !lost.getMatchDateTime().toLocalDate().equals(now.toLocalDate().minusDays(1))) {
                 continue;
             }
-            PoolRegion r = CandidatePools.regionOf(club);
-            Press.Paper paper = press.forRegion(r == null ? null : r.dataId());
+            Press.Paper paper = WeeklyPaper.paperOf(club, press); // ARG-PLAY-5: the club's country's press
             if (paper == null) {
                 continue;
             }
@@ -99,8 +96,9 @@ public final class PressLetters {
         m.setMessageType(MSG_REPORTER);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("press_reporter_title", paper.name(),
-                com.rndmodgames.localization.GameFormat.mediumDate(now.toLocalDate())));
-        m.setPlainTextMessage(LanguageModLoader.format("press_reporter_body", paper.name(), club.getName()) + "\n"
+                com.rndmodgames.localization.GameFormat.mediumDate(now.toLocalDate()), paper.inText()));
+        m.setPlainTextMessage(LanguageModLoader.format("press_reporter_body", paper.name(), club.getName(),
+                paper.inText()) + "\n"
                 + LanguageModLoader.getValue(PressRelations.stanceKey(PressRelations.stance(club, paper.id(), rules))));
         m.setMessageTime(now);
         m.setIsRead(false);

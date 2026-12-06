@@ -13,6 +13,7 @@
 #                     matches.simulate)
 #   jobs.openings     when the JobManager exists
 #   money.monthReset  on the 1st of a month
+#   money.members     on the 1st of a month (ECO-15)
 #   ui.refresh        when a MainMenuManager exists (null in tests)
 
 # startDay (today)
@@ -44,8 +45,11 @@ leagues.founding
 clubs.arrivals
 committee
 preseason
+money.redenominate
 jobs.openings?
 money.monthReset?
+money.members?
+loans
 contracts
 recruitment
 recruitment.sources
@@ -70,6 +74,7 @@ constitution
 drink.rumours
 fa-commission
 unrest
+wage.rush
 supporters.petitions
 messages.deliver
 messages.paper

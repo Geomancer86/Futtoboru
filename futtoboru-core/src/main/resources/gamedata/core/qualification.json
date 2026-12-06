@@ -1,0 +1,59 @@
+[
+  {
+    "to": "fa-cup",
+    "from": "1888-89",
+    "until": "1926-27",
+    "count": 16,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders are exempt to the first round proper"
+      },
+      {
+        "source": "STAGE",
+        "stage": "L16",
+        "notes": "last season's edition in this save: the clubs that reached its last 16 (counted back from the final), furthest run first"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "top-up: the Football League's last final table, top first, until the exempt places (count, or the season pack's format) are full"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+      "code: CupEntry.exempt"
+    ],
+    "confidence": "placeholder",
+    "notes": "C2-03 (F13, COMPETITIONS_V2 §2.5): the FA Cup's exemptions as qualification edges (domestic cups use the graph too). C2-13: CupEntry.next reads these edges; a season pack's format count replaces `count`. England has no continental edge before 1955. Everyone else enters the qualifying rounds."
+  },
+  {
+    "to": "fa-cup",
+    "from": "1927-28",
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders: the structure's `who: holder` rule sets their round (the third round proper)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FA_Cup#Format",
+      "code: CupStructure.entry"
+    ],
+    "confidence": "placeholder",
+    "notes": "C2-13: from 1927-28 the FA Cup's exemptions come by division (competitions.json structure, exemptRound by level); the graph names the holders the structure exempts."
+  }
+]

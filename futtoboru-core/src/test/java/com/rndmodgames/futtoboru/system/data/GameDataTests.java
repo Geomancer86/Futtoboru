@@ -37,7 +37,7 @@ class GameDataTests {
         GameData data = GameData.loadDefault();
 
         assertEquals("", data.getReport().errorsText());
-        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1893"),
+        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1893", "season-1891"),
                 data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
         // + PACK-89: the 19 league-less Scottish clubs of 1890-91 (11 moved in from the season packs, numbers kept)
@@ -55,7 +55,7 @@ class GameDataTests {
         // + SCO-1890's staged Scots and generated fillers (206)
         // + PACK-89: 24 staged Scots, 38 men moved in from the season packs, 148 generated fillers (964)
         assertEquals(964, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
-        assertEquals(13, data.all(GameData.POOL_REGION).size());
+        assertEquals(15, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL's buenos-aires, rosario (season-1893)
         assertEquals(65, data.records("squad", "1888-89").size()); // PACK-89: + the 19 league-less Scottish squads
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
         // the same warnings validate.py gives (copied rosters, short squad, placeholders...)

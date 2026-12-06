@@ -46,7 +46,8 @@ public final class RecruitmentData {
             out.wages.add(new WageRecord(r.id(), r.runtimeId(), "band".equals(r.str("type")), day(r.str("from")),
                     day(r.str("until")), r.str("standing"), r.ref("club"), r.ref("person"), r.integer("weeklyPence"),
                     r.integer("summerWeeklyPence"), r.integer("minWeeklyPence"), r.integer("maxWeeklyPence"),
-                    r.str("confidence"), r.strs("sources")));
+                    r.str("confidence"), r.strs("sources")).withMoney(r.str("type"), r.ref("country"),
+                            r.ref("currency"), r.decimal("minWeekly"), r.decimal("maxWeekly"), r.decimal("maxMonthly")));
         }
         for (DataRecord r : data.all(GameData.ORIGIN)) {
             out.origins.put(r.id(), new Origin(r.id(), r.runtimeId(), r.str("name"), r.refs("occupations"),
@@ -86,7 +87,8 @@ public final class RecruitmentData {
             }
             out.pools.put(r.id(), new PoolRegion(r.id(), r.runtimeId(), r.str("name"), r.ref("country"), r.ref("area"),
                     r.strs("places"), r.refs("clubs"), r.integer("size"), r.integer("monthly"), r.strs("sourceKinds"),
-                    r.refs("originClubs"), r.strs("localClubs"), foreign, upbringing, people));
+                    r.refs("originClubs"), r.strs("localClubs"), foreign, upbringing, people, r.ref("community"),
+                    r.refs("careerCountries")));
         }
         // R-05 candidate sources
         for (DataRecord r : data.all(GameData.NEWSPAPER)) {
@@ -164,9 +166,42 @@ public final class RecruitmentData {
 
     /** @return the wage band of a standing on that day (that standing first, else {@code any}), or null */
     public WageRecord band(String standing, LocalDate day) {
+        return band(standing, day, null);
+    }
+
+    /**
+     * ECO-11: the wage band of a standing on that day in {@code countryId}: that country's own bands (in its money)
+     * when it has one covering the day, else the bands of no country (England's, in pounds); that standing first, else
+     * {@code any}; or null.
+     */
+    public WageRecord band(String standing, LocalDate day, String countryId) {
+        if (countryId != null) {
+            WageRecord own = band(standing, day, countryId, true);
+            if (own != null) {
+                return own;
+            }
+        }
+        return band(standing, day, null, false);
+    }
+
+    /** ECO-11: the country's own wage cap on that day (a {@code cap} record), or null */
+    public WageRecord cap(String countryId, LocalDate day) {
+        if (countryId == null || day == null) {
+            return null;
+        }
+        for (WageRecord w : wages) {
+            if (w.isCap() && countryId.equals(w.getCountryId()) && w.covers(day)) {
+                return w;
+            }
+        }
+        return null;
+    }
+
+    private WageRecord band(String standing, LocalDate day, String countryId, boolean own) {
         WageRecord any = null;
         for (WageRecord w : wages) {
-            if (w.isBand() && w.covers(day)) {
+            if (w.isBand() && !w.isCap() && java.util.Objects.equals(w.getCountryId(), own ? countryId : null)
+                    && w.covers(day)) {
                 if (w.getStanding().equals(standing)) {
                     return w;
                 }

@@ -53,6 +53,9 @@ import com.rndmodgames.futtoboru.system.newgame.Difficulty;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyMods;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyOptions;
 import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetailPlan;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -254,13 +257,12 @@ public class NewCareerScreen implements Screen {
         }
         season = built;
         choices.season(season);
+        // W65-02: born in a state founded by the start day (no West Germany for an 1888 manager)
+        placeOfBirth.setCountries(com.rndmodgames.futtoboru.system.data.StatesByDate.bornBy(
+                game.getSession().database().getCountries(), NewCareerBuilder.startDay(season)));
         countries = builder.countries(season);
-        List<Country> selected = new ArrayList<>();
-        for (CountryOption option : countries) {
-            if (option.available()) {
-                selected.add(option.country());
-            }
-        }
+        // FIX-ARG-WORLD: a calendar-year start ticks only its own countries (Argentina 1893 without the British world)
+        List<Country> selected = builder.defaultCountries(season, countries);
         choices.countries(selected);
         // PACK-98: the career starts in the season's own country (England for 1898-99), not the first one with clubs
         // in data order (the 1898 Vienna clubs made Austria the default)
@@ -272,12 +274,22 @@ public class NewCareerScreen implements Screen {
                 }
             }
         }
+        // SCOT-PLAY-1: a season that names its starting countries (Scotland on the 1890-91 card) starts there
+        List<Country> starting = builder.startingCountries(season, selected);
+        if (!starting.isEmpty() && !starting.contains(choices.startingCountry())) {
+            choices.startingCountry(starting.get(0));
+        }
         fitClub();
+    }
+
+    /** W65-02: the country's name on the start day (Northern Ireland in 1965, Ireland in 1888) */
+    private String nameOf(Country country) {
+        return country.getNameOn(NewCareerBuilder.startDay(choices.season()));
     }
 
     /** the club stays when the background and country can still start there, else the first one (or none) */
     private void fitClub() {
-        List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
+        List<Club> clubs = builder.clubsFor(choices);
         if (clubs.isEmpty()) {
             choices.club(null);
         } else if (!unattached && (choices.club() == null || !clubs.contains(choices.club()))) {
@@ -426,8 +438,10 @@ public class NewCareerScreen implements Screen {
             selected.setName("selected-mark");
             head.add(selected).right();
             card.add(head).growX().row();
-            if (option.description() != null) {
-                Label description = new WrapLabel(option.description(), skin.dimStyle);
+            String about = description(option);
+            if (about != null) {
+                Label description = new WrapLabel(about, skin.dimStyle);
+                description.setName("season-description");
                 description.setWrap(true);
                 card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
             }
@@ -646,7 +660,7 @@ public class NewCareerScreen implements Screen {
             card.add(tick).padRight(UiTheme.space("md"));
             VisTable words = new VisTable();
             words.defaults().left();
-            words.add(new WrapLabel(option.country().getCommonName(), skin.textStyle)).row();
+            words.add(new WrapLabel(nameOf(option.country()), skin.textStyle)).row();
             Label adds = new WrapLabel(countryLine(option), skin.smallDimStyle);
             adds.setWrap(true);
             words.add(adds).growX();
@@ -668,6 +682,7 @@ public class NewCareerScreen implements Screen {
         presetWhy.setName("preset-why");
         presetWhy.setWrap(true);
         shareWidth(content.add(presetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        buildLeagueDetailRow(content);
         // W-01 (D63): the world setting, fixed for the career; a preset sets it, a hand pick turns the dial to Custom
         content.add(caption("world_mode")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         WorldMode[] modes3 = WorldMode.values();
@@ -760,6 +775,162 @@ public class NewCareerScreen implements Screen {
         Label seedHint = new WrapLabel(text("newcareer_seed_hint"), skin.smallDimStyle);
         seedHint.setWrap(true);
         shareWidth(content.add(seedHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+    }
+
+    /** LD-06: the league detail of the World step (the plan of the chosen countries' levels) */
+    private LeagueDetailPlan detailPlan;
+    private ShellChoice detailPresetChoice;
+    private Label detailPresetWhy;
+    private VisTable detailRows;
+
+    /**
+     * LD-06 (D73, LEAGUE_DETAIL section 3.3): the league detail of the world: a preset dial (Historical world, Home only,
+     * Deep world, Custom) with its why line, then one row per loaded level of each chosen country (a detail picker in
+     * words + stars, D46, and a playable toggle where the detail allows it), the World size, the playable clubs and the
+     * checks in words. A hand change turns the dial to Custom.
+     */
+    private void buildLeagueDetailRow(Table content) {
+        content.add(caption("league_detail_label")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"))
+                .row();
+        detailPlan = builder.leagueDetailPlan(choices, this::nameOf);
+        List<String> ids = detailPlan.presetIds();
+        String[] labels = new String[ids.size()];
+        for (int i = 0; i < labels.length; i++) {
+            labels[i] = LeagueDetailWords.presetWord(ids.get(i));
+        }
+        detailPresetChoice = skin.segmented(labels, detailPlan.presetIndex(), this::pickLeagueDetailPreset);
+        detailPresetChoice.setName("league-detail-dial");
+        content.add(detailPresetChoice).left().row();
+        detailPresetWhy = new WrapLabel("", skin.smallDimStyle);
+        detailPresetWhy.setName("league-detail-why");
+        detailPresetWhy.setWrap(true);
+        shareWidth(content.add(detailPresetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        detailRows = new VisTable();
+        detailRows.setName("league-detail-row");
+        detailRows.top().left();
+        shareWidth(content.add(detailRows), UiTheme.size("newcareer.content.w")).left().padTop(UiTheme.space("xs"))
+                .row();
+        Label hint = new WrapLabel(text("league_detail_hint"), skin.smallDimStyle);
+        hint.setName("league-detail-hint");
+        hint.setWrap(true);
+        shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        fillLeagueDetail();
+    }
+
+    /** LD-06: the level rows, totals and checks for the plan as it stands (the dial and why line follow it) */
+    private void fillLeagueDetail() {
+        if (detailRows == null || detailPlan == null) {
+            return;
+        }
+        detailPresetChoice.select(detailPlan.presetIndex());
+        String id = detailPlan.custom() ? LeagueDetailPlan.CUSTOM : choices.leagueDetail();
+        detailPresetWhy.setText(LeagueDetailWords.presetWhy(id));
+        detailRows.clearChildren();
+        detailRows.defaults().left();
+        String country = null;
+        for (LeagueDetailPlan.Row r : detailPlan.rows()) {
+            LeagueDetailPlan.Level l = r.level();
+            if (!l.country().equals(country)) {
+                country = l.country();
+                Label name = new WrapLabel(l.countryName(), skin.textStyle);
+                detailRows.add(name).colspan(3).left().padTop(UiTheme.space("xs")).row();
+            }
+            detailRows.add(levelRow(r)).colspan(3).growX().row();
+        }
+        if (detailPlan.rows().isEmpty()) {
+            detailRows.add(dimLine("league-detail-empty", text("league_detail_no_levels"))).colspan(3).growX().row();
+        }
+        detailRows.add(dimLine("league-detail-size",
+                LanguageModLoader.format("league_detail_size_line", detailPlan.worldSizeText()))).colspan(3).growX()
+                .padTop(UiTheme.space("xs")).row();
+        detailRows.add(dimLine("league-detail-clubs",
+                GameFormat.plural("league_detail_playable_clubs", detailPlan.playableClubs()))).colspan(3).growX()
+                .row();
+        List<String> problems = detailPlan.problemLines();
+        for (int i = 0; i < problems.size(); i++) {
+            Label check = new WrapLabel(problems.get(i), skin.smallAccentStyle);
+            check.setName(i == 0 ? "league-detail-check" : "league-detail-check-" + i);
+            check.setWrap(true);
+            detailRows.add(check).colspan(3).growX().minWidth(UiTheme.space("none")).row();
+        }
+    }
+
+    /** LD-06: one level: its divisions, the detail picker, the playable toggle, and the why line under them */
+    private VisTable levelRow(LeagueDetailPlan.Row r) {
+        LeagueDetailPlan.Level l = r.level();
+        String tag = l.country() + "-" + l.level();
+        VisTable row = new VisTable();
+        row.setName("detail-row-" + tag);
+        row.defaults().left();
+        Label name = new WrapLabel(LeagueDetailPlan.placeOf(l), skin.smallDimStyle);
+        name.setWrap(true);
+        row.add(name).growX().minWidth(UiTheme.space("none")).padRight(UiTheme.space("sm"));
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> detail = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        detail.setName("detail-" + tag);
+        String[] words = new String[Detail.values().length];
+        for (Detail d : Detail.values()) {
+            words[d.ordinal()] = LeagueDetailWords.detailWithStars(d);
+        }
+        detail.setItems(words);
+        detail.setSelectedIndex(r.value().detail().ordinal());
+        detail.addListener(changed(() -> pickLevelDetail(l.key(), Detail.values()[detail.getSelectedIndex()])));
+        row.add(detail).padRight(UiTheme.space("sm"));
+        final VisCheckBox playable = new VisCheckBox(text("league_detail_playable"));
+        playable.setName("playable-" + tag);
+        playable.setProgrammaticChangeEvents(false);
+        playable.setChecked(r.value().playable());
+        playable.setDisabled(!r.playableAllowed());
+        playable.addListener(changed(() -> pickLevelPlayable(l.key(), playable.isChecked())));
+        row.add(playable).row();
+        String why = text(r.value().detail().whyKey());
+        if (!r.value().playable()) {
+            why = why + ". " + text(r.playableAllowed() ? "league_detail_ai_why" : "league_detail_below_quick_why");
+        }
+        Label whyLine = new WrapLabel(why, skin.smallDimStyle);
+        whyLine.setName("detail-why-" + tag);
+        whyLine.setWrap(true);
+        row.add(whyLine).colspan(3).growX().minWidth(UiTheme.space("none")).row();
+        return row;
+    }
+
+    private Label dimLine(String name, String words) {
+        Label line = new WrapLabel(words, skin.smallDimStyle);
+        line.setName(name);
+        line.setWrap(true);
+        return line;
+    }
+
+    /** LD-06: a league-detail preset picked on the dial: its rows, no hand changes (Custom keeps the rows) */
+    void pickLeagueDetailPreset(int index) {
+        List<String> ids = detailPlan.presetIds();
+        if (index >= 0 && index < ids.size()) {
+            detailPlan.pickPreset(ids.get(index));
+        }
+        showLeagueDetail();
+    }
+
+    /** LD-06: a level's detail picked by hand: the dial turns to Custom */
+    void pickLevelDetail(String key, Detail detail) {
+        detailPlan.setDetail(key, detail);
+        showLeagueDetail();
+    }
+
+    /** LD-06: a level's playable toggle set by hand: the dial turns to Custom */
+    void pickLevelPlayable(String key, boolean playable) {
+        detailPlan.setPlayable(key, playable);
+        showLeagueDetail();
+    }
+
+    /** LD-06: the league detail as it stands (the plan the test reads) */
+    LeagueDetailPlan leagueDetailPlan() {
+        return detailPlan;
+    }
+
+    private void showLeagueDetail() {
+        fillLeagueDetail();
+        if (summary != null) {
+            fillSummary();
+        }
     }
 
     /** SET-PRESET: a preset picked on the dial sets the rows it governs (Custom keeps them) and shows its why line */
@@ -1033,6 +1204,25 @@ public class NewCareerScreen implements Screen {
         }
     }
 
+    /** the bundle key that, when the language has it, words a start season's card ({@code newcareer_season_desc_1893}) */
+    static final String SEASON_DESC_KEY = "newcareer_season_desc_";
+
+    /**
+     * ARG-PLAY-5: the one line under a season card's name: the language's own line for that start season when it has
+     * one (Argentina 1893: the AAFL, its British clubs, amateur), else the season data's description.
+     */
+    static String description(SeasonOption option) {
+        String id = option.season() == null ? null : option.season().getDataId();
+        if (id != null) {
+            String key = SEASON_DESC_KEY + id;
+            String worded = LanguageModLoader.getValue(key);
+            if (worded != null && !worded.isEmpty() && !worded.equals(key)) {
+                return worded;
+            }
+        }
+        return option.description();
+    }
+
     /** START-89: the season cards in order (what the season step shows) */
     List<SeasonOption> seasonOptions() {
         return seasons;
@@ -1054,7 +1244,8 @@ public class NewCareerScreen implements Screen {
      */
     private void carryOnChoice(Button card, SeasonOption option) {
         SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
-        if (from == null) {
+        // SCOT-PLAY-1: a career is carried on in its own country; a card for another country's start offers none
+        if (from == null || !builder.startCountries(option.season()).isEmpty()) {
             return;
         }
         final int index = seasons.indexOf(option);
@@ -1300,12 +1491,21 @@ public class NewCareerScreen implements Screen {
         shareWidth(content.add(startWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("md")).row();
 
-        List<Country> selected = choices.countries();
+        // SCOT-PLAY-1: only the season's own starting countries when it names some (Scotland in 1890-91), and why
+        List<Country> selected = builder.startingCountries(choices.season(), choices.countries());
+        if (!builder.startCountries(choices.season()).isEmpty()) {
+            Label onlyWhy = new WrapLabel(LanguageModLoader.format("scotplay_start_country_why",
+                    choices.startingCountry() != null ? nameOf(choices.startingCountry()) : ""),
+                    skin.smallDimStyle);
+            onlyWhy.setName("start-country-why");
+            onlyWhy.setWrap(true);
+            shareWidth(content.add(onlyWhy), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("md")).row();
+        }
         if (selected.size() > 1) {
             content.add(caption("newcareer_starting_country")).padBottom(UiTheme.space("xs")).row();
             String[] names = new String[selected.size()];
             for (int i = 0; i < names.length; i++) {
-                names[i] = selected.get(i).getCommonName();
+                names[i] = nameOf(selected.get(i));
             }
             int at = Math.max(0, selected.indexOf(choices.startingCountry()));
             java.util.function.IntConsumer pick = i -> {
@@ -1329,8 +1529,19 @@ public class NewCareerScreen implements Screen {
         }
 
         content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();
-        List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
+        List<Club> clubs = builder.clubsFor(choices);
+        // LD-05 (D73): a level the chosen world makes AI only offers no club; say why where the clubs would be
+        List<String> hidden = NewCareerBuilder.hasClub(choices.profession()) ? builder.hiddenWhy(choices) : List.of();
+        for (String why : hidden) {
+            Label aiOnly = new WrapLabel(why, skin.smallDimStyle);
+            aiOnly.setName("start-club-ai-only-why");
+            aiOnly.setWrap(true);
+            shareWidth(content.add(aiOnly), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
+        }
         if (clubs.isEmpty()) {
+            if (!hidden.isEmpty()) {
+                return;
+            }
             Label none = new WrapLabel(text("newcareer_no_club_background"), skin.dimStyle);
             none.setWrap(true);
             shareWidth(content.add(none), UiTheme.size("newcareer.content.w")).row();
@@ -1468,7 +1679,7 @@ public class NewCareerScreen implements Screen {
         summaryRow("newcareer_sum_manager", managerName());
         List<String> names = new ArrayList<>();
         for (Country country : choices.countries()) {
-            names.add(country.getCommonName());
+            names.add(nameOf(country));
         }
         summaryRow("newcareer_sum_world", names.isEmpty() ? null : String.join(", ", names));
         List<String> competitions = new ArrayList<>();
@@ -1497,6 +1708,13 @@ public class NewCareerScreen implements Screen {
             }
             Label badge = new WrapLabel(text("newcareer_sum_badge_worldmode"), skin.smallAccentStyle);
             badge.setName("world-mode-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
+        // LD-02: a league detail other than the historical world (or any hand change) is badged
+        if (choices.leagueDetailNonDefault()) {
+            summaryRow("league_detail_label", LeagueDetailWords.presetWord(choices.leagueDetail()));
+            Label badge = new WrapLabel(text("newcareer_sum_badge_league_detail"), skin.smallAccentStyle);
+            badge.setName("league-detail-badge");
             summary.add(badge).colspan(2).left().row();
         }
         // DIFF-01: a level other than Normal is badged
@@ -1541,6 +1759,16 @@ public class NewCareerScreen implements Screen {
                 ? backgroundName(choices.profession()) : null);
         summaryRow("newcareer_sum_club", !started ? null : choices.club() != null ? choices.club().getName()
                 : text("newcareer_sum_unattached"));
+        // MGR-10 (D73): the post the club's rung on the start day gives him, and its powers in words
+        com.rndmodgames.futtoboru.engine.club.StartPost.Card post = started && !unattached
+                ? builder.startPost(choices) : null;
+        if (post != null) {
+            summaryRow("mgr10_sum_post", post.title());
+            Label line = new WrapLabel(post.line(), skin.smallDimStyle);
+            line.setName("start-post-line");
+            line.setWrap(true);
+            summary.add(line).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
+        }
         skin.shell(summary);
     }
 
@@ -1761,6 +1989,10 @@ public class NewCareerScreen implements Screen {
     /** the cards and the summary follow the choices (no rebuild: typed text and focus stay) */
     private void refresh() {
         refreshCards();
+        if (detailRows != null && detailRows.getStage() != null) { // LD-06: a country ticked or not adds or drops its levels
+            detailPlan = builder.leagueDetailPlan(choices, this::nameOf);
+            fillLeagueDetail();
+        }
         fillSummary();
     }
 

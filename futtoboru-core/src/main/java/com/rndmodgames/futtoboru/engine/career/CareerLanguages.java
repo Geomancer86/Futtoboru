@@ -53,14 +53,15 @@ public final class CareerLanguages {
             Map.entry("post.points-per-level", 4.0), Map.entry("post.target-level", 3.0),
             Map.entry("post.confidence-per-level", 3.0), Map.entry("tour.surcharge", 0.25),
             Map.entry("learn.months-per-level", 12.0), Map.entry("classes.fee", 360.0),
-            Map.entry("classes.credit-per-week", 0.25));
+            Map.entry("classes.credit-per-week", 0.25), Map.entry("abroad.discount-country", 0.8),
+            Map.entry("abroad.discount-continent", 0.5), Map.entry("abroad.settle-months-per-level", 3.0));
     private static Map<String, Double> numbers;
 
 
     private CareerLanguages() {
     }
 
-    private static synchronized double num(String id) {
+    static synchronized double num(String id) {
         if (numbers == null) {
             Map<String, Double> m = new HashMap<>(FALLBACK);
             try (InputStream in = CareerLanguages.class.getClassLoader().getResourceAsStream(FILE)) {
@@ -111,7 +112,7 @@ public final class CareerLanguages {
     }
 
     /** @return the secretary of a club (the player's man at his own club), or null */
-    public static Person secretaryOf(SaveGame game, Club club) {
+    public static Person topPostOf(SaveGame game, Club club) {
         if (game == null || club == null) {
             return null;
         }
@@ -122,7 +123,7 @@ public final class CareerLanguages {
 
     /** @return true when the secretary and the man have no tongue between them (both below the barrier level) */
     public static boolean barrier(SaveGame game, Club club, Person man) {
-        Person secretary = secretaryOf(game, club);
+        Person secretary = topPostOf(game, club);
         if (secretary == null || man == null) {
             return false;
         }
@@ -159,7 +160,7 @@ public final class CareerLanguages {
                 || man.getCurrentClubId().equals(club.getId())) {
             return false;
         }
-        return secretaryOf(game, game.getClubById(man.getCurrentClubId())) != null;
+        return topPostOf(game, game.getClubById(man.getCurrentClubId())) != null;
     }
 
     /**
@@ -176,7 +177,7 @@ public final class CareerLanguages {
         }
         int fee = interpreterFee(game, club, man);
         if (!human) {
-            boolean can = club.getClubBalance() != null && club.getClubBalance().compareTo(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(fee * 20)) > 0;
+            boolean can = club.getClubBalance() != null && com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club).compareTo(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(fee * 20)) > 0;
             offer.setGoBetween(can ? INTERPRETER : null);
         }
         if (SECRETARY.equals(offer.getGoBetween()) && !goBetweenAvailable(game, club, man)) {
@@ -191,7 +192,7 @@ public final class CareerLanguages {
 
     // ----------------------------------------------------------------------------------------------- 2. a post abroad
 
-    private static int shortOf(Person man, Club club) {
+    static int shortOf(Person man, Club club) {
         String lang = languageOf(club);
         return Math.max(0, (int) num("post.target-level") - speak(man, lang));
     }
@@ -219,7 +220,7 @@ public final class CareerLanguages {
         if (!abroad || lang.equals(languageOf(away))) {
             return 1;
         }
-        Person secretary = secretaryOf(game, away);
+        Person secretary = topPostOf(game, away);
         if (secretary == null || speak(secretary, lang) >= num("talk.barrier-level")) {
             return 1;
         }
@@ -271,7 +272,7 @@ public final class CareerLanguages {
             return;
         }
         for (Person p : game.getAllPersons()) {
-            if (p == null || p.getCurrentClubId() == null || secretaryOf(game, game.getClubById(p.getCurrentClubId())) != p) {
+            if (p == null || p.getCurrentClubId() == null || topPostOf(game, game.getClubById(p.getCurrentClubId())) != p) {
                 continue;
             }
             String lang = living(game, p);
@@ -306,7 +307,8 @@ public final class CareerLanguages {
         if (club == null || pence <= 0) {
             return;
         }
-        BigDecimal cost = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(pence);
+        // ECO-06: booked in the club's own money
+        BigDecimal cost = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(pence));
         com.rndmodgames.futtoboru.data.ClubExpenses e = new com.rndmodgames.futtoboru.data.ClubExpenses(club.getId(), now,
                 now, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF);
         e.setAdministrativeExpenses(cost);

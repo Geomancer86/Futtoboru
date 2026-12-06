@@ -76,7 +76,7 @@ final class GateBookCard {
             more.setDisabled(refresh == null || committeePrices || pence >= steps[steps.length - 1]);
             line.add(less).padRight(UiTheme.space("xs"));
             line.add(more).padRight(UiTheme.space("xs"));
-            String price = LanguageModLoader.format("gate_price_pence", penceText(pence));
+            String price = priceText(club, economy, kind, false, today, pence);
             VisLabel text = new WrapLabel(LanguageModLoader.format("gate_price_row",
                     LanguageModLoader.getValue(names[i]), price, GateBook.describe(GateBook.forecastKind(save, club, kind))),
                     UiTheme.style("label.small"));
@@ -87,7 +87,7 @@ final class GateBookCard {
         }
         String[] dearer = new String[kinds.length];
         for (int i = 0; i < kinds.length; i++) {
-            dearer[i] = LanguageModLoader.format("gate_price_pence", penceText(GatePrice.occasionPence(club, economy, kinds[i])));
+            dearer[i] = priceText(club, economy, kinds[i], true, today, GatePrice.occasionPence(club, economy, kinds[i]));
         }
         // GATE-02: the holiday and Cup step is the player's choice (on by default, as at every AI club)
         boolean on = GatePrice.occasionStep(club);
@@ -143,6 +143,7 @@ final class GateBookCard {
                             i == 0 ? AdmissionDelegate.Goal.FILL_GROUND : AdmissionDelegate.Goal.BEST_GATE,
                             save.getGameDate()),
                     refresh != null ? refresh : () -> { });
+            row.row(); // FIX-FITPANE: the goal under the toggle; beside it the row ran 22 px past the 340 column
             row.add(bar).left();
         }
         card.add(row).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
@@ -154,6 +155,20 @@ final class GateBookCard {
             card.add(note).growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xs")).row();
         }
         return on;
+    }
+
+    /**
+     * FIX-ECORATE: the admission as the gate charges it: from 1946 the country's dated table in the club's money,
+     * before it the club's pence step ("2d")
+     */
+    static String priceText(com.rndmodgames.futtoboru.data.Club club, ClubEconomy economy, int kind, boolean occasion,
+            java.time.LocalDate today, double pence) {
+        java.math.BigDecimal table = GatePrice.kindTablePounds(club, economy, kind, occasion, today);
+        if (table != null) {
+            return com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, table, today));
+        }
+        return LanguageModLoader.format("gate_price_pence", penceText(pence));
     }
 
     private static String penceText(double pence) {

@@ -23,6 +23,8 @@ import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.data.TestMatchSeries;
 import com.rndmodgames.futtoboru.data.TestMatchTie;
 import com.rndmodgames.futtoboru.engine.AuthorityManager;
+import com.rndmodgames.futtoboru.engine.cup.TieResolver;
+import com.rndmodgames.futtoboru.engine.cup.TieRules;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -115,8 +117,40 @@ public final class TestMatches {
         if (promotionOf(profile, played) != EraRules.Promotion.TEST_MATCHES) {
             return 0;
         }
-        EraProfile.Resolved next = profile.at(day, null, Leagues.FOOTBALL_LEAGUE);
-        return next.has(PAIRS) ? Math.max(0, next.getInt(PAIRS)) : DEFAULT_PAIRS;
+        // C2-08: the pyramid's testMatches link gives the pairs (its eraKey read from the era when the era has it)
+        PyramidSeason.Mechanism m = mechanism(TEST_MATCHES, day.getYear() - 1);
+        return PyramidSeason.size(m, eraInt(profile.at(day, null, Leagues.FOOTBALL_LEAGUE), m, PAIRS), DEFAULT_PAIRS);
+    }
+
+    /** C2-08: England's level 1/2 link kinds, as the era's {@code league.promotion} names them. */
+    static final String TEST_MATCHES = "testMatches";
+    static final String AUTO = "auto";
+    /** The levels this adapter links (the First and Second Divisions). */
+    static final int UPPER = 1;
+    static final int LOWER = 2;
+
+    /**
+     * C2-08: the ties when the data names no {@code tie} words: a draw replayed {@link #MAX_REPLAYS} times on a
+     * neutral ground, then the upper club stays (the rule before C2-08).
+     */
+    static final TieRules FALLBACK_TIE = TieRules.of(1, Integer.MAX_VALUE, "REPLAY:NEUTRAL", "REPLAY:NEUTRAL",
+            "UPPER_STAYS");
+
+    /** The level 1/2 link of {@code kind} for the season starting in {@code year} (data), or null. */
+    static PyramidSeason.Link link(String kind, int year) {
+        return PyramidSeason.moveLink(Leagues.ENGLAND_FL, UPPER, LOWER, year, kind);
+    }
+
+    /** The first mechanism of {@code kind} on that link, or null. */
+    static PyramidSeason.Mechanism mechanism(String kind, int year) {
+        PyramidSeason.Link l = link(kind, year);
+        return l != null ? l.mechanism(kind) : null;
+    }
+
+    /** The era's value of the mechanism's {@code eraKey} (else {@code key}), or null when the era lacks it. */
+    private static Integer eraInt(EraProfile.Resolved era, PyramidSeason.Mechanism m, String key) {
+        String k = m != null && m.eraKey() != null ? m.eraKey() : key;
+        return era != null && era.has(k) ? era.getInt(k) : null;
     }
 
     /**
@@ -132,8 +166,10 @@ public final class TestMatches {
         if (promotionOf(profile, played) != EraRules.Promotion.AUTOMATIC) {
             return 0;
         }
-        EraProfile.Resolved era = profile.at(played, null, Leagues.FOOTBALL_LEAGUE);
-        return era.has(AUTOMATIC_PLACES) ? Math.max(0, era.getInt(AUTOMATIC_PLACES)) : DEFAULT_AUTOMATIC_PLACES;
+        // C2-08: the pyramid's auto link gives the places (its eraKey read from the era when the era has it)
+        PyramidSeason.Mechanism m = mechanism(AUTO, year);
+        return PyramidSeason.size(m, eraInt(profile.at(played, null, Leagues.FOOTBALL_LEAGUE), m, AUTOMATIC_PLACES),
+                DEFAULT_AUTOMATIC_PLACES);
     }
 
     private static EraRules.Promotion promotionOf(EraProfile profile, LocalDate day) {
@@ -152,7 +188,7 @@ public final class TestMatches {
      */
     public int pairsAfter(int year) {
         SaveGame game = save();
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         League second = SecondDivision.of(game);
         if (fl == null || second == null || second.isLapsed()) {
             return 0;
@@ -180,7 +216,7 @@ public final class TestMatches {
      */
     public int automaticAfter(int year) {
         SaveGame game = save();
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         League second = SecondDivision.of(game);
         if (fl == null || second == null || second.isLapsed()) {
             return 0;
@@ -208,7 +244,7 @@ public final class TestMatches {
      * that opens on {@code nextOpening} (its bottom clubs then do not seek re-election); 0 for any other league.
      */
     public int placesFor(League league, LocalDate nextOpening) {
-        if (league == null || nextOpening == null || !Leagues.isFootballLeague(save(), league)) {
+        if (league == null || nextOpening == null || !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
             return 0;
         }
         return movesAfter(nextOpening.getYear() - 1);
@@ -223,7 +259,7 @@ public final class TestMatches {
         if (league == null || game == null) {
             return false;
         }
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         League second = SecondDivision.of(game);
         if (league != fl && league != second) {
             return false;
@@ -232,13 +268,18 @@ public final class TestMatches {
         if (year < 0 || movesAfter(year) <= 0) {
             return false;
         }
+        // C2-08: the link's blocking flag (no link in the data, as a test's own pairs: it blocks, as before)
+        PyramidSeason.Link link = link(automaticAfter(year) > 0 ? AUTO : TEST_MATCHES, year);
+        if (link != null && !link.blocks()) {
+            return false;
+        }
         TestMatchSeries series = edition(fl, year).getTestMatches();
         return series == null || !series.isApplied();
     }
 
     /** @return the series after the season starting in {@code year}, or null */
     public TestMatchSeries seriesOf(int year) {
-        League fl = Leagues.footballLeague(save());
+        League fl = Leagues.topOf(save(), Leagues.ENGLAND_FL);
         CompetitionEdition e = edition(fl, year);
         return e != null ? e.getTestMatches() : null;
     }
@@ -254,7 +295,7 @@ public final class TestMatches {
         if (game == null || now == null) {
             return;
         }
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         League second = SecondDivision.of(game);
         int year = finishedYear(fl, second);
         if (year < 0) {
@@ -302,9 +343,10 @@ public final class TestMatches {
         List<LeagueStandingRow> top = other.getFinalStandings();
         List<LeagueStandingRow> bottom = first.getFinalStandings();
         Set<Long> playing = new HashSet<>();
-        for (int i = 0; i < n; i++) {
-            LeagueStandingRow low = bottom.get(bottom.size() - 1 - i);
-            LeagueStandingRow high = top.get(i);
+        List<PyramidSeason.Tie<LeagueStandingRow>> ties = PyramidSeason.crossTies(bottom, top, n); // C2-08: pairing cross
+        for (int i = 0; i < ties.size(); i++) {
+            LeagueStandingRow low = ties.get(i).upper();
+            LeagueStandingRow high = ties.get(i).lower();
             TestMatchTie tie = new TestMatchTie(low.getClubId(), place(low, bottom.size() - i), high.getClubId(),
                     place(high, i + 1));
             series.getTies().add(tie);
@@ -365,9 +407,14 @@ public final class TestMatches {
             }
             int home = last.getHomeGoals();
             int away = last.getAwayGoals();
-            if (home != away) {
-                tie.setWinnerId(home > away ? last.getHomeClubId() : last.getAwayClubId());
-            } else if (tie.replays() < MAX_REPLAYS) {
+            // C2-08: the link's tie words decide through C2-10's resolver (side A: the First Division club)
+            TieResolver.Decision d = PyramidSeason.decide(mechanism(TEST_MATCHES, series.getYear() != null
+                    ? series.getYear() : SeasonCalendar.startYearOf(now.toLocalDate())),
+                    new PyramidSeason.Tie<>(tie.getFirstClubId(), tie.getSecondClubId()), played(game, tie), true,
+                    series.getYear() != null ? series.getYear() : 0, FALLBACK_TIE);
+            if (d.kind == TieResolver.Kind.DECIDED && !"UPPER_STAYS".equals(d.how)) {
+                tie.setWinnerId(d.aWins ? tie.getFirstClubId() : tie.getSecondClubId());
+            } else if (d.kind == TieResolver.Kind.REPLAY) {
                 LocalDate day = replayDay(game, last, now.toLocalDate());
                 Match replay = match(game, last.getAwayClubId(), last.getHomeClubId(), day); // ends swapped, as a cup replay
                 Set<String> taken = new HashSet<>();
@@ -387,6 +434,31 @@ public final class TestMatches {
                 tie.setDecidedByCommittee(true);
             }
         }
+    }
+
+    /**
+     * C2-08: the tie's matches for the resolver, side A the First Division club. A match before the last that cannot
+     * be read counts as a draw (a replay followed it, so it was one).
+     */
+    static List<TieResolver.Played> played(SaveGame game, TestMatchTie tie) {
+        List<TieResolver.Played> out = new ArrayList<>();
+        List<Long> ids = tie.getMatchIds();
+        for (int i = 0; i < ids.size(); i++) {
+            Long id = ids.get(i);
+            Match m = find(game, tie, id);
+            boolean aHome = m == null || tie.getFirstClubId().equals(m.getHomeClubId());
+            if (m == null || m.getHomeGoals() == null || m.getAwayGoals() == null) {
+                if (i == ids.size() - 1) {
+                    break;
+                }
+                out.add(new TieResolver.Played(id != null ? id : 0L, aHome, 0, 0, false));
+                continue;
+            }
+            int a = aHome ? m.getHomeGoals() : m.getAwayGoals();
+            int b = aHome ? m.getAwayGoals() : m.getHomeGoals();
+            out.add(new TieResolver.Played(m.getId() != null ? m.getId() : 0L, aHome, a, b, false));
+        }
+        return out;
     }
 
     /** Every tie decided: the Second Division winners and the First Division losers change divisions. */
@@ -429,9 +501,14 @@ public final class TestMatches {
         series.setAutomatic(true);
         List<LeagueStandingRow> top = other.getFinalStandings();
         List<LeagueStandingRow> bottom = first.getFinalStandings();
-        for (int i = 0; i < n; i++) {
-            LeagueStandingRow low = bottom.get(bottom.size() - 1 - i);
-            LeagueStandingRow high = top.get(i);
+        // C2-08: the generic auto moves of the link (n already the era's or the data's count, capped)
+        PyramidSeason.Mechanism auto = new PyramidSeason.Mechanism(AUTO, n, null, null);
+        PyramidSeason.Link link = new PyramidSeason.Link(series.getYear(), series.getYear(), UPPER, LOWER,
+                List.of(auto), List.of(auto));
+        List<PyramidSeason.Swap<LeagueStandingRow>> swaps = PyramidSeason.autoMoves(link, bottom, List.of(top), null);
+        for (int i = 0; i < swaps.size(); i++) {
+            LeagueStandingRow low = swaps.get(i).down();
+            LeagueStandingRow high = swaps.get(i).up();
             TestMatchTie tie = new TestMatchTie(low.getClubId(), place(low, bottom.size() - i), high.getClubId(),
                     place(high, i + 1));
             tie.setWinnerId(high.getClubId());

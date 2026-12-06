@@ -5,6 +5,11 @@ import java.time.LocalDateTime;
 import java.time.Month;
 import java.time.MonthDay;
 
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.temporal.CalendarRules;
+import com.rndmodgames.futtoboru.engine.temporal.Climate;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+
 /**
  * G-04: the dates of a one-season engagement (docs/data/history/RECRUITMENT_1888-1900.md 4.1-4.2, decision D28 Q8).
  * An engagement for season {@code S} (1888 = 1888-89) ends on 30 April of {@code S + 1}; the next one starts on
@@ -48,12 +53,17 @@ public final class ContractCalendar {
 
     private static volatile CalendarYear calendarYear;
 
+    /** FIX-CAL-COUNTRY: the calendar year of each other country with an inverted calendar (null value = England's) */
+    private static final java.util.Map<String, java.util.Optional<CalendarYear>> OWN =
+            new java.util.concurrent.ConcurrentHashMap<>();
+
     private ContractCalendar() {
     }
 
     /** ARG-PLAY-1: engagements on England's year (1 May to 30 April); the default */
     public static void useEngland() {
         calendarYear = null;
+        OWN.clear();
     }
 
     /**
@@ -70,6 +80,57 @@ public final class ContractCalendar {
      */
     public static void useCalendarYear(String country, Month leagueFrom, Month leagueTo) {
         calendarYear = new CalendarYear(country, leagueFrom, leagueTo);
+        OWN.clear();
+    }
+
+    /**
+     * FIX-CAL-COUNTRY: the engagements' year of a country (data id): the career's for null, for the career's own
+     * country and for every country when the career's calendar year names none; else the country's own (the
+     * calendar year when its data calendar is inverted, Argentina; England's May to April otherwise, Ireland).
+     */
+    private static CalendarYear calendarOf(String country) {
+        CalendarYear career = calendarYear;
+        if (country == null || (career != null && (career.country() == null || country.equals(career.country())))) {
+            return career;
+        }
+        if (!CalendarRules.hasOwn(country)) {
+            return null;
+        }
+        return OWN.computeIfAbsent(country, ContractCalendar::ownOf).orElse(null);
+    }
+
+    /** the country's latest data calendar: the calendar year when inverted (its league months), else none */
+    private static java.util.Optional<CalendarYear> ownOf(String country) {
+        SeasonCalendar cal = SeasonCalendar.forSeason(LATEST, country);
+        if (!CalendarRules.forSeason(LATEST, country).isInverted()) {
+            return java.util.Optional.empty();
+        }
+        return java.util.Optional.of(new CalendarYear(country, cal.leagueOpening().getMonth(),
+                cal.leagueClosing().getMonth()));
+    }
+
+    /** a year past every data season: the country's latest calendar (its league months, not its dates) */
+    private static final int LATEST = 3000;
+
+    /** FIX-CAL-COUNTRY: the country (data id) of a club's engagements, null without one */
+    public static String countryOf(Club club) {
+        return Climate.countryOf(club);
+    }
+
+    /**
+     * FIX-CAL-COUNTRY: true when the club's engagements run on the career's calendar (they roll over with the
+     * career's season); false for a club of a country on another (an Irish club in an Argentine career)
+     */
+    public static boolean onCareerCalendar(Club club) {
+        return calendarOf(countryOf(club)) == calendarYear;
+    }
+
+    /**
+     * FIX-CAL-COUNTRY: the season of an engagement a club makes on {@code day}: {@code careerSeason} (the season the
+     * career reckons) on the career's calendar, else the club's country's season of the day
+     */
+    public static int contractSeason(Club club, int careerSeason, LocalDate day) {
+        return onCareerCalendar(club) || day == null ? careerSeason : seasonOf(club, day);
     }
 
     /**
@@ -98,29 +159,86 @@ public final class ContractCalendar {
         return calendarYear != null;
     }
 
+    /** FIX-CAL-COUNTRY: true when a country's (data id; null = the career's) engagements run on the calendar year */
+    public static boolean isCalendarYear(String country) {
+        return calendarOf(country) != null;
+    }
+
     /** @return the last day of the engagements of season {@code season} (30 April of the next year; 31 December) */
-    private static LocalDate lastDay(int season) {
-        return calendarYear != null ? CALENDAR_YEAR_END.atYear(season) : SEASON_END.atYear(season + 1);
+    private static LocalDate lastDay(CalendarYear y, int season) {
+        return y != null ? CALENDAR_YEAR_END.atYear(season) : SEASON_END.atYear(season + 1);
     }
 
     /** @return the last moment of the engagements of season {@code season} (30 April of the next year, 23:59:59) */
     public static LocalDateTime seasonEnd(int season) {
-        return lastDay(season).atTime(23, 59, 59);
+        return seasonEnd(calendarYear, season);
+    }
+
+    /** FIX-CAL-COUNTRY: the same in a country (data id; null = the career's calendar) */
+    public static LocalDateTime seasonEnd(String country, int season) {
+        return seasonEnd(calendarOf(country), season);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club's engagements (its country's calendar) */
+    public static LocalDateTime seasonEnd(Club club, int season) {
+        return seasonEnd(countryOf(club), season);
+    }
+
+    private static LocalDateTime seasonEnd(CalendarYear y, int season) {
+        return lastDay(y, season).atTime(23, 59, 59);
     }
 
     /** @return the first day of the next season's engagements (1 May of the next year, 00:00) */
     public static LocalDateTime nextSeasonStart(int season) {
-        return lastDay(season).plusDays(1).atStartOfDay();
+        return nextSeasonStart(calendarYear, season);
+    }
+
+    /** FIX-CAL-COUNTRY: the same in a country (data id; null = the career's calendar) */
+    public static LocalDateTime nextSeasonStart(String country, int season) {
+        return nextSeasonStart(calendarOf(country), season);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club's engagements */
+    public static LocalDateTime nextSeasonStart(Club club, int season) {
+        return nextSeasonStart(countryOf(club), season);
+    }
+
+    private static LocalDateTime nextSeasonStart(CalendarYear y, int season) {
+        return lastDay(y, season).plusDays(1).atStartOfDay();
     }
 
     /** @return the day the retained list of season {@code season} opens (16 April of the next year) */
     public static LocalDate retainedListOpens(int season) {
-        return lastDay(season).minusDays(RETAINED_LIST_DAYS);
+        return lastDay(calendarYear, season).minusDays(RETAINED_LIST_DAYS);
+    }
+
+    /** FIX-CAL-COUNTRY: the same in a country (data id; null = the career's calendar) */
+    public static LocalDate retainedListOpens(String country, int season) {
+        return lastDay(calendarOf(country), season).minusDays(RETAINED_LIST_DAYS);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club's engagements */
+    public static LocalDate retainedListOpens(Club club, int season) {
+        return retainedListOpens(countryOf(club), season);
     }
 
     /** @return the season whose engagements are running on {@code day}: 1 May 1888 - 30 April 1889 = 1888 */
     public static int seasonOf(LocalDate day) {
-        if (calendarYear != null) {
+        return seasonOf(calendarYear, day);
+    }
+
+    /** FIX-CAL-COUNTRY: the same in a country (data id; null = the career's calendar) */
+    public static int seasonOf(String country, LocalDate day) {
+        return seasonOf(calendarOf(country), day);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club's engagements */
+    public static int seasonOf(Club club, LocalDate day) {
+        return seasonOf(countryOf(club), day);
+    }
+
+    private static int seasonOf(CalendarYear y, LocalDate day) {
+        if (y != null) {
             return day.getYear();
         }
         return day.isAfter(SEASON_END.atYear(day.getYear())) ? day.getYear() : day.getYear() - 1;
@@ -128,8 +246,21 @@ public final class ContractCalendar {
 
     /** @return true from May to August, when only men with summer pay are paid (calendar year: outside the league) */
     public static boolean isCloseSeason(LocalDate day) {
+        return isCloseSeason(calendarYear, day);
+    }
+
+    /** FIX-CAL-COUNTRY: the same in a country (data id; null = the career's calendar) */
+    public static boolean isCloseSeason(String country, LocalDate day) {
+        return isCloseSeason(calendarOf(country), day);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club (its country's close season) */
+    public static boolean isCloseSeason(Club club, LocalDate day) {
+        return isCloseSeason(countryOf(club), day);
+    }
+
+    private static boolean isCloseSeason(CalendarYear y, LocalDate day) {
         int m = day.getMonthValue();
-        CalendarYear y = calendarYear;
         if (y != null) {
             int from = y.leagueFrom().getValue();
             int to = y.leagueTo().getValue();
@@ -141,7 +272,16 @@ public final class ContractCalendar {
 
     /** "1889-90" for 1889; "1893" on the calendar year */
     public static String seasonName(int season) {
-        if (calendarYear != null) {
+        return seasonName(calendarYear, season);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club's engagements */
+    public static String seasonName(Club club, int season) {
+        return seasonName(calendarOf(countryOf(club)), season);
+    }
+
+    private static String seasonName(CalendarYear y, int season) {
+        if (y != null) {
             return String.valueOf(season);
         }
         return season + "-" + String.format(java.util.Locale.ROOT, "%02d", (season + 1) % 100);

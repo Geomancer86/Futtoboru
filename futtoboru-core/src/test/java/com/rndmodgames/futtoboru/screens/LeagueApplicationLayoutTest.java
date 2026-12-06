@@ -82,7 +82,7 @@ class LeagueApplicationLayoutTest {
         game = result.getGame();
         NewGameFixture.bind(application, game);
         application.getSession().navigation().reset();
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         assertNotNull(fl, "the save has the League");
         edition = fl.getEditions().get(fl.getEditions().size() - 1);
 

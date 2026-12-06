@@ -123,9 +123,26 @@ public final class WeeklyPaper {
 
     /** @return the paper of the player's club's place (the pool region of his club), the fallback paper elsewhere */
     public static Press.Paper paperOf(SaveGame game, Press press) {
-        Club own = game == null ? null : game.getCurrentClub();
-        PoolRegion r = own == null ? null : CandidatePools.regionOf(own);
-        return press.forRegion(r == null ? null : r.dataId());
+        return paperOf(game == null ? null : game.getCurrentClub(), press);
+    }
+
+    /**
+     * ARG-PLAY-5: the paper of a club's place: its country's press ({@link Press#forCountry}), then its pool region;
+     * every club alike (the player's and the AI's).
+     */
+    public static Press.Paper paperOf(Club club, Press press) {
+        PoolRegion r = club == null ? null : CandidatePools.regionOf(club);
+        return press.forPlace(countryOf(club), r == null ? null : r.dataId());
+    }
+
+    /** ARG-PLAY-5: the papers a club's place reads (its country's press, else the default press) */
+    public static Press pressOf(Club club, Press press) {
+        return press.forCountry(countryOf(club));
+    }
+
+    /** @return the data id of the club's country, or null */
+    static String countryOf(Club club) {
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
     }
 
     /**
@@ -140,7 +157,8 @@ public final class WeeklyPaper {
         }
         List<Press.Paper> order = new ArrayList<>();
         order.add(own);
-        for (Press.Paper p : press.all()) {
+        Press local = pressOf(game.getCurrentClub(), press); // ARG-PLAY-5: only the papers of the club's country
+        for (Press.Paper p : local.all()) {
             if (!p.id().equals(own.id())) {
                 order.add(p);
             }
@@ -190,7 +208,8 @@ public final class WeeklyPaper {
                 "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
-                "scotpro2_paper_signed", "scotpro2_paper_kept"));
+                "scotpro2_paper_signed", "scotpro2_paper_kept", "marron_paper_hint", "marron_paper_verdict_fine",
+                "marron_paper_verdict_points", "marron_paper_verdict_ban"));
         for (String key : TONED) {
             for (String tone : TONES) {
                 keys.add(key + "_" + tone);
@@ -267,7 +286,7 @@ public final class WeeklyPaper {
         if (own.getId() == null || game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return leagues;
         }
-        for (League l : game.getMainAuthority().getLeagues()) {
+        for (League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (l != null && l.getLeagueClubs() != null && l.getLeagueClubs().stream()
                     .anyMatch(c -> c != null && own.getId().equals(c.getId()))) {
                 leagues.add(l);
@@ -618,7 +637,8 @@ public final class WeeklyPaper {
                     sentOff.add(t("paper_tp_sent_off", inc.name(), club, inc.minute()));
                 } else if (inc.type() == MatchEventType.DISPUTED_GOAL) {
                     // ERA-1891-VIEW: from 1891-92 the referee rules on the field, not the umpires
-                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date()) ? "_lm" : "";
+                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date(), f.competitionId())
+                            ? "_lm" : "";
                     disputed.add(t((inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off") + lm,
                             club, other, inc.minute()));
                 } else if (inc.type() == MatchEventType.LACE_CUT && inc.name() != null) {
@@ -742,6 +762,8 @@ public final class WeeklyPaper {
             }
         }
         lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
+        lines.addAll(marronLines(from)); // ARG-PLAY-3: talk of men paid under the table, and the body's verdicts
+        lines.addAll(electionLines(from)); // MGR-12: the socios' votes of the week
         if (lines.isEmpty()) {
             return;
         }
@@ -781,6 +803,92 @@ public final class WeeklyPaper {
             ScotchApproach a = picked.get(i);
             out.add(t(ScotchApproach.SIGNED.equals(a.getStatus()) ? "scotpro2_paper_signed" : "scotpro2_paper_kept",
                     playerName(a.getPlayer()), clubName(a.getScotClub()), clubName(a.getClub())));
+        }
+        return out;
+    }
+
+    /**
+     * ARG-PLAY-3 (D71 Q4): "amateurismo marron" in the paper: a hint at a man paid under the table in the week the case
+     * was settled (a lure's answer, a keep's payment; drawn with the case, sometimes a false rumour), and the amateur
+     * body's verdicts of the week. Any club, the player's too (the paper does not spare him). Earliest first, then
+     * lowest id, at most {@link com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron#PAPER_LINES}.
+     */
+    static List<String> marronLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).marronLines(monday.minusDays(7));
+    }
+
+    private List<String> marronLines(LocalDate from) {
+        record Line(LocalDateTime when, long id, String text) {
+        }
+        List<Line> picked = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable c : game.getUnderTheTable()) {
+            if (c != null && c.getId() != null && c.isCoach() && game.getClubById(c.getClub()) != null) {
+                // MGR-12: a coach paid under the table: a hint the week he came, the body's verdict
+                String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(game, game.getClubById(c.getClub()));
+                if (c.isHinted() && inWeek(c.getMade(), from)) {
+                    picked.add(new Line(c.getMade(), c.getId(), t("mgr12_paper_coach_hint", clubName(c.getClub()),
+                            body != null ? body : "")));
+                }
+                if (c.getVerdict() != null && inWeek(c.getInquiry(), from)) {
+                    picked.add(new Line(c.getInquiry(), c.getId(), t("mgr12_paper_coach_verdict",
+                            body != null ? body : "", clubName(c.getClub()))));
+                }
+                continue;
+            }
+            if (c == null || c.getId() == null || playerName(c.getPlayer()) == null
+                    || game.getClubById(c.getClub()) == null) {
+                continue;
+            }
+            Club payer = game.getClubById(c.getClub());
+            String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(game, payer);
+            LocalDateTime settled = c.isLure() ? c.getDue() : c.getMade();
+            if (c.isHinted() && !c.isOpen() && inWeek(settled, from)) {
+                picked.add(new Line(settled, c.getId(), t("marron_paper_hint", playerName(c.getPlayer()),
+                        clubName(c.getClub()), body != null ? body : "")));
+            }
+            if (c.getVerdict() != null && inWeek(c.getInquiry(), from)) {
+                picked.add(new Line(c.getInquiry(), c.getId(), t("marron_paper_verdict_" + c.getVerdict(),
+                        body != null ? body : "", clubName(c.getClub()), playerName(c.getPlayer()))));
+            }
+        }
+        picked.sort(Comparator.comparing(Line::when).thenComparingLong(Line::id));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size()
+                && i < com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.PAPER_LINES; i++) {
+            out.add(picked.get(i).text());
+        }
+        return out;
+    }
+
+    /**
+     * MGR-12: the week's elections of a comision directiva (any club, the player's too), earliest first, then by club
+     * id, at most {@link #ELECTION_LINES}: the paper's line of each.
+     */
+    static List<String> electionLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).electionLines(monday.minusDays(7));
+    }
+
+    static final int ELECTION_LINES = 2;
+
+    private List<String> electionLines(LocalDate from) {
+        record Line(LocalDateTime when, long id, String text) {
+        }
+        List<Line> picked = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            com.rndmodgames.futtoboru.data.ComisionElection e = c != null && c.getId() != null
+                    && c.getCommittee() != null ? c.getCommittee().getElection() : null;
+            if (e == null || !inWeek(e.getDay(), from)) {
+                continue;
+            }
+            String key = e.getDismissed() != null ? "comision_press_dismissed"
+                    : e.isNew() ? "comision_press_new" : "comision_press_kept";
+            picked.add(new Line(e.getDay(), c.getId(), t(key, c.getName(), e.getPresident(),
+                    e.getDismissed() != null ? e.getDismissed() : String.valueOf(e.getShare()))));
+        }
+        picked.sort(Comparator.comparing(Line::when).thenComparingLong(Line::id));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size() && i < ELECTION_LINES; i++) {
+            out.add(picked.get(i).text());
         }
         return out;
     }
@@ -1138,13 +1246,17 @@ public final class WeeklyPaper {
 
     // ------------------------------------------------------------------------------------------------ abroad (ARG-AI)
 
-    /** ARG-AI: the week's results of a league played abroad in the background (AI only), and its champions when it ended. */
+    /**
+     * ARG-AI: the week's results of the leagues played abroad in the background (AI only), and their champions when a
+     * season ended; W65-06: every running league of the foreign manifest, one cap on the result lines across them.
+     */
     private void abroad(StringBuilder out, LocalDate from) {
-        if (!com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.runs(game)) {
+        List<String> leagues = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.running(game);
+        if (leagues.isEmpty()) {
             return;
         }
         long seed = game.getSeed() == null ? 0L : game.getSeed();
-        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(seed, from, monday,
+        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
                 key -> t(key));
         if (lines.isEmpty()) {
             return;

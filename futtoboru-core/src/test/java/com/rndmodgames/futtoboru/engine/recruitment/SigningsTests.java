@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.recruitment;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -602,5 +603,49 @@ class SigningsTests extends BaseTest {
         assertNotNull(a.getCounterPence(), "the counter-offer is in the approach");
         assertTrue(a.getCounterPence() > 20 * 12, "he is offered more than he earns");
         assertFalse(a.isReleased());
+    }
+
+    /**
+     * PT4-FIX: PT-FIX-RECRUIT's bug (a counter above what the committee will pay was voted down and changed nothing,
+     * the button "did nothing"): across many seeds a refused counter is always re-sent at the band (SENT_BAND, the
+     * band stored, not released); never VOTED_DOWN with an empty counter while the band is above his wage.
+     */
+    @Test
+    void aVotedDownCounterIsAlwaysReSentAtTheBandForAnyClubHumanOrAi() {
+        int band = 2400;
+        int sentBand = 0;
+        for (long seed = 1; seed <= 12; seed++) {
+            for (boolean human : new boolean[] { true, false }) {
+                RandomSource root = RandomSource.seeded(seed);
+                SaveGame g = world(seed, LocalDateTime.of(1888, 6, 4, 0, 0));
+                Club mine = mine(g, root, band);
+                Club own = mine;
+                if (!human) {
+                    own = g.getAllClubs().get(2);
+                    CommitteeManager.ensure(g, own, root);
+                    own.getCommittee().setWageBandPence(band);
+                }
+                Club bolton = g.getAllClubs().get(1);
+                Player kept = squadMan(g, own, "Ross", 20);
+                Approach a = Poaching.make(g, bolton, own, kept, 50 * 12, g.getGameDate());
+                int before = letters(g, Signings.MSG_VOTE).size();
+                String result = Poaching.counter(g, a, band * 20, g.getGameDate());
+                String why = "seed " + seed + (human ? " human " : " AI ") + result;
+                assertNotEquals(Signings.GONE, result, why);
+                assertNotNull(a.getCounterPence(), "a counter-offer is always in the approach: " + why);
+                assertTrue(a.getCounterPence() > 20 * 12, "he is offered more than he earns: " + why);
+                assertFalse(a.isReleased(), why);
+                if (Signings.SENT_BAND.equals(result)) {
+                    sentBand++;
+                    assertEquals(band, a.getCounterPence().intValue(), "re-sent at the band: " + why);
+                } else {
+                    assertEquals(Signings.SENT, result, why);
+                    assertEquals(band * 20, a.getCounterPence().intValue(), why);
+                }
+                // the vote letter goes to the human secretary only
+                assertEquals(before + (human ? 1 : 0), letters(g, Signings.MSG_VOTE).size(), why);
+            }
+        }
+        assertTrue(sentBand >= 12, "a stretch the committee refuses is the usual case: " + sentBand);
     }
 }

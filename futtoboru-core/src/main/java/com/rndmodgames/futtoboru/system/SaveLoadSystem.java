@@ -1,10 +1,13 @@
 package com.rndmodgames.futtoboru.system;
 
 import java.io.ByteArrayInputStream;
+import java.io.BufferedWriter;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.IOException;
+import java.io.OutputStreamWriter;
 import java.io.UncheckedIOException;
+import java.io.Writer;
 import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -190,8 +193,9 @@ public class SaveLoadSystem {
         File file = saveFileFor(saveName);
         Files.createDirectories(file.getParentFile().toPath());
         String name = saveName == null || saveName.trim().isEmpty() ? file.getName() : saveName.trim();
-        String text = SaveCodec.encode(saveGame, name, LocalDateTime.now());
-        writeSaveFile(file, text);
+        // SAVE-ENCODE: the compact JSON streams straight into the file's gzip, no text or tree of it held
+        LocalDateTime now = LocalDateTime.now();
+        writeSaveFile(file, out -> SaveCodec.encodeTo(saveGame, name, now, out));
         saveGame.setIsSaved(true);
         saveGame.setSaveName(name);
         log("game saved to " + file);
@@ -206,6 +210,36 @@ public class SaveLoadSystem {
         Files.createDirectories(file.getParentFile().toPath());
         File tmp = new File(file.getParentFile(), file.getName() + ".tmp");
         Files.write(tmp.toPath(), saveBytes(text));
+        Files.move(tmp.toPath(), file.toPath(), StandardCopyOption.REPLACE_EXISTING);
+    }
+
+    /** SAVE-ENCODE: writes a save's text into a writer (the file's, see {@link #writeSaveFile(File, SaveWriting)}). */
+    @FunctionalInterface
+    public interface SaveWriting {
+        void writeTo(Writer out) throws IOException;
+    }
+
+    /**
+     * SAVE-ENCODE: writes a save to {@code file} as {@code body} streams it, UTF-8 and gzipped (the form
+     * {@link #saveBytes} gives), next to it first and then moved over it, so a failed write never destroys the slot's
+     * previous save. The folder is made when missing.
+     */
+    public static void writeSaveFile(File file, SaveWriting body) throws IOException {
+        Files.createDirectories(file.getParentFile().toPath());
+        File tmp = new File(file.getParentFile(), file.getName() + ".tmp");
+        try (Writer out = new BufferedWriter(new OutputStreamWriter(
+                new GZIPOutputStream(Files.newOutputStream(tmp.toPath()), 64 * 1024), StandardCharsets.UTF_8), 64 * 1024)) {
+            body.writeTo(out);
+        } catch (UncheckedIOException e) {
+            Files.deleteIfExists(tmp.toPath());
+            throw e.getCause();
+        } catch (IOException | RuntimeException e) {
+            Files.deleteIfExists(tmp.toPath());
+            if (e instanceof SerializationException && e.getCause() instanceof IOException io) {
+                throw io; // the Json writer wraps a failed write
+            }
+            throw e;
+        }
         Files.move(tmp.toPath(), file.toPath(), StandardCopyOption.REPLACE_EXISTING);
     }
 

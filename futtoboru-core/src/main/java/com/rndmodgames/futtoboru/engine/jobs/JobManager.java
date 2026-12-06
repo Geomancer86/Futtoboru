@@ -25,6 +25,8 @@ import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.data.jobs.JobStatus;
 import com.rndmodgames.futtoboru.data.jobs.OfferStatus;
+import com.rndmodgames.futtoboru.engine.club.PostAdvert;
+import com.rndmodgames.futtoboru.engine.club.RoleTitles;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -105,7 +107,8 @@ public class JobManager {
     /**
      * Get all available job openings
      *
-     * @return the openings taking applications: before their deadline, for a post that is still vacant
+     * @return the openings taking applications: before their deadline, for a post that is still vacant, at a club
+     *         the player may hold a post at (LD-05: a club of an AI-only level is never listed; its AI men still fill it)
      */
     public List<JobOpening> getAvailableJobs() {
         if (currentGame == null || currentGame.getActiveJobOpenings() == null) {
@@ -115,8 +118,22 @@ public class JobManager {
         LocalDateTime gameDate = currentGame.getGameDate();
         Map<Long, Club> clubs = clubsById();
         return currentGame.getActiveJobOpenings().stream()
-            .filter(job -> job != null && job.isAcceptingApplications(gameDate) && isPostVacant(job, clubs))
+            .filter(job -> job != null && job.isAcceptingApplications(gameDate) && isPostVacant(job, clubs)
+                    && playerMayHold(clubs.get(job.getClubId())))
             .collect(Collectors.toList());
+    }
+
+    /**
+     * LD-05 (D73): true when the player may apply to or be offered a post at this club: its level is playable in
+     * this world ({@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail#playable(SaveGame, Club)}).
+     */
+    public boolean playerMayHold(Club club) {
+        return com.rndmodgames.futtoboru.system.newgame.LeagueDetail.playable(currentGame, club);
+    }
+
+    /** LD-05: true when {@code person} is the player and the club's level is AI only (no application, no offer) */
+    private boolean aiOnlyForPlayer(Person person, Club club) {
+        return person != null && currentGame != null && person == currentGame.getOwner() && !playerMayHold(club);
     }
 
     /**
@@ -225,7 +242,7 @@ public class JobManager {
             return new BigDecimal("10.00");
         }
 
-        BigDecimal baseSalary = club.getClubBalance()
+        BigDecimal baseSalary = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club)
             .multiply(new BigDecimal("0.01"))
             .divide(new BigDecimal("12"), 2, RoundingMode.HALF_UP); // Monthly
 
@@ -610,6 +627,10 @@ public class JobManager {
             return null;
         }
         Map<Long, Club> clubs = clubsById();
+        if (aiOnlyForPlayer(applicant, clubs.get(jobOpening.getClubId()))) {
+            Log.info(Log.ENGINE_JOBS, "JobManager", "Application refused, AI-only level: " + jobOpening.getId()); // LD-05
+            return null;
+        }
         if (!jobOpening.isAcceptingApplications(gameDate) || !isPostVacant(jobOpening, clubs)) {
             Log.info(Log.ENGINE_JOBS, "JobManager", "Job opening not accepting applications: " + jobOpening.getId());
             return null;
@@ -648,8 +669,9 @@ public class JobManager {
      * @return Match percentage (0-100)
      */
     private Integer calculateMatchPercentage(Person applicant, JobOpening jobOpening) {
-        // v1.0: Simple calculation based on reputation
-        Integer applicantRep = applicant.getReputation();
+        // v1.0: Simple calculation based on reputation; MGR-11 (D73): as the club hears it, discounted by distance
+        Integer applicantRep = com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant,
+                currentGame.getClubById(jobOpening.getClubId()));
         Integer minRep = minStandingFor(currentGame, applicant, jobOpening.getMinReputation()); // DIFF-02
 
         if (minRep == null || minRep <= 0 || applicantRep >= minRep) {
@@ -715,9 +737,17 @@ public class JobManager {
         boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, applicant.getId());
         // BUG-10: a club wants a man of its standing
         Integer askedStanding = minStandingFor(currentGame, applicant, jobOpening.getMinReputation());
-        boolean shortOfStanding = lacksStanding(applicant, askedStanding);
+        // MGR-11 (D73): his name as the club hears it, discounted by distance; a foreign man where the era bars one
+        boolean shortOfStanding = askedStanding != null && askedStanding > 0
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club) < askedStanding;
+        boolean foreignBarred = club != null
+                && !com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(currentGame, applicant, club);
+        // MGR-08 (D73): a top post two rungs above his last one wants a name (PostAdvert.STEP_UP_STANDING)
+        Profession post = DatabaseLoader.getInstance().getProfessionById(jobOpening.getProfessionId());
+        boolean outOfReach = club != null && RoleTitles.isTopPost(post)
+                && !PostAdvert.mayApply(currentGame, applicant, club);
         // v1.0: Simple logic - make offer if match percentage >= 70%
-        if (!dismissedHere && !shortOfStanding && matchPercentage != null && matchPercentage >= 70
+        if (!dismissedHere && !shortOfStanding && !outOfReach && !foreignBarred && matchPercentage != null && matchPercentage >= 70
                 && makeOffer(jobOpening, applicant) != null) {
             application.setStatus(ApplicationStatus.OFFER_RECEIVED);
         } else {
@@ -728,8 +758,14 @@ public class JobManager {
                     + (dismissedHere ? ", dismissed here" : "") + ")");
             if (club != null && applicant == currentGame.getOwner()) {
                 // WHY-AUDIT: every turning-down of the player's letter says why
-                sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
-                        : shortOfStanding ? "job_refused_standing" : "job_refused_match", askedStanding);
+                if (foreignBarred && !dismissedHere) {
+                    sendRefusal(applicant, club, "mgr11_refused_foreign", askedStanding);
+                } else if (outOfReach && !dismissedHere && !shortOfStanding) {
+                    sendRefusal(applicant, club, "mgr08_refused_rung", PostAdvert.STEP_UP_STANDING);
+                } else {
+                    sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
+                            : shortOfStanding ? "job_refused_standing" : "job_refused_match", askedStanding);
+                }
             }
         }
     }
@@ -751,8 +787,12 @@ public class JobManager {
         String why = "job_refused_standing".equals(reasonKey)
                 ? com.rndmodgames.futtoboru.system.newgame.DifficultyDial.why(currentGame,
                         com.rndmodgames.futtoboru.system.newgame.DifficultyDial.FAME) : ""; // DIFF-02
+        // MGR-11 (D73): a standing refusal names his name as this club hears it (discounted by distance abroad)
+        int standing = "job_refused_standing".equals(reasonKey)
+                ? com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club)
+                : applicant.getReputation();
         message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
-                applicant.getReputation(), asked) + (why.isEmpty() ? "" : "\n\n" + why));
+                standing, asked) +(why.isEmpty() ? "" : "\n\n" + why));
         message.setIsRead(false);
         message.setIsDeleted(false);
         if (currentGame.getAllMessages() == null) {
@@ -798,6 +838,9 @@ public class JobManager {
         if (jobOpening == null || candidate == null || currentGame == null) {
             return null;
         }
+        if (aiOnlyForPlayer(candidate, currentGame.getClubById(jobOpening.getClubId()))) {
+            return null; // LD-05: an AI-only level offers the player no post
+        }
         JobOffer live = liveOffer(jobOpening, candidate);
         if (live != null) {
             return live;
@@ -833,6 +876,9 @@ public class JobManager {
     JobOffer makeApproach(JobOpening opening, Person candidate, String whyKey, String whyArg) {
         if (opening == null || candidate == null || currentGame == null) {
             return null;
+        }
+        if (aiOnlyForPlayer(candidate, currentGame.getClubById(opening.getClubId()))) {
+            return null; // LD-05: an AI-only level writes no approach to the player
         }
         JobOffer live = liveOffer(opening, candidate);
         if (live != null) {

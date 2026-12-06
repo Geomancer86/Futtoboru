@@ -372,9 +372,24 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // BUG-09: the prize is season income (and the balance), not only a balance entry
         com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(champion, championPrize);
         com.rndmodgames.futtoboru.engine.finances.PrizeIncome.book(runnerUp, runnerUpPrize);
-        
+
+        // ECO-13: the League's pools (1959-60 on) and TV (1964-65 on) money, equal shares to every member club
+        int distSeason = edition != null && edition.getStartDate() != null ? edition.getStartDate().getYear()
+                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate());
+        List<com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.Payment> shares =
+                com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.pay(league, distSeason,
+                        edition != null && edition.getStartDate() != null ? edition.getStartDate()
+                                : currentGame.getGameDate().minusWeeks(52),
+                        currentGame.getGameDate());
+
         // Create completion and awards messages
         MessageManager messageManager = game.getGameEngine().getMessageManager();
+        Message shareLetter = com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.letter(
+                currentGame.getCurrentClub(), shares, seasonName, currentGame.getGameDate(),
+                com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.language());
+        if (shareLetter != null) {
+            messageManager.deliverMessage(shareLetter);
+        }
         // ALL-01a: the four season letters go to the player for his own league (the Football League for a club in
         // none); another league's season ends with one NORMAL line, its final table
         boolean playersLeague = com.rndmodgames.futtoboru.engine.season.Leagues.isPlayersLeague(currentGame, league);
@@ -430,6 +445,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // 6. Season rollover (P2-6): the final table is kept on the edition, the new season starts from zero
         resetLeagueTable(league);
+        // C2-06: the next season's table rules from the competition's dated `table` block (unchanged without one)
+        if (currentGame.getGameDate() != null) {
+            com.rndmodgames.futtoboru.engine.era.TableRules.refresh(league, java.time.LocalDate.of(
+                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate()) + 1, 9, 1));
+        }
         // E-01b: whoever joined a squad without a position gets the slot his squad is shortest of
         if (game.getCurrentGame() != null) {
             com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
@@ -932,7 +952,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     edition = findUpcomingEdition(cup, currentDate);
                     
                     if (edition == null) {
-                        if (cup.getEditions() != null && !cup.getEditions().isEmpty()) {
+                        if ((cup.getEditions() != null && !cup.getEditions().isEmpty())
+                                || com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)) {
+                            // SCO-CUP: a cup on its country's calendar is opened by rule (generateNextCupStaging)
                             // P2-3: between editions; the next one is staged in May (checkNewSeasonGeneration).
                             // Making one here gave an "FA Cup 1889" of the 12 league clubs in February 1889.
                             continue;
@@ -941,7 +963,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     } else {
                         // Activate the upcoming edition on the calendar's opening day (P2-14; the cup creation
                         // script runs that day too)
-                        SeasonCalendar opening = SeasonCalendar.forCupDate(currentDate).withCup(cup.getDataId());
+                        SeasonCalendar opening = com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOf(cup,
+                                currentDate.toLocalDate()); // SCO-CUP: the FA Cup's is forCupDate(date).withCup(id)
                         if (!currentDate.toLocalDate().isBefore(opening.cupOpens())) {
                             edition.setStartDate(currentDate);
                             edition.setEndDate(opening.cupEnd()); // P2-11: past the final
@@ -1118,18 +1141,25 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      * season's calendar when its final has passed, else from two weeks on, two weeks apart (never in the past).
      */
     static List<LocalDateTime> cupRoundDates(int rounds, LocalDateTime today) {
-        return cupRoundDates(null, rounds, today);
+        return cupRoundDates((String) null, rounds, today);
     }
 
     /** {@link #cupRoundDates(int, LocalDateTime)} on the calendar of one cup competition (data id, P2-14) */
     static List<LocalDateTime> cupRoundDates(String competition, int rounds, LocalDateTime today) {
-        SeasonCalendar calendar = SeasonCalendar.forCupDate(today).withCup(competition);
+        Competition cup = new Competition();
+        cup.setDataId(competition);
+        return cupRoundDates(cup, rounds, today);
+    }
+
+    /** SCO-CUP: the same on the cup's own calendar (the Scottish Cup on Scotland's; the FA Cup as before) */
+    static List<LocalDateTime> cupRoundDates(Competition cup, int rounds, LocalDateTime today) {
+        SeasonCalendar calendar = com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOf(cup, today.toLocalDate());
         List<LocalDateTime> dates = calendar.cupRoundDates(rounds);
         if (dates.get(0).toLocalDate().isAfter(today.toLocalDate())) {
             return dates;
         }
         if (!calendar.cupFinal().isAfter(today.toLocalDate())) {
-            return SeasonCalendar.forSeason(calendar.getStartYear() + 1).withCup(competition).cupRoundDates(rounds);
+            return com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, calendar.getStartYear() + 1).cupRoundDates(rounds);
         }
         Log.warn(Log.ENGINE_SCHEDULING, "AuthorityManager", "Cup drawn on " + today
                 + " after the season's first round date; rounds two weeks apart from two weeks on");
@@ -1146,7 +1176,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /** P2-14: the calendar of a cup edition's season (its start date's season, else today's), on that cup's rules */
     static SeasonCalendar cupCalendar(Competition cup, CompetitionEdition edition, LocalDateTime today) {
         LocalDateTime when = edition != null && edition.getStartDate() != null ? edition.getStartDate() : today;
-        return SeasonCalendar.forCupDate(when).withCup(cup != null ? cup.getDataId() : null);
+        return com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOf(cup, when.toLocalDate()); // SCO-CUP: the cup's own calendar
     }
 
     /**
@@ -1362,6 +1392,28 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         return false;
     }
 
+    /**
+     * FIX-ARG-WORLD: true when a cup's draw is the player's business, so its letter may stop time: his club is in the
+     * edition, or the cup is played in his club's country (his own country without a club). Unknown country on
+     * either side: true, as before.
+     */
+    public static boolean drawConcernsPlayer(SaveGame game, Competition cup, CompetitionEdition edition) {
+        if (game == null || cup == null) {
+            return true;
+        }
+        Club club = game.getCurrentClub();
+        if (club != null && club.getId() != null && edition != null && edition.getParticipantClubsIds() != null
+                && edition.getParticipantClubsIds().contains(club.getId())) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.data.Country country = club != null ? club.getCountry()
+                : game.getOwner() != null ? game.getOwner().getCurrentCountry() : null;
+        if (country == null || country.getId() == null || cup.getCountryId() == null) {
+            return true;
+        }
+        return country.getId().equals(cup.getCountryId());
+    }
+
     /** The ties of a bracket's first round */
     private static int round1Ties(List<Match> bracket) {
         int n = 0;
@@ -1374,7 +1426,52 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     }
 
     private static boolean isReplay(Match m) {
-        return m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+        return com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m); // C2-10: a replay or second leg
+    }
+
+    /**
+     * SCO-CUP: a cup on its own country's calendar that is not the player's business (the Scottish Cup for a secretary
+     * in England) is reported by one letter per round drawn, listing its ties, not a letter per tie. The FA Cup's
+     * letters are as they were.
+     */
+    private boolean roundLetterOnly(Competition cup, CompetitionEdition edition) {
+        return com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)
+                && !drawConcernsPlayer(currentGame, cup, edition);
+    }
+
+    /** SCO-CUP: the letter of a round drawn, its ties one per line (home first, then the date) */
+    private void roundDrawnLetter(Competition cup, CompetitionEdition edition, String roundName, List<Match> ties) {
+        MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
+        if (messageManager == null || ties == null || ties.isEmpty()) {
+            return;
+        }
+        StringBuilder lines = new StringBuilder();
+        int n = 0;
+        for (Match tie : ties) {
+            Club home = currentGame.getClubById(tie.getHomeClubId());
+            Club away = currentGame.getClubById(tie.getAwayClubId());
+            if (home == null || away == null) {
+                continue;
+            }
+            n++;
+            lines.append(LanguageModLoader.format("msg_cup_round_drawn_tie", home.getName(), away.getName(),
+                    tie.getMatchDateTime() != null ? MessageManager.formatDay(tie.getMatchDateTime().getDayOfMonth(),
+                            tie.getMatchDateTime().getMonthValue(), tie.getMatchDateTime().getYear()) : "")).append('\n');
+        }
+        if (n == 0) {
+            return;
+        }
+        String name = edition.getName() != null ? edition.getName() : cup.getName();
+        Message msg = new Message();
+        msg.setCategory(MessageCategory.CUP);
+        msg.setMessageType("CUP_ROUND_DRAWN");
+        msg.setPriority(MessagePriority.NORMAL);
+        msg.setTitle(LanguageModLoader.format("msg_cup_round_drawn_title", name, roundName));
+        msg.setPlainTextMessage(LanguageModLoader.format("msg_cup_round_drawn_text", name, roundName, n)
+                + "\n\n" + lines.toString().trim());
+        msg.setIsRead(false);
+        msg.setIsDeleted(false);
+        messageManager.deliverMessage(msg);
     }
 
     private void drawRound(Competition cup, CompetitionEdition edition, int round, List<Match> ties, List<Long> clubs,
@@ -1388,10 +1485,23 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             clubs.set(i, clubs.get(j));
             clubs.set(j, t);
         }
+        // C2-11: a round its cup's structure draws regionally or seeded is paired so (same stream, after the shuffle)
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, edition);
+        if (structure != null) {
+            String kind = structure.drawFor(com.rndmodgames.futtoboru.engine.cup.CupStructure.token(round, lastRound,
+                    edition.getQualifyingRounds()));
+            List<Long> paired = com.rndmodgames.futtoboru.engine.cup.CupStructure.pair(kind, clubs,
+                    id -> com.rndmodgames.futtoboru.engine.cup.CupStructure.latitude(currentGame, id),
+                    id -> structure.strength(currentGame, id), rng);
+            clubs.clear();
+            clubs.addAll(paired);
+        }
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
         String roundName = com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, round, ties.size() * 2);
         Club player = currentGame.getCurrentClub();
         boolean playerDrawn = false;
+        boolean roundLetter = roundLetterOnly(cup, edition); // SCO-CUP
         for (int i = 0; i < ties.size(); i++) {
             Match tie = ties.get(i);
             tie.setHomeClubId(clubs.get(2 * i));
@@ -1410,7 +1520,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 }
                 playerDrawn |= player != null && c == player;
             }
-            if (messageManager != null && home != null && away != null) {
+            if (messageManager != null && home != null && away != null && !roundLetter) {
                 Message result = messageManager.createCupDrawResultMessage(cup, home, away, tie.getMatchDateTime(),
                         roundName);
                 if (result != null) {
@@ -1421,6 +1531,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         for (Match tie : ties) {
             com.rndmodgames.futtoboru.engine.cup.NeutralVenues.assign(currentGame, cup, tie, ties, lastRound,
                     Futtoboru.randomOf(game));
+        }
+        if (roundLetter) {
+            roundDrawnLetter(cup, edition, roundName, ties);
         }
         edition.getDrawPool().clear();
         edition.setDrawnRounds(round);
@@ -1453,18 +1566,37 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(ids(),
                 Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId()));
         
+        // C2-11: an edition entered by its cup's structure: each club in at its round, the first round on its draw
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, edition);
+        List<Match> allMatches = structure != null
+            ? bracketGenerator.generateStructuredBracket(
+                structure.entryRounds(currentGame, edition, holderBefore(cup, edition)), cup.getId(), edition.getId(),
+                rounds -> {
+                    List<LocalDateTime> dates = new ArrayList<>(cupRoundDates(cup, rounds, currentDate));
+                    for (int i = 0; qualifyingDates != null && i < qualifyingDates.size() && i < dates.size(); i++) {
+                        dates.set(i, qualifyingDates.get(i));
+                    }
+                    return dates;
+                },
+                (round, clubs) -> com.rndmodgames.futtoboru.engine.cup.CupStructure.pair(
+                    structure.drawFor(com.rndmodgames.futtoboru.engine.cup.CupStructure.token(round, Integer.MAX_VALUE,
+                        edition.getQualifyingRounds())), clubs,
+                    id -> com.rndmodgames.futtoboru.engine.cup.CupStructure.latitude(currentGame, id),
+                    id -> structure.strength(currentGame, id),
+                    Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId() + ":R" + round)))
         // CUP-02: an edition entered by rule plays its qualifying rounds and gives the exempt clubs their places
-        List<Match> allMatches = edition.getExemptClubsIds().isEmpty()
+            : edition.getExemptClubsIds().isEmpty()
             ? bracketGenerator.generateCompleteBracket(
                 edition.getParticipantClubsIds(),
                 cup.getId(),
                 edition.getId(),
-                rounds -> cupRoundDates(cup.getDataId(), rounds, currentDate))
+                rounds -> cupRoundDates(cup, rounds, currentDate))
             : bracketGenerator.generateEntryBracket(edition.getParticipantClubsIds(), edition.getExemptClubsIds(),
                 edition.getQualifyingRounds(),
                 com.rndmodgames.futtoboru.engine.cup.CupEntry.PROPER_CLUBS - edition.getExemptClubsIds().size(),
                 cup.getId(), edition.getId(), rounds -> {
-                    List<LocalDateTime> dates = new ArrayList<>(cupRoundDates(cup.getDataId(), rounds, currentDate));
+                    List<LocalDateTime> dates = new ArrayList<>(cupRoundDates(cup, rounds, currentDate));
                     for (int i = 0; qualifyingDates != null && i < qualifyingDates.size() && i < dates.size(); i++) {
                         dates.set(i, qualifyingDates.get(i));
                     }
@@ -1517,6 +1649,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         int round1Count = 0;
         int round2PlusCount = 0;
         int nullRoundCount = 0;
+        boolean roundLetter = roundLetterOnly(cup, edition); // SCO-CUP: one letter for the round, not one per tie
+        List<Match> round1 = new ArrayList<>();
         
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: Processing " + allMatches.size() + " matches from bracket generator");
         
@@ -1559,8 +1693,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                         }
                     }
                     
+                    round1.add(match);
                     // Create cup draw result message for Round 1 matches
-                    if (homeClub != null && awayClub != null) {
+                    if (homeClub != null && awayClub != null && !roundLetter) {
                         Message drawResultMessage = messageManager.createCupDrawResultMessage(
                             cup, homeClub, awayClub, match.getMatchDateTime(),
                             com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches))
@@ -1630,6 +1765,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             }
         }
         
+        if (roundLetter && messageManager != null) {
+            roundDrawnLetter(cup, edition,
+                    com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)), round1);
+        }
         if (edition.isOpenDraw() && edition.getDrawnRounds() >= 2) {
             // FIX-CUPBOT: the first round proper's ties drawn now between two exempt clubs are announced with round 1
             int round2Ties = 0;
@@ -1690,7 +1829,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // early delivery.
         // FIX-CUPDRAW: a qualifying draw opens the draw screen only for a club in it; an exempt club sees its draw
         // when it enters (the first round proper, drawRound)
-        Message mandatoryDrawMessage = qualifyingDates == null || playsInRound1(allMatches, currentGame.getCurrentClub())
+        // FIX-ARG-WORLD: and only for a cup the player's club is in or his own country runs (an English cup's draw
+        // stopped time on day one for an Argentine secretary)
+        Message mandatoryDrawMessage = drawConcernsPlayer(currentGame, cup, edition)
+                && (qualifyingDates == null || playsInRound1(allMatches, currentGame.getCurrentClub()))
                 ? messageManager.createCupDrawMessage(cup, edition, 1,
                         com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 1, 2 * round1Ties(allMatches)))
                 : null;
@@ -1958,7 +2100,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         // Schedule next round matches on the next cup date of the era calendar (P2-11), else 2 weeks from now
         LocalDateTime currentDate = currentGame.getGameDate();
-        LocalDateTime nextRoundDate = SeasonCalendar.forCupDate(currentDate).nextCupDateAfter(currentDate.toLocalDate());
+        LocalDateTime nextRoundDate = (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup) ? com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOf(cup, currentDate.toLocalDate())
+                : SeasonCalendar.forCupDate(currentDate)).nextCupDateAfter(currentDate.toLocalDate());
         if (nextRoundDate == null) {
             nextRoundDate = currentDate.toLocalDate().plusWeeks(2)
                     .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SATURDAY))
@@ -2261,8 +2404,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         replay.setRound(originalMatch.getRound());
         // P2-11: the following Saturday, else midweek, when both clubs are free and before the next round
         java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
-        LocalDateTime nextRound = SeasonCalendar.forCupDate(originalMatch.getMatchDateTime())
-                .nextCupDateAfter(originalMatch.getMatchDateTime().toLocalDate());
+        LocalDateTime nextRound = com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOfMatch(currentGame, originalMatch,
+                originalMatch.getMatchDateTime().toLocalDate())
+                .nextCupDateAfter(originalMatch.getMatchDateTime().toLocalDate()); // SCO-CUP: the cup's own calendar
         replay.setMatchDateTime(SeasonCalendar.replayDate(currentGame, originalMatch, today,
                 nextRound != null ? nextRound.toLocalDate() : null));
         replay.setIsProposed(false);
@@ -2343,11 +2487,15 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // Check leagues - now checks every month, not just July
         // This ensures seasons are generated even if league completes outside of July
         if (currentGame.getMainAuthority() != null && currentGame.getMainAuthority().getLeagues() != null) {
-            for (League league : currentGame.getMainAuthority().getLeagues()) {
+            for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                 // G-08: never while a season is still being played (the 1889-90 season was generated on 1 January
                 // 1889 with the old clubs) or while its re-election waits for the annual meeting
                 if (league == null || league.isLapsed() || isSeasonRunning(league) || reElection.isPending(league)
                         || movesPending(league) || foundingDue(league)) { // LG-1892f, FIX-DIV3, FOUND-DIV3
+                    continue;
+                }
+                if (dissolvedBy(league, currentDate)) { // ARG-PLAY-7: its body is gone, the league lapses
+                    lapseDissolved(league, currentDate);
                     continue;
                 }
                 if (needsNextSeasonGeneration(league, currentDate)) {
@@ -2379,11 +2527,49 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         if (!league.isLapsed() && !reElection.isPending(league) && !movesPending(league) // LG-1892f, FIX-DIV3
                 && !foundingDue(league) // FOUND-DIV3
+                && !dissolvedBy(league, currentDate) // ARG-PLAY-7: checkNewSeasonGeneration lapses it
                 && needsNextSeasonGeneration(league, currentDate)) {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);
         }
     }
+
+    /**
+     * ARG-PLAY-7: true when the league's body (its competition's {@code authority}) was dissolved on or before
+     * {@code day}: the 1891 Argentine league, whose association lapsed after its one season (dissolved 1892). Only
+     * asked between seasons (never while one is being played), so a season under way is always finished.
+     */
+    private static boolean dissolvedBy(League league, LocalDateTime day) {
+        if (league == null || day == null || league.getDataId() == null || DatabaseLoader.getInstance() == null) {
+            return false;
+        }
+        java.time.LocalDate gone = DatabaseLoader.getInstance().getCompetitionDissolved(league.getDataId());
+        return gone != null && !day.toLocalDate().isBefore(gone) && !isSeasonRunning(league);
+    }
+
+    /**
+     * ARG-PLAY-7: the league lapses (its clubs stay in the world outside any league: friendlies, tours, and a league
+     * the data founds later) and the inbox says why the year has no championship.
+     */
+    private void lapseDissolved(League league, LocalDateTime day) {
+        com.rndmodgames.futtoboru.engine.season.SecondDivision.lapse(currentGame, league, day.getYear());
+        if (game == null || game.getGameEngine() == null || game.getGameEngine().getMessageManager() == null) {
+            return;
+        }
+        Message msg = new Message();
+        msg.setCategory(MessageCategory.AUTHORITY);
+        msg.setMessageType(MSG_LEAGUE_DISSOLVED);
+        msg.setPriority(MessagePriority.NORMAL);
+        msg.setTitle(LanguageModLoader.format("league_dissolved_title", league.getName()));
+        msg.setPlainTextMessage(LanguageModLoader.format("league_dissolved_text", league.getName(),
+                String.valueOf(day.getYear())));
+        msg.setIsRead(false);
+        msg.setIsDeleted(false);
+        game.getGameEngine().getMessageManager().deliverMessage(msg);
+    }
+
+    /** ARG-PLAY-7: the letter that a league lapsed with its dissolved body */
+    public static final String MSG_LEAGUE_DISSOLVED = "LEAGUE_DISSOLVED";
 
     /** @return true when a club of the league has a played league match */
     private static boolean hasPlayedLeagueMatches(League league) {
@@ -2502,8 +2688,19 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // season), and not while the edition being played has no winner yet. P2-14: the next edition opens on its
         // season calendar's opening day (October, with the qualifying rounds), like the first one; it is drawn on
         // the calendar's draw day (checkAndScheduleCupDraws), not at once
-        int nextYear = SeasonCalendar.defaultStartYearOf(currentDate.toLocalDate());
-        if (currentDate.toLocalDate().isBefore(SeasonCalendar.forSeason(nextYear).withCup(cup.getDataId()).cupOpens())) {
+        boolean national = com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup);
+        int nextYear = com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, currentDate.toLocalDate()); // SCO-CUP: England's reckoning for the FA Cup
+        SeasonCalendar nextCalendar = com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, nextYear);
+        if (currentDate.toLocalDate().isBefore(nextCalendar.cupOpens())) {
+            return false;
+        }
+        if (com.rndmodgames.futtoboru.engine.cup.NationalCups.suspended(cup, nextYear)) {
+            return false; // SCO-CUP2: not played that season (a war): no edition, no draw
+        }
+        // SCO-CUP: a cup on its country's calendar opens a season only up to its first draw (a cup joining the game in
+        // April 1890 waits for 1890-91) and only with two clubs that may enter it
+        if (national && (currentDate.toLocalDate().isAfter(nextCalendar.cupFirstDraw())
+                || !com.rndmodgames.futtoboru.engine.cup.NationalCups.hasMembers(currentGame, cup, 2))) {
             return false;
         }
         CompetitionEdition current = getCurrentCupEdition(cup, currentDate);
@@ -2528,12 +2725,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         CompetitionEdition nextEdition = new CompetitionEdition();
         nextEdition.setId(ids().nextId());
-        int startYear = SeasonCalendar.defaultStartYearOf(currentDate.toLocalDate());
+        int startYear = com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, currentDate.toLocalDate()); // SCO-CUP: the cup's own reckoning
         nextEdition.setName(cup.getName() + " " + com.rndmodgames.futtoboru.data.Season.label(startYear));
 
-        // Set dates for cup staging
+        // Set dates for cup staging (SCO-CUP: on the cup's own calendar; the FA Cup's is forCupDate(date).withCup(id))
         nextEdition.setStartDate(currentDate);
-        nextEdition.setEndDate(SeasonCalendar.forCupDate(currentDate).withCup(cup.getDataId()).cupEnd()); // P2-11
+        nextEdition.setEndDate(com.rndmodgames.futtoboru.engine.cup.NationalCups.calendarOf(cup, currentDate.toLocalDate()).cupEnd()); // P2-11
         
         // CUP-02: the entry by rule from this save's world (every club with an XI and a ground; exempt by last
         // season's run here), never a copy of last year's list nor a later season's real entry (D17)
@@ -2544,10 +2741,16 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 lastEdition = e;
             }
         }
-        com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry = com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
-                currentGame, lastEdition, getMatchesForEdition(lastEdition),
-                SeasonCalendar.forSeason(startYear).withCup(cup.getDataId()).earlyRoundsAfterFirstDraw(),
-                cupFormatOf(cup, startYear));
+        // C2-11: a cup with a dated structure for the season enters its clubs by it (exempt rounds by level, opt-in
+        // decliners); without one (the FA Cup before 1927-28, every legacy save) the entry is as before
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, startYear);
+        com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry = structure != null
+                ? structure.entry(currentGame, cup, lastEdition)
+                : com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
+                currentGame, cup, lastEdition, getMatchesForEdition(lastEdition),
+                com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, startYear).earlyRoundsAfterFirstDraw(), cupFormatOf(cup, startYear),
+                com.rndmodgames.futtoboru.engine.cup.Qualification.at(cup.getDataId(), startYear), startYear); // C2-13: exemptions are edges
         nextEdition.setParticipantClubsIds(new ArrayList<>(entry.entrants()));
         nextEdition.setParticipantClubs(entry.entrants().size());
         nextEdition.setExemptClubsIds(new ArrayList<>(entry.exempt()));
@@ -2562,6 +2765,20 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // P2-14: drawn on the calendar's draw day by checkAndScheduleCupDraws (January), not on the opening day
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Opened the next cup edition: " + nextEdition.getName()
                 + ", drawn from " + cupCalendar(cup, nextEdition, currentDate).cupFirstDraw());
+    }
+
+    /** C2-11: the winners of the edition before {@code edition} of the cup (the holders), or null */
+    private static Long holderBefore(Competition cup, CompetitionEdition edition) {
+        Long holder = null;
+        for (CompetitionEdition e : cup.getEditions()) {
+            if (e == edition) {
+                return holder;
+            }
+            if (e != null && DatabaseLoader.getInstance().isPlayEdition(e)) {
+                holder = e.getChampionsId();
+            }
+        }
+        return holder;
     }
 
     /**
@@ -2583,6 +2800,25 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             return;
         }
         String text;
+        if (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)
+                && !com.rndmodgames.futtoboru.engine.cup.NationalCups.member(cup, own)) {
+            // SCO-CUP: the why line of a cup abroad (an English club and the Scottish Cup)
+            com.rndmodgames.futtoboru.data.Country country = cup.getCountryId() != null
+                    ? DatabaseLoader.getInstance().getCountryById(cup.getCountryId()) : null;
+            String where = country != null ? country.getCommonName() : "";
+            text = LanguageModLoader.format("msg_cup_entry_other_country", edition.getName(),
+                    entry.entrants().size(), where, own.getName());
+            Message msg = new Message();
+            msg.setCategory(MessageCategory.CUP);
+            msg.setMessageType("CUP_OPENS_ABROAD");
+            msg.setPriority(MessagePriority.LOW);
+            msg.setTitle(LanguageModLoader.format("msg_cup_entry_title", edition.getName()));
+            msg.setPlainTextMessage(text);
+            msg.setIsRead(false);
+            msg.setIsDeleted(false);
+            messageManager.deliverMessage(msg);
+            return;
+        }
         switch (entry.reasonFor(own)) {
         case EXEMPT:
             text = LanguageModLoader.format("msg_cup_entry_exempt", own.getName(), edition.getName(),

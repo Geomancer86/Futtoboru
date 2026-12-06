@@ -86,6 +86,72 @@ public class TeamSheetEditor extends VisTable {
         return com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(lawsDate, null);
     }
 
+    /** SUB-02: the match whose era read sizes the bench (the club's next match); null: the game day's read */
+    private com.rndmodgames.futtoboru.data.Match benchMatch;
+
+    /** SUB-02: the match whose rules decide whether the sheet names substitutes (the club's next match). */
+    public void setBenchMatch(com.rndmodgames.futtoboru.data.Match benchMatch) {
+        this.benchMatch = benchMatch;
+    }
+
+    /** TRF-06: the men of the club barred from {@link #benchMatch} by its competition's transfer deadline. */
+    java.util.Set<Long> barred() {
+        return game != null && benchMatch != null && club != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, benchMatch)
+                : java.util.Collections.emptySet();
+    }
+
+    /** TRF-12: the why line of the last man the foreign rules refused for a place (shown once, then cleared). */
+    private String foreignRefusal;
+
+    /** TRF-12: the men of the club a residency rule keeps out of {@link #benchMatch}. */
+    java.util.Set<Long> foreignBarred() {
+        return game != null && benchMatch != null && club != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.barredIds(game, club, benchMatch)
+                : java.util.Collections.emptySet();
+    }
+
+    /** TRF-12: the why line of a man the foreign rules keep out of the next match. */
+    private String foreignLine(Player p) {
+        return com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.whyLine(p, club, game, benchMatch);
+    }
+
+    /**
+     * TRF-12: the editor's own check: puts {@code id} in place {@code slot}, unless the foreign rules refuse him
+     * (residency, the sheet's limit of foreigners), when the place is left as it was and the why line is kept.
+     *
+     * @return true when the place was set
+     */
+    boolean pick(int slot, Long id) {
+        Player p = id != null ? TeamSheets.squadById(club).get(id) : null;
+        String why = game != null && benchMatch != null && p != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.refusal(sheet, club, game, benchMatch, slot,
+                        p)
+                : null;
+        foreignRefusal = why;
+        if (why != null) {
+            return false;
+        }
+        sheet.setPlayerId(slot, id);
+        return true;
+    }
+
+    /** TRF-12: the why line of the last refused pick, or null (tests). */
+    String foreignRefusal() {
+        return foreignRefusal;
+    }
+
+    /** TRF-06: the why line of a man barred from the next match by the transfer deadline. */
+    private String barredLine(Player p) {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.whyLine(p,
+                com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.deadlineOf(benchMatch, game));
+    }
+
+    /** SUB-02: men named on the bench under the rules of the day (0: no bench rows, every era before 1965). */
+    int benchSize() {
+        return com.rndmodgames.futtoboru.engine.team.Bench.size(benchMatch, game);
+    }
+
     /** RES-01: a club's name by id (the second eleven's last opponent); null: names not shown */
     private java.util.function.Function<Long, String> clubNames;
 
@@ -121,6 +187,7 @@ public class TeamSheetEditor extends VisTable {
         this.sheet = sheet;
         this.editable = editable;
         this.onChange = onChange;
+        this.foreignRefusal = null;
         rebuild();
     }
 
@@ -186,6 +253,13 @@ public class TeamSheetEditor extends VisTable {
                     .width(UiTheme.size("col.wide"));
             head.row();
         }
+        // SUB-02: the bench, only when the rules of the day name substitutes (none before 1965)
+        VisTable bench = BenchSlots.rows(club, sheet, benchSize(),
+                com.rndmodgames.futtoboru.engine.team.Bench.reason(benchMatch, game), editable, this::changed);
+        if (bench != null) {
+            head.add(bench).left().colspan(2);
+            head.row();
+        }
         // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
         if (editable) {
             head.add(UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_fill_by")),
@@ -205,7 +279,7 @@ public class TeamSheetEditor extends VisTable {
             auto.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    TeamSheets.autoPick(club);
+                    TeamSheets.autoPick(club, game, benchMatch);
                     sheet = TeamSheets.standing(club);
                     TeamSheetEditor.this.changed();
                 }
@@ -237,11 +311,17 @@ public class TeamSheetEditor extends VisTable {
         }
 
         // warnings, under the controls they are about
-        TeamSheets.Check check = TeamSheets.check(sheet, club);
+        TeamSheets.Check check = TeamSheets.check(sheet, club, game, benchMatch);
         VisTable warnings = new VisTable(true);
         // BUG-02: a man on the sheet who cannot play is named first, with why
         for (TeamSheets.Unavailable u : check.unavailable()) {
-            warning(warnings, unavailableLine(u.player(), u.reason()), "state.critical");
+            // TRF-06: a man signed after the deadline gets the rule's own why line
+            warning(warnings, u.reason() == Availability.Reason.DEADLINE ? barredLine(u.player())
+                    : u.reason() == Availability.Reason.FOREIGN ? foreignLine(u.player()) // TRF-12
+                    : unavailableLine(u.player(), u.reason()), "state.critical");
+        }
+        if (foreignRefusal != null) { // TRF-12: the man the rules refused for a place, with why
+            warning(warnings, foreignRefusal, "state.critical");
         }
         if (check.playsShort()) {
             warning(warnings, LanguageModLoader.format("team_sheet_short", check.fitMen()), "state.critical");
@@ -315,7 +395,7 @@ public class TeamSheetEditor extends VisTable {
             boolean isCaptain = p != null && p.getId().equals(sheet.getCaptainId());
             places.add(isCaptain ? UiTooltips.tip(new WrapLabel(LanguageModLoader.getValue("team_sheet_captain_mark")),
                     "tip_team_sheet_captain_mark") : new WrapLabel("")).left();
-            places.add(unavailableMark(p)).left();
+            places.add(barredMark(p)).left();
             if (p != null && com.rndmodgames.futtoboru.ui.FillerMark.shows(gameData, p.getPerson())) { // FILLER-MARK
                 places.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).left();
             }
@@ -362,8 +442,9 @@ public class TeamSheetEditor extends VisTable {
         main.add(eleven).growX().top().left();
         main.row();
         main.add(reserves).growX().top().left().padTop(UiTheme.space("sm"));
-        add(main).top().left();
-        add(tactics).top().left().padLeft(UiTheme.space("sm"));
+        // FIX-FITPANE: the tactics move under the eleven when the panel is too narrow for both (960x540)
+        add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
+                .colspan(2);
         // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over. Its table
         // is ~850 px wide, so it sits under both columns (beside the tactics it pushed them past a 1280x720 window)
         if (editable) {
@@ -385,7 +466,7 @@ public class TeamSheetEditor extends VisTable {
 
     /** SHEET-01: "Best shape and style": what it would change, then Accept / Cancel. */
     private void askBest() {
-        TeamSheet suggestion = TeamSheets.bestSuggestion(club);
+        TeamSheet suggestion = TeamSheets.bestSuggestion(club, game, benchMatch);
         TeamSheets.Change change = TeamSheets.change(sheet, suggestion, club);
         if (change.none()) {
             info(LanguageModLoader.getValue("team_sheet_best_title"), LanguageModLoader.getValue("team_sheet_best_none"));
@@ -521,6 +602,25 @@ public class TeamSheetEditor extends VisTable {
                 LanguageModLoader.getValue(reason.labelKey()));
     }
 
+    /** TRF-06: {@link #unavailableMark}, also for a man the transfer deadline bars from the next match. */
+    private Actor barredMark(Player p) {
+        if (p != null && TeamSheets.isAvailable(p) && barred().contains(p.getId())) {
+            VisLabel mark = new WrapLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
+            mark.setName("trf06-barred-mark");
+            mark.setColor(UiTheme.color("state.critical"));
+            UiTooltips.tipText(mark, barredLine(p));
+            return mark;
+        }
+        if (p != null && TeamSheets.isAvailable(p) && foreignBarred().contains(p.getId())) { // TRF-12
+            VisLabel mark = new WrapLabel(LanguageModLoader.getValue("team_sheet_unavailable_mark"));
+            mark.setName("trf12-foreign-mark");
+            mark.setColor(UiTheme.color("state.critical"));
+            UiTooltips.tipText(mark, foreignLine(p));
+            return mark;
+        }
+        return unavailableMark(p);
+    }
+
     /** BUG-02: a red "Out" (with why in the tooltip) for a man on the sheet who cannot play, else nothing. */
     private static Actor unavailableMark(Player p) {
         if (p == null || TeamSheets.isAvailable(p)) {
@@ -621,7 +721,7 @@ public class TeamSheetEditor extends VisTable {
         return "position_abbr_" + p.name().toLowerCase(java.util.Locale.ROOT);
     }
 
-    private static String name(Player p) {
+    static String name(Player p) {
         if (p.getPerson() == null) {
             return String.valueOf(p.getId());
         }
@@ -648,7 +748,7 @@ public class TeamSheetEditor extends VisTable {
         box.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                TeamSheets.applyMode(club, box.getSelected());
+                TeamSheets.applyMode(club, box.getSelected(), game, benchMatch);
                 sheet = TeamSheets.standing(club);
                 TeamSheetEditor.this.changed();
             }
@@ -811,6 +911,10 @@ public class TeamSheetEditor extends VisTable {
     /** Every squad man, best for the place first, then by name; "-" for an empty place. */
     private VisSelectBox<Choice> manBox(int slot, Map<Long, Player> squad) {
         List<Player> men = new ArrayList<>(TeamSheets.available(club));
+        java.util.Set<Long> barred = barred();
+        men.removeIf(p -> barred.contains(p.getId())); // TRF-06: the sheet refuses a man signed after the deadline
+        java.util.Set<Long> foreign = foreignBarred();
+        men.removeIf(p -> foreign.contains(p.getId())); // TRF-12: and a foreigner whose residence has not run
         // BUG-02: the man in this place stays listed (and shown) even when he cannot play, so he is never hidden
         Player current = sheet.getPlayerId(slot) != null ? squad.get(sheet.getPlayerId(slot)) : null;
         if (current != null && !men.contains(current)) {
@@ -838,7 +942,7 @@ public class TeamSheetEditor extends VisTable {
         box.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                sheet.setPlayerId(slot, box.getSelected().id);
+                pick(slot, box.getSelected().id); // TRF-12: a refused man leaves the place as it was, with why
                 TeamSheetEditor.this.changed();
             }
         });

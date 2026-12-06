@@ -286,6 +286,65 @@ class SavePruningTests {
         assertEquals(0, SavePruning.prune(game, TODAY).snapshots());
     }
 
+    private static com.rndmodgames.futtoboru.data.Player man(Club club, long id, float speed) {
+        com.rndmodgames.futtoboru.data.Person person = new com.rndmodgames.futtoboru.data.Person();
+        person.setId(id);
+        com.rndmodgames.futtoboru.data.Player p = new com.rndmodgames.futtoboru.data.Player();
+        p.setPerson(person);
+        p.setSpeed(speed);
+        if (club.getPlayers() == null) {
+            club.setPlayers(new ArrayList<>());
+        }
+        club.getPlayers().add(p);
+        return p;
+    }
+
+    /**
+     * FIX-SAVESIZE: the player page and squad list arrows (current value against the man's oldest snapshot) read the
+     * same after a save as before it, every week of a year, while the men who left the world and the history past the
+     * engine's year go.
+     */
+    @Test
+    void theChangeArrowsReadTheSameAfterTheSaveAndTheGoneMenAndOldYearsGo() {
+        SaveGame game = game();
+        Club club = new Club();
+        game.getAllClubs().add(club);
+        com.rndmodgames.futtoboru.data.Player kept = man(club, 1L, 14.0f);
+        PlayerAttributeSnapshot tooOld = snapshot(game, 1L, TODAY.minusDays(
+                com.rndmodgames.futtoboru.data.AttributeTrackingConstants.MAX_SNAPSHOT_AGE_DAYS + 20), "WEEKLY");
+        tooOld.setSpeed(5.0f);
+        for (int week = 52; week >= 0; week--) {
+            snapshot(game, 1L, TODAY.minusDays(week * 7L), "WEEKLY").setSpeed(9.0f + week * 0.1f);
+        }
+        for (int week = 30; week >= 10; week--) {
+            snapshot(game, 2L, TODAY.minusDays(week * 7L), "WEEKLY").setSpeed(10.0f); // man 2 has left the world
+        }
+        game.getPlayerAttributeSnapshots().remove(tooOld); // as the engine's weekly step keeps it: a year at most
+        com.rndmodgames.futtoboru.system.AttributeChangeCalculator calc =
+                new com.rndmodgames.futtoboru.system.AttributeChangeCalculator(game);
+        String shown = calc.calculateAttributeChange(kept, "Speed").getDisplayText();
+        game.getPlayerAttributeSnapshots().add(0, tooOld); // an older save's history, longer than the engine keeps
+
+        SavePruning.prune(game, TODAY);
+
+        assertEquals(shown, calc.calculateAttributeChange(kept, "Speed").getDisplayText(), "the arrow reads the same");
+        assertFalse(game.getPlayerAttributeSnapshots().contains(tooOld), "past the engine's year");
+        assertTrue(game.getPlayerAttributeSnapshots().stream().noneMatch(s -> s.getPlayerId() == 2L), "a man gone");
+        assertTrue(game.getPlayerSnapshots(1L).size() <= 20, "kept for man 1: " + game.getPlayerSnapshots(1L).size());
+        // a week on, the oldest kept is still a year-old one: the arrow keeps measuring about a year
+        LocalDateTime later = TODAY.plusDays(7);
+        game.setGameDate(later);
+        SavePruning.prune(game, later);
+        long oldestDays = java.time.temporal.ChronoUnit.DAYS.between(game.getPlayerSnapshots(1L).stream()
+                .map(PlayerAttributeSnapshot::getSnapshotDate).min(LocalDateTime::compareTo).orElseThrow(), later);
+        assertTrue(oldestDays > 300 && oldestDays <= 365, "oldest kept " + oldestDays + " days");
+        // a free agent or a man in the players' list keeps his
+        snapshot(game, 3L, later.minusDays(14), "WEEKLY");
+        com.rndmodgames.futtoboru.data.Player free = man(new Club(), 3L, 10f);
+        game.getFreeAgents().add(free);
+        assertEquals(0, SavePruning.prune(game, later).snapshots());
+    }
+
     @Test
     void withoutPruningTheSaveKeepsEverything() {
         SaveGame game = game();

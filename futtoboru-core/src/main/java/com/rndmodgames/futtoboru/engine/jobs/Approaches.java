@@ -60,6 +60,18 @@ public final class Approaches {
                 || staff.isPlayersClub(club) || Committee.hasDismissed(club, owner.getId())) {
             return null;
         }
+        if (!com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(post)) {
+            return null; // MGR-03b: a club writes to the player for its top post only, whatever its rung calls it
+        }
+        if (!jobs.playerMayHold(club)) {
+            return null; // LD-05 (D73): a club of an AI-only level never writes to the player
+        }
+        if (!com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(game, owner, club)) {
+            return null; // MGR-08 (D73): no club writes to a man two rungs below its post without the name for it
+        }
+        if (!com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(game, owner, club)) {
+            return null; // MGR-11 (D73): no club writes to a foreign man where the era bars one
+        }
         Club own = game.getCurrentClub();
         int weight;
         String why;
@@ -68,17 +80,19 @@ public final class Approaches {
             if (SecretaryMoves.rank(game, own) >= SecretaryMoves.rank(game, club)) {
                 return null; // a club does not look to a smaller one's man for a post as good as his own
             }
-            weight = SecretaryMoves.weighed(game, owner, own);
+            weight = SecretaryMoves.weighedAt(game, owner, own, club);
             why = WHY_SERVING;
             whyArg = own.getName();
         } else {
-            weight = owner.getReputation();
+            weight = com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(game, owner, club)
+                    + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, owner); // MGR-11, CAREER-11
             why = WHY_NAME;
             whyArg = club.getName();
         }
-        weight += com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, owner); // CAREER-11
         Integer min = JobManager.minStandingFor(game, owner, JobManager.minStanding(game, club)); // DIFF-02
-        if (weight < pickWeight + APPROACH_MARGIN || JobManager.lacksStanding(owner, min)) {
+        boolean lacksName = min != null && min > 0 // MGR-11: his name as this club hears it
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(game, owner, club) < min;
+        if (weight < pickWeight + APPROACH_MARGIN || lacksName) {
             return null;
         }
         if (wroteRecently(game, owner, today)) {
@@ -87,7 +101,7 @@ public final class Approaches {
         List<Person> others = moves.applicants(club, post, pickWeight, key);
         for (Person other : others) {
             Club from = game.getClubById(other.getCurrentClubId());
-            if (from != null && SecretaryMoves.weighed(game, other, from) + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, other) >= weight) {
+            if (from != null && SecretaryMoves.weighedAt(game, other, from, club) >= weight) {
                 return null; // a better man applies or is approached
             }
         }

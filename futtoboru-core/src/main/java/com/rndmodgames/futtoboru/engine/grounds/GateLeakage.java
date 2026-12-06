@@ -173,7 +173,7 @@ public final class GateLeakage {
         if (c.getGatemenChangedOn() != null && c.getGatemenChangedOn().plusDays(CHANGE_DAYS).isAfter(now)) {
             return "gatemen_change_wait";
         }
-        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
         return balance.compareTo(Shortlists.pounds(CHANGE_PENCE)) < 0 ? "motion_no_money" : null;
     }
 
@@ -222,7 +222,7 @@ public final class GateLeakage {
                     || TeamSheets.isManaged(club, game) || root == null) {
                 continue;
             }
-            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
             int h = honesty(club, root);
             if (h < AI_CHANGE_BELOW && balance.compareTo(Shortlists.pounds(CHANGE_PENCE * AI_PURSE_TIMES)) >= 0
                     && change(club, today, root)) {

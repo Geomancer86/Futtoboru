@@ -332,7 +332,10 @@
     "dateCertainty": "season",
     "scope": {
       "competitions": [
-        "football-league"
+        "football-league",
+        "fa-cup",
+        "scottish-league",
+        "scottish-cup"
       ]
     },
     "effects": [
@@ -350,8 +353,43 @@
     "earliest": "1889-01-01",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/John_Alexander_Brodie"
-    ]
+      "https://en.wikipedia.org/wiki/John_Alexander_Brodie",
+      "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
+    ],
+    "notes": "ER65-01b: the scope is the League (its family: the Second and Third Divisions) and the FA Cup, since by the start of 1891-92 \"every major team were using them\" (Metcalf, after first official use at North v South, 12 January 1891). The Scottish League and Cup keep nets from the same day as before the scope (placeholder, D30: no source yet for Scotland's first season with nets); the Irish League and the Argentine leagues (season-pack records, which a core event cannot name) get theirs from press-1891-goal-nets-ireland-argentina. A friendly (no competition) is not filtered. A new competition needs adding here to get nets."
+  },
+  {
+    "id": "press-1891-goal-nets-ireland-argentina",
+    "kind": "equipment",
+    "authority": "press",
+    "announced": "1891-08-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland",
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.goalNets",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.press-1891-goal-nets-ireland-argentina",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": true,
+    "sources": [
+      "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
+    ],
+    "notes": "no source; keeps pre-ER65-01b behaviour. ER65-01b scoped league-1891-goal-nets to named competitions; the Irish League and the Argentine leagues live in season packs, so this country-scoped placeholder (D30) keeps their nets from 1891-92 until a source dates them. The listed page dates the English adoption only, not the Irish or Argentine."
   },
   {
     "id": "press-1891-league-meeting-nets-levy-blackburn-fine",
@@ -1739,6 +1777,32 @@
     "notes": "PACK-25: in force from the first League Saturday of 1925-26, 29 August 1925 (the 1925-26 calendar: club season pages show the first matches that day); it was 1 September, so a 1925-26 career played its opening day under the old law."
   },
   {
+    "id": "afa-1931-professional-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-19",
+    "effective": "1931-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1931-professional-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Liga_Argentina_de_Football"
+    ],
+    "notes": "ER65-04 (D73, ERA_RULES_1946_1966 5): the Liga Argentina de Football, founded 19 May 1931 by the clubs that broke with the amateur association, plays the first professional championship from 31 May 1931 (eighteen clubs, double round robin); the two bodies unite as the AFA on 3 November 1934. TRF-13 (D73): the news of the day the transfer market row market-argentina-1931 (transfers/markets.json) switches amateur.status off and brings in the pase for the top division (engine/era/Amateurism reads the row); the merger is afa-1934-merger. The staging rows press-1931-0519-liga-argentina-de-football-founded / press-1931-0531-liga-argentina-first-professional-matchday tell the same story: drop them when staging is promoted."
+  },
+  {
     "id": "press-1931-laceless-ball",
     "kind": "ball",
     "authority": "press",
@@ -1809,6 +1873,31 @@
       "https://en.wikipedia.org/wiki/Donald_Colman"
     ],
     "notes": "VOICE-ERA (D30 placeholder): Donald Colman's dugout at Pittodrie (summer 1934) marks the bench sitting at the touchline; the date of the first dugout is sourced, the step to 2 (the touchline voice, orders in play) is gameplay."
+  },
+  {
+    "id": "afa-1934-merger",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-11-03",
+    "effective": "1934-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1934-merger",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "TRF-13 (D73, TRANSFERS_ABROAD 6.1): the amateur association and the professional Liga Argentina de Football unite on 3 November 1934 as the Asociacion del Futbol Argentino (the era body aafl's nameHistory has the same day). The news of the day the transfer market row market-argentina-1934 makes every level professional under the pase, with a foreigners' quota (placeholder)."
   },
   {
     "id": "ifab-1937-ball-weight",
@@ -1924,6 +2013,66 @@
     "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
   },
   {
+    "id": "afa-1946-title-playoff",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1946-04-21",
+    "effective": "1946-04-21",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.titleTie",
+        "op": "set",
+        "value": "PLAYOFF"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1946-title-playoff"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1946_(Argentina)"
+    ],
+    "notes": "ER65-04 placeholder (D30): an Argentine tie on points for the title (and, in 1959, for the last relegation place) is settled by a deciding match or a desempate table, not by goal average: the 1968 Nacional's three-way tie went to a triangular at El Gasometro (19-29 December), the 1959 relegation tie to an ad hoc table. When the rule started is not sourced; it is anchored on the opening day of the first post-war season (21 April 1946) so 1888-1939 reads stay as they were."
+  },
+  {
+    "id": "sfl-1946-league-resumes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-08-10",
+    "effective": "1946-08-10",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.sfl-1946-league-resumes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_A"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): the Scottish League resumes for 1946-47 after the wartime regional leagues, as Divisions A and B (One and Two from 1956-57; COMPETITIONS_V2 owns the shape). News only: no core event suspends the Scottish League in 1939, so there is nothing to undo (staging press-1946-scottish-league-resumes-1946-47 is the same fact). Opening day (verify)."
+  },
+  {
     "id": "league-1946-resumption",
     "kind": "authority",
     "authority": "football-league",
@@ -1956,6 +2105,981 @@
       "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
     ],
     "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
+    "id": "league-1946-maximum-wage-ten",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1946-06-01",
+    "effective": "1946-08-31",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 10
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-maximum-wage-ten"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "figc-1946-title-playoff",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1946-09-22",
+    "effective": "1946-09-22",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.titleTie",
+        "op": "set",
+        "value": "PLAYOFF"
+      }
+    ],
+    "message": {
+      "key": "era.figc-1946-title-playoff"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Serie_A"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): placeholder (D30): Italian leagues settle a tie for the title (and the relegation places) with a deciding match, the spareggio (Bologna v Inter, 7 June 1964); the rule's start and its extent to relegation (verify). Scoped by country until COMPETITIONS_V2 adds serie-a, serie-b and coppa-italia: a country-scoped event never reaches a competition read with no country (UEFA cups, the World Cup)."
+  },
+  {
+    "id": "league-1947-maximum-wage-twelve",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1947-06-01",
+    "effective": "1947-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1947-maximum-wage-twelve"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1950-ninety-two-clubs",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1950-08-19",
+    "effective": "1950-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1950-ninety-two-clubs"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950%E2%80%9351_Football_League"
+    ],
+    "notes": "ER65-03 (D73, ERA_RULES_1946_1966 3): the Third Divisions North and South grow to 24 clubs each, 92 in the League. News only: COMPETITIONS_V2 owns the divisions' shape (no era parameter sizes the Third Divisions). The opening day is the season's first Saturday (verify)."
+  },
+  {
+    "id": "league-1951-maximum-wage-fourteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1951-06-01",
+    "effective": "1951-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 14
+      }
+    ],
+    "message": {
+      "key": "era.league-1951-maximum-wage-fourteen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "fa-1951-white-ball",
+    "kind": "ball",
+    "authority": "fa",
+    "announced": "1951-09-01",
+    "effective": "1951-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "ball.white",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fa-1951-white-ball",
+      "priority": "LOW"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the white ball allowed in English football from 1951 (gap analysis; the cited page does not give the year, verify). Words only: reports and the match view's ball colour."
+  },
+  {
+    "id": "league-1953-maximum-wage-fifteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1953-06-01",
+    "effective": "1953-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 15
+      }
+    ],
+    "message": {
+      "key": "era.league-1953-maximum-wage-fifteen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "press-1955-valve-ball",
+    "kind": "ball",
+    "authority": "press",
+    "announced": "1955-08-20",
+    "effective": "1955-08-20",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "ball.laced",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.press-1955-valve-ball",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the laceless valve ball (patented in Argentina in 1931, news era.press-1931-laceless-ball) is in general use in English football by the mid-1950s; the year is a stand-in until research dates it. ball.laced false drops the lace strike in the ECS physics (PhysicsParams)."
+  },
+  {
+    "id": "fa-1955-floodlit-cup-ties",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1955-09-14",
+    "effective": "1955-09-14",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fa-1955-floodlit-cup-ties"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "ER65-03 placeholder (D30): FA Cup ties may be played under lights from 1955-56; the first is usually given as Kidderminster Harriers v Brierley Hill Alliance, a preliminary-round replay of 14 September 1955 (not in the cited page, verify)."
+  },
+  {
+    "id": "league-1956-floodlit-matches",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-02-22",
+    "effective": "1956-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1956-floodlit-matches"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight",
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "notes": "ER65-03 (D73): the Football League, which had refused to sanction floodlit play since the 1930s, sees its first match under lights at Fratton Park, Portsmouth v Newcastle United, 22 February 1956 (Floodlight page). The day the League's permission was given is not sourced; the first match is used."
+  },
+  {
+    "id": "afa-1957-relegation-averages",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1957-05-05",
+    "effective": "1957-05-05",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "AVERAGES"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.afa-1957-relegation-averages"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1957_(Argentina)"
+    ],
+    "notes": "ER65-04: the 1957 Primera introduces the tabla de promedios for relegation: the points of the previous and the current championship, divided by the seasons played (es Wikipedia 1957: 'la implementacion de la tabla de promedios para establecer el descenso'; Ferro Carril Oeste last on 22.0, relegated). Effective on the opening day, 5 May 1957. Country scope: the Primera B takes the word too until COMPETITIONS_V2 gives the Argentine divisions core ids a scope can name (the 1893 id lives in a season pack). The league code reading AVERAGES is COMPETITIONS_V2's."
+  },
+  {
+    "id": "league-1957-maximum-wage-seventeen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-06-01",
+    "effective": "1957-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 17
+      }
+    ],
+    "message": {
+      "key": "era.league-1957-maximum-wage-seventeen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "afa-1958-relegation-averages-three-seasons",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1958-03-23",
+    "effective": "1958-03-23",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.afa-1958-relegation-averages-three-seasons"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1958_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1962_(Argentina)"
+    ],
+    "notes": "ER65-04: from 1958 the relegation average spans three seasons (1958 table: 1956-58, Tigre last on 19.00; 1959: 1957-59; 1962: 1960-62, the last average taken per season). From 1963 the average is points per match played rather than per season (es Wikipedia 1963), a detail for the COMPETITIONS_V2 reader, not a parameter. Opening day 23 March 1958."
+  },
+  {
+    "id": "league-1958-fourth-division",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-08-23",
+    "effective": "1958-08-23",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.divisions",
+        "op": "set",
+        "value": 4
+      }
+    ],
+    "message": {
+      "key": "era.league-1958-fourth-division"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division"
+    ],
+    "notes": "ER65-03 (D73): the regional Third Divisions North and South become the national Third and Fourth Divisions from 1958-59 (staging news). league.divisions 4 only says how many; COMPETITIONS_V2 owns the shape and the four up/four down between them. Opening day (verify)."
+  },
+  {
+    "id": "league-1958-maximum-wage-twenty",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-06-01",
+    "effective": "1958-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 20
+      }
+    ],
+    "message": {
+      "key": "era.league-1958-maximum-wage-twenty"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "ifab-1958-substitutes-permitted",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1958-06-01",
+    "effective": "1958-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1958-substitutes-permitted",
+      "priority": "LOW"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): the Board first adds substitution to the Laws in 1958 (Substitute page). News only: the Laws allow a substitute where a competition's own rules do; no competition in the game allows one until its own event (Football League 1965)."
+  },
+  {
+    "id": "afa-1959-injured-keeper-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1959-05-03",
+    "effective": "1959-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "GOALKEEPER_INJURY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1959-injured-keeper-substitute",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/"
+    ],
+    "notes": "ER65-04: from the 1959 season (opening day 3 May 1959) the AFA allows a substitute for the first time, only for an injured goalkeeper, and the referee checks the injury before he allows it (en Wikipedia 1959, citing Infocielo 15 May 2020). LaFerropedia: Ferro named a reserve keeper (Esteban Allende) on 3 May 1959; Infocielo/El Grafico date the first substitution to 24 May 1959, Floreal Rodriguez for Roque Marrapodi in Velez Sarsfield v San Lorenzo. Before 1959 a hurt keeper was replaced in goal by an outfield man."
+  },
+  {
+    "id": "league-1961-maximum-wage-abolished",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1961-01-18",
+    "effective": "1961-01-18",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.league-1961-maximum-wage-abolished",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill",
+      "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association",
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): the PFA campaign under its chairman Jimmy Hill, with a players' strike threatened, ends the Football League's 20 pound maximum wage in January 1961 (Jimmy Hill and PFA pages: January 1961, no day; 18 January is the commonly given day of the League's agreement, hence month certainty). The secondary source has the League's June 1961 AGM confirming the PFA's demands. 0 = no cap (WageCap reads it as uncapped); a season's cap is read on 1 September, so the first season without one is 1961-62."
+  },
+  {
+    "id": "afa-1963-relegation-suspended",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1963-11-24",
+    "effective": "1963-11-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "NONE"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.afa-1963-relegation-suspended"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1963_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1964_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)"
+    ],
+    "notes": "ER65-04: relegation is suspended four seasons running while the averages system stays formally in force: the 1963 drop of Estudiantes (LP), last on the 1961-63 average, is cancelled before the 1964 season; 1964 'no hubo descensos'; 1965 suspended 'por tercer ano consecutivo, a pesar de estar en vigencia el sistema de promedios'; 1966 suspended again after the penultimate round. Modelled as one NONE spell from the last day of the 1963 championship (24 November; the cancellation's own day is not given, hence unverified) to the 1967 Reclasificatorio."
+  },
+  {
+    "id": "league-1965-transfer-deadline",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.transferDeadline",
+        "op": "set",
+        "value": "03-17"
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-transfer-deadline"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Transfer_window"
+    ],
+    "notes": "ER65-03 placeholder (D30): a man signed after the March deadline may not play in the League that season; the deadline is given as the third Thursday of March (17 March in 1966), held here as a fixed 03-17. The year the deadline was introduced is not sourced: it is set on the first day of 1965-66, the first season a modern career starts in. TRF-06 builds the rule."
+  },
+  {
+    "id": "league-1965-one-substitute-injury",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-one-substitute-injury",
+      "priority": "HIGH"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Peacock",
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): from 1965-66 a Football League side names one substitute, who may replace an injured man. The first came on on the opening day, 21 August 1965: Keith Peacock of Charlton Athletic for the injured goalkeeper Mick Rose at Bolton (Keith Peacock page). The injury-only wording is from the gap analysis (verify). Scoped to the League family (the Third Divisions and later the Fourth); the FA Cup, the European cups and the World Cup keep 0."
+  },
+  {
+    "id": "figc-1965-injured-keeper",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1965-09-05",
+    "effective": "1965-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "GOALKEEPER_INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.figc-1965-injured-keeper"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://it.wikipedia.org/wiki/Sostituzione_(calcio)",
+      "https://it.wikipedia.org/wiki/Serie_A_1965-1966"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): from 1965-66 an Italian side may replace an injured goalkeeper (Sostituzione page: substitutions possible from 1965-66; an extra outfield man on the bench only from 1968-69). The keeper-only reason is from the gap analysis (verify); the number 12 is a stand-in (placeholder). Effective on the Serie A opening day, 5 September 1965 (Serie A 1965-66 page). Scoped by country until COMPETITIONS_V2 adds the Italian competition ids; the European Cup and the World Cup keep 0."
+  },
+  {
+    "id": "sfl-1966-one-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league",
+        "scottish-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-one-substitute",
+      "priority": "HIGH"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): Scottish football names one substitute from 1966-67: Archie Gemmill (St Mirren) came on for Jim Clunie on 13 August 1966 in a League Cup tie at Shawfield, 'the first tactical substitute in Scottish football history' (Archie Gemmill page). 1965-66 had none (Q3). The reason ANY follows 'tactical' (verify whether injury-only came first); the Scottish Cup taking it the same season and the number 12 are placeholders. The Scottish League Cup has no competition id yet: add it here when COMPETITIONS_V2 does."
+  },
+  {
+    "id": "league-1966-loans",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1966-08-20",
+    "effective": "1966-08-20",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.loansPerSeason",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-loans"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loan_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): from 1966-67 a League club may take in up to two men a season on loan, no fee (gap analysis; TRANSFERS_ABROAD 5, verify). TRF-07 builds loans."
+  },
+  {
+    "id": "fa-1966-cup-substitute",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1966-09-01",
+    "effective": "1966-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.fa-1966-cup-substitute"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the FA Cup follows the League's substitute rule from 1966-67; the 1965-66 Cup had none (verify both)."
+  },
+  {
+    "id": "afa-1967-reclasificatorio",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1967-03-03",
+    "effective": "1967-03-03",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "PLACES"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.afa-1967-reclasificatorio"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+    ],
+    "notes": "ER65-04: the 1967 Metropolitano (from 3 March 1967, two zones) abandons the tabla de promedios: the bottom six of the zones and the top four of the Primera B play a Reclasificatorio (ended 23 December), whose places decide who stays up (Union and Deportivo Espanol down, Tigre and Los Andes up). PLACES = the table places decide; the Reclasificatorio's shape and the Nacional are COMPETITIONS_V2's."
+  },
+  {
+    "id": "league-1966-substitute-any-reason",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-substitute-any-reason"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://www.soccerhistory.co.uk/"
+    ],
+    "notes": "ER65-03 (D73): the League's one substitute may replace a man for any reason, not only injury. RP-18 (6 Dec): two sources put tactical substitutes in 1967-68 and none in 1966-67, so the rule takes effect on 1967-68's first Saturday (19 Aug 1967); 1966-67 keeps injury-only. The id keeps its 1966 (ids never change)."
+  },
+  {
+    "id": "afa-1968-field-player-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1968-09-06",
+    "effective": "1968-09-06",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1968-field-player-substitute"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "ER65-04: for the 1968 Nacional (from 6 September 1968) the one substitute may replace a field player as well as the keeper, the change made before the second half begins (Infocielo, via a search summary; LaFerropedia: 'la AFA admitio que el reemplazo permitido fuera tanto el arquero como un jugador de campo'; the Primera B took it in 1969: Turco Weber of Ferro on 8 March 1969 at half-time). Reason kept INJURY (the 1959 check widened): whether a fit man could be changed is not sourced, and the before-half-time limit is not a parameter. The country scope reaches the Primera B a season early."
+  },
+  {
+    "id": "afa-1970-two-substitutes",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1970-03-20",
+    "effective": "1970-03-20",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 2
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 2
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1970-two-substitutes"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)"
+    ],
+    "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match, a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
   },
   {
     "id": "ifab-1993-technical-area",

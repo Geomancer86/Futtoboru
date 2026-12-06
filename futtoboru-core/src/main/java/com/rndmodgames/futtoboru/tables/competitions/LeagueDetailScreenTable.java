@@ -319,6 +319,8 @@ public class LeagueDetailScreenTable extends VisTable {
             });
             standings.add(row).padTop(CompetitionUi.HAIRLINE).row();
         }
+        // FIX-FITPANE: the fixed columns (~790 px) were cut off by the content panel at 960x540; they shrink (the name cuts)
+        com.rndmodgames.futtoboru.ui.UiFit.fit(standings);
         contentTable.add(standings).padLeft(pad).padRight(pad).fill(false, false).row();
         if (!zones.isEmpty()) {
             VisTable legend = new VisTable(true);
@@ -484,6 +486,12 @@ public class LeagueDetailScreenTable extends VisTable {
                 return LanguageModLoader.getValue("league_tb_head_to_head");
             case ALPHABETICAL:
                 return LanguageModLoader.getValue("league_tb_alphabetical");
+            case HEAD_TO_HEAD_GOALS:
+                return LanguageModLoader.getValue("league_tb_head_to_head_goals");
+            case WINS:
+                return LanguageModLoader.getValue("league_tb_wins");
+            case LOTS:
+                return LanguageModLoader.getValue("league_tb_lots");
             default:
                 return breaker.toString();
         }

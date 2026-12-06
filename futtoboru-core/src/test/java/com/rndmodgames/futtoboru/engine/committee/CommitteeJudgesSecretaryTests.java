@@ -117,7 +117,7 @@ class CommitteeJudgesSecretaryTests extends BaseTest {
         judgedAndDismissed(mine);
         // D36-9b: the club advertises the post and appoints a secretary at the deadline (21-42 days), judged the day after
         passDays(45);
-        Person next = StaffRoles.secretaryOf(game, mine);
+        Person next = StaffRoles.topPostOf(game, mine);
         assertNotNull(next);
         assertNotEquals(owner, next);
         assertEquals(next.getId(), mine.getCommittee().getSecretaryId(), "the committee judges the new man");
@@ -142,6 +142,6 @@ class CommitteeJudgesSecretaryTests extends BaseTest {
         assertNotNull(secretary);
         assertNull(bolton.getStaffId(profession(Profession.MANAGER).getId()), "no manager appointed (D36-9b)");
         assertEquals(secretary, bolton.getCommittee().getSecretaryId(), "the secretary is judged");
-        assertEquals(secretary, StaffRoles.secretaryOf(game, bolton).getId(), "the same man recruitment uses");
+        assertEquals(secretary, StaffRoles.topPostOf(game, bolton).getId(), "the same man recruitment uses");
     }
 }

@@ -665,7 +665,7 @@ public class InboxScreenTable extends VisTable {
 
                 if (currentGame != null && currentGame.getMainAuthority() != null &&
                     currentGame.getMainAuthority().getLeagues() != null) {
-                    for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                    for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                         if (l != null && l.getId() != null && l.getId().equals(leagueId)) {
                             league = l;
                             break;
@@ -683,7 +683,7 @@ public class InboxScreenTable extends VisTable {
 
                     if (currentGame != null && currentGame.getMainAuthority() != null && 
                         currentGame.getMainAuthority().getLeagues() != null) {
-                        for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                        for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                             if (l != null && l.getName() != null && l.getName().equals(leagueName)) {
                                 league = l;
                                 break;
@@ -692,7 +692,7 @@ public class InboxScreenTable extends VisTable {
                         
                         // If exact match failed, try partial match
                         if (league == null) {
-                            for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                            for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                                 if (l != null && l.getName() != null && l.getName().contains(leagueName)) {
                                     league = l;
                                     break;
@@ -715,7 +715,7 @@ public class InboxScreenTable extends VisTable {
 
                         if (currentGame != null && currentGame.getMainAuthority() != null && 
                             currentGame.getMainAuthority().getLeagues() != null) {
-                            for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                            for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                                 if (l != null && l.getName() != null && l.getName().equals(leagueName)) {
                                     league = l;
                                     break;
@@ -850,6 +850,13 @@ public class InboxScreenTable extends VisTable {
         if (unrest != null) {
             messageDetailTable.add(unrest).left().pad(UiTheme.space("xs")).row();
         }
+        // TRF-17: a man's claim for new terms after the maximum wage went (Accept / Negotiate / Refuse)
+        VisTable wageClaim = com.rndmodgames.futtoboru.tables.contracts.WageClaimLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), ((Futtoboru) game).random(),
+                () -> displayMessageDetail(message));
+        if (wageClaim != null) {
+            messageDetailTable.add(wageClaim).left().growX().pad(UiTheme.space("xs")).row();
+        }
         // DEL-01a: a supporters' petition (Receive their deputation / Promise new men / Stand by the men)
         VisTable petition = PetitionLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
@@ -903,6 +910,18 @@ public class InboxScreenTable extends VisTable {
         VisTable application = ApplicationLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (application != null) {
             messageDetailTable.add(application).left().pad(UiTheme.space("xs")).row();
+        }
+
+        // MGR-07: the committee's handover letter (Accept the post / Decline)
+        VisTable handover = HandoverLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (handover != null) {
+            messageDetailTable.add(handover).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
+        // MGR-12: a comision directiva's election (the opposition's strength; the margin, confidence, why, paper)
+        VisTable election = ComisionElectionCard.of(currentGame, message);
+        if (election != null) {
+            messageDetailTable.add(election).left().pad(UiTheme.space("xs")).row();
         }
 
         // CHARITY-01: a local charity cup's invitation (Accept / Decline)

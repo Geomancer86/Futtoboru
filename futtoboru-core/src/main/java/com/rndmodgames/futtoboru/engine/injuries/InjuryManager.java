@@ -84,6 +84,8 @@ public final class InjuryManager {
             // G-09: the club's trainer takes a little off (rubbing down and care; nothing off at the lowest skill)
             days = com.rndmodgames.futtoboru.engine.training.Training.recoveryDays(game, club, days,
                     com.rndmodgames.futtoboru.engine.training.TrainingRules.of(DatabaseLoader.getInstance()));
+            // MGR-09: a physio takes more off (no physio: nothing moves)
+            days = com.rndmodgames.futtoboru.engine.jobs.StaffPosts.physioDays(game, club, days);
             days = Constitution.scaleDays(p, days); // VH-3a: a delicate man takes longer, a hardy one less
             i.setDaysOut(days); // S-02: the match's record says the days he is really out (as the letter does)
             if (days > 0) {
@@ -134,7 +136,10 @@ public final class InjuryManager {
         for (String l : lines) {
             text.append(l).append("\n");
         }
-        text.append("\n").append(LanguageModLoader.getValue("msg_injury_no_substitutes"));
+        String subs = substituteLine(game, match, club, day);
+        if (subs != null) {
+            text.append("\n").append(subs);
+        }
         Message m = letter(MSG_INJURY, LanguageModLoader.format("msg_injury_title", against,
                 GameFormat.mediumDate(day.toLocalDate())), text.toString());
         m.setPriority(MessagePriority.NORMAL);
@@ -206,6 +211,45 @@ public final class InjuryManager {
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
+    }
+
+    /**
+     * SUB-04 (D73, ERA_RULES_1946_1966 6.3): the letter's substitutes line: who came on for whom when the club's
+     * substitute was used; "there are no substitutes" when the rules of the day (the match's competition) allow none;
+     * else (allowed, none came on) the line that says so. Null when there is nothing to say.
+     */
+    static String substituteLine(SaveGame game, Match match, Club club, LocalDateTime day) {
+        StringBuilder on = new StringBuilder();
+        for (com.rndmodgames.futtoboru.data.Substitution s : match.getSubstitutions()) {
+            if (s == null || !club.getId().equals(s.getClubId())) {
+                continue;
+            }
+            Player in = byId(club, s.getOnId());
+            Player out = byId(club, s.getOffId());
+            if (on.length() > 0) {
+                on.append("\n");
+            }
+            on.append(LanguageModLoader.format("msg_injury_sub_on", in != null ? nameOf(in) : "?",
+                    out != null ? nameOf(out) : "?", s.getMinute()));
+        }
+        if (on.length() > 0) {
+            return on.toString();
+        }
+        java.time.LocalDate date = day != null ? day.toLocalDate() : null;
+        boolean allowed = com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes
+                .rule(date, com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match)).allows();
+        return LanguageModLoader.getValue(allowed ? "msg_injury_sub_none" : "msg_injury_no_substitutes");
+    }
+
+    private static Player byId(Club club, Long playerId) {
+        if (playerId != null && club.getPlayers() != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && playerId.equals(p.getId())) {
+                    return p;
+                }
+            }
+        }
+        return null;
     }
 
     static Player playerOf(Club club, Long personId) {

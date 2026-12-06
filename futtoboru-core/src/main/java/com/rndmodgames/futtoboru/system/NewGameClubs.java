@@ -34,6 +34,12 @@ public final class NewGameClubs {
                 if (comp == null || foundedLater(game, comp)) {
                     continue; // SCO-1890: a league founded during the game joins the lists on its founding day
                 }
+                if (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(comp)) {
+                    continue; // SCO-CUP: a cup on its country's calendar joins with that country's clubs (NationalCups)
+                }
+                if (cupOfAnotherCountry(comp, selectedCountries)) {
+                    continue; // FIX-ARG-WORLD: no FA Cup (its clubs, draws and letters) in an Argentine career
+                }
                 // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
                 if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
                     if (!listsCompetition(game.getAllCups(), comp)) {
@@ -78,7 +84,17 @@ public final class NewGameClubs {
                     continue;
                 }
                 int added = 0;
+                // FIX-ENTERSLATER: with other countries ticked too, a later founder (the Scots in an 1888 start) waits
+                // for its founding day like in a one-country career; a career of that country alone keeps them
+                boolean otherCountries = selectedCountries.stream()
+                        .anyMatch(c -> c != null && c.getId() != null && !c.getId().equals(country.getId()));
                 for (Club club : clubs) {
+                    if (otherCountries && DatabaseLoader.getInstance().entersLater(club.getDataId())) {
+                        continue; // enters on its founding day (LeagueFoundingDay.daily), PACK-89
+                    }
+                    if (DatabaseLoader.getInstance().entersWithItsLeague(club.getDataId())) {
+                        continue; // ARG-PLAY-7: an 1893 founder in an 1891 start enters on its league's day
+                    }
                     if (game.addClub(club)) {
                         added++;
                     }
@@ -90,10 +106,34 @@ public final class NewGameClubs {
         return game.getAllClubs().size();
     }
 
+    /**
+     * FIX-ARG-WORLD: true for a cup played in a country the career did not select (the FA Cup in an Argentina-only
+     * career). A cup without a country, or with no country selected, stays. Leagues abroad stay as background.
+     */
+    static boolean cupOfAnotherCountry(Competition comp, List<Country> selectedCountries) {
+        if (!Competition.COMPETITION_CUP.equals(comp.getCompetitionType()) || comp.getCountryId() == null
+                || selectedCountries == null || selectedCountries.isEmpty()) {
+            return false;
+        }
+        for (Country country : selectedCountries) {
+            if (country != null && comp.getCountryId().equals(country.getId())) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     /** SCO-1890: true when the competition is a league founded after the game's start (competitions.json `founded`). */
     static boolean foundedLater(SaveGame game, Competition comp) {
         if (comp.getDataId() == null || game.getGameStartDate() == null) {
             return false;
+        }
+        if (comp.getEditions() != null) { // ARG-PLAY-7: the start season opens it by its edition (Argentina 1893)
+            for (CompetitionEdition e : comp.getEditions()) {
+                if (DatabaseLoader.getInstance().isPlayEdition(e)) {
+                    return false;
+                }
+            }
         }
         for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : DatabaseLoader.getInstance().getFoundedLeagues()) {
             if (f.competitionDataId().equals(comp.getDataId()) && f.founded().isAfter(game.getGameStartDate())) {

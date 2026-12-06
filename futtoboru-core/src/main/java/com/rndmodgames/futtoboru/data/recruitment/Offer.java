@@ -199,6 +199,17 @@ public class Offer implements Serializable {
         this.goBetween = goBetween;
     }
 
+    /** TRF-08: refused for the money on signing: what he wants on signing, in pence (null = not that); optional in saves */
+    private Integer signingOnWantedPence;
+
+    public Integer getSigningOnWantedPence() {
+        return signingOnWantedPence;
+    }
+
+    public void setSigningOnWantedPence(Integer signingOnWantedPence) {
+        this.signingOnWantedPence = signingOnWantedPence;
+    }
+
     public Integer getAskedPence() {
         return askedPence;
     }

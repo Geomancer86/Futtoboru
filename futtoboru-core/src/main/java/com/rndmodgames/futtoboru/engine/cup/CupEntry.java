@@ -3,17 +3,14 @@ package com.rndmodgames.futtoboru.engine.cup;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
-import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
-import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -28,7 +25,7 @@ import com.rndmodgames.futtoboru.system.data.CupFormat;
  * club too (AI parity, D31).</li>
  * <li><b>Exempt</b>: the clubs that reached the last {@link #EXEMPT_LAST} of last season's edition in this save go
  * straight to the first round proper, furthest run first, at most {@link #EXEMPT_COUNT}; topped up by the Football
- * League's last final table.</li>
+ * League's last final table. C2-13: these are the edges of the cup's qualification record ({@link Qualification}).</li>
  * <li><b>Qualifying rounds</b>: the other entrants play off for the remaining places of the first round proper
  * ({@link #PROPER_CLUBS}); as many rounds as the entry needs, at most what the season calendar fits after the first
  * draw and {@link #MAX_QUALIFYING_ROUNDS}. An entry larger than that is cut, League clubs and the player's club last.</li>
@@ -46,7 +43,28 @@ public final class CupEntry {
     public static final int MAX_QUALIFYING_ROUNDS = 4;
 
     /** Why the player's club is (not) in, for its letter */
-    public enum Reason { EXEMPT, QUALIFYING, DIRECT, NO_SIDE, CUT }
+    public enum Reason { EXEMPT, QUALIFYING, DIRECT, NO_SIDE, CUT, NOT_MEMBER }
+
+    /**
+     * SCO-CUP: why a club is (not) in a cup's edition, for the "why" line of the cup's page: not a member of the
+     * cup's association (an English club and the Scottish Cup), else in, else no eleven or ground, else cut.
+     */
+    public static Reason reasonFor(com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition edition,
+            Club club) {
+        if (club == null || club.getId() == null) {
+            return Reason.NO_SIDE;
+        }
+        if (!NationalCups.member(cup, club)) {
+            return Reason.NOT_MEMBER;
+        }
+        if (edition == null || !edition.getParticipantClubsIds().contains(club.getId())) {
+            return eligible(club) ? Reason.CUT : Reason.NO_SIDE;
+        }
+        if (edition.getExemptClubsIds().contains(club.getId())) {
+            return edition.getQualifyingRounds() > 0 ? Reason.EXEMPT : Reason.DIRECT;
+        }
+        return edition.getQualifyingRounds() > 0 ? Reason.QUALIFYING : Reason.DIRECT;
+    }
 
     /**
      * The entry of one edition.
@@ -101,25 +119,46 @@ public final class CupEntry {
      */
     public static Entry next(SaveGame game, CompetitionEdition last, Collection<Match> lastMatches,
             int calendarRounds, CupFormat format) {
+        return next(game, null, last, lastMatches, calendarRounds, format);
+    }
+
+    /**
+     * SCO-CUP: as above for one cup. A cup on its own country's calendar ({@link NationalCups#ownCalendar}: the
+     * Scottish Cup) takes its own country's clubs only, its exempt clubs topped up by that country's top league; any
+     * other cup (the FA Cup, {@code cup} null) is entered exactly as before.
+     */
+    public static Entry next(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition last,
+            Collection<Match> lastMatches, int calendarRounds, CupFormat format) {
+        return next(game, cup, last, lastMatches, calendarRounds, format, null, 0);
+    }
+
+    /**
+     * C2-13: as above with the cup's qualification record for the season ({@link Qualification#at}): its edges name
+     * the exempt clubs (the FA Cup: the holders, last season's last sixteen, the League's table). Null: the rule the
+     * code had before the graph ({@link Qualification#defaultExemptions}), the same edges.
+     *
+     * @param startYear the edition's start year (the record's qualification day)
+     */
+    public static Entry next(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition last,
+            Collection<Match> lastMatches, int calendarRounds, CupFormat format, Qualification.Rule rule,
+            int startYear) {
         int properClubs = format != null && format.properClubs() > 0 ? format.properClubs() : PROPER_CLUBS;
-        int exemptCount = format != null ? Math.max(0, format.exemptCount()) : EXEMPT_COUNT;
+        Qualification.Rule exemptions = rule != null ? rule : Qualification.defaultExemptions();
+        int exemptCount = format != null ? Math.max(0, format.exemptCount())
+                : exemptions.count() != null ? exemptions.count() : EXEMPT_COUNT;
         int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
-        League league = Leagues.footballLeague(game);
-        Set<Long> countries = countries(game, last, league);
-        List<Club> eligible = new ArrayList<>();
-        Set<Long> seen = new HashSet<>();
-        for (Club c : game.getAllClubs()) {
-            if (eligible(c) && seen.add(c.getId()) && inCountries(c, countries)) {
-                eligible.add(c);
-            }
-        }
-        eligible.sort(Comparator.comparing(Club::getId));
+        League league = leagueOf(game, cup);
+        List<Club> eligible = eligibleClubs(game, cup, last);
         Set<Long> eligibleIds = new LinkedHashSet<>();
         for (Club c : eligible) {
             eligibleIds.add(c.getId());
         }
 
-        List<Long> exempt = exempt(last, lastMatches, league, eligibleIds, exemptCount);
+        List<Long> exempt = exemptCount <= 0 ? new ArrayList<>()
+                : Qualification.resolve(exemptions,
+                        new QualificationWorld(game, cup != null ? cup.getDataId() : null, last,
+                                lastMatches != null ? lastMatches : List.of(), league),
+                        startYear, eligibleIds::contains, exemptCount).clubs();
         List<Long> others = new ArrayList<>();
         for (Long id : eligibleIds) {
             if (!exempt.contains(id)) {
@@ -144,6 +183,35 @@ public final class CupEntry {
         return new Entry(entrants, exempt, rounds, rounds > 0 ? places : 0);
     }
 
+    /** SCO-CUP: the league that tops up a cup's exempt clubs (the cup's own country's, else the top of England's) */
+    private static League leagueOf(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup) {
+        return NationalCups.ownCalendar(cup) ? NationalCups.leagueOf(game, cup) : Leagues.topOf(game, Leagues.ENGLAND_FL);
+    }
+
+    /**
+     * C2-11: the clubs that may enter the next edition, by id: every club with an XI and a ground, a cup on its own
+     * country's calendar its members only, any other cup the countries of its last edition and of the top league
+     * (a club whose country plays its own cup never enters it).
+     */
+    public static List<Club> eligibleClubs(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup,
+            CompetitionEdition last) {
+        boolean national = NationalCups.ownCalendar(cup);
+        League league = leagueOf(game, cup);
+        Set<Long> countries = national ? Set.of() : countries(game, last, league);
+        // SCO-CUP: a club whose country plays its own cup (a Scot) enters that cup only, never the FA Cup
+        Set<Long> ownCup = national ? Set.of() : NationalCups.countriesWithOwnCup(game);
+        List<Club> eligible = new ArrayList<>();
+        Set<Long> seen = new HashSet<>();
+        for (Club c : game.getAllClubs()) {
+            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c)
+                    : inCountries(c, countries) && !(c.getCountry() != null && ownCup.contains(c.getCountry().getId())))) {
+                eligible.add(c);
+            }
+        }
+        eligible.sort(Comparator.comparing(Club::getId));
+        return eligible;
+    }
+
     /**
      * FIX-CUPBOT: the start season's entry. The data edition lists the 32 clubs of the real first round proper, so a
      * Football League club that entered the real qualifying rounds and went out there (1888-89: Bolton, Stoke; Everton
@@ -155,7 +223,7 @@ public final class CupEntry {
      */
     public static Entry startSeason(SaveGame game, List<Long> dataEntrants,
             com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
-        League league = Leagues.footballLeague(game);
+        League league = Leagues.topOf(game, Leagues.ENGLAND_FL);
         if (game == null || dataEntrants == null || league == null || league.getLeagueClubs() == null) {
             return null;
         }
@@ -208,81 +276,6 @@ public final class CupEntry {
         List<Long> kept = new ArrayList<>(ordered.subList(0, Math.max(0, Math.min(keep, ordered.size()))));
         kept.sort(Comparator.naturalOrder());
         return kept;
-    }
-
-    /** The clubs that reached the last {@link #EXEMPT_LAST} of last season, furthest first, topped up by the table */
-    static List<Long> exempt(CompetitionEdition last, Collection<Match> lastMatches, League league,
-            Set<Long> eligible) {
-        return exempt(last, lastMatches, league, eligible, EXEMPT_COUNT);
-    }
-
-    /** As above with the exempt count of the entry rule (the {@link #EXEMPT_LAST} reach stays the placeholder) */
-    static List<Long> exempt(CompetitionEdition last, Collection<Match> lastMatches, League league,
-            Set<Long> eligible, int exemptCount) {
-        Map<Long, Integer> furthest = new HashMap<>();
-        int finalRound = 0;
-        if (lastMatches != null) {
-            for (Match m : lastMatches) {
-                if (m != null && m.getRound() != null) {
-                    finalRound = Math.max(finalRound, m.getRound());
-                }
-            }
-            for (Match m : lastMatches) {
-                if (m == null || m.getRound() == null) {
-                    continue;
-                }
-                for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
-                    if (id != null) {
-                        furthest.merge(id, m.getRound(), Math::max);
-                    }
-                }
-            }
-        }
-        if (last != null && last.getChampionsId() != null) {
-            furthest.merge(last.getChampionsId(), finalRound + 1, Math::max); // the holders went furthest
-        }
-        // the round with EXEMPT_LAST clubs: that many rounds before the final's two
-        int fromFinal = Integer.numberOfTrailingZeros(Integer.highestOneBit(Math.max(2, EXEMPT_LAST))) - 1;
-        int reached = Math.max(1, finalRound - fromFinal);
-        List<Long> out = new ArrayList<>();
-        furthest.entrySet().stream()
-                .filter(e -> e.getValue() >= reached && eligible.contains(e.getKey()))
-                .sorted(Map.Entry.<Long, Integer>comparingByValue().reversed().thenComparing(Map.Entry.comparingByKey()))
-                .limit(exemptCount)
-                .forEach(e -> out.add(e.getKey()));
-        if (league != null && out.size() < exemptCount) {
-            for (Long id : lastTable(league)) {
-                if (out.size() >= exemptCount) {
-                    break;
-                }
-                if (eligible.contains(id) && !out.contains(id)) {
-                    out.add(id);
-                }
-            }
-        }
-        return out;
-    }
-
-    /** The Football League's last final table, top first (empty before a season completes) */
-    private static List<Long> lastTable(League league) {
-        List<Long> out = new ArrayList<>();
-        if (league.getEditions() == null) {
-            return out;
-        }
-        for (int i = league.getEditions().size() - 1; i >= 0; i--) {
-            CompetitionEdition e = league.getEditions().get(i);
-            if (e != null && !e.getFinalStandings().isEmpty()) {
-                List<LeagueStandingRow> rows = new ArrayList<>(e.getFinalStandings());
-                rows.sort(Comparator.comparing(r -> r.getPosition() == null ? Integer.MAX_VALUE : r.getPosition()));
-                for (LeagueStandingRow r : rows) {
-                    if (r.getClubId() != null) {
-                        out.add(r.getClubId());
-                    }
-                }
-                return out;
-            }
-        }
-        return out;
     }
 
     /** The countries of the last edition's entrants and of the League's clubs (empty: any country) */

@@ -88,6 +88,12 @@ public class DatabaseLoader {
     private HashMap<String, Competition> competitionsByDataId = new HashMap<>();
     private HashMap<String, Authority> authoritiesByDataId = new HashMap<>();
     private HashMap<String, String> competitionAuthorities = new HashMap<>(); // MC-03: competition data id -> authority id
+    /** ARG-PLAY-3 (D71 Q4): authority data id -> the day its strict amateurism ends (authorities.json amateurUntil) */
+    private HashMap<String, java.time.LocalDate> authorityAmateurUntil = new HashMap<>();
+    /** ARG-PLAY-7: authority data id -> the day it was dissolved (authorities.json dissolved) */
+    private HashMap<String, java.time.LocalDate> authorityDissolved = new HashMap<>();
+    /** ARG-PLAY-7: founders built from their league's first data season (they enter on its founding day) */
+    private Set<String> withTheirLeague = new HashSet<>();
     /** SCO-1890: the leagues founded during the game (competitions.json {@code founded} + {@code founders}) */
     private List<com.rndmodgames.futtoboru.system.data.FoundedLeague> foundedLeagues = new ArrayList<>();
     /** SCO-1890: the founders' squads, built after the start world (their own date, ids after every start id) */
@@ -189,6 +195,11 @@ public class DatabaseLoader {
      * place ({@link #rebuild()}, {@link #load}), so a reference to it never goes stale.
      */
     private static DatabaseLoader current;
+
+    /** LD-03: the database when it is built, else null (never loads: a pure question may ask without building it). */
+    public static synchronized DatabaseLoader loadedOrNull() {
+        return current != null && current.loaded ? current : null;
+    }
 
     /** The database object, built or not (never loads). */
     private static synchronized DatabaseLoader holder() {
@@ -457,9 +468,17 @@ public class DatabaseLoader {
         loadCompetitions(data);
         loadPeople(data, rng);
         loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
+        foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
         loadSeasons(data, dataIds, rng);
         loadGrounds(data);
         numberAuthorities(data, dataIds);
+        // PARITY-IDS: the later clubs (and their grounds and men) number from a band of their own, so a record added
+        // to the start world (an authority, a modifier...) never moves their ids or the seeded draws keyed on them
+        if (dataIds.peek() > IdAllocator.LATER_START) {
+            Log.error(Log.DATA_LOADING, "GameData", "Start world derived ids reached " + dataIds.peek()
+                    + ", the band of later clubs starts at " + IdAllocator.LATER_START);
+        }
+        dataIds.reserveUpTo(IdAllocator.LATER_START - 1);
         loadLaterClubs(data, dataIds, rng); // SCO-1890: after every start id, so the start world's ids never move
 
         if (dataIds.peek() >= IdAllocator.GAME_START) {
@@ -474,6 +493,9 @@ public class DatabaseLoader {
         authorities = new ArrayList<>();
         authoritiesByDataId = new HashMap<>();
         competitionAuthorities = new HashMap<>();
+        authorityAmateurUntil = new HashMap<>();
+        authorityDissolved = new HashMap<>();
+        withTheirLeague = new HashSet<>();
         foundedLeagues = new ArrayList<>();
         laterSquadSeasons = new ArrayList<>();
         laterClubs = new HashSet<>();
@@ -537,7 +559,11 @@ public class DatabaseLoader {
 
     private void loadCountries(GameData data) {
         Set<String> southern = new HashSet<>(); // ARG-PLAY-2b: the climate's hemisphere
+        java.util.Map<String, String> reach = new java.util.HashMap<>(); // FIX-ARG-MATCHDAY: friendly partners
         for (DataRecord r : data.all(GameData.COUNTRY)) {
+            if (r.has("friendlyReach")) {
+                reach.put(r.id(), r.str("friendlyReach"));
+            }
             if (r.bool("southernHemisphere", false)) {
                 southern.add(r.id());
             }
@@ -546,8 +572,16 @@ public class DatabaseLoader {
             country.setDataId(r.id());
             country.setCommonName(r.str("name"));
             country.setFormalName(r.str("formalName", ""));
+            // W65-01/W65-02: names by date, a dated state and its successors (New Game offers the start day's states)
+            com.rndmodgames.futtoboru.system.data.StatesByDate.dateFrom(country, r, data);
             country.setContinent(continentsById.get(data.get(GameData.CONTINENT, r.ref("continent")).runtimeId()));
             country.setDefaultCountry(r.bool("selectableByDefault", false));
+            // ARG-PLAY-4 (D71 Q3): the country's own money, when it has one
+            if (r.has("currencyCode") && r.has("currencyPerPound")) {
+                country.setCurrency(new com.rndmodgames.futtoboru.data.Currency(r.str("currencySymbol", ""),
+                        r.str("currencyCode"), r.decimal("currencyPerPound"),
+                        r.has("goldPerPound") ? r.decimal("goldPerPound") : null));
+            }
             countries.add(country);
             countriesById.put(country.getId(), country);
             countriesByDataId.put(country.getDataId(), country);
@@ -556,6 +590,7 @@ public class DatabaseLoader {
             clubsByCountry.put(country.getId(), new ArrayList<>());
         }
         com.rndmodgames.futtoboru.engine.temporal.Climate.install(southern);
+        com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.install(reach);
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + countries.size() + " COUNTRIES");
     }
 
@@ -585,6 +620,18 @@ public class DatabaseLoader {
             authority.setLevel(r.has("level") ? r.integer("level") : 1);
             if (r.str("parent", null) != null) {
                 parents.put(r.str("id"), r.str("parent"));
+            }
+            // ARG-PLAY-3: strict amateurism (no wages, fees, retain). SCOT-PLAY-1: a body marked amateurStartOnly (the
+            // SFA) holds it only in a career whose start season plays its country (a Scotland 1890-91 start); where the
+            // country enters later as background (the Scots of an English 1888 start) its clubs keep their old rules.
+            // SCOT-PLAY-2: ... unless its clubs enter this career later (the Scottish League's founders and the
+            // league-less Scots arrive on 30 April 1890 in an 1888 or 1889 start): they come in under their body's rule
+            if (r.str("amateurUntil", null) != null && (!r.bool("amateurStartOnly", false)
+                    || startPlays(data, r.ref("country")) || entersLater(data, r.ref("country")))) {
+                authorityAmateurUntil.put(r.str("id"), LocalDateTime.parse(r.str("amateurUntil")).toLocalDate());
+            }
+            if (r.str("dissolved", null) != null) { // ARG-PLAY-7: its league lapses (the 1891 Argentine league)
+                authorityDissolved.put(r.str("id"), LocalDateTime.parse(r.str("dissolved")).toLocalDate());
             }
             authorities.add(authority);
             authoritiesByDataId.put(authority.getDataId(), authority);
@@ -641,6 +688,81 @@ public class DatabaseLoader {
     /** FIX-DIV3: the authority id of a competition (competitions.json {@code authority}), or null. */
     public String getCompetitionAuthority(String competitionDataId) {
         return competitionDataId == null ? null : competitionAuthorities.get(competitionDataId);
+    }
+
+    /**
+     * ARG-PLAY-7: the day the authority of a competition (competitions.json {@code authority}) was dissolved
+     * (authorities.json {@code dissolved}: the 1891 Argentine league's body, 1892), or null: from then on its league
+     * draws no new season.
+     */
+    public java.time.LocalDate getCompetitionDissolved(String competitionDataId) {
+        String authority = getCompetitionAuthority(competitionDataId);
+        return authority == null ? null : authorityDissolved.get(authority);
+    }
+
+    /**
+     * ARG-PLAY-3 (D71 Q4): the first day an authority allows professionals again, when it is a strictly amateur body
+     * (authorities.json {@code amateurUntil}); null for a body with no such rule (England's).
+     */
+    public java.time.LocalDate getAmateurUntil(String authorityDataId) {
+        return authorityDataId == null ? null : authorityAmateurUntil.get(authorityDataId);
+    }
+
+    /**
+     * ARG-PLAY-3: the strictly amateur authorities of a country (data ids, in file order): the bodies that govern a
+     * club of that country outside any league (before its league is formed).
+     */
+    public List<String> getAmateurAuthoritiesOf(String countryDataId) {
+        List<String> out = new ArrayList<>();
+        for (Authority a : authorities) {
+            if (a.getDataId() != null && authorityAmateurUntil.containsKey(a.getDataId()) && a.getCountry() != null
+                    && countryDataId != null && countryDataId.equals(a.getCountry().getDataId())) {
+                out.add(a.getDataId());
+            }
+        }
+        return out;
+    }
+
+    /** ARG-PLAY-3: true when a strictly amateur body of the country allows no professionals on {@code day} */
+    private boolean strictAmateurCountry(String countryDataId, java.time.LocalDate day) {
+        for (String id : getAmateurAuthoritiesOf(countryDataId)) {
+            if (day.isBefore(authorityAmateurUntil.get(id))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * SCOT-PLAY-1: true when the career's start season plays football of {@code country}: one of its countries or
+     * starting countries ({@code season.json} {@code countries}, {@code startCountries}), or an edition of a
+     * competition of it. Argentina 1891/1893 and Scotland 1890-91 do; no English start plays Scotland.
+     */
+    static boolean startPlays(GameData data, String country) {
+        DataRecord start = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
+        if (start == null || country == null) {
+            return false;
+        }
+        return start.refs("countries").contains(country)
+                || start.has("startCountries") && start.refs("startCountries").contains(country)
+                || data.playsCountry(start, country);
+    }
+
+    /**
+     * SCOT-PLAY-2: true when clubs of {@code country} enter this career after its start ({@link GameData#laterClubs}:
+     * the founders of a league founded after the start season begins, the Scots of an 1888-89 or 1889-90 start).
+     */
+    static boolean entersLater(GameData data, String country) {
+        if (data == null || data.startSeason() == null || country == null) {
+            return false;
+        }
+        for (String club : data.laterClubs(data.startSeason())) {
+            DataRecord r = data.get(GameData.CLUB, club);
+            if (r != null && country.equals(r.ref("country"))) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** MC-01 (D58): an authority by its id in authorities.json, or null. */
@@ -840,6 +962,29 @@ public class DatabaseLoader {
                 cal.leagueOpening().getMonth(), cal.leagueClosing().getMonth());
         Log.info(Log.DATA_LOADING, "Engagements on the calendar year (" + country + ", league "
                 + cal.leagueOpening().getMonth() + "-" + cal.leagueClosing().getMonth() + ")");
+    }
+
+    /**
+     * ARG-PLAY-7, LD-03: true when a league founded during the game is founded in this career: when the league
+     * detail resolver ({@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail#atBuild}) gives it Quick or Full.
+     * In the Historical-world preset that is today's rule: the Argentine Association Football League of 21 February
+     * 1893 is Scores outside an Argentine career (its AI digest, {@code engine/foreign/ForeignLeagues}) and Full in
+     * one (the start country); the Scottish and Irish Leagues and England's Third Division are Full.
+     */
+    static boolean foundsInThisCareer(GameData data, com.rndmodgames.futtoboru.system.data.FoundedLeague f) {
+        return com.rndmodgames.futtoboru.system.newgame.LeagueDetail.atBuild(data, f.competitionDataId(),
+                f.countryDataId(), data.competitionLevel(f.competitionDataId())).builds();
+    }
+
+    /** ARG-PLAY-7: true when the founded league's country plays calendar-year seasons (Argentina) */
+    private static boolean calendarYearCountry(com.rndmodgames.futtoboru.system.data.FoundedLeague f) {
+        String country = f.countryDataId();
+        if (country == null || !com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(country)) {
+            return false;
+        }
+        int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(f.founded().toLocalDate(),
+                country);
+        return com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeasonOrFirst(year, country).isInverted();
     }
 
     /**
@@ -1170,9 +1315,98 @@ public class DatabaseLoader {
                 if (!outside.isEmpty()) {
                     loadSquads(data, season, dataIds, rng, startYear, new HashSet<>(), outside, f.founded());
                 }
+                // FIX-ENTERS89: entrants with no squad in the start season (11 league-less Scots in an 1889-90 start)
+                // are built the way the 1888-89 start builds them, from the latest earlier season that lists them
+                Set<String> founders = new java.util.LinkedHashSet<>(f.founders());
+                Set<String> unbuilt = new java.util.LinkedHashSet<>(f.entering());
+                unbuilt.retainAll(laterClubs);
+                unbuilt.removeIf(id -> clubsByDataId.containsKey(canonical(GameData.CLUB, id)));
+                List<DataRecord> earlier = new ArrayList<>(data.all(GameData.SEASON));
+                java.util.Collections.reverse(earlier);
+                for (DataRecord r : earlier) {
+                    if (unbuilt.isEmpty()) {
+                        break;
+                    }
+                    if (r.id().equals(season.getDataId())
+                            || LocalDateTime.parse(r.str("start")).isAfter(season.getStartDate())) {
+                        continue;
+                    }
+                    Set<String> here = new java.util.LinkedHashSet<>();
+                    for (DataRecord sq : data.records("squad", r.id())) {
+                        if (unbuilt.contains(sq.ref("club"))) {
+                            here.add(sq.ref("club"));
+                        }
+                    }
+                    if (here.isEmpty()) {
+                        continue;
+                    }
+                    Set<String> league = new HashSet<>(here);
+                    league.retainAll(founders);
+                    Season source = new Season(); // the squads' own season, only to read them (never a season of play)
+                    source.setDataId(r.id());
+                    source.setClubs(new ArrayList<>());
+                    loadSquads(data, source, dataIds, rng, startYear, league, here, f.founded());
+                    unbuilt.removeAll(here);
+                }
             }
             loadFoundedBeforeStart(data, season, dataIds, rng);
+            loadFoundersFromFirstSeason(data, season, dataIds, rng);
         }
+    }
+
+    /**
+     * ARG-PLAY-7: a league founded after the start in a country the start season plays (the Argentine Association
+     * Football League of 21 February 1893 in an Argentina 1891 start) whose founders are not in the start world (Lomas,
+     * Flores, Quilmes, the English High School were in no 1891 squad): each founder's squad comes from the league's
+     * first data season (Argentina 1893), built as of the founding day, so it enters with its own men. After every
+     * start id; a career whose start season lists every founder (England's Third Division) reads nothing here.
+     */
+    private void loadFoundersFromFirstSeason(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
+        DataRecord startRecord = data.get(GameData.SEASON, start.getDataId());
+        for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : foundedLeagues) {
+            if (!f.founded().isAfter(start.getStartDate()) || !data.playsCountry(startRecord, f.countryDataId())
+                    || !calendarYearCountry(f)) { // England's Third Division keeps its rule (founders in the world)
+                continue;
+            }
+            Set<String> missing = new java.util.LinkedHashSet<>();
+            for (String id : f.founders()) {
+                if (!clubsByDataId.containsKey(canonical(GameData.CLUB, id))) {
+                    missing.add(id);
+                }
+            }
+            if (missing.isEmpty()) {
+                continue;
+            }
+            int first = com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.firstSeason(
+                    f.founded().toLocalDate(), f.countryDataId());
+            String label = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forSeason(first,
+                    f.countryDataId()).label();
+            if (data.get(GameData.SEASON, label) == null) {
+                continue; // no data season: the founders are made from their records on the day (fillShort)
+            }
+            Set<String> here = new java.util.LinkedHashSet<>();
+            for (DataRecord sq : data.records("squad", label)) {
+                if (missing.contains(sq.ref("club"))) {
+                    here.add(sq.ref("club"));
+                }
+            }
+            if (here.isEmpty()) {
+                continue;
+            }
+            Season source = new Season(); // the squads' own season, only to read them (never a season of play)
+            source.setDataId(label);
+            source.setClubs(new ArrayList<>());
+            loadSquads(data, source, dataIds, rng, first, here, here, f.founded());
+            withTheirLeague.addAll(here);
+        }
+    }
+
+    /**
+     * ARG-PLAY-7: true when the club (data id) was built from its founded league's first season and enters the world
+     * with that league on its day (New Game leaves it out of the start world even when its country is selected).
+     */
+    public boolean entersWithItsLeague(String clubDataId) {
+        return clubDataId != null && withTheirLeague.contains(clubDataId);
     }
 
     /**
@@ -1558,6 +1792,10 @@ public class DatabaseLoader {
             // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
             band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
                     com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
+            // ARG-PLAY-3 (D71 Q4): a club under a strictly amateur body starts with members only, no wages
+            if (club.getCountry() != null && strictAmateurCountry(club.getCountry().getDataId(), start.toLocalDate())) {
+                band = band.amateurOnly();
+            }
             Map<Player, String> placeholders = new LinkedHashMap<>();
             // RAT-E5 (D62): a squad with any evidence-scored entry (R) gives its unrated men the c = 0 prior, not the coin
             boolean evidencePack = ratings.values().stream().anyMatch(x -> x.r() != null);
@@ -1745,8 +1983,16 @@ public class DatabaseLoader {
 
         // The season's engagement (ids from the data range: they are made at load)
         // ARG-PLAY-1: on the calendar year the engagement is the start day's year (1893 ends 31 December 1893)
-        int contractSeason = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear()
-                && start != null ? start.getYear() : startYear;
+        // FIX-CAL-COUNTRY: on the club's country's calendar (an Irish club in an Argentine 1893 career is in its
+        // 1892-93 engagements on 1 January 1893, to 30 April)
+        String clubCountry = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.countryOf(club);
+        int contractSeason = start == null ? startYear
+                : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear(clubCountry)
+                        ? start.getYear()
+                        : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear()
+                                ? com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(clubCountry,
+                                        start.toLocalDate())
+                                : startYear;
         PlayerContract contract = PlayerContractGenerator.generateSeasonContract(player, club, seasonStartDate,
                 contractSeason, band, dataIds, playerRng.fork("contract"));
         if (contract != null) {

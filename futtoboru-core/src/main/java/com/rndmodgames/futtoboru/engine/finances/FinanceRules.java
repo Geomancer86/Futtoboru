@@ -53,8 +53,16 @@ public final class FinanceRules {
     /** FIN-OD: share of the limit at which the bank writes that it is near */
     public static final String OVERDRAFT_NEAR_SHARE = "overdraft-near-share";
 
+    /** ECO-08: a money figure's year and money (ECONOMY_1965 §4.1); the 1888 pounds when the record names none. */
+    public record Base(int baseYear, String currency) {
+    }
+
+    /** ECO-08: the base of every figure with no {@code baseYear}/{@code currency} (the 1888 running costs). */
+    public static final Base DEFAULT_BASE = new Base(1888, Amount.GBP);
+
     private static GameData cachedFor;
     private static Map<String, BigDecimal> cached;
+    private static Map<String, Base> cachedBases = Map.of();
 
     private FinanceRules() {
     }
@@ -105,15 +113,39 @@ public final class FinanceRules {
         }
         if (data != cachedFor) {
             Map<String, BigDecimal> m = defaults();
+            Map<String, Base> bases = new LinkedHashMap<>();
             for (DataRecord r : data.all(GameData.FINANCE_RULE)) {
                 BigDecimal v = r.has("value") ? r.decimal("value") : null;
                 if (v != null) {
                     m.put(r.id(), v);
                 }
+                BigDecimal year = r.has("baseYear") ? r.decimal("baseYear") : null;
+                String money = r.str("currency", null);
+                if (year != null || money != null) {
+                    bases.put(r.id(), new Base(year != null ? year.intValue() : DEFAULT_BASE.baseYear(),
+                            money != null ? money : DEFAULT_BASE.currency()));
+                }
             }
             cached = Collections.unmodifiableMap(m);
+            cachedBases = Collections.unmodifiableMap(bases);
             cachedFor = data;
         }
         return cached;
+    }
+
+    /** ECO-08: the year and money the loaded data's figure {@code id} is counted in (default 1888 pounds). */
+    public static synchronized Base base(String id) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        return base(db != null ? db.getGameData() : null, id);
+    }
+
+    /** ECO-08: the year and money {@code data}'s figure {@code id} is counted in (default 1888 pounds). */
+    static synchronized Base base(GameData data, String id) {
+        if (data == null) {
+            return DEFAULT_BASE;
+        }
+        rules(data);
+        Base b = cachedBases.get(id);
+        return b != null ? b : DEFAULT_BASE;
     }
 }

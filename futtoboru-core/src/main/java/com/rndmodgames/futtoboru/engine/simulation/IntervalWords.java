@@ -150,14 +150,30 @@ public final class IntervalWords {
     /** CAREER-08: the hook with each club's secretary's dressing-room shift on its captain's shares */
     public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
             java.util.function.ToDoubleFunction<Club> shift) {
+        return hook(playerClubId, said, calls, null, shift);
+    }
+
+    /**
+     * SUB-07: the hook with the secretary's tactical substitution for his side ({@code sub}; null: the trainer's plan,
+     * as every AI side's, {@code InstantSubstitutes.Plan}).
+     */
+    public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
+            InstantSubstitutes.Order sub, java.util.function.ToDoubleFunction<Club> shift) {
         return state -> {
             CaptainsBooks.AtInterval home = bookAt(state, true, shift);
             CaptainsBooks.AtInterval away = bookAt(state, false, shift);
             return new IntervalDecisions(wordFor(state, true, playerClubId, said, home),
                     wordFor(state, false, playerClubId, said, away),
                     callsFor(state, true, playerClubId, calls, home.hurtCall()),
-                    callsFor(state, false, playerClubId, calls, away.hurtCall()), home.tactic(), away.tactic());
+                    callsFor(state, false, playerClubId, calls, away.hurtCall()), home.tactic(), away.tactic(),
+                    mine(state, true, playerClubId) ? sub : null, mine(state, false, playerClubId) ? sub : null);
         };
+    }
+
+    /** SUB-07: true when the side is the secretary's club. */
+    private static boolean mine(HalfTime state, boolean home, Long playerClubId) {
+        Club club = home ? state.fixture().home() : state.fixture().away();
+        return playerClubId != null && club != null && playerClubId.equals(club.getId());
     }
 
     /**
@@ -181,21 +197,36 @@ public final class IntervalWords {
         }
         Club club = home ? state.fixture().home() : state.fixture().away();
         boolean mine = playerClubId != null && club != null && playerClubId.equals(club.getId());
+        // SUB-04: where the rules allow the substitute for a man, the trainer advises it (every side, D31)
+        InstantSubstitutes.AtInterval bench = InstantSubstitutes.atInterval(state.fixture(), home);
         Map<Long, HurtCall> out = new LinkedHashMap<>();
         for (MatchInjury i : standing) {
+            boolean offered = bench.offers(i.getPersonId());
             HurtCall call = mine && said != null ? said.get(i.getPersonId()) : null;
             if (call == null) {
                 call = book; // TAC-05: the captain's book
             }
-            out.put(i.getPersonId(), call != null ? call : trainerCall(club, i.getPersonId()));
+            if (call == HurtCall.SUBSTITUTE && !offered) {
+                call = null; // SUB-04: the rules or the bench refuse it
+            }
+            out.put(i.getPersonId(), call != null ? call : trainerCall(club, i.getPersonId(), offered));
         }
         return out;
     }
 
     /** MATCH-03: the trainer's advice for a man of the club, from his condition ({@link HurtMen#advice}). */
     public static HurtCall trainerCall(Club club, Long personId) {
+        return trainerCall(club, personId, false);
+    }
+
+    /**
+     * SUB-04: the trainer's advice for a man of the club when the rules allow the substitute for him
+     * ({@code substitute}): the substitute; else from his condition ({@link HurtMen#advice(double, boolean)}).
+     */
+    public static HurtCall trainerCall(Club club, Long personId, boolean substitute) {
         Player p = playerOf(club, personId);
-        return HurtMen.advice(p != null ? Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance())) : HurtMen.ADVICE_KEEP_FROM);
+        return HurtMen.advice(p != null ? Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance()))
+                : HurtMen.ADVICE_KEEP_FROM, substitute);
     }
 
     /** The club's man with that person id, or null. */

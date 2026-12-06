@@ -5,7 +5,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
-import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -29,32 +28,46 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * dates); after the last real year the same member clubs (those of that year) play simulated seasons by rule, labelled generated (D65),
  * until research replaces each season.
  * <p>
- * Nothing is saved: a season is a pure function of the game's seed and its year (clubs, fixtures and scores are drawn
+ * W65-06 (D73): every league of the manifest {@code foreign/leagues.json} runs the same way; each API call names its
+ * league id (the overloads without one are Argentina's). A league's season cache and its RNG fork carry its id
+ * ({@code foreign:<league>:<year>}, the name Argentina always used, so its seasons do not change).
+ * <p>
+ * W65-09 (D73): a league whose manifest entry has {@code relegation.mode swap} changes members between generated seasons:
+ * the bottom {@code count} of the season before leave and as many seeded picks from its pool (and clubs relegated
+ * earlier) come in ({@code seed.fork("world:swap:<league>:<year ended>")}). Closed membership stays the default.
+ * <p>
+ * Nothing is saved: a season is a pure function of the game's seed, its league and its year (clubs, fixtures and scores are drawn
  * from {@code seed.fork("foreign:...")}, a generated season's strengths from the table of the season before), and what
  * the player sees is that season cut at the game's date. So no save version moves, the paper and the screen agree,
  * and a game loaded on any day shows the same league.
  */
 public final class ForeignLeagues {
 
-    /** The data id of the Argentine league's competition (season-1893 pack). */
+    /** The data id of the Argentine league's competition (season-1893 pack); its entry in {@code foreign/leagues.json}. */
     public static final String ARGENTINA = "argentine-primera-division";
+    /** Argentina's manifest entry (W65-05): country, resource, first year and name key come from it. */
+    private static final ForeignLeagueManifest.Entry ENTRY = manifestEntry();
     /** The country of the league (its data id). */
-    public static final String ARGENTINA_COUNTRY = "argentina";
+    public static final String ARGENTINA_COUNTRY = ENTRY.country();
     /** The first season the league runs in the background of another country's career. */
-    public static final int FIRST_YEAR = 1893;
+    public static final int FIRST_YEAR = ENTRY.firstYear();
     /** The last season shown (a career cannot run past it; a bound for the loops). */
     public static final int LAST_YEAR = 2100;
 
-    private static final String RESOURCE = "/foreign/argentina.csv";
-    private static final Map<String, String> NAMES = new LinkedHashMap<>();
-    private static final Map<String, List<NameSpan>> SPANS = new LinkedHashMap<>();
-    private static final Map<Integer, List<Result>> REAL = new TreeMap<>();
-    private static final Map<Integer, List<Row>> REAL_TABLES = new TreeMap<>();
-    private static final Map<Integer, List<Result>> REAL_PLAYOFFS = new TreeMap<>();
-    private static boolean loaded;
-    private static final Map<String, Season> CACHE = new ConcurrentHashMap<>();
+    /** W65-06: the manifest in force; null = the game's ({@link #useManifest} lets a test run on its own) */
+    private static List<ForeignLeagueManifest.Entry> manifest;
+    /** each league's data, by league id, read on first use */
+    private static final Map<String, Data> DATA = new LinkedHashMap<>();
 
     private ForeignLeagues() {
+    }
+
+    private static ForeignLeagueManifest.Entry manifestEntry() {
+        ForeignLeagueManifest.Entry e = ForeignLeagueManifest.entry(ARGENTINA);
+        if (e == null) {
+            throw new IllegalStateException("no " + ARGENTINA + " in " + ForeignLeagueManifest.RESOURCE);
+        }
+        return e;
     }
 
     /** One played match. */
@@ -69,7 +82,7 @@ public final class ForeignLeagues {
     /**
      * One season of the league.
      *
-     * @param year      the calendar year (Argentina's season is the calendar year)
+     * @param year      the start year (a CY season is its calendar year; an AM/SJ season "1965" is 1965-66, W65-08)
      * @param generated true when the season is made by rule, not from sources
      * @param clubs     the member clubs' data ids
      * @param results   every league match of the season, by date
@@ -105,6 +118,49 @@ public final class ForeignLeagues {
         }
     }
 
+    // ------------------------------------------------------------------------------------------------ the manifest
+
+    /**
+     * W65-06, for tests: run on {@code entries} instead of the game's manifest ({@code null} = back to the game's).
+     * Drops every league's loaded data and cached seasons.
+     */
+    public static synchronized void useManifest(List<ForeignLeagueManifest.Entry> entries) {
+        manifest = entries;
+        DATA.clear();
+    }
+
+    /** @return the manifest in force */
+    private static synchronized List<ForeignLeagueManifest.Entry> manifest() {
+        return manifest != null ? manifest : ForeignLeagueManifest.entries();
+    }
+
+    /** @return the league ids of the manifest in force, in its order */
+    public static List<String> leagues() {
+        List<String> out = new ArrayList<>();
+        for (ForeignLeagueManifest.Entry e : manifest()) {
+            out.add(e.id());
+        }
+        return out;
+    }
+
+    /** @return the manifest entry of a league (of the manifest in force) */
+    public static ForeignLeagueManifest.Entry entry(String league) {
+        return data(league).entry;
+    }
+
+    private static synchronized Data data(String league) {
+        Data d = DATA.get(league);
+        if (d == null) {
+            ForeignLeagueManifest.Entry e = ForeignLeagueManifest.find(manifest(), league);
+            if (e == null) {
+                throw new IllegalArgumentException("no foreign league " + league + " in the manifest");
+            }
+            d = new Data(e);
+            DATA.put(league, d);
+        }
+        return d;
+    }
+
     // ------------------------------------------------------------------------------------------------ the question
 
     /**
@@ -112,22 +168,58 @@ public final class ForeignLeagues {
      *         league of its own (an Argentine career plays it for real)
      */
     public static boolean runs(SaveGame game) {
-        if (game == null || game.getGameDate() == null || game.getGameDate().getYear() < FIRST_YEAR) {
+        return runs(game, ARGENTINA);
+    }
+
+    /**
+     * @return true when this game shows {@code league} as background: its first year has come, the game has no
+     *         league of that id of its own (a career in that country plays it for real) and its league detail
+     *         (LD-03, {@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail}) is above Names; C2-16: and its
+     *         dated depth ({@link LeagueDepth}) for the season on the game's date is {@code digest}
+     */
+    public static boolean runs(SaveGame game, String league) {
+        if (game == null || game.getGameDate() == null || game.getGameDate().getYear() < entry(league).firstYear()) {
+            return false;
+        }
+        if (!com.rndmodgames.futtoboru.system.newgame.LeagueDetail.of(game, league).background()) {
             return false;
         }
         for (League l : Leagues.all(game)) {
-            if (ARGENTINA.equals(Leagues.declaredIdOf(game, l))) {
+            if (league.equals(Leagues.declaredIdOf(game, l))) {
                 return false;
             }
         }
-        return true;
+        return LeagueDepth.of(league, seasonOn(league, game.getGameDate().toLocalDate())) == LeagueDepth.DIGEST;
+    }
+
+    /** C2-16: @return the start year of the season of {@code league} on {@code date} (an AM/SJ league before its opening: the year before) */
+    public static int seasonOn(String league, LocalDate date) {
+        ForeignLeagueManifest.Entry e = entry(league);
+        int y = date.getYear();
+        return e.spansYears() && date.isBefore(e.rules().opening(y)) ? y - 1 : y;
+    }
+
+    /** @return the ids of the manifest's leagues this game shows as background, in manifest order */
+    public static List<String> running(SaveGame game) {
+        List<String> out = new ArrayList<>();
+        for (String id : leagues()) {
+            if (runs(game, id)) {
+                out.add(id);
+            }
+        }
+        return out;
     }
 
     /** @return the years whose season has opened by {@code today}, oldest first */
     public static List<Integer> yearsOn(LocalDate today, long seed) {
+        return yearsOn(ARGENTINA, today, seed);
+    }
+
+    /** @return the years of {@code league} whose season has opened by {@code today}, oldest first */
+    public static List<Integer> yearsOn(String league, LocalDate today, long seed) {
         List<Integer> out = new ArrayList<>();
-        for (int y = FIRST_YEAR; y <= LAST_YEAR && y <= today.getYear(); y++) {
-            if (!today.isBefore(season(seed, y).opening())) {
+        for (int y = entry(league).firstYear(); y <= LAST_YEAR && y <= today.getYear(); y++) {
+            if (!today.isBefore(opening(league, season(league, seed, y)))) {
                 out.add(y);
             }
         }
@@ -135,9 +227,13 @@ public final class ForeignLeagues {
     }
 
     /** @return the last season of real results (the last year of the resource); later seasons are generated by rule */
-    public static synchronized int lastRealYear() {
-        load();
-        return REAL.isEmpty() ? FIRST_YEAR - 1 : ((TreeMap<Integer, List<Result>>) REAL).lastKey();
+    public static int lastRealYear() {
+        return lastRealYear(ARGENTINA);
+    }
+
+    /** @return the last season of real results of {@code league}; later seasons are generated by rule */
+    public static int lastRealYear(String league) {
+        return data(league).lastRealYear();
     }
 
     /** A club's name in force from {@code from} to {@code to} (inclusive; null = on), from the club's nameHistory. */
@@ -145,51 +241,51 @@ public final class ForeignLeagues {
     }
 
     /** @return the name a club bore in {@code year} (its nameHistory), else its usual display name */
-    public static synchronized String clubName(String id, int year) {
-        load();
-        String best = null;
-        int bestFrom = Integer.MIN_VALUE;
-        for (NameSpan s : SPANS.getOrDefault(id, List.of())) {
-            if (s.from() <= year && (s.to() == null || year <= s.to()) && s.from() > bestFrom) {
-                best = s.name();
-                bestFrom = s.from();
-            }
-        }
-        return best != null ? best : clubName(id);
+    public static String clubName(String id, int year) {
+        return clubName(ARGENTINA, id, year);
+    }
+
+    /** @return the name a club of {@code league} bore in {@code year}, else its usual display name */
+    public static String clubName(String league, String id, int year) {
+        return data(league).clubName(id, year);
     }
 
     /** @return the display name of a club of the league */
-    public static synchronized String clubName(String id) {
-        load();
-        return NAMES.getOrDefault(id, id);
+    public static String clubName(String id) {
+        return data(ARGENTINA).clubName(id);
     }
 
     // ------------------------------------------------------------------------------------------------ seasons
 
     /** @return the season of {@code year} (1893 or later) for a game of this seed */
     public static Season season(long seed, int year) {
-        load();
-        if (REAL.containsKey(year)) {
-            return CACHE.computeIfAbsent("real:" + year, k -> real(year));
-        }
-        if (year <= lastRealYear()) {
-            return new Season(year, false, List.of(), List.of(), List.of(), List.of());
-        }
-        String key = seed + ":" + year;
-        Season made = CACHE.get(key); // not computeIfAbsent: a season is made from the one before it
-        if (made == null) {
-            made = generated(seed, year);
-            CACHE.put(key, made);
-        }
-        return made;
+        return season(ARGENTINA, seed, year);
+    }
+
+    /** @return the season of {@code year} of {@code league} for a game of this seed */
+    public static Season season(String league, long seed, int year) {
+        return data(league).season(seed, year);
+    }
+
+    /**
+     * W65-08: the opening of a season of {@code league}: its first match, else (a season with no match) the day the
+     * manifest's opening rule gives for its start year.
+     */
+    public static LocalDate opening(String league, Season season) {
+        return season.results().isEmpty() ? entry(league).rules().opening(season.year()) : season.opening();
     }
 
     /** @return the table on {@code today}: the printed one once the season is over, else the matches played so far */
     public static List<Row> tableOn(Season season, LocalDate today) {
+        return tableOn(ARGENTINA, season, today);
+    }
+
+    /** @return the table of a season of {@code league} on {@code today}, the league's points and tie-break (W65-08) */
+    public static List<Row> tableOn(String league, Season season, LocalDate today) {
         if (!season.finalRows().isEmpty() && !today.isBefore(season.closing())) {
             return season.finalRows();
         }
-        return table(season.clubs(), season.results(), today);
+        return table(season.clubs(), season.results(), today, entry(league).rules());
     }
 
     /** @return true when the season's last match is on or before {@code today} */
@@ -210,9 +306,14 @@ public final class ForeignLeagues {
 
     /** @return the matches (of every shown season) played after {@code from} and up to {@code to}, with their season */
     public static List<Result> between(long seed, LocalDate from, LocalDate to) {
+        return between(ARGENTINA, seed, from, to);
+    }
+
+    /** @return the matches of {@code league} (every shown season) played in [from, to) */
+    public static List<Result> between(String league, long seed, LocalDate from, LocalDate to) {
         List<Result> out = new ArrayList<>();
-        for (int y : yearsOn(to, seed)) {
-            for (Result r : season(seed, y).matches()) {
+        for (int y : yearsOn(league, to, seed)) {
+            for (Result r : season(league, seed, y).matches()) {
                 if (!r.date().isBefore(from) && r.date().isBefore(to)) { // the paper's week: [from, to), as WeeklyPaper's other sections
                     out.add(r);
                 }
@@ -223,8 +324,13 @@ public final class ForeignLeagues {
 
     /** @return the season whose last match falls after {@code from} and up to {@code to}, or null (its champions are news) */
     public static Season endedBetween(long seed, LocalDate from, LocalDate to) {
-        for (int y : yearsOn(to, seed)) {
-            Season s = season(seed, y);
+        return endedBetween(ARGENTINA, seed, from, to);
+    }
+
+    /** @return the season of {@code league} whose last match falls in [from, to), or null */
+    public static Season endedBetween(String league, long seed, LocalDate from, LocalDate to) {
+        for (int y : yearsOn(league, to, seed)) {
+            Season s = season(league, seed, y);
             if (!s.matches().isEmpty() && !s.closing().isBefore(from) && s.closing().isBefore(to)) {
                 return s;
             }
@@ -232,7 +338,7 @@ public final class ForeignLeagues {
         return null;
     }
 
-    /** Most result lines the paper prints for the league in one week. */
+    /** Most result lines the paper prints from abroad in one week, all leagues together (W65-06). */
     public static final int PAPER_LINES = 6;
 
     /**
@@ -241,21 +347,54 @@ public final class ForeignLeagues {
      * ({@code paper_abroad_*}), filled by position.
      */
     public static List<String> weekLines(long seed, LocalDate from, LocalDate to, java.util.function.Function<String, String> text) {
+        return weekLines(List.of(ARGENTINA), seed, from, to, text);
+    }
+
+    /**
+     * W65-06: the paper's foreign column for the week [from, to) over {@code leagues}: at most {@link #PAPER_LINES}
+     * result lines in all, taken from each league in turn (so one busy league does not crowd the others out), then
+     * each league's champions in the week its season ended.
+     */
+    public static List<String> weekLines(List<String> leagues, long seed, LocalDate from, LocalDate to,
+            java.util.function.Function<String, String> text) {
+        List<List<String>> results = new ArrayList<>();
+        List<String> champions = new ArrayList<>();
+        for (String id : leagues) {
+            String league = fill(text.apply(entry(id).textKey()));
+            List<String> rows = new ArrayList<>();
+            // W65-08: a match belongs to its season (an AM/SJ season's spring matches fall in the year after its key)
+            for (int y : yearsOn(id, to, seed)) {
+                Season s = season(id, seed, y);
+                for (Result r : s.matches()) {
+                    if (rows.size() >= PAPER_LINES || r.date().isBefore(from) || !r.date().isBefore(to)) {
+                        continue;
+                    }
+                    rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
+                            r.awayGoals(), clubName(id, r.away(), y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+                }
+            }
+            results.add(rows);
+            Season ended = endedBetween(id, seed, from, to);
+            if (ended != null && ended.champion() != null) {
+                champions.add(fill(text.apply("paper_abroad_champions"), clubName(id, ended.champion(), ended.year()),
+                        league, entry(id).seasonLabel(ended.year()))
+                        + (ended.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+            }
+        }
         List<String> lines = new ArrayList<>();
-        String league = fill(text.apply("foreign_argentina_name"));
-        for (Result r : between(seed, from, to)) {
-            if (lines.size() >= PAPER_LINES) {
+        for (int i = 0; lines.size() < PAPER_LINES; i++) {
+            boolean any = false;
+            for (List<String> rows : results) {
+                if (i < rows.size() && lines.size() < PAPER_LINES) {
+                    lines.add(rows.get(i));
+                    any = true;
+                }
+            }
+            if (!any) {
                 break;
             }
-            boolean sim = season(seed, r.date().getYear()).generated();
-            lines.add(fill(text.apply("paper_abroad_row"), league, clubName(r.home(), r.date().getYear()),
-                    r.homeGoals(), r.awayGoals(), clubName(r.away(), r.date().getYear())) + (sim ? fill(text.apply("paper_abroad_sim")) : ""));
         }
-        Season ended = endedBetween(seed, from, to);
-        if (ended != null && ended.champion() != null) {
-            lines.add(fill(text.apply("paper_abroad_champions"), clubName(ended.champion(), ended.year()), league, ended.year())
-                    + (ended.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
-        }
+        lines.addAll(champions);
         return lines;
     }
 
@@ -267,54 +406,236 @@ public final class ForeignLeagues {
         return out;
     }
 
-    // ------------------------------------------------------------------------------------------------ real seasons
+    // ------------------------------------------------------------------------------------------------ one league
 
-    private static Season real(int year) {
-        List<Result> results = new ArrayList<>(REAL.get(year));
-        results.sort(Comparator.comparing(Result::date));
-        List<Result> playoffs = new ArrayList<>(REAL_PLAYOFFS.getOrDefault(year, List.of()));
-        playoffs.sort(Comparator.comparing(Result::date));
-        List<Row> rows = REAL_TABLES.getOrDefault(year, List.of());
-        List<String> clubs = new ArrayList<>();
-        for (Row r : rows) {
-            clubs.add(r.club());
-        }
-        return new Season(year, false, clubs, Collections.unmodifiableList(results), Collections.unmodifiableList(playoffs),
-                rows);
-    }
+    /** One league's sourced seasons and names (its resource, read once) and its cache of seasons. */
+    private static final class Data {
 
-    private static synchronized void load() {
-        if (loaded) {
-            return;
+        private final ForeignLeagueManifest.Entry entry;
+        private final String resource;
+        private final Map<String, String> names = new LinkedHashMap<>();
+        private final Map<String, List<NameSpan>> spans = new LinkedHashMap<>();
+        private final TreeMap<Integer, List<Result>> real = new TreeMap<>();
+        private final Map<Integer, List<Row>> realTables = new TreeMap<>();
+        private final Map<Integer, List<Result>> realPlayoffs = new TreeMap<>();
+        private boolean loaded;
+        /** the seasons made so far: {@code real:<year>} and {@code <seed>:<year>}, this league's own map */
+        private final Map<String, Season> cache = new ConcurrentHashMap<>();
+
+        Data(ForeignLeagueManifest.Entry entry) {
+            this.entry = entry;
+            this.resource = "/" + entry.resource();
         }
-        loaded = true;
-        try (InputStream in = ForeignLeagues.class.getResourceAsStream(RESOURCE)) {
-            if (in == null) {
-                Log.error(Log.DATA_LOADING, "ForeignLeagues", "no " + RESOURCE);
+
+        synchronized int lastRealYear() {
+            load();
+            // W65-07: a year with a printed table but no dated match (most early South American seasons) is real too
+            int last = entry.firstYear() - 1;
+            if (!real.isEmpty()) {
+                last = Math.max(last, real.lastKey());
+            }
+            for (int y : realTables.keySet()) {
+                last = Math.max(last, y);
+            }
+            return last;
+        }
+
+        synchronized String clubName(String id, int year) {
+            load();
+            String best = null;
+            int bestFrom = Integer.MIN_VALUE;
+            for (NameSpan s : spans.getOrDefault(id, List.of())) {
+                if (s.from() <= year && (s.to() == null || year <= s.to()) && s.from() > bestFrom) {
+                    best = s.name();
+                    bestFrom = s.from();
+                }
+            }
+            return best != null ? best : clubName(id);
+        }
+
+        synchronized String clubName(String id) {
+            load();
+            return names.getOrDefault(id, id);
+        }
+
+        Season season(long seed, int year) {
+            synchronized (this) {
+                load();
+            }
+            if (real.containsKey(year) || realTables.containsKey(year)) {
+                return cache.computeIfAbsent("real:" + year, k -> real(year));
+            }
+            if (year <= lastRealYear()) {
+                return new Season(year, false, List.of(), List.of(), List.of(), List.of());
+            }
+            String key = seed + ":" + year;
+            Season made = cache.get(key); // not computeIfAbsent: a season is made from the one before it
+            if (made == null) {
+                made = generated(seed, year);
+                cache.put(key, made);
+            }
+            return made;
+        }
+
+        private Season real(int year) {
+            List<Result> results = new ArrayList<>(real.getOrDefault(year, List.of()));
+            results.sort(Comparator.comparing(Result::date));
+            List<Result> playoffs = new ArrayList<>(realPlayoffs.getOrDefault(year, List.of()));
+            playoffs.sort(Comparator.comparing(Result::date));
+            List<Row> rows = realTables.getOrDefault(year, List.of());
+            List<String> clubs = new ArrayList<>();
+            for (Row r : rows) {
+                clubs.add(r.club());
+            }
+            if (rows.isEmpty()) { // W65-07: no printed table, the clubs of its matches (a generated season starts from them)
+                for (Result r : results) {
+                    if (!clubs.contains(r.home())) {
+                        clubs.add(r.home());
+                    }
+                    if (!clubs.contains(r.away())) {
+                        clubs.add(r.away());
+                    }
+                }
+            }
+            return new Season(year, false, clubs, Collections.unmodifiableList(results),
+                    Collections.unmodifiableList(playoffs), rows);
+        }
+
+        private void load() {
+            if (loaded) {
                 return;
             }
-            BufferedReader reader = new BufferedReader(new InputStreamReader(in, StandardCharsets.UTF_8));
-            for (String line = reader.readLine(); line != null; line = reader.readLine()) {
-                if (line.isBlank() || line.startsWith("#")) {
-                    continue;
+            loaded = true;
+            try (InputStream in = ForeignLeagues.class.getResourceAsStream(resource)) {
+                if (in == null) {
+                    Log.error(Log.DATA_LOADING, "ForeignLeagues", "no " + resource);
+                    return;
                 }
-                String[] f = line.split(",", -1);
-                switch (f[0]) {
-                case "n" -> NAMES.put(f[1], line.substring(line.indexOf(',', 2) + 1));
-                case "y" -> SPANS.computeIfAbsent(f[1], k -> new ArrayList<>()).add(new NameSpan(Integer.parseInt(f[2]),
-                        f[3].isEmpty() ? null : Integer.valueOf(f[3]), line.split(",", 5)[4]));
-                case "m" -> REAL.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>()).add(result(f));
-                case "p" -> REAL_PLAYOFFS.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>()).add(result(f));
-                case "t" -> REAL_TABLES.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>())
-                        .add(new Row(Integer.parseInt(f[2]), f[3], Integer.parseInt(f[4]), Integer.parseInt(f[5]),
-                                Integer.parseInt(f[6]), Integer.parseInt(f[7]), Integer.parseInt(f[8]),
-                                Integer.parseInt(f[9]), Integer.parseInt(f[10])));
-                default -> {
+                BufferedReader reader = new BufferedReader(new InputStreamReader(in, StandardCharsets.UTF_8));
+                for (String line = reader.readLine(); line != null; line = reader.readLine()) {
+                    if (line.isBlank() || line.startsWith("#")) {
+                        continue;
+                    }
+                    String[] f = line.split(",", -1);
+                    switch (f[0]) {
+                    case "n" -> names.put(f[1], line.substring(line.indexOf(',', 2) + 1));
+                    case "y" -> spans.computeIfAbsent(f[1], k -> new ArrayList<>()).add(new NameSpan(Integer.parseInt(f[2]),
+                            f[3].isEmpty() ? null : Integer.valueOf(f[3]), line.split(",", 5)[4]));
+                    case "m" -> real.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>()).add(result(f));
+                    case "p" -> realPlayoffs.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>()).add(result(f));
+                    case "t" -> realTables.computeIfAbsent(Integer.parseInt(f[1]), k -> new ArrayList<>())
+                            .add(new Row(Integer.parseInt(f[2]), f[3], Integer.parseInt(f[4]), Integer.parseInt(f[5]),
+                                    Integer.parseInt(f[6]), Integer.parseInt(f[7]), Integer.parseInt(f[8]),
+                                    Integer.parseInt(f[9]), Integer.parseInt(f[10])));
+                    default -> {
+                    }
+                    }
                 }
+            } catch (IOException | RuntimeException e) {
+                Log.error(Log.DATA_LOADING, "ForeignLeagues", "cannot read " + resource + ": " + e);
+            }
+            for (ForeignLeagueManifest.PoolClub c : entry.relegation().pool()) { // W65-09: the pool's own names
+                if (c.name() != null) {
+                    names.putIfAbsent(c.id(), c.name());
                 }
             }
-        } catch (IOException | RuntimeException e) {
-            Log.error(Log.DATA_LOADING, "ForeignLeagues", "cannot read " + RESOURCE + ": " + e);
+        }
+
+        /**
+         * W65-09: the swap at the end of {@code before}: its bottom {@code count} leave {@code clubs} and as many seeded
+         * picks come in from the outside clubs (the pool, then clubs relegated in earlier swaps; never one just sent
+         * down). Fewer come in (and so fewer leave) when the outside runs short; at least two members stay.
+         *
+         * @return the clubs that came in
+         */
+        private List<String> swap(long seed, Season before, List<Row> beforeRows, List<String> clubs) {
+            ForeignLeagueManifest.Relegation rel = entry.relegation();
+            int n = Math.min(rel.count(), Math.max(0, clubs.size() - 2));
+            List<String> down = new ArrayList<>();
+            for (int i = beforeRows.size() - 1; i >= 0 && down.size() < n; i--) {
+                down.add(beforeRows.get(i).club());
+            }
+            List<String> outside = new ArrayList<>();
+            for (ForeignLeagueManifest.PoolClub c : rel.pool()) {
+                if (!clubs.contains(c.id()) && !outside.contains(c.id())) {
+                    outside.add(c.id());
+                }
+            }
+            // clubs relegated in earlier swaps: members of a season since the last real one, not of the one ended
+            for (int y = Math.max(entry.firstYear(), lastRealYear()); y < before.year(); y++) {
+                for (String c : season(seed, y).clubs()) {
+                    if (!clubs.contains(c) && !outside.contains(c)) {
+                        outside.add(c);
+                    }
+                }
+            }
+            RandomSource rng = RandomSource.seeded(seed).fork(swapForkName(entry.id(), before.year()));
+            for (int i = outside.size() - 1; i > 0; i--) {
+                Collections.swap(outside, i, rng.nextInt(i + 1));
+            }
+            int moves = Math.min(down.size(), outside.size());
+            List<String> up = new ArrayList<>(outside.subList(0, moves));
+            clubs.removeAll(down.subList(0, moves));
+            clubs.addAll(up);
+            return up;
+        }
+
+        /** The members of a generated season: the clubs of the season before. */
+        private Season generated(long seed, int year) {
+            Season before = season(seed, year - 1);
+            List<String> clubs = new ArrayList<>(before.clubs());
+            RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year));
+            // strength: last season's points per game, pulled halfway to the middle (0.25..0.75)
+            Map<String, Double> strength = new LinkedHashMap<>();
+            ForeignLeagueManifest.Rules rules = entry.rules();
+            List<Row> beforeRows = before.finalRows().isEmpty()
+                    ? table(before.clubs(), before.results(), LocalDate.MAX, rules) : before.finalRows();
+            for (Row r : beforeRows) {
+                double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
+                strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
+            }
+            if (entry.relegation().swaps()) { // W65-09: the bottom clubs swap with the pool
+                for (String up : swap(seed, before, beforeRows, clubs)) {
+                    strength.put(up, PROMOTED_STRENGTH);
+                }
+            }
+            List<Result> results = new ArrayList<>();
+            int n = clubs.size();
+            if (n >= 2) {
+                // circle method, double round robin, one round a Sunday from the first one on or after 23 April
+                List<String> ring = new ArrayList<>(clubs);
+                for (int i = ring.size() - 1; i > 0; i--) { // Fisher-Yates on the season's own stream
+                    Collections.swap(ring, i, rng.nextInt(i + 1));
+                }
+                if (n % 2 == 1) {
+                    ring.add(null);
+                }
+                int m = ring.size();
+                // W65-08: the opening and round day from the manifest (CY default: the Sunday on or after 23 April)
+                LocalDate day = rules.opening(year);
+                for (int leg = 0; leg < 2; leg++) {
+                    for (int round = 0; round < m - 1; round++) {
+                        for (int i = 0; i < m / 2; i++) {
+                            String a = ring.get(i);
+                            String b = ring.get(m - 1 - i);
+                            if (a == null || b == null) {
+                                continue;
+                            }
+                            boolean flip = ((round + i) % 2 == 0) == (leg == 0);
+                            String home = flip ? a : b;
+                            String away = flip ? b : a;
+                            double sh = strength.getOrDefault(home, 0.5);
+                            double sa = strength.getOrDefault(away, 0.5);
+                            results.add(new Result(day, home, away,
+                                    goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
+                        }
+                        day = day.plusWeeks(1);
+                        ring.add(1, ring.remove(m - 1));
+                    }
+                }
+            }
+            List<Row> rows = table(clubs, results, LocalDate.MAX, rules);
+            return new Season(year, true, clubs, Collections.unmodifiableList(results), List.of(), rows);
         }
     }
 
@@ -324,55 +645,18 @@ public final class ForeignLeagues {
 
     // ------------------------------------------------------------------------------------------------ generated
 
-    /** The members of a generated season: the clubs of the season before. */
-    private static Season generated(long seed, int year) {
-        Season before = season(seed, year - 1);
-        List<String> clubs = new ArrayList<>(before.clubs());
-        RandomSource rng = RandomSource.seeded(seed).fork("foreign:" + ARGENTINA + ":" + year);
-        // strength: last season's points per game, pulled halfway to the middle (0.25..0.75)
-        Map<String, Double> strength = new LinkedHashMap<>();
-        for (Row r : before.finalRows().isEmpty() ? table(before.clubs(), before.results(), LocalDate.MAX)
-                : before.finalRows()) {
-            double ppg = r.played() == 0 ? 1.0 : r.points() / (2.0 * r.played());
-            strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
-        }
-        List<Result> results = new ArrayList<>();
-        int n = clubs.size();
-        if (n >= 2) {
-            // circle method, double round robin, one round a Sunday from the first one on or after 23 April
-            List<String> ring = new ArrayList<>(clubs);
-            for (int i = ring.size() - 1; i > 0; i--) { // Fisher-Yates on the season's own stream
-                Collections.swap(ring, i, rng.nextInt(i + 1));
-            }
-            if (n % 2 == 1) {
-                ring.add(null);
-            }
-            int m = ring.size();
-            LocalDate day = LocalDate.of(year, 4, 23).with(java.time.temporal.TemporalAdjusters.nextOrSame(DayOfWeek.SUNDAY));
-            for (int leg = 0; leg < 2; leg++) {
-                for (int round = 0; round < m - 1; round++) {
-                    for (int i = 0; i < m / 2; i++) {
-                        String a = ring.get(i);
-                        String b = ring.get(m - 1 - i);
-                        if (a == null || b == null) {
-                            continue;
-                        }
-                        boolean flip = ((round + i) % 2 == 0) == (leg == 0);
-                        String home = flip ? a : b;
-                        String away = flip ? b : a;
-                        double sh = strength.getOrDefault(home, 0.5);
-                        double sa = strength.getOrDefault(away, 0.5);
-                        results.add(new Result(day, home, away,
-                                goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
-                    }
-                    day = day.plusWeeks(1);
-                    ring.add(1, ring.remove(m - 1));
-                }
-            }
-        }
-        List<Row> rows = table(clubs, results, LocalDate.MAX);
-        return new Season(year, true, clubs, Collections.unmodifiableList(results), List.of(), rows);
+    /** @return the RNG fork of a generated season: {@code foreign:<league>:<year>} (Argentina's name since ARG-AI) */
+    static String forkName(String league, int year) {
+        return "foreign:" + league + ":" + year;
     }
+
+    /** W65-09: the RNG fork of the swap at the end of a season: {@code world:swap:<league>:<year ended>} */
+    static String swapForkName(String league, int year) {
+        return "world:swap:" + league + ":" + year;
+    }
+
+    /** W65-09: the strength of a club come up from the pool, below the middle ({@code placeholder}, D30) */
+    static final double PROMOTED_STRENGTH = 0.35;
 
     /** Poisson goals (Knuth), the mean kept above a floor so no side is shut out for ever. */
     private static int goals(RandomSource rng, double mean) {
@@ -390,6 +674,17 @@ public final class ForeignLeagues {
 
     /** The table of the matches up to {@code today}: points (2 a win, 1 a draw), then goal average, goals for, name. */
     public static List<Row> table(List<String> clubs, List<Result> results, LocalDate today) {
+        return table(clubs, results, today, DEFAULT_RULES);
+    }
+
+    /** ARG-AI's table rules: 2 points a win, 1 a draw, goal average. */
+    private static final ForeignLeagueManifest.Rules DEFAULT_RULES = ForeignLeagueManifest.Rules.defaults(ForeignLeagueManifest.CY);
+
+    /**
+     * W65-08: the table of the matches up to {@code today} by a league's rules: points (its win and draw), then goal
+     * average or goal difference (its tie-break), goals for, name.
+     */
+    public static List<Row> table(List<String> clubs, List<Result> results, LocalDate today, ForeignLeagueManifest.Rules rules) {
         Map<String, int[]> t = new LinkedHashMap<>(); // p w d l gf ga
         for (String c : clubs) {
             t.put(c, new int[6]);
@@ -419,15 +714,15 @@ public final class ForeignLeagues {
         }
         List<Map.Entry<String, int[]>> list = new ArrayList<>(t.entrySet());
         list.sort(Comparator
-                .comparingInt((Map.Entry<String, int[]> e) -> -(2 * e.getValue()[1] + e.getValue()[2]))
-                .thenComparingDouble(e -> -average(e.getValue()))
+                .comparingInt((Map.Entry<String, int[]> e) -> -rules.points(e.getValue()[1], e.getValue()[2]))
+                .thenComparingDouble(e -> rules.goalDifference() ? -(e.getValue()[4] - e.getValue()[5]) : -average(e.getValue()))
                 .thenComparingInt(e -> -e.getValue()[4])
                 .thenComparing(Map.Entry::getKey));
         List<Row> out = new ArrayList<>();
         int pos = 0;
         for (Map.Entry<String, int[]> e : list) {
             int[] v = e.getValue();
-            out.add(new Row(++pos, e.getKey(), v[0], v[1], v[2], v[3], v[4], v[5], 2 * v[1] + v[2]));
+            out.add(new Row(++pos, e.getKey(), v[0], v[1], v[2], v[3], v[4], v[5], rules.points(v[1], v[2])));
         }
         return out;
     }

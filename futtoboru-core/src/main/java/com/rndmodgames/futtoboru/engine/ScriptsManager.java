@@ -58,7 +58,7 @@ public class ScriptsManager {
     }
     
     /** Before 1981 the League gave two points for a win (three from 1981-82, goal difference from 1976-77). */
-    static final int MODERN_POINTS_YEAR = 1981;
+    static final int MODERN_POINTS_YEAR = com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS_YEAR;
 
     /**
      * G-11 / START-89: a League's points and tie-break: the era profile's for a historical start (2-1-0 and goal
@@ -74,8 +74,10 @@ public class ScriptsManager {
         if (startDate != null && startDate.getYear() < MODERN_POINTS_YEAR) {
             Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
                     + startDate.getYear() + ")");
-            return com.rndmodgames.futtoboru.data.CompetitionRules.fromEra(
-                    com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), scope));
+            // C2-06: the competition's dated `table` block (era-led for the League), the era's rules without one
+            return com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(startDate.toLocalDate(), scope,
+                    com.rndmodgames.futtoboru.data.CompetitionRules.fromEra(
+                            com.rndmodgames.futtoboru.engine.era.EraRules.at(startDate.toLocalDate(), scope)));
         }
         Log.info(Log.ENGINE_SCRIPTS, "Assigned DEFAULT competition rules to league");
         return com.rndmodgames.futtoboru.data.CompetitionRules.createDefaultRules();
@@ -328,10 +330,13 @@ public class ScriptsManager {
         }
         // ALL-01a: the league's stable data id (its competition record's), and the one-league rule for its clubs
         league.setDataId(leagueCompetition.getDataId());
-        // FIX-DIV3: a Football League competition's declared level (the Third Division sections 3); other pyramids
-        // (the Scottish League) and records without one keep the old default
-        Integer level = com.rndmodgames.futtoboru.engine.season.Leagues.dataLevel(league.getDataId());
-        if (level != null) {
+        // FIX-DIV3 / C2-05a: the league's pyramid, and its stored level when its competition record declares one
+        // (the Third Division sections 3); the top, the Second Division (Leagues.levelOf reads the pyramid) and a
+        // league outside every pyramid (the Scottish League) store none, as before (ClubStature reads the stored one)
+        league.setPyramidId(com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOfDivision(league.getDataId()));
+        Integer level = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidLevel(league.getDataId());
+        com.rndmodgames.futtoboru.system.data.GameData gameData = DatabaseLoader.getInstance().getGameData();
+        if (level != null && gameData != null && gameData.competitionLevel(league.getDataId()) != null) {
             league.setLevel(level);
         }
         for (Club club : league.getLeagueClubs()) {
@@ -581,7 +586,8 @@ public class ScriptsManager {
                     Log.info(Log.ENGINE_SCRIPTS, "Fixtures status: " + (fixtures != null ? "NOT NULL" : "NULL") + 
                                      ", Size: " + (fixtures != null ? fixtures.size() : 0));
                     
-                    if (fixtures != null && fixtures.size() > 0) {
+                    // FIX-ARG-WORLD: only a league of the player's club or of his club's country stops time for its draw
+                    if (fixtures != null && fixtures.size() > 0 && leagueDrawConcernsPlayer(currentGame, league)) {
                         Log.info(Log.ENGINE_SCRIPTS, "Calling createLeagueDrawMessage()...");
                         com.rndmodgames.futtoboru.data.Message drawMessage = 
                             messageManager.createLeagueDrawMessage(league);
@@ -643,6 +649,31 @@ public class ScriptsManager {
             Log.error(Log.ENGINE_SCRIPTS, e);
             Log.error(Log.ENGINE_SCRIPTS, "ScriptsManager", "Error creating messages", e);
         }
+    }
+
+    /**
+     * FIX-ARG-WORLD: true when a new league's draw is the player's business: his club plays in it, or it is played in
+     * his club's country (his own country without a club). Unknown country on either side: true, as before.
+     */
+    static boolean leagueDrawConcernsPlayer(com.rndmodgames.futtoboru.system.SaveGame game, League league) {
+        if (game == null || league == null) {
+            return true;
+        }
+        Club club = game.getCurrentClub();
+        if (club != null && league.getLeagueClubs() != null) {
+            for (Club c : league.getLeagueClubs()) {
+                if (c != null && c.getId() != null && c.getId().equals(club.getId())) {
+                    return true;
+                }
+            }
+        }
+        com.rndmodgames.futtoboru.data.Country country = club != null ? club.getCountry()
+                : game.getOwner() != null ? game.getOwner().getCurrentCountry() : null;
+        String leagueCountry = league.getCountryDataId();
+        if (country == null || country.getDataId() == null || leagueCountry == null) {
+            return true;
+        }
+        return leagueCountry.equals(country.getDataId());
     }
 
     /**

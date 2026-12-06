@@ -21,7 +21,17 @@ public class Country implements Serializable {
     private Continent continent;
     
     private Boolean defaultCountry;
-    
+    // ARG-PLAY-4 (D71 Q3): the country's own money; null = pounds sterling
+    private Currency currency;
+
+    // W65-01: names by date (West Germany 1949-1990...); null or empty = commonName always
+    private java.util.List<com.rndmodgames.futtoboru.system.data.CountryName> nameHistory;
+
+    // W65-02: a dated state (yyyy[-mm[-dd]], null = always) and the data ids of the states that followed it
+    private String from;
+    private String until;
+    private java.util.List<String> successors;
+
     private League lowestActiveLeague;
     private League lowestAvailableLeague;
     
@@ -90,6 +100,64 @@ public class Country implements Serializable {
     public String toString() {
         
         return commonName;
+    }
+
+    /** ARG-PLAY-4: the country's own money, or null for pounds sterling */
+    public Currency getCurrency() {
+        return currency;
+    }
+
+    public void setCurrency(Currency currency) {
+        this.currency = currency;
+    }
+
+    public void setNameHistory(java.util.List<com.rndmodgames.futtoboru.system.data.CountryName> nameHistory) {
+        this.nameHistory = nameHistory;
+    }
+
+    /** W65-01: the name the country bore on a day (yyyy[-mm[-dd]]), else its common name */
+    public String getNameOn(String day) {
+        return com.rndmodgames.futtoboru.system.data.CountryName.nameOn(nameHistory, day, commonName);
+    }
+
+    /** W65-01: the name the country bore on a day, else its common name */
+    public String getNameOn(java.time.LocalDate day) {
+        return day == null ? commonName : getNameOn(day.toString());
+    }
+
+    /** W65-02: the first day of the state, or null when it always existed */
+    public String getFrom() {
+        return from;
+    }
+
+    /** W65-02: the last day of the state, or null when it still exists */
+    public String getUntil() {
+        return until;
+    }
+
+    public void setDates(String from, String until) {
+        this.from = from;
+        this.until = until;
+    }
+
+    /** W65-02: the data ids of the states that followed this one (never null) */
+    public java.util.List<String> getSuccessors() {
+        return successors == null ? java.util.Collections.<String>emptyList() : successors;
+    }
+
+    public void setSuccessors(java.util.List<String> successors) {
+        this.successors = successors;
+    }
+
+    /** W65-02: true when the state existed on the day (yyyy[-mm[-dd]]; a partial {@code until} covers its year/month) */
+    public boolean existsOn(String day) {
+        return day == null || (from == null || from.compareTo(day) <= 0)
+                && (until == null || day.compareTo(until) <= 0 || day.startsWith(until));
+    }
+
+    /** W65-02: true when the state existed on the day */
+    public boolean existsOn(java.time.LocalDate day) {
+        return day == null || existsOn(day.toString());
     }
 
     public String getDataId() {

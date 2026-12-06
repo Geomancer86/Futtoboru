@@ -109,7 +109,8 @@ class SeasonTwoScreensTest extends SaveScreenHarness {
         if (!bad.isEmpty()) {
             fail(where + ": raw keys " + bad);
         }
-        String live = liveText(stage().getRoot());
+        // a tenure that began then ("2 season(s), 1888-89 to now", the committee's members) names it by design
+        String live = liveText(stage().getRoot()).replace("1888-89 to now", "");
         if (stale && live.contains("1888-89") && id != GameScreenId.HISTORY && id != GameScreenId.SEASON_PAGE
                 && id != GameScreenId.INBOX && id != GameScreenId.LEAGUE_DETAIL /* its Past champions rows name 1888-89 by design */) {
             stale1888.add(where + ": 1888-89 text in season two:\n" + lines(live, "1888-89"));

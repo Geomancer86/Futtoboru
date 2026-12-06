@@ -154,18 +154,18 @@ class ThirdDivisionTests extends BaseTest {
 
     @Test
     void theSectionsTakeLevelThreeAndScotlandKeepsItsOwn() {
-        assertEquals(3, Leagues.dataLevel(NORTH));
-        assertEquals(3, Leagues.dataLevel(SOUTH));
-        assertEquals(3, Leagues.dataLevel(ThirdDivision.PREFIX));
-        assertNull(Leagues.dataLevel("scottish-league"), "another pyramid's top level is not the League's");
-        assertNull(Leagues.dataLevel(Leagues.FOOTBALL_LEAGUE));
+        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(NORTH));
+        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(SOUTH));
+        assertEquals(Integer.valueOf(3), Leagues.pyramidLevel(ThirdDivision.PREFIX));
+        assertEquals(Integer.valueOf(1), Leagues.pyramidLevel("scottish-league"), "C2-17: the top of its own pyramid, scotland-sl");
+        assertEquals(Integer.valueOf(1), Leagues.pyramidLevel(Leagues.FOOTBALL_LEAGUE)); // C2-05a: the top of england-fl
         EngineTestWorld w = new EngineTestWorld(new Futtoboru(3), 2);
         League north = new League();
         north.setDataId(NORTH);
         League scots = new League();
         scots.setDataId("scottish-league");
         assertEquals(3, Leagues.levelOf(w.game, north), "a save made before levels came from data");
-        assertEquals(2, Leagues.levelOf(w.game, scots), "as before");
+        assertEquals(1, Leagues.levelOf(w.game, scots), "C2-17: level 1 of scotland-sl, not England's level 2");
         League second = new League();
         second.setDataId(SecondDivision.DATA_ID);
         second.setLevel(2);

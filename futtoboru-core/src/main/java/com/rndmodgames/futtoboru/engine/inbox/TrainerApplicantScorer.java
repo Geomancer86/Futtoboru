@@ -120,12 +120,17 @@ final class TrainerApplicantScorer implements InboxDelegate.OptionScorer {
             return out;
         }
         float minutes = (float) w("interviewMinutes", 30);
+        // MGR-05: a top post that holds the staff power engages without a vote
+        boolean alone = com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(game, club,
+                com.rndmodgames.futtoboru.engine.club.ClubPowers.STAFF);
         for (int i = 0; i < s.getApplicants().size(); i++) {
             Long id = s.getApplicants().get(i);
             Person man = personById(game, id);
             int ask = i < s.getAsks().size() && s.getAsks().get(i) != null ? s.getAsks().get(i) : 0;
             if (man == null || man.getCurrentClubId() != null || s.getVoted().contains(id)
-                    || !Committee.previewWage(game, club, Shortlists.pounds(ask), false).approved()) {
+                    || !alone && !Committee.previewWage(game, club,
+                            com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(ask)), false)
+                            .approved()) {
                 continue;
             }
             Range r = DelegateEyes.trainerSkill(root, delegate, man, TrainerHiring.skillOf(man), minutes);

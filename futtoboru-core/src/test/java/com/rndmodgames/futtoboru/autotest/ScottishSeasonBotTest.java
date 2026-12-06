@@ -46,11 +46,39 @@ class ScottishSeasonBotTest extends BaseTest {
     // already gives the first two (England's own run moved after the PACK-91 pin: its 1890 Alliance elects five, 7 -> 12
     // clubs, so 1890-91 has 132 + 132 + 56 Irish League fixtures); PACK-89 leaves them bit-identical. Only the reported
     // 1891 digest moves (develop 3a454d7bf: b9b9a374d0029b1e/1771): the league-less Scots join the AI friendlies
-    static final String ENGLAND_TO_FOUNDING = "f2555e3ddc76ddc0/1102";
+    // SCO-CUP re-pin (was f2555e3ddc76ddc0/1102): develop a9b868f21 alone, without SCO-CUP, already gives
+    // 27d3f122a5b955d0/1387 (run in a detached develop worktree with this test): England's run before May 1890 moved on
+    // develop after the PACK-89 pin (1102 -> 1387 English matches to 29 Apr 1890), not with the Scottish Cup, which
+    // leaves it bit-identical (it joins the game on 30 April 1890 and draws nothing before)
+    // SCOT-PLAY-2 sync re-pin (was 27d3f122a5b955d0/1387): plain develop 4c7ab8ec5 alone already gives
+    // 98c22c79860e94d8/1393 (run in a detached develop worktree): the WS money merges (ECO-06/08/11, FIX-ECORATE) moved
+    // England's run before May 1890; SCOT-PLAY-2 leaves it bit-identical (the same digest on this branch)
+    static final String ENGLAND_TO_FOUNDING = "98c22c79860e94d8/1393";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
-    static final String ENGLAND_FIXTURES_1890 = "fb350ad15cb33c32/320";
+    // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
+    // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
+    // SCOT-PLAY-2 sync re-pin (was e4279acf781f85a3/320): develop 4c7ab8ec5 alone gives 892604faf2963177/320 (WS
+    // money merges); on top of it SCOT-PLAY-2 gives 0b7831521354db92/320, on purpose: from 30 April 1890 the Scots are
+    // amateur and English AI clubs go north at the amateur rate, paying journeys and Scots' wages, so English clubs'
+    // means and squads before the 1890 elections and fixture draw differ (still 320 fixtures)
+    static final String ENGLAND_FIXTURES_1890 = "0b7831521354db92/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
-    static final String ENGLAND_TO_1891 = "ca3b9ae18f857fb1/1776";
+    // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
+    // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
+    // friendlies and later results after the founding move; no FA Cup or League rule reads the Scottish Cup
+    // SCOT-PLAY-2 re-pin (reported only; was 41e47e89a9fb9bd5/2375): the Scots now enter under the SFA's amateur rule
+    // (DatabaseLoader.entersLater), so from 30 April 1890 their clubs pay no wages, book men's expenses, take the
+    // under-the-table lever and its verdicts, and England goes north at the amateur rate: shared streams after the
+    // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
+    // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
+    static final String ENGLAND_TO_1891 = "5ed0bfc4f33d7662/2378";
+    /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
+    // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
+    // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
+    // ties (33 played, fewer replays)
+    // SCOT-PLAY-2 sync re-pin (was cbc0d79509064df8/33): the WS money merges moved the whole run before the founding
+    // (see ENGLAND_TO_FOUNDING), so every stream after it draws differently; 36 ties
+    static final String SCOTTISH_CUP_1891 = "ab8081e6d68ae857/36";
 
     @AfterAll
     static void finish() {
@@ -84,10 +112,16 @@ class ScottishSeasonBotTest extends BaseTest {
                 + fixtures + ", to 30 Apr 1891 " + to1891 + (to1891.equals(ENGLAND_TO_1891) ? " (unchanged)"
                         : " (moved since the founding)"));
 
+        // England first: the proof that the Scots (their League, their cup) leave England's run as it was
+        String digests = " (to founding " + toFounding + ", fixtures 1890-91 " + fixtures + ", to 1891 " + to1891 + ")";
+        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical" + digests);
+        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same" + digests);
         assertEquals(LocalDate.of(1890, 4, 30), founded[0], "founded on its day");
         League sl = Leagues.byDataId(g, "scottish-league");
         assertNotNull(sl);
-        assertEquals(11, sl.getLeagueClubs().size());
+        // SCO-CUP (D31 fix): PROMO-91's roll call (1 June 1891) makes 1891-92 a League of 12 (Clyde and Leith Athletic
+        // elected, Cowlairs out): the 1890-91 checks below read the first season's eleven, not today's members
+        assertEquals(12, sl.getLeagueClubs().size(), "1891-92's sourced members");
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues");
 
         CompetitionEdition first = edition(sl, "1890-91");
@@ -95,7 +129,9 @@ class ScottishSeasonBotTest extends BaseTest {
         assertEquals(11, first.getFinalStandings().size(), "the final table");
         assertNotNull(first.getChampionsId(), "a champion");
         Set<Long> ids = new HashSet<>();
-        for (Club c : sl.getLeagueClubs()) {
+        assertEquals(11, first.getParticipantClubsIds().size(), "the eleven founders played 1890-91");
+        for (Long id : first.getParticipantClubsIds()) {
+            Club c = g.getClubById(id);
             int games = 0;
             for (Match m : c.getPlayedMatches()) {
                 if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH
@@ -106,14 +142,16 @@ class ScottishSeasonBotTest extends BaseTest {
                 }
             }
             assertEquals(20, games, c.getName() + " played 20 League matches");
-            assertEquals(0, (int) c.getMatchesPlayed(), c.getName() + ": the table was reset for 1891-92");
+            if (Leagues.lists(sl, c)) { // Cowlairs left at the roll call
+                assertEquals(0, (int) c.getMatchesPlayed(), c.getName() + ": the table was reset for 1891-92");
+            }
         }
         assertEquals(110, ids.size(), "every fixture played once");
 
         assertEquals(LocalDate.of(1891, 6, 1), nextSeason[0], "the next season on Scotland's rollover day");
         CompetitionEdition second = edition(sl, "1891-92");
         assertEquals(SeasonCalendar.forSeason(1891, "scotland").leagueOpening(), second.getStartDate().toLocalDate());
-        assertEquals(11, second.getParticipantClubsIds().size());
+        assertEquals(12, second.getParticipantClubsIds().size(), "PROMO-91: 1891-92's twelve");
 
         // PACK-89 re-pin: a Scot plays only in a Scottish cup (the Glasgow and East of Scotland charity cups), and the
         // Scottish clubs outside the League do enter them; no Scot is ever in an English cup
@@ -132,13 +170,75 @@ class ScottishSeasonBotTest extends BaseTest {
                 scottishCupPlayed |= scots;
             }
         }
-        assertTrue(scottishCupPlayed, "a Scottish charity cup was held in May 1891");
-        CompetitionEdition fl90 = edition(Leagues.footballLeague(g), "1890-91");
+        assertTrue(scottishCupPlayed, "a Scottish cup was held (the Scottish Cup, the charity cups of May 1891)");
+
+        // SCO-CUP: the 1890-91 Scottish Cup, AI only, on Scotland's calendar: drawn, replayed, won
+        Competition sc = null;
+        for (Competition cup : g.getAllCups()) {
+            sc = "scottish-cup".equals(cup.getDataId()) ? cup : sc;
+        }
+        assertNotNull(sc, "the Scottish Cup joined the game");
+        CompetitionEdition sc90 = null;
+        for (CompetitionEdition e : sc.getEditions()) {
+            sc90 = "Scottish Cup 1890-91".equals(e.getName()) ? e : sc90;
+        }
+        assertNotNull(sc90, "the 1890-91 Scottish Cup");
+        assertTrue(sc90.getParticipantClubsIds().size() >= 28, "Scotland's clubs enter: " + sc90.getParticipantClubsIds().size());
+        assertNotNull(sc90.getChampionsId(), "a winner");
+        assertNotNull(sc90.getRunnersUpId(), "a runner-up");
+        java.util.Map<Long, Match> ties = new java.util.TreeMap<>();
+        for (Club c : g.getAllClubs()) {
+            for (Match m : c.getPlayedMatches()) {
+                if (sc90.getId().equals(m.getCompetitionEditionId())) {
+                    ties.put(m.getId(), m);
+                }
+            }
+        }
+        int finalRound = 0;
+        for (Match m : ties.values()) {
+            finalRound = Math.max(finalRound, m.getRound());
+            assertTrue(m.getHomeGoals() != null && m.getAwayGoals() != null, "played");
+            assertFalse(m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1890, 11, 15)), "not before round 1");
+        }
+        int replays = 0;
+        for (Match m : ties.values()) {
+            boolean replay = m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+            replays += replay ? 1 : 0;
+            if (m.getHomeGoals().equals(m.getAwayGoals()) && !replay) {
+                boolean replayed = false;
+                for (Match r : ties.values()) {
+                    replayed |= m.getId().equals(r.getParentMatch1Id());
+                }
+                assertTrue(replayed, "a drawn tie is replayed: " + m.getBracketPath());
+            }
+        }
+        LocalDate finalDay = null;
+        for (Match m : ties.values()) {
+            if (m.getRound() == finalRound && !(m.getBracketPath() != null && m.getBracketPath().endsWith("R"))) {
+                finalDay = m.getMatchDateTime().toLocalDate();
+            }
+        }
+        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final on Scotland's calendar day");
+        String scottishCup = EnglandDigest.sha(scottishCupLines(g, ties.values()));
+        Log.info(Log.ENGINE_GAME, "SCO-CUP 1890-91: " + ties.size() + " ties, " + replays + " replays, won by "
+                + g.getClubById(sc90.getChampionsId()).getName() + "; digest " + scottishCup);
+        CompetitionEdition fl90 = edition(Leagues.topOf(g, Leagues.ENGLAND_FL), "1890-91");
         assertNotNull(fl90);
         assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");
 
-        assertEquals(ENGLAND_TO_FOUNDING, toFounding, "England to the founding day is bit-identical");
-        assertEquals(ENGLAND_FIXTURES_1890, fixtures, "England's 1890-91 League fixtures are the same");
+        assertEquals(SCOTTISH_CUP_1891, scottishCup, "the seeded 1890-91 Scottish Cup (England to 30 Apr 1891: " + to1891 + ")");
+    }
+
+    /** SCO-CUP: the played ties of an edition, one line each (date, clubs by data id, score, round, path) */
+    static java.util.List<String> scottishCupLines(SaveGame g, java.util.Collection<Match> ties) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        for (Match m : ties) {
+            out.add(m.getMatchDateTime() + " " + g.getClubById(m.getHomeClubId()).getDataId() + " "
+                    + g.getClubById(m.getAwayClubId()).getDataId() + " " + m.getHomeGoals() + "-" + m.getAwayGoals()
+                    + " R" + m.getRound() + " " + m.getBracketPath());
+        }
+        java.util.Collections.sort(out);
+        return out;
     }
 
     static CompetitionEdition edition(League league, String label) {
