@@ -516,6 +516,13 @@ spell never starts before the body's founding day, spells in one body run oldest
 `until` covers its year or month), and they lie inside the country's own `from`/`until`. Lookup:
 `engine/era/Bodies.memberOn(country, body, day)`; nothing in gameplay reads it yet (CONT-xx will).
 
+W65-04: `era/bodies.json` holds FIFA (`kind: world`), CONMEBOL, UEFA and CONCACAF (`kind: confederation`) and the
+associations of T1/T2 plus the Irish, Welsh, CONMEBOL and Mexican ones (`kind: national`). An association's
+FIFA/confederation `parents` are its country's `memberships` as full dates (`until` exclusive), clipped to the body's
+life (FFF from 1919, `dfb` 1900-1940, `dfb-1950` for West Germany); the world body's `members` mirror them seat for
+seat (`tools/data/test_world_bodies.py`). Powers sit on T2 bodies only; none meets. A body may carry `nameHistory`
+(`{from, until?, name}`, the country rule): the `aafl` is today's AFA (`LivingHistoryData.nameOn`).
+
 ## Competitions v2: pyramids, format blocks, qualification (C2-01, D73)
 Schema only ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); the core files ship empty and nothing in the game
 reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key

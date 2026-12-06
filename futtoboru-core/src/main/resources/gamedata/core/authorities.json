@@ -465,7 +465,7 @@
       "https://en.wikipedia.org/wiki/Argentine_Football_Association",
       "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names not stored). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
+    "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names dated on the era body `aafl`, W65-04). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
   },
   {
     "id": "conmebol",
