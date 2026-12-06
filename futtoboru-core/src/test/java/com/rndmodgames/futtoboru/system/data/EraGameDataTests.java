@@ -126,8 +126,11 @@ class EraGameDataTests {
             if (e.effects().isEmpty() || !e.effective().isAfter(p.baselineDate())) {
                 continue; // news only, or folded into the baseline
             }
-            EraProfile.Resolved before = p.at(e.effective().minusDays(1));
-            EraProfile.Resolved on = p.at(e.effective());
+            // FIX-RED508: a one-scope event is read in its scope (afa-1946/figc-1946, fa-1955/league-1956 share a param)
+            String country = e.countries().size() == 1 ? e.countries().get(0) : null;
+            String competition = e.competitions().size() == 1 ? e.competitions().get(0) : null;
+            EraProfile.Resolved before = p.at(e.effective().minusDays(1), country, competition);
+            EraProfile.Resolved on = p.at(e.effective(), country, competition);
             assertFalse(before.appliedEvents().contains(e.id()), e.id() + " applied the day before");
             assertTrue(on.appliedEvents().contains(e.id()), e.id() + " not applied on its date");
             boolean changed = false;

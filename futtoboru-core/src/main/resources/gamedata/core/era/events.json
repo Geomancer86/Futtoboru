@@ -2136,7 +2136,7 @@
     },
     "confidence": "placeholder",
     "activation": "E",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/1963%E2%80%9364_Serie_A"
     ],
@@ -2248,7 +2248,7 @@
     },
     "confidence": "placeholder",
     "activation": "Q",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Ball_(association_football)"
     ],
@@ -2335,7 +2335,7 @@
     },
     "confidence": "placeholder",
     "activation": "Q",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Floodlight"
     ],
@@ -2365,7 +2365,7 @@
     },
     "confidence": "verified",
     "activation": "Q",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Floodlight",
       "https://en.wikipedia.org/wiki/Fratton_Park"
@@ -2690,7 +2690,7 @@
     },
     "confidence": "placeholder",
     "activation": "Q",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Transfer_window"
     ],
@@ -2895,7 +2895,7 @@
     },
     "confidence": "placeholder",
     "activation": "Q",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Loan_(association_football)"
     ],
