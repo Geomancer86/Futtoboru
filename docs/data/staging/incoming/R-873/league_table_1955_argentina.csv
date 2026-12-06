@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1955,1,river-plate-buenos-aires,30,18,9,3,53,35,45,champions,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,2,racing-club-avellaneda,30,14,10,6,50,32,38,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,3,boca-juniors,30,14,9,7,51,36,37,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,4,club-atletico-independiente,30,14,8,8,48,31,36,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,5,club-atletico-lanus,30,13,8,9,49,41,34,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,6,club-atletico-tigre,30,12,6,12,47,54,30,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,7,ferro-carril-oeste,30,10,9,11,39,43,29,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,8,san-lorenzo-de-almagro,30,8,12,10,41,43,28,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,9,club-atletico-huracan,30,10,7,13,52,44,27,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,10,gimnasia-y-esgrima-la-plata,30,10,7,13,48,46,27,printed without a position,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,11,velez-sarsfield,30,11,5,14,39,55,27,printed without a position,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,12,chacarita-juniors,30,9,8,13,46,49,26,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,13,newells-old-boys,30,8,9,13,42,55,25,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,14,estudiantes-la-plata,30,9,7,14,39,52,25,printed without a position,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,15,rosario-central,30,9,6,15,46,57,24,,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1955,16,platense,30,6,10,14,35,52,22,relegated,SRC:https://www.rsssf.org/tablesa/arg55.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html

@@ -1,0 +1,31 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "newells-old-boys"
+    ],
+    "reason": "The printed table counts the 29 Nov 1952 Newell's Old Boys v River Plate match, suspended at 60 minutes with the printed score 0-1 and the points awarded to River Plate, as a result: River Plate 30 played, 17 W, 65 GF, 40 points (rows without it: 29, 16, 64, 38) and Newell's 30 played, 13 L, 55 GA (rows: 29, 12, 54). The row has no goals (decided on points); the printed 0-1 is in its note. Otherwise the table equals the rows for every club.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg52.html",
+      "https://www.rsssf.org/tablesa/arghist-pro1950s.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1955",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "san-lorenzo-de-almagro",
+      "estudiantes-la-plata"
+    ],
+    "reason": "Two matches were abandoned (Estudiantes v River Plate on 13 Nov at 1-2 in 82 minutes; San Lorenzo v River Plate on 27 Nov at 0-1 in 45 minutes) and each is followed by a row printed as awarded with the same score (1-2, undated; 0-1, 7 Dec). Those rows have no goals here and the credited side is not printed. The printed table counts both with the printed scores: River Plate 30 played, 18 W, 53 GF, 35 GA, 45 points (rows without them: 28, 16, 50, 34, 41), San Lorenzo 30 played, 10 L, 43 GA (rows: 29, 9, 42) and Estudiantes 30 played, 14 L, 39 GF, 52 GA (rows: 29, 13, 38, 50). The 7 Aug River Plate v San Lorenzo match abandoned at 0-0 after 3 minutes has its continuation of 10 Aug (4-2) as the scored row. Otherwise the table equals the rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg55.html",
+      "https://www.rsssf.org/tablesa/arghist-pro1950s.html"
+    ]
+  }
+]
