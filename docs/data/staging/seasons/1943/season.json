@@ -10,7 +10,10 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -88,6 +91,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1943, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile43.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile43.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile43.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1943, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1943, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1943, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -181,6 +259,67 @@
         "http://www.rsssfbrasil.com/tablessz/sp1943.htm"
       ],
       "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sao-paulo-futebol-clube. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1943",
+      "competition": "chilean-primera-division",
+      "name": "1943 Campeonato Oficial (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "union-espanola",
+        "colo-colo",
+        "magallanes",
+        "green-cross-santiago",
+        "universidad-catolica",
+        "santiago-morning",
+        "badminton-santiago",
+        "universidad-de-chile",
+        "audax-italiano",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile43.html"
+      ],
+      "notes": "R-868: 10 clubs, 18 rounds, 89 rows from RSSSF (no dates). Union Espanola champions. The round-17 list prints Santiago Morning in two matches and Badminton in none (Audax Italiano 3-4 Santiago Morning): that match is not staged; Audax Italiano and Badminton show 17 played in the rows against 18 printed (the missing match fits Audax Italiano 3-4 Badminton, not staged as unprinted). Campeonato de Apertura (Santiago Morning 4-3 Audax Italiano in the final) not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1943",
+      "competition": "peruvian-primera-division",
+      "name": "1943 Peruvian Primera Division",
+      "participants": [
+        "deportivo-municipal-lima",
+        "alianza-lima",
+        "sport-boys",
+        "sporting-tabaco-lima",
+        "atletico-chalaco",
+        "universitario-de-deportes",
+        "sucre-fbc-lima",
+        "centro-iqueno-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows from the home-by-away grid (no rounds or dates). Deportivo Municipal champions; the table equals the rows for every club. Points as printed (2 a win, 1 a draw). Centro Iqueno (last) won the promotion playoff v Telmo Carbajo (1-4 and 4-0, June 1944, not staged)."
+    },
+    {
+      "id": "paraguayan-primera-division-1943",
+      "competition": "paraguayan-primera-division",
+      "name": "1943 Paraguayan Primera Division",
+      "participants": [
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "sol-de-america-asuncion",
+        "guarani-asuncion",
+        "cerro-porteno",
+        "nacional-asuncion",
+        "presidente-hayes-asuncion",
+        "atlantida-sport-club-asuncion",
+        "river-plate-asuncion",
+        "sportivo-luqueno"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-868: 10 clubs, points table as printed (only Libertad has W/D/L, 14-3-1). Libertad champions (ABC Color table); the page adds that ABC Color's records differ for other clubs. Libertad's only loss was Presidente Hayes 2-1 Libertad (no date, not staged)."
     }
   ]
 }

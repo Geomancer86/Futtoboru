@@ -10,7 +10,10 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -88,6 +91,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1944, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile44.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile44.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile44.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1944, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1944",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1944",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1944"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1944, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1944, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -181,6 +259,68 @@
         "http://www.rsssfbrasil.com/tablessz/sp1944.htm"
       ],
       "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1944",
+      "competition": "chilean-primera-division",
+      "name": "1944 Campeonato Oficial (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "colo-colo",
+        "audax-italiano",
+        "magallanes",
+        "santiago-morning",
+        "universidad-catolica",
+        "santiago-national",
+        "union-espanola",
+        "universidad-de-chile",
+        "santiago-wanderers",
+        "green-cross-santiago",
+        "badminton-santiago",
+        "everton-vina-del-mar"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile44.html"
+      ],
+      "notes": "R-868: 12 clubs (Santiago Wanderers and Everton join), 22 rounds, 131 rows (130 scored) from RSSSF (no dates). Colo Colo champions. Round 7 Everton v Santiago National printed 2-1 with the win awarded to Santiago National: staged without goals (credited side Santiago National, which the printed table counts). Round 13 prints Santiago Morning twice and Universidad Catolica not at all (Everton 0-2 Santiago Morning): that row is not staged (it fits Everton 0-2 Universidad Catolica). Table exceptions: Universidad Catolica, Santiago National, Everton."
+    },
+    {
+      "id": "peruvian-primera-division-1944",
+      "competition": "peruvian-primera-division",
+      "name": "1944 Peruvian Primera Division",
+      "participants": [
+        "sucre-fbc-lima",
+        "deportivo-municipal-lima",
+        "universitario-de-deportes",
+        "alianza-lima",
+        "sport-boys",
+        "atletico-chalaco",
+        "centro-iqueno-lima",
+        "sporting-tabaco-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1944"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows from the home-by-away grid (dates unknown). Sucre champions (31 points: the page's points do not follow its stated 2-1 scoring; Sucre's 10-1-3 fits 3 a win and 1 a draw; kept as printed). Table equals the rows for every club. Sporting Tabaco (last) won the promotion playoff v Ciclista Lima (2-0, 4-2, dated 1945 on the page, not staged)."
+    },
+    {
+      "id": "paraguayan-primera-division-1944",
+      "competition": "paraguayan-primera-division",
+      "name": "1944 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "libertad-asuncion",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "presidente-hayes-asuncion",
+        "sol-de-america-asuncion",
+        "river-plate-asuncion",
+        "sportivo-luqueno"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-868: points table only as printed: nine clubs staged (Cerro Porteno first on 26). The tenth entry prints only 'Atletico' on 7 points (club not resolved between Atlantida and Atletico Corrales, not staged). Guarani gained 2 points from a protest after the end of the championship; Libertad won the second-place playoff 5-2 v Guarani. No champion label printed."
     }
   ]
 }

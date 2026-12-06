@@ -28,3 +28,13 @@ Sources: RSSSF `tablesc/chile41..45.html`, `tablesm/mex41..45.html`, `tablesp/pa
 NOT DONE (time limit): Bolivia, Ecuador (Guayaquil), Venezuela 1941-1945 (nothing fetched or staged).
 
 Notes: Peru points are 3-2-1 in 1941-42, 2-1-0 in 1943 and 1945 and fit 3-1-0 in 1944; kept as printed. New clubs: seleccion-jalisco-guadalajara, moctezuma-orizaba, ado-orizaba, santiago-barranco-lima. Existing ids reused for same-named Mexican clubs whose pages cite them (cd-guadalajara, atlas-guadalajara, cd-oro-guadalajara, puebla-fc, club-leon, cd-veracruz) and santiago-national (1942-44, not the merged santiago-national-juventus). Cups, Apertura tournaments, Campeon de Campeones, Peruvian liguillas and scorers not staged.
+
+## Fold (R-868, 2026-12-05)
+- `incoming/R-868/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940-41/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941-42/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942-43/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1943-44/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1944-45/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
