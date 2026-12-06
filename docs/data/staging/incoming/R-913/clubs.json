@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ovalle-chile",
+    "name": "Ovalle",
+    "fullName": "Ovalle",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ],
+    "notes": "R-913: printed \"Ovalle\" with the city (Ovalle) in the 1976 First Division table (10th, 30 points). Not merged with any other club on the name; no founding date or ground printed."
+  },
+  {
+    "id": "trasandino-los-andes",
+    "name": "Trasandino",
+    "fullName": "Trasandino",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ],
+    "notes": "R-913: printed \"Trasandino\" with the city (Los Andes) in the 1976 Second Division and the promotion/relegation Liguilla against Huachipato, Audax Italiano and Rangers. Not merged with any other club on the name; no founding date or ground printed."
+  }
+]
