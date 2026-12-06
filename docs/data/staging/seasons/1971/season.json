@@ -9,7 +9,9 @@
   ],
   "countries": [
     "brazil",
-    "chile"
+    "chile",
+    "colombia",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -62,6 +64,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1971, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1971.htm",
+          "notes": "Not printed in the source; placeholder bound (D30), added by the PM so every listed country has a calendar. Weekday not printed (placeholder).",
+          "weekday": "sunday"
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1971.htm",
+          "notes": "Not printed in the source; placeholder bound (D30), added by the PM so every listed country has a calendar. Weekday not printed (placeholder).",
+          "weekday": "sunday"
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1971.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1971.htm",
+          "notes": "Not printed in the source; placeholder bound (D30), added by the PM so every listed country has a calendar. Weekday not printed (placeholder).",
+          "weekday": "sunday"
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1971.htm",
+          "notes": "Not printed in the source; placeholder bound (D30), added by the PM so every listed country has a calendar. Weekday not printed (placeholder).",
+          "weekday": "sunday"
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1971.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -141,6 +193,58 @@
         "https://www.rsssf.org/tablesc/chile71.html"
       ],
       "notes": "R-903. Campeonato Oficial of 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no bonus points (the page prints none). Union San Felipe champions (46); Lota Schwager and Audax Italiano level on 26, Lota won the relegation play-off 2-1 (playoff file, no date printed); Audax Italiano relegated, Naval (Second Division champions) promoted. Table equals the rows for all 18 clubs. The Second Division (Apertura and Campeonato Oficial) on the page is not staged."
+    },
+    {
+      "id": "colombian-primera-division-1971",
+      "competition": "colombian-primera-division",
+      "name": "1971 Colombian Primera Division",
+      "participants": [
+        "atletico-nacional",
+        "santa-fe",
+        "millonarios",
+        "deportivo-cali",
+        "cucuta-deportivo",
+        "deportes-quindio",
+        "once-caldas",
+        "deportivo-pereira",
+        "america-de-cali",
+        "real-cartagena-futbol-club",
+        "union-magdalena",
+        "junior-barranquilla",
+        "deportes-tolima",
+        "oro-negro-colombia"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+      ],
+      "notes": "R-906: 14 clubs, Apertura (26 fechas, dated lists, 181 matches staged) and Finalizacion (26 fechas, grid only, no match staged). The staged table is the club-by-club sum of the two printed tournament tables (no aggregate printed); rows cover the Apertura only. Santa Fe champions (cuadrangular final 7 pts level with Atletico Nacional; desempate 0-0, 0-0, 3-2 on 10 Feb 1972); final and desempate in the playoff file. Fecha 23 prints \"Santa Fe 0-1 Santa Fe\" (not staged). Real Cartagena makes its debut season; Oro Negro is new (oro-negro-colombia)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1971",
+      "competition": "ecuadorian-national-championship",
+      "name": "1971 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "barcelona-sc",
+        "america-de-quito",
+        "emelec",
+        "el-nacional-quito",
+        "cd-universidad-catolica-ecuador",
+        "ldu-quito",
+        "deportivo-cuenca",
+        "liga-deportiva-universitaria-de-portoviejo",
+        "macara",
+        "cd-olmedo",
+        "9-de-octubre-guayaquil",
+        "deportivo-quito",
+        "politecnico-ecuador",
+        "juventud-italiana-ecuador",
+        "norteamerica-guayaquil",
+        "brasil-ambato-ecuador"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1971"
+      ],
+      "notes": "R-906: 16 clubs, two first-stage groups of eight (14 matches each), then the octagonal final (title) and the octagonal del no descenso (14 matches each). Barcelona champions (18 pts), America de Quito runners-up. The page prints results only as grids with no dates or rounds, so no league match is staged; the staged table is the two octagonal tables as printed (second-stage matches only, no first-stage results carried). Aucas v Politecnico promotion playoff (Pichincha) in the playoff file; the other provincial promotion series (Manabi, Tungurahua, Chimborazo, Azuay, Guayas) involve clubs outside the league and are not staged."
     }
   ]
 }

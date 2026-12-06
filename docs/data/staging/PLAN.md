@@ -854,5 +854,5 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-903 | Mexico 1968-69..1969-70, Chile 1971-1972 | merged (research) | Mexico 1968-69 (equal; relegation play-off) + 1969-70 (mex6970; UNAM -4 deducted + 3 awards; one-goal page-own exceptions), Chile 1971 (equal) + 1972 (one doubly-printed line unstaged) |
 | R-904 | Rio + Sao Paulo 1971-1972 (state leagues; national Brasileiro only as a new competition) | merged (research) | Rio 1971-72 + Sao Paulo 1971-72 (all 48 club-seasons equal; pt Wikipedia tables equal; Rio 1971 awards + double forfeit); gate: "not counted" rows are void |
 | R-905 | Peru + Uruguay 1971-1972 | running (relaunched after the disk cleanup) | `ws/R-R-905` 2026-12-06 |
-| R-906 | Colombia + Ecuador 1971-1972, Mexico 1970-71..1971-72 | running | `ws/R-R-906` 2026-12-06 |
+| R-906 | Colombia + Ecuador 1971-1972, Mexico 1970-71..1971-72 | merged (research, part) | Colombia 1971 (Apertura rows only; table = sum of both printed tables; cuadrangular + desempate in _playoff, PM blanked two inferred years), Ecuador national 1971 (tables only); PM added missing 1971 calendars; Colombia/Ecuador 1972 + Mexico 1970-72 left |
 | R-907 | Chile 1973-1974, Rio + Sao Paulo 1973 | running | `ws/R-R-907` 2026-12-06 |

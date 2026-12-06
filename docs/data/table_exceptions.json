@@ -5911,5 +5911,52 @@
     "sources": [
       "https://www.rsssf.org/tablesc/chile72.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "america-de-cali",
+      "santa-fe"
+    ],
+    "reason": "Apertura fecha 23 (20 Jun 1971) prints the line \"Santa Fe 0-1 Santa Fe\" (same club on both sides, re-read verbatim once: same) and no line for America de Cali; that line is not staged. The printed Apertura table gives America 26 played and Santa Fe 26 played, the rows 25 each (America one match short, Santa Fe one match short). The staged table is the sum of the two printed tournament tables; the rows cover the Apertura only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "real-cartagena-futbol-club",
+      "deportes-tolima"
+    ],
+    "reason": "Apertura fecha 24 prints \"Cartagena 1-0 Tolima\" (re-read verbatim once: same). The printed Apertura table gives Cartagena 4 won 12 drawn 18 GF 32 GA and Tolima 6 won 10 drawn 33 GF; the rows (with this score) give Cartagena 5 won 11 drawn 31 GA and Tolima 9 drawn 32 GF. Row kept as printed, table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1971",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-nacional",
+      "millonarios",
+      "deportivo-cali",
+      "cucuta-deportivo",
+      "deportes-quindio",
+      "once-caldas",
+      "deportivo-pereira",
+      "union-magdalena",
+      "junior-barranquilla",
+      "oro-negro-colombia"
+    ],
+    "reason": "PM 2026-12-06 (R-906): the staged table is the club-by-club sum of the printed Apertura and Finalizacion tables; only the Apertura matches are staged (the Finalizacion is printed as a grid without fechas or dates), so the rows cover half the season.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ]
   }
 ]

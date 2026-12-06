@@ -21,3 +21,8 @@ Sources: es Wikipedia `Campeonato_colombiano_1971`, `Campeonato_Ecuatoriano_de_F
 ## Left
 - Colombia 1972, Ecuador national 1972, Mexico 1970-71 (RSSSF `tablesm/mex71.html`: 18 clubs in two groups of nine, 34 rounds; printed group tables read: Toluca 43 and America 44 group winners, America champions over Toluca in the final; Atlas relegated after the play-off against Pachuca) and Mexico 1971-72 (`mex72.html`): no rows staged.
 - Seasons: `seasons/1971/season.json` (all existing content kept, countries colombia and ecuador added, two editions added). `clubs.json`: 2 new. `table_exceptions_R-906.json`: 2 entries, kind conflict.
+
+## Fold (R-906, 2026-12-06)
+- `incoming/R-906/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
