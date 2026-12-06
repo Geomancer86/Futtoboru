@@ -691,7 +691,8 @@ public final class EcsMatchEngine {
 
         /**
          * SUB-05b: each substitute who came on this tick, into the event log (his side, the slot he took, where he came
-         * on, his bench place and the reason); the voice beat is {@link SubstitutionSystem#VOICE_KEY}. Reads only.
+         * on, his bench place and the reason; SUB-05d: other = the man who went in goal for a keeper replaced by an outfield
+         * substitute, else -1); the voice beat is {@link SubstitutionSystem#voiceKey}. Reads only.
          */
         private void logSubstitutions() {
             if (subs == null) {
@@ -699,7 +700,8 @@ public final class EcsMatchEngine {
             }
             for (SubstitutionSystem.Change c : subs.drain()) {
                 s.events().log().add(s.world().tickCount(), com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.SUBSTITUTION,
-                        c.team(), com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.slot()), -1,
+                        c.team(), com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.slot()),
+                        c.gloves() >= 0 ? com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.gloves()) : -1,
                         c.x(), c.y(), c.benchIndex() | c.reason().ordinal() << 8);
             }
         }

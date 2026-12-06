@@ -97,6 +97,10 @@ class SubstituteKeeperSwapEcsTests {
 
     /** Hurts home's keeper with {@code severity} at the first tick in play after 100 ticks; plays to the end. */
     private static MatchWorld keeperHurt(int severity) {
+        return keeperHurtLive(severity).world();
+    }
+
+    private static EcsMatchEngine.Live keeperHurtLive(int severity) {
         EcsMatchEngine.Live live = start(1, "sub05c");
         MatchWorld world = live.world();
         PlayStateComponent play = first(world, PlayStateComponent.class);
@@ -108,7 +112,7 @@ class SubstituteKeeperSwapEcsTests {
             }
             live.tick();
         }
-        return world;
+        return live;
     }
 
     private static void assertBestHandlerInGoal(MatchWorld world) {
@@ -128,6 +132,25 @@ class SubstituteKeeperSwapEcsTests {
     @Test
     void aKeeperCarriedOffSendsTheBestHandlerInGoalAndTheSubstituteOutfield() {
         assertBestHandlerInGoal(keeperHurt(InjuryComponent.OFF));
+    }
+
+    /** SUB-05d: the logged change names the man who went in goal, and its voice beat says so. */
+    @Test
+    void theLoggedChangeNamesTheManInGoalForTheVoice() {
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log = keeperHurtLive(InjuryComponent.OFF).result()
+                .events();
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEvent sub = null;
+        for (int i = 0; i < log.size(); i++) {
+            if (log.type(i) == com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.SUBSTITUTION) {
+                sub = log.get(i);
+            }
+        }
+        assertTrue(sub != null, "the change is logged");
+        assertEquals(com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(0, 0), sub.actor(), "for the keeper");
+        assertEquals(com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(0, HANDLER), sub.other(),
+                "the best handler went in goal");
+        assertEquals(com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem.VOICE_KEEPER_KEY,
+                com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem.voiceKey(sub));
     }
 
     @Test

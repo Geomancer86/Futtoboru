@@ -60,9 +60,31 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
     /** The voice beat of a change: "the trainer signals, the referee waves him on" ({@code voice_sub_on_<n>}). */
     public static final String VOICE_KEY = "voice_sub_on";
 
-    /** One change made: team ordinal, original slot taken, bench place, tick and {@link Substitution.Reason}. */
+    /**
+     * SUB-05d: the voice beat of a keeper replaced by an outfield substitute, saying who went in goal
+     * ({@code voice_sub_keeper_<n>}: {0} the man on, {1} the keeper off, {2} the man in goal).
+     */
+    public static final String VOICE_KEEPER_KEY = "voice_sub_keeper";
+
+    /**
+     * One change made: team ordinal, original slot taken, bench place, tick, {@link Substitution.Reason} and
+     * (SUB-05c/d) {@code gloves}, the original slot of the outfield man who went in goal, -1 for every other change.
+     */
     public record Change(int team, int slot, int benchIndex, long tick, Substitution.Reason reason, double x,
-            double y) {
+            double y, int gloves) {
+
+        /** SUB-05d: the voice beat of this change ({@link #VOICE_KEEPER_KEY} when a man went in goal). */
+        public String voiceKey() {
+            return gloves >= 0 ? VOICE_KEEPER_KEY : VOICE_KEY;
+        }
+    }
+
+    /**
+     * SUB-05d: the voice beat of a logged SUBSTITUTION event: {@link #VOICE_KEEPER_KEY} when its {@code other} names
+     * the man who went in goal, {@link #VOICE_KEY} otherwise.
+     */
+    public static String voiceKey(com.rndmodgames.futtoboru.match.ecs.events.MatchEvent event) {
+        return event != null && event.other() >= 0 ? VOICE_KEEPER_KEY : VOICE_KEY;
     }
 
     private final MatchWorld world;
@@ -444,7 +466,7 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
             hurtMinute[t.ordinal()][b.slot] = -1; // the new man is unhurt
         }
         relayout(t, b.slot, gloves);
-        pending.add(new Change(t.ordinal(), b.slot, sub.benchIndex, world.tickCount(), reason, b.x, b.y));
+        pending.add(new Change(t.ordinal(), b.slot, sub.benchIndex, world.tickCount(), reason, b.x, b.y, gloves));
     }
 
     /** The side lays out its places again with the new man in, and the holder of the keeper slot keeps goal. */
