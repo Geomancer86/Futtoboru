@@ -30,3 +30,7 @@ Sources: es Wikipedia "Campeonato Uruguayo de Primera Division 1966" to "1970" (
 
 ## Left
 - Paraguay 1968-1970 need another source (not available through RSSSF or es Wikipedia); Uruguay RSSSF cross-check not done (RSSSF pages missing), Segunda divisions and cups not staged.
+
+## Fold (R-901, 2026-12-06)
+- `incoming/R-901/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

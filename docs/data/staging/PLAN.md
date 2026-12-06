@@ -849,5 +849,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-898 | Peru 1967-1970 | merged (research) | Peru 1967-70 (1968 equal, 3-1-0; 1967 page-own exception; 1969 first stage only, liguilla grids unpairable; 1970 printed standings only, no rows) |
 | R-899 | Sao Paulo 1968-1970, Mexico 1967-68..1969-70 | merged (research, part) | Sao Paulo 1968-70 (page-own exceptions after re-reads; 1969 two groups staged as one table, Turno Final in _playoff), Mexico 1967-68 (equal); Mexico 1968-69..1969-70 left |
 | R-900 | Colombia, Ecuador, Bolivia, Venezuela 1966-1970 | merged (research, part) | Colombia 1966 (page lists 350 of 364 matches; all-club exception), Ecuador national 1966 (octagonal equal; zonal in _playoff; edition lists all 16, table the 8 finalists), Bolivia + Venezuela 1966-70 champions; Colombia 1967-70 + Ecuador 1967-70 -> R-902 |
-| R-901 | Uruguay + Paraguay 1966-1970 | running | `ws/R-R-901` 2026-12-06 |
+| R-901 | Uruguay + Paraguay 1966-1970 | merged (research, part) | Uruguay 1966-70 (es Wikipedia; 1967 Fenix-Nacional and 1969 Cerro page-own conflicts; 1969-70 later phases in _playoff), Paraguay 1966-67 (equal); Paraguay 1968-70: no free source prints a table or full results |
 | R-902 | Colombia + Ecuador 1967-1970 | running | `ws/R-R-902` 2026-12-06 |
+| R-903 | Mexico 1968-69..1969-70, Chile 1971-1972 | running | `ws/R-R-903` 2026-12-06 |
+| R-904 | Rio + Sao Paulo 1971-1972 (state leagues; national Brasileiro only as a new competition) | running | `ws/R-R-904` 2026-12-06 |

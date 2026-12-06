@@ -14,7 +14,9 @@
     "colombia",
     "bolivia",
     "venezuela",
-    "ecuador"
+    "ecuador",
+    "uruguay",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -188,6 +190,56 @@
         },
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1966"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para66.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para66.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/para66.html"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -377,6 +429,47 @@
         "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1966"
       ],
       "notes": "R-900: 16 clubs in four zonal groups of four (Sierra 1 and 2, Costa 1 and 2; 48 matches in the playoff csv, no group table printed), top two of each group to an octagonal final of 8 clubs, double round-robin (56 rows in the main csv, read from the es Wikipedia results grid; fixture lists are empty, no dates or rounds). Barcelona (3rd title) champions with 21 points, Emelec runners-up with 20. The printed octagonal table equals the rows for all 8 clubs. Points 2-1-0."
+    },
+    {
+      "id": "uruguayan-primera-division-1966",
+      "competition": "uruguayan-primera-division",
+      "name": "1966 Uruguayan Primera Division",
+      "participants": [
+        "centro-atletico-fenix",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1966"
+      ],
+      "notes": "R-901: 10 clubs, 18 rounds, 90 matches, undated (es Wikipedia round lists carry none; RSSSF tablesu/uru66 is a 404). Nacional champions, Penarol second (both Copa Libertadores 1967 places). Defensor, newly promoted, finished 8th and stayed up per the relegation table; Colon (not a participant) was relegated. Table equals rows for every club."
+    },
+    {
+      "id": "paraguayan-primera-division-1966",
+      "competition": "paraguayan-primera-division",
+      "name": "1966 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "club-rubio-nu",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "san-lorenzo-paraguay",
+        "sol-de-america-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para66.html"
+      ],
+      "notes": "R-901: 9 clubs, 18 rounds of 4 matches (72 rows), one club rests each round; dates blank (the printed date block of each round is in the row note, year not printed). Cerro Porteno champions. No relegation (suspended for the season) and no promotion (Segunda champion Resistencia lacked a ground meeting the criteria). The Torneo de Honor and the Copa Republica match on the page are not staged. Table equals rows for every club."
     }
   ]
 }
