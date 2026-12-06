@@ -149,6 +149,9 @@ public final class TestMatches {
 
     /** The era's value of the mechanism's {@code eraKey} (else {@code key}), or null when the era lacks it. */
     private static Integer eraInt(EraProfile.Resolved era, PyramidSeason.Mechanism m, String key) {
+        if (m != null && m.eraKey() == null && (m.count() != null || m.pairs() != null)) {
+            return null; // LD-13: a link with its own number (a Sandbox link row) moves that many, not the era's
+        }
         String k = m != null && m.eraKey() != null ? m.eraKey() : key;
         return era != null && era.has(k) ? era.getInt(k) : null;
     }

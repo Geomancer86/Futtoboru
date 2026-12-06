@@ -1099,8 +1099,9 @@ public class ReElectionManager {
     }
 
     private static int perWin(League league) {
-        return league.getRulesOrDefault().getPointsForWin() != null
-                ? league.getRulesOrDefault().getPointsForWin() : 2;
+        com.rndmodgames.futtoboru.data.CompetitionRules rules =
+                com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(league); // LD-13
+        return rules.getPointsForWin() != null ? rules.getPointsForWin() : 2;
     }
 
     private static double tableRecord(Club club, League league, CompetitionEdition season) {

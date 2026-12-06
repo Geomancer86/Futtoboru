@@ -155,9 +155,23 @@ public final class Pyramids {
         return p != null && leagueId != null && p.feeders().contains(leagueId);
     }
 
-    /** C2-07: the pyramid's links in data order (empty for an unknown pyramid) */
+    /**
+     * C2-07: the pyramid's links in data order (empty for an unknown pyramid); LD-13: with the current game's Sandbox
+     * link counts (none outside Sandbox).
+     */
     public static List<PyramidSeason.Link> links(String pyramidId) {
+        return com.rndmodgames.futtoboru.engine.era.SandboxScope.links(
+                com.rndmodgames.futtoboru.engine.era.EraRules.currentGame(), pyramidId, dataLinks(pyramidId));
+    }
+
+    /** LD-13: the pyramid's links as the data writes them (the rule book's link rows show these counts) */
+    public static List<PyramidSeason.Link> dataLinks(String pyramidId) {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
         return p != null ? p.links() : List.of();
+    }
+
+    /** LD-13: the ids of the loaded pyramids, in data order */
+    public static List<String> ids() {
+        return List.copyOf(all().keySet());
     }
 }
