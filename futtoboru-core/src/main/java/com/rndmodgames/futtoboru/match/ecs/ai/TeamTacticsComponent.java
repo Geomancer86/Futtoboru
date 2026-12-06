@@ -353,6 +353,43 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return -1;
     }
 
+    /**
+     * SUB-05b (D73): a substitute has taken over original slot {@code k}: the man is fit and on the field, so the side
+     * lays out its places again from the shape (as after a change of shape), the men still off or passengers moved as
+     * before; whoever keeps goal for an injured keeper still off keeps it. A fit man replaced (ANY) changes nothing.
+     */
+    public void substituted(int k) {
+        int bit = 1 << k;
+        if (((offMask | passengerMask) & bit) == 0) {
+            return;
+        }
+        int holder = -1;
+        for (int j = 0; j < size; j++) {
+            if (slotOf[j] >= 0 && keeperSlot(slotOf[j])) {
+                holder = j;
+            }
+        }
+        int off = offMask & ~bit;
+        int passengers = passengerMask & ~bit;
+        offMask = 0;
+        passengerMask = 0;
+        for (int j = 0; j < size; j++) {
+            slotOf[j] = j;
+        }
+        for (int j = 0; j < size; j++) {
+            if ((off & (1 << j)) != 0) {
+                goneOff(j, keeperSlot(j) && holder != j && holder >= 0 && (off & (1 << holder)) == 0 ? holder : -1);
+            }
+        }
+        for (int j = 0; j < size; j++) {
+            if ((passengers & (1 << j)) != 0 && (off & (1 << j)) == 0) {
+                passenger(j);
+            }
+        }
+        offMask = off;
+        passengerMask = passengers;
+    }
+
     /** Players still on the field. */
     public int onField() {
         return size - Integer.bitCount(offMask);

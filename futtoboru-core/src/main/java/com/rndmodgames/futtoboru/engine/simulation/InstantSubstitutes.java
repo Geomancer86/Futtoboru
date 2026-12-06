@@ -56,11 +56,11 @@ public final class InstantSubstitutes {
     /** placeholder (D30): most minutes from the injury to the stoppage at which the substitute comes on. */
     static final int STOPPAGE_DELAY_MAX = 2;
     /** 6.4: a passenger is replaced only when hurt before this minute (placeholder, D30). */
-    static final int PASSENGER_LATEST = 70;
+    public static final int PASSENGER_LATEST = 70;
     /** placeholder (D30): under ANY, the first minute of a tactical change for a tired man (6.4: after 60'). */
-    static final int TACTICAL_FROM = 60;
+    public static final int TACTICAL_FROM = 60;
     /** placeholder (D30): the tactical change falls in {@code [TACTICAL_FROM, TACTICAL_FROM + TACTICAL_SPAN)}. */
-    static final int TACTICAL_SPAN = 21;
+    public static final int TACTICAL_SPAN = 21;
 
     /** The rule of a fixture: who may be replaced and how many men may come on. */
     public record Rule(SubstituteReason reason, int max) {
@@ -464,13 +464,13 @@ public final class InstantSubstitutes {
     // ------------------------------------------------------------------ SUB-07: tactical substitutes (ANY)
 
     /** SUB-07 placeholder (D30): an outfield man below this condition is "tired" (6.4: a tired man after 60'). */
-    static final double TIRED_BELOW = 70.0;
+    public static final double TIRED_BELOW = 70.0;
     /** SUB-07 placeholder (D30): behind, the extra forward comes on in {@code [BEHIND_FROM, BEHIND_FROM + 10)}. */
-    static final int BEHIND_FROM = 65;
+    public static final int BEHIND_FROM = 65;
     /** SUB-07 placeholder (D30): one goal up, the extra defender comes on in {@code [PROTECT_FROM, PROTECT_FROM + 5)}. */
-    static final int PROTECT_FROM = 80;
-    static final int BEHIND_SPAN = 10;
-    static final int PROTECT_SPAN = 5;
+    public static final int PROTECT_FROM = 80;
+    public static final int BEHIND_SPAN = 10;
+    public static final int PROTECT_SPAN = 5;
 
     /** SUB-07 (6.4 ANY): what a side's trainer means to do with the substitute, from the score at the change of ends. */
     public enum Plan {
@@ -652,32 +652,58 @@ public final class InstantSubstitutes {
 
     /** SUB-07: the first bench man of {@code line}, else the first outfield man, else nobody. */
     private static Player pickLine(List<Player> bench, Position.Line line) {
-        for (Player p : bench) {
-            if (p.getPosition() != null && p.getPosition().getLine() == line) {
-                return p;
-            }
-        }
-        return outfield(bench);
+        return at(bench, pickLineIndex(positions(bench), line));
     }
 
     /** SUB-07: the first bench back or half-back, else the first outfield man. */
     private static Player pickBack(List<Player> bench) {
-        for (Player p : bench) {
-            Position.Line l = p.getPosition() != null ? p.getPosition().getLine() : null;
-            if (l == Position.Line.BACK || l == Position.Line.HALF) {
-                return p;
-            }
-        }
-        return outfield(bench);
+        return at(bench, pickBackIndex(positions(bench)));
     }
 
-    private static Player outfield(List<Player> bench) {
-        for (Player p : bench) {
-            if (p.getPosition() != Position.GOALKEEPER) {
-                return p;
+    /**
+     * SUB-05b: {@link #pickLine} on bench positions (the ECS bench has positions, not players): the index of the first
+     * man of {@code line}, else the first outfield man, else -1.
+     */
+    public static int pickLineIndex(List<Position> bench, Position.Line line) {
+        for (int i = 0; i < bench.size(); i++) {
+            Position p = bench.get(i);
+            if (p != null && p.getLine() == line) {
+                return i;
             }
         }
-        return null;
+        return outfieldIndex(bench);
+    }
+
+    /** SUB-05b: {@link #pickBack} on bench positions: the first back or half-back, else the first outfield man, else -1. */
+    public static int pickBackIndex(List<Position> bench) {
+        for (int i = 0; i < bench.size(); i++) {
+            Position.Line l = bench.get(i) != null ? bench.get(i).getLine() : null;
+            if (l == Position.Line.BACK || l == Position.Line.HALF) {
+                return i;
+            }
+        }
+        return outfieldIndex(bench);
+    }
+
+    private static int outfieldIndex(List<Position> bench) {
+        for (int i = 0; i < bench.size(); i++) {
+            if (bench.get(i) != Position.GOALKEEPER) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    private static List<Position> positions(List<Player> bench) {
+        List<Position> out = new ArrayList<>(bench.size());
+        for (Player p : bench) {
+            out.add(p.getPosition());
+        }
+        return out;
+    }
+
+    private static Player at(List<Player> bench, int i) {
+        return i < 0 ? null : bench.get(i);
     }
 
     /**
@@ -782,21 +808,41 @@ public final class InstantSubstitutes {
         if (i.getMinute() == null || i.getPersonId() == null || i.getMinute() >= InstantMatchEngine.FULL_TIME) {
             return false;
         }
-        return k == InjuryKind.CARRIED_OFF || (k == InjuryKind.PASSENGER && i.getMinute() < PASSENGER_LATEST);
+        return replaceable(k == InjuryKind.CARRIED_OFF, k == InjuryKind.PASSENGER, i.getMinute());
+    }
+
+    /**
+     * SUB-05b: the referee's check of 6.2 shared by the instant result and the ECS engine: a man carried off, or a
+     * passenger hurt before {@link #PASSENGER_LATEST} ({@code minute} of the 90); a knock does not count.
+     */
+    public static boolean replaceable(boolean carriedOff, boolean passenger, int minute) {
+        if (minute >= InstantMatchEngine.FULL_TIME) {
+            return false;
+        }
+        return carriedOff || (passenger && minute < PASSENGER_LATEST);
     }
 
     /** The bench man for a slot: a keeper for the keeper's place (required under GOALKEEPER_INJURY when there is one), an outfield man for an outfield place, else the first named. */
     private static Player pick(List<Player> bench, boolean keeperSlot, boolean keeperOnly) {
+        return at(bench, pickIndex(positions(bench), keeperSlot, keeperOnly));
+    }
+
+    /**
+     * SUB-05b: {@link #pick} on bench positions, shared with the ECS engine: the index of the first keeper for the
+     * keeper's place (or under GOALKEEPER_INJURY), of the first outfield man for an outfield place, else 0; -1 for an
+     * empty bench.
+     */
+    public static int pickIndex(List<Position> bench, boolean keeperSlot, boolean keeperOnly) {
         if (bench.isEmpty()) {
-            return null;
+            return -1;
         }
-        for (Player p : bench) {
-            boolean keeper = p.getPosition() == Position.GOALKEEPER;
+        for (int i = 0; i < bench.size(); i++) {
+            boolean keeper = bench.get(i) == Position.GOALKEEPER;
             if (keeper == (keeperSlot || keeperOnly)) {
-                return p;
+                return i;
             }
         }
-        return bench.get(0);
+        return 0;
     }
 
     /** FIX-QUOTA: the bench men who may replace {@code off} within the limit, in bench order (all with no limit). */
