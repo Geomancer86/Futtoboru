@@ -1683,3 +1683,5 @@
 - 2026-12-05 · MERGE (research) · R-862, R-863 (1891-92 positions; G2 21->48.5%), R-864 (Arg+Uru 1941-45). CLAIM R-865..R-867.
 
 - 2026-12-05 · MERGE (develop) · research (R-862 + R-863: 1891-92 positions in proposed/, G2 positions 21 -> 48.5%); validate 0 errors, PLACEHOLDERS regenerated. Promotion lane waits for R-865/R-866 (one batch; squad schema needs a forward slot + URL sources to carry positions)
+
+- 2026-12-05 · CLAIM · POS-91 · 1891-92 positions + evidence ratings (R-861..866) into season-1891-92 squads; squad schema forward slot + URL sources; rest generated (D65); research says free sources exhausted for 1891-92
