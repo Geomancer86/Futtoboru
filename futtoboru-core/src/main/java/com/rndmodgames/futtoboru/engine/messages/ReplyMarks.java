@@ -120,6 +120,10 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.PenaltyVote.answered(game); // VOTE-91: a position taken
         }
+        if (com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.MSG_CANVASS.equals(type)
+                || com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.MSG_BALLOT.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.answered(game); // ELECT-92: acted / backed
+        }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }
