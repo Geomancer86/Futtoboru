@@ -9,11 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-PARITY2 (D31): CompetitionParityTests baseline stale on develop (members line moved after 4bb9ee536) | WORKSTATION | `ws/FIX-PARITY2` | 2026-12-06 |
 | TRF-11 (D73, TRANSFERS_ABROAD): foreign approaches | WORKSTATION | `ws/TRF-11` | 2026-12-06 |
 | FIX-QUOTA (D31): substitutes and Auto-pick/Best obey the foreigners-per-sheet limit | WORKSTATION | `ws/FIX-QUOTA` | 2026-12-06 |
 | MGR-03b (D73, MANAGER_CAREER): topPostOf rename, rung latch on Club, contract title, save bump | WORKSTATION | `ws/MGR-03b` | 2026-12-06 |
 | MGR-04 (D73, MANAGER_CAREER): ClubCommittee.kind + chairman casting vote | WORKSTATION | `ws/MGR-04` | 2026-12-06 |
-| C2-10 (D73, COMPETITIONS_V2): tie resolver | WORKSTATION | `ws/C2-10` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
