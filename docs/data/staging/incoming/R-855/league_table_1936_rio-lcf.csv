@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1936,1,fluminense-football-club,15,10,3,2,57,16,23,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm
+1936,2,clube-de-regatas-do-flamengo,15,10,3,2,44,16,23,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm
+1936,3,america-football-club-rio,15,9,4,2,41,21,22,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm
+1936,4,bonsucesso-rio,15,3,2,10,21,47,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm
+1936,4,portuguesa-rio,15,2,4,9,12,46,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm
+1936,6,jequia-rio,15,3,0,12,24,53,6,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm
