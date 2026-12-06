@@ -21,7 +21,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 public final class Pyramids {
 
     /** One pyramid's divisions by level, and its feeders. */
-    record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders) {
+    record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
+            List<PyramidSeason.Link> links) {
     }
 
     private static GameData cachedFor;
@@ -72,7 +73,13 @@ public final class Pyramids {
                 }
             }
             List<String> feeders = r.strs("feeders");
-            out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of()));
+            List<PyramidSeason.Link> links = new ArrayList<>();
+            JsonValue ls = r.raw("links");
+            for (JsonValue ln = ls != null ? ls.child : null; ln != null; ln = ln.next) {
+                links.add(PyramidSeason.Link.parse(ln)); // C2-07
+            }
+            out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
+                    List.copyOf(links)));
         }
         return out;
     }
@@ -106,5 +113,11 @@ public final class Pyramids {
     public static boolean isFeeder(String pyramidId, String leagueId) {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
         return p != null && leagueId != null && p.feeders().contains(leagueId);
+    }
+
+    /** C2-07: the pyramid's links in data order (empty for an unknown pyramid) */
+    public static List<PyramidSeason.Link> links(String pyramidId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null ? p.links() : List.of();
     }
 }
