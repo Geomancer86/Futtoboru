@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1967",
+    "clubs": [
+      "alianza-lima",
+      "defensor-lima",
+      "club-atletico-grau",
+      "juan-aurich",
+      "centro-iqueno-lima"
+    ],
+    "reason": "Table differs from the rows (2-1-0): Alianza Lima GF 43 printed, 42 from rows; Defensor Lima GF 41/GA 27 printed, 40/26 from rows; Atletico Grau 11 won 8 lost 29 points printed, 10/9/27 from rows (Grau v Juan Aurich 1-2 and Juan Aurich v Grau 1-0 both printed as Aurich wins); Juan Aurich 9 won 12 lost 23 points printed, 10/11/25 from rows; Centro Iqueno GA 41 printed, 40 from rows. The five clubs lines were read twice and came back the same; rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1967"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1969",
+    "clubs": [
+      "universitario-de-deportes",
+      "sporting-cristal",
+      "alianza-lima",
+      "defensor-lima",
+      "defensor-arica-lima",
+      "club-atletico-grau",
+      "sport-boys",
+      "porvenir-miraflores-lima",
+      "juan-aurich",
+      "centro-iqueno-lima",
+      "octavio-espinosa-peru",
+      "deportivo-municipal-lima",
+      "carlos-a-mannucci",
+      "kdt-nacional-lima"
+    ],
+    "reason": "The printed final tables (Liguilla Final: 18 played, Liguilla Descenso: 20 played) cover the first stage plus the liguilla; the liguilla result grids were read back flattened (15 scores for the six-club liguilla, 28 for the eight-club one, with empty cells dropped), so no score can be paired with its home club, away club or round without guessing. Only the first stage (91 rows, table equals rows for all 14 clubs) and the second-place play-off are staged; the final standings are in the edition notes and the liguilla matches are left over. The Apertura (separate printed table and grid) is not staged either.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "competition": "peruvian-primera-division",
+    "season": "1969",
+    "clubs": [
+      "defensor-arica-lima",
+      "centro-iqueno-lima"
+    ],
+    "reason": "First-stage table differs from the rows: Defensor Arica GA 8 printed, 9 from rows; Centro Iqueno GF 12 printed, 13 from rows. Both clubs lines were read twice and came back the same (Defensor Arica 4-1 Centro Iqueno, the only game between them; a 4-0 would fit both). Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+    ]
+  }
+]
