@@ -831,6 +831,7 @@ QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
+STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F)$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
@@ -897,12 +898,18 @@ SPECS.update({
                       "constraints": ("enums:qualification_constraint", False),
                       "excludeIfIn": ("refs:competition", False), "perAssociation": ("int", False),
                       "fallback": ("enum:qualification_fallback", False), "sources": ("strs", True),
-                      "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
+                      "confidence": ("enum:data_confidence", True), "notes": ("str", False),
+                      # C2-13 (Qualification): the most clubs the edges name; `closed`: only the named enter
+                      "count": ("int", False), "closed": ("bool", False)},
     "qualification_edge": {"source": ("enum:qualification_source", True), "competition": ("ref:competition", False),
                            "pyramid": ("ref:pyramid", False), "level": ("int", False),
                            "topFlights": ("bool", False), "places": ("nums", False),
                            "perAssociation": ("int", False), "stage": ("str", False), "count": ("int", False),
-                           "clubs": ("refs:club", False), "notes": ("str", False)},
+                           "clubs": ("refs:club", False), "notes": ("str", False),
+                           # C2-13: down the table to the cap, the round its clubs enter, its own fallback and day
+                           "fill": ("bool", False), "round": ("str", False),
+                           "fallback": ("enum:qualification_fallback", False),
+                           "qualificationDay": ("monthday", False)},
 })
 
 # MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
@@ -1458,6 +1465,13 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
             rep.error(where, "a `STAGE` edge needs `stage`")
+        stage, rnd = rec.get("stage"), rec.get("round")  # C2-13
+        if isinstance(stage, str) and not STAGE_RE.match(stage):
+            rep.error(f"{where}.stage", f"`{stage}` is not a stage (L16 = the last sixteen, QF, SF, F)")
+        if isinstance(rnd, str) and (not ROUNDS_RE.match(rnd) or "-" in rnd or rnd == "G"):
+            rep.error(f"{where}.round", f"`{rnd}` is not a round (Q1.., 1.., QF, SF, F)")
+        if rec.get("fill") and src != "LEAGUE_PLACE":
+            rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
 
 
 def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report):

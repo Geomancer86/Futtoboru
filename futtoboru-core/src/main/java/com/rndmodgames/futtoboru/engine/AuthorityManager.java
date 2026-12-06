@@ -2749,7 +2749,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 ? structure.entry(currentGame, cup, lastEdition)
                 : com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
                 currentGame, cup, lastEdition, getMatchesForEdition(lastEdition),
-                com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, startYear).earlyRoundsAfterFirstDraw(), cupFormatOf(cup, startYear));
+                com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, startYear).earlyRoundsAfterFirstDraw(), cupFormatOf(cup, startYear),
+                com.rndmodgames.futtoboru.engine.cup.Qualification.at(cup.getDataId(), startYear), startYear); // C2-13: exemptions are edges
         nextEdition.setParticipantClubsIds(new ArrayList<>(entry.entrants()));
         nextEdition.setParticipantClubs(entry.entrants().size());
         nextEdition.setExemptClubsIds(new ArrayList<>(entry.exempt()));
