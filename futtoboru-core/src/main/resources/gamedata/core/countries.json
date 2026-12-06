@@ -34,7 +34,11 @@
     "name": "Argentina",
     "continent": "south-america",
     "selectableByDefault": true,
-    "southernHemisphere": true
+    "southernHemisphere": true,
+    "currencySymbol": "$",
+    "currencyCode": "m$n",
+    "currencyPerPound": 11.45,
+    "goldPerPound": 5.04
   },
   {
     "id": "armenia",

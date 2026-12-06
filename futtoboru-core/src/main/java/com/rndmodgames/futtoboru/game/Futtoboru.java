@@ -666,6 +666,8 @@ public class Futtoboru extends Game {
         session.setGame(currentGame);
         // W-03: the era rules follow this game's own schedule (none in Historical)
         com.rndmodgames.futtoboru.engine.era.EraRules.useGame(currentGame);
+        // ARG-PLAY-4: money shows in the career country's own currency (pesos m$n in Argentina)
+        com.rndmodgames.futtoboru.engine.finances.CareerCurrency.useGame(currentGame);
         // the game keeps the seed its database and play are drawn from, so a save can restore it (P2-5)
         if (currentGame != null && currentGame.getSeed() == null) {
             currentGame.setSeed(getSeed());

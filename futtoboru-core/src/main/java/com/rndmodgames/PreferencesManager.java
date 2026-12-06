@@ -75,6 +75,8 @@ public class PreferencesManager {
 	/** FIN-WORDS: "enabled" shows today's value of a sum on hover (an anachronism); off by default */
 	public static final String GAME_TODAY_VALUE_PREF = "game.today_value";
 	public static final String GAME_RESULTS_DIGEST_PREF = "game.results_digest";
+	/** ARG-PLAY-4: "disabled" hides the "(about £X)" line of a non-£ career; on by default */
+	public static final String GAME_POUND_LINE_PREF = "game.pound_line";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
@@ -420,6 +422,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setTodayValue(on);
 		updateUserPreference(GAME_TODAY_VALUE_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** ARG-PLAY-4: the "(about £X)" line under sums in a non-£ career; on by default */
+	public boolean getPoundLine() {
+
+		return !DISABLED.equals(prefs.getString(GAME_POUND_LINE_PREF, null));
+	}
+
+	/** ARG-PLAY-4: saves the £ comparison line and applies it at once */
+	public void updatePoundLine(boolean on) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setPoundLine(on);
+		updateUserPreference(GAME_POUND_LINE_PREF, on ? ENABLED : DISABLED);
 	}
 
 	/** QOL-INBOX: other clubs' results in one weekly digest; on by default */

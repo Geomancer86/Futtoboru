@@ -548,6 +548,12 @@ public class DatabaseLoader {
             country.setFormalName(r.str("formalName", ""));
             country.setContinent(continentsById.get(data.get(GameData.CONTINENT, r.ref("continent")).runtimeId()));
             country.setDefaultCountry(r.bool("selectableByDefault", false));
+            // ARG-PLAY-4 (D71 Q3): the country's own money, when it has one
+            if (r.has("currencyCode") && r.has("currencyPerPound")) {
+                country.setCurrency(new com.rndmodgames.futtoboru.data.Currency(r.str("currencySymbol", ""),
+                        r.str("currencyCode"), r.decimal("currencyPerPound"),
+                        r.has("goldPerPound") ? r.decimal("goldPerPound") : null));
+            }
             countries.add(country);
             countriesById.put(country.getId(), country);
             countriesByDataId.put(country.getDataId(), country);

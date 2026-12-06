@@ -21,7 +21,9 @@ public class Country implements Serializable {
     private Continent continent;
     
     private Boolean defaultCountry;
-    
+    // ARG-PLAY-4 (D71 Q3): the country's own money; null = pounds sterling
+    private Currency currency;
+
     private League lowestActiveLeague;
     private League lowestAvailableLeague;
     
@@ -90,6 +92,15 @@ public class Country implements Serializable {
     public String toString() {
         
         return commonName;
+    }
+
+    /** ARG-PLAY-4: the country's own money, or null for pounds sterling */
+    public Currency getCurrency() {
+        return currency;
+    }
+
+    public void setCurrency(Currency currency) {
+        this.currency = currency;
     }
 
     public String getDataId() {
