@@ -1,0 +1,99 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-tolima"
+    ],
+    "reason": "Torneo Finalizacion matrix (147 matches, Tolima row and column re-read once, identical; the other 13 clubs reproduce) gives deportes-tolima 2-7-12 GF 18 GA 39 (11 points); the printed Grupo B row says 4-7-10 GF 18 GA 39 (15 points). Goals equal. The printed Grupo B table is internally off (its draws column sums to an odd 59). The staged table is the printed Reclasificacion, which equals the sum of the Apertura and Finalizacion matrices for all 14 clubs (Tolima 8-16-23 GF 41 GA 74). No score changed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1976",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportes-quindio"
+    ],
+    "reason": "Printed Torneo Apertura row shows PJ 24, W 4, D 12, L 8 (GF 29, GA 37, 20 points); the Apertura matrix gives 26 matches, 4-12-10, GF 29 GA 37 (20 points), and the printed Reclasificacion row has PJ 47 (26 + 21). The printed PJ 24 and P 8 read as a misprint; the matrix is staged.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1976"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "once-caldas"
+    ],
+    "reason": "Torneo Apertura matrix (182 matches, both clubs' rows and the pair's two cells re-read once, identical) reproduces 12 of 14 printed rows; atletico-bucaramanga computed 4-14-8 GF 26 GA 30, printed 4-14-8 GF 26 GA 34; once-caldas computed 11-6-9 GF 32 GA 36, printed 11-6-9 GF 36 GA 36. No score changed to fit the table. The staged table is the sum of the printed tables.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "deportes-quindio",
+      "cucuta-deportivo",
+      "union-magdalena",
+      "deportivo-pereira",
+      "independiente-medellin",
+      "deportes-tolima",
+      "santa-fe",
+      "once-caldas",
+      "america-de-cali",
+      "millonarios",
+      "atletico-nacional",
+      "deportivo-cali",
+      "junior-barranquilla"
+    ],
+    "reason": "Torneo Finalizacion results matrix (one combined 14 x 14 matrix, 147 matches incl. cells with two scores, read twice, identical) reproduces 7 of 14 printed group-table rows: computed vs printed differ for atletico-bucaramanga (5-11-5 GF 23 GA 22 vs 6-10-5 GF 23 GA 21), cucuta-deportivo (6-9-6 GF 22 GA 25 vs 6-8-7 GF 21 GA 25), union-magdalena (7-7-7 GF 24 GA 25 vs 6-8-7 GF 21 GA 25), once-caldas (GA 36 vs 38), deportivo-pereira (5-7-9 GF 23 GA 30 vs 5-8-8 GF 23 GA 27), santa-fe (GF 31 vs 33), deportes-tolima (4-8-9 GF 17 GA 27 vs 5-6-10 GF 16 GA 26). The Finalizacion matches are therefore NOT staged for all 14 clubs; the staged table rows are the sum of the printed Apertura table and the printed Finalizacion group tables (47 matches), while results_1977_colombia.csv holds the 182 Apertura rows only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "deportivo-cali",
+      "atletico-nacional",
+      "atletico-bucaramanga",
+      "junior-barranquilla",
+      "millonarios",
+      "santa-fe"
+    ],
+    "reason": "Hexagonal final fecha list (30 dated matches, re-read once, identical) reproduces 3 of 6 printed table rows: deportivo-cali computed GF 21 GA 13, printed GF 20 GA 13; atletico-nacional computed 3-4-3 GF 13 GA 11, printed GF 12 GA 10; atletico-bucaramanga computed GF 12 GA 25, printed GF 12 GA 24. The hexagonal matches are NOT staged (no results_1977_colombia_playoff.csv); the hexagonal result is only in the table notes.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1977"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "el-nacional-quito",
+      "ldu-quito",
+      "cd-universidad-catolica-ecuador",
+      "barcelona-sc",
+      "deportivo-cuenca",
+      "emelec"
+    ],
+    "reason": "Hexagonal final points are printed as PT = hexagonal points + bonus points carried from the stages (el-nacional-quito 18 = 16 + 2, ldu-quito 13 = 10 + 3, cd-universidad-catolica-ecuador 12 = 10 + 2, barcelona-sc 11 = 8 + 3, deportivo-cuenca 9 = 8 + 1, emelec 9 = 8 + 1), so the staged points (sum of the printed stage Pts and the printed hexagonal PT) are above 2W+D from the rows by those bonus points.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977",
+      "https://www.rsssf.org/tablese/ecua77.html"
+    ]
+  }
+]
