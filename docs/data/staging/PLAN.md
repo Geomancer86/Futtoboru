@@ -842,3 +842,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-891 | Ecuador 1956-1960 (Guayaquil pro + national Campeonato Ecuatoriano from 1957 if printed) | merged (research) | Guayaquil professional 1956-60 (differing clubs re-read, rows unchanged; page-own exceptions; cuadrangulares in _playoff), new ecuadorian-national-championship 1957 + 1960 (1958-59 cancelled, edition only); gate maps _ecuador-national |
 | R-892 | Colombia, Bolivia, Venezuela 1961-1965 | running | `ws/R-R-892` 2026-12-06 |
 | R-893 | Ecuador 1961-1965 (Guayaquil pro + national), Paraguay 1961-1965 | running | `ws/R-R-893` 2026-12-06 |
+| R-894 | Mexico 1962-63..1964-65 | running | `ws/R-R-894` 2026-12-06 |
