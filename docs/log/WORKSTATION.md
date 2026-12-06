@@ -1651,3 +1651,4 @@
 - 2026-12-05 · CLAIM · ES-LEVERS, ELECT-92 (producer go), S1 Toshiba soaks, Season 4 release notes (PM docs); 1891-92 gaps sent to research PM
 
 - 2026-12-05 · NOTE · S1 soaks stay with match-engine-council-review (its claim; asked it to run 3 Toshiba soaks); 1891-92 gaps sent to research PM. DONE · Season 4 release notes draft docs/release/SEASON_4_NETS_AND_PENALTIES.md; Season 3 notes: SCOT-PRO + VOTE-91 written in
+- 2026-12-06 · FIX · S1 · DEV #477 red on the data checks only (Java 3709/0): test_r574_pack_ready expected exactly the English five in the 1925-26 season file, R-846 added Mexico's leagues; the test now requires the five and allows others (11 passed). S1 count: DEV #472-476 five green; Windows Soak #179 (TOSHIBA, 8e9ffc1d, incl. FIX-SOAK175/CLUBREF) green = soak 1 of 3.
