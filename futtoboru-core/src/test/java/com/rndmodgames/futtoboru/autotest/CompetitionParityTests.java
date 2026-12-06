@@ -85,7 +85,8 @@ class CompetitionParityTests extends BaseTest {
 
     private static void check(String name, long seed, String seasonId, String clubId, String profession, int from,
             int to) throws IOException {
-        String actual = run(seed, seasonId, clubId, profession, from, to);
+        // one line end on every machine, so the baseline diffs the same on Windows and Linux
+        String actual = run(seed, seasonId, clubId, profession, from, to).replace("\r\n", "\n");
         Path base = BASELINE.resolve(name + ".txt");
         if (Boolean.getBoolean("parity.update")) {
             Files.createDirectories(BASELINE);
@@ -254,7 +255,7 @@ class CompetitionParityTests extends BaseTest {
                 .append(" champions ").append(club(game, e.getChampionsId())).append(" runners-up ")
                 .append(club(game, e.getRunnersUpId())).append('\n');
         for (LeagueStandingRow r : e.getFinalStandings()) {
-            out.append(String.format("    %2d %-28s %2d %2d %2d %2d %3d-%-3d %3d%n", r.getPosition(),
+            out.append(String.format("    %2d %-28s %2d %2d %2d %2d %3d-%-3d %3d\n", r.getPosition(),
                     club(game, r.getClubId()), r.getPlayed(), r.getWon(), r.getDrawn(), r.getLost(), r.getGoalsFor(),
                     r.getGoalsAgainst(), r.getPoints()));
         }
