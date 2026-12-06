@@ -704,6 +704,8 @@ SPECS = {
                         "outsideFifa": ("bool", False),
                         # TRF-12: the most foreign players a club may field in one team sheet (absent = no limit)
                         "foreignOnField": ("int", False),
+                        # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
+                        "professionalLevels": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -2287,6 +2289,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
             rep.error(f"{w}.exitAge", "is given with AGE, and only then")
         if isinstance(r.get("foreignOnField"), int) and r["foreignOnField"] < 0:  # TRF-12
             rep.error(f"{w}.foreignOnField", "must not be negative")
+        levels = r.get("professionalLevels")  # TRF-13
+        if isinstance(levels, int) and (levels < 0 or (levels > 0 and r.get("amateur", "NONE") != "NONE")):
+            rep.error(f"{w}.professionalLevels", "must not be negative, and only with a professional body (NONE)")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")

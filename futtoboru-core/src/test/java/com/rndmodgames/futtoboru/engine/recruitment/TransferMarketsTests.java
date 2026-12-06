@@ -74,9 +74,11 @@ class TransferMarketsTests {
         assertEquals("FREE", amateur.system());
         assertFalse(TransferFees.holds(amateur, LocalDate.of(1930, 12, 31)), "members are free to leave");
         assertNull(TransferFees.capPence(amateur, LocalDate.of(1908, 6, 1)), "the English fee cap never reaches it");
-        TransferMarkets.Market pro = at("argentina", 1931, 1, 1);
+        // TRF-13 re-pin: the pase comes with the professional league's first matchday (31 May 1931), not 1 January
+        assertEquals("STRICT", at("argentina", 1931, 5, 30).amateur(), "amateur to the professional league");
+        TransferMarkets.Market pro = at("argentina", 1931, 5, 31);
         assertEquals("PASE", pro.system());
-        assertTrue(TransferFees.holds(pro, LocalDate.of(1931, 1, 1)), "the club owns the pase");
+        assertTrue(TransferFees.holds(pro, LocalDate.of(1931, 5, 31)), "the club owns the pase");
     }
 
     @Test

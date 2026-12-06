@@ -712,7 +712,8 @@ public class GameData {
                 "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
-                "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "confidence", "enum:data_confidence!",
+                "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
+                "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
