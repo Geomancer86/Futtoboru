@@ -204,7 +204,7 @@ public final class Delegate {
     }
 
     /** GB-2: moves Standing by {@code delta} (a committee answer, an election), clamped to 0-100. */
-    static void adjust(SaveGame game, int delta) {
+    public static void adjust(SaveGame game, int delta) {
         move(game, delta);
     }
 

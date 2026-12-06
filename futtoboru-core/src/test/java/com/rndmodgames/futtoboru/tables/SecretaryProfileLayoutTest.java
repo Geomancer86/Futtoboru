@@ -73,6 +73,9 @@ class SecretaryProfileLayoutTest extends ScreenHarness {
                 LanguageModLoader.getValue("sp_offices_none")); // GB-2: the offices row
         save.getDelegateBook().put("office football-league committee", "1889");
         check(me, "profile owner, committee", LanguageModLoader.format("sp_offices_committee", "1889"));
+        save.getDelegateBook().put("office fa council", "1890"); // GB-3: both routes in the one row
+        check(me, "profile owner, committee and council", LanguageModLoader.format("sp_offices_committee", "1889"),
+                LanguageModLoader.format("sp_offices_council", "1890"));
     }
 
     @Test

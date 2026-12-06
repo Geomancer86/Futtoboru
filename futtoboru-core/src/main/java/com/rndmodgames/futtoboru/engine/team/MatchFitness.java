@@ -4,7 +4,8 @@ import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 
 import com.rndmodgames.futtoboru.data.Player;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * RES-02: match fitness, the part of condition that only games give. A man who played a match (first or second
@@ -35,14 +36,10 @@ public final class MatchFitness {
 
     /** 1 September of the season {@code day} falls in, or null in the summer (May to August: no football counted). */
     public static LocalDate seasonStart(LocalDate day) {
-        int m = day.getMonthValue();
-        if (m >= 9) {
-            return LocalDate.of(day.getYear(), 9, 1);
+        if (SeasonWindow.isCloseSeason(day)) { // ARG-PLAY-2
+            return null;
         }
-        if (m <= 4) {
-            return LocalDate.of(day.getYear() - 1, 9, 1);
-        }
-        return null;
+        return SeasonWindow.leagueMonthsStart(day);
     }
 
     /**

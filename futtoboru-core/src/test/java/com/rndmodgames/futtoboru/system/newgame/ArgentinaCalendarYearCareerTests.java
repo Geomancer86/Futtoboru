@@ -33,6 +33,11 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * ARG-PLAY-1 (D43): a player career started in Argentina 1893 runs its engagements on the calendar year: the start
  * squads are engaged for 1893 to 31 December 1893, nothing rolls over on 1 May, the retained list opens in December
  * and the engagements roll over to 1894 when the year turns. An England build afterwards is back on May to April.
+ *
+ * <p>ARG-PLAY-2: the season windows follow the Argentine year too: the committee's season is 1893 all year and is
+ * reviewed once the league is over (never a "1892" season from England's April turn), no candidate arrives in the
+ * Argentine close season (September on), the "not retained" lists come in January (1893's at the start, 1894's
+ * when the year turns), never in May.
  */
 @Tag("slow")
 class ArgentinaCalendarYearCareerTests extends BaseTest {
@@ -48,6 +53,13 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
     static LocalDateTime reached;
     static List<String> clubsNotRolled = new ArrayList<>();
     static boolean englandAfter;
+    static List<Integer> committeeYears = new ArrayList<>();
+    static Integer firstReviewed;
+    static LocalDate firstReviewedOn;
+    static LocalDate notRetained1893On;
+    static Integer notRetainedAtEnd;
+    static String arrivalsInOctober;
+    static Integer committeeYearAtEnd;
 
     @BeforeAll
     static void start() {
@@ -86,8 +98,8 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
         }
 
         FuttoboruGameEngine engine = app.getGameEngine();
-        LocalDate stop = LocalDate.of(1894, 1, 3);
-        for (int step = 0; step < 450 && game.getGameDate().toLocalDate().isBefore(stop); step++) {
+        LocalDate stop = LocalDate.of(1894, 1, 10);
+        for (int step = 0; step < 500 && game.getGameDate().toLocalDate().isBefore(stop); step++) {
             for (Message m : game.getAllMessages()) {
                 if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())) {
                     m.setIsRead(true);
@@ -106,9 +118,27 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
             if (retainedListSeason == null && !today.isBefore(LocalDate.of(1893, 12, 31))) {
                 retainedListSeason = game.getRetainedListSeason();
             }
+            // ARG-PLAY-2: the committee's season, its review, the candidates and the not-retained lists
+            com.rndmodgames.futtoboru.data.ClubCommittee committee = mine.getCommittee();
+            if (committee != null && today.getYear() == 1893 && committee.getSeasonYear() != null
+                    && !committeeYears.contains(committee.getSeasonYear())) {
+                committeeYears.add(committee.getSeasonYear());
+            }
+            if (committee != null && firstReviewed == null && committee.getReviewedYear() != null) {
+                firstReviewed = committee.getReviewedYear();
+                firstReviewedOn = today;
+            }
+            if (notRetained1893On == null && Integer.valueOf(1893).equals(game.getNotRetainedListSeason())) {
+                notRetained1893On = today;
+            }
+            if (arrivalsInOctober == null && !today.isBefore(LocalDate.of(1893, 10, 15))) {
+                arrivalsInOctober = String.valueOf(game.getCandidateArrivalsMonth());
+            }
         }
         reached = game.getGameDate();
         seasonOnNewYear = game.getContractsSeason();
+        notRetainedAtEnd = game.getNotRetainedListSeason();
+        committeeYearAtEnd = mine.getCommittee() != null ? mine.getCommittee().getSeasonYear() : null;
         for (PlayerContract c : mine.getPlayerContracts()) {
             if (c != null && Boolean.TRUE.equals(c.getIsActive()) && c.getSeason() != null && c.getSeason() < 1894) {
                 clubsNotRolled.add(String.valueOf(c.getPlayerId()));
@@ -147,9 +177,30 @@ class ArgentinaCalendarYearCareerTests extends BaseTest {
 
     @Test
     void theEngagementsRollOverWhenTheYearTurns() {
-        assertFalse(reached.toLocalDate().isBefore(LocalDate.of(1894, 1, 3)), "reached " + reached);
+        assertFalse(reached.toLocalDate().isBefore(LocalDate.of(1894, 1, 10)), "reached " + reached);
         assertEquals(1894, seasonOnNewYear);
         assertTrue(clubsNotRolled.isEmpty(), "men still on 1893 engagements: " + clubsNotRolled);
+    }
+
+    @Test
+    void theCommitteeSeasonIsTheCalendarYearReviewedAfterTheLeague() {
+        assertEquals(List.of(1893), committeeYears, "the committee's season in 1893");
+        assertEquals(1893, firstReviewed, "first review on " + firstReviewedOn);
+        assertFalse(firstReviewedOn.isBefore(LocalDate.of(1893, 8, 1)), "reviewed before the league ended: "
+                + firstReviewedOn);
+        assertEquals(1894, committeeYearAtEnd);
+    }
+
+    @Test
+    void noCandidateArrivesInTheArgentineCloseSeason() {
+        assertEquals("1893-08", arrivalsInOctober);
+    }
+
+    @Test
+    void theNotRetainedListsComeInJanuaryNotMay() {
+        assertNotNull(notRetained1893On, "the 1893 not-retained lists");
+        assertEquals(java.time.Month.JANUARY, notRetained1893On.getMonth(), "1893 lists on " + notRetained1893On);
+        assertEquals(1894, notRetainedAtEnd);
     }
 
     @Test

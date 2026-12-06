@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.committee;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import java.time.LocalDate;
 import java.time.Month;
 import java.util.ArrayList;
 import java.util.List;
@@ -98,7 +99,10 @@ public final class TabledMotions {
         case CommitteeMotion.SACK_TRAINER:
             return TrainerHiring.canDismiss(game, club) ? null : "motion_no_trainer";
         case CommitteeMotion.FRIENDLY_ABROAD:
-            if (now.getMonth() != Month.APRIL && now.getMonth() != Month.MAY) {
+            // the month before the close season and its first month (England: April-May)
+            LocalDate closeStart = com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.closeSeasonStart(now.getYear());
+            LocalDate today = now.toLocalDate();
+            if (today.isBefore(closeStart.minusMonths(1)) || !today.isBefore(closeStart.plusMonths(1))) {
                 return "tabled_abroad_season";
             }
             return balance(club).compareTo(Shortlists.pounds(ABROAD_PENCE)) >= 0 ? null : "motion_no_money";

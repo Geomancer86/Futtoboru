@@ -44,7 +44,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyDial;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * G-05: every club's committee, every game day (D31: AI clubs the same as the player's).
@@ -105,10 +106,8 @@ public final class CommitteeManager {
     static final int PRAISE_AT = 80;
     static final int PRAISE_EVERY_DAYS = 56;
     static final int LEAGUE_GAMES_BEFORE_PLACE_COUNTS = 4;
-    /** A League season still running when the calendar turns is waited for until this month (July). */
-    static final int LAST_MONTH_TO_WAIT = 7;
-    /** A club outside the League sets its season's expectations on the first of this month (August). */
-    static final int MEETING_MONTH_OUTSIDE_LEAGUE = 8;
+    // ARG-PLAY-2: a League season still running when the calendar turns is waited for until 1 July, and a club
+    // outside the League sets its season's expectations on 1 August (SeasonWindow.leagueWaitEnds / preseasonStart)
 
     static final String[] OCCUPATIONS = { "mill_owner", "publican", "brewer", "solicitor", "schoolmaster", "doctor",
             "merchant", "manufacturer", "clergyman", "shopkeeper", "colliery_agent", "builder" };
@@ -175,7 +174,7 @@ public final class CommitteeManager {
 
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
         if (newSeason && c.getSeasonYear() != null && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())) {
-            if (leagueSeasonPending(league, c.getSeasonYear()) && today.getMonthValue() < LAST_MONTH_TO_WAIT) {
+            if (leagueSeasonPending(league, c.getSeasonYear()) && today.toLocalDate().isBefore(SeasonWindow.leagueWaitEnds(today.getYear()))) {
                 newSeason = false; // the League season runs into April: judge it when its table is final
             } else {
                 review(game, club, c, today, ours, messages);
@@ -342,7 +341,7 @@ public final class CommitteeManager {
      * season being prepared (editions, expectations); an event's season is {@link #seasonOf(SaveGame, LocalDateTime)}.
      */
     public static int footballYear(LocalDateTime day) {
-        return SeasonCalendar.startYearOf(day.toLocalDate());
+        return SeasonWindow.yearOf(day, java.time.Month.APRIL); // ARG-PLAY-2: England's April turn; the calendar year
     }
 
     /**
@@ -411,7 +410,7 @@ public final class CommitteeManager {
      */
     static boolean readyForExpectations(League league, int year, LocalDateTime today) {
         return edition(league, year) != null
-                || !today.toLocalDate().isBefore(java.time.LocalDate.of(year, MEETING_MONTH_OUTSIDE_LEAGUE, 1));
+                || !today.toLocalDate().isBefore(SeasonWindow.preseasonStart(year)); // ARG-PLAY-2: 1 August; 1 March 1893
     }
 
     /**
@@ -836,7 +835,7 @@ public final class CommitteeManager {
             MessageManager messages) {
         int year = c.getSeasonYear();
         c.setReviewedYear(year);
-        LocalDateTime from = LocalDateTime.of(year, 4, 1, 0, 0); // the calendar's season turn (CalendarRules)
+        LocalDateTime from = SeasonWindow.startOfSeason(year, java.time.Month.APRIL).atStartOfDay(); // the season turn (ARG-PLAY-2)
         StringBuilder lines = new StringBuilder();
         int delta = 0;
 

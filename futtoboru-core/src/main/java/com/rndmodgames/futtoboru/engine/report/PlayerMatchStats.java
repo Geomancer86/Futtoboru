@@ -8,7 +8,8 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
-import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * STAT-01 (MATCH-06 consumer side): each man's count of one match, read from its stored event log (E-17, MD-02h),
@@ -288,7 +289,7 @@ public final class PlayerMatchStats {
         if (club == null || playerId == null || today == null || club.getPlayedMatches() == null) {
             return new Season(0, sum, false);
         }
-        LocalDate from = LocalDate.of(today.getMonthValue() >= 8 ? today.getYear() : today.getYear() - 1, 8, 1);
+        LocalDate from = SeasonWindow.startOf(today, java.time.Month.AUGUST); // ARG-PLAY-2
         for (Match m : club.getPlayedMatches()) {
             if (m == null || m.getMatchDateTime() == null || m.getMatchDateTime().toLocalDate().isBefore(from)) {
                 continue;

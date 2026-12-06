@@ -34,8 +34,16 @@ Release check: <to be filled at tag time>
   every League club, yours and the AI clubs' alike.
 - February 1892, Manchester: the League rules that it recognises only the members' majority when a club votes on
   becoming a limited company; the minutes of such a vote say so.
-- (check) The 1892 election campaign (ELECT-92): canvass for a place when the League grows to 16 clubs and takes in a
-  Second Division, if merged by the tag.
+
+### The 1892 election campaign
+- 23 March 1892: the League resolves to grow to 16 clubs and take in a Second Division. A club outside the League
+  can canvass the members: circular letters, visits, a dinner for the committee men, or promises of fixtures, each
+  with a line on what it costs and how many votes it may bring. The May meeting's letter says where you landed:
+  First Division, Second Division, or neither, and 1892-93 starts there.
+- A League club's secretary gets a ballot and can back up to three candidates; his standing rises or falls with how
+  they fare.
+- AI clubs canvass too. The meeting is decided by the votes in your world, in every mode, never by the history
+  books.
 
 ### Fixes
 - Country calendars are kept under the season of the same name, so the 1890-91 Scottish League closes on its real

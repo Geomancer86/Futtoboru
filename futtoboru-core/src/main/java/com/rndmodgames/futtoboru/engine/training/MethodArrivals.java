@@ -209,7 +209,7 @@ public final class MethodArrivals {
     static List<TrainingMethods.Method> deliver(DatabaseLoader db, Club club, LocalDateTime today,
             MessageManager messages) {
         List<TrainingMethods.Method> told = new ArrayList<>();
-        if (club == null || messages == null || today.getMonthValue() != 1 || today.getDayOfMonth() != 1) {
+        if (club == null || messages == null || today.getMonthValue() != 1 || today.getDayOfMonth() != 1) { // SEASON-WINDOW-OK: New Year
             return told;
         }
         LocalDate day = today.toLocalDate();

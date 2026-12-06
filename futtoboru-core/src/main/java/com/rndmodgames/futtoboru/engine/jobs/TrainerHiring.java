@@ -2,8 +2,6 @@ package com.rndmodgames.futtoboru.engine.jobs;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import java.time.Month;
-import java.time.MonthDay;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
@@ -34,6 +32,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * TRN-01 + TRN-02: the committee engages and dismisses the club's trainer. The trainer is a club post the secretary
@@ -48,7 +47,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * </ol>
  * An AI club changes its trainer by the same calls ({@link #daily}); a dismissed man is on the market for any club's
  * advert. TRN-02: an AI club's committee reviews its trainer once a year, the day after the season ends
- * ({@link #REVIEW_DAY}): a poor season (the bottom third of its table) or a man it judges weak (one or two stars,
+ * ({@code SeasonWindow.isTurnDay}: 1 May; 1 January on the calendar year): a poor season (the bottom third of its table) or a man it judges weak (one or two stars,
  * {@link #WEAK_STARS}) may cost him the post. Any club's advert may also draw a capable man from a smaller club
  * (a lower wage band): engaged, he gives his own club a week's notice and leaves it for the bigger one, which then
  * changes its trainer by the same path. The player reads a line in the inbox when a rival changes its trainer, and
@@ -84,8 +83,6 @@ public final class TrainerHiring {
     static final String EVERTON = "everton";
     public static final String MSG_RIVAL = "TRAINER_RIVAL_NEWS";
     public static final String MSG_LEFT = "TRAINER_LEFT";
-    /** TRN-02: the day an AI club's committee reviews its trainer: the day after the season ends (30 April). */
-    static final MonthDay REVIEW_DAY = MonthDay.of(Month.MAY, 1);
     /** TRN-02: the chance of notice after a poor season, for a weak man, for both (placeholders, D30). */
     static final double POOR_SEASON_CHANCE = 0.4;
     static final double WEAK_CHANCE = 0.3;
@@ -250,7 +247,7 @@ public final class TrainerHiring {
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
                 step(game, club, s, today, root);
-            } else if (club != mine && REVIEW_DAY.equals(MonthDay.from(today))
+            } else if (club != mine && SeasonWindow.isTurnDay(today.toLocalDate())
                     && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, ADVERT_PENCE)) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {

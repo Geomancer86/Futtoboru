@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.engine.travel;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.time.Month;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
@@ -24,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.training.Fatigue;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * TOUR-01 (D60 / producer 5 Dec): the close-season tour abroad. From the season tours began
@@ -93,7 +93,7 @@ public final class Tours {
     }
 
     private static LocalDate may1(int year) {
-        return LocalDate.of(year, Month.MAY, 1);
+        return SeasonWindow.closeSeasonStart(year); // ARG-PLAY-2: 1 May; 1 September 1893
     }
 
     /** @return the host country code a club is offered in a year */

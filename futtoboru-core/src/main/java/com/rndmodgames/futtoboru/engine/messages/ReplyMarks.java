@@ -117,8 +117,15 @@ public final class ReplyMarks {
                 || com.rndmodgames.futtoboru.engine.era.Committee.MSG_QUESTION.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.Committee.answered(game, m); // GB-2: stood / answered
         }
+        if (com.rndmodgames.futtoboru.engine.era.Council.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.Council.FA.answered(game, m); // GB-3: stood / answered
+        }
         if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.PenaltyVote.answered(game); // VOTE-91: a position taken
+        }
+        if (com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.MSG_CANVASS.equals(type)
+                || com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.MSG_BALLOT.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.ExpansionCampaign.answered(game); // ELECT-92: acted / backed
         }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
