@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1933,1,san-lorenzo-de-almagro,34,22,6,6,81,48,50,champions,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,2,boca-juniors,34,22,5,7,86,47,49,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,3,racing-club-avellaneda,34,21,6,7,76,33,48,cup winners,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,4,river-plate-buenos-aires,34,20,6,8,71,36,46,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,5,gimnasia-y-esgrima-la-plata,34,21,4,9,90,55,46,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,6,club-atletico-independiente,34,18,5,11,54,39,41,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,7,velez-sarsfield,34,15,8,11,60,43,38,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,8,chacarita-juniors,34,14,7,13,55,61,35,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,9,platense,34,11,9,14,61,74,31,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,10,estudiantes-la-plata,34,12,6,16,60,65,30,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,11,ferro-carril-oeste,34,9,10,15,43,56,28,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,12,club-atletico-huracan,34,10,7,17,49,60,27,,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,13,quilmes-cricket-club,34,8,10,16,41,61,26,relegated,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,14,argentinos-juniors,34,8,9,17,45,71,25,relegated,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,15,club-atletico-lanus,34,7,10,17,52,76,24,relegated,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,16,talleres-remedios-de-escalada,34,7,9,18,61,84,23,relegated,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,17,club-atletico-atlanta,34,9,5,20,46,70,23,relegated,SRC:https://www.rsssf.org/tablesa/arg33.html
+1933,18,club-atletico-tigre,34,9,4,21,44,96,22,relegated,SRC:https://www.rsssf.org/tablesa/arg33.html

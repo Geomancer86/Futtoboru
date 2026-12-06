@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1931-32,1,necaxa-mexico-city,14,11,1,2,62,25,23,level on 23 with Atlante; playoff,SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,2,atlante-mexico-city,14,11,1,2,53,23,23,"level on 23; won the playoff, champions",SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,3,asturias-mexico-city,14,9,2,3,40,34,20,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,4,club-america-mexico-city,14,5,2,7,39,42,12,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,5,germania-fv-mexico-city,14,4,4,6,36,45,12,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,6,sporting-mexico-city,14,4,2,8,29,34,10,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,7,marte-mexico-city,14,2,3,9,30,57,7,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1931-32,8,leones-op-mexico-city,14,2,1,11,24,53,5,,SRC:https://www.rsssf.org/tablesm/mex32.html

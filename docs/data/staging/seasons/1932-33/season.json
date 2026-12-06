@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +234,27 @@
         "notes": "Round 1 proper Sat 26 November 1932 (68 clubs, 34 ties); R2 10 December, R3 14 January 1933, R4 28 January, R5 18 February, R6 (quarter-finals) 4 March, SF 18 March, F 29 April 1933. Qualifying: extra preliminary Saturday 3 September 1932, preliminary 17 Sep, qualifying 1-4 on 1 Oct, 15 Oct, 29 Oct, 12 Nov (Wikipedia calendar)."
       },
       "notes": "Round 1 proper Sat 26 November 1932, R2 10 December, R3 14 January 1933, R4 28 January, R5 18 February, R6 (quarter-finals) 4 March, SF 18 March, F 29 April 1933. Qualifying rounds are not staged (no free per-tie source)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1932-33",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1932-33 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city",
+        "leones-op-mexico-city",
+        "germania-fv-mexico-city",
+        "marte-mexico-city",
+        "club-mexico-city-1910",
+        "sporting-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex33.html"
+      ],
+      "notes": "R-852: Liga Mayor del DF in two series after the 1931-32 split: Series A (first level) Necaxa (champions), Atlante, America, Espana, Asturias; Series B Leones, Germania FV, Marte, Club Mexico (printed 'Mexico FC'), Sporting; 20 rounds, 11 Dec 1932-11 Jun 1933 (suspended 5 Mar-16 Apr for the visit of Audax Italiano). Tables staged per series (files _mexico-serie-a/-b), 20 rows each, all scored; the tables count 8 matches per club and check the rows for all 10 clubs. Relegation playoff Leones 2-6 Asturias, Asturias 9-3 Leones (results_1932-33_mexico_playoff.csv): Asturias stay in Series A. Copa Mexico (first, Necaxa over Germania 3-1) is a cup, not staged. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -294,5 +316,6 @@
       }
     ],
     "notes": "R-583: league dates from four club season pages (the First Division and Manchester clubs' Second Division rows); cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

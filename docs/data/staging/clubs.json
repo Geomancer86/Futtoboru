@@ -84676,5 +84676,525 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Argentina)"
     ],
     "notes": "R-847: printed \"Honor y Patria\" in the 1930 Primera Division (35th of 36, 14 points, relegated). es Wikipedia: from Bernal, promoted as champion of the Segunda Division. Founding date and ground not read here."
+  },
+  {
+    "id": "social-y-sportivo-buenos-aires",
+    "name": "Social y Sportivo Buenos Aires",
+    "fullName": "Social y Sportivo Buenos Aires",
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "notes": "R-850: RSSSF arg31a 'Sportivo Buenos Aires and Social y Deportivo Buenos Aires merged in Social y Sportivo Buenos Aires' (1931 AAF Amateurs y Profesionales, 3rd of 16). A separate record from sportivo-buenos-aires (the page prints 'Sportivo Buenos Aires' in the abandoned May 1931 championship): no link decided beyond the printed merger."
+  },
+  {
+    "id": "platense-vlo-buenos-aires",
+    "name": "Platense (VLo)",
+    "fullName": "Platense (VLo)",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "notes": "R-850: printed 'Platense (VLo)' once, in the abandoned May 1931 AAAF championship (Velez Sarsfield 2-1, annulled). Not the professional club platense (the page prints 'Platense' for that); what 'VLo' stands for is not on the page and not decided here."
+  },
+  {
+    "id": "calt-asuncion",
+    "name": "C.A.L.T.",
+    "fullName": "C.A.L.T.",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-851: Paraguayan top-flight club in the 1932 Torneo pro Hospital del Chaco (named as a participant) and in the 1935 half championship (RSSSF: excluded in July 1935 for having no field in Asuncion, later readmitted). Name as printed; the full name is not printed on the page read; no founding data; not merged with any other club."
+  },
+  {
+    "id": "atletico-corrales-asuncion",
+    "name": "Atletico Corrales",
+    "fullName": "Atletico Corrales",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1931",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1935"
+    ],
+    "notes": "R-851: Paraguayan top-flight club in 1931 and 1935 (es Wikipedia participant lists). No founding data read; city not printed; not merged with any other club."
+  },
+  {
+    "id": "universo-asuncion",
+    "name": "Universo",
+    "fullName": "Universo",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1931",
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-851: Paraguayan top-flight club in 1930-31 (es Wikipedia 1931 participants; RSSSF names Universo among the 1930 field). No founding data read; city not printed; not merged with any other club."
+  },
+  {
+    "id": "carlos-walker-santiago",
+    "name": "Carlos Walker",
+    "fullName": "Carlos Walker",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Santiago club in the 1934 professional Primera Division (and the 1935 Serie B). No founding data read; not merged with any other club."
+  },
+  {
+    "id": "ferroviarios-santiago",
+    "name": "Ferroviarios",
+    "fullName": "Ferroviarios",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html"
+    ],
+    "notes": "R-851: Santiago club in the 1934 professional Primera Division (and the 1935 Serie B). Not merged with Valparaiso Ferroviarios (ferroviarios-valparaiso). No founding data read."
+  },
+  {
+    "id": "deportivo-aleman-santiago",
+    "name": "Deportivo Aleman",
+    "fullName": "Deportivo Aleman",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html"
+    ],
+    "notes": "R-851: Santiago club in the 1934 professional Primera Division (relegated). Not merged with Deutscher (deutscher-santiago): the pages print different names. No founding data read."
+  },
+  {
+    "id": "las-zorras-valparaiso",
+    "name": "Las Zorras",
+    "fullName": "Las Zorras",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club (runner-up 1931; fourth in 1935), printed 'CD Las Zorras' / 'CS Las Zorras' (RSSSF). No founding data read; not merged with any other club."
+  },
+  {
+    "id": "societa-sportiva-italiana-valparaiso",
+    "name": "Societa Sportiva Italiana",
+    "fullName": "Societa Sportiva Italiana",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league champion 1932 and runner-up 1935; RSSSF notes it was a merger of Ciclista Italiana de Vina del Mar and Veloce Ciclista Italiano de Valparaiso. Not merged with any other club."
+  },
+  {
+    "id": "vina-del-mar-valparaiso",
+    "name": "Vina del Mar",
+    "fullName": "Vina del Mar",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club (runner-up 1932, third in 1935), printed 'Vina del Mar' (RSSSF). Not merged with Everton or any other Vina del Mar club."
+  },
+  {
+    "id": "florida-valparaiso",
+    "name": "Florida",
+    "fullName": "Florida",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club in 1935 (RSSSF). No founding data read; not merged with any other club."
+  },
+  {
+    "id": "ued-valparaiso",
+    "name": "UED",
+    "fullName": "UED",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club in 1935, printed 'UED' (RSSSF); the full name is not printed. Not merged with any other club."
+  },
+  {
+    "id": "jorge-v-valparaiso",
+    "name": "Jorge V",
+    "fullName": "Jorge V",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-851: Valparaiso league club in 1935, printed 'Jorge V.' (RSSSF). Not merged with jorge-v-santiago: the page names no city."
+  },
+  {
+    "id": "sporting-mexico-city",
+    "name": "Sporting",
+    "fullName": "Sporting",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex31.html"
+    ],
+    "notes": "R-852: Mexico City club that joined the 'Grupo de los cinco' in 1930-31 (RSSSF mex31) and played 1931-32 to 1932-33 (printed \"Sporting\"; last in Series B 1932-33). Nothing else read."
+  },
+  {
+    "id": "leones-op-mexico-city",
+    "name": "Leones OP",
+    "fullName": "Leones OP",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex32.html"
+    ],
+    "notes": "R-852: Leones Obras Publicas, a team of Mexico City government workers (RSSSF mex32 note); printed \"Leones\" in 1930-31 notes and 1932-33, \"Leones OP\" in 1931-32. One id for the printed lineage; nothing else read."
+  },
+  {
+    "id": "alianza-frigorifico-callao",
+    "name": "Alianza Frigorifico",
+    "fullName": "Alianza Frigorifico",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1931"
+    ],
+    "notes": "R-852: Callao club promoted from the Division Intermedia 1930, 4th of 12 in 1931 (es Wikipedia); RSSSF peruhist prints it as \"Atletico Frigorifico\" in the relegated list. Not alianza-lima or alianza-callao."
+  },
+  {
+    "id": "sucre-fbc-lima",
+    "name": "Sucre FBC",
+    "fullName": "Sucre FBC",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933"
+    ],
+    "notes": "R-852: Lima club promoted from the Division Intermedia 1932, 1933 and 1934 first division (printed \"Sucre FBC\", \"Sucre\" in tables). Not mariscal-sucre-fc."
+  },
+  {
+    "id": "union-carbone-peru",
+    "name": "Union Carbone",
+    "fullName": "Union Carbone",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1934"
+    ],
+    "notes": "R-852: promoted to the 1934 first division (es Wikipedia 1933 infobox and RSSSF peruhist); the city is not printed on the pages read."
+  },
+  {
+    "id": "nimbles-railway-la-paz",
+    "name": "Nimbles Railway",
+    "fullName": "Nimbles Railway",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: printed \"Nimbles Railway\" (RSSSF bol32) and \"Nimbles Rail\" (boldeptchamp, 1931 champions); es Wikipedia prints \"Nimbles\" for 1931. Not merged with nimbles-sport-la-paz (the 1932 page lists Nimbles Railway and Nimbles Sports as two clubs)."
+  },
+  {
+    "id": "nimbles-sports-la-paz",
+    "name": "Nimbles Sports",
+    "fullName": "Nimbles Sports",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: printed \"Nimbles Sports\" in the 1932 Serie A. Probably nimbles-sport-la-paz (1914 \"Nimbles Sport\") but the page does not say so: NOT merged."
+  },
+  {
+    "id": "huracan-viacha",
+    "name": "Huracan de Viacha",
+    "fullName": "Huracan de Viacha",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/boldeptchamp.html"
+    ],
+    "notes": "R-852: 1931 runners-up of the La Paz championship (RSSSF \"Huracan de Viacha\"; es Wikipedia \"Huracan\")."
+  },
+  {
+    "id": "huracan-la-paz",
+    "name": "Huracan",
+    "fullName": "Huracan",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: printed \"Huracan\" in the 1932 Serie B. Probably huracan-viacha but the page prints no town: NOT merged."
+  },
+  {
+    "id": "ayacucho-la-paz",
+    "name": "Ayacucho",
+    "fullName": "Ayacucho",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-852: 1935 runners-up (printed \"Ayacucho\"). Probably deportivo-ayacucho-la-paz (1932) but not stated: NOT merged."
+  },
+  {
+    "id": "deportivo-ayacucho-la-paz",
+    "name": "Deportivo Ayacucho",
+    "fullName": "Deportivo Ayacucho",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: 1932 Serie B (RSSSF bol32)."
+  },
+  {
+    "id": "independiente-la-paz",
+    "name": "Independiente",
+    "fullName": "Independiente",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: 1932 Serie A (RSSSF bol32). Nothing else read."
+  },
+  {
+    "id": "northern-fc-la-paz",
+    "name": "Northern FC",
+    "fullName": "Northern FC",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: 1932 Serie A (RSSSF bol32). Nothing else read."
+  },
+  {
+    "id": "atletico-alianza-la-paz",
+    "name": "Atletico Alianza",
+    "fullName": "Atletico Alianza",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: 1932 Serie A (RSSSF bol32). Nothing else read."
+  },
+  {
+    "id": "atletico-sopocachi-la-paz",
+    "name": "Atletico Sopocachi",
+    "fullName": "Atletico Sopocachi",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: 1932 Serie B (RSSSF bol32). Nothing else read."
+  },
+  {
+    "id": "said-yarur-la-paz",
+    "name": "Said Yarur",
+    "fullName": "Said Yarur",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol32.html"
+    ],
+    "notes": "R-852: 1932 Serie B; the page prints \"Said Yaurur\" in the participants list and \"Said Yarur\" in the results (results spelling used)."
+  },
+  {
+    "id": "alemania-fc-venezuela",
+    "name": "Alemania FC",
+    "fullName": "Alemania FC",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Venezuela)"
+    ],
+    "notes": "R-852: the 'de colonia' (German community) club of the 1931-32 Venezuelan championships; the city is not printed."
+  },
+  {
+    "id": "italia-fc-venezuela",
+    "name": "Italia FC",
+    "fullName": "Italia FC",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+    ],
+    "notes": "R-852: 1932 participant (last in the list); the city is not printed."
+  },
+  {
+    "id": "italia-guayaquil",
+    "name": "Italia (Guayaquil)",
+    "fullName": "Italia (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-852: printed \"Italia\", runner-up 1931, champions 1935 of the Guayaquil amateur championship."
+  },
+  {
+    "id": "athletic-club-guayaquil",
+    "name": "Athletic Club (Guayaquil)",
+    "fullName": "Athletic Club (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-852: printed \"Athletic Club\", unbeaten champions 1932."
+  },
+  {
+    "id": "daring-guayaquil",
+    "name": "Daring (Guayaquil)",
+    "fullName": "Daring (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-852: printed \"Daring\", third 1933, champions 1934."
+  },
+  {
+    "id": "lde-g-guayaquil",
+    "name": "LDE(G)",
+    "fullName": "LDE(G)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-852: printed \"LDE(G)\", third 1935; not expanded or merged."
+  },
+  {
+    "id": "union-talleres-lanus",
+    "name": "Union Talleres-Lanus",
+    "fullName": "Union Talleres-Lanus",
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ],
+    "notes": "R-853: printed 'Union Talleres-Lanus' in the 1934 Argentine championship (12th of 14, dissolved). RSSSF arg33 prose: 'Promoted: Atlanta-Argentinos Juniors and Union Talleres-Lanus. Note: These four teams were forced to merge.' Kept apart from talleres-remedios-de-escalada and club-atletico-lanus: no link decided beyond the printed merger."
+  },
+  {
+    "id": "atlanta-argentinos-juniors",
+    "name": "Atlanta-Argentinos Juniors",
+    "fullName": "Atlanta-Argentinos Juniors",
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ],
+    "notes": "R-853: printed 'Atlanta-Argentinos Juniors' in the 1934 championship rounds 1 to 25; RSSSF: 'was replaced by Argentinos Juniors due to administrative issues found in Atlanta' (note under 19 Sep; Argentinos Juniors first match 23 Sep). Kept apart from club-atletico-atlanta and argentinos-juniors; the printed 1934 table lists one 'Argentinos Juniors' row for the whole season."
+  },
+  {
+    "id": "sportivo-alsina",
+    "name": "Sportivo Alsina",
+    "fullName": "Sportivo Alsina",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg33a.html"
+    ],
+    "notes": "R-853: printed 'Sportivo Alsina' in the 1933 amateur championship (5th of 20). Town and founding not researched."
+  },
+  {
+    "id": "sportivo-acassuso",
+    "name": "Sportivo Acassuso",
+    "fullName": "Sportivo Acassuso",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg33a.html"
+    ],
+    "notes": "R-853: printed 'Sportivo Acassuso' in the 1933 amateur championship (11th of 20). Not identified with club-atletico-acassuso (name differs; no link printed)."
+  },
+  {
+    "id": "jequia-rio",
+    "name": "Jequia",
+    "fullName": "Jequia (Rio)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1936.htm"
+    ],
+    "notes": "R-855: 1936 LCF Rio, sixth of six."
+  },
+  {
+    "id": "lusitano-fc-sao-paulo",
+    "name": "Lusitano",
+    "fullName": "Lusitano FC (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1936-1940 (printed Lusitano FC and Luzitano); bottom of the table in 1936, 1937, 1938. Not merged with luzitano-sao-paulo (1914 LPF) on name alone."
+  },
+  {
+    "id": "albion-sao-paulo",
+    "name": "Albion",
+    "fullName": "Albion (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1936: 12th, 11 games (did not play the 2nd turno)."
+  },
+  {
+    "id": "tremembe-sao-paulo",
+    "name": "Tremembe",
+    "fullName": "Tremembe (Sao Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: APEA Paulista 1936: fourth of seven. Table-only record."
+  },
+  {
+    "id": "primeiro-de-maio-apea-sao-paulo",
+    "name": "Primeiro de Maio",
+    "fullName": "Primeiro de Maio (APEA, Sao Paulo 1936)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: APEA Paulista 1936: fifth of seven (printed 1o de Maio, match list Primeiro de Maio). Not merged with primeiro-de-maio-sao-paulo (1927 APEA, city not read) on name alone."
+  },
+  {
+    "id": "sao-paulo-railway-fc-sao-paulo",
+    "name": "Sao Paulo Railway",
+    "fullName": "Sao Paulo Railway Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1936.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1936-1940 (printed SP Railway / Sao Paulo Railway). Not merged with sao-paulo-railway-team-sao-paulo (1895 works team) on name alone."
+  },
+  {
+    "id": "comercial-fc-sao-paulo",
+    "name": "Comercial (SP)",
+    "fullName": "Comercial (Sao Paulo, 1939-40)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
+    ],
+    "notes": "R-855: LPF Paulista 1939 (10th) and 1940 (10th), printed Comercial (SP). Not merged with comercial-sp-sao-paulo (single 1927 APEA row) on name alone."
   }
 ]

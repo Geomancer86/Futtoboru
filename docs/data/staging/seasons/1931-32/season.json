@@ -8,7 +8,8 @@
     "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
   ],
   "countries": [
-    "england"
+    "england",
+    "mexico"
   ],
   "editions": [
     {
@@ -233,6 +234,25 @@
         "notes": "Round 1 proper Sat 28 November 1931 (68 clubs, 34 ties; the Burton Town v Wigan Borough tie was a walkover as printed), R2 12 December (17 ties), R3 9 January 1932 (64 clubs), R4 23 January, R5 13 February, R6 (quarter-finals) 27 February (the calendar table prints 27 March, the round page 27 February), SF 12 March, F 23 April 1932. Qualifying: extra preliminary 5 Sep, preliminary 19 Sep, qualifying 1-4 on 3 Oct, 17 Oct, 31 Oct and 13 Nov 1931."
       },
       "notes": "`participants` are the 64 clubs of round 3 proper (the 64-club knockout); the clubs that went out in rounds 1 and 2 only are in docs/data/facup_1931-32.csv (144 rows)."
+    },
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1931-32",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1931-32 Liga Mayor del Distrito Federal",
+      "participants": [
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "asturias-mexico-city",
+        "club-america-mexico-city",
+        "germania-fv-mexico-city",
+        "sporting-mexico-city",
+        "marte-mexico-city",
+        "leones-op-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex32.html"
+      ],
+      "notes": "R-852: Eight clubs (Leones OP and Sporting replaced Espana and Club Mexico), Liga Mayor del Distrito Federal after the 7 Jul 1931 agreement (Federacion Mexicana del Centro de Futbol Asociacion), 28 rounds, 10 Jan-14 Aug 1932. Necaxa and Atlante level on 23: playoff Necaxa 2-3 Atlante, Atlante 1-1 Necaxa, Necaxa 0-1 Atlante (results_1931-32_mexico_playoff.csv), Atlante champions. 56 rows, all scored; the table checks the rows for all 8 clubs. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
     }
   ],
   "calendar": {
@@ -294,5 +314,6 @@
       }
     ],
     "notes": "R-581: league dates from four club season pages; cup dates from the Wikipedia FA Cup page."
-  }
+  },
+  "countryCalendars": []
 }

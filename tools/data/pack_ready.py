@@ -98,16 +98,18 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
 
 
 LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
-                 "argentine-aam-primera-division": "_argentina-aam", "uruguayan-fuf-primera-division": "_uruguay-fuf",
+                 "argentine-aam-primera-division": "_argentina-aam",
+                 "argentine-aaaf-primera-division-amateur": "_argentina-aaaf", "uruguayan-fuf-primera-division": "_uruguay-fuf",
 "uruguayan-primera-division": "_uruguay",
                  "campeonato-paulista": "_sao-paulo", "campeonato-carioca": "_rio",
                  "campeonato-paulista-apea": "_sao-paulo-apea", "campeonato-paulista-laf": "_sao-paulo-laf", "campeonato-carioca-afrj": "_rio-afrj",
                  "campeonato-carioca-amea": "_rio-amea", "campeonato-carioca-lcf": "_rio-lcf",
-                 "campeonato-carioca-fmd": "_rio-fmd", "campeonato-paulista-lpf-pro": "_sao-paulo-lpf", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
+                 "campeonato-carioca-fmd": "_rio-fmd", "campeonato-carioca-lfrj": "_rio-lfrj", "campeonato-paulista-lpf-pro": "_sao-paulo-lpf", "paraguayan-primera-division": "_paraguay", "peruvian-primera-division": "_peru",
                  "la-paz-football-association-championship": "_bolivia",
                  "football-association-of-chile-championship": "_chile",
                  "santiago-football-association-league": "_chile-santiago",
-                 "liga-central-de-football-de-santiago": "_chile-santiago", "venezuelan-primera-division": "_venezuela",
+                 "liga-central-de-football-de-santiago": "_chile-santiago",
+                 "chilean-primera-division": "_chile-pro", "venezuelan-primera-division": "_venezuela",
                  "colombian-primera-division": "_colombia", "guayaquil-amateur-championship": "_ecuador"}
 
 

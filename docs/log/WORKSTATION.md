@@ -1662,3 +1662,7 @@
 - 2026-12-05 · CLAIM · QOL-DESK, GB-3 · WS PM (D69 queue)
 
 - 2026-12-05 · DONE · ELECT-92 · merged (1892 expansion campaign player + AI; brief had asked Historical to force the real lists, reverted before merge: D17, game vote decides in every mode; numbers D30; League1892CareerBotTest slow, watch Jenkins). Season 4 release notes updated
+- 2026-12-05 · MERGE (develop, producer-approved) · research into develop + build_foreign regenerated (Argentine AI league real 1893-1930, first simulated 1931), foreign tests re-pinned; foreign/history/start-season tests + 9 guards green; Jenkins #474/#475 SUCCESS, #476 running. MERGE (research) · R-850 (Argentina 1931 pro + amateur). Note: next develop merge must rerun build_foreign (1931 pro now researched). CLAIM R-853.
+- 2026-12-05 · MERGE (research) · R-851 (Paraguay + Chile 1931-35), R-852 (Peru/Bolivia/Venezuela/Ecuador 1931-35, Mexico 1930-35); validate 0. CLAIM R-854, R-855.
+- 2026-12-05 · MERGE (research) · R-854 (Uruguay 1936-40), R-853 (Argentina 1932-34), R-855 (Rio + SP 1936-40 incl. LFRJ); validate 0. CLAIM R-856..R-858.
+- 2026-12-05 · CLAIM (research) · WS PM (producer-approved): 1891-92 pack gaps ahead of LATAM 1930s -> R-859..R-861; no new LATAM batches until these fold (R-856..R-858 finish).

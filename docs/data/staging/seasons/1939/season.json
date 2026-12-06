@@ -1,0 +1,135 @@
+{
+  "id": "1939",
+  "name": "1939 Season",
+  "description": "Staged pack for the 1939 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1939-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru39.html"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru39.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru39.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru39.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1939, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1939.htm",
+          "notes": "First match printed 1939-04-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1939.htm",
+          "notes": "Last match printed 1939-12-31 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1939.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1939, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1939",
+      "competition": "uruguayan-primera-division",
+      "name": "1939 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "montevideo-wanderers-uruguay",
+        "liverpool-montevideo",
+        "ca-river-plate-montevideo",
+        "defensor-montevideo",
+        "racing-club-montevideo",
+        "central-football-club-montevideo",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru39.html"
+      ],
+      "notes": "Eleven clubs, 22 rounds with a bye each round (110 matches). Nacional and Penarol level on 28 points; Nacional won the championship playoff 3-2 after extra time on 28 April 1940 (_playoff file). Bella Vista kept their place after beating Progreso. All 110 matches staged, undated; Nacional v Racing (round 13) is an award to Racing (originally 6-1, ineligible player) and has no goals; the printed table counts the 6-1 (exception filed)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1939",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1939 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "fluminense-football-club",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "madureira-esporte-clube",
+        "bangu-athletic-club",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1939.htm"
+      ],
+      "notes": "R-855: 9 clubs in the printed table, 108 rows (0 without goals: awards, void or annulled, see the row notes); first in the table clube-de-regatas-do-flamengo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1939",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1939 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "sao-paulo-railway-fc-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "juventus-sao-paulo",
+        "hespanha-sao-paulo",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1939.htm"
+      ],
+      "notes": "R-855: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+    }
+  ]
+}
