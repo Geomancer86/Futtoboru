@@ -532,6 +532,72 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
       ],
       "notes": "RP-10: 23 clubs, 46 fechas (two rounds of 23, one club rests each fecha), 506 rows, dates printed for some fechas only (first and last match of a fecha block). Colon champions and Quilmes runners-up, both promoted to the Primera Division (1966); no relegation (suspended per the page). Central Cordoba (Rosario) had 10 points deducted (page footnote). The printed table disagrees with the printed results for Deportivo Italiano and Central Cordoba (see table_exceptions_RP-10.json)."
+    },
+    {
+      "id": "uruguayan-segunda-division-1965",
+      "competition": "uruguayan-segunda-division",
+      "name": "1965 Uruguayan Segunda Division (Primera B)",
+      "participants": [
+        "defensor-montevideo-1965",
+        "la-luz-futbol-club",
+        "progreso-montevideo",
+        "liverpool-montevideo",
+        "central-espanol-montevideo",
+        "platense-uruguay-1965",
+        "mar-de-fondo-montevideo-1965",
+        "bella-vista-montevideo",
+        "ca-river-plate-montevideo",
+        "misiones-football-club-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru65.html"
+      ],
+      "notes": "POOL-LATAM: 10 clubs, 18 rounds, table as printed (RSSSF 'Uruguay 1965'). Defensor champions and promoted; Misiones relegated on promedio. No results staged. Reuse: central (RSSSF 'Central', es Wikipedia 'Central Espanol') = central-espanol-montevideo (staged separately as central-football-club-montevideo, whose note calls it the same club: PM may fold); river plate = ca-river-plate-montevideo (post-1932 club); misiones = misiones-football-club-montevideo (merged 1980 into Miramar Misiones). Cities not printed by RSSSF."
+    },
+    {
+      "id": "chilean-segunda-division-1965",
+      "competition": "chilean-segunda-division",
+      "name": "1965 Chilean Segunda Division",
+      "participants": [
+        "club-deportivo-ferrobadminton",
+        "huachipato-talcahuano",
+        "colchagua-san-fernando-1965",
+        "municipal-de-santiago-1965",
+        "luis-cruz-martinez-curico-1965",
+        "club-de-deportes-nublense",
+        "san-antonio-unido-1965",
+        "trasandino-los-andes",
+        "deportes-ovalle-1965",
+        "lister-rossel-linares-1965",
+        "san-bernardo-central-1965",
+        "universidad-tecnica-santiago-1965",
+        "iberia-puente-alto-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965"
+      ],
+      "notes": "POOL-LATAM: 13 clubs, 36 matches each, table as printed (no point deductions printed). Ferrobadminton champions and promoted. Huachipato entered the professional league this year. Reused ids: Ferrobadminton, Huachipato, Nublense, Trasandino (printed with city Los Andes), Coquimbo Unido, Lota Schwager, Antofagasta Portuario = cd-antofagasta, Deportes Concepcion. Cities (printed): Colchagua San Fernando, Ovalle Ovalle, Lister Rossel Linares, Luis Cruz Martinez Curico, Municipal and Universidad Tecnica Santiago, Iberia Puente Alto, San Bernardo, San Antonio, Nublense Chillan, Huachipato Talcahuano, Coquimbo Coquimbo, Concepcion, Lota Schwager Coronel, Antofagasta."
+    },
+    {
+      "id": "peruvian-segunda-division-1965",
+      "competition": "peruvian-segunda-division",
+      "name": "1965 Peruvian Segunda Division",
+      "participants": [
+        "mariscal-sucre-fc",
+        "intimos-de-la-legua-1965",
+        "juventud-gloria-1965",
+        "porvenir-miraflores-lima",
+        "atletico-lusitania-1965",
+        "atletico-sicaya-1965",
+        "union-america-lima",
+        "atletico-deportivo-olimpico-callao",
+        "kdt-nacional-lima",
+        "atletico-chalaco"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru2hist.html"
+      ],
+      "notes": "POOL-LATAM: 10 clubs, 18 matches, table as printed (played, won, drawn, lost, points; no goals). Mariscal Sucre champions and promoted; Atletico Chalaco relegated to the Liga del Callao. No results staged. Reused ids on exact name within the Peruvian pyramid: Mariscal Sucre, Porvenir Miraflores (Primera 1957), Union America, KDT Nacional, Atletico Deportivo Olimpico (atletico-deportivo-olimpico-callao), Atletico Chalaco, Ciclista Lima. RSSSF prints no cities or notes besides promotion and relegation."
     }
   ]
 }

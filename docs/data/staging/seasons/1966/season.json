@@ -592,6 +592,75 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
       ],
       "notes": "RP-10: 22 clubs, 42 fechas, results rows as listed in results_1966_argentina-b.csv. Union (Santa Fe) champions, promoted for the first time in the professional era; the es Wikipedia text says Deportivo Espanol won the second promotion through a reduced tournament (Torneo Reducido), while its 'Ascensos y descensos' section lists Colon and Quilmes (the 1965 promoted pair): inconsistent, text kept in notes only. Almirante Brown came up from Primera C; no relegation to the third tier."
+    },
+    {
+      "id": "uruguayan-segunda-division-1966",
+      "competition": "uruguayan-segunda-division",
+      "name": "1966 Uruguayan Segunda Division (Primera B)",
+      "participants": [
+        "liverpool-montevideo",
+        "ca-river-plate-montevideo",
+        "central-espanol-montevideo",
+        "la-luz-futbol-club",
+        "bella-vista-montevideo",
+        "colon-montevideo",
+        "progreso-montevideo",
+        "uruguay-montevideo-football-club",
+        "mar-de-fondo-montevideo-1965",
+        "platense-uruguay-1965"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru2-66.html"
+      ],
+      "notes": "POOL-LATAM: 10 clubs, 18 rounds, table as printed. Liverpool champions and promoted; Platense relegated on promedio; Wanderers came down from the first level, Rentistas up from the third (RSSSF). No results staged. Reuse: central (RSSSF 'Central', es Wikipedia 'Central Espanol') = central-espanol-montevideo (staged separately as central-football-club-montevideo, whose note calls it the same club: PM may fold); river plate = ca-river-plate-montevideo (post-1932 club); misiones = misiones-football-club-montevideo (merged 1980 into Miramar Misiones). Cities not printed by RSSSF."
+    },
+    {
+      "id": "chilean-segunda-division-1966",
+      "competition": "chilean-segunda-division",
+      "name": "1966 Chilean Segunda Division",
+      "participants": [
+        "huachipato-talcahuano",
+        "coquimbo-unido",
+        "san-antonio-unido-1965",
+        "trasandino-los-andes",
+        "universidad-tecnica-santiago-1965",
+        "club-de-deportes-nublense",
+        "lister-rossel-linares-1965",
+        "colchagua-san-fernando-1965",
+        "club-de-deportes-lota-schwager",
+        "municipal-de-santiago-1965",
+        "cd-antofagasta",
+        "deportes-ovalle-1965",
+        "deportes-concepcion",
+        "iberia-puente-alto-1965",
+        "luis-cruz-martinez-curico-1965",
+        "san-bernardo-central-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+      ],
+      "notes": "POOL-LATAM: 16 clubs, 30 matches each, table as printed. Huachipato champions and promoted; Luis Cruz Martinez and San Bernardo Central dropped back to their home associations (es Wikipedia; its 'Ascendidos' list names Ferrobadminton first, contradicting its own table; the English Wikipedia is said to give no relegation, not read). Coquimbo Unido came down from the 1965 Primera; Antofagasta Portuario, Deportes Concepcion and Lota Schwager are newcomers via mergers. Reused ids: Ferrobadminton, Huachipato, Nublense, Trasandino (printed with city Los Andes), Coquimbo Unido, Lota Schwager, Antofagasta Portuario = cd-antofagasta, Deportes Concepcion. Cities (printed): Colchagua San Fernando, Ovalle Ovalle, Lister Rossel Linares, Luis Cruz Martinez Curico, Municipal and Universidad Tecnica Santiago, Iberia Puente Alto, San Bernardo, San Antonio, Nublense Chillan, Huachipato Talcahuano, Coquimbo Coquimbo, Concepcion, Lota Schwager Coronel, Antofagasta."
+    },
+    {
+      "id": "peruvian-segunda-division-1966",
+      "competition": "peruvian-segunda-division",
+      "name": "1966 Peruvian Segunda Division",
+      "participants": [
+        "porvenir-miraflores-lima",
+        "racing-san-isidro-1965",
+        "intimos-de-la-legua-1965",
+        "atletico-deportivo-olimpico-callao",
+        "union-america-lima",
+        "ciclista-lima",
+        "kdt-nacional-lima",
+        "atletico-sicaya-1965",
+        "juventud-gloria-1965",
+        "atletico-lusitania-1965"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/peru2hist.html"
+      ],
+      "notes": "POOL-LATAM: 10 clubs, 18 matches, table as printed (no goals). Porvenir Miraflores champions and promoted; Atletico Lusitania relegated to the Liga de Lima. es Wikipedia (Segunda Division Peruana 1966) was seen only through a search summary and said its columns do not fully reconcile with RSSSF; the cuadrangular de ascenso (Chalaco, Sacachispas, Union Buenos Aires, Bancoper) is the tier below and not staged. No results staged. Reused ids on exact name within the Peruvian pyramid: Mariscal Sucre, Porvenir Miraflores (Primera 1957), Union America, KDT Nacional, Atletico Deportivo Olimpico (atletico-deportivo-olimpico-callao), Atletico Chalaco, Ciclista Lima. RSSSF prints no cities or notes besides promotion and relegation."
     }
   ]
 }

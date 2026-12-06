@@ -15,3 +15,8 @@ Notes:
 - II Divisão: the first phase had zones Norte and Sul of 14; the zone roster page prints list positions, which are not read as final standings. The edition lists the 14 Norte clubs first, then the 14 Sul clubs. The final phase is not staged.
 - `table_exceptions_RP-19c.json` is an empty list.
 - Fold: `season.json` already exists in staging; copy the four editions and the two countries by hand (as RP-06 / RP-19a). No `countryCalendars` entry written.
+
+## Fold (RP-19c, 2026-12-06)
+- `incoming/RP-19c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

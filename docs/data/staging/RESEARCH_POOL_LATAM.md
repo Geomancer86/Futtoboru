@@ -32,3 +32,8 @@ Peru note: POINTS in pack_ready.py is keyed on "peruvian-primera-division" (3-2-
 - Venezuela: es Wikipedia Segunda Division historial jumps from 1962 (Canarias) to 1979; no 1965-66 table. Not found.
 
 Sources fetched: RSSSF uru65, uru2-66, uru2champ, peru2hist, para2champ; es Wikipedia Segunda Division de Chile 1965/1966, Categoria Primera B (Colombia), Segunda Division de Uruguay, Segunda Division de Venezuela, Serie B de Ecuador, Campeonato Boliviano, Mar de Fondo; Peru 1966 es page and Paraguay 1966 detail were seen only as search summaries (no fetch).
+
+## Fold (POOL-LATAM, 2026-12-06)
+- `incoming/POOL-LATAM/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

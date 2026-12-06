@@ -873,5 +873,117 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
     ],
     "notes": "RP-19a: Spain's second tier, level 2; 1965-66 has two groups of 16 (the page names them North and South), 30 games each, 2 points a win; group winners Deportivo La Coruña and Hércules promoted, plus the play-off winner Granada (as printed)."
+  },
+  {
+    "id": "french-league",
+    "name": "French Division 1",
+    "longName": "Championnat de France de football, Division 1",
+    "type": "LEAGUE",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+    ],
+    "notes": "RP-19b: the French first tier in 1965-66: 20 clubs, 38 games each (home and away), 2 points a win, ranked on points then goal difference then goals scored; the 17th and 18th (Nimes, Lille) went to relegation play-offs against the Division 2 clubs Bastia and Limoges, the bottom two (Cannes, Red Star) were relegated."
+  },
+  {
+    "id": "french-league-second",
+    "name": "French Division 2",
+    "longName": "Championnat de France de football, Division 2",
+    "type": "LEAGUE",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: the French second tier in 1965-66: one table of 19 clubs, 36 games each, 2 points a win; Reims and Marseille promoted (en Wikipedia marks Reims only, fr Wikipedia text names both); Forbach and Marignane returned to amateur status, RC Paris merged with UA Sedan-Torcy (fr Wikipedia text)."
+  },
+  {
+    "id": "eredivisie",
+    "name": "Eredivisie",
+    "longName": "Eredivisie (Dutch top flight)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: Netherlands' top flight, level 1; 1965-66 has 16 clubs, 30 games each, 2 points a win; Heracles last and relegated (as printed)."
+  },
+  {
+    "id": "eerste-divisie",
+    "name": "Eerste Divisie",
+    "longName": "Eerste Divisie (Dutch second tier)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: Netherlands' second tier, level 2; 1965-66 has 15 clubs, 28 games each, 2 points a win; Sittardia promoted, VVV-Venlo relegated to the Tweede Divisie (as printed)."
+  },
+  {
+    "id": "primeira-divisao",
+    "name": "Primeira Divisão",
+    "longName": "Primeira Divisão (Portuguese top flight)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's top flight, level 1; 1965-66 has 14 clubs, 26 games each, 2 points a win; Sporting champions; Lusitano de Évora and Barreirense relegated (as printed)."
+  },
+  {
+    "id": "segunda-divisao-portugal",
+    "name": "Segunda Divisão",
+    "longName": "II Divisão (Portuguese second tier)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 2,
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html",
+      "https://pt.wikipedia.org/wiki/Campeonato_Portugu%C3%AAs_de_Futebol_-_II_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's second tier, level 2; 1965-66 first phase in two zones (Norte, Sul) of 14 clubs, then a final phase; Sanjoanense champions beat Atlético CP 0-0 and 2-1 in the final (as printed). Participants only: no tables read."
+  },
+  {
+    "id": "uruguayan-segunda-division",
+    "name": "Uruguayan Segunda Division",
+    "longName": "Segunda Division (Primera B), second tier of the Uruguayan football league",
+    "type": "LEAGUE",
+    "country": "uruguay",
+    "level": 2,
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru65.html",
+      "https://www.rsssf.org/tablesu/uru2-66.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Uruguay"
+    ],
+    "notes": "POOL-LATAM: second tier of Uruguayan football 1965-66, ten clubs, double round robin of 18 matches. RSSSF headings: 'Second Level (Primera B)'; es Wikipedia calls it Segunda Division (no es season articles exist for 1965/1966). Files league_table_<YYYY>_uruguay-b.csv (pack_ready.py LATAM_LEAGUES line: \"uruguayan-segunda-division\": \"_uruguay-b\"). Bottom club relegated on promedio (average of two years)."
+  },
+  {
+    "id": "chilean-segunda-division",
+    "name": "Chilean Segunda Division",
+    "longName": "Segunda Division (Ascenso), second tier of the professional Chilean league",
+    "type": "LEAGUE",
+    "country": "chile",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: second tier of Chilean football 1965-66 (13 clubs in 1965, 16 in 1966, 2 points a win), es Wikipedia citing RSSSF. Files league_table_<YYYY>_chile-b.csv (pack_ready.py LATAM_LEAGUES line: \"chilean-segunda-division\": \"_chile-b\"). The top flight in these years is chilean-primera-division."
+  },
+  {
+    "id": "peruvian-segunda-division",
+    "name": "Peruvian Segunda Division",
+    "longName": "Segunda Division (Segunda Profesional), second tier of Peruvian football",
+    "type": "LEAGUE",
+    "country": "peru",
+    "level": 2,
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_Peruana_1966"
+    ],
+    "notes": "POOL-LATAM: second tier 1965-66, ten clubs, 18 matches each, 2 points a win (the printed points reproduce 2-1-0). RSSSF prints played, won, drawn, lost and points only: goals are not printed, the csv leaves gf/ga empty. Winner promoted to the Campeonato Descentralizado, last relegated to its league (Callao 1965, Lima 1966). Files league_table_<YYYY>_peru-b.csv (pack_ready.py LATAM_LEAGUES line: \"peruvian-segunda-division\": \"_peru-b\"; note POINTS in pack_ready.py gives the Peruvian Primera 3-2-1, this league is 2-1-0)."
   }
 ]

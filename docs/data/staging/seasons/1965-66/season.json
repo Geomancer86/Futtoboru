@@ -13,7 +13,10 @@
     "mexico",
     "scotland",
     "italy",
-    "spain"
+    "spain",
+    "france",
+    "netherlands",
+    "portugal"
   ],
   "editions": [
     {
@@ -651,6 +654,186 @@
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
       ],
       "notes": "RP-19a: two groups of 16 (North: Deportivo La Coruña ... Baracaldo; South: Hércules ... Badajoz), final tables only (league_table_1965-66_spain-b.csv, groups marked in the note), no results."
+    },
+    {
+      "id": "french-league-1965-66",
+      "competition": "french-league",
+      "name": "1965-66 French Division 1",
+      "participants": [
+        "fc-nantes",
+        "girondins-de-bordeaux",
+        "us-valenciennes-anzin",
+        "toulouse-fc-1937",
+        "saint-etienne",
+        "stade-rennais-fc",
+        "sochaux",
+        "rc-strasbourg",
+        "cs-sedan-ardennes",
+        "ogc-nice",
+        "angers-sco",
+        "rc-lens",
+        "as-monaco-fc",
+        "fc-rouen-1965",
+        "stade-francais",
+        "olympique-lyonnais",
+        "nimes-olympique",
+        "lille-osc",
+        "as-cannes",
+        "red-star-fc"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+      ],
+      "notes": "RP-19b: 20 clubs, 38 games each; Nantes champions, Cannes and Red Star relegated as printed. All 380 staged results (grid, no dates) reproduce the printed table for every club."
+    },
+    {
+      "id": "french-league-second-1965-66",
+      "competition": "french-league-second",
+      "name": "1965-66 French Division 2",
+      "participants": [
+        "stade-de-reims",
+        "olympique-de-marseille",
+        "limoges-fc-1965",
+        "bastia",
+        "sporting-toulon-var",
+        "fc-avignon-1965",
+        "as-beziers-1965",
+        "fc-metz",
+        "us-boulogne",
+        "grenoble-foot-38",
+        "as-cherbourg-1965",
+        "sc-angouleme-1965",
+        "montpellier-hsc",
+        "rcfc-besancon-1965",
+        "ac-ajaccio",
+        "us-forbach-1965",
+        "racing-club-de-france",
+        "as-aix-1965",
+        "us-marignane-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+        "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+      ],
+      "notes": "RP-19b: 19 clubs, 36 games each; Reims champions. The pool the Division 1 relegation swap reads. Angouleme and Ajaccio goals against differ between en and fr Wikipedia (table_exceptions_RP-19b.json)."
+    },
+    {
+      "id": "eredivisie-1965-66",
+      "competition": "eredivisie",
+      "name": "1965-66 Eredivisie",
+      "participants": [
+        "ajax-amsterdam",
+        "feyenoord",
+        "ado-den-haag",
+        "dws-1965",
+        "go-ahead-deventer",
+        "gvav-1965",
+        "sparta-rotterdam",
+        "psv-eindhoven",
+        "fortuna-54-1965",
+        "willem-ii-1965",
+        "fc-twente-1965",
+        "dos-1965",
+        "sc-telstar",
+        "elinkwijk-1965",
+        "mvv-maastricht",
+        "heracles-almelo"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+      ],
+      "notes": "RP-19c: 16 clubs, final table only (league_table_1965-66_netherlands.csv), no results; the page's location table is captioned 1968-69, so no cities are staged."
+    },
+    {
+      "id": "eerste-divisie-1965-66",
+      "competition": "eerste-divisie",
+      "name": "1965-66 Eerste Divisie",
+      "participants": [
+        "sittardia-1965",
+        "xerxes-rotterdam-1965",
+        "nac-breda",
+        "alkmaar-54-1965",
+        "velox-1965",
+        "nec-nijmegen",
+        "fc-volendam",
+        "dhc-1965",
+        "sc-cambuur",
+        "fc-eindhoven",
+        "holland-sport-1965",
+        "de-volewijckers",
+        "rbc-roosendaal-1965",
+        "blauw-wit-amsterdam-1965",
+        "vvv-venlo"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+      ],
+      "notes": "RP-19c: 15 clubs, final table only (league_table_1965-66_netherlands-b.csv), no results."
+    },
+    {
+      "id": "primeira-divisao-1965-66",
+      "competition": "primeira-divisao",
+      "name": "1965-66 Primeira Divisão",
+      "participants": [
+        "sporting-clube-de-portugal",
+        "sport-lisboa-e-benfica",
+        "futebol-clube-do-porto",
+        "vitoria-sport-clube-guimaraes",
+        "vitoria-futebol-clube-setubal",
+        "associacao-academica-de-coimbra",
+        "clube-de-futebol-os-belenenses",
+        "varzim-1965",
+        "cuf-barreiro-1965",
+        "sc-braga",
+        "sc-beira-mar",
+        "leixoes-sc",
+        "lusitano-de-evora-1965",
+        "futebol-clube-barreirense"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+      ],
+      "notes": "RP-19c: 14 clubs, final table only (league_table_1965-66_portugal.csv), no results."
+    },
+    {
+      "id": "segunda-divisao-portugal-1965-66",
+      "competition": "segunda-divisao-portugal",
+      "name": "1965-66 II Divisão",
+      "participants": [
+        "ad-sanjoanense-1965",
+        "sporting-covilha-1965",
+        "salgueiros-1965",
+        "leca-fc-1965",
+        "uniao-tomar-1965",
+        "gd-peniche-1965",
+        "uniao-lamas-1965",
+        "fc-penafiel",
+        "ad-ovarense-1965",
+        "sporting-espinho-1965",
+        "ud-oliveirense",
+        "futebol-clube-de-famalicao",
+        "ac-marinhense-1965",
+        "boavista-futebol-clube",
+        "atletico-clube-de-portugal",
+        "almada-ac-1965",
+        "portimonense-sc",
+        "alhandra-sc-1965",
+        "sport-clube-uniao-torreense",
+        "cd-cova-da-piedade-1965",
+        "su-sintrense-1965",
+        "seixal-fc-1965",
+        "luso-barreiro-1965",
+        "oriental-lisboa-1965",
+        "sporting-clube-olhanense",
+        "os-leoes-santarem-1965",
+        "casa-pia-atletico-clube",
+        "cd-beja-1965"
+      ],
+      "sources": [
+        "https://www.national-football-teams.com/leagues/148/1965/Portugal.html",
+        "https://pt.wikipedia.org/wiki/Campeonato_Portugu%C3%AAs_de_Futebol_-_II_Divis%C3%A3o"
+      ],
+      "notes": "RP-19c: 28 clubs in two first-phase zones of 14 (the first 14 listed are zone Norte, the last 14 zone Sul, in the order the roster prints them); participants only, no tables or results read."
     }
   ],
   "calendar": {
@@ -710,5 +893,31 @@
     ],
     "notes": "League Cup not staged: no participants or dates fetched in R-808."
   },
-  "countryCalendars": []
+  "countryCalendars": [
+    {
+      "country": "france",
+      "league": {
+        "opens": {
+          "onOrAfter": "08-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1",
+          "notes": "RP-19b: opening and closing dates not printed on the pages read; placeholder only."
+        },
+        "closes": {
+          "onOrBefore": "06-30",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1",
+          "notes": "RP-19b: not printed; placeholder only."
+        },
+        "midweek": "wednesday",
+        "noMatchOn": [],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+        ],
+        "notes": "RP-19b: dates not printed on the pages read."
+      }
+    }
+  ]
 }
