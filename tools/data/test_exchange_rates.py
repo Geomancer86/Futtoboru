@@ -80,8 +80,8 @@ def test_malformed_rates_are_rejected(pack):
 def test_gold_premium_moved_in_from_the_retired_file():
     """ECO-03: the D71 gold premium lives here (market gold-premium, pivot gold-coin); its old file is gone."""
     rows = [r for r in load(ROOT, "exchange_rates.json") if r.get("market") == "gold-premium"]
-    assert [(r["date"], r["perPivot"]) for r in rows][:3] == [("1890-01-01", 2.5), ("1891-01-01", 3.7), ("1892-01-01", 3.3)]
-    assert len(rows) == 12 and all(r["pivot"] == "gold-coin" and r["currency"] == "ars-mn" for r in rows)
+    assert [(r["date"], r["perPivot"]) for r in rows][:3] == [("1885-01-01", 1.37), ("1886-01-01", 1.39), ("1887-01-01", 1.35)]
+    assert len(rows) == 18 and all(r["pivot"] == "gold-coin" and r["currency"] == "ars-mn" for r in rows)
     assert "finances/gold_premium.json" not in load(ROOT, "pack.json")["files"]
     assert not (ROOT / "core" / "finances" / "gold_premium.json").exists()
 
