@@ -60,6 +60,9 @@ public final class Approaches {
                 || staff.isPlayersClub(club) || Committee.hasDismissed(club, owner.getId())) {
             return null;
         }
+        if (!jobs.playerMayHold(club)) {
+            return null; // LD-05 (D73): a club of an AI-only level never writes to the player
+        }
         Club own = game.getCurrentClub();
         int weight;
         String why;
