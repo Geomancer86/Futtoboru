@@ -884,6 +884,50 @@
         "internazionale-milano",
         "juventus"
       ]
+    },
+    {
+      "id": "copa-del-generalisimo-1966",
+      "competition": "copa-del-generalisimo",
+      "name": "1966 Copa del Generalisimo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_del_Generalis%C3%ADmo",
+        "https://en.wikipedia.org/wiki/1966_Copa_del_Generalis%C3%ADmo_Final"
+      ],
+      "notes": "RP-22a: round of 32 to final in copadelrey_1965-66.csv (the first round, Segunda Division clubs only, is not staged); legs and tiebreakers as separate rows. Final Real Zaragoza 2-0 Athletic Bilbao, 29 May 1966, Santiago Bernabeu, 95,000. The page prints no dates or leg venues except the final.",
+      "participants": [
+        "calvo-sotelo-1965",
+        "real-zaragoza",
+        "condal-1965",
+        "athletic-club",
+        "cordoba-cf",
+        "lerida-1965",
+        "rcd-espanyol",
+        "rc-celta-de-vigo",
+        "hercules-cf",
+        "ud-las-palmas",
+        "indauchu-1965",
+        "elche-cf",
+        "langreo-1965",
+        "valencia-cf",
+        "mestalla-1965",
+        "athletic-club-de-madrid",
+        "ca-osasuna",
+        "malaga-cf",
+        "real-oviedo",
+        "real-betis",
+        "pontevedra-1965",
+        "deportivo-la-coruna",
+        "madrid-fc",
+        "real-gijon-1965",
+        "rcd-mallorca",
+        "real-sociedad",
+        "ce-sabadell",
+        "cd-europa",
+        "real-santander-1965",
+        "fc-barcelona",
+        "sevilla-fc",
+        "real-valladolid"
+      ]
     }
   ],
   "calendar": {

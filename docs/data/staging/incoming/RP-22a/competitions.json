@@ -10,5 +10,17 @@
       "https://it.wikipedia.org/wiki/Coppa_Italia"
     ],
     "notes": "RP-22a: Italian knockout cup; in 1965-66 single matches (extra time, then drawing of lots in the early rounds), Serie A clubs from the first round except Milan, Torino, Internazionale and Juventus who enter at the quarter-finals."
+  },
+  {
+    "id": "copa-del-generalisimo",
+    "name": "Copa del Generalisimo",
+    "longName": "Copa del Generalisimo (Spanish cup)",
+    "type": "CUP",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_del_Generalísimo",
+      "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    ],
+    "notes": "RP-22a: Spanish knockout cup, named Copa del Generalisimo 1940-76 (Copa del Rey since). In 1966: first round of Segunda Division clubs, Primera Division clubs from the round of 32; two legs per tie, a tiebreaker match when level, single-match final."
   }
 ]
