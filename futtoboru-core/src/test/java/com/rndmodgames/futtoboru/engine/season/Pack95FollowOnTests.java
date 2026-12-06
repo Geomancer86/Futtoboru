@@ -75,11 +75,11 @@ class Pack95FollowOnTests extends BaseTest {
     void aCareerRollsIntoEighteenNinetyFive() {
         PlayerBot bot = newGame();
         SaveGame g = bot.game();
-        LocalDate until = LocalDate.of(1895, 9, 3);
+        LocalDate until = LocalDate.of(1895, 9, 9);
         for (int guard = 0; guard < 4000 && g.getGameDate().toLocalDate().isBefore(until); guard++) {
             bot.playDay();
         }
-        assertFalse(g.getGameDate().toLocalDate().isBefore(until), "the career reached 3 September 1895");
+        assertFalse(g.getGameDate().toLocalDate().isBefore(until), "the career reached 9 September 1895");
         League one = Leagues.byDataId(g, "southern-league");
         League two = Leagues.byDataId(g, "southern-league-second");
         assertNotNull(one, "the Southern League exists");
