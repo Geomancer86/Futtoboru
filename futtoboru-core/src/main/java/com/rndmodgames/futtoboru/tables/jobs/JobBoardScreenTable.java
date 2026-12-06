@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.ApplicationStatus;
 import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
+import com.rndmodgames.futtoboru.engine.club.PostAdvert;
 import com.rndmodgames.futtoboru.engine.club.RoleTitles;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -208,6 +209,7 @@ public class JobBoardScreenTable extends VisTable {
             if (application != null) {
                 // one application per post: its state (a chip) instead of Apply
                 jobsListTable.add(StatusChip.of(application.getStatus())).left().width(UiTheme.size("col.number"));
+                powersRow(club, profession, owner);
                 continue;
             } else {
                 applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
@@ -222,7 +224,28 @@ public class JobBoardScreenTable extends VisTable {
                 });
             }
             jobsListTable.add(applyButton).width(UiTheme.size("col.number"));
+            powersRow(club, profession, owner);
         }
+    }
+
+    /**
+     * MGR-08 (D73): under a top post's advert, the powers it holds in words ("Decides: the side, signings. Proposes:
+     * staff.") and, when the player is two rungs short of it, why it is out of his reach.
+     */
+    private void powersRow(Club club, Profession profession, Person owner) {
+        if (!RoleTitles.isTopPost(profession)) {
+            return;
+        }
+        String text = PostAdvert.line(currentGame, club);
+        String reach = PostAdvert.reachLine(currentGame, owner, club);
+        if (reach != null) {
+            text = text + " " + reach;
+        }
+        jobsListTable.row();
+        VisLabel powers = Cards.prose(text, "text.secondary");
+        powers.setName("job-powers");
+        jobsListTable.add(powers).colspan(COLUMNS).left().width(UiTheme.size("text.wrap"))
+                .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
     }
 
     /** FIX-RED: a cell's text, cut with an ellipsis past its column (the eight columns fit 1280x720 at 1.0x) */
