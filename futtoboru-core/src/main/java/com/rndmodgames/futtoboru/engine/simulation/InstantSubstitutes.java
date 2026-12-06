@@ -286,7 +286,20 @@ public final class InstantSubstitutes {
      * @param calls the calls to play the second half on (by person id)
      * @param subs  the side's substitutions, null when unchanged from kick-off's
      */
-    public record Settled(Map<Long, HurtCall> calls, List<Substitution> subs) {
+    public record Settled(Map<Long, HurtCall> calls, List<Substitution> subs, Set<Long> refused) {
+
+        /** As before FIX-QUOTA2: nobody's call refused by the foreigners-per-sheet limit. */
+        public Settled(Map<Long, HurtCall> calls, List<Substitution> subs) {
+            this(calls, subs, Set.of());
+        }
+
+        /**
+         * FIX-QUOTA2: the "why" line's key for a man whose substitute was refused at the change of ends (the limit took
+         * the last place a foreigner could fill), null for any other man.
+         */
+        public String whyNotKey(Long personId) {
+            return personId != null && refused != null && refused.contains(personId) ? "interval_sub_quota" : null;
+        }
     }
 
     /**
@@ -302,7 +315,21 @@ public final class InstantSubstitutes {
         if (at.offered().isEmpty() && !asked) {
             return new Settled(calls, null);
         }
-        Club club = home ? fixture.home() : fixture.away();
+        String stream = "subs:" + (home ? "home" : "away");
+        return settle(at, home ? fixture.homeSheet() : fixture.awaySheet(), home ? fixture.home() : fixture.away(),
+                home ? fixture.homeInjuries() : fixture.awayInjuries(), quota(fixture, home), calls,
+                () -> random.fork(stream));
+    }
+
+    /**
+     * SUB-04 / FIX-QUOTA2: {@link #settle(MatchFixture, boolean, Map, RandomSource)} for a side's bench at the interval
+     * ({@code at}), sheet, club, injuries and foreigners-per-sheet limit. Each man is offered on his own, so two calls
+     * may want the one place a foreigner could fill: a call {@link #decide} refuses is not a substitution (he stays on
+     * with the trainer's other advice, {@link Settled#refused} names him for the "why" line). The refused man is passed
+     * over without a draw, so the substitutions are those of the calls granted alone.
+     */
+    static Settled settle(AtInterval at, TeamSheet sheet, Club club, List<MatchInjury> injuries, Quota quota,
+            Map<Long, HurtCall> calls, Supplier<RandomSource> stream) {
         Map<Long, HurtCall> out = new LinkedHashMap<>(calls != null ? calls : Map.of());
         Set<Long> granted = new TreeSet<>();
         for (Long id : new TreeSet<>(at.offered())) {
@@ -317,7 +344,27 @@ public final class InstantSubstitutes {
                 e.setValue(IntervalWords.trainerCall(club, e.getKey(), false));
             }
         }
-        return new Settled(out, granted.isEmpty() ? null : of(fixture, home, random, granted));
+        if (granted.isEmpty()) {
+            return new Settled(out, null);
+        }
+        List<Substitution> subs = decide(at.rule(), sheet, club, injuries, stream, deferred(injuries), granted,
+                quota);
+        // FIX-QUOTA2: the record says what happened: a man decide() kept on (the limit) is no substitution
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        Set<Long> wentOff = new LinkedHashSet<>();
+        for (Substitution s : subs) {
+            wentOff.add(s.getOffId());
+        }
+        Set<Long> refused = new TreeSet<>();
+        for (Long id : granted) {
+            int slot = slotOf(sheet, squad, id);
+            if (slot < 0 || !wentOff.contains(sheet.getPlayerId(slot))) {
+                refused.add(id);
+                out.put(id, IntervalWords.trainerCall(club, id, false));
+            }
+        }
+        boolean none = refused.size() == granted.size();
+        return new Settled(out, none ? null : subs, refused.isEmpty() ? Set.of() : refused);
     }
 
     /**
