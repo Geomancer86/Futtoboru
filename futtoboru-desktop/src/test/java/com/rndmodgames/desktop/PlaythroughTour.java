@@ -73,6 +73,8 @@ public final class PlaythroughTour extends Futtoboru {
     static final String OK_LINE = "FUTTOBORU PLAYTHROUGH OK";
     static final String PROBLEM_PREFIX = "[playthrough] PROBLEM ";
 
+    /** frames spent on a draw screen with no button of its own (the bar's Continue takes over) */
+    private int seasonDrawStalls;
     private static final long SEED = Long.getLong("futtoboru.playthrough.seed", 1888L);
     /** frames a plain step may take (60 fps: 10 s) */
     private static final int STEP_FRAMES = 600;
@@ -1169,14 +1171,17 @@ public final class PlaythroughTour extends Futtoboru {
             if (next == null) {
                 next = findContentButton("draw_generate");
             }
-            if (next == null) {
+            if (next != null) {
+                pressButton(next);
+                cooldown = 10;
+                return false;
+            }
+            // the whole draw already shown (PT1-08): no button of its own, the bar's Continue goes on (below)
+            if (seasonDrawStalls++ > 600) {
                 problems.add(route + "the draw screen " + screen + " has no Draw all / Continue");
                 abort();
                 return false;
             }
-            pressButton(next);
-            cooldown = 10;
-            return false;
         }
         if (visible(topButton("drawButton"))) {
             pressButton(topButton("drawButton"));
