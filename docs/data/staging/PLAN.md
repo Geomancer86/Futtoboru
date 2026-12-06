@@ -863,6 +863,7 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-912 | Peru + Uruguay 1975-1976 | merged (research) | Peru 1975-76 + Uruguay 1975-76 tables only (pages print no results; PM dropped the Peru 1975 summarised grid: 9/18 clubs did not reproduce the table); title/relegation playoffs in _playoff; Peru 2-1-0 |
 | R-913 | Rio + Sao Paulo 1975, Chile 1976 | merged (research) | Rio 1975 (all stages equal; PM blanked the annulled 20 Feb Vasco-Bangu score, replay award as exception), Sao Paulo 1975 (stage tables; 9-club page-own exception), Chile 1976 (4-club goal exception; title play-off + Liguillas in _playoff); paulista-futebol-clube vs paulista-jun-1971: duplicate review |
 | R-914 | Ecuador (Guayaquil + national gaps 1967-1970), Bolivia national 1966-1975 check | merged (research) | Guayaquil professional 1966-67 (last editions; page-own exceptions; 1967 repeated line unstaged), new bolivian-national-championship 1966-75 (champion/runner-up only), La Paz 1971-75 champions |
-| R-915 | Ecuador national 1973-1975, Colombia 1974-1975 | running | `ws/R-R-915` 2026-12-06 |
+| R-915 | Ecuador national 1973-1975, Colombia 1974-1975 | merged (research, part) | Ecuador national 1973 (grids, 3 page-own exceptions) + 1974 (grids equal) + 1975 (table only), Colombia 1974 (Apertura rows; 2 matrix+table scores adopted) + 1975 (hexagonal only); Colombia 1974 Finalizacion + 1975 fechas -> R-918 |
 | R-916 | Mexico 1974-75..1975-76, Chile 1977 | running | `ws/R-R-916` 2026-12-06 |
 | R-917 | Rio + Sao Paulo 1976, Peru + Uruguay 1977 | running | `ws/R-R-917` 2026-12-06 |
+| R-918 | Colombia 1974 Finalizacion + 1975 fecha lists, Ecuador national 1976 | running | `ws/R-R-918` 2026-12-06 |

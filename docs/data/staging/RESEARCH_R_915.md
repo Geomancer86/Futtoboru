@@ -20,3 +20,8 @@ Sources: es Wikipedia season pages `Campeonato_Ecuatoriano_de_Fútbol_1973/1974/
 ## Not done
 - Colombia 1974 Finalizacion matrix; Colombia 1975 Apertura and Finalizacion fecha lists (page prints them dated); Ecuador 1973/1974 promotion games and Serie B.
 - Season files: `seasons/1973` (adds country ecuador + edition), `seasons/1974` and `seasons/1975` (add ecuador and colombia with countryCalendars and editions; all existing content kept). `clubs.json` (3 new clubs), `table_exceptions_R-915.json` (4 entries, kind conflict).
+
+## Fold (R-915, 2026-12-06)
+- `incoming/R-915/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
