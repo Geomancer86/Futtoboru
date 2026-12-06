@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| SUB-03 (D73, ERA_RULES): instant-result substitution | WORKSTATION | `ws/SUB-03` | 2026-12-06 |
 | SUB-02 (D73, ERA_RULES): picking the bench (UI + AI) | WORKSTATION | `ws/SUB-02` | 2026-12-06 |
-| ECO-04 (D73, ECONOMY_1965): Amount type + Money.format | WORKSTATION | `ws/ECO-04` | 2026-12-06 |
 | ECO-03 (D73, ECONOMY_1965): GoldPremium as a view on FxRates | WORKSTATION | `ws/ECO-03` | 2026-12-06 |
 | C2-04 (D73, COMPETITIONS_V2): bodies in save, SAVE_VERSION migration | WORKSTATION | `ws/C2-04` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
