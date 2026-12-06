@@ -226,6 +226,29 @@ public final class StartingTerms {
     }
 
     /**
+     * FIX-LINDEBT2 (D31): true when the club's last year of books ({@link ClubBooks#means}: the year's receipts less
+     * every cost it booked, rent, ground, staff, secretary, admin, fares and the debt to pay down, with the committee's
+     * grant for wages, MEANS-01 rule 3) leaves less than one {@link #MIN_WAGE_SHILLINGS} wage a playing week. Such a
+     * committee pays no professional: it keeps its men and engages new ones on amateur terms (expenses only), as a
+     * period committee did when the gates did not cover the ground. Before it a club whose rent and running costs ate
+     * its gates kept men at the least wage on the overdraft, and the debt grew every season (Linfield: 92, 140, 227).
+     * Amateur terms are open to every club of the game's associations (the IFA was amateur to 1894, the SFA to 1893,
+     * and English clubs always kept amateurs), so no club is left out. Null books (under a year of them, a game's first
+     * season) never bind. Any club, the player's and the AI's alike: for the player's club it is the committee's advice
+     * on the retained list and its terms for the men it engages, the secretary's own decisions stay his.
+     *
+     * @param season the season the men would be engaged for (its grant)
+     */
+    public static boolean booksBare(Club club, int season, java.time.LocalDate day) {
+        BigDecimal books = club != null && day != null ? ClubBooks.means(club, day) : null;
+        if (books == null) {
+            return false;
+        }
+        BigDecimal means = WageRelief.withGrant(books, club, season);
+        return ContractBand.shillings(means) < minWageShillings(club);
+    }
+
+    /**
      * What the club's committee may spend on professionals a playing week in a season, or null for a club outside the
      * League or without a ground (no cap). The same rule as {@link #fit} applies at the start of the game. ALL-01e: an
      * Alliance club's means are its Alliance home games at {@code LeagueGate.ALLIANCE_CROWD} of its ground.

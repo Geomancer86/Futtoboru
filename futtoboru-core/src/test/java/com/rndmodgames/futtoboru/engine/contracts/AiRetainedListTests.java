@@ -182,11 +182,9 @@ class AiRetainedListTests extends BaseTest {
         for (PlayerContract c : poor.getPlayerContracts()) {
             if (!before.contains(c.getPlayerId())) {
                 signed++;
-                // MEANS-01 rule 1 + FIX-SOAK4: a short club is never turned amateur; with no means left a professional
-                // is engaged at the least wage, never at his asking
-                assertTrue(c.isAmateur()
-                        || ContractBand.shillings(c.getWeeklyWage()) == StartingTerms.MIN_WAGE_SHILLINGS,
-                        "a man signed with no means left is an amateur or on the least wage: " + c.getWeeklyWage());
+                // FIX-LINDEBT2: books that carry no wage at all engage even a short club's men as amateurs (MEANS-01
+                // rule 1's relief and FIX-SOAK4's least wage are for a club whose books still carry some wage)
+                assertTrue(c.isAmateur(), "a man signed with no means left is an amateur: " + c.getWeeklyWage());
             }
         }
         assertTrue(signed > 0, "the committee signed men: " + poor.getPlayerContracts().size());

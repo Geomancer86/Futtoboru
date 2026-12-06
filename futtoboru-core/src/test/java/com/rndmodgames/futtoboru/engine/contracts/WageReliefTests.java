@@ -139,8 +139,11 @@ class WageReliefTests extends BaseTest {
      */
     @Test
     void aShortClubWithoutMeansEngagesAtTheLeastWageNotHisAsking() {
-        SaveGame g = world(8, -150, new BigDecimal("-50"));
+        // FIX-LINDEBT2: books that still carry a little wage (an eighth of last year's pay, about 10s a week, less than
+        // the men's expenses already take); books that carry none engage amateurs (aShortClubWhoseBooksCarryNoWage...)
+        SaveGame g = world(8, 25 - 0.875 * ClubBooksTests.paid(4, 0.3), new BigDecimal("-50"));
         Club c = club(g);
+        assertFalse(StartingTerms.booksBare(c, 1889, DAY), "the books carry a little wage");
         ContractBand band = new ContractBand();
         band.setStanding("test");
         band.setProfessionalShare(1.0);
@@ -164,6 +167,41 @@ class WageReliefTests extends BaseTest {
         assertEquals(ContractType.PROFESSIONAL, k.getContractType(), "short of men: still engaged on paid terms");
         assertEquals(StartingTerms.MIN_WAGE_SHILLINGS, ContractBand.shillings(k.getWeeklyWage()),
                 "the books carry nothing: the least wage, not his asking of 20s or more");
+    }
+
+    /**
+     * FIX-LINDEBT2 (D31): a short club whose last year's books carry no wage at all (a year lost and a debt to pay
+     * down) engages the men it lacks as amateurs, expenses only: MEANS-01 rule 1's relief would put a wage on an
+     * overdraft the books can never pay back.
+     */
+    @Test
+    void aShortClubWhoseBooksCarryNoWageEngagesAmateurs() {
+        SaveGame g = world(8, -150, new BigDecimal("-50"));
+        Club c = club(g);
+        assertTrue(StartingTerms.booksBare(c, 1889, DAY));
+        ContractBand band = new ContractBand();
+        band.setStanding("test");
+        band.setProfessionalShare(1.0);
+        band.setSeasonWageMin(ContractBand.ofShillings(20));
+        band.setSeasonWageMax(ContractBand.ofShillings(50));
+        band.setSummerWageMin(BigDecimal.ZERO);
+        band.setSummerWageMax(BigDecimal.ZERO);
+        band.setAmateurExpenses(ContractBand.ofShillings(2));
+        band.setMinimumSquad(12);
+        band.setSquadSize(16);
+        assertTrue(WageRelief.menShort(g, c, band) > 0);
+        Player p = man(g, "Bare", 3);
+        ContractManager.sign(g, c, p, band, 1889, MONDAY, RandomSource.seeded(5L));
+        PlayerContract k = null;
+        for (PlayerContract x : c.getPlayerContracts()) {
+            if (p.getId().equals(x.getPlayerId())) {
+                k = x;
+            }
+        }
+        assertNotNull(k);
+        assertEquals(ContractType.AMATEUR, k.getContractType(), "the books carry no wage: an amateur");
+        assertEquals(0, BigDecimal.ZERO.compareTo(k.getWeeklyWage()));
+        assertEquals(0, band.getAmateurExpenses().compareTo(k.getWeeklyExpenses()));
     }
 
     @Test
