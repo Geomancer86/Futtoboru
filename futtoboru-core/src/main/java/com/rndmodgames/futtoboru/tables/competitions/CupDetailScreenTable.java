@@ -195,9 +195,8 @@ public class CupDetailScreenTable extends VisTable {
                     row.add(CompetitionUi.dim(dateStr)).width(UiTheme.size("col.label")).left();
 
                     // Home team or "Winner of X"
-                    row.add(teamLabel(match, true, played, Align.right)).width(UiTheme.size("col.wide")).right();
-
-                    // Score or vs
+                    // Home, score or vs, away (QOL-DASH: one shared fixture row, the middle centred)
+                    com.badlogic.gdx.scenes.scene2d.Actor middle;
                     if (played) {
                         // G-03: a played tie opens its result and report
                         final Match playedMatch = match;
@@ -208,13 +207,12 @@ public class CupDetailScreenTable extends VisTable {
                                 menuManager.showMatchResult(playedMatch);
                             }
                         });
-                        row.add(scoreLink).width(UiTheme.size("col.score")).center();
+                        middle = scoreLink;
                     } else {
-                        row.add(CompetitionUi.dim(LanguageModLoader.getValue("match_vs"))).width(UiTheme.size("col.score")).center();
+                        middle = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
                     }
-
-                    // Away team or "Winner of X"
-                    row.add(teamLabel(match, false, played, Align.left)).width(UiTheme.size("col.wide")).left();
+                    CompetitionUi.fixtureRow(row, teamLabel(match, true, played, Align.right), middle,
+                        teamLabel(match, false, played, Align.left), UiTheme.size("col.wide"), 0f);
 
                     contentTable.add(row).padLeft(pad).padTop(tight).fill(false, false).row();
                 }
