@@ -25,3 +25,8 @@ Notes:
 - Northern Irish clubs keep the staged convention `country: ireland`; the new League of Ireland club uses `republic-of-ireland`.
 - Competitions: `irish-league` and `league-of-ireland` already staged; ten new records (level 1, country as the manifest: `soviet-union`, `czechoslovakia` for the two historical states). Editions in `seasons/1965/season.json` (Sweden, Norway, Denmark, Finland, Soviet Union) and `seasons/1965-66/season.json` (the other seven); both files keep all existing content, and every country was already in their `countries` lists.
 - Spot checks of the pages: Soviet 1965 has 17 clubs and 32 games each as printed; the Swiss and Austrian pages print no goal average column; Irish League page prints a goal-ratio column (not staged).
+
+## Fold (RP-24a, 2026-12-06)
+- `incoming/RP-24a/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

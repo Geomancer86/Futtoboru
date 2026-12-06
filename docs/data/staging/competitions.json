@@ -1487,5 +1487,125 @@
       "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
     ],
     "notes": "RP-12: regional (interior) league, city Santiago del Estero; founding year not given; affiliation as printed: history: in 1917 the league 'se afilió a la Asociación Argentina de Football'. Founding year disagrees on the page: infobox 1931, history 'organized in 1915'; left blank. Two 1966 Torneo Anual champions printed."
+  },
+  {
+    "id": "belgian-first-division",
+    "name": "Belgian First Division",
+    "longName": "Belgian First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "belgium",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: 1965-66 Belgian First Division: 16 clubs, final table only (league_table_1965-66_belgium.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "austrian-nationalliga",
+    "name": "Austrian Nationalliga",
+    "longName": "Austrian Nationalliga (top flight)",
+    "type": "LEAGUE",
+    "country": "austria",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: 1965-66 Austrian Nationalliga: 14 clubs, final table only (league_table_1965-66_austria.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "swiss-nationalliga-a",
+    "name": "Nationalliga A",
+    "longName": "Swiss Nationalliga A (top flight)",
+    "type": "LEAGUE",
+    "country": "switzerland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Nationalliga_A"
+    ],
+    "notes": "RP-24a: 1965-66 Nationalliga A: 14 clubs, final table only (league_table_1965-66_switzerland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "swedish-allsvenskan",
+    "name": "Allsvenskan",
+    "longName": "Allsvenskan (Swedish top flight)",
+    "type": "LEAGUE",
+    "country": "sweden",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Allsvenskan"
+    ],
+    "notes": "RP-24a: 1965 Allsvenskan: 12 clubs, final table only (league_table_1965_sweden.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "norwegian-first-division",
+    "name": "Norwegian First Division",
+    "longName": "Norwegian First Division (Norway top flight)",
+    "type": "LEAGUE",
+    "country": "norway",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: 1965 Norwegian First Division: 10 clubs, final table only (league_table_1965_norway.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "danish-first-division",
+    "name": "Danish 1st Division",
+    "longName": "Danish 1st Division (top flight)",
+    "type": "LEAGUE",
+    "country": "denmark",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+    ],
+    "notes": "RP-24a: 1965 Danish 1st Division: 12 clubs, final table only (league_table_1965_denmark.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "finnish-mestaruussarja",
+    "name": "Mestaruussarja",
+    "longName": "Mestaruussarja (Finnish top flight)",
+    "type": "LEAGUE",
+    "country": "finland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: 1965 Mestaruussarja: 12 clubs, final table only (league_table_1965_finland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "soviet-class-a",
+    "name": "Soviet Class A",
+    "longName": "Soviet Class A (Top League)",
+    "type": "LEAGUE",
+    "country": "soviet-union",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+    ],
+    "notes": "RP-24a: 1965 Soviet Class A: 17 clubs, final table only (league_table_1965_soviet-union.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "polish-i-liga",
+    "name": "Polish I Liga",
+    "longName": "Polish I Liga (Ekstraklasa, top flight)",
+    "type": "LEAGUE",
+    "country": "poland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+    ],
+    "notes": "RP-24a: 1965-66 Polish I Liga: 14 clubs, final table only (league_table_1965-66_poland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "czechoslovak-first-league",
+    "name": "Czechoslovak First League",
+    "longName": "Czechoslovak First League (top flight)",
+    "type": "LEAGUE",
+    "country": "czechoslovakia",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
+    ],
+    "notes": "RP-24a: 1965-66 Czechoslovak First League: 14 clubs, final table only (league_table_1965-66_czechoslovakia.csv), no results; 2 points a win. T3 L1 data (club list + table)."
   }
 ]

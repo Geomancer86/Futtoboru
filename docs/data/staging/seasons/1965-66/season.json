@@ -1215,6 +1215,179 @@
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga",
         "https://www.rsssf.org/tablesd/duit66.html"
       ]
+    },
+    {
+      "id": "irish-league-1965-66",
+      "competition": "irish-league",
+      "name": "1965-66 Irish League",
+      "participants": [
+        "linfield",
+        "derry-city",
+        "glentoran",
+        "ballymena-united-fc",
+        "glenavon",
+        "coleraine",
+        "crusaders-fc",
+        "portadown",
+        "distillery",
+        "ards",
+        "bangor-ni",
+        "cliftonville"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965-66_ireland.csv), no results."
+    },
+    {
+      "id": "league-of-ireland-1965-66",
+      "competition": "league-of-ireland",
+      "name": "1965-66 League of Ireland",
+      "participants": [
+        "waterford-fc",
+        "shamrock-rovers",
+        "bohemians",
+        "shelbourne",
+        "sligo-rovers-fc",
+        "limerick-fc",
+        "drumcondra",
+        "dundalk-gnr",
+        "st-patricks-athletic-fc",
+        "cork-hibernians",
+        "cork-celtic",
+        "drogheda-fc-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965-66_republic-of-ireland.csv), no results."
+    },
+    {
+      "id": "belgian-first-division-1965-66",
+      "competition": "belgian-first-division",
+      "name": "1965-66 Belgian First Division",
+      "participants": [
+        "rsc-anderlecht",
+        "sint-truidense-vv",
+        "standard-liege",
+        "beerschot-ac",
+        "club-brugge",
+        "kv-mechelen",
+        "kaa-gent",
+        "tilleur-fc",
+        "rfc-liege",
+        "antwerp-fc",
+        "lierse-sk",
+        "racing-white-1965",
+        "daring-club-de-bruxelles",
+        "beringen-fc-1965",
+        "berchem-sport",
+        "cercle-brugge"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+      ],
+      "notes": "RP-24a: 16 clubs, final table only (league_table_1965-66_belgium.csv), no results."
+    },
+    {
+      "id": "austrian-nationalliga-1965-66",
+      "competition": "austrian-nationalliga",
+      "name": "1965-66 Austrian Nationalliga",
+      "participants": [
+        "sk-admira-wien",
+        "sk-rapid-wien",
+        "fk-austria-wien",
+        "wiener-sport-club",
+        "sk-austria-klagenfurt-1965",
+        "first-vienna-fc",
+        "lask",
+        "wacker-innsbruck-1965",
+        "schwechater-sc-1965",
+        "grazer-ak",
+        "kapfenberger-sv",
+        "sc-wiener-neustadt-1965",
+        "sv-austria-salzburg-1965",
+        "simmeringer-sc"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_austria.csv), no results."
+    },
+    {
+      "id": "swiss-nationalliga-a-1965-66",
+      "competition": "swiss-nationalliga-a",
+      "name": "1965-66 Nationalliga A",
+      "participants": [
+        "fc-zuerich",
+        "servette-fc",
+        "lausanne-sports",
+        "fc-la-chaux-de-fonds",
+        "young-boys-bern",
+        "fc-basel",
+        "grasshopper-club-zurich",
+        "fc-sion",
+        "fc-lugano",
+        "fc-biel-bienne",
+        "fc-grenchen",
+        "young-fellows-zurich",
+        "fc-luzern",
+        "urania-geneve-sport"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Nationalliga_A"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_switzerland.csv), no results."
+    },
+    {
+      "id": "polish-i-liga-1965-66",
+      "competition": "polish-i-liga",
+      "name": "1965-66 Polish I Liga",
+      "participants": [
+        "gornik-zabrze",
+        "wisla-krakow",
+        "polonia-bytom",
+        "szombierki-bytom",
+        "zaglebie-sosnowiec",
+        "legia-warszawa",
+        "stal-rzeszow",
+        "wks-slask-wroclaw",
+        "sp-zawisza-bydgoszcz",
+        "gks-katowice",
+        "ruch-chorzow",
+        "lks-lodz",
+        "odra-opole",
+        "gwardia-warszawa-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_poland.csv), no results."
+    },
+    {
+      "id": "czechoslovak-first-league-1965-66",
+      "competition": "czechoslovak-first-league",
+      "name": "1965-66 Czechoslovak First League",
+      "participants": [
+        "dukla-prague",
+        "sparta-prague",
+        "slavia-prague",
+        "fk-inter-bratislava",
+        "tts-trencin",
+        "spartak-trnava",
+        "slovan-bratislava",
+        "fc-hradec-kralove",
+        "fc-vss-kosice",
+        "fc-zbrojovka-brno",
+        "fk-teplice",
+        "fc-lokomotiva-kosice",
+        "fc-banik-ostrava",
+        "fc-tatran-presov"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_czechoslovakia.csv), no results."
     }
   ],
   "calendar": {

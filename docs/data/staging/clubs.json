@@ -88429,5 +88429,158 @@
       "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
     ],
     "notes": "RP-12: champion of Liga Marplatense 1965 and 1966 (printed 'San Lorenzo'); city Mar del Plata (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities)."
+  },
+  {
+    "id": "drogheda-fc-1965",
+    "name": "Drogheda",
+    "country": "republic-of-ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland"
+    ],
+    "notes": "RP-24a: printed 'Drogheda' in the 1965-66 League of Ireland table; the club formed 1962 and elected 1963 (Drogheda F.C.), which merged in 1975 with Drogheda United (staged drogheda-united-fc, founded 1919); city Drogheda (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "racing-white-1965",
+    "name": "Racing White",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Racing White' in the 1965-66 Belgian First Division table; not merged with racing-club-de-bruxelles on the name alone; city Brussels (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "beringen-fc-1965",
+    "name": "Beringen",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Beringen FC' in the 1965-66 Belgian First Division table; city Beringen (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sk-austria-klagenfurt-1965",
+    "name": "Austria Klagenfurt",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: printed 'Austria Klagenfurt' in the 1965-66 Austrian Nationalliga table; not merged with sk-austria-klagenfurt (founded 2007) on the name alone; city Klagenfurt (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "wacker-innsbruck-1965",
+    "name": "Wacker Innsbruck",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: printed 'FC Wacker Innsbruck' in the 1965-66 Austrian Nationalliga table; not merged with fc-wacker-innsbruck-2002 on the name alone; city Innsbruck (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "schwechater-sc-1965",
+    "name": "Schwechater SC",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: printed '1. Schwechater SC' in the 1965-66 Austrian Nationalliga table; city Schwechat (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "steinkjer-fk-1965",
+    "name": "Steinkjer",
+    "country": "norway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Steinkjer' in the 1965 Norwegian First Division table; city Steinkjer (the page's teams and locations table); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sandefjord-bk-1965",
+    "name": "Sandefjord BK",
+    "country": "norway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Sandefjord BK' in the 1965 Norwegian First Division table; not merged with sandefjord-fotball (founded 1998) on the name alone; city Sandefjord (the page's teams and locations table); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "b1901-1965",
+    "name": "B 1901",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+    ],
+    "notes": "RP-24a: printed 'B 1901' in the 1965 Danish 1st Division table; no city printed; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gbk-kokkola-1965",
+    "name": "GBK Kokkola",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'GBK Kokkola' in the 1965 Mestaruussarja table; not merged with kokkolan-palloveikot on the name alone; city Kokkola (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ikissat-tampere-1965",
+    "name": "IKissat Tampere",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'IKissat Tampere' in the 1965 Mestaruussarja table; city Tampere (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "tapa-tampere-1965",
+    "name": "TaPa Tampere",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'TaPa Tampere' in the 1965 Mestaruussarja table; city Tampere (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "upon-pallo-1965",
+    "name": "Upon Pallo",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'Upon Pallo Lahti' in the 1965 Mestaruussarja table; city Lahti (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "aifk-turku-1965",
+    "name": "ÅIFK Turku",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'ÅIFK Turku' in the 1965 Mestaruussarja table; city Turku (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ska-odessa-1965",
+    "name": "SKA Odessa",
+    "country": "ukraine",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+    ],
+    "notes": "RP-24a: printed 'SKA Odessa' in the 1965 Soviet Class A table; Soviet club of the Odessa military district, modern country by city Odessa (club-name place); not merged with fc-chornomorets-odesa; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gwardia-warszawa-1965",
+    "name": "Gwardia Warszawa",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+    ],
+    "notes": "RP-24a: printed 'Gwardia Warsaw' in the 1965-66 Polish I Liga table; city Warsaw (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sv-austria-salzburg-1965",
+    "name": "Austria Salzburg",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_Football_Bundesliga"
+    ],
+    "notes": "PM 2026-12-06 (RP-24a fold): the 1965-66 Nationalliga club, the SV Austria Salzburg formed in 1933 (later Red Bull Salzburg). Not merged with staged `sv-austria-salzburg`, whose record is the club refounded on 7 October 2005. City Salzburg."
   }
 ]
