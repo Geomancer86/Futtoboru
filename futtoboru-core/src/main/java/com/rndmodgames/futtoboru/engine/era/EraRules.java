@@ -54,6 +54,11 @@ public final class EraRules {
         game = current;
     }
 
+    /** LD-13: the game {@link #useGame} named (the application's current game), or null. */
+    public static SaveGame currentGame() {
+        return game;
+    }
+
     /**
      * The era profile of the game being played: the loaded one ({@link #loadedProfile()}) untouched when the game has
      * no era schedule (Historical, older saves), else {@link EraProfile#withSchedule(Map, LocalDate)} of it with the

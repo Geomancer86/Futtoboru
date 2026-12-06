@@ -114,7 +114,10 @@ class SeasonPackLoadTests extends BaseTest {
                 .replace("\nargentine-first-league:\n", "\n")
                 // PACK-94: the season-1894-95 pack's Southern League and test-match records (no edition in 1888-89)
                 .replace("\nsouthern-league:\n", "\n").replace("\nsouthern-league-second:\n", "\n")
-                .replace("\nfootball-league-test-matches:\n", "\n"), withPack,
+                .replace("\nfootball-league-test-matches:\n", "\n")
+                // C2-18c: the season-1893 pack's Argentine Primera B/C/D records (from 1965; no edition in 1888-89)
+                .replace("\nargentine-primera-b:\n", "\n").replace("\nargentine-primera-c:\n", "\n")
+                .replace("\nargentine-primera-d:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 

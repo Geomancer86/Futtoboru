@@ -1,0 +1,44 @@
+{
+  "club": {
+    "hereford-united": {
+      "hook": "Los Bulls de Edgar Street, club de la Liga de 1972 a 2012, liquidado en 2014.",
+      "history": [
+        "El Hereford United se formó en 1924 por la fusión del St Martins y el RAOC (Rotherwas) y siempre jugó en Edgar Street. Fue elegido para la Football League en 1972 tras una célebre carrera en la FA Cup y ganó la Tercera División en 1975-76.",
+        "Descendido de la League Two en 2012, fue expulsado de la Conference el 10 de junio de 2014 por irregularidades financieras y liquidado en el Tribunal Superior en diciembre de 2014, con deudas de unos 1,3 millones de libras. Se formó un club sucesor, el Hereford F.C."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+      ]
+    },
+    "ipswich-town": {
+      "hook": "Un club amateur que juega en Portman Road desde 1884.",
+      "history": [
+        "El Ipswich AFC empezó en 1878 y jugó en Broomhill y Brook's Hall antes de instalarse en Portman Road en 1884. En 1888 el club se unió al Ipswich Rugby Club para formar el Ipswich Town.",
+        "En 1890 fue uno de los primeros clubes en usar redes en las porterías, en Portman Road. Siguió siendo amateur y ganó copas locales de Suffolk, y no se hizo profesional hasta 1936."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ipswich_Town_F.C."
+      ]
+    },
+    "peterborough-united": {
+      "hook": "Los Posh, formados en 1934 para sustituir al quebrado Peterborough & Fletton United.",
+      "history": [
+        "El Peterborough United se formó en 1934 en el Angel Hotel para ocupar el lugar del Peterborough & Fletton United, quebrado en 1932. Juega en London Road, con capacidad para 13.512 espectadores, donde 30.096 vieron un partido de FA Cup contra el Swansea Town en 1965.",
+        "Tras una serie de títulos en la Midland League fue elegido para la Football League en 1960-61 y ganó la Cuarta División en su primera temporada. Desde entonces ha vuelto a ganar la Cuarta División (1973-74), tres finales de play-off de ascenso y el EFL Trophy en 2014, 2023-24 y 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+      ]
+    },
+    "york-city": {
+      "hook": "Los Minstermen de York, club de la Liga de 1929 a 2004 y de 2012 a 2016.",
+      "history": [
+        "El York City se formó en mayo de 1922 y fue elegido para la Football League en junio de 1929. Bootham Crescent fue su campo durante 88 años, desde su apertura el 31 de agosto de 1932 hasta 2021, cuando se mudó al York Community Stadium, con capacidad para 8.500 espectadores.",
+        "El club salió de la Football League en 2004 tras 75 años, volvió por el play-off de la Conference Premier en 2012, ganó la FA Trophy en 2012 y 2017 y volvió a salir en 2016. La página lo recoge como campeón de la National League en 2025-26 y de nuevo ascendido."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/York_City_F.C."
+      ]
+    }
+  }
+}

@@ -54,14 +54,13 @@ class TieRulesDataTests {
         }
         faCup = ties(data.get(GameData.COMPETITION, "fa-cup"));
         scottishCup = ties(data.get(GameData.COMPETITION, "scottish-cup"));
+        leagueCup = ties(data.get(GameData.COMPETITION, "football-league-cup")); // C2-18a: moved into core
         Path staging = Path.of("..", "docs", "data", "staging", "competitions.json");
         JsonValue staged = new JsonReader().parse(Files.readString(staging, StandardCharsets.UTF_8));
         for (JsonValue r = staged.child; r != null; r = r.next) {
             String id = r.getString("id", "");
             String json = r.get("ties") != null ? r.get("ties").toJson(OutputType.json) : null;
-            if ("football-league-cup".equals(id)) {
-                leagueCup = json;
-            } else if ("european-cup-winners-cup".equals(id)) {
+            if ("european-cup-winners-cup".equals(id)) {
                 cupWinnersCup = json;
             } else if ("european-cup".equals(id)) {
                 europeanCup = json;

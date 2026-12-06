@@ -43,6 +43,7 @@ matches.postpone
 alliance.founding
 leagues.founding
 clubs.arrivals
+detail.pending
 committee
 preseason
 money.redenominate

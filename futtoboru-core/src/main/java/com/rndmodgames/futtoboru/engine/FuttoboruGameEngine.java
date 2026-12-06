@@ -1062,6 +1062,10 @@ public class FuttoboruGameEngine {
                 com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context.of(gameInstance.getSession(),
                         gameInstance.random(), messageManager), newDate));
 
+        // LD-11: a background league's detail change applies on the opening day of the season it waits for
+        step("detail.pending", () -> com.rndmodgames.futtoboru.engine.foreign.DetailChanges.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(

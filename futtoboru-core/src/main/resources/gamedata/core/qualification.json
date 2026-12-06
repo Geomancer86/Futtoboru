@@ -55,5 +55,149 @@
     ],
     "confidence": "placeholder",
     "notes": "C2-13: from 1927-28 the FA Cup's exemptions come by division (competitions.json structure, exemptRound by level); the graph names the holders the structure exempts."
+  },
+  {
+    "to": "football-league-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "round": "2",
+        "notes": "the First Division's last table: a bye to round 2"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 2,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "round": "2",
+        "notes": "the Second Division's last table (its relegated clubs too): a bye to round 2"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 3,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "round": "2",
+        "notes": "the Third Division's first ten of last season: a bye to round 2"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 3,
+        "places": [
+          11
+        ],
+        "fill": true,
+        "notes": "the Third Division's 11th-24th: round 1"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 4,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the whole Fourth Division: round 1"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18a (formats_C2-18R): League clubs only (closed), ranked by last season's tables: 1st-54th a bye to round 2, 55th-92nd in round 1; opt-in decliners leave (competitions.json structure optIn). A club elected to the League this summer is not in a last table and stays out (placeholder, D30)."
+  },
+  {
+    "to": "fa-charity-shield",
+    "from": "1965-66",
+    "closed": true,
+    "count": 2,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "notes": "the League champions"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "fa-cup",
+        "notes": "the FA Cup winners"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "RUNNER_UP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18a: champions v cup winners (1965: Manchester United v Liverpool). A double winner's opponent is the cup's runner-up (placeholder, D30: 1961 Tottenham played an FA XI)."
+  },
+  {
+    "to": "scottish-league-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "scotland-sl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the First Division's clubs"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "scotland-sl",
+        "level": 2,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the Second Division's clubs"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18b: Scottish League clubs only (closed), every club of both divisions (37 in 1965-66)."
   }
 ]

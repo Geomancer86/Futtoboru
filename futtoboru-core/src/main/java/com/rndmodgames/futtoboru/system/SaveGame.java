@@ -344,6 +344,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DetailUpgrade> detailUpgrades = new ArrayList<>();
     /** LD-09: men of leagues compacted down to Scores, drawn back first when a league rises (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
+    /** LD-11: league detail changes asked for in a running game, pending then applied at the rollover (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DetailChange> detailLedger = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -647,6 +649,14 @@ public class SaveGame implements Serializable {
             dormantMen = new ArrayList<>();
         }
         return dormantMen;
+    }
+
+    /** LD-11: the league detail ledger, pending and applied changes in the order asked (never null) */
+    public List<com.rndmodgames.futtoboru.data.DetailChange> getDetailLedger() {
+        if (detailLedger == null) {
+            detailLedger = new ArrayList<>();
+        }
+        return detailLedger;
     }
 
     public void setAiSquads(List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads) {

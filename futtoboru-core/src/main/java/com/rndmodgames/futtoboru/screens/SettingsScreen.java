@@ -32,7 +32,11 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.Tooltip;
 import com.rndmodgames.PreferencesManager;
+import com.rndmodgames.futtoboru.data.DetailChange;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.foreign.DetailChanges;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.Difficulty;
@@ -633,6 +637,7 @@ public class SettingsScreen implements Screen {
             worldRow(pane, text("league_detail_overrides_label"),
                     com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords.overridesText(detailOverrides), help);
         }
+        leagueDetailSection(pane, current);
         livingHistoryRows(pane, current, help);
         // TAC-13: the anachronism option (tactic steps outside their era), shown only when the career has it on
         if (WorldOptions.anachronism(current)) {
@@ -640,6 +645,83 @@ public class SettingsScreen implements Screen {
         }
         buildDifficulty(pane, current, help);
         // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
+    }
+
+    /**
+     * LD-11 (D73, LEAGUE_DETAIL section 3.4): "Leagues and detail", the one editable part of the World tab. One row per
+     * league with its detail in words and stars and Lower / Raise (one step per press); a change waits for the
+     * league's next season, said in the row's line, and every change asked or applied is a line of the ledger under
+     * the rows. The player's own league never goes below Quick (his club must stay playable).
+     */
+    private void leagueDetailSection(Table pane, SaveGame current) {
+        Label head = new WrapLabel(text("ld11_section"), skin.accentStyle);
+        head.setWrap(true);
+        pane.add(head).colspan(3).left().width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("md"));
+        pane.row();
+        Label intro = new WrapLabel(text("ld11_intro"), skin.smallDimStyle);
+        intro.setWrap(true);
+        pane.add(intro).colspan(3).left().width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
+        pane.row();
+        for (DetailChanges.Row r : DetailChanges.rows(current)) {
+            Detail target = r.pending() != null ? Detail.parse(r.pending().getTo()) : r.detail();
+            com.rndmodgames.futtoboru.data.League own = com.rndmodgames.futtoboru.engine.season.Leagues.byDataId(current,
+                    r.league());
+            boolean mine = own != null && current.getCurrentClub() != null
+                    && com.rndmodgames.futtoboru.engine.season.Leagues.of(current, current.getCurrentClub()) == own;
+            Detail down = DetailChanges.step(target, -1);
+            Detail up = DetailChanges.step(target, 1);
+            boolean floor = mine && (down == null || !down.canBePlayable());
+            VisTable control = new VisTable();
+            Label word = new WrapLabel(LeagueDetailWords.detailWithStars(r.detail()), skin.textStyle);
+            word.setName("ld11-detail-" + r.league());
+            word.setWrap(true);
+            control.add(word).left().growX().padRight(UiTheme.space("sm"));
+            control.add(detailButton(current, r.league(), "ld11_lower", "ld11-lower-", down, down == null || floor))
+                    .padRight(UiTheme.space("xs"));
+            control.add(detailButton(current, r.league(), "ld11_raise", "ld11-raise-", up, up == null));
+            String line = r.pending() != null ? DetailChanges.pendingLine(r.pending())
+                    : floor ? text("ld11_own_league") : text(r.detail().whyKey());
+            row(pane, null, r.name(), control, line);
+            if (r.pending() != null) {
+                pane.getChildren().peek().setName("ld11-pending-" + r.league());
+            }
+        }
+        List<DetailChange> ledger = current.getDetailLedger();
+        List<String> lines = new ArrayList<>();
+        for (int i = ledger.size() - 1; i >= 0; i--) { // newest first
+            lines.add(DetailChanges.ledgerLine(ledger.get(i)));
+        }
+        Label book = new WrapLabel(lines.isEmpty() ? text("ld11_ledger_empty") : String.join("\n", lines),
+                skin.textStyle);
+        book.setName("ld11-ledger");
+        book.setWrap(true);
+        row(pane, null, text("ld11_ledger"), book, text("ld11_ledger_help"));
+    }
+
+    /** LD-11: a Lower / Raise button of a league row: asks for {@code to} from the league's next season, then rebuilds */
+    private VisTextButton detailButton(SaveGame current, String league, String key, String namePrefix, Detail to,
+            boolean off) {
+        VisTextButton b = new VisTextButton(text(key));
+        b.setName(namePrefix + league);
+        b.setDisabled(off);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (off || to == null || current.getGameDate() == null) {
+                    return;
+                }
+                DetailChanges.request(current, league, to, current.getGameDate().toLocalDate(),
+                        DetailChange.BY_PLAYER);
+                if (Gdx.app != null) {
+                    Gdx.app.postRunnable(() -> {
+                        if (!leaving) {
+                            build();
+                        }
+                    });
+                }
+            }
+        });
+        return b;
     }
 
     /**

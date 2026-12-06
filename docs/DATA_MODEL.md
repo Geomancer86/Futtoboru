@@ -21,6 +21,8 @@ futtoboru-core/src/main/resources/gamedata/
                              reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence;
                              SCO-CUP2: a cup that was not played has `suspendedFrom`/`suspendedUntil` (season start
                              years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
+                             C2-18a: `openFrom` (season start year) = the first season the cup engine opens an edition
+                             (League Cup, Charity Shield); `pyramidStage: true` = never (the test matches);
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)

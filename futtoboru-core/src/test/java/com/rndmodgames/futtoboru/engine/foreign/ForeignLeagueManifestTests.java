@@ -17,7 +17,7 @@ class ForeignLeagueManifestTests {
     @Test
     void gameManifestStartsWithArgentina() {
         List<ForeignLeagueManifest.Entry> all = ForeignLeagueManifest.entries();
-        assertEquals(12, all.size(), "Argentina and the eleven leagues of W65-07");
+        assertEquals(15, all.size(), "Argentina, the eleven leagues of W65-07 and Primera B, C, D (C2-18d)");
         assertEquals(ForeignLeagues.ARGENTINA, all.get(0).id());
         ForeignLeagueManifest.Entry arg = ForeignLeagueManifest.entry(ForeignLeagues.ARGENTINA);
         assertNotNull(arg);

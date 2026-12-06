@@ -143,6 +143,17 @@ public final class ForeignLeagues {
         return out;
     }
 
+    /** C2-18d: @return the manifest entries that are levels of this pyramid, in manifest order */
+    static List<ForeignLeagueManifest.Entry> pyramidLevels(String pyramidId) {
+        List<ForeignLeagueManifest.Entry> out = new ArrayList<>();
+        for (ForeignLeagueManifest.Entry e : manifest()) {
+            if (e.pyramid() != null && e.pyramid().id().equals(pyramidId)) {
+                out.add(e);
+            }
+        }
+        return out;
+    }
+
     /** @return the manifest entry of a league (of the manifest in force) */
     public static ForeignLeagueManifest.Entry entry(String league) {
         return data(league).entry;
@@ -584,6 +595,19 @@ public final class ForeignLeagues {
         private Season generated(long seed, int year) {
             Season before = season(seed, year - 1);
             List<String> clubs = new ArrayList<>(before.clubs());
+            List<String> arrivals = new ArrayList<>();
+            if (entry.pyramid() != null) { // C2-18d: the pyramid's links move clubs at the year end
+                List<String> next = PyramidWorld.rollover(entry.pyramid().id(), seed, year - 1).get(entry.pyramid().level());
+                if (next != null && !next.isEmpty()) {
+                    for (String c : next) {
+                        if (!clubs.contains(c)) {
+                            arrivals.add(c);
+                        }
+                    }
+                    clubs.retainAll(next); // the members that stay keep their order, the arrivals follow
+                    clubs.addAll(arrivals);
+                }
+            }
             RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year));
             // strength: last season's points per game, pulled halfway to the middle (0.25..0.75)
             Map<String, Double> strength = new LinkedHashMap<>();
@@ -593,6 +617,9 @@ public final class ForeignLeagues {
             for (Row r : beforeRows) {
                 double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
                 strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
+            }
+            for (String up : arrivals) {
+                strength.putIfAbsent(up, PROMOTED_STRENGTH);
             }
             if (entry.relegation().swaps()) { // W65-09: the bottom clubs swap with the pool
                 for (String up : swap(seed, before, beforeRows, clubs)) {
