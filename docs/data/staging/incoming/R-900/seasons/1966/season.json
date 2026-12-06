@@ -1,0 +1,382 @@
+{
+  "id": "1966",
+  "name": "1966 Season",
+  "description": "Staged pack for the 1966 season (calendar-year season): the Chilean Primera Division and the Peruvian Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1966-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile66.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+  ],
+  "countries": [
+    "chile",
+    "peru",
+    "brazil",
+    "colombia",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile66.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile66.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile66.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-13",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966",
+          "notes": "First match date 13 August 1966 as given in the page's header (Saturday); the season ran to 19 February 1967. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+          "notes": "First match printed 1966-07-31 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+          "notes": "Last match printed 1966-12-19 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1966.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1966",
+          "notes": "First fecha printed 1966-01-30. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-17",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1966",
+          "notes": "Last match printed within 1966: 1966-12-17. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1966"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1966",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1966",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1966"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1966",
+      "competition": "chilean-primera-division",
+      "name": "1966 Chilean Primera Division",
+      "participants": [
+        "universidad-catolica",
+        "colo-colo",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "palestino",
+        "magallanes",
+        "deportes-la-serena",
+        "green-cross-temuco",
+        "cd-ohiggins",
+        "union-la-calera",
+        "rangers-talca",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "union-san-felipe",
+        "union-espanola",
+        "san-luis-quillota",
+        "santiago-morning",
+        "club-deportivo-ferrobadminton"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile66.html"
+      ],
+      "notes": "R-895. "
+    },
+    {
+      "id": "peruvian-primera-division-1966",
+      "competition": "peruvian-primera-division",
+      "name": "1966 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "universitario-de-deportes",
+        "sport-boys",
+        "alianza-lima",
+        "sporting-cristal",
+        "centro-iqueno-lima",
+        "club-atletico-grau",
+        "defensor-lima",
+        "melgar-1966-peru",
+        "defensor-arica-lima",
+        "mariscal-sucre-fc",
+        "deportivo-municipal-lima",
+        "alfonso-ugarte-peru",
+        "octavio-espinosa-peru",
+        "carlos-concha-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+      ],
+      "notes": "R-895. First Descentralizado: 14 clubs including provincial clubs; 2-1-0 points; single home-and-away round robin, no round or date per match on the page."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1966",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1966 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "bangu-athletic-club",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "olaria-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1966.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1966"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (11 Sep to 18 Dec 1966). 1st turno of 11 rounds (all 12 clubs), 2nd turno for the top 8 (7 rounds); Bangu champions on 32 points. The printed table is the aggregate (games, points); the table file is the 1st plus 2nd turno (pt Wikipedia stage tables summed) and equals the rows for all 12. Bangu v Flamengo (18 Dec) was ended after a brawl with nine sendings-off and the 3-0 stood."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1966",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1966 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "comercial-futebol-clube-ribeirao-preto",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "associacao-prudentina-de-esportes-atleticos",
+        "portuguesa-santista-santos",
+        "esporte-clube-sao-bento",
+        "america-fc-sao-jose-do-rio-preto",
+        "juventus-sao-paulo",
+        "guarani-campinas",
+        "esporte-clube-noroeste",
+        "clube-atletico-bragantino"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1966.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1966"
+      ],
+      "notes": "R-896: 15 clubs, 209 rows (31 Jul to 19 Dec 1966) plus one tie-break match (22 Dec, Guarani 3-1 Noroeste, printed by pt Wikipedia only) in the play-off file. Palmeiras champions; Noroeste and Bragantino relegated. The page prints 27 lines for Corinthians and Portuguesa Santista (28 games in the table). The printed table differs from the rows for 7 clubs (exception filed)."
+    },
+    {
+      "id": "colombian-primera-division-1966",
+      "competition": "colombian-primera-division",
+      "name": "1966 Colombian Primera Division",
+      "participants": [
+        "santa-fe",
+        "independiente-medellin",
+        "deportivo-pereira",
+        "once-caldas",
+        "millonarios",
+        "deportivo-cali",
+        "cucuta-deportivo",
+        "junior-barranquilla",
+        "union-magdalena",
+        "america-de-cali",
+        "atletico-bucaramanga",
+        "atletico-nacional",
+        "deportes-tolima",
+        "deportes-quindio"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1966"
+      ],
+      "notes": "R-900: 14 clubs (Junior back), 52 fechas, 7 matches each, fecha dates printed (1966-01-30 to 1966-12-17). Independiente Santa Fe (4th title) champions, Independiente Medellin runners-up. The es Wikipedia fecha lists print only 350 of the 364 matches (fecha 11: 4 of 7, fecha 15: 4, fecha 22: 2, fecha 46: 4; the score grid has no round labels): 14 matches are not staged, so every club is short of its 52 printed matches and the table differs from the rows for all 14 clubs (exception filed; no score taken from the table). Two matches are awards without goals (printed 1-0 in the note): fecha 16 Santa Fe v Bucaramanga (abandoned at minute 51, awarded to Santa Fe) and fecha 18 Medellin v Quindio (originally 2-2, awarded to Medellin after a protest). Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1966",
+      "competition": "la-paz-football-association-championship",
+      "name": "1966 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "31-de-octubre-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-900: champion Bolivar, runner-up 31 de Octubre (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\", three columns season/champion/runner-up). No table, participants or results printed; the page text was read to character 100000 of 132508 and prints no Copa Simon Bolivar table in that part."
+    },
+    {
+      "id": "venezuelan-primera-division-1966",
+      "competition": "venezuelan-primera-division",
+      "name": "1966 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "deportivo-italia-caracas",
+        "deportivo-portugues-venezuela"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-900: champion Deportivo Italia (3rd title), runner-up Deportivo Portugues, third place Deportivo Galicia, 9 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "ecuadorian-national-championship-1966",
+      "competition": "ecuadorian-national-championship",
+      "name": "1966 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "ldu-quito",
+        "cd-universidad-catolica-ecuador",
+        "el-nacional-quito",
+        "america-de-ambato-ecuador",
+        "aucas",
+        "america-de-quito",
+        "politecnico-ecuador",
+        "macara",
+        "emelec",
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "america-de-manta-ecuador",
+        "barcelona-sc",
+        "norteamerica-guayaquil",
+        "espanol-guayaquil",
+        "river-plate-m-ecuador"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1966"
+      ],
+      "notes": "R-900: 16 clubs in four zonal groups of four (Sierra 1 and 2, Costa 1 and 2; 48 matches in the playoff csv, no group table printed), top two of each group to an octagonal final of 8 clubs, double round-robin (56 rows in the main csv, read from the es Wikipedia results grid; fixture lists are empty, no dates or rounds). Barcelona (3rd title) champions with 21 points, Emelec runners-up with 20. The printed octagonal table equals the rows for all 8 clubs. Points 2-1-0."
+    }
+  ]
+}
