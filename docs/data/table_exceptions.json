@@ -6310,5 +6310,74 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_colombiano_1975"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "associacao-ferroviaria-de-esportes",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "comercial-futebol-clube-ribeirao-preto",
+      "marilia-atletico-clube",
+      "ponte-preta-campinas"
+    ],
+    "reason": "R-919: the printed first-phase tables (1st stage, 2nd stage, and the printed Combined Table) do not equal the printed match lists for 5 clubs: Ferroviária GA rows 37 printed 39; Botafogo GF rows 63 printed 61; Comercial GF rows 37 printed 38; Marília GF rows 29 printed 30, GA rows 61 printed 62; Ponte Preta D rows 15 printed 16, L rows 6 printed 5, GF rows 61 printed 63, GA rows 34 printed 32, pts rows 62 printed 64. The page was re-read verbatim for these clubs and prints the same match scores; rows keep the printed scores, the staged table keeps the printed table numbers (sum of the stage tables).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "america-fc-sao-jose-do-rio-preto",
+      "associacao-ferroviaria-de-esportes",
+      "botafogo-futebol-clube-ribeirao-preto",
+      "comercial-futebol-clube-ribeirao-preto",
+      "esporte-clube-sao-bento",
+      "guarani-campinas",
+      "juventus-sao-paulo",
+      "palestra-italia-sao-paulo",
+      "paulista-futebol-clube",
+      "ponte-preta-campinas",
+      "portuguesa-sao-paulo",
+      "santos-futebol-clube",
+      "sao-paulo-futebol-clube",
+      "sport-club-corinthians-paulista",
+      "xv-de-novembro-jau"
+    ],
+    "reason": "R-919: the printed stage tables award 3 points for a win by 3 or more goals (\"Wins by 3 or more goal difference were worth 3 points\"); the staged points are the printed ones (sum of the stage tables), so points exceed 2W+D from the rows by the number of such wins: América +4, Ferroviária +1, Botafogo +5, Comercial +1, São Bento +1, Guarani +3, Juventus +4, Palmeiras +6, Paulista +3, Ponte Preta +4, Portuguesa/SP +5, Santos +3, São Paulo +7, Corinthians +6, XV de Novembro/J +2.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "alianza-lima",
+      "universitario-de-deportes",
+      "sporting-cristal",
+      "juan-aurich",
+      "sport-boys",
+      "foot-ball-club-melgar",
+      "leon-de-huanuco",
+      "atletico-chalaco",
+      "cni-peru",
+      "cd-coronel-bolognesi",
+      "union-huaral",
+      "atletico-torino",
+      "deportivo-municipal-lima",
+      "alfonso-ugarte-peru",
+      "deportivo-junin-peru",
+      "defensor-lima"
+    ],
+    "reason": "PM 2026-12-06 (R-919): the staged table is the sum of the printed Interzonal, Descentralizado and Liguilla tables; only the Interzonal and Liguilla grid matches are staged (the 240 Descentralizado matches were not reached), so the rows cover part of the season.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1978"
+    ]
   }
 ]

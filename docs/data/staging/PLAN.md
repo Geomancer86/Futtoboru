@@ -867,6 +867,8 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-916 | Mexico 1974-75..1975-76, Chile 1977 | merged (research) | Mexico 1974-75 (equal) + 1975-76 (one-goal page-own exception; groups as one table; liguillas/relegation in _playoff), Chile 1977 (4-club page-own exceptions; Liguillas + relegation in _playoff) |
 | R-917 | Rio + Sao Paulo 1976, Peru + Uruguay 1977 | merged (research) | Rio 1976 (all stages + tie-breaks equal), Sao Paulo 1976 (stage tables equal; table = sum; Guarani printed bonus point as exception), Peru + Uruguay 1977 tables only (Peru printed goals unbalanced, exception); americano-lfrj kept apart |
 | R-918 | Colombia 1974 Finalizacion + 1975 fecha lists, Ecuador national 1976 | merged (research) | Colombia 1974 Finalizacion (matrix, both group tables equal), 1975 Finalizacion (8/14 equal, exception; PM dropped the Apertura rows: 0/14 reproduced + one inferred side), Ecuador national 1976 (RSSSF rounds, all stage tables equal) |
-| R-919 | Peru + Uruguay 1978, Rio + Sao Paulo 1977 | running | `ws/R-R-919` 2026-12-06 |
+| R-919 | Peru + Uruguay 1978, Rio + Sao Paulo 1977 | merged (research, part) | Rio 1977 (equal; annulled + replay), Sao Paulo 1977 (stage tables; 3-point-win rule kept as printed, 5-club page-own exception; finals in _playoff), Peru 1978 (Interzonal + Liguilla grid rows; Descentralizado matches left; structural exception), Uruguay 1978 table only |
 | R-920 | Mexico 1976-77..1977-78, Chile 1978 | merged (research) | Mexico 1976-77 + 1977-78 (groups as one table, all equal first pass; playoffs in _playoff), Chile 1978 (equal; Liguillas in _playoff) |
 | R-921 | Colombia 1976-1977, Ecuador national 1977 | running | `ws/R-R-921` 2026-12-06 |
+| R-922 | Peru 1978 Descentralizado matches, Peru + Uruguay 1979 | running | `ws/R-R-922` 2026-12-06 |
+| R-923 | Rio + Sao Paulo 1978, Chile 1979 | running | `ws/R-R-923` 2026-12-06 |

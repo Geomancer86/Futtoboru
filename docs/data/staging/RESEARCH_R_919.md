@@ -32,3 +32,7 @@ Sources: RSSSF Brasil `tablesr/rj1977.htm`, `tablessz/sp1977.htm` (pt Wikipedia 
 ## Files
 - `seasons/1977/season.json` (existing chile, peru, uruguay content kept; brazil added with a calendar and 2 editions) and `seasons/1978/season.json` (new: peru, uruguay with calendars and editions; R-920 may create the same file in parallel).
 - `table_exceptions_R-919.json`: 2 entries, kind conflict (5 clubs; 15 clubs).
+
+## Fold (R-919, 2026-12-06)
+- `incoming/R-919/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
