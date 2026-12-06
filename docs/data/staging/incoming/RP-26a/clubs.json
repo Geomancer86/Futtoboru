@@ -38,5 +38,25 @@
       "https://www.rsssf.org/ec/ec196566.html"
     ],
     "notes": "RP-26a: Reipas Lahti (Finland), 1965-66 Cup Winners' Cup first round v Budapest Honvéd (home leg Lahden kisapuisto, Lahti). No staged club carries the name; city Lahti in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-luxembourg-1965",
+    "name": "US Luxembourg",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: US Luxembourg, 1965-66 Fairs Cup first round v 1. FC Köln (home leg Stade Municipal, Luxembourg City). Not merged with union-luxembourg on the name alone; city Luxembourg City in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "b1903-1965",
+    "name": "B 1903",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: B 1903 (Copenhagen), 1965-66 Fairs Cup second round v Dunfermline Athletic. Not merged with any staged club on the name alone; city Copenhagen in this note; no founding year read. confidence placeholder."
   }
 ]
