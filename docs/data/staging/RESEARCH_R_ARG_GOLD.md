@@ -19,3 +19,13 @@ Only the 1920s have any printed money: Boca 100, Racing 80, River 75, San Lorenz
 ## What ARG-PLAY-4 can use
 - Display currency m$n with the era rate: 1891-1899 a moving rate (table above), from 1899 fixed 2.2727 paper per gold, 1914-27 about 2.70, 1927-29 2.27 (the AAFL era 1893-1900 uses 1893 = premium 224 i.e. 3.24 paper per gold, 1895 = 3.44; arithmetic only, not a printed value).
 - For the amateurismo lever: payment per match in the 1920s is 70-100 m$n; earlier eras have forms only (prizes, jobs, viaticos), no amounts, so keep placeholder numbers.
+
+## Fold (R-ARG-GOLD, 2026-12-06)
+- `incoming/R-ARG-GOLD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/amateurismo_R-ARG-GOLD.json`: 7 new, 0 identical, 4 differing, 0 squads unioned
+- `proposed/economy_R-ARG-GOLD.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/amateurismo_R-ARG-GOLD.json: `Argentine clubs generally` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/amateurismo_R-ARG-GOLD.json: `Racing Club` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/amateurismo_R-ARG-GOLD.json: `Argentine clubs generally` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/amateurismo_R-ARG-GOLD.json: `Argentine clubs generally` differs from the top-level record (top-level kept, sources/notes merged)

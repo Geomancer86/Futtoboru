@@ -1712,3 +1712,4 @@
 - 2026-12-06 · PLAN (research) · 1965 dev loop order: RP-08, RP-02 (+RP-04), RP-06, RP-01, League Cup/Charity Shield, RES-PACK-A, R-ARG-GOLD; MANAGER_CAREER research on a spare lane.
 - 2026-12-06 · MERGE (research) · R-925..R-928 (last LATAM batches to 1982), RP-08 (Argentina 1966; argentina.csv to 1966). 1965 era lanes: RP-02, RP-06, RP-04.
 - 2026-12-06 · MERGE (research) · 1965 era: RP-02 (Div 1 squads complete), RP-06 (Scotland 1965-66 complete), RP-01 (Div 3-4 results), RP-04b (6 Div 2 squads). CLAIM RP-04c, RP-16a, RES-PACK-A.
+- 2026-12-06 · MERGE (research) · RP-16a (League Cup, Charity Shield, FA Cup 1965-66; edition-id fix pushed separately), RP-04c (Div 2 squads 17/22), RES-PACK-A (1894-98 Southern League + Test matches), R-ARG-GOLD (gold premium 1885-1900). CLAIM MGR-RES, RP-09, RP-07.
