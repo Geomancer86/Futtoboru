@@ -154,6 +154,73 @@ class IrishLeagueFoundingTests extends BaseTest {
         assertTrue(il.getLeagueClubs().contains(inGame), "Linfield is the game's Linfield");
     }
 
+    /**
+     * FIX-SOAK-LINFIELD (Windows Soak #174-178, seed 101: "1890-03-17 Irish League Linfield: played 15 of 14"): a club
+     * joining a league starts a fresh row in its table. Linfield came from the Alliance with 15 games on its record and
+     * the Irish League's 14-game table showed them.
+     */
+    @Test
+    void aFounderStartsTheNewLeagueOnAFreshRow() {
+        PlayerBot bot = newGame();
+        SaveGame g = bot.game();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Club linfield = g.getClubById(db.getClubByDataId("linfield").getId());
+        linfield.setMatchesPlayed(15);
+        linfield.setMatchesWon(8);
+        linfield.setMatchesDrawn(3);
+        linfield.setMatchesLost(4);
+        linfield.setGoalsScored(30);
+        linfield.setGoalsConceded(20);
+        linfield.setPoints(19);
+
+        g.setGameDate(FOUNDED);
+        League il = LeagueFoundingDay.daily(new LeagueFoundingDay.Context(g, db, application.random(), null),
+                g.getGameDate()).get(0);
+        assertTrue(il.getLeagueClubs().contains(linfield));
+        assertEquals(0, linfield.getMatchesPlayed(), "Linfield's old record is not its Irish League row");
+        assertEquals(0, linfield.getPoints());
+        assertEquals(0, linfield.getGoalsScored());
+        com.rndmodgames.futtoboru.autotest.GameInvariants.tables("founding day", g); // the soak's SeasonGuards check
+    }
+
+    /** FIX-SOAK-LINFIELD, the class: any move to another league starts a fresh row; staying in one keeps the row. */
+    @Test
+    void joiningAnotherLeagueStartsAFreshRow() {
+        PlayerBot bot = newGame();
+        SaveGame g = bot.game();
+        Club club = g.getClubById(DatabaseLoader.getInstance().getClubByDataId("linfield").getId());
+        League first = testLeague("First");
+        League other = testLeague("Other");
+        g.getMainAuthority().getLeagues().add(first);
+        g.getMainAuthority().getLeagues().add(other);
+        try {
+            Leagues.join(g, first, club);
+            club.setMatchesPlayed(5);
+            club.setMatchesWon(5);
+            club.setPoints(10);
+            club.setGoalsScored(12);
+            Leagues.join(g, first, club);
+            assertEquals(5, club.getMatchesPlayed(), "already listed: its row stays");
+
+            Leagues.join(g, other, club);
+            assertFalse(Leagues.lists(first, club));
+            assertEquals(0, club.getMatchesPlayed());
+            assertEquals(0, club.getMatchesWon());
+            assertEquals(0, club.getPoints());
+            assertEquals(0, club.getGoalsScored());
+        } finally {
+            g.getMainAuthority().getLeagues().remove(first);
+            g.getMainAuthority().getLeagues().remove(other);
+        }
+    }
+
+    private static League testLeague(String name) {
+        League l = new League();
+        l.setName(name);
+        l.setLeagueClubs(new java.util.ArrayList<>());
+        return l;
+    }
+
     private static Club shallowCopy(Club from) {
         try {
             Club to = new Club();

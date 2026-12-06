@@ -227,8 +227,23 @@ public final class Leagues {
         }
         if (!lists(league, club)) {
             league.getLeagueClubs().add(club);
+            // FIX-SOAK-LINFIELD (D31): a club's record (P, W, D, L, goals, points) is its row in its league's table;
+            // a club that moves to another league starts a fresh row there. Linfield, taken from the Alliance by the
+            // Irish League's founding on 14 March 1890, brought its 15 Alliance games into a 14-game league.
+            resetTableRow(club);
         }
         club.setCurrentLeague(league);
+    }
+
+    /** FIX-SOAK-LINFIELD: the club's league-table record back to zero (a new row in a new league). */
+    static void resetTableRow(Club club) {
+        club.setMatchesPlayed(0);
+        club.setMatchesWon(0);
+        club.setMatchesDrawn(0);
+        club.setMatchesLost(0);
+        club.setGoalsScored(0);
+        club.setGoalsConceded(0);
+        club.setPoints(0);
     }
 
     /**
