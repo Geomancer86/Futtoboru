@@ -227,7 +227,11 @@ public final class Poaching {
         if (!TransferFees.retainAndTransfer(game, own, day) || !TransferFees.retainAndTransfer(game, rival, day)) {
             return null;
         }
-        int fee = TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
+        // TRF-05: a listed man whose appeal was heard goes at the tribunal's fee, no draw
+        com.rndmodgames.futtoboru.data.PlayerContract held = own != null && p.getId() != null
+                ? own.getContractForPlayer(p.getId()) : null;
+        int fee = held != null && held.getTribunalFeePence() != null ? held.getTribunalFeePence()
+                : TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
         return TransferFees.affords(rival, weeklyPence, fee) ? fee : -1;
     }
 

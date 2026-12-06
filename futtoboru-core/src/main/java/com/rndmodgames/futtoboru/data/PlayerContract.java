@@ -161,6 +161,17 @@ public class PlayerContract implements Serializable {
     private Integer refusalShillings;
     /** RET-02f: the club whose terms he has, when another club's approach was why he declined (null otherwise) */
     private String refusalClub;
+    /**
+     * TRF-05 (Eastham 1963): put on the transfer list at the retained list: held on his present terms until sold, open
+     * to offers (null = not listed; optional in saves)
+     */
+    private Boolean transferListed;
+    /** TRF-05: the fee his club asks for a listed man, in pence (null = none) */
+    private Integer listedFeePence;
+    /** TRF-05: the day the tribunal hears his appeal against the fee (null = no appeal) */
+    private LocalDateTime appealHearing;
+    /** TRF-05: the fee the tribunal fixed, in pence (null = not heard yet); a rival's fee for him is this one */
+    private Integer tribunalFeePence;
 
     // ========================================
     // CONSTRUCTORS
@@ -804,6 +815,7 @@ public class PlayerContract implements Serializable {
     /** Clears the retained-list marks (a new engagement starts without them) */
     public void clearRetainedList() {
         retain = null;
+        transferListed = null; // TRF-05
         offeredWage = null;
         offeredSummerWage = null;
         offerSentDate = null;
@@ -813,6 +825,38 @@ public class PlayerContract implements Serializable {
         refusalShillings = null;
         refusalClub = null;
         offeredSeasons = null;
+    }
+
+    public boolean isTransferListed() {
+        return Boolean.TRUE.equals(transferListed);
+    }
+
+    public void setTransferListed(boolean listed) {
+        this.transferListed = listed ? Boolean.TRUE : null;
+    }
+
+    public Integer getListedFeePence() {
+        return listedFeePence;
+    }
+
+    public void setListedFeePence(Integer listedFeePence) {
+        this.listedFeePence = listedFeePence;
+    }
+
+    public LocalDateTime getAppealHearing() {
+        return appealHearing;
+    }
+
+    public void setAppealHearing(LocalDateTime appealHearing) {
+        this.appealHearing = appealHearing;
+    }
+
+    public Integer getTribunalFeePence() {
+        return tribunalFeePence;
+    }
+
+    public void setTribunalFeePence(Integer tribunalFeePence) {
+        this.tribunalFeePence = tribunalFeePence;
     }
 
     public boolean isOpenToOffers() {
