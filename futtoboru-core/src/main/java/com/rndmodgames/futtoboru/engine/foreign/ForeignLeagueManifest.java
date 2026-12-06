@@ -11,6 +11,7 @@ import java.util.List;
 import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
 
 /**
  * W65-05 (D73): the manifest of AI background leagues, {@code foreign/leagues.json} (WORLD_1965 §5.3). One entry per
@@ -35,10 +36,10 @@ public final class ForeignLeagueManifest {
      * @param resource  the classpath resource of its seasons (no leading slash)
      * @param calendar  AM (autumn-spring), SJ or CY (calendar year)
      * @param firstYear the first season it runs in the background
-     * @param detail    the LEAGUE_DETAIL level (Scores when absent)
+     * @param detail    the LEAGUE_DETAIL level, read by {@link Detail#parse} (Scores when absent or unknown)
      * @param textKey   the language key of its name
      */
-    public record Entry(String id, String country, String resource, String calendar, int firstYear, String detail,
+    public record Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
             String textKey) {
     }
 
@@ -76,9 +77,14 @@ public final class ForeignLeagueManifest {
             JsonValue root = new JsonReader().parse(new InputStreamReader(in, StandardCharsets.UTF_8));
             for (JsonValue r = root.child; r != null; r = r.next) {
                 String country = r.getString("country");
+                String word = r.getString("detail", null);
+                Detail detail = word == null ? Detail.SCORES : Detail.parse(word);
+                if (detail == null) {
+                    Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "unknown detail '" + word + "' in " + resource);
+                    detail = Detail.SCORES;
+                }
                 out.add(new Entry(r.getString("id"), country, r.getString("resource"), r.getString("calendar", "CY"),
-                        r.getInt("firstYear"), r.getString("detail", "scores"),
-                        r.getString("textKey", "foreign_" + country + "_name")));
+                        r.getInt("firstYear"), detail, r.getString("textKey", "foreign_" + country + "_name")));
             }
         } catch (IOException | RuntimeException e) {
             Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "cannot read " + resource + ": " + e);

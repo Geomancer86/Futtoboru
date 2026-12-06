@@ -9,6 +9,8 @@ import java.util.List;
 
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+
 /** W65-05: the foreign-leagues manifest loads, Argentina is its only entry, and the loader reads more than one. */
 class ForeignLeagueManifestTests {
 
@@ -22,7 +24,7 @@ class ForeignLeagueManifestTests {
         assertEquals("foreign/argentina.csv", arg.resource());
         assertEquals("CY", arg.calendar());
         assertEquals(1893, arg.firstYear());
-        assertEquals("scores", arg.detail());
+        assertEquals(Detail.SCORES, arg.detail());
         assertEquals("foreign_argentina_name", arg.textKey());
         assertNotNull(ForeignLeagueManifest.class.getClassLoader().getResource(arg.resource()), "its CSV exists");
     }
@@ -42,7 +44,7 @@ class ForeignLeagueManifestTests {
         assertEquals("uruguay", dummy.country());
         assertEquals("AM", dummy.calendar());
         assertEquals(1900, dummy.firstYear());
-        assertEquals("L1", dummy.detail());
+        assertEquals(Detail.SQUADS, dummy.detail(), "old name L1 reads as Squads (LD-01)");
         assertEquals("foreign_uruguay_name", dummy.textKey(), "default name key from the country");
         assertNotNull(ForeignLeagueManifest.find(two, ForeignLeagues.ARGENTINA));
         assertNull(ForeignLeagueManifest.find(two, "nope"));
