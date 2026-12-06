@@ -46,6 +46,22 @@ public final class NationalCups {
         return CalendarRules.hasOwn(country) && CalendarRules.countryListsCup(country, cup.getDataId());
     }
 
+    /**
+     * SCO-CUP2: true when the cup was not played in the season starting in {@code startYear} (a war): the competition's
+     * data {@code suspendedFrom}..{@code suspendedUntil}, season start years, inclusive. No edition is opened then.
+     */
+    public static boolean suspended(Competition cup, int startYear) {
+        com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
+        if (cup == null || cup.getDataId() == null || data == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.system.data.DataRecord rec = data.get(
+                com.rndmodgames.futtoboru.system.data.GameData.COMPETITION, cup.getDataId());
+        Integer from = rec != null ? rec.integer("suspendedFrom") : null;
+        Integer until = rec != null ? rec.integer("suspendedUntil") : null;
+        return from != null && startYear >= from && (until == null || startYear <= until);
+    }
+
     /** The season (start year) a date belongs to for the cup: its country's for its own calendar, else England's */
     public static int seasonOf(Competition cup, LocalDate date) {
         return ownCalendar(cup) ? SeasonCalendar.startYearOf(date, countryOf(cup))

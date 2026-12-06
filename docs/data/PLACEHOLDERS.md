@@ -143,7 +143,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/data/recruitment/Offer.java` | 18 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/data/SecretaryCraft.java` | 22 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/data/TestMatchTie.java` | 28 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/AuthorityManager.java` | 2711 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/AuthorityManager.java` | 2714 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CareerLanguages.java` | 29 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CraftEffects.java` | 11, 23, 25 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/career/CraftLearning.java` | 74, 91, 127, 716 |
@@ -420,7 +420,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/MatchWatchView.java` | 91, 362 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/OrderAdvice.java` | 14 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 174, 206, 341, 391, 490, 521, 1022, 2169, 2173, 2174, 2188, 2193, 2229, 2472, 2915, 3067, 3069, 3070, 3102, 3103 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 126, 157, 174, 206, 343, 393, 492, 523, 1024, 2171, 2175, 2176, 2190, 2195, 2231, 2474, 2917, 3069, 3071, 3072, 3104, 3105 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 142, 149 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Provenance.java` | 24 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/DatabaseLoader.java` | 103, 438, 1005, 1461, 1714, 1753, 1767, 1770, 1858 |

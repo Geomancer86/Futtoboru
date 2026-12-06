@@ -413,3 +413,18 @@ def test_the_1891_pack_carries_sourced_positions_and_evidence_ratings():
     assert len(linked) >= 180 and len(rated) >= 100, (len(linked), len(rated))
     held = set(bsp.HELD["1891-92"])
     assert not any(pid in held for sq in squads for pid in (sq.get("ratings") or {})), "POS-91: ties stay staged"
+
+
+def test_a_follow_on_rebuild_keeps_the_scottish_cup_edition_and_calendar(tmp_path):
+    """SCO-CUP2: the Scottish Cup editions (and Scotland's cup calendar) come from staging, so a rebuild keeps them."""
+    import shutil
+    root = tmp_path / "gamedata"
+    shutil.copytree(validate.DEFAULT_ROOT, root)
+    for season in ("1890-91", "1891-92"):
+        shipped = json.loads((validate.DEFAULT_ROOT / f"season-{season}/seasons/{season}/season.json").read_text(encoding="utf-8"))
+        bsp.build(season, f"season-{season}", root, bsp.DEFAULT_STAGING, follow_on=True)
+        rebuilt = json.loads((root / f"season-{season}/seasons/{season}/season.json").read_text(encoding="utf-8"))
+        ids = [e["id"] for e in rebuilt["editions"]]
+        assert f"scottish-cup-{season}" in ids, f"{season}: the Scottish Cup edition survives a --follow-on rebuild"
+        assert rebuilt["editions"] == shipped["editions"], f"{season}: editions equal the shipped pack"
+        assert rebuilt["countryCalendars"] == shipped["countryCalendars"], f"{season}: calendars equal the shipped pack"

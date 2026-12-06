@@ -290,6 +290,8 @@ public class GameData {
                 "sources", "strs!", "notes", "str", "reElectionPlaces", "int", "reElectionFrom", "int",
                 "reElectionUntil", "int", "annualMeetingAfterDays", "int", "annualMeetingConfidence",
                 "enum:confidence", "level", "int", "country", "ref:country", "authority", "str",
+                // SCO-CUP2: a cup not played in the seasons starting suspendedFrom..suspendedUntil (a war)
+                "suspendedFrom", "int", "suspendedUntil", "int", "suspendedSources", "strs",
                 // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                 "founded", "datetime", "founders", "refs?:club",
                 // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
