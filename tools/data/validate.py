@@ -38,13 +38,17 @@ OCCUPATION_CATEGORIES = {"TEXTILE", "RAILWAY", "MINING", "CONSTRUCTION", "FACTOR
 COMPETITION_TYPES = {"LEAGUE", "CUP"}
 # E-01: the slots of the 1888 2-3-5 (DATA_MODEL.md "Positions and dribbling"); a squad entry's position this season
 POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right", "centre-forward", "inside-left",
-             "left-wing"}
+             "left-wing", "forward"}
+# POS-91: `forward` = the source names the line only (a forward, no slot); the game gives him a free forward slot of
+# his squad (GameData.squadPositions; same list there)
 # where a position comes from: the slot named in docs/data/history/PLAYERS_1888-89.md, only the line named there
 # (forward / winger / inside forward / defender; the slot within it assigned), or a placeholder to fill the 2-3-5.
 # H-04: the club's 1888-89 Wikipedia season article (slot / line), the player's own Wikipedia article (slot / line),
 # the 1889 FA Cup final line-up; docs/data/history/POSITIONS_1888-89.md lists each with its URLs
 POSITION_SOURCES = {"players-1888-89", "players-1888-89-line", "placeholder", "wp-season-1888-89",
                     "wp-season-1888-89-line", "wp-player", "wp-player-line", "fa-cup-final-1889"}
+# POS-91: a position may name its source page directly instead (an http(s) link: the sidecar row's `source`)
+URL_ENUMS = {"position_source"}
 # H-05 (HISTORY_DATA_PROPOSAL.md, D30): what kind of body a club grew out of, and the fan-love scale of a squad entry
 CLUB_ORIGINS = {"church", "cricket", "works", "school", "old-boys", "rugby", "merger", "other"}
 FAN_TIER_MIN, FAN_TIER_MAX = 0, 5
@@ -1002,7 +1006,9 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
             elif not isinstance(x, (int, float)) or isinstance(x, bool):
                 rep.error(f"{where}.{k}", "expected a number")
     elif typ.startswith("enum:"):
-        v in ENUMS[typ[5:]] or bad(f"one of {sorted(ENUMS[typ[5:]])}")
+        url_ok = typ[5:] in URL_ENUMS and isinstance(v, str) and re.match(r"https?://\S+$", v)
+        url_ok or v in ENUMS[typ[5:]] or bad(f"one of {sorted(ENUMS[typ[5:]])}"
+                                             + (" or an http(s) link" if typ[5:] in URL_ENUMS else ""))
     elif typ.startswith("ref:"):
         isinstance(v, str) and refs.append((typ[4:], v, where)) or (not isinstance(v, str) and bad("an id"))
     elif typ.startswith("refs:") or typ.startswith("refs?:"):

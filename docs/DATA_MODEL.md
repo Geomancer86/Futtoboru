@@ -199,6 +199,10 @@ Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by
   `wp-season-1888-89` / `wp-season-1888-89-line` (the club's 1888-89 Wikipedia season article), `wp-player` /
   `wp-player-line` (the player's own Wikipedia article) and `fa-cup-final-1889`; their meaning and every URL are in
   `docs/data/history/POSITIONS_1888-89.md`. A new code goes in both `tools/data/validate.py` and `GameData`.
+  POS-91: the source may also be the page itself (an http(s) link, from a `proposed/positions_*.json` row), and
+  `position` may be `forward` when the source names the line only: the game gives such a man the least-held forward
+  slot of his squad (centre, insides, wings; `GameData.squadPositions`). `build_start_pack.py --evidence` carries
+  these rows and the RAT-E1 evidence ratings into a season pack.
   1888-89 now: 117 / 47 / 81 / 40 / 41 / 12 / 2 sourced, 208 `placeholder` of 548 squad places (League clubs: 4).
   Replace placeholders as sources are found (keep the source honest).
 - **`dribbling`** (D19-7): same 3-23 scale as every attribute. Most players have no source: the game **derives** it

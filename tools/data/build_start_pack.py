@@ -446,7 +446,81 @@ def league_era_events(staging: Path, root: Path, pack: str, season: str) -> list
     return sorted(out, key=lambda e: e.get("effective", ""))
 
 
-def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False) -> dict:
+def _is_url(s) -> bool:
+    return isinstance(s, str) and re.match(r"https?://\S+$", s) is not None
+
+
+def carries_evidence(squads: list) -> bool:
+    """POS-91: a squad list already carries promoted evidence (a position sourced by a link, or an evidence R)."""
+    for sq in squads or []:
+        if any(_is_url((v or {}).get("source")) for v in (sq.get("positions") or {}).values()):
+            return True
+        if any((v or {}).get("R") is not None for v in (sq.get("ratings") or {}).values()):
+            return True
+    return False
+
+
+def apply_evidence(squads: list, season: str, staging: Path) -> dict:
+    """POS-91: carry the season's proposed evidence into its squads: a position from `proposed/positions_*.json` (the
+    first file in name order wins per man, as ratings_from_evidence reads them) whose source is a link replaces a
+    `placeholder` position (never a sourced one); an evidence rating from `proposed/ratings_RAT-E1.json` (R, confidence,
+    roles and the counted facts of the merged evidence rows, RAT-E8) is added where the squad has no rating. A row
+    counts only at the club it names. Men in HELD stay as staged. Men with no row
+    keep their generated, labelled values (D65)."""
+    import ratings_from_evidence as rfe
+    prop = staging / "proposed"
+    pos: dict = {}
+    for f in sorted(prop.glob("positions_*.json")):
+        for r in rfe._rows(rfe._load(f, [])):
+            if isinstance(r, dict) and r.get("season") == season and r.get("person") and r.get("position") \
+                    and _is_url(r.get("source")) and r["position"] in validate.POSITIONS:
+                pos.setdefault((r["person"], r.get("club")), r)
+    rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
+             if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}
+    facts = {(r.get("person"), r.get("club")): r for r in rfe.merged_evidence(prop) if r.get("season") == season}
+    n = {"positions": 0, "ratings": 0, "held": 0}
+    for sq in squads:
+        club = sq.get("club")
+        positions = sq.setdefault("positions", {})
+        ratings = sq.get("ratings") or {}
+        for pid in sq.get("players") or []:
+            if pid in HELD.get(season, ()):
+                n["held"] += 1
+                continue
+            row = pos.get((pid, club))
+            if row and (positions.get(pid) or {}).get("source", fill_squad.SOURCE_PLACEHOLDER) == fill_squad.SOURCE_PLACEHOLDER:
+                positions[pid] = {"position": row["position"], "source": row["source"]}
+                n["positions"] += 1
+            rr = rated.get((pid, club))
+            if rr and pid not in ratings:
+                links = [e for e in rr.get("evidence") or [] if _is_url(e)]
+                entry = {"R": rr["R"], "confidence": rr["confidence"], "roles": list(rr.get("roles") or []),
+                         "source": f"RAT-E1 ratings from evidence ({rr.get('method', 'RATINGS_FROM_EVIDENCE')}): "
+                                   + ", ".join(links or rr.get("evidence") or [])}
+                ev = facts.get((pid, club)) or {}
+                counted = {k: ev[k] for k in ("leagueApps", "leagueGoals", "cupApps", "caps")
+                           if isinstance(ev.get(k), int) and not isinstance(ev.get(k), bool)}
+                if ev.get("captain") is True:
+                    counted["captain"] = True
+                if isinstance(ev.get("honours"), list) and ev["honours"]:
+                    counted["honours"] = [str(h) for h in ev["honours"]]
+                if counted:
+                    entry["evidence"] = counted
+                ratings[pid] = entry
+                n["ratings"] += 1
+        if ratings:
+            sq["ratings"] = ratings
+    return n
+
+
+# POS-91: men whose staged id and source disagree on the birth year (R-866 ties on exact name and club only): their
+# evidence stays staged until the tie is checked
+HELD = {"1891-92": ("joe-lofthouse-1864", "george-haworth-1863", "john-mclellan-1863", "james-tattersall-1864",
+                    "john-stevenson-1862")}
+
+
+def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
+          evidence: bool | None = None) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
     generated men, balances or free agents (a later season's start state is never read, D17); its rules (calendar,
     bands, money), squads (newcomers), editions and history. A record it needs that a later pack holds moves here."""
@@ -465,6 +539,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                     prev.setdefault(kind, {})[r["id"]] = r
         for tf in sorted((out / "text").glob("*/history.json")) if (out / "text").is_dir() else []:
             prev_text[tf.parent.name] = _read(tf) or {}
+    prev_squads = _read(out / "seasons" / season / "squads.json") or []
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -630,6 +705,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     generated += free
     if free:
         season_rec["freeAgents"] = [p["id"] for p in free]
+
+    if evidence is None:  # POS-91: a rebuild keeps carrying the evidence a pack already carries
+        evidence = carries_evidence(prev_squads)
+    if evidence:
+        print("evidence: " + ", ".join(f"{v} {k}" for k, v in apply_evidence(squads, season, staging).items()))
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
@@ -843,6 +923,9 @@ def main(argv=None) -> int:
     ap.add_argument("--follow-on", action="store_true",
                     help="PACK-90: a follow-on season (D61 L1): no startSeasons, no generated start state; list the "
                          "pack in gamedata/index.txt at its place in time first (records later packs hold move here)")
+    ap.add_argument("--evidence", action="store_true",
+                    help="POS-91: carry the season's proposed positions (sourced by a link) and RAT-E1 evidence ratings "
+                         "into its squads (a rebuild of a pack that already carries them does so by itself)")
     a = ap.parse_args(argv)
     if a.results_only:
         print(f"{a.pack or 'season-' + a.season}: {add_results(a.root, a.pack or f'season-{a.season}')} results")
@@ -851,7 +934,8 @@ def main(argv=None) -> int:
         for e in rep.errors[:40]:
             print("ERROR", e)
         return 1 if rep.errors else 0
-    res = build(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on)
+    res = build(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
+                evidence=True if a.evidence else None)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
     rep = validate.validate(a.root)
     print(f"validate: {len(rep.errors)} errors, {len(rep.warnings)} warnings")
