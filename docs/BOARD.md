@@ -9,11 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| C2-14 (D73, COMPETITIONS_V2): promoción + round + closed + averages | WORKSTATION | `ws/C2-14` | 2026-12-06 |
 | MGR-12 (D73): Argentina comisión directiva elections can dismiss the coach; amateur-era hidden coach under the D71 lever | WORKSTATION | `ws/MGR-12` | 2026-12-06 |
 | ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
 | PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
 | C2-16 (D73, COMPETITIONS_V2): depth + digest per league | WORKSTATION | `ws/C2-16` | 2026-12-06 |
-| C2-13 (D73, COMPETITIONS_V2): qualification graph | WORKSTATION | `ws/C2-13` | 2026-12-06 |
 | C2-17 (D73, COMPETITIONS_V2): table zones from links | WORKSTATION | `ws/C2-17` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
