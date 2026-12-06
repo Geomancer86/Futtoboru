@@ -59,6 +59,11 @@ public final class ClubRoles {
         this.root = root;
     }
 
+    /** @return the ladder these roles read (MGR-03: the rung's dated label) */
+    public Ladder ladder() {
+        return ladder;
+    }
+
     /** @return the roles of this game: the loaded ladder, its world mode and options, its random root */
     public static ClubRoles of(SaveGame game, RandomSource root) {
         return new ClubRoles(Ladder.of(DatabaseLoader.getInstance().getGameData()), WorldOptions.worldMode(game),
