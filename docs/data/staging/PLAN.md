@@ -826,5 +826,5 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-875 | Mexico 1947-48..1949-50, Paraguay 1946-1950 | merged (research) | Mexico 1947-48..1949-50 (tables equal; 1947-48 playoff), Paraguay 1946-50 (1946 full, 1947-50 points-only; 1946 goals unbalanced as printed); PM added club record asuncion-fbc |
 | R-876 | Bolivia, Ecuador, Venezuela, Colombia 1946-1950 | merged (research) | Colombia 1949-50 full (walkover goals counted per printed footnote; 1949 final in _playoff), Ecuador Guayaquil 1949-50 full (1946-48 placings), Bolivia + Venezuela 1946-50 champions only |
 | R-877 | Sao Paulo Hespanha 1935-1940 identity check + Rio/Sao Paulo 1956-1960 | running | `ws/R-R-877` 2026-12-06 |
-| R-878 | Chile, Peru, Paraguay 1951-1955, Mexico 1950-51..1954-55 | running | `ws/R-R-878` 2026-12-06 |
+| R-878 | Chile, Peru, Paraguay 1951-1955, Mexico 1950-51..1954-55 | merged (research, part) | Chile 1951-55 (1951 final in _playoff), Peru 1951-55 (2-1-0; 1955 tie-break in _playoff), Mexico 1950-51 + 1951-52 (tables equal); 3 exceptions; RESEARCH written by PM; Mexico 1952-53..1954-55 + Paraguay 1951-55 -> R-880 |
 | R-879 | Argentina + Uruguay 1956-1960 | running | `ws/R-R-879` 2026-12-06 |

@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1952, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile52.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile52.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile52.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952"
+        ],
+        "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1952, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -187,6 +239,50 @@
         "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
       ],
       "notes": "R-874: 16 clubs, 240 rows (to 1 Feb 1953); Corinthians champions; Jabaquara and Radium relegated. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1952",
+      "competition": "chilean-primera-division",
+      "name": "1952 Primera Division (Chile)",
+      "participants": [
+        "everton-vina-del-mar",
+        "colo-colo",
+        "club-deportivo-ferrobadminton",
+        "audax-italiano",
+        "union-espanola",
+        "santiago-morning",
+        "magallanes",
+        "universidad-catolica",
+        "universidad-de-chile",
+        "santiago-wanderers",
+        "iberia-santiago",
+        "green-cross-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile52.html"
+      ],
+      "notes": "R-878: 12 clubs, 33 rounds, 198 rows, no dates; table equals the rows. Everton champions. Second division (Palestino and Rangers promoted after a final) not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1952",
+      "competition": "peruvian-primera-division",
+      "name": "1952 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "sport-boys",
+        "sporting-tabaco-lima",
+        "ciclista-lima",
+        "centro-iqueno-lima",
+        "mariscal-sucre-fc",
+        "universitario-de-deportes",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "association-chorrillos-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952"
+      ],
+      "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date); table equals the rows; points 2-1-0. Alianza Lima champions; Association Chorrillos (new id) relegated."
     }
   ]
 }

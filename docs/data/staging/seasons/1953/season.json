@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1953, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile53.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile53.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile53.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1953, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-06",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1953",
+          "notes": "Competition began 6 June 1953 (es Wikipedia)."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1953",
+          "notes": "Competition ended 19 December 1953 (es Wikipedia)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1953"
+        ],
+        "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1953, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -187,6 +239,52 @@
         "http://www.rsssfbrasil.com/tablessz/sp1953.htm"
       ],
       "notes": "R-874: 15 clubs, 210 rows (to 7 Feb 1954); Sao Paulo champions; Linense first top-flight season; XV de Jau printed with one point less than its record."
+    },
+    {
+      "id": "chilean-primera-division-1953",
+      "competition": "chilean-primera-division",
+      "name": "1953 Primera Division (Chile)",
+      "participants": [
+        "colo-colo",
+        "palestino",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "universidad-de-chile",
+        "green-cross-santiago",
+        "club-deportivo-ferrobadminton",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "rangers-talca",
+        "santiago-morning",
+        "union-espanola",
+        "magallanes",
+        "iberia-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile53.html"
+      ],
+      "notes": "R-878: 14 clubs, 26 rounds, 182 rows, no dates; Colo Colo champions. Round 19 prints Magallanes twice and no Union Espanola match (Universidad de Chile 2-2 Magallanes staged as printed), so the table differs from the rows for Green Cross, Union Espanola and Magallanes (exception filed). Palestino and Rangers newly promoted."
+    },
+    {
+      "id": "peruvian-primera-division-1953",
+      "competition": "peruvian-primera-division",
+      "name": "1953 Peruvian Primera Division",
+      "participants": [
+        "mariscal-sucre-fc",
+        "alianza-lima",
+        "sporting-tabaco-lima",
+        "centro-iqueno-lima",
+        "atletico-chalaco",
+        "universitario-de-deportes",
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "ciclista-lima",
+        "club-union-callao"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1953"
+      ],
+      "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date; 6 Jun to 19 Dec 1953); table equals the rows; points 2-1-0. Mariscal Sucre champions; Union Callao relegated."
     }
   ]
 }

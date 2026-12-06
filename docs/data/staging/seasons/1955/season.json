@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1955, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile55.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile55.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile55.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1955",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1955",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1955"
+        ],
+        "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -186,6 +238,52 @@
         "http://www.rsssfbrasil.com/tablessz/sp1955.htm"
       ],
       "notes": "R-874: 14 clubs, 182 rows (to 15 Jan 1956; one Guarani-Sao Bento row dated 31 May 1956); Santos champions; Taubate and Sao Bento (SCS) enter. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1955",
+      "competition": "chilean-primera-division",
+      "name": "1955 Primera Division (Chile)",
+      "participants": [
+        "palestino",
+        "colo-colo",
+        "universidad-de-chile",
+        "everton-vina-del-mar",
+        "green-cross-santiago",
+        "magallanes",
+        "union-espanola",
+        "audax-italiano",
+        "cd-ohiggins",
+        "santiago-wanderers",
+        "rangers-talca",
+        "santiago-morning",
+        "club-deportivo-ferrobadminton",
+        "universidad-catolica"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile55.html"
+      ],
+      "notes": "R-878: 14 clubs, 26 rounds first stage, then championship group (8 clubs, 7 rounds) and relegation group (6 clubs, 5 rounds); 225 rows, no dates; aggregate table equals the rows. Palestino champions; Universidad Catolica relegated. The second-stage match lists came from a second fetch of the page (the first one did not print them)."
+    },
+    {
+      "id": "peruvian-primera-division-1955",
+      "competition": "peruvian-primera-division",
+      "name": "1955 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "centro-iqueno-lima",
+        "atletico-chalaco",
+        "sport-boys",
+        "ciclista-lima",
+        "deportivo-municipal-lima",
+        "mariscal-sucre-fc",
+        "sporting-tabaco-lima",
+        "club-union-callao"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1955"
+      ],
+      "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date); table equals the rows; points 2-1-0. Alianza Lima and Universitario level on 25 points; Alianza won the tie-break match 2-1 on 27 May 1956 (_playoff file). Union Callao relegated; Sporting Tabaco ceased that year (Sporting Cristal bought its place, per the page)."
     }
   ]
 }

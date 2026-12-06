@@ -10,7 +10,9 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru"
   ],
   "countryCalendars": [
     {
@@ -88,6 +90,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1954, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile54.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile54.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile54.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1954, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954"
+        ],
+        "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1954, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -186,6 +238,52 @@
         "http://www.rsssfbrasil.com/tablessz/sp1954.htm"
       ],
       "notes": "R-874: 14 clubs, 182 rows (to 13 Feb 1955); Corinthians champions; Sao Bento of Sao Caetano do Sul (page \"SCS\"), Noroeste (Bauru)."
+    },
+    {
+      "id": "chilean-primera-division-1954",
+      "competition": "chilean-primera-division",
+      "name": "1954 Primera Division (Chile)",
+      "participants": [
+        "universidad-catolica",
+        "colo-colo",
+        "audax-italiano",
+        "club-deportivo-ferrobadminton",
+        "santiago-wanderers",
+        "green-cross-santiago",
+        "magallanes",
+        "palestino",
+        "santiago-morning",
+        "rangers-talca",
+        "universidad-de-chile",
+        "union-espanola",
+        "everton-vina-del-mar",
+        "iberia-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile54.html"
+      ],
+      "notes": "R-878: 14 clubs, 26 rounds first stage, then an 8-club championship group (7 rounds) and a 6-club relegation group (5 rounds); 225 rows, no dates; aggregate table equals the rows. Universidad Catolica champions; Iberia relegated; O'Higgins promoted."
+    },
+    {
+      "id": "peruvian-primera-division-1954",
+      "competition": "peruvian-primera-division",
+      "name": "1954 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "sporting-tabaco-lima",
+        "universitario-de-deportes",
+        "centro-iqueno-lima",
+        "ciclista-lima",
+        "atletico-chalaco",
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "mariscal-sucre-fc",
+        "carlos-concha-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954"
+      ],
+      "notes": "R-878: 10 clubs, 90 matches from the results grid (no round or date); table equals the rows; points 2-1-0. Alianza Lima champions; Carlos Concha (new id) relegated."
     }
   ]
 }
