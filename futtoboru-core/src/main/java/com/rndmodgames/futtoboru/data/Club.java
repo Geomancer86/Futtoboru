@@ -142,7 +142,22 @@ public class Club implements Serializable {
      * Club Finances
      */
     private BigDecimal clubBalance;
-    
+
+    /**
+     * ECO-05 (D73, ECONOMY_1965 §2.5): the id of the money the club keeps its books in ({@code currencies.json}),
+     * from its country's dated money ({@code BookMoney}). The save holds the books in this money; the engine still
+     * reckons in pounds until ECO-06 (the save codec converts at its boundary).
+     */
+    private String bookCurrency;
+
+    public String getBookCurrency() {
+        return bookCurrency;
+    }
+
+    public void setBookCurrency(String bookCurrency) {
+        this.bookCurrency = bookCurrency;
+    }
+
     /**
      * Financial History Tracking (v1.0)
      * 

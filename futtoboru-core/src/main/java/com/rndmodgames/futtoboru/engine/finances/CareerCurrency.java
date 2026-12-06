@@ -40,6 +40,12 @@ public final class CareerCurrency {
 
     /** @return the country of the career's club (also while the committee runs it), or null */
     public static Country country() {
+        Club club = club();
+        return club == null ? null : club.getCountry();
+    }
+
+    /** @return the career's club (also while the committee runs it), or null */
+    private static Club club() {
         SaveGame g = game;
         if (g == null || g.getOwner() == null || g.getOwner().getCurrentClubId() == null) {
             return null;
@@ -51,7 +57,7 @@ public final class CareerCurrency {
             lastClub = club;
             lastGame = g;
         }
-        return club == null ? null : club.getCountry();
+        return club;
     }
 
     /** @return the career's own money, or null for pounds sterling */
@@ -127,11 +133,16 @@ public final class CareerCurrency {
     }
 
     /**
-     * ECO-04: the id of the career club's money on {@code day} ({@code currencies.json}, the country's dated
-     * {@code currencies}); "gbp" without a career, a country or a period on that day.
+     * ECO-04: the id of the career club's money on {@code day}: its {@code bookCurrency} (ECO-05), else the country's
+     * dated {@code currencies} ({@code currencies.json}); "gbp" without a career, a country or a period on that day.
      */
     public static String clubMoney(LocalDate day) {
-        return clubMoney(country(), day, Currencies.table());
+        Club club = club();
+        // ECO-05: the club's own book money once it has one
+        if (club != null && club.getBookCurrency() != null) {
+            return club.getBookCurrency();
+        }
+        return clubMoney(club == null ? null : club.getCountry(), day, Currencies.table());
     }
 
     /** {@link #clubMoney(LocalDate)} for any country and table */
