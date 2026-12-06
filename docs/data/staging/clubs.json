@@ -86039,5 +86039,15 @@
       "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
     ],
     "notes": "R-899: printed \"Paulista\" without a city in the 1969 Campeonato Paulista (last of the Group B table, 18 points). Not merged with paulista-futebol-clube, paulista-jundiai or paulista-sp on the name alone; no founding date or ground printed."
+  },
+  {
+    "id": "inecel-ecuador",
+    "name": "INECEL",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969"
+    ],
+    "notes": "R-902: printed \"INECEL\", last of 14 in the 1969 Ecuadorian national championship (2 points won, 17-67) and relegated; promoted from a regional second division that year. Founding date, city and ground not printed."
   }
 ]

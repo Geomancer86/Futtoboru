@@ -5802,5 +5802,58 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1968",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "union-magdalena"
+    ],
+    "reason": "The printed Finalizacion table (fechas 27-52) and the staged rows differ for two clubs: Atletico Bucaramanga table 26 played, 12 W 5 D 9 L, 38-36, 29 points v rows 25 played, 11 W 5 D 9 L, 36-35, 27; Union Magdalena table 26 played, 9 W 5 D 12 L, 34-45, 23 points v rows 25 played, 9 W 5 D 11 L, 33-43, 23. Fecha 50 (24 November 1968) prints only 6 of its 7 matches (Bucaramanga and Union Magdalena are absent); the missing match is not staged. The club lines were re-read once (Bucaramanga 25 matches printed, none in fecha 50) and no score differs. The Apertura table equals its rows for all 14 clubs. No row was changed to fit the table; table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1968"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1970",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-bucaramanga",
+      "deportes-tolima"
+    ],
+    "reason": "No league match is staged for 1970 (results only as home-and-away grids with no fechas), so the sum of the two printed tournament tables is not checked against rows. The page's own Finalizacion table is internally odd: it is not ordered by points (Atletico Bucaramanga, 20 points, is 10th above Deportes Tolima, 22 points, 11th), Bucaramanga's Finalizacion line (26 7 6 13 30 42, 20) is identical to its Apertura line, and the Finalizacion goals for (467) and against (477) do not sum equal. Both clubs kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1970"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1968",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "barcelona-sc",
+      "america-de-quito",
+      "aucas"
+    ],
+    "reason": "The printed final group tables (first-stage results carried) and the 182 staged grid rows differ for three clubs (9 of 12 agree): Barcelona table 44 goals for v rows 45; America de Quito table 10 W 8 D 12 L, 39-41, 28 points v rows 11 W 7 D 12 L, 42-46, 29; Aucas table 11 W 6 D 13 L, 39-55, 28 points v rows 10 W 7 D 13 L, 36-51, 27. The grid cells of these three clubs were re-read once and no cell differs from the staged score. The grids carry no dates or rounds. No row was changed to fit the table; table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1968"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1970",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "patria-guayaquil",
+      "9-de-octubre-guayaquil"
+    ],
+    "reason": "No grid match is staged for 1970: the first read of the grids disagreed with the printed first-stage table for 9 of 13 clubs and the fetch tool declined a second cell-by-cell read, so the rows could not be verified. The printed Grupo 2 table gives Patria and 9 de Octubre the identical line 36 played, 9 W 13 D 14 L, 41-54 (-13) with 28 and 31 points; 9 W 13 D is 31 points, so Patria's 28 does not follow from its own W/D/L. Both lines kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1970"
+    ]
   }
 ]

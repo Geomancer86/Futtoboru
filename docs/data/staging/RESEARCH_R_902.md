@@ -28,3 +28,8 @@ Sources: es Wikipedia "Campeonato colombiano 1967..1970" and "Campeonato Ecuator
 
 ## Left
 - Colombia 1969 and 1970 league matches (need a source with fechas, e.g. RSSSF, or a reliable grid read), Ecuador 1967 and 1969 league matches (page results empty), Ecuador 1970 grids, Guayaquil league 1967-1970 if still separate.
+
+## Fold (R-902, 2026-12-06)
+- `incoming/R-902/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

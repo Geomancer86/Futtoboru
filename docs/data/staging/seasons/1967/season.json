@@ -13,7 +13,9 @@
     "bolivia",
     "venezuela",
     "uruguay",
-    "paraguay"
+    "paraguay",
+    "colombia",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -191,6 +193,56 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1967, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-05",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1967",
+          "notes": "First fecha printed 1967-02-05. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-10",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1967",
+          "notes": "Last fecha printed 1967-12-10. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1967"
+        ],
+        "notes": "Round dates are printed only where stated in the edition notes."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1967, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -364,6 +416,52 @@
         "https://www.rsssf.org/tablesp/para67.html"
       ],
       "notes": "R-901: 9 clubs, 27 rounds of 4 matches (108 rows), one club rests each round (24 played each); a round with one printed date carries it (year derived from the season), a round with several dates has blank dates and the printed date of each match block in the row note. Guarani champions (first loss in round 27, after the title). Libertad and Olimpia tied on 33 points: second place playoff (Dec 15 and 22, Libertad 1-0 and 2-0) in the playoff file. The San Lorenzo v Presidente Hayes promotion/relegation playoff (3-2, 0-0; both stay at their level) is not staged (Presidente Hayes not a participant). Table equals rows for every club."
+    },
+    {
+      "id": "colombian-primera-division-1967",
+      "competition": "colombian-primera-division",
+      "name": "1967 Colombian Primera Division",
+      "participants": [
+        "deportivo-cali",
+        "millonarios",
+        "america-de-cali",
+        "deportivo-pereira",
+        "junior-barranquilla",
+        "santa-fe",
+        "deportes-quindio",
+        "cucuta-deportivo",
+        "independiente-medellin",
+        "union-magdalena",
+        "atletico-nacional",
+        "atletico-bucaramanga",
+        "once-caldas",
+        "deportes-tolima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1967"
+      ],
+      "notes": "R-902: 14 clubs, single table, 52 fechas of 7 matches, fecha dates printed (1967-02-05 to 1967-12-10; fecha 8 printed as 26-27 March, staged 1967-03-26). Deportivo Cali champions (73 points), Millonarios runners-up. All 364 matches printed and staged; the printed table equals the rows for all 14 clubs. Points 2-1-0."
+    },
+    {
+      "id": "ecuadorian-national-championship-1967",
+      "competition": "ecuadorian-national-championship",
+      "name": "1967 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "el-nacional-quito",
+        "emelec",
+        "barcelona-sc",
+        "america-de-quito",
+        "ldu-quito",
+        "politecnico-ecuador",
+        "macara",
+        "patria-guayaquil",
+        "manta-sport-club",
+        "espanol-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967"
+      ],
+      "notes": "R-902: 10 clubs (5 Costa, 5 Sierra), one stage of 18 rounds; the es Wikipedia results section is empty, so no league match is staged; the printed final table (El Nacional champions, first title, 26 points; Emelec runners-up) is staged and unchecked. Patria and Manta Sport played a relegation playoff (Manta Sport 2-1, Cuenca; in the playoff csv), Espanol relegated. Clubs of the provincial qualification tournaments (Pichincha, Guayas, Manabi, Tungurahua) are not participants here. Points 2-1-0."
     }
   ]
 }
