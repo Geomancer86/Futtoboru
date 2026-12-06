@@ -1,0 +1,252 @@
+{
+  "id": "1897-98",
+  "name": "1897-98 Season",
+  "description": "Staged pack for the 1897-98 season: First Division of 16 and Second Division of 16, test matches (rules and reference; start state stays 1888-89).",
+  "start": "1897-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1897-98",
+      "competition": "football-league",
+      "name": "1897-98 Football League First Division",
+      "participants": [
+        "sheffield-united",
+        "sunderland",
+        "wolverhampton-wanderers",
+        "everton",
+        "sheffield-wednesday",
+        "aston-villa",
+        "west-bromwich-albion",
+        "nottingham-forest",
+        "liverpool",
+        "derby-county",
+        "bolton-wanderers",
+        "preston-north-end",
+        "notts-county",
+        "bury",
+        "blackburn-rovers",
+        "stoke"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+      ],
+      "notes": "16 members from the final table printed on the Wikipedia League page (no results file yet, so the reference table and results are not in docs/data); the vote decides who sits in a running career (SEASON_PACKS design choice 3). Era `league.topDivisionClubs` is 16 until the staged/core 1898 event."
+    },
+    {
+      "id": "football-league-second-1897-98",
+      "competition": "football-league-second",
+      "name": "1897-98 Football League Second Division",
+      "participants": [
+        "burnley",
+        "newcastle-united",
+        "ardwick",
+        "newton-heath",
+        "royal-arsenal",
+        "small-heath",
+        "leicester-fosse",
+        "luton-town",
+        "gainsborough-trinity",
+        "walsall",
+        "blackpool",
+        "grimsby-town",
+        "burton-swifts",
+        "lincoln-city",
+        "darwen",
+        "loughborough"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+      ],
+      "notes": "16 members from the final table on the Wikipedia League page. Manchester City is `ardwick` and Woolwich Arsenal `royal-arsenal` (staged under their early names). How each got in: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1897-98",
+      "competition": "fa-cup",
+      "name": "1897-98 FA Cup",
+      "participants": [
+        "burnley",
+        "royal-arsenal",
+        "bury",
+        "stoke",
+        "liverpool",
+        "hucknall-st-johns",
+        "preston-north-end",
+        "newcastle-united",
+        "southampton",
+        "leicester-fosse",
+        "notts-county",
+        "wolverhampton-wanderers",
+        "nottingham-forest",
+        "grimsby-town",
+        "long-eaton-rangers",
+        "gainsborough-trinity",
+        "west-bromwich-albion",
+        "new-brighton-tower",
+        "sunderland",
+        "sheffield-wednesday",
+        "derby-county",
+        "aston-villa",
+        "luton-town",
+        "bolton-wanderers",
+        "everton",
+        "blackburn-rovers",
+        "newton-heath",
+        "walsall",
+        "sheffield-united",
+        "burslem-port-vale",
+        "ardwick",
+        "wigan-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1897-98 FA Cup): the 16 First Division clubs had byes to round 1 proper, and so did six Second Division clubs (Newton Heath, Burnley, Leicester Fosse, Grimsby Town, Walsall, Manchester City): 16 + 6 = 22 exempt of the 32. The other Second Division sides entered the third qualifying round; Newcastle United, Woolwich Arsenal, Luton Town and Gainsborough Trinity qualified, with non-league Wigan County, Burslem Port Vale, New Brighton Tower, Long Eaton Rangers, Hucknall St John's and Southampton. The previous-run round that earned an exemption is not sourced: the `round` is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: 6 = a preliminary round (Sat 18 Sep 1897) and five qualifying rounds (25 Sep, 16 Oct, 30 Oct, 20 Nov and a fifth the page dates 'Saturday 11 December 1898', a typo for 1897). Round 1 proper (16 ties, 32 clubs) was played Sat 29 Jan 1898; SF 19 Mar 1898 (replay 24 Mar); final Sat 16 Apr 1898 at Crystal Palace (62,017, Nottingham Forest 3-1 Derby County)."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page. The real entry is reference (D17)."
+    },
+    {
+      "id": "southern-league-1897-98",
+      "competition": "southern-league",
+      "name": "1897-98 Southern League Division One",
+      "participants": [
+        "southampton",
+        "bristol-city",
+        "tottenham-hotspur",
+        "chatham-town",
+        "reading",
+        "new-brompton",
+        "sheppey-united",
+        "gravesend-united",
+        "millwall-athletic",
+        "swindon-town",
+        "northfleet",
+        "wolverton-lnwr"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+      ],
+      "notes": "Division One members from the printed 1897-98 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "southern-league-second-1897-98",
+      "competition": "southern-league-second",
+      "name": "1897-98 Southern League Division Two",
+      "participants": [
+        "royal-artillery-portsmouth",
+        "warmley",
+        "west-herts",
+        "uxbridge",
+        "st-albans",
+        "dartford",
+        "southall",
+        "chesham-town",
+        "old-st-stephens",
+        "wycombe-wanderers",
+        "maidenhead",
+        "retb-chatham"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+      ],
+      "notes": "Division Two members from the printed 1897-98 table (R-407). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "football-league-test-matches-1897-98",
+      "competition": "football-league-test-matches",
+      "name": "1897-98 Football League test matches",
+      "participants": [
+        "stoke",
+        "burnley",
+        "blackburn-rovers",
+        "newcastle-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_League_test_matches",
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+      ],
+      "notes": "Mini-league of four (Stoke, Burnley, Blackburn Rovers, Newcastle United), 8 matches 20-30 April 1898, results in results_1897-98_test.csv; Stoke-Burnley 0-0 on 30 April ended the system. All four stood in the First Division in 1898-99 (history-agm-1898-end-of-test-matches)."
+    }
+  ],
+  "calendar": {
+    "league": {
+      "opens": {
+        "onOrAfter": "09-01",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League",
+        "notes": "The first First Division match on Liverpool's page was Sat 1897-09-04 (Stoke v Liverpool)."
+      },
+      "closes": {
+        "onOrBefore": "04-16",
+        "weekday": "saturday",
+        "confidence": "unverified",
+        "source": "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League",
+        "notes": "The last First Division match on Liverpool's page was Sat 1898-04-16 (Liverpool v Aston Villa); the closing day of the whole League is not sourced (test matches began Wed 1898-04-20)."
+      },
+      "midweek": "wednesday",
+      "noMatchOn": [
+        "12-25"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League"
+      ],
+      "notes": "R-406: both divisions on one Saturday calendar as in 1892-93; `midweek` stays the 1888-89 Wednesday (placeholder) and 12-25 stays barred (no match on Christmas Day found in the fixtures read; not checked for every club). No results file for this season exists in docs/data, so match-day counts are not derived."
+    },
+    "cups": [
+      {
+        "competition": "fa-cup",
+        "opens": {
+          "onOrAfter": "09-01",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup",
+          "notes": "The preliminary round was Saturday 1897-09-18 (Wikipedia 1897-98 FA Cup); the opening onOrAfter 09-01 Saturday gives the first Saturday of September, the page date is the third."
+        },
+        "firstDraw": {
+          "onOrAfter": "01-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "Not found: the date the first round proper was drawn. It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "final": {
+          "onOrBefore": "04-16",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1898_FA_Cup_final",
+          "notes": "The final was Saturday 1898-04-16 at Crystal Palace (Wikipedia 1897-98 FA Cup)."
+        },
+        "properFrom": "01-29",
+        "daysBetweenRounds": 14,
+        "earlyRoundsOn": "wednesday",
+        "maxEarlyRounds": 8,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1897%E2%80%9398_FA_Cup",
+          "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
+        ],
+        "notes": "R-406: preliminary round Sat 1897-09-18, qualifying rounds 09-25, 10-16, 10-30, 11-20, 12-11; R1 proper Sat 1898-01-29 (replay 02-02), SF 03-19 (replay 03-24), F 04-16. R1 to SF is seven weeks. Rounds run two weeks apart (placeholder rhythm carried from 1892-93; round dates between R1 and SF not read). Dates come from these rules, never from the real fixture list (D17)."
+      }
+    ],
+    "notes": "R-406: the calendar rules of 1897-98 from the dates on the Wikipedia pages read."
+  }
+}
