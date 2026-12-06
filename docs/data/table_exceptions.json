@@ -6254,5 +6254,32 @@
     "sources": [
       "https://www.rsssf.org/tablesc/chile77.html"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1977",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "alianza-lima",
+      "sporting-cristal",
+      "foot-ball-club-melgar",
+      "cni-peru",
+      "cd-coronel-bolognesi",
+      "universitario-de-deportes",
+      "sport-boys",
+      "union-huaral",
+      "atletico-chalaco",
+      "juan-aurich",
+      "deportivo-junin-peru",
+      "leon-de-huanuco",
+      "alfonso-ugarte-peru",
+      "deportivo-municipal-lima",
+      "club-cienciano-cusco",
+      "defensor-lima"
+    ],
+    "reason": "The printed stage tables do not balance (goals for against goals against): Torneo Interzonal group A 205 for, 204 against (one goal); Torneo Descentralizado 644 for, 654 against (ten goals); Liguilla Final 91 for, 81 against (ten goals); group B balances (135). Every printed row is internally consistent (played = W+D+L, points = 2W+D, GF-GA = Dif.) and the Liguilla goals agree with the printed Tabla Acumulada (Alianza Lima 82-50 = 59-40 + 23-10), so the page has an unlocated goal misprint in each of the three tables; the page prints no match results to find it (only the Liguilla round 10 match and the 3 relegation play-off matches). The two Interzonal group tables print PJ 16 for groups of 8 (a double round robin gives 14). Table re-read once through the fetch tool with the same digits; the staged table is the sum of the printed rows as printed, so goal columns carry the misprints. Affected: every club (each is in the Interzonal and the Descentralizado).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977"
+    ]
   }
 ]

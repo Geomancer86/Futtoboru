@@ -34,3 +34,8 @@ Sources: RSSSF Brasil `tablesr/rj1976.htm`, `tablessz/sp1976.htm`; pt Wikipedia 
 - `seasons/1976/season.json` (existing Peru, Uruguay, Chile content kept; brazil added with a calendar, 2 editions) and new `seasons/1977/season.json` (peru and uruguay, calendars and editions; R-916 may create the same file in parallel).
 - `clubs.json`: 1 new. `table_exceptions_R-917.json`: 1 entry, kind conflict (16 clubs).
 - Left over: pt Wikipedia cross-check of Rio 1976, Uruguay 1977 and Peru 1977 match results (not printed on es Wikipedia), RSSSF for Uruguay 1977.
+
+## Fold (R-917, 2026-12-06)
+- `incoming/R-917/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

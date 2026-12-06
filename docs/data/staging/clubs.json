@@ -86344,5 +86344,16 @@
       "https://www.rsssf.org/tablesc/chile77.html"
     ],
     "notes": "R-916: printed \"Malleco Unido\" in the 1977 promotion/relegation Liguilla (Second Division club; last of four, 1 point, remained in the Second Division). Not merged with any other club on the name; no city, founding date or ground printed."
+  },
+  {
+    "id": "americano-lfrj",
+    "name": "Americano",
+    "fullName": "Americano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1976.htm"
+    ],
+    "notes": "R-917: printed \"Americano\" (no city) in the 1976 Rio de Janeiro Championship (1st turno 9th, then the 2nd turno losers' group winner, the 3rd turno winners' group, 6th in the final classification, 29 points). Not merged with Sport Club Americano of Rio (R-824, 1912-13) or Sport Club Americano of Sao Paulo on the name alone; no founding date, city or ground printed."
   }
 ]

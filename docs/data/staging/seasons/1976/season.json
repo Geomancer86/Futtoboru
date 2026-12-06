@@ -10,7 +10,8 @@
   "countries": [
     "peru",
     "uruguay",
-    "chile"
+    "chile",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -83,6 +84,32 @@
         },
         "sources": [
           "https://www.rsssf.org/tablesc/chile76.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1976, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1976.htm",
+          "notes": "First match printed 1976-02-22 (Sao Paulo 1st turno; the Rio 1st turno opens 1976-03-13). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1976.htm",
+          "notes": "Last match printed 1976-10-03 within the year (Rio Final Phase tie-break match, Fluminense 1-0 Vasco). Weekday is the calendar day of 12-31, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1976.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1976.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -168,6 +195,62 @@
         "https://www.rsssf.org/tablesc/chile76.html"
       ],
       "notes": "R-913: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no dates printed. Everton and Union Espanola level on 53: championship play-off 0-0 and a replay Everton 3-1 (Everton champions). The printed table equals the rows for 14 clubs; Green Cross, Santiago Wanderers, Lota Schwager and Naval differ by one or two goals (exception). Liguilla Pre-Libertadores (Universidad de Chile, Palestino, Union Espanola, Colo Colo; winners Universidad de Chile on goal difference after a 2-2 play-off with Palestino) and the promotion/relegation Liguilla (Huachipato, Audax Italiano, Trasandino, Rangers; Rangers relegated with Naval and La Serena, Audax Italiano, Nublense and O'Higgins promoted) are in the playoff file. The Second Division is not staged."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1976",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1976 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "americano-lfrj",
+        "madureira-esporte-clube",
+        "goytacaz-futebol-clube",
+        "olaria-rio",
+        "bonsucesso-rio",
+        "volta-redonda-futebol-clube",
+        "portuguesa-rio",
+        "sao-cristovao-rio",
+        "campo-grande-atletico-clube",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1976.htm"
+      ],
+      "notes": "R-917: 15 clubs, 211 rows (13 Mar to 3 Oct 1976). 1st turno (Taca Guanabara, 15 clubs, 105), tie-break match Vasco 1-1 Flamengo (13 Jun, Vasco won 5-4 on penalty shoots; Vasco champions of the 1st turno), 2nd turno winners' group (8 clubs, 28) and losers' group (7, 21), 3rd turno winners' group (8, 28) and losers' group (7, 21), Final Phase (Fluminense, Vasco, America, Botafogo: 6) and its tie-break match Fluminense 1-0 Vasco (3 Oct, Maracana, 127.052, Doval 119, extra time). The printed final classification (PG final phase, TPG, games) counts all of these (TPG and games equal the rows for all 15). The page prints no W/D/L/GF/GA for it: those are the sums of the rows. All six printed stage tables equal the rows; the 18 Jul Fluminense 1-1 Flamengo match is footnoted as not finished with two points granted to Flamengo by the STJD, yet the printed table counts 1-1. Fluminense champions. The club printed 'Americano' is a new id (americano-lfrj), not merged with Sport Club Americano of 1912-13."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1976",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1976 Campeonato Paulista",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "guarani-campinas",
+        "sao-paulo-futebol-clube",
+        "ponte-preta-campinas",
+        "america-fc-sao-jose-do-rio-preto",
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "xv-de-novembro-piracicaba",
+        "esporte-clube-noroeste",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "associacao-ferroviaria-de-esportes",
+        "santos-futebol-clube",
+        "comercial-futebol-clube-ribeirao-preto",
+        "juventus-sao-paulo",
+        "paulista-futebol-clube",
+        "portuguesa-santista-santos",
+        "marilia-atletico-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1976.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1976"
+      ],
+      "notes": "R-917: 18 clubs, 219 rows (22 Feb to 28 Aug 1976): 1st turno (three groups of six, every club plays every other once, 153) and 2nd turno (the top four of each group, single round robin, 66; Guarani had 1 bonus point for winning the 1st turno). All four printed stage tables equal the rows (Guarani 13 printed = 12 earned + 1). RSSSF prints no combined table; the staged table is the sum of the printed stage tables (order ours). Palmeiras champions (2nd turno winner; 18 Aug 1976 1-0 v XV de Piracicaba clinched it); no final, no relegation. pt Wikipedia prints the same tables except Juventus GF 21 GA 21 (RSSSF and rows 12-23)."
     }
   ]
 }
