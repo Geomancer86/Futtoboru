@@ -76,6 +76,20 @@ public class CompetitionEdition implements Serializable {
     /** CUP-02: the qualifying rounds before the first round proper (null or 0: none, every older edition) */
     private Integer qualifyingRounds;
 
+    /** C2-12: the sections of a cup's groups stage (engine/cup/CupGroups); empty for a knockout-only edition. */
+    private List<CupSection> sections = new ArrayList<>();
+
+    public List<CupSection> getSections() {
+        if (sections == null) {
+            sections = new ArrayList<>();
+        }
+        return sections;
+    }
+
+    public void setSections(List<CupSection> sections) {
+        this.sections = sections;
+    }
+
     public TestMatchSeries getTestMatches() {
         return testMatches;
     }

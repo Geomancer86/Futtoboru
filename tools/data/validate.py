@@ -819,7 +819,7 @@ TABLE_ORDERS = {"POINTS", "GOAL_AVERAGE", "GOAL_DIFFERENCE", "GOALS_SCORED", "GO
                 "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"}
 TABLE_TIES = {"ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"}
 STAGE_KINDS = {"knockout", "groups", "table"}
-DRAW_KINDS = {"open", "seeded", "regional", "pots", "fixed"}
+DRAW_KINDS = {"open", "seeded", "regional", "pots", "fixed", "level"}  # C2-12 level: sections by the clubs' level
 VENUE_KINDS = {"home", "neutral", "data"}
 PAIRINGS = {"cross", "data"}  # cross: n-k+1 v k (the FL test matches)
 PLAYOFF_FORMATS = {"bracket", "mini-league"}
@@ -829,7 +829,7 @@ QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE"
                          "PYRAMID", "STAGE"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
-ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F)"
+ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
@@ -883,7 +883,11 @@ SPECS.update({
     "cup_structure": {**_DATED, "pyramid": ("ref:pyramid", False), "qualifyingRounds": ("int", False),
                       "stages": ("list:structure_stage", False), "exemptRound": ("list:structure_exempt", False),
                       "optIn": ("obj:structure_opt_in", False), **_GRADE},
-    "structure_stage": {"rounds": ("str", True), "draw": ("enum:draw_kind", True), "notes": ("str", False)},
+    "structure_stage": {"rounds": ("str", True), "draw": ("enum:draw_kind", True), "notes": ("str", False),
+                        # C2-12: a groups stage (sections as mini-leagues, `then` the knockout round they feed)
+                        "kind": ("enum:stage_kind", False), "groupSize": ("int", False), "legs": ("int", False),
+                        "maxMatches": ("int", False), "qualify": ("int", False), "points": ("nums", False),
+                        "order": ("enums:table_order", False), "then": ("str", False)},
     "structure_exempt": {"round": ("str", True), "level": ("int", False), "league": ("ref:competition", False),
                          "who": ("enum:structure_who", False), "notes": ("str", False)},
     "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "notes": ("str", False)},
@@ -1419,6 +1423,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
         r = rec.get(key)
         if isinstance(r, str) and not ROUNDS_RE.match(r):
             rep.error(f"{where}.{key}", f"`{r}` is not a round or range (Q1.., 1.., QF, SF, F)")
+        if spec_name == "structure_stage" and rec.get("kind") == "groups":  # C2-12
+            for k in ("groupSize", "qualify"):
+                if rec.get(k) is None:
+                    rep.error(where, f"a `groups` stage needs `{k}`")
+            then = rec.get("then")
+            if isinstance(then, str) and (not ROUNDS_RE.match(then) or then == "G"):
+                rep.error(f"{where}.then", f"`{then}` is not a knockout round (1.., QF, SF, F)")
+        elif spec_name == "structure_stage" and r == "G":
+            rep.error(f"{where}.rounds", "round `G` is a `groups` stage's: give `kind: groups`")
         if spec_name == "structure_exempt":
             named = [k for k in ("level", "league", "who") if rec.get(k) is not None]
             if len(named) != 1:

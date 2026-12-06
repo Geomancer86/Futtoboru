@@ -1,0 +1,121 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+Group 1,1965-08-14,dundee-united,celtic,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-14,motherwell,dundee,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-18,celtic,motherwell,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-18,dundee,dundee-united,0,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-21,celtic,dundee,0,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-21,dundee-united,motherwell,4,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-28,celtic,dundee-united,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-08-28,dundee,motherwell,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-09-01,dundee-united,dundee,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-09-01,motherwell,celtic,2,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-09-04,dundee,celtic,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 1,1965-09-04,motherwell,dundee-united,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-14,clyde,aberdeen,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-14,heart-of-midlothian,rangers,4,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-18,aberdeen,heart-of-midlothian,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-18,rangers,clyde,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-21,aberdeen,rangers,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-21,heart-of-midlothian,clyde,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-28,aberdeen,clyde,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-08-28,rangers,heart-of-midlothian,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-09-01,clyde,rangers,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-09-01,heart-of-midlothian,aberdeen,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-09-04,clyde,heart-of-midlothian,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 2,1965-09-04,rangers,aberdeen,4,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-14,partick-thistle,dunfermline-athletic,0,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-14,st-johnstone,kilmarnock,0,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-18,dunfermline-athletic,st-johnstone,5,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-18,kilmarnock,partick-thistle,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-21,dunfermline-athletic,kilmarnock,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-21,partick-thistle,st-johnstone,0,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-28,dunfermline-athletic,partick-thistle,6,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-08-28,kilmarnock,st-johnstone,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-09-01,partick-thistle,kilmarnock,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-09-01,st-johnstone,dunfermline-athletic,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-09-04,kilmarnock,dunfermline-athletic,0,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 3,1965-09-04,st-johnstone,partick-thistle,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-14,falkirk,hibernian,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-14,st-mirren,greenock-morton,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-18,hibernian,st-mirren,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-18,greenock-morton,falkirk,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-21,falkirk,st-mirren,0,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-21,greenock-morton,hibernian,2,4,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-28,hibernian,falkirk,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-08-28,greenock-morton,st-mirren,0,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-09-01,falkirk,greenock-morton,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-09-01,st-mirren,hibernian,0,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-09-04,hibernian,greenock-morton,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 4,1965-09-04,st-mirren,falkirk,2,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup
+Group 5,1965-08-14,berwick-rangers,third-lanark,4,1,1556,Shielfield Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/berwickrangers1966.htm
+Group 5,1965-08-14,cowdenbeath,hamilton-academical,1,1,722,Central Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/cowdenbeath1966.htm
+Group 5,1965-08-18,hamilton-academical,berwick-rangers,1,1,2055,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/hamiltonacademical1966.htm
+Group 5,1965-08-18,third-lanark,cowdenbeath,1,1,534,Cathkin Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/thirdlanark1966.htm
+Group 5,1965-08-21,berwick-rangers,cowdenbeath,6,1,1321,Shielfield Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/berwickrangers1966.htm
+Group 5,1965-08-21,hamilton-academical,third-lanark,2,2,2168,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/hamiltonacademical1966.htm
+Group 5,1965-08-28,hamilton-academical,cowdenbeath,0,1,1797,Central Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/hamiltonacademical1966.htm
+Group 5,1965-08-28,third-lanark,berwick-rangers,3,2,811,Cathkin Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/thirdlanark1966.htm
+Group 5,1965-09-01,berwick-rangers,hamilton-academical,1,1,1885,Shielfield Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/berwickrangers1966.htm
+Group 5,1965-09-01,cowdenbeath,third-lanark,0,1,591,Central Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/cowdenbeath1966.htm
+Group 5,1965-09-04,cowdenbeath,berwick-rangers,3,2,251,Central Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/cowdenbeath1966.htm
+Group 5,1965-09-04,third-lanark,hamilton-academical,5,1,1442,Cathkin Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/thirdlanark1966.htm
+Group 6,1965-08-14,queens-park,arbroath,2,2,1033,Hampden Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/queenspark1966.htm
+Group 6,1965-08-14,raith-rovers,stirling-albion-fc,3,1,1885,Stark's Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/raithrovers1966.htm
+Group 6,1965-08-18,arbroath,raith-rovers,2,2,2115,Gayfield (2),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/arbroath1966.htm
+Group 6,1965-08-18,stirling-albion-fc,queens-park,0,2,2636,Annfield,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stirlingalbion1966.htm
+Group 6,1965-08-21,arbroath,stirling-albion-fc,1,3,2032,Gayfield (2),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/arbroath1966.htm
+Group 6,1965-08-21,queens-park,raith-rovers,1,1,1549,Hampden Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/queenspark1966.htm
+Group 6,1965-08-28,arbroath,queens-park,3,0,1422,Gayfield (2),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/arbroath1966.htm
+Group 6,1965-08-28,stirling-albion-fc,raith-rovers,1,2,2319,Annfield,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stirlingalbion1966.htm
+Group 6,1965-09-01,queens-park,stirling-albion-fc,2,1,1112,Hampden Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/queenspark1966.htm
+Group 6,1965-09-01,raith-rovers,arbroath,4,2,2634,Stark's Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/raithrovers1966.htm
+Group 6,1965-09-04,raith-rovers,queens-park,3,0,4119,Stark's Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/raithrovers1966.htm
+Group 6,1965-09-04,stirling-albion-fc,arbroath,4,1,1206,Annfield,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stirlingalbion1966.htm
+Group 7,1965-08-14,albion-rovers,queen-of-the-south,1,1,990,Cliftonhill,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/albionrovers1966.htm
+Group 7,1965-08-14,stranraer-fc,airdrieonians,1,3,1249,Stair Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stranraer1966.htm
+Group 7,1965-08-18,airdrieonians,albion-rovers,6,1,3129,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/airdrieonians1966.htm
+Group 7,1965-08-18,queen-of-the-south,stranraer-fc,1,2,3772,Palmerston Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/queenofthesouth1966.htm
+Group 7,1965-08-21,airdrieonians,queen-of-the-south,5,1,2037,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/airdrieonians1966.htm
+Group 7,1965-08-21,stranraer-fc,albion-rovers,0,0,932,Stair Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stranraer1966.htm
+Group 7,1965-08-28,airdrieonians,stranraer-fc,3,0,2188,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/airdrieonians1966.htm
+Group 7,1965-08-28,queen-of-the-south,albion-rovers,2,0,2247,Palmerston Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/queenofthesouth1966.htm
+Group 7,1965-09-01,albion-rovers,airdrieonians,8,2,1266,Cliftonhill,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/albionrovers1966.htm
+Group 7,1965-09-01,stranraer-fc,queen-of-the-south,1,1,1295,Stair Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stranraer1966.htm
+Group 7,1965-09-04,albion-rovers,stranraer-fc,2,1,739,Cliftonhill,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/albionrovers1966.htm
+Group 7,1965-09-04,queen-of-the-south,airdrieonians,2,3,2188,Palmerston Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/queenofthesouth1966.htm
+Group 8,1965-08-14,alloa-athletic,east-fife,3,2,1157,Recreation Park (Alloa),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/alloaathletic1966.htm
+Group 8,1965-08-14,dumbarton,east-stirlingshire,2,1,1375,Boghead Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/dumbarton1966.htm
+Group 8,1965-08-18,east-fife,dumbarton,3,2,2384,Bayview Stadium,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/eastfife1966.htm
+Group 8,1965-08-18,east-stirlingshire,alloa-athletic,1,0,1996,Ochilview,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/eaststirlingshire1966.htm
+Group 8,1965-08-21,alloa-athletic,dumbarton,2,1,814,Recreation Park (Alloa),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/alloaathletic1966.htm
+Group 8,1965-08-21,east-fife,east-stirlingshire,4,1,1768,Bayview Stadium,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/eastfife1966.htm
+Group 8,1965-08-28,east-fife,alloa-athletic,1,2,1812,Bayview Stadium,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/eastfife1966.htm
+Group 8,1965-08-28,east-stirlingshire,dumbarton,1,0,529,Ochilview,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/eaststirlingshire1966.htm
+Group 8,1965-09-01,alloa-athletic,east-stirlingshire,2,1,1280,Recreation Park (Alloa),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/alloaathletic1966.htm
+Group 8,1965-09-01,dumbarton,east-fife,6,1,883,Boghead Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/dumbarton1966.htm
+Group 8,1965-09-04,dumbarton,alloa-athletic,4,1,837,Boghead Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/dumbarton1966.htm
+Group 8,1965-09-04,east-stirlingshire,east-fife,6,2,408,Ochilview,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/eaststirlingshire1966.htm
+Group 9,1965-08-14,ayr-united,stenhousemuir,5,2,1952,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/ayrunited1966.htm
+Group 9,1965-08-14,forfar-athletic,montrose,4,1,848,Station Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/forfarathletic1966.htm
+Group 9,1965-08-18,montrose,brechin-city,2,0,1321,Links Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/montrose1966.htm
+Group 9,1965-08-18,stenhousemuir,forfar-athletic,2,1,395,Ochilview,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stenhousemuir1966.htm
+Group 9,1965-08-21,ayr-united,montrose,5,0,2174,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/ayrunited1966.htm
+Group 9,1965-08-21,brechin-city,forfar-athletic,1,0,745,Glebe Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/brechincity1966.htm
+Group 9,1965-08-28,brechin-city,ayr-united,0,1,674,Glebe Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/brechincity1966.htm
+Group 9,1965-08-28,montrose,stenhousemuir,1,3,697,Links Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/montrose1966.htm
+Group 9,1965-09-04,forfar-athletic,ayr-united,1,3,346,Station Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/forfarathletic1966.htm
+Group 9,1965-09-04,stenhousemuir,brechin-city,1,0,160,Ochilview,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;attendance and venue from https://www.londonhearts.com/scores/a1960/stenhousemuir1966.htm
+supplementary round,1965-09-06,third-lanark,ayr-united,1,2,1277,Cathkin Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;first leg;attendance and venue from https://www.londonhearts.com/scores/a1960/thirdlanark1966.htm
+supplementary round,1965-09-08,ayr-united,third-lanark,1,0,5642,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;second leg;attendance and venue from https://www.londonhearts.com/scores/a1960/ayrunited1966.htm
+QF,1965-09-15,airdrieonians,rangers,1,5,9090,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;first leg;attendance and venue from https://www.londonhearts.com/scores/a1960/airdrieonians1966.htm
+QF,1965-09-15,alloa-athletic,hibernian,0,2,3513,Recreation Park (Alloa),https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;first leg;attendance and venue from https://www.londonhearts.com/scores/a1960/alloaathletic1966.htm
+QF,1965-09-15,kilmarnock,ayr-united,2,0,10728,Rugby Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;first leg;attendance and venue from https://www.londonhearts.com/scores/a1960/kilmarnock1966.htm
+QF,1965-09-15,raith-rovers,celtic,1,8,13920,Stark's Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;first leg;attendance and venue from https://www.londonhearts.com/scores/a1960/raithrovers1966.htm
+QF,1965-09-22,ayr-united,kilmarnock,2,2,8495,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;second leg;attendance and venue from https://www.londonhearts.com/scores/a1960/ayrunited1966.htm
+QF,1965-09-22,celtic,raith-rovers,4,0,8296,Celtic Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;second leg;attendance and venue from https://www.londonhearts.com/scores/a1960/celtic1966.htm
+QF,1965-09-22,hibernian,alloa-athletic,11,2,6407,Easter Road,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;second leg;attendance and venue from https://www.londonhearts.com/scores/a1960/hibernian1966.htm
+QF,1965-09-22,rangers,airdrieonians,4,0,8969,Ibrox,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;second leg;attendance and venue from https://www.londonhearts.com/scores/a1960/rangers1966.htm
+SF,1965-10-04,celtic,hibernian,2,2,46074,Ibrox,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;venue and attendance from londonhearts.com club pages (Wikipedia prints none)
+SF,1965-10-06,rangers,kilmarnock,6,4,54473,Hampden Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;venue and attendance from londonhearts.com club pages (Wikipedia prints none)
+SF,1965-10-18,celtic,hibernian,4,0,51023,Ibrox,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;replay: the semi-final of 4 October ended 2-2 after extra time;venue and attendance from londonhearts.com club pages (Wikipedia prints none)
+F,1965-10-23,rangers,celtic,1,2,107609,Hampden Park,https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup;Hampden Park and attendance as printed on Wikipedia (londonhearts prints 107647)

@@ -22,7 +22,7 @@ final class CompetitionsV2Checks {
 
     /** 1888-89, 1899-1900, or 1891 (a calendar-year season). */
     static final Pattern SEASON_KEY_RE = Pattern.compile("^(\\d{4})(-(\\d{2}|\\d{4}))?$");
-    private static final String ROUND_TOKEN = "(?:Q[1-9]\\d*|[1-9]\\d*|QF|SF|F)";
+    private static final String ROUND_TOKEN = "(?:Q[1-9]\\d*|[1-9]\\d*|QF|SF|F|G)"; // C2-12: G = a groups stage
     /** One round or a range: {@code 1-SF}, {@code Q1-Q4}, {@code F}. */
     static final Pattern ROUNDS_RE = Pattern.compile("^" + ROUND_TOKEN + "(?:-" + ROUND_TOKEN + ")?$");
 
@@ -65,7 +65,7 @@ final class CompetitionsV2Checks {
                 "HEAD_TO_HEAD", "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"));
         enums.put("table_tie", set("ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"));
         enums.put("stage_kind", set("knockout", "groups", "table"));
-        enums.put("draw_kind", set("open", "seeded", "regional", "pots", "fixed"));
+        enums.put("draw_kind", set("open", "seeded", "regional", "pots", "fixed", "level")); // C2-12: level
         enums.put("venue_kind", set("home", "neutral", "data"));
         enums.put("pairing", set("cross", "data"));
         enums.put("playoff_format", set("bracket", "mini-league"));
@@ -237,6 +237,19 @@ final class CompetitionsV2Checks {
             JsonValue r = v.get(key);
             if (r != null && r.isString() && !ROUNDS_RE.matcher(r.asString()).matches()) {
                 report.error(where + "." + key, "`" + r.asString() + "` is not a round or range (Q1.., 1.., QF, SF, F)");
+            }
+            if ("structure_stage".equals(spec) && "groups".equals(v.getString("kind", null))) { // C2-12
+                for (String k : new String[] { "groupSize", "qualify" }) {
+                    if (!has(v, k)) {
+                        report.error(where, "a `groups` stage needs `" + k + "`");
+                    }
+                }
+                String then = v.getString("then", null);
+                if (then != null && (!ROUNDS_RE.matcher(then).matches() || "G".equals(then))) {
+                    report.error(where + ".then", "`" + then + "` is not a knockout round (1.., QF, SF, F)");
+                }
+            } else if ("structure_stage".equals(spec) && r != null && r.isString() && "G".equals(r.asString())) {
+                report.error(where + ".rounds", "round `G` is a `groups` stage's: give `kind: groups`");
             }
             if ("structure_exempt".equals(spec)) {
                 int named = 0;
