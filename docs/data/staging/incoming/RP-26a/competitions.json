@@ -34,5 +34,17 @@
       "https://www.rsssf.org/ec/ec196566.html"
     ],
     "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: 64 clubs (16 played a first round, 16 had byes), two-legged ties; a level aggregate went to a single play-off (a replay in the semi-finals) and, if still level after extra time, a coin toss (Milan v Strasbourg, Barcelona v Hannover, Chelsea v Milan); final over two legs in September 1966. Entry by city, one club per city, not by league place."
+  },
+  {
+    "id": "copa-libertadores",
+    "name": "Copa Libertadores",
+    "longName": "Copa Libertadores de América",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://www.rsssf.org/sacups/copa65.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965 edition: nine clubs in three first-round groups of three (home and away), holders Independiente had a bye to the semi-finals, which were two groups of two clubs (two legs, and a play-off when the clubs were level); final over two legs and a neutral-ground play-off. Colombia sent no club."
   }
 ]

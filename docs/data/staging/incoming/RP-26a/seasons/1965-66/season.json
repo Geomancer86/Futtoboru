@@ -980,6 +980,28 @@
         "https://www.rsssf.org/ec/ec196566.html"
       ],
       "notes": "RP-26a: 48 clubs staged. fairscup_1965-66.csv: every tie both legs, play-offs and semi-final replays as separate rows (round suffix -PO). FC Barcelona winners (4-3 on aggregate over Real Zaragoza, 14 and 21 September 1966). Mappings by continuous club: Royal Antwerp = antwerp-fc, Spartak Brno = fc-zbrojovka-brno (Spartak ZJŠ Brno), SC Leipzig = 1-fc-lokomotive-leipzig, Steagul Roșu Brașov = fc-brasov-1936, Újpesti Dózsa = ujpest-fc, RFC Liégeois = rfc-liege."
+    },
+    {
+      "id": "copa-libertadores-1965-66",
+      "competition": "copa-libertadores",
+      "name": "1965 Copa Libertadores",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-independiente",
+        "curcc",
+        "deportivo-galicia",
+        "deportivo-quito",
+        "guarani-asuncion",
+        "santos-futebol-clube",
+        "the-strongest",
+        "universidad-de-chile",
+        "universitario-de-deportes"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa65.html"
+      ],
+      "notes": "RP-26a: 10 clubs, 27 match rows in copalibertadores_1965.csv (group matches G1-G3, semi-finals SF-A/SF-B with play-offs -PO, final F and play-off F-PO). Independiente winners (4-1 in the play-off after 1-0, 1-3). The edition id follows the season-folder rule (<competition>-<season>); the competition itself was played February to April 1965, a calendar-year edition. Peñarol = curcc (same club, name from 1913)."
     }
   ],
   "calendar": {
