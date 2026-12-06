@@ -1,0 +1,122 @@
+{
+  "id": "1969",
+  "name": "1969 Season",
+  "description": "Staged pack for the 1969 season (calendar-year season): the Chilean Primera Division and the Peruvian Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1969-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile69.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+  ],
+  "countries": [
+    "chile",
+    "peru"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile69.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-17",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969",
+          "notes": "Season start 17 May 1969 as printed in the page text (Saturday); ended 6 January 1970."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1969",
+      "competition": "chilean-primera-division",
+      "name": "1969 Chilean Primera Division",
+      "participants": [
+        "colo-colo",
+        "union-espanola",
+        "rangers-talca",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "deportes-la-serena",
+        "cd-ohiggins",
+        "cd-antofagasta",
+        "magallanes",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "green-cross-temuco",
+        "huachipato-talcahuano",
+        "universidad-catolica",
+        "palestino",
+        "deportes-concepcion",
+        "union-la-calera",
+        "santiago-morning"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile69.html"
+      ],
+      "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase (Metropolitano, Provincial) is not. Printed points include first-phase bonus points (5 to 1 for the top five of each first-phase table). The six-club final stage is in the playoff file."
+    },
+    {
+      "id": "peruvian-primera-division-1969",
+      "competition": "peruvian-primera-division",
+      "name": "1969 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "deportivo-municipal-lima",
+        "universitario-de-deportes",
+        "defensor-arica-lima",
+        "alianza-lima",
+        "juan-aurich",
+        "club-atletico-grau",
+        "octavio-espinosa-peru",
+        "sport-boys",
+        "defensor-lima",
+        "carlos-a-mannucci",
+        "porvenir-miraflores-lima",
+        "sporting-cristal",
+        "centro-iqueno-lima",
+        "kdt-nacional-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+      ],
+      "notes": "R-898. Descentralizado 1969, 17 May 1969 to 6 January 1970, 14 clubs, 2-1-0 points. Stages on the page: an Apertura (14 clubs, single round, printed table and grid; its winner Atletico Grau entered the Liguilla Final; NOT staged, left over); the first stage (single round, 13 matches per club, 91 rows staged in results_1969_peru.csv with its printed table); then the Liguilla Final (top 6, single round) and the Liguilla Descenso (bottom 8, single round), both starting from the first-stage points. The liguilla results grids read back flattened (empty cells dropped, home/away and opponent of each score not recoverable), so the 15 + 28 liguilla matches are NOT staged. Printed final standings (first stage plus liguilla, played 18/20): Universitario champions 25 points, Defensor Arica 22, Deportivo Municipal 22, Alianza Lima 21, Juan Aurich 21, Atletico Grau 16; Defensor Lima 23, Sport Boys 22, Sporting Cristal 21, Carlos A. Mannucci 20, Octavio Espinosa 19, Porvenir Miraflores 17, Centro Iqueno 13 and KDT Nacional 6 (both relegated). Second place decided by a play-off, 6 Jan 1970, Estadio Nacional: Defensor Arica 2-1 Deportivo Municipal (staged in results_1969_peru_playoff.csv; the page prints no home side, printed order kept). No points deduction printed."
+    }
+  ]
+}
