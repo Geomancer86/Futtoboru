@@ -1,0 +1,263 @@
+{
+  "id": "1979",
+  "name": "1979 Season",
+  "description": "Staged pack for the 1979 season (calendar-year season): the Peruvian and Uruguayan Primera Divisions (rules and reference; start state stays 1888-89).",
+  "start": "1979-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979",
+    "http://www.rsssfbrasil.com/tablesr/rj1979.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+  ],
+  "countries": [
+    "peru",
+    "uruguay",
+    "chile",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979",
+          "notes": "No start date printed on the page (the first-stage match list is not on it); placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979",
+          "notes": "No close date printed (Peru: the play-off por la permanencia is printed 3, 6 and 9 February 1980, outside the calendar year); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile79.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile79.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile79.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1979.htm",
+          "notes": "First match printed 5 May 1979 (Rio 1st stage, Taca Guanabara; the Sao Paulo championship opens 1 Jul 1979). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1979.htm",
+          "notes": "The Rio Final Phase ends 4 Nov 1979; the Sao Paulo championship runs on into 1980 (semifinals 27 Jan and Final 3 to 10 Feb 1980), so the calendar-year close is a placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1979.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1979 (Sao Paulo spans Jul 1979 to Feb 1980, an exception to the calendar-year shape)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "peruvian-primera-division-1979",
+      "competition": "peruvian-primera-division",
+      "name": "1979 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "sporting-cristal",
+        "atletico-chalaco",
+        "juan-aurich",
+        "alianza-lima",
+        "alfonso-ugarte-peru",
+        "universitario-de-deportes",
+        "deportivo-junin-peru",
+        "union-huaral",
+        "sport-boys",
+        "cd-coronel-bolognesi",
+        "foot-ball-club-melgar",
+        "atletico-torino",
+        "deportivo-municipal-lima",
+        "cni-peru",
+        "juventud-la-palma",
+        "leon-de-huanuco"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+      ],
+      "notes": "R-922: 16 clubs, 2-1-0 points. First stage (30 rounds; the page prints the table only, no match list: not staged), then the top 8 play a double round-robin Liguilla final and the other 8 a Liguilla de descenso (grids staged: 56 + 56 rows, home = row, every printed Liguilla row reproduced), then a three-club play-off por la permanencia (3 matches, 3-9 February 1980, one a printed walkover). Printed bonus +3/+2/+1 (Universitario, Juan Aurich, Sporting Cristal) in the Liguilla final points; printed penalty -1/-2/-3 (Atletico Torino, Juventud La Palma, Melgar) in the Liguilla de descenso points. The staged table is the sum of the printed stage tables, in the final standing order. Sporting Cristal champions (sixth title as printed), Atletico Chalaco second; Leon de Huanuco relegated to Copa Peru 1980; the page names ADT (Tarma) as promoted in text and infobox, while its promoted/relegated list shows Juventud La Palma and Defensor Lima (page contradiction, not used)."
+    },
+    {
+      "id": "uruguayan-primera-division-1979",
+      "competition": "uruguayan-primera-division",
+      "name": "1979 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "centro-atletico-fenix",
+        "defensor-montevideo",
+        "ca-river-plate-montevideo",
+        "club-huracan-buceo",
+        "montevideo-wanderers-uruguay",
+        "bella-vista-montevideo",
+        "sud-america-montevideo",
+        "cerro-montevideo",
+        "danubio-montevideo",
+        "liverpool-montevideo",
+        "club-atletico-rentistas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1979"
+      ],
+      "notes": "R-922: 13 clubs, 24 rounds (156 matches, 367 goals as printed, equal to the sum of the rows), 2-1-0 points inferred from every row, table only (the page prints no round list or grid). Penarol champions (34th AUF title as printed), Nacional second. Liguilla Pre-Libertadores (6 clubs, 5 matches each, table only): Defensor 7 (won the tie-break 1-0 over Nacional), Nacional 7, Penarol 6, River Plate 5, Danubio 3, Fenix 2; Nacional beat Penarol 2-0 in a second tie-break (both tie-break results printed without date). Defensor and Nacional to the Copa Libertadores 1980. The legend marks one place as relegated to the Segunda Division but the page names no club."
+    },
+    {
+      "id": "chilean-primera-division-1979",
+      "competition": "chilean-primera-division",
+      "name": "1979 Chilean Primera Division",
+      "participants": [
+        "colo-colo",
+        "cobreloa",
+        "union-espanola",
+        "universidad-de-chile",
+        "cd-ohiggins",
+        "green-cross-temuco",
+        "coquimbo-unido",
+        "palestino",
+        "deportes-concepcion",
+        "universidad-catolica",
+        "aviacion-santiago",
+        "club-de-deportes-lota-schwager",
+        "deportes-naval",
+        "everton-vina-del-mar",
+        "audax-italiano",
+        "santiago-wanderers",
+        "santiago-morning",
+        "club-de-deportes-nublense"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile79.html"
+      ],
+      "notes": "R-923: Campeonato Oficial (First Division, 18 clubs, double round robin, 34 rounds of 9, 306 rows, 2-1-0 points plus printed bonus points). No dates printed (round in each row note). Table = the printed final table in the printed order, points as printed (bonus: Universidad de Chile 2, Colo Colo, Cobreloa and Union Espanola 1 each, for wins by 4 or more goals in the Apertura; printed GF-GA of Cobreloa 61-36 and O'Higgins 47-40 are 1 more than the rows). Colo Colo champions (55). Playoff file (85 rows): the Campeonato de Apertura first phase (four groups, 66 matches; all four printed group tables equal the rows), its quarterfinals, semifinals and final (Universidad de Chile won), the Liguilla Pre-Libertadores (O'Higgins won the play-off v Universidad de Chile) and the Promotion/Relegation Liguilla match Audax Italiano 0-0 Santiago Wanderers (Arica and Independiente of the Second Division are not participants; both First Division clubs stay up). Relegated Santiago Morning and Nublense; promoted Iquique and Magallanes (not staged). Second Division not read."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1979",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1979 Campeonato Carioca (Taca Guanabara, Taca Inocencio Pereira Leal / Orlando Leal Carneiro, Taca Organizacoes Globo)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "americano-lfrj",
+        "goytacaz-futebol-clube",
+        "portuguesa-rio",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "serrano-lfrj",
+        "campo-grande-atletico-clube",
+        "bonsucesso-rio",
+        "fluminense-nova-friburgo",
+        "madureira-esporte-clube",
+        "volta-redonda-futebol-clube",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "ad-niteroi-lfrj"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+      ],
+      "notes": "R-926: 18 clubs, 2-1-0 points, the page RSSSF lists as the 1979 state championship (rj1979; the separate 1979 Special Championship, rj1979s, is not staged). Three stages: 1st stage (Taca Guanabara, 18 clubs, single round robin, 153 matches), 2nd stage (winners group of 10 and losers group of 8, single round robin, 45 + 28 matches), 3rd stage Final Phase (8 clubs, 28 matches). The printed final classification counts every stage (points and games only), so all 255 rows are staged with the stage in each note; the table is the sum of the printed stage tables and equals the printed total points and games for every club. Flamengo (champions of both the 1st and 2nd stage) entered the Final Phase with 2 printed bonus points and won it; exception filed. Serrano v Olaria (29 Jun) was suspended at 13 minutes of the second half and replayed 19 Jul (suspended row not counted in the printed table); Sao Cristovao 1-1 Olaria (2 Jun) was awarded to Sao Cristovao in the TJD (no goals staged; exception for the 1-goal difference). Dates print without a year (1979 from the season label). The national Campeonato Brasileiro is not staged. pt Wikipedia cross-check not read."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1979",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1979 Campeonato Paulista",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "guarani-campinas",
+        "sport-club-corinthians-paulista",
+        "america-fc-sao-jose-do-rio-preto",
+        "santos-futebol-clube",
+        "sao-paulo-futebol-clube",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "ponte-preta-campinas",
+        "internacional-lpf",
+        "comercial-futebol-clube-ribeirao-preto",
+        "associacao-ferroviaria-de-esportes",
+        "esporte-clube-noroeste",
+        "juventus-sao-paulo",
+        "aa-francana",
+        "esporte-clube-sao-bento",
+        "xv-de-novembro-piracicaba",
+        "xv-de-novembro-jau",
+        "marilia-atletico-clube",
+        "velo-clube-lpf"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+      ],
+      "notes": "R-926: 20 clubs, 2-1-0 points inferred from every printed row (no bonus or deduction printed). First phase: every club plays every other twice (1st turn 190 matches, 2nd turn 190 matches; the printed table headed 2nd turn counts both turns, 38 games, and equals the 380 rows for all 20 clubs; goal columns are GF then GA as the totals show); second phase: two groups of six, single round robin (30 matches, both printed group tables equal the rows). 410 rows. No table of all stages is printed: the staged table is the sum of the printed stage tables, order ours (points, goal difference, goals for). Semifinals (Corinthians v Palmeiras 1-1, 1-0; Ponte Preta v Guarani 2-1, 1-0) and the Final (Corinthians v Ponte Preta 1-0, 0-0, 2-0, Feb 1980) are in the playoff file; Corinthians champions. The Marilia v Santo Andre play-off (Dec, three matches) is not staged (Santo Andre is not a participant). Velo Clube last and relegated as printed. Round 15 of the 1st turn prints nine matches dated 19.08.78 (a page typo, staged as 1979 and noted). pt Wikipedia cross-check not read."
+    }
+  ]
+}

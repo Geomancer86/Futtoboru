@@ -1,0 +1,70 @@
+{
+  "id": "1980",
+  "name": "1980 Season",
+  "description": "Staged pack for the 1980 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1980-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile80.html"
+  ],
+  "countries": [
+    "chile"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile80.html",
+          "notes": "No date printed (RSSSF round lists carry none). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile80.html",
+          "notes": "No close date printed within the year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile80.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1980, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1980",
+      "competition": "chilean-primera-division",
+      "name": "1980 Chilean Primera Division",
+      "participants": [
+        "cobreloa",
+        "cd-ohiggins",
+        "colo-colo",
+        "universidad-de-chile",
+        "deportes-concepcion",
+        "union-espanola",
+        "everton-vina-del-mar",
+        "magallanes",
+        "palestino",
+        "universidad-catolica",
+        "audax-italiano",
+        "deportes-naval",
+        "aviacion-santiago",
+        "cd-iquique",
+        "coquimbo-unido",
+        "club-de-deportes-lota-schwager",
+        "santiago-wanderers",
+        "green-cross-temuco"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile80.html"
+      ],
+      "notes": "R-926: Campeonato Oficial (First Division, 18 clubs, double round robin, 34 rounds of 9, 306 rows, 2-1-0 points plus printed bonus points). No dates printed (round in each row note). Table = the printed final table in the printed order; the printed bonus (Iquique 2; Colo Colo, Cobreloa and Universidad de Chile 1 each) is kept in the points; Universidad de Chile prints 4 lost with 34 played (16+12+4 = 32), the table uses 6 as the rows give. Cobreloa champions (48). Playoff file (89 rows): the Campeonato de Apertura first phase (four groups, 64 matches; all four printed group tables equal the rows in games, W-D-L and goals; Apertura rule as printed: bonus point for a win scoring 4 or more goals, no point for a 0-0 draw), its quarterfinals, semifinals and final (Iquique won, Copa Polla-Gol), the Liguilla Pre-Libertadores (12 matches and the play-off, Universidad de Chile won 2-1 v Colo Colo) and the Promotion/Relegation Liguilla match Iquique 2-1 Aviacion (the other five involve La Serena or Santiago Morning of the Second Division, not participants; Iquique remained, Aviacion relegated). Relegated Coquimbo Unido, Lota Schwager, Santiago Wanderers, Green Cross-Temuco. Second Division not read."
+    }
+  ]
+}

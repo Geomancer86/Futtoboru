@@ -1,0 +1,57 @@
+[
+  {
+    "id": "serrano-lfrj",
+    "name": "Serrano",
+    "fullName": "Serrano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ],
+    "notes": "R-926: printed \"Serrano\" (no city) in the 1979 Rio de Janeiro Championship (1st stage 9th, 2nd stage winners group 8th, 10th in the final classification, 25 points). Not merged with any other club on the name alone; no founding date, city or ground printed."
+  },
+  {
+    "id": "ad-niteroi-lfrj",
+    "name": "AD Niteroi",
+    "fullName": "AD Niteroi",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ],
+    "notes": "R-926: printed \"AD Niteroi\" in the 1979 Rio de Janeiro Championship (1st stage 17th, 2nd stage losers group 8th, 18th in the final classification, 10 points). Not merged with Canto do Rio of Niteroi or any other club on the name alone; no founding date or ground printed."
+  },
+  {
+    "id": "fluminense-nova-friburgo",
+    "name": "Fluminense (Nova Friburgo)",
+    "fullName": "Fluminense (Nova Friburgo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ],
+    "notes": "R-926: printed \"Fluminense (NF)\" / \"Fluminense (Nova Friburgo)\" in the 1979 Rio de Janeiro Championship (1st stage 14th, 2nd stage losers group 3rd, 12th in the final classification, 22 points). Distinct from Fluminense Football Club of Rio, which plays in the same championship; no founding date or ground printed."
+  },
+  {
+    "id": "internacional-lpf",
+    "name": "Internacional",
+    "fullName": "Internacional",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+    ],
+    "notes": "R-926: printed \"Internacional\" (no city) in the 1979 Sao Paulo Championship (first phase 10th, 39 points). Not merged with Inter de Limeira or any other club on the name alone; no founding date, city or ground printed."
+  },
+  {
+    "id": "velo-clube-lpf",
+    "name": "Velo Clube",
+    "fullName": "Velo Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+    ],
+    "notes": "R-926: printed \"Velo Clube\" (no city) in the 1979 Sao Paulo Championship (last of the first phase, 21 points, relegated as printed). Not merged with Rio Claro Futebol Clube on the name alone; no founding date, city or ground printed."
+  }
+]
