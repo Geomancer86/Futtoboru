@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1942,1,bolivar-la-paz,7,5,1,1,32,11,11,champions,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,2,the-strongest,7,5,0,2,22,10,10,,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,3,ferroviario-la-paz,7,3,4,0,17,10,10,,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,4,always-ready-la-paz,7,3,2,2,15,18,8,,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,5,atletico-la-paz,7,1,4,2,11,20,6,,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,6,northern-fc-la-paz,7,2,1,4,12,15,5,,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,7,atletico-alianza-la-paz,7,1,2,4,14,29,4,,SRC:https://www.rsssf.org/tablesb/bol42.html
+1942,8,atletico-ayacucho-la-paz,7,0,2,5,10,27,2,,SRC:https://www.rsssf.org/tablesb/bol42.html
