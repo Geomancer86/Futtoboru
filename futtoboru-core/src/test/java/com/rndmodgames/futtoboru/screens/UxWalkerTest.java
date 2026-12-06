@@ -225,6 +225,10 @@ class UxWalkerTest {
             }
         };
         root.add(fixed).width(30).row();
+        com.kotcrab.vis.ui.widget.VisTable spill = new com.kotcrab.vis.ui.widget.VisTable();
+        spill.setName("spill");
+        spill.add().width(200);
+        root.add(spill).width(50).row();
         com.kotcrab.vis.ui.widget.VisTable tall = new com.kotcrab.vis.ui.widget.VisTable();
         tall.add(new Label("tall", VisUI.getSkin())).height(500);
         ScrollPane stuck = new ScrollPane(tall);
@@ -240,6 +244,7 @@ class UxWalkerTest {
         assertTrue(all.contains("(3) button does nothing: VisTextButton \"Dead\""), all);
         assertTrue(all.contains("(4) does not scroll"), all);
         assertTrue(all.contains("(1) content wider than its cell"), all);
+        assertTrue(all.contains("(1) content wider than its cell: VisTable #spill"), all);
         stage.dispose();
     }
 
@@ -431,6 +436,7 @@ class UxWalkerTest {
     private static boolean drawnAtSize(Actor actor) {
         return actor instanceof com.badlogic.gdx.scenes.scene2d.ui.Widget && !(actor instanceof Label)
                 && !(actor instanceof com.badlogic.gdx.scenes.scene2d.ui.TextField)
+                && !(actor instanceof com.kotcrab.vis.ui.widget.VisTextField)
                 && !(actor instanceof com.badlogic.gdx.scenes.scene2d.ui.Image)
                 && !(actor instanceof com.badlogic.gdx.scenes.scene2d.ui.SelectBox)
                 && !(actor instanceof com.badlogic.gdx.scenes.scene2d.ui.List);
@@ -463,8 +469,9 @@ class UxWalkerTest {
             }
             // (1) FIX-UXWALK: a widget drawn at its own size (a star rating) squeezed below it, or pushed out past the
             // right edge of the table it sits in (a cell squeezed under its content lays the content out past the cell)
-            if (drawnAtSize(actor) && actor.getParent() instanceof com.badlogic.gdx.scenes.scene2d.ui.Table
-                    && actor.getWidth() > 0) {
+            // FIX-SPILL: a nested table too (a card, a block), whose content's minimum is wider than the cell it got
+            if ((drawnAtSize(actor) || actor instanceof com.badlogic.gdx.scenes.scene2d.ui.Table)
+                    && actor.getParent() instanceof com.badlogic.gdx.scenes.scene2d.ui.Table && actor.getWidth() > 0) {
                 float min = ((Layout) actor).getMinWidth();
                 float right = actor.getX() + actor.getWidth();
                 if (min > actor.getWidth() + EPS || right > actor.getParent().getWidth() + EPS) {
