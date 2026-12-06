@@ -16,7 +16,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * RULE-WAGE (D61): the Football League's maximum wage ({@code league.maxWagePerWeek}, era events: £4 from 1901-02,
- * £5 from 1910-11, £9 from 1920-21, £8 from 1922-23; 0 = no cap). Everything that sets a League club's wage reads it
+ * £5 from 1910-11, £9 from 1920-21, £8 from 1922-23, the 1946-58 steps (placeholder) to £20; TRF-01: abolished in
+ * January 1961, so no cap from 1961-62; 0 or less = no cap). Everything that sets a League club's wage reads it
  * here: the club's wage band is cut to it ({@link ContractManager#bandOf}, so asking wages, AI terms and new squads
  * obey), the retained-list terms and signing offers cannot pass it, and a renewal is cut to it at the rollover.
  * Only League clubs are bound (the Southern League and others paid what they liked). A season's cap is the one in

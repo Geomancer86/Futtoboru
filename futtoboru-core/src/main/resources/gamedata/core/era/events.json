@@ -1958,6 +1958,226 @@
     "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
   },
   {
+    "id": "league-1946-maximum-wage-ten",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1946-06-01",
+    "effective": "1946-08-31",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 10
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-maximum-wage-ten"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1947-maximum-wage-twelve",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1947-06-01",
+    "effective": "1947-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1947-maximum-wage-twelve"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1951-maximum-wage-fourteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1951-06-01",
+    "effective": "1951-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 14
+      }
+    ],
+    "message": {
+      "key": "era.league-1951-maximum-wage-fourteen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1953-maximum-wage-fifteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1953-06-01",
+    "effective": "1953-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 15
+      }
+    ],
+    "message": {
+      "key": "era.league-1953-maximum-wage-fifteen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1957-maximum-wage-seventeen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-06-01",
+    "effective": "1957-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 17
+      }
+    ],
+    "message": {
+      "key": "era.league-1957-maximum-wage-seventeen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1958-maximum-wage-twenty",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-06-01",
+    "effective": "1958-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 20
+      }
+    ],
+    "message": {
+      "key": "era.league-1958-maximum-wage-twenty"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "league-1961-maximum-wage-abolished",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1961-01-18",
+    "effective": "1961-01-18",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.league-1961-maximum-wage-abolished",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill",
+      "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association",
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): the PFA campaign under its chairman Jimmy Hill, with a players' strike threatened, ends the Football League's 20 pound maximum wage in January 1961 (Jimmy Hill and PFA pages: January 1961, no day; 18 January is the commonly given day of the League's agreement, hence month certainty). The secondary source has the League's June 1961 AGM confirming the PFA's demands. 0 = no cap (WageCap reads it as uncapped); a season's cap is read on 1 September, so the first season without one is 1961-62."
+  },
+  {
     "id": "ifab-1993-technical-area",
     "kind": "rule",
     "authority": "ifab",

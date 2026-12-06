@@ -65,6 +65,26 @@ class WageCapTests extends BaseTest {
     }
 
     @Test
+    void theCapsFrom1922To1960AreUnchangedAndAbolitionIn1961LeavesNoCap() {
+        // TRF-01: £8 through the inter-war years; the post-war steps (placeholder) end at £20; 0 from 1961 = no cap
+        for (int season = 1922; season <= 1945; season++) {
+            assertEquals(0, ContractBand.ofShillings(160).compareTo(WageCap.forSeason(season)), season + ": £8");
+        }
+        for (int season = 1946; season <= 1960; season++) {
+            assertTrue(WageCap.forSeason(season) != null, season + ": still capped");
+        }
+        assertEquals(0, ContractBand.ofShillings(400).compareTo(WageCap.forSeason(1960)), "1960-61: £20");
+        for (int season = 1961; season <= 1966; season++) {
+            assertNull(WageCap.forSeason(season), season + ": the maximum wage is abolished");
+        }
+        assertNull(WageCap.forClub(world.game, mine, 1965), "a 1965 League club has no wage cap");
+        assertNull(WageCap.forStanding(ContractBand.LEAGUE, 1965));
+        ContractBand rich = ContractBand.defaults().get(0).cappedAt(ContractBand.ofShillings(5000));
+        rich.setSeasonWageMax(ContractBand.ofShillings(2000));
+        assertSame(rich, WageCap.capped(rich, WageCap.forStanding(ContractBand.LEAGUE, 1965)), "a £100 band stands");
+    }
+
+    @Test
     void onlyLeagueClubsAreBound() {
         assertEquals(0, FOUR.compareTo(WageCap.forClub(world.game, mine, 1901)));
         assertNull(WageCap.forClub(world.game, other, 1901), "a club outside the League pays what it likes");
