@@ -15,7 +15,8 @@
     "peru",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -217,6 +218,31 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1964, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -419,6 +445,42 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-892: champion Deportivo Galicia, runner-up Tiquire Flores, third place U.D. Canarias, 6 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1964",
+      "competition": "guayaquil-professional-championship",
+      "name": "1964 Campeonato de Futbol del Guayas",
+      "participants": [
+        "emelec",
+        "barcelona-sc",
+        "9-de-octubre-guayaquil",
+        "everest-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964"
+      ],
+      "notes": "R-893: 6 clubs, first stage 10 fechas (30 rows), cuadrangular final (6 matches) and a two-leg final Emelec 1-0 Barcelona (15 Nov) and 0-0 (22 Nov), all in the playoff csv. Emelec champions (fourth title) over Barcelona; no relegation. Printed table disagrees with the rows for all 6 clubs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1964",
+      "competition": "ecuadorian-national-championship",
+      "name": "1964 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "deportivo-quito",
+        "el-nacional-quito",
+        "ldu-quito",
+        "america-de-manta-ecuador",
+        "juventud-italiana-ecuador",
+        "politecnico-ecuador",
+        "macara",
+        "america-de-ambato-ecuador"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+      ],
+      "notes": "R-893: 8 clubs, single round-robin of 28 grid rows (no dates printed), then a final triangular of 3 matches dated 14, 17 and 20 Jan 1965 (playoff csv; its printed table row for Dep.Quito, GF 0 GC 2, contradicts its two 1-0 wins and is not staged). Dep.Quito champions (first title), El Nacional runners-up; the Guayas clubs did not take part. Table equals the rows."
     }
   ]
 }

@@ -15,7 +15,8 @@
     "peru",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -217,6 +218,31 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1963, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -416,6 +442,45 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-892: champion Deportivo Italia, runner-up Deportivo Portugues, third place Tiquire Flores, 6 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1963",
+      "competition": "guayaquil-professional-championship",
+      "name": "1963 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "9-de-octubre-guayaquil",
+        "everest-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963"
+      ],
+      "notes": "R-893: 6 clubs, first stage 10 fechas (30 rows), pentagonal final of the best five (10 matches in the playoff csv). Barcelona champions (third title), 9 de Octubre runners-up, Emelec third; no relegation. Printed table disagrees with the rows for 2 clubs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1963",
+      "competition": "ecuadorian-national-championship",
+      "name": "1963 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "politecnico-ecuador",
+        "barcelona-sc",
+        "patria-guayaquil",
+        "ldu-quito",
+        "estibadores-navales-ecuador",
+        "emelec",
+        "deportivo-quito",
+        "macara",
+        "aucas",
+        "9-de-octubre-guayaquil",
+        "river-plate-m-ecuador"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+      ],
+      "notes": "R-893: 11 clubs in two groups (group 1 of 5: 10 rows; group 2 of 6: 15 rows; table positions run on from group 1 to group 2, group in the note), then a final quadrangular of 12 matches (playoff csv). Barcelona champions (second title), Emelec runners-up; Defending champion Everest absent. Table equals the rows."
     }
   ]
 }

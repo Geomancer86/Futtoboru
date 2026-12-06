@@ -85884,5 +85884,75 @@
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1963-64"
     ],
     "notes": "R-894: second-level club in the 1963-64 promotion tournament (2 points, remained at the second level); es Wikipedia links it to Club Deportivo Poza Rica. Founding date and ground not printed."
+  },
+  {
+    "id": "politecnico-ecuador",
+    "name": "Politécnico",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+    ],
+    "notes": "R-893: printed \"Politécnico\", 3rd of the Copa Interandina 1963 (Pichincha association) and champion of the Copa Interandina 1964; played the national championship 1963 (group 1, final quadrangular) and 1964. City not printed on the pages read. Not merged with any other club."
+  },
+  {
+    "id": "estibadores-navales-ecuador",
+    "name": "Estibadores Navales",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+    ],
+    "notes": "R-893: printed \"Estibadores Navales\", champion of the Copa Manabí 1963; played the national championship 1963 (group 1). Not merged with any other club."
+  },
+  {
+    "id": "river-plate-m-ecuador",
+    "name": "River Plate (M)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+    ],
+    "notes": "R-893: printed \"River Plate (M)\", runner-up of the Copa Manabí 1963; played the national championship 1963 (group 2, last). Not merged with any other River Plate club."
+  },
+  {
+    "id": "america-de-manta-ecuador",
+    "name": "América de Manta",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+    ],
+    "notes": "R-893: printed \"América de Manta\", champion of the Copa Manabí 1964; played the national championship 1964 (4th in the first stage; top scorer Jorge Valencia, 8). Not merged with Manta FC or Manta Sport."
+  },
+  {
+    "id": "america-de-ambato-ecuador",
+    "name": "América de Ambato",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+    ],
+    "notes": "R-893: printed \"América de Ambato\", runner-up of the Copa Tungurahua 1964; played the national championship 1964 (last). Not merged with any other club."
+  },
+  {
+    "id": "juventud-italiana-ecuador",
+    "name": "Juventud Italiana",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+    ],
+    "notes": "R-893: printed \"Juventud Italiana\", runner-up of the Copa Manabí 1964; played the national championship 1964 (5th in the first stage). Not merged with any other club."
+  },
+  {
+    "id": "san-lorenzo-paraguay",
+    "name": "San Lorenzo",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/para61.html"
+    ],
+    "notes": "R-893: printed \"San Lorenzo\" in the Paraguayan Primera Division 1961 (8th) and 1962 (8th); RSSSF prints no city. Not merged with Sportivo San Lorenzo (R-247) or San Lorenzo de Almagro on the name alone."
   }
 ]

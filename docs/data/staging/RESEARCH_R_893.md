@@ -30,3 +30,8 @@ Existing ids used: barcelona-sc, emelec, patria-guayaquil, everest-guayaquil, 9-
 - **Paraguay 1963, 1964, 1965** (RSSSF para63..para65 / es Wikipedia): not reached in the time limit.
 - Seasons 1961-1962 gain countries ecuador (and paraguay for 1961-1962) with placeholder calendar bounds; every existing edition, country and calendar kept. Seasons 1963-1965 gain country ecuador.
 - Gate note: no new competition ids in this batch (all three exist from R-886 and R-891).
+
+## Fold (R-893, 2026-12-06)
+- `incoming/R-893/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

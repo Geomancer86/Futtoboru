@@ -841,7 +841,8 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-890 | Sao Paulo 1963-1965 + Mexico 1960-61..1961-62 | merged (research) | Sao Paulo 1963-65 (1964-65 equal + pt identical; 1963 Portuguesa/Noroeste page-own exception), Mexico 1960-61 + 1961-62 (1960-61 Atlas one-goal exception) |
 | R-891 | Ecuador 1956-1960 (Guayaquil pro + national Campeonato Ecuatoriano from 1957 if printed) | merged (research) | Guayaquil professional 1956-60 (differing clubs re-read, rows unchanged; page-own exceptions; cuadrangulares in _playoff), new ecuadorian-national-championship 1957 + 1960 (1958-59 cancelled, edition only); gate maps _ecuador-national |
 | R-892 | Colombia, Bolivia, Venezuela 1961-1965 | merged (research) | Colombia 1961-65 (1961/63/65 equal; 1962 and 1964 page-own exceptions; 1964 one unprinted meeting not staged; 1963 award), Bolivia + Venezuela 1961-65 champions |
-| R-893 | Ecuador 1961-1965 (Guayaquil pro + national), Paraguay 1961-1965 | running | `ws/R-R-893` 2026-12-06 |
+| R-893 | Ecuador 1961-1965 (Guayaquil pro + national), Paraguay 1961-1965 | merged (research, part) | Ecuador 1961-65: Guayaquil professional (page-own exceptions; cuadrangulares in _playoff) + national championship (1965 Aucas awards); Paraguay 1961-62 full rows; Paraguay 1963-65 -> R-897 |
 | R-894 | Mexico 1962-63..1964-65 | merged (research) | Mexico 1962-63..1964-65 (all tables equal RSSSF first pass; es Wikipedia matches bar one Morelia goal, exception; 1963-64 promotion tournament in _playoff) |
 | R-895 | Chile + Peru 1966-1970 | running | `ws/R-R-895` 2026-12-06 |
 | R-896 | Rio + Sao Paulo 1966-1970 | running | `ws/R-R-896` 2026-12-06 |
+| R-897 | Paraguay 1963-1965, Mexico 1965-66..1966-67 | running | `ws/R-R-897` 2026-12-06 |

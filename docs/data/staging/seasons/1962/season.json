@@ -15,7 +15,9 @@
     "peru",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -218,6 +220,56 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1962, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para62.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para62.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/para62.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1962, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -417,6 +469,66 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-892: champion Deportivo Portugues, runner-up Universidad Central, third place Dos Caminos, 6 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1962",
+      "competition": "guayaquil-professional-championship",
+      "name": "1962 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "everest-guayaquil",
+        "9-de-octubre-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil",
+        "aduana-guayaquil",
+        "liga-deportiva-estudiantil-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962"
+      ],
+      "notes": "R-893: 8 clubs, first stage 14 fechas (56 rows), final cuadrangular (6 matches in the playoff csv). Emelec champions (third title), Barcelona runners-up (level on 25 points), Everest third, 9 de Octubre fourth; Aduana and LDU relegated. Printed table disagrees with the rows for 5 clubs (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1962",
+      "competition": "ecuadorian-national-championship",
+      "name": "1962 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "everest-guayaquil",
+        "barcelona-sc",
+        "emelec",
+        "9-de-octubre-guayaquil",
+        "espana-quito",
+        "ldu-quito",
+        "america-de-quito",
+        "aucas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1962"
+      ],
+      "notes": "R-893: 8 clubs, 32 grid rows, no dates printed. Everest champions (first title, unbeaten) after a title playoff with Barcelona (1-1, 13 Jan 1963, in the playoff csv), both on 14 points. Table equals the rows."
+    },
+    {
+      "id": "paraguayan-primera-division-1962",
+      "competition": "paraguayan-primera-division",
+      "name": "1962 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "atletico-tembetary-paraguay",
+        "san-lorenzo-paraguay",
+        "presidente-hayes-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para62.html"
+      ],
+      "notes": "R-893: 11 clubs, 22 rounds with a bye each (110 rows, RSSSF; dates printed as bracketed lists not assigned; round 18 has two matches printed on Nov 10 and 11, postponed from Oct 6). Olimpia champions; Sol de America 11th. The relegation playoff Sol de America v General Caballero (3-0, 2-2) is not staged (General Caballero is not a participant). Table equals the rows."
     }
   ]
 }

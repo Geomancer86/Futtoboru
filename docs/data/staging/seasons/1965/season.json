@@ -15,7 +15,8 @@
     "peru",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador"
   ],
   "countryCalendars": [
     {
@@ -217,6 +218,31 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -416,6 +442,42 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-892: champion Lara F.C., runner-up Deportivo Italia, third place Tiquire Flores, 8 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1965",
+      "competition": "guayaquil-professional-championship",
+      "name": "1965 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "patria-guayaquil",
+        "9-de-octubre-guayaquil",
+        "espanol-guayaquil",
+        "everest-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965"
+      ],
+      "notes": "R-893: 6 clubs, one stage of 10 fechas (30 rows). Barcelona champions (fourth title, undefeated), Emelec runners-up, Patria third, 9 de Octubre fourth (all four to the national championship); no relegation. Printed table disagrees with the rows for 9 de Octubre (exception filed)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1965",
+      "competition": "ecuadorian-national-championship",
+      "name": "1965 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "emelec",
+        "9-de-octubre-guayaquil",
+        "barcelona-sc",
+        "patria-guayaquil",
+        "ldu-quito",
+        "el-nacional-quito",
+        "cd-universidad-catolica-ecuador",
+        "aucas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1965"
+      ],
+      "notes": "R-893: 8 clubs, 8 rounds of 4 (32 rows from RSSSF: the es Wikipedia fecha tables are empty; the table is the es Wikipedia table). Four Aucas matches (rounds 2, 3, 4, 7) are awards without goals (Aucas lost them for an ineligible player). Emelec champions (unbeaten); 9 de Octubre runners-up after an extra match v Barcelona 1-1 (playoff csv; Patria declined). Printed table disagrees with the rows for 4 clubs because of the awards (exception filed)."
     }
   ]
 }

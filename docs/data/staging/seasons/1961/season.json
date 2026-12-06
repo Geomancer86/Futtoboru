@@ -15,7 +15,9 @@
     "peru",
     "colombia",
     "bolivia",
-    "venezuela"
+    "venezuela",
+    "ecuador",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -218,6 +220,56 @@
         "notes": "Round dates are printed only where stated in the edition notes."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1961, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para61.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para61.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/para61.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1961, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -413,6 +465,66 @@
         "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
       ],
       "notes": "R-892: champion Deportivo Italia, runner-up Banco Agricola y Pecuario, third place Banco Frances e Italiano, 5 clubs (Anexo: Historial de la Primera Division de Venezuela, section \"Era profesional\"). No score printed. Participants, table and results not printed."
+    },
+    {
+      "id": "guayaquil-professional-championship-1961",
+      "competition": "guayaquil-professional-championship",
+      "name": "1961 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec",
+        "patria-guayaquil",
+        "everest-guayaquil",
+        "norteamerica-guayaquil",
+        "9-de-octubre-guayaquil",
+        "liga-deportiva-estudiantil-guayaquil",
+        "panama-sporting-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961"
+      ],
+      "notes": "R-893: 8 clubs, first stage 14 fechas (56 rows staged), final cuadrangular of 4 (6 matches in the playoff csv, no dates printed). Barcelona champions (second title), Emelec runners-up, Patria third; Barcelona, Emelec, Patria, Everest to the national championship; Panama last, relegated. Printed table disagrees with the rows for 6 clubs (exception filed; LDU lost a point by footnote)."
+    },
+    {
+      "id": "ecuadorian-national-championship-1961",
+      "competition": "ecuadorian-national-championship",
+      "name": "1961 Campeonato Ecuatoriano de Futbol",
+      "participants": [
+        "emelec",
+        "patria-guayaquil",
+        "everest-guayaquil",
+        "ldu-quito",
+        "deportivo-quito",
+        "barcelona-sc",
+        "espana-quito",
+        "macara"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1961"
+      ],
+      "notes": "R-893: 8 clubs, 3 Dec 1961 to 4 Feb 1962, home-and-away grid, clubs of the same association did not meet (32 rows, no dates printed). Emelec champions (second title), Patria runners-up. Printed table disagrees with the rows for Macara (exception filed)."
+    },
+    {
+      "id": "paraguayan-primera-division-1961",
+      "competition": "paraguayan-primera-division",
+      "name": "1961 Paraguayan Primera Division",
+      "participants": [
+        "cerro-porteno",
+        "olimpia-asuncion",
+        "sportivo-luqueno",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "san-lorenzo-paraguay",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "atletico-tembetary-paraguay"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para61.html"
+      ],
+      "notes": "R-893: 11 clubs, 22 rounds with a bye each (110 rows, RSSSF, dates printed as bracketed lists not assigned). Playoff csv: relegation playoff Presidente Hayes v Tembetary (5-1, 1-1) and the championship playoff of Cerro Porteno, Olimpia and Sportivo Luqueno (6 matches); Cerro Porteno champions. The Tembetary v Rubio Nu promotion/relegation playoff is not staged (Rubio Nu is not a participant). Table equals the rows except Nacional's points (exception filed)."
     }
   ]
 }

@@ -5347,5 +5347,120 @@
       "https://www.rsssf.org/tablesm/mex63.html",
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1962-63"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "macara"
+    ],
+    "reason": "Printed row 8 played, 2 W, 3 D, 4 L (sums to 9), GF 17 GA 24, 7 points; the 8 staged rows give 3 W, 1 D, 4 L, GF 17 GA 24, 7 points (7 points fit 3 W 1 D). The page was read twice; Macara's 8 grid cells equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1961"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "barcelona-sc",
+      "patria-guayaquil",
+      "everest-guayaquil",
+      "norteamerica-guayaquil",
+      "9-de-octubre-guayaquil",
+      "liga-deportiva-estudiantil-guayaquil"
+    ],
+    "reason": "First stage table v the 56 staged rows (pj, W-D-L, gf-ga, pts): Barcelona 22 points v 21 (9 W 3 D); Patria 6-6-2 18 points v 5-6-3 16; Everest gf-ga 23-15 v 22-14; Norte America ga 23 v 25; 9 de Octubre gf 15 v 14; LDU (G) 9 points v 10 (the page footnote withdraws the point of the 2-2 draw with Patria because LDU did not arrive on time; the 2-2 is kept as printed). The page was read twice; the fecha lines of every differing club (Barcelona, Everest, Norte America, 9 de Octubre, Patria) equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1962",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "everest-guayaquil",
+      "9-de-octubre-guayaquil",
+      "patria-guayaquil",
+      "norteamerica-guayaquil",
+      "aduana-guayaquil"
+    ],
+    "reason": "First stage table v the 56 staged rows (pj, W-D-L, gf-ga, pts): Everest 7-4-3 25-17 18 points v 6-4-4 24-18 16; 9 de Octubre 6-3-5 27-19 15 points v 7-3-4 28-19 17; Patria ga 15 v 17; Norte America gf 12 v 14; Aduana gf 10 v 11. The page was read twice; the fecha lines of every differing club equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1963",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "patria-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "First stage table v the 30 staged rows: Patria gf 6 v 7 (table 6-6, rows 7-6); Norte America ga 22 v 27 (table 5-22, rows 5-27). The page was read twice; the fecha lines of both clubs equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1963"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1964",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "emelec",
+      "barcelona-sc",
+      "9-de-octubre-guayaquil",
+      "everest-guayaquil",
+      "patria-guayaquil",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "First stage table v the 30 staged rows (pj, W-D-L, gf-ga, pts): Emelec ga 4 v 5; Barcelona gf 19 v 18; 9 de Octubre ga 10 v 12; Everest gf 19 v 20; Patria 3-2-5 15-18 8 points v 2-3-5 16-18 7; Norte America ga 27 v 35. The page was read twice; every club's fecha lines equal the staged rows both times (Norte America 0-9 Everest in fecha 10, Emelec 9-1 Norte America in fecha 6). Rows and table kept as printed. The printed cuadrangular table and the two-leg final (Emelec 1-0 Barcelona 15 Nov, Barcelona 0-0 Emelec 22 Nov) are in the playoff csv only.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "9-de-octubre-guayaquil"
+    ],
+    "reason": "Table row 9 de Octubre: 2 W, 5 D, 3 L, 15-17, 9 points; the 30 staged rows give 2 W, 4 D, 4 L, 15-17, 8 points (printed points 9 fit 2 W 5 D). The page was read twice; the ten lines of 9 de Octubre equal the staged rows both times. Rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1965"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965",
+    "competition": "ecuadorian-national-championship",
+    "clubs": [
+      "aucas",
+      "9-de-octubre-guayaquil",
+      "barcelona-sc",
+      "patria-guayaquil"
+    ],
+    "reason": "Four Aucas matches (rounds 2, 3, 4, 7) are printed with the note that Aucas lost them for fielding an ineligible player; they are staged as awards without goals (printed scores 0-1 v 9 de Octubre, 0-0 v Barcelona, 0-0 v Patria, 2-2 v Barcelona). The es Wikipedia table counts them as losses for Aucas and wins for the opponents with the printed goals unaltered, so the rows differ from the table by exactly those awards: Aucas rows 4 played 1-7 goals 1 point v table 8 played 0-1-7 4-9; 9 de Octubre 7 played 4-1-2 10-6 9 points v 8 played 5-1-2 10-7 11; Patria 7 played 4-1-2 9-5 9 points v 8 played 5-1-2 9-5 11; Barcelona 6 played 2-3-1 12-8 7 points v 8 played 4-3-1 14-10 11. Every other row equals the table. The matches and extra match come from RSSSF (the es Wikipedia fecha tables are empty); the table is the es Wikipedia table.",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1965"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1961",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion"
+    ],
+    "reason": "Printed points for Nacional 18 (6 W, 8 D, 6 L, 30-26) v 20 from 2 points a win and 1 a draw; the 20 staged rows equal the printed W-D-L and goals. The page was read twice (Nacional's 20 lines equal the staged rows); no points deduction is printed. Rows and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/para61.html"
+    ]
   }
 ]
