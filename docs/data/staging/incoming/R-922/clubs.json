@@ -1,0 +1,14 @@
+[
+  {
+    "id": "juventud-la-palma",
+    "name": "Juventud La Palma",
+    "fullName": "Juventud La Palma",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1978"
+    ],
+    "notes": "R-922: printed \"Juventud La Palma\" (15th of 16 in the 1979 first stage with 22 points, 2 points deducted in the Liguilla de descenso, stayed up in the play-off por la permanencia; the 1978 page's infobox names Juventud La Palma as the Copa Peru promoted club where its body text names Atletico Torino, so the 1978 link is a page contradiction, not used). Not merged with atletico-torino (both play in 1979). No founding date or ground printed."
+  }
+]

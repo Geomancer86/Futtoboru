@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sporting-cristal",
+      "atletico-chalaco",
+      "juan-aurich",
+      "alianza-lima",
+      "alfonso-ugarte-peru",
+      "universitario-de-deportes",
+      "deportivo-junin-peru",
+      "union-huaral",
+      "sport-boys",
+      "cd-coronel-bolognesi",
+      "foot-ball-club-melgar",
+      "atletico-torino",
+      "deportivo-municipal-lima",
+      "cni-peru",
+      "juventud-la-palma",
+      "leon-de-huanuco"
+    ],
+    "reason": "R-922: the staged table is the sum of the printed first-stage, Liguilla and play-off tables; the page prints no first-stage match list (30 rounds, 240 matches), so the staged rows cover only the two Liguillas (112 grid rows) and the play-off (3 rows) and do not reproduce the table for any club.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "juan-aurich",
+      "sporting-cristal"
+    ],
+    "reason": "R-922: printed bonus points for the Liguilla final earned in the first stage (+3, +2, +1) are included in the printed Liguilla final points and kept in the staged points, which therefore exceed 2W+D of the rows by those amounts.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "cni-peru",
+      "leon-de-huanuco"
+    ],
+    "reason": "R-922: the play-off por la permanencia walkover (Leon de Huanuco 0-2 CNI, 6 February 1980, W.O.) is staged with no goals, as the rules say, but the printed play-off table counts it with 2 goals (CNI 4-1 and Leon de Huanuco 0-4), so the staged goals of both clubs are 2 higher (CNI) and 2 higher against (Leon de Huanuco) than the rows give.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  }
+]
