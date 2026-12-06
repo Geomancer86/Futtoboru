@@ -271,3 +271,22 @@ def test_malformed_structure_blocks_are_rejected(pack):
     assert "structure[3].exemptRound[0]: an `exemptRound` rule names exactly one" in out
     assert "structure[4].optIn" in out and "colour" in out
     assert "structure[5]" not in out
+
+
+def test_groups_structure_stage_validates_and_malformed_ones_are_rejected(pack):
+    """C2-12: a `groups` stage (the Scottish League Cup sections) with `then`; missing fields and bad rounds caught."""
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    good = {"rounds": "G", "kind": "groups", "draw": "level", "groupSize": 4, "legs": 2, "maxMatches": 6,
+            "qualify": 1, "points": [2, 1, 0], "order": ["POINTS", "GOAL_AVERAGE"], "then": "QF"}
+    cup["structure"] = [{"from": "1965-66", "stages": [good, {"rounds": "1-F", "draw": "open"}],
+                         "confidence": "placeholder"},
+                        {"from": "1965-66", "stages": [{"rounds": "G", "kind": "groups", "draw": "open"}]},
+                        {"from": "1965-66", "stages": [dict(good, then="G")]},
+                        {"from": "1965-66", "stages": [{"rounds": "G", "draw": "open"}]}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "structure[0]" not in out
+    assert "structure[1].stages[0]: a `groups` stage needs `groupSize`" in out
+    assert "structure[1].stages[0]: a `groups` stage needs `qualify`" in out
+    assert "structure[2].stages[0].then" in out
+    assert "structure[3].stages[0].rounds" in out

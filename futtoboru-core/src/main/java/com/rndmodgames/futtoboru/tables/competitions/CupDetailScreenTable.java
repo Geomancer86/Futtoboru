@@ -184,6 +184,17 @@ public class CupDetailScreenTable extends VisTable {
         });
         contentTable.add(bracketButton).padLeft(pad).padTop(UiTheme.space("sm")).fill(false, false).row();
 
+        // C2-12: a groups stage's sections, each a little table, before the knock-out schedule
+        if (currentEdition != null && !currentEdition.getSections().isEmpty()) {
+            contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_sections"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
+            Club own = currentGame != null ? currentGame.getCurrentClub() : null;
+            contentTable.add(sectionsTable(currentEdition.getSections(),
+                id -> {
+                    Club c = currentGame != null ? currentGame.getClubById(id) : null;
+                    return c != null ? c.getName() : LanguageModLoader.getValue("unknown");
+                }, own != null ? own.getId() : null)).padLeft(pad).padRight(pad).row();
+        }
+
         // Fixtures and Results - Show ALL rounds (complete schedule)
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_schedule"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<Match> matches = getEditionMatches();
@@ -287,6 +298,74 @@ public class CupDetailScreenTable extends VisTable {
 
         contentTable.add().height(UiTheme.space("lg")).row();
 
+    }
+
+    /** C2-12: the actor name of the sections block (layout tests) */
+    public static final String SECTIONS_NAME = "cupSections";
+
+    /**
+     * C2-12: a groups stage's sections, one small table each (position, club, played to goals against, points), the
+     * clubs going through in the winner colour, the player's club in the accent; a why line on top says how many go
+     * through.
+     */
+    public static VisTable sectionsTable(List<com.rndmodgames.futtoboru.data.CupSection> sections,
+            java.util.function.Function<Long, String> name, Long ownId) {
+        VisTable out = new VisTable();
+        out.setName(SECTIONS_NAME);
+        out.defaults().left();
+        int qualify = sections.isEmpty() ? 1 : sections.get(0).getQualify();
+        out.add(CompetitionUi.dim(qualify <= 1 ? LanguageModLoader.getValue("cup_sections_why_one")
+            : LanguageModLoader.format("cup_sections_why", qualify))).padBottom(UiTheme.space("xs")).row();
+        for (com.rndmodgames.futtoboru.data.CupSection s : sections) {
+            VisTable t = new VisTable();
+            t.defaults().left();
+            VisLabel title = CompetitionUi.header(LanguageModLoader.format("cup_section_n", s.getNumber()), Align.left);
+            t.add(title).colspan(9).left().padBottom(UiTheme.space("xxs")).row();
+            t.add(CompetitionUi.header(LanguageModLoader.getValue("table_pos"), Align.left))
+                .width(UiTheme.size("table.league.pos")).padRight(UiTheme.space("xs"));
+            t.add(CompetitionUi.header(LanguageModLoader.getValue("table_club"), Align.left))
+                .width(UiTheme.size("table.league.club"));
+            for (String key : new String[] { "table_played", "table_won", "table_drawn", "table_lost", "table_gf",
+                "table_ga" }) {
+                t.add(CompetitionUi.header(LanguageModLoader.getValue(key), Align.right))
+                    .width(UiTheme.size("table.league.stat")).right();
+            }
+            t.add(CompetitionUi.header(LanguageModLoader.getValue("table_pts"), Align.right))
+                .width(UiTheme.size("table.league.pts")).right().row();
+            for (com.rndmodgames.futtoboru.data.LeagueStandingRow r : s.getRows()) {
+                boolean through = r.getPosition() != null && r.getPosition() <= s.getQualify() && r.getPlayed() != null
+                    && r.getPlayed() > 0;
+                boolean mine = ownId != null && ownId.equals(r.getClubId());
+                com.badlogic.gdx.graphics.Color colour = mine ? UiTheme.color("accent")
+                    : through ? UiTheme.color("state.winner") : null;
+                t.add(cell(String.valueOf(r.getPosition()), Align.left, colour)).width(UiTheme.size("table.league.pos"))
+                    .padRight(UiTheme.space("xs"));
+                VisLabel club = new WrapLabel(name.apply(r.getClubId()), Align.left);
+                club.setEllipsis(true);
+                if (colour != null) {
+                    club.setColor(colour);
+                }
+                t.add(club).width(UiTheme.size("table.league.club"));
+                for (Integer v : new Integer[] { r.getPlayed(), r.getWon(), r.getDrawn(), r.getLost(), r.getGoalsFor(),
+                    r.getGoalsAgainst() }) {
+                    t.add(cell(String.valueOf(v != null ? v : 0), Align.right, colour))
+                        .width(UiTheme.size("table.league.stat")).right();
+                }
+                t.add(cell(String.valueOf(r.getPoints() != null ? r.getPoints() : 0), Align.right, colour))
+                    .width(UiTheme.size("table.league.pts")).right().row();
+            }
+            out.add(t).padBottom(UiTheme.space("sm")).row();
+        }
+        return out;
+    }
+
+    private static VisLabel cell(String text, int align, com.badlogic.gdx.graphics.Color colour) {
+        VisLabel l = new VisLabel(text);
+        l.setAlignment(align);
+        if (colour != null) {
+            l.setColor(colour);
+        }
+        return l;
     }
 
     /** a side of a tie: the winner of a played tie in the winner colour, the player's club in the accent */

@@ -265,6 +265,8 @@ public final class TieRules {
             return 10_001;
         case "F":
             return 10_002;
+        case "G":
+            return 500; // C2-12: a groups stage, after any qualifying round and before the first round proper
         default:
             break;
         }

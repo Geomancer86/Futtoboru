@@ -63,8 +63,29 @@ public final class CupStructure {
     public record Exempt(Integer level, String league, boolean holder, String round) {
     }
 
-    /** One stage: a round range and its draw. */
-    public record Stage(String rounds, String draw) {
+    /** C2-12: the draw that fills a groups stage's sections by the clubs' level (top level first). */
+    public static final String LEVEL = "level";
+    /** C2-12: the stage kinds. */
+    public static final String KNOCKOUT = "knockout";
+    public static final String GROUPS = "groups";
+
+    /**
+     * One stage: a round range and its draw. C2-12: a {@code groups} stage ({@code rounds: "G"}) also names its
+     * section size, legs, the most matches a club plays in a section ({@code maxMatches}, 0: no cap; a larger section
+     * plays one leg), points and table order (null: 2-1-0 and goal average), how many of each section go on
+     * ({@code qualify}) and the knockout round they enter ({@code then}; null: as the qualifiers fill a bracket).
+     */
+    public record Stage(String rounds, String draw, String kind, int groupSize, int legs, int maxMatches,
+            int[] points, List<String> order, int qualify, String then) {
+
+        /** A knockout stage: a round range and its draw. */
+        public Stage(String rounds, String draw) {
+            this(rounds, draw, KNOCKOUT, 0, 1, 0, null, null, 0, null);
+        }
+
+        public boolean groups() {
+            return GROUPS.equals(kind);
+        }
     }
 
     private final int qualifyingRounds;
@@ -153,7 +174,7 @@ public final class CupStructure {
     static CupStructure parse(JsonValue b) {
         List<Stage> stages = new ArrayList<>();
         for (JsonValue s = child(b, "stages"); s != null; s = s.next) {
-            stages.add(new Stage(s.getString("rounds", null), s.getString("draw", OPEN)));
+            stages.add(stage(s));
         }
         List<Exempt> exempt = new ArrayList<>();
         for (JsonValue e = child(b, "exemptRound"); e != null; e = e.next) {
@@ -174,6 +195,41 @@ public final class CupStructure {
         }
         return new CupStructure(b.getInt("qualifyingRounds", 0), b.getString("pyramid", null), stages, exempt, optIn,
                 levels, decline);
+    }
+
+    /** One stage from its data block (C2-12: a {@code groups} stage with its section fields). */
+    static Stage stage(JsonValue s) {
+        String kind = s.getString("kind", KNOCKOUT);
+        if (!GROUPS.equals(kind)) {
+            return new Stage(s.getString("rounds", null), s.getString("draw", OPEN));
+        }
+        int[] points = null;
+        JsonValue p = s.get("points");
+        if (p != null && p.isArray() && p.size == 3) {
+            points = new int[] { p.getInt(0), p.getInt(1), p.getInt(2) };
+        }
+        List<String> order = null;
+        JsonValue o = s.get("order");
+        if (o != null && o.isArray()) {
+            order = new ArrayList<>();
+            for (JsonValue x = o.child; x != null; x = x.next) {
+                order.add(x.asString());
+            }
+        }
+        return new Stage(s.getString("rounds", "G"), s.getString("draw", OPEN), GROUPS,
+                Math.max(2, s.getInt("groupSize", 4)), s.getInt("legs", 2) == 1 ? 1 : 2,
+                Math.max(0, s.getInt("maxMatches", 0)), points, order, Math.max(1, s.getInt("qualify", 1)),
+                s.getString("then", null));
+    }
+
+    /** C2-12: the edition's groups stage, or null when the cup is knockout only. */
+    public Stage groupsStage() {
+        for (Stage s : stages) {
+            if (s.groups()) {
+                return s;
+            }
+        }
+        return null;
     }
 
     private static JsonValue child(JsonValue v, String key) {
@@ -345,7 +401,7 @@ public final class CupStructure {
     public String drawFor(String roundToken) {
         String kind = OPEN;
         for (Stage s : stages) {
-            if (s.rounds() != null && TieRules.roundIn(roundToken, s.rounds())) {
+            if (!s.groups() && s.rounds() != null && TieRules.roundIn(roundToken, s.rounds())) {
                 kind = s.draw() != null ? s.draw() : OPEN;
             }
         }

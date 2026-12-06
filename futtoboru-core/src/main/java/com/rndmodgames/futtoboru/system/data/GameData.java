@@ -423,7 +423,10 @@ public class GameData {
                 "qualifyingRounds", "int", "stages", "list:structure_stage", "exemptRound", "list:structure_exempt",
                 "optIn", "obj:structure_opt_in", "sources", "strs", "confidence", "enum:data_confidence",
                 "notes", "str");
-        spec("structure_stage", "rounds", "str!", "draw", "enum:draw_kind!", "notes", "str");
+        spec("structure_stage", "rounds", "str!", "draw", "enum:draw_kind!", "notes", "str",
+                // C2-12: a groups stage (sections as mini-leagues, `then` the knockout round they feed)
+                "kind", "enum:stage_kind", "groupSize", "int", "legs", "int", "maxMatches", "int", "qualify", "int",
+                "points", "nums", "order", "enums:table_order", "then", "str");
         spec("structure_exempt", "round", "str!", "level", "int", "league", "ref:competition",
                 "who", "enum:structure_who", "notes", "str");
         spec("structure_opt_in", "levels", "nums", "decline", "int", "notes", "str");
