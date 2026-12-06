@@ -183,6 +183,11 @@ public class ExpenseCalculator {
         // ECO-11: the contract terms are in the club's own money already; the rest of the week converts below
         boolean ownMoney = BookMoney.rate(club) != null;
         expenses.setPlayerWages(ownMoney ? BigDecimal.ZERO : playerWages);
+        // SCOT-PLAY-2: a strictly amateur Scottish club's expenses to its men (broken time, travel), at its policy;
+        // worked out in engine pounds like the lines above, booked in the club's own money by weekToBooks below
+        expenses.setMenExpenses(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+                com.rndmodgames.futtoboru.engine.era.AmateurExpenses.weekly(game != null ? game.getCurrentGame() : null,
+                        club, gameDate.toLocalDate()), level)); // running costs follow the price level
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match
@@ -203,12 +208,12 @@ public class ExpenseCalculator {
     }
     
     /**
-     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#secretaryOf}: the player at his own club,
+     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#topPostOf}: the player at his own club,
      * an AI club's secretary), {@code wage} ({@code secretary-wage}, CAL-01e) times the club's overhead share;
      * nothing while the post is empty (the day after a dismissal).
      */
     static BigDecimal secretaryWage(SaveGame save, Club club, BigDecimal share, BigDecimal wage) {
-        if (save == null || club == null || StaffRoles.secretaryOf(save, club) == null) {
+        if (save == null || club == null || StaffRoles.topPostOf(save, club) == null) {
             return BigDecimal.ZERO;
         }
         return scaled(wage, share);

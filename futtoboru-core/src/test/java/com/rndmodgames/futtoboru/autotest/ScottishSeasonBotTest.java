@@ -50,18 +50,35 @@ class ScottishSeasonBotTest extends BaseTest {
     // 27d3f122a5b955d0/1387 (run in a detached develop worktree with this test): England's run before May 1890 moved on
     // develop after the PACK-89 pin (1102 -> 1387 English matches to 29 Apr 1890), not with the Scottish Cup, which
     // leaves it bit-identical (it joins the game on 30 April 1890 and draws nothing before)
-    static final String ENGLAND_TO_FOUNDING = "27d3f122a5b955d0/1387";
+    // SCOT-PLAY-2 sync re-pin (was 27d3f122a5b955d0/1387): plain develop 4c7ab8ec5 alone already gives
+    // 98c22c79860e94d8/1393 (run in a detached develop worktree): the WS money merges (ECO-06/08/11, FIX-ECORATE) moved
+    // England's run before May 1890; SCOT-PLAY-2 leaves it bit-identical (the same digest on this branch)
+    static final String ENGLAND_TO_FOUNDING = "98c22c79860e94d8/1393";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
-    static final String ENGLAND_FIXTURES_1890 = "e4279acf781f85a3/320";
+    // SCOT-PLAY-2 sync re-pin (was e4279acf781f85a3/320): develop 4c7ab8ec5 alone gives 892604faf2963177/320 (WS
+    // money merges); on top of it SCOT-PLAY-2 gives 0b7831521354db92/320, on purpose: from 30 April 1890 the Scots are
+    // amateur and English AI clubs go north at the amateur rate, paying journeys and Scots' wages, so English clubs'
+    // means and squads before the 1890 elections and fixture draw differ (still 320 fixtures)
+    static final String ENGLAND_FIXTURES_1890 = "0b7831521354db92/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
     // friendlies and later results after the founding move; no FA Cup or League rule reads the Scottish Cup
-    static final String ENGLAND_TO_1891 = "41e47e89a9fb9bd5/2375";
+    // SCOT-PLAY-2 re-pin (reported only; was 41e47e89a9fb9bd5/2375): the Scots now enter under the SFA's amateur rule
+    // (DatabaseLoader.entersLater), so from 30 April 1890 their clubs pay no wages, book men's expenses, take the
+    // under-the-table lever and its verdicts, and England goes north at the amateur rate: shared streams after the
+    // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
+    // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
+    static final String ENGLAND_TO_1891 = "5ed0bfc4f33d7662/2378";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
-    static final String SCOTTISH_CUP_1891 = "d67460c1f2bbc741/36";
+    // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
+    // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
+    // ties (33 played, fewer replays)
+    // SCOT-PLAY-2 sync re-pin (was cbc0d79509064df8/33): the WS money merges moved the whole run before the founding
+    // (see ENGLAND_TO_FOUNDING), so every stream after it draws differently; 36 ties
+    static final String SCOTTISH_CUP_1891 = "ab8081e6d68ae857/36";
 
     @AfterAll
     static void finish() {

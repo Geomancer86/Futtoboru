@@ -98,7 +98,7 @@ public final class Honours {
     }
 
     /** the secretary of a club, or null */
-    private static Person secretaryOf(SaveGame game, Club club) {
+    private static Person topPostOf(SaveGame game, Club club) {
         ClubCommittee c = club == null ? null : club.getCommittee();
         return c == null ? null : CommitteeManager.person(game, c.getSecretaryId());
     }
@@ -114,13 +114,13 @@ public final class Honours {
 
     /** the club won a cup: its secretary's honour */
     public static void cupWon(SaveGame game, Club club) {
-        add(secretaryOf(game, club), yearNow(game), CUP, club == null ? null : club.getId(),
+        add(topPostOf(game, club), yearNow(game), CUP, club == null ? null : club.getId(),
                 club == null ? null : club.getName());
     }
 
     /** the club went up a division: its secretary's honour */
     public static void promoted(SaveGame game, Club club) {
-        add(secretaryOf(game, club), yearNow(game), PROMOTION, club == null ? null : club.getId(),
+        add(topPostOf(game, club), yearNow(game), PROMOTION, club == null ? null : club.getId(),
                 club == null ? null : club.getName());
     }
 

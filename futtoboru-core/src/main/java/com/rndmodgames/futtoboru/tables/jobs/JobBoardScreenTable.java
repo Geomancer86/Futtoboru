@@ -8,9 +8,9 @@ import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Gdx;
-import com.badlogic.gdx.scenes.scene2d.InputEvent;
-import com.badlogic.gdx.scenes.scene2d.InputListener;
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.ApplicationStatus;
 import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
+import com.rndmodgames.futtoboru.engine.club.RoleTitles;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubHearsay;
@@ -82,7 +83,7 @@ public class JobBoardScreenTable extends VisTable {
         this.add(Cards.heading(LanguageModLoader.getValue("job_board"), "heading")).colspan(2).left()
                 .padLeft(UiTheme.space("sm"));
         this.row();
-        this.add(Cards.prose(LanguageModLoader.getValue("jobs_secretary_only_note"), "text.secondary")).colspan(2)
+        this.add(Cards.prose(LanguageModLoader.getValue("jobs_top_post_note"), "text.secondary")).colspan(2)
                 .left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
@@ -188,7 +189,10 @@ public class JobBoardScreenTable extends VisTable {
             jobsListTable.add(divisionName).width(UiTheme.size("col.number"));
             // STARS-03 (D46): the club's standing as he hears it, in words and stars
             jobsListTable.add(standing(currentGame, observer, club)).left().width(UiTheme.size("col.label"));
-            jobsListTable.add(cut(profession.getName())).width(UiTheme.size("col.value"));
+            // MGR-03 (D73): the post by the club's rung today ("Secretary-manager" at Wolves), not a fixed word
+            VisLabel post = cut(RoleTitles.postName(currentGame, club, profession));
+            post.setName("job-post");
+            jobsListTable.add(post).width(UiTheme.size("col.value"));
             // QOL-13: the wage in words against the board, the figure after it
             String word = LanguageModLoader.getValue(JobBoardData.WAGE_KEYS[JobBoardData.wageBand(r.salaryPence(),
                     salaries)]);
@@ -209,17 +213,11 @@ public class JobBoardScreenTable extends VisTable {
                 applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
                 com.rndmodgames.futtoboru.ui.UiTooltips.tip(applyButton, "tip_ux_jobs_apply");
                 final Long jobId = job.getId();
-                applyButton.addCaptureListener(new InputListener() {
+                // MGR-03: a change listener (a click or a key press), as every other button of the game
+                applyButton.addListener(new ChangeListener() {
                     @Override
-                    public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                        return true;
-                    }
-
-                    @Override
-                    public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                        if (applyButton.isPressed()) {
-                            apply(jobId, club, profession);
-                        }
+                    public void changed(ChangeEvent event, Actor actor) {
+                        apply(jobId, club, profession);
                     }
                 });
             }
@@ -259,7 +257,8 @@ public class JobBoardScreenTable extends VisTable {
         JobApplication result = owner != null && job != null ? jobManager.applyForJob(owner, job) : null;
         if (result != null) {
             showMessage(LanguageModLoader.getValue("jobs_application_submitted"),
-                    LanguageModLoader.format("jobs_application_submitted_text", club.getName(), profession.getName()));
+                    LanguageModLoader.format("jobs_application_submitted_text", club.getName(),
+                            RoleTitles.postName(currentGame, club, profession)));
         } else {
             showMessage(LanguageModLoader.getValue("jobs_application_failed"),
                     LanguageModLoader.getValue("jobs_application_failed_text"));

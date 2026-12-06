@@ -82,6 +82,12 @@ public final class ScotchProfessors {
     static final double AI_COUNTER = 0.5;
     /** an English AI club sends a man north on a Monday this often */
     static final double AI_A_WEEK = 0.03;
+    /**
+     * SCOT-PLAY-2: the same while the Scots are strictly amateur under their body (their men earn nothing at home, so the
+     * English go north far more often: the "Scotch professors" of the period came south by the dozen each season).
+     * Placeholder (D30), tuned so a season sees several approaches (ScotchApproachRateTest), not a flood.
+     */
+    static final double AI_A_WEEK_AMATEUR = 0.08;
     /** the men an AI club looks at, and the men the screen lists */
     static final int LOOKS_AT = 5;
     public static final int LISTED = 6;
@@ -285,21 +291,52 @@ public final class ScotchProfessors {
 
     /**
      * SCOT-PLAY-1: the "why" of the warning letter: where he stands in the side, what England offers against what his
-     * club may give him (expenses only while its body is strictly amateur), and what each answer does.
+     * club may give him (expenses only while its body is strictly amateur), and what each answer does. SCOT-PLAY-2
+     * (D46): where he stands is the committee's view, in words and stars ({@link #clubView}: the club's own man, known
+     * fully, rated in his own place as the team sheet rates him), ranked by that view, never by a hidden ability; an
+     * amateur club's letter adds the expenses it pays him and its policy.
      */
     static String noticeWhy(SaveGame game, Club scot, Player p, int offered, LocalDate day) {
+        double his = clubView(p);
         int rank = 1;
-        double his = ContractTerms.ability(p);
         for (Player o : scot.getPlayers()) {
-            if (o != null && o != p && ContractTerms.ability(o) > his) {
+            if (o != null && o != p && clubView(o) > his) {
                 rank++;
             }
         }
-        String key = com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, scot, day)
-                ? "scotplay_notice_why_amateur" : "scotplay_notice_why";
+        String standing = com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                LanguageModLoader.getValue(standingKey(his)),
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.exact((float) his));
+        boolean strict = com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, scot, day);
+        String key = strict ? "scotplay2_notice_why_amateur" : "scotplay2_notice_why";
         String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(game, scot);
+        String policy = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.policyOf(game, scot);
         return LanguageModLoader.format(key, Integer.toString(rank), Integer.toString(scot.getPlayers().size()),
-                Signings.money(offered), body != null ? body : "SFA", Signings.money(JOB_PENCE));
+                Signings.money(offered), body != null ? body : "SFA", Signings.money(JOB_PENCE), standing,
+                Signings.money(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy)),
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
+    }
+
+    /** the band edges of the words on the attribute scale (as the team sheet cuts a man's rating in a place) */
+    private static final double[] VIEW_CUTS = { 7, 11, 15, 19 };
+
+    /**
+     * SCOT-PLAY-2: how his own club rates a man (the attribute scale, 3..23): his rating in his own place
+     * ({@code TeamRatings.inSlot}), the same figure its team sheet shows in words and stars; a man of no known place is
+     * rated at half-back.
+     */
+    public static double clubView(Player p) {
+        if (p == null) {
+            return 0;
+        }
+        com.rndmodgames.futtoboru.data.Position place = p.getPosition() != null ? p.getPosition()
+                : com.rndmodgames.futtoboru.data.Position.HALF_BACK;
+        return com.rndmodgames.futtoboru.engine.team.TeamRatings.inSlot(p, place);
+    }
+
+    /** @return the bundle key of the word of a {@link #clubView} value ({@code perceive_band_1..5}) */
+    static String standingKey(double view) {
+        return "perceive_band_" + com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(view, VIEW_CUTS);
     }
 
     /**
@@ -395,13 +432,15 @@ public final class ScotchProfessors {
     static void aiApproaches(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate day = now.toLocalDate();
         int season = CandidatePools.poolSeason(game, day);
+        double rate = com.rndmodgames.futtoboru.engine.era.Amateurism.strictCountry(SCOTLAND, day) ? AI_A_WEEK_AMATEUR
+                : AI_A_WEEK; // SCOT-PLAY-2
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null || !isEnglishClub(club) || Shortlists.isHuman(game, club)
                     || openCount(game, club) > 0) {
                 continue;
             }
             RandomSource rng = root.fork("scotpro:ai:" + CandidateSources.clubKey(club) + ":" + day);
-            if (rng.nextDouble() >= AI_A_WEEK) {
+            if (rng.nextDouble() >= rate) {
                 continue;
             }
             ContractBand band = ContractManager.bandOf(game, club, season);
@@ -459,6 +498,8 @@ public final class ScotchProfessors {
             a.setPlea(true);
             fearChance += PLEA_FEAR;
         }
+        // SCOT-PLAY-2: men paid generous expenses are content at home; men kept to true travel listen to England
+        fearChance += com.rndmodgames.futtoboru.engine.era.AmateurExpenses.fearShift(game, scot, now.toLocalDate());
         String name = CandidateSources.name(p.getPerson());
         String body;
         if (fear < fearChance) {

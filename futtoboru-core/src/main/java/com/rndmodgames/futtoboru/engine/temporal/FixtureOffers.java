@@ -76,7 +76,8 @@ public final class FixtureOffers {
         match.setHomeClubId(fromHome ? from.getId() : to.getId());
         match.setAwayClubId(fromHome ? to.getId() : from.getId());
         match.setProposeDateTime(game.getGameDate());
-        match.setMatchDateTime(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
+        match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(fromHome ? from : to,
+                day)); // ECO-14: AI offers light a weekday friendly the same way
         match.setIsProposed(true);
         match.setIsAccepted(false);
         match.setFriendlyTerms(terms);

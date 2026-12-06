@@ -88,7 +88,9 @@ pipeline {
     triggers {
         // INF-WIN (producer 6 Dec): "Futtoboru Windows" is nightly only (the cron below); polling it every 15 min
         // re-ran the fast tier on the TOSHIBA laptop for each develop commit, red for 36 builds (heap), 12 min each
-        pollSCM((env.BRANCH_NAME || env.JOB_NAME == 'Futtoboru Windows') ? '' : 'H/15 * * * *')
+        // INF-NIGHTLY (producer 6 Dec): "do all the dev and less testing on Jenkins": no per-commit polling on any job;
+        // develop is checked by the nightly cron below (lanes still run their own tests + the nine guards before push)
+        pollSCM('')
         // GATE-01 / INF-03: the daily verdict on develop, early morning (TimerTrigger cause -> tier daily)
         cron(env.BRANCH_NAME ? '' : 'H 3 * * *')
     }

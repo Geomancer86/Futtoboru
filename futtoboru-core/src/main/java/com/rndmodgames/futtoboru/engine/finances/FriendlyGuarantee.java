@@ -37,6 +37,7 @@ public final class FriendlyGuarantee {
                 : ClubEconomies.of(game, away, match.getMatchDateTime().toLocalDate())
                         .visitorsTake(match.getMatchRevenue());
         match.setGuarantee(amount);
+        com.rndmodgames.futtoboru.engine.grounds.Floodlights.bookNight(match, home); // ECO-14: a floodlit night, once
         if (amount.signum() <= 0) {
             return amount;
         }

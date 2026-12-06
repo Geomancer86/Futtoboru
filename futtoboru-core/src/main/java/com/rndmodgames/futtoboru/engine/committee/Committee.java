@@ -202,7 +202,24 @@ public final class Committee {
                 no++;
             }
         }
-        return new WageDecision(yes > no, true, yes, no, band, shortOfMoney, men);
+        return new WageDecision(carried(members, yes, no, mood), true, yes, no, band, shortOfMoney, men);
+    }
+
+    /**
+     * MGR-04: a majority carries the vote; on a tie the chairman (the president, under every kind of body) gives his
+     * casting vote the way he voted. A body with no chairman leaves a tie lost, as before.
+     */
+    static boolean carried(List<CommitteeMember> members, int yes, int no, double mood) {
+        if (yes != no) {
+            return yes > no;
+        }
+        CommitteeMember chair = CommitteeBodies.chair(members);
+        return chair != null && chair.getGenerosity() + mood >= 0.5;
+    }
+
+    /** MGR-04: true when the vote was tied and the chairman's casting vote decided it. */
+    public static boolean castingVote(WageDecision d) {
+        return d != null && d.voted() && d.yes() > 0 && d.yes() == d.no();
     }
 
     /**

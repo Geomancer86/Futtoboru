@@ -260,10 +260,10 @@ public final class Shortlists {
      * {@code as} sets (e.g. {@code ClubExpenses::setMatchdayExpenses}): off the balance, into the season's and month's
      * expenditure, and as a {@link #ONE_OFF} record in the expense history, so every balance move has its record.
      */
-    public static void pay(Club club, BigDecimal booked, LocalDateTime now,
+    public static ClubExpenses pay(Club club, BigDecimal booked, LocalDateTime now,
             java.util.function.BiConsumer<ClubExpenses, BigDecimal> as) {
         if (club == null || booked == null || booked.signum() <= 0) {
-            return;
+            return null;
         }
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         as.accept(e, booked);
@@ -273,6 +273,7 @@ public final class Shortlists {
         club.setClubBalance(balance.subtract(booked));
         club.setSeasonExpenditure(club.getSeasonExpenditure().add(booked));
         club.setMonthExpenditure(club.getMonthExpenditure().add(booked));
+        return e;
     }
 
     /**
@@ -309,9 +310,9 @@ public final class Shortlists {
      * FIX-ECOSEASON (D31): {@link #receive} of money already in the club's own money (book money): onto the balance,
      * into the season's and month's income, and as a {@link #ONE_OFF} record ({@code otherIncome}).
      */
-    public static void receiveBooks(Club club, BigDecimal money, LocalDateTime now, String tag) {
+    public static ClubExpenses receiveBooks(Club club, BigDecimal money, LocalDateTime now, String tag) {
         if (club == null || money == null || money.signum() <= 0) {
-            return;
+            return null;
         }
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         e.setOtherIncome(money);
@@ -322,5 +323,6 @@ public final class Shortlists {
         club.setClubBalance(balance.add(money));
         club.setSeasonIncome(club.getSeasonIncome().add(money));
         club.setMonthIncome(club.getMonthIncome().add(money));
+        return e;
     }
 }

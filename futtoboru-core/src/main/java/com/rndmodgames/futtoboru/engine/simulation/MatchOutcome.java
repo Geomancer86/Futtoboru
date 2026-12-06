@@ -41,7 +41,21 @@ public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerId
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
         String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
         List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
-        List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions) {
+        List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions, List<Long> subsRefused) {
+
+    /**
+     * SUB-03: with the substitutions, nobody's substitute refused. FIX-UI65: {@code subsRefused} names the men (both
+     * sides) whose substitute at the interval the foreigners-per-sheet limit refused (FIX-QUOTA2), for the report.
+     */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
+            List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile, toss, penalties,
+                substitutions, null);
+    }
 
     /** MATCH-05: with penalty kicks, no substitutions. */
     public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
@@ -143,6 +157,7 @@ public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerId
         homeGoalMinutes = homeGoalMinutes == null ? List.of() : List.copyOf(homeGoalMinutes);
         penalties = penalties == null ? List.of() : List.copyOf(penalties);
         substitutions = substitutions == null ? List.of() : List.copyOf(substitutions);
+        subsRefused = subsRefused == null ? List.of() : List.copyOf(subsRefused);
         awayGoalMinutes = awayGoalMinutes == null ? List.of() : List.copyOf(awayGoalMinutes);
         if ((!homeGoalMinutes.isEmpty() && homeGoalMinutes.size() != homeGoals)
                 || (!awayGoalMinutes.isEmpty() && awayGoalMinutes.size() != awayGoals)) {

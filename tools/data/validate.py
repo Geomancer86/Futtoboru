@@ -171,6 +171,7 @@ TRANSFER_SYSTEMS = {"FREE", "RETAIN_1893", "RETAIN_1963", "PASE", "LIFE_CONTRACT
 AMATEUR_STATUSES = {"NONE", "STRICT", "STATE"}
 FOREIGN_IMPORTS = {"OPEN", "RESIDENCY", "QUOTA", "CLOSED"}
 FOREIGN_COUNTS = {"citizen", "oriundo", "colonial", "home-nations"}
+EXIT_ALLOWED = {"OPEN", "AGE", "NONE"}  # TRF-10
 CURRENCY_DISPLAYS = {"sd", "decimal"}  # ECO-01: £sd (pounds, shillings, pence) or a decimal money
 # ECO-02 (ECONOMY_1965 §2.3): what a rate is quoted against, the money's regime, its market (same lists as GameData)
 # ECO-03: `gold-premium` is a paper money per its own country's gold coin (`gold-coin`, Argentina's gold peso), the
@@ -247,7 +248,8 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "paper_masthead_scale": PAPER_SCALES, "paper_align": PAPER_ALIGNS, "paper_headings": PAPER_HEADINGS,
          "league_detail": DETAIL_WORDS, "detail_scope": DETAIL_SCOPES, "detail_levels": DETAIL_LEVELS,
          "country_calendar": COUNTRY_CALENDARS, "transfer_system": TRANSFER_SYSTEMS,
-         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS}
+         "amateur_status": AMATEUR_STATUSES, "foreign_import": FOREIGN_IMPORTS, "foreign_count": FOREIGN_COUNTS,
+         "exit_allowed": EXIT_ALLOWED}
 SPECS = {
     # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
     "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
@@ -695,6 +697,11 @@ SPECS = {
                         # TRF-08: the signing-on limit in pounds (absent = no such term, 0 = no limit) and the
                         # man's share of a transfer fee (0-1)
                         "signingOnMax": ("num", False), "playerShare": ("num", False),
+                        # TRF-10: may a man of this body sign abroad (AGE with exitAge); a body outside FIFA
+                        "exitAllowed": ("enum:exit_allowed", False), "exitAge": ("int", False),
+                        "outsideFifa": ("bool", False),
+                        # TRF-12: the most foreign players a club may field in one team sheet (absent = no limit)
+                        "foreignOnField": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -875,6 +882,151 @@ SPECS.update({
                            "perAssociation": ("int", False), "stage": ("str", False), "count": ("int", False),
                            "clubs": ("refs:club", False), "notes": ("str", False)},
 })
+
+# MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
+# GameData (Ladder.check). Data only: nothing in the game reads it yet (MGR-02 does).
+LADDER_RUNGS = ("secretary", "secretary-manager", "manager")          # in rank order
+LADDER_POSTS = {"trainer", "coach", "assistant-manager", "physio", "scout", "chief-scout", "youth-coach"}
+LADDER_POWERS = {"select", "tactics", "train", "sign", "fee", "staff", "retained-list", "ground", "appoint"}
+POWER_HOLDERS = {"committee", "chairman", "top-post", "captain", "trainer", "coach"}
+ENUMS.update({"ladder_rung": set(LADDER_RUNGS), "ladder_post": LADDER_POSTS, "ladder_power": LADDER_POWERS,
+              "power_holder": POWER_HOLDERS})
+LADDER_SPECS = {"role_ladder", "ladder_rung", "ladder_country"}
+# MGR-04 (MANAGER_CAREER §2.2): the kinds of a club's governing body, dated per country in `bodies`
+LADDER_BODIES = {"members-committee", "board", "comision-directiva"}
+SPECS.update({
+    "role_ladder": {"id": ("str", True), "rungs": ("list:ladder_rung", False), "posts": ("list:ladder_post", False),
+                    "countries": ("list:ladder_country", False), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    "ladder_rung": {"id": ("enum:ladder_rung", True), "rank": ("int", True), "name": ("str", True),
+                    "powers": ("list:ladder_power", True), "notes": ("str", False)},
+    "ladder_power": {"power": ("enum:ladder_power", True), "holder": ("enum:power_holder", True),
+                     "or": ("enum:power_holder", False), "proposer": ("enum:power_holder", False),
+                     "notes": ("str", False)},
+    "ladder_post": {"id": ("enum:ladder_post", True), "name": ("str", True), "coveredBy": ("enum:ladder_post", False),
+                    "notes": ("str", False)},
+    "ladder_country": {"country": ("ref:country", True), "rungs": ("list:ladder_step", True),
+                       "posts": ("list:ladder_step", False), "labels": ("list:ladder_label", True),
+                       "clubs": ("list:ladder_club", False), "bodies": ("list:ladder_step", False),
+                       "notes": ("str", False)},
+    # MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
+    "ladder_club": {"club": ("ref:club", True), "rungs": ("list:ladder_step", True),
+                    "select": ("enum:power_holder", False), "notes": ("str", False)},
+    "ladder_step": {"of": ("str", True), "from": ("date", True), "confidence": ("enum:data_confidence", True),
+                    "sources": ("strs", True), "notes": ("str", False)},
+    "ladder_label": {"of": ("str", True), "label": ("str", True), "native": ("str", False), "from": ("date", False),
+                     "notes": ("str", False)},
+})
+
+
+def check_role_ladder(rec: dict, spec_name: str, where: str, rep: Report):
+    """MGR-01: what the field specs of the role ladder can't say (same checks in GameData, Ladder.check)."""
+    def items(field):
+        return [(i, x) for i, x in enumerate(rec.get(field) or []) if isinstance(x, dict)] \
+            if isinstance(rec.get(field), list) else []
+
+    if spec_name == "role_ladder":
+        seen_rungs, seen_ranks, seen_posts, seen_countries = set(), set(), set(), set()
+        for i, r in items("rungs"):
+            if r.get("id") in seen_rungs:
+                rep.error(f"{where}.rungs[{i}]", f"rung `{r.get('id')}` listed twice")
+            if r.get("rank") in seen_ranks:
+                rep.error(f"{where}.rungs[{i}]", f"rank {r.get('rank')} listed twice")
+            seen_rungs.add(r.get("id"))
+            seen_ranks.add(r.get("rank"))
+        for i, p in items("posts"):
+            if p.get("id") in seen_posts:
+                rep.error(f"{where}.posts[{i}]", f"post `{p.get('id')}` listed twice")
+            seen_posts.add(p.get("id"))
+            if p.get("coveredBy") == p.get("id"):
+                rep.error(f"{where}.posts[{i}]", f"post `{p.get('id')}` covers itself")
+        for i, c in items("countries"):
+            if c.get("country") in seen_countries:
+                rep.error(f"{where}.countries[{i}]", f"country `{c.get('country')}` listed twice")
+            seen_countries.add(c.get("country"))
+        if isinstance(rec.get("sources"), list) and not rec["sources"] and rec.get("confidence") not in UNSOURCED_OK:
+            rep.error(f"{where}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+    elif spec_name == "ladder_rung":
+        if is_int(rec.get("rank")) and rec["rank"] < 1:
+            rep.error(f"{where}.rank", f"{rec['rank']} must be 1 or more")
+        powers = [p.get("power") for _, p in items("powers")]
+        for p in sorted(LADDER_POWERS):
+            n = powers.count(p)
+            if n == 0:
+                rep.error(f"{where}.powers", f"rung `{rec.get('id')}` has no holder for power `{p}`")
+            elif n > 1:
+                rep.error(f"{where}.powers", f"power `{p}` listed {n} times")
+    elif spec_name == "ladder_country":
+        steps = {}
+        for field, allowed in (("rungs", set(LADDER_RUNGS)), ("posts", LADDER_POSTS)):
+            for i, s in items(field):
+                w = f"{where}.{field}[{i}]"
+                of = s.get("of")
+                if of not in allowed:
+                    rep.error(f"{w}.of", f"`{of}` is not one of {sorted(allowed)}")
+                elif of in steps:
+                    rep.error(f"{w}.of", f"`{of}` listed twice")
+                else:
+                    steps[of] = s.get("from")
+                if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
+                    rep.error(f"{w}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+        bodies = set()
+        for i, s in items("bodies"):
+            w = f"{where}.bodies[{i}]"
+            of = s.get("of")
+            if of not in LADDER_BODIES:
+                rep.error(f"{w}.of", f"`{of}` is not one of {sorted(LADDER_BODIES)}")
+            elif of in bodies:
+                rep.error(f"{w}.of", f"`{of}` listed twice")
+            bodies.add(of)
+            if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
+                rep.error(f"{w}.sources", "empty (only an `estimate` or `placeholder` may have no source)")
+        if "secretary" not in steps:
+            rep.error(f"{where}.rungs", "needs the `secretary` rung (the base of the ladder)")
+        held = [r for r in LADDER_RUNGS if r in steps]
+        for lower, upper in zip(held, held[1:]):
+            if date_key(steps[upper]) < date_key(steps[lower]):
+                rep.error(f"{where}.rungs", f"`{upper}` ({steps[upper]}) comes before `{lower}` ({steps[lower]})")
+        labelled = set()
+        for i, lab in items("labels"):
+            of = lab.get("of")
+            if of not in set(LADDER_RUNGS) | LADDER_POSTS:
+                rep.error(f"{where}.labels[{i}].of", f"`{of}` is not a rung or a post")
+            key = (of, lab.get("from"))
+            if key in labelled:
+                rep.error(f"{where}.labels[{i}]", f"`{of}` labelled twice from the same date")
+            labelled.add(key)
+        for r in held:
+            if not any(of == r and frm is None for of, frm in labelled):
+                rep.error(f"{where}.labels", f"rung `{r}` has no undated label")
+        seen_clubs = set()
+        for i, c in items("clubs"):
+            w = f"{where}.clubs[{i}]"
+            if c.get("club") in seen_clubs:
+                rep.error(w, f"club `{c.get('club')}` listed twice")
+            seen_clubs.add(c.get("club"))
+            if c.get("select") not in (None, "committee", "top-post"):
+                rep.error(f"{w}.select", f"`{c.get('select')}` is not `committee` or `top-post`")
+            mine = {}
+            for j, s in ((j, s) for j, s in enumerate(c.get("rungs") or []) if isinstance(s, dict)):
+                of = s.get("of")
+                if of not in set(LADDER_RUNGS):
+                    rep.error(f"{w}.rungs[{j}].of", f"`{of}` is not one of {list(LADDER_RUNGS)}")
+                    continue
+                if of in mine:
+                    rep.error(f"{w}.rungs[{j}].of", f"`{of}` listed twice")
+                    continue
+                mine[of] = s.get("from")
+                if of not in steps:
+                    rep.error(f"{w}.rungs[{j}].of", f"the country has no `{of}` rung")
+                elif date_key(s.get("from")) < date_key(steps[of]):
+                    rep.error(f"{w}.rungs[{j}].from", f"{s.get('from')} is before the country's `{of}` ({steps[of]})")
+                if isinstance(s.get("sources"), list) and not s["sources"] and s.get("confidence") not in UNSOURCED_OK:
+                    rep.error(f"{w}.rungs[{j}].sources", "empty (only an `estimate` or `placeholder` may have no source)")
+            own = [r for r in LADDER_RUNGS if r in mine]
+            for lower, upper in zip(own, own[1:]):
+                if date_key(mine[upper]) < date_key(mine[lower]):
+                    rep.error(f"{w}.rungs", f"`{upper}` ({mine[upper]}) comes before `{lower}` ({mine[lower]})")
 PACK_FILES = {
     "continents.json": ("continent", "continent"), "countries.json": ("country", "country"),
     "professions.json": ("profession", "profession"), "occupations.json": ("occupation", "occupation"),
@@ -926,6 +1078,8 @@ PACK_FILES = {
     "officials.json": ("match_official", "match-official"), "official_seasons.json": ("official_season", "official-season"),
     # C2-01 (D73): data only, nothing reads them yet
     "pyramids.json": ("pyramid", "pyramid"), "qualification.json": ("qualification", None),
+    # MGR-01 (D73): data only, nothing reads it yet
+    "roles/ladder.json": ("role_ladder", None),
 }
 # a pack file that is gone for good, and where its records went (same list in GameData)
 RETIRED_FILES = {
@@ -1394,6 +1548,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             check_country_dates(rec, where, rep)
     elif spec_name in COMPETITIONS_V2_SPECS:
         check_competitions_v2(rec, spec_name, where, rep)
+    elif spec_name in LADDER_SPECS:
+        check_role_ladder(rec, spec_name, where, rep)
     elif spec_name in ("institution", "match_official"):
         check_link_sources(rec, where, rep)
     elif spec_name == "official_season":
@@ -2116,6 +2272,10 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
             rep.error(f"{w}.signingOnMax", "must not be negative")
         if is_num(r.get("playerShare")) and not 0 <= r["playerShare"] <= 1:
             rep.error(f"{w}.playerShare", "must be from 0 to 1")
+        if (r.get("exitAllowed") == "AGE") != ("exitAge" in r):  # TRF-10
+            rep.error(f"{w}.exitAge", "is given with AGE, and only then")
+        if isinstance(r.get("foreignOnField"), int) and r["foreignOnField"] < 0:  # TRF-12
+            rep.error(f"{w}.foreignOnField", "must not be negative")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")

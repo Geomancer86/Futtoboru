@@ -133,6 +133,16 @@ public class WrapLabel extends VisLabel {
         }
     }
 
+    /**
+     * FIX-UI65: the narrowest a wrapped label's cell may go. Put it after a cell's fixed width
+     * ({@code .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())}): the label still reads at that width
+     * where there is room, and narrows with the window instead of pinning the screen wider than the content panel,
+     * which clips what is wider (U-21) and so hides the overflow from a test of the whole game.
+     */
+    public static float narrowest() {
+        return floor();
+    }
+
     private static float cap() {
         return token("text.wrap", DEFAULT_MAX);
     }

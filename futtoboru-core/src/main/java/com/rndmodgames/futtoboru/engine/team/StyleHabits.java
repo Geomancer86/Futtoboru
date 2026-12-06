@@ -46,7 +46,7 @@ public final class StyleHabits {
     }
 
     /** @return the secretary of a club, or null: the player when he sits there, else the post's holder */
-    public static Person secretaryOf(SaveGame game, Club club) {
+    public static Person topPostOf(SaveGame game, Club club) {
         if (game == null || club == null || club.getId() == null) {
             return null;
         }
@@ -72,7 +72,7 @@ public final class StyleHabits {
      * match it was in force, the win's bonus in) and the styles not played fade by one match.
      */
     public static void played(SaveGame game, Club club, Map<String, Double> weights) {
-        Person man = secretaryOf(game, club);
+        Person man = topPostOf(game, club);
         if (man == null || weights == null || weights.isEmpty()) {
             return;
         }

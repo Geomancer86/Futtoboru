@@ -20,7 +20,7 @@ import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
-import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -201,7 +201,7 @@ public final class Spirits {
         ContractBand band = bandOf(game, club, today.toLocalDate());
         // CAREER-08: his men's view of the secretary softens or sharpens a defeat (1 for a man of neutral standing)
         double lossFactor = com.rndmodgames.futtoboru.engine.career.DressingRoom
-                .lossFactor(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club));
+                .lossFactor(com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club));
         // MD-01d: the word before each match of the week, once per match (the eleven heard it)
         Map<Match, Double> words = new java.util.IdentityHashMap<>();
         if (club.getPlayedMatches() != null) {

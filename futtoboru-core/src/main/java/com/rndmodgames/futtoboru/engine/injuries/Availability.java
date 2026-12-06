@@ -39,7 +39,12 @@ public final class Availability {
          * TRF-06: signed after the competition's transfer deadline: may not play in it this season. Match-scoped
          * ({@code TransferDeadline}): {@link Availability#of} never returns it; the team sheet asks per match.
          */
-        DEADLINE("availability_deadline");
+        DEADLINE("availability_deadline"),
+        /**
+         * TRF-12: a foreign man the rules keep out of the match (residency not yet run, or the sheet already holds the
+         * foreigners its body allows). Match-scoped ({@code ForeignSheet}): {@link Availability#of} never returns it.
+         */
+        FOREIGN("availability_foreign");
 
         private final String labelKey;
 

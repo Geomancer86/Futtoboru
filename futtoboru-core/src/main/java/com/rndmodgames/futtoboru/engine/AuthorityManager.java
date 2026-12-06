@@ -1426,7 +1426,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     }
 
     private static boolean isReplay(Match m) {
-        return m.getBracketPath() != null && m.getBracketPath().endsWith("R");
+        return com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m); // C2-10: a replay or second leg
     }
 
     /**

@@ -32,7 +32,7 @@ public final class MakeupKnown {
             return Perception.MATCH_MINUTES * matchesPlayed(mine, p) >= ENOUGH_MINUTES;
         }
         float most = 0;
-        for (Person judge : new Person[] { StaffRoles.trainerOf(game, mine), StaffRoles.secretaryOf(game, mine) }) {
+        for (Person judge : new Person[] { StaffRoles.trainerOf(game, mine), StaffRoles.topPostOf(game, mine) }) {
             if (judge != null && judge.getId() != null) {
                 Knowledge k = game.knowledgeOf(Observers.personKey(judge), p.getId(), false);
                 most = Math.max(most, k != null ? k.getMinutes() : 0f);

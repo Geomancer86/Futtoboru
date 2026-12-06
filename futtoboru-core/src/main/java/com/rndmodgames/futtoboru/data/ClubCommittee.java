@@ -92,6 +92,12 @@ public class ClubCommittee implements Serializable {
     /** GRD-03b: the limited company, null for a members' club (optional in saves). */
     private LimitedCompany company;
 
+    /**
+     * MGR-04 (MANAGER_CAREER §2.2): members-committee, board or comision-directiva; set when the committee is seated,
+     * null in older saves (read as the country's default on the day, {@code CommitteeBodies.kindOf}).
+     */
+    private String kind;
+
     /** PRESS-01: the club's standing with each paper, null until the first statement (optional in saves). */
     private PressBook press;
 
@@ -402,6 +408,15 @@ public class ClubCommittee implements Serializable {
 
     public LimitedCompany getCompany() {
         return company;
+    }
+
+    /** MGR-04: the body's kind ({@code CommitteeBodies}), null = the country's default on the day (optional in saves). */
+    public String getKind() {
+        return kind;
+    }
+
+    public void setKind(String kind) {
+        this.kind = kind;
     }
 
     public void setCompany(LimitedCompany company) {

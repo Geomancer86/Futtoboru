@@ -110,6 +110,10 @@ public class FinancesScreenTable extends VisTable {
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
         this.add(travelPolicyCard(club)).left().growX().pad(gap).row(); // TRAVEL-01
+        VisTable menExpenses = menExpensesCard(club); // SCOT-PLAY-2: a strictly amateur Scottish club only
+        if (menExpenses != null) {
+            this.add(menExpenses).left().growX().pad(gap).row();
+        }
 
         // ======================================== INCOME
         section(LanguageModLoader.getValue("finances_income_season"));
@@ -209,6 +213,10 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_interest"), breakdown.interest);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages);
+        if (breakdown.menExpenses.signum() != 0 || menExpensesApply(club)) { // SCOT-PLAY-2: amateur Scots' expenses
+            displayExpenseRow(expenses, LanguageModLoader.getValue("scotplay2_finances_men_expenses"),
+                    breakdown.menExpenses);
+        }
         // FIX-INCOME (bug 8): the journeys and the friendly guarantees paid were in the season's expenditure but in
         // no row; whatever else the club booked shows as its own line, so the rows add up to the total
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel);
@@ -368,6 +376,85 @@ public class FinancesScreenTable extends VisTable {
         hint.setColor(UiTheme.color("text.secondary"));
         card.add(hint).left().growX().padLeft(UiTheme.space("sm"));
         return card;
+    }
+
+    /** SCOT-PLAY-2: names of the men's expenses card, its why line and its two choices, for the layout test */
+    public static final String MEN_EXPENSES_NAME = "finance-men-expenses";
+    public static final String MEN_EXPENSES_WHY = "finance-men-expenses-why";
+    public static final String MEN_EXPENSES_STRICT = "finance-expenses-strict";
+    public static final String MEN_EXPENSES_GENEROUS = "finance-expenses-generous";
+
+    /** SCOT-PLAY-2: true when the club pays its men expenses under a strictly amateur body today */
+    private boolean menExpensesApply(Club club) {
+        return currentGame != null && currentGame.getGameDate() != null
+                && com.rndmodgames.futtoboru.engine.era.AmateurExpenses.applies(currentGame, club,
+                        currentGame.getGameDate().toLocalDate());
+    }
+
+    /**
+     * SCOT-PLAY-2: what the club pays its men in "expenses" while its body allows no wages, why, and the choice:
+     * true travel only (cheap; the men grumble and England tempts them more) or lost time paid generously (dear; the
+     * men are content and refuse English offers more often). Null for any other club.
+     */
+    private VisTable menExpensesCard(Club club) {
+        if (!menExpensesApply(club)) {
+            return null;
+        }
+        String policy = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.policyOf(currentGame, club);
+        int men = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.menPaid(club);
+        int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
+        BigDecimal week = BigDecimal.valueOf((long) perMan * men).divide(BigDecimal.valueOf(240), 2,
+                java.math.RoundingMode.HALF_UP);
+        String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(currentGame, club);
+        VisTable card = Cards.card();
+        card.setName(MEN_EXPENSES_NAME);
+        Cards.section(card, LanguageModLoader.getValue("scotplay2_expenses_heading"), 2);
+        // ECO-06: the amounts are worked out in engine pounds and shown in the club's own money
+        VisLabel why = new WrapLabel(LanguageModLoader.format("scotplay2_expenses_why",
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)),
+                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
+                GameFormat.integer(men),
+                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)),
+                body != null ? body : "SFA")
+                + " " + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
+        why.setWrap(true);
+        why.setColor(UiTheme.color("text.secondary"));
+        why.setName(MEN_EXPENSES_WHY);
+        card.add(why).left().growX().colspan(2).row();
+        VisTable buttons = new VisTable(true);
+        buttons.add(policyButton(club, com.rndmodgames.futtoboru.engine.era.AmateurExpenses.STRICT, policy,
+                MEN_EXPENSES_STRICT, "scotplay2_expenses_strict",
+                "scotplay2_expenses_strict_tip")).left();
+        buttons.add(policyButton(club, com.rndmodgames.futtoboru.engine.era.AmateurExpenses.GENEROUS, policy,
+                MEN_EXPENSES_GENEROUS, "scotplay2_expenses_generous",
+                "scotplay2_expenses_generous_tip")).left();
+        card.add(buttons).left().colspan(2).row();
+        return card;
+    }
+
+    private com.kotcrab.vis.ui.widget.VisTextButton policyButton(Club club, String policy, String current, String name,
+            String key, String tipKey) {
+        int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
+        com.kotcrab.vis.ui.widget.VisTextButton button = new com.kotcrab.vis.ui.widget.VisTextButton(
+                LanguageModLoader.format(key, Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan)))));
+        button.setName(name);
+        button.setDisabled(policy.equals(current));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tipKey);
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (button.isDisabled()) {
+                    return;
+                }
+                com.rndmodgames.futtoboru.engine.era.AmateurExpenses.choose(currentGame, club, policy);
+                updateDynamicComponents();
+            }
+        });
+        return button;
+    }
+
+    private static BigDecimal pence(int pence) {
+        return BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4, java.math.RoundingMode.HALF_UP);
     }
 
     /** FIN-02: how long the money lasts at this rate, and the last weeks' balances */
@@ -782,9 +869,10 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal otherExpenses = BigDecimal.ZERO;
         BigDecimal interest = BigDecimal.ZERO;
         BigDecimal travel = BigDecimal.ZERO;
+        BigDecimal menExpenses = BigDecimal.ZERO;
         
         BigDecimal getTotal() {
-            return playerWages.add(staffWages)
+            return playerWages.add(menExpenses).add(staffWages)
                              .add(secretaryWage)
                              .add(stadiumMaintenance)
                              .add(pitchMaintenance)
@@ -826,6 +914,7 @@ public class FinancesScreenTable extends VisTable {
                 breakdown.otherExpenses = breakdown.otherExpenses.add(expense.getOtherExpenses());
                 breakdown.interest = breakdown.interest.add(expense.getInterestExpenses());
                 breakdown.travel = breakdown.travel.add(nz(expense.getTravelExpenses()));
+                breakdown.menExpenses = breakdown.menExpenses.add(expense.getMenExpenses());
             }
         }
         

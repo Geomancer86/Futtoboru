@@ -113,10 +113,23 @@ public final class CareerCurrency {
         boolean spanish = in != null && "es".equals(in.getLanguage());
         Locale marks = spanish ? new Locale("es", "ES") : Locale.UK;
         String digits = new DecimalFormat("#,##0.00", DecimalFormatSymbols.getInstance(marks)).format(local.abs());
-        String symbol = currency.symbol() == null || currency.symbol().isEmpty() ? ""
-                : currency.symbol() + (spanish ? " " : "");
-        String code = currency.code() == null || currency.code().isEmpty() ? "" : " " + currency.code();
+        // ECO-09: after a redenomination the career club's books are in the new money ("$a" from 1970, not "m$n")
+        Currencies.Money book = bookMoney(currency);
+        String sym = book != null ? book.symbol() : currency.symbol();
+        String codeText = book != null && book.code() != null ? book.code() : currency.code();
+        String symbol = sym == null || sym.isEmpty() ? "" : sym + (spanish ? " " : "");
+        String code = codeText == null || codeText.isEmpty() ? "" : " " + codeText;
         return (local.signum() < 0 ? "-" : "") + symbol + digits + code;
+    }
+
+    /** ECO-09: the career club's book money (currencies.json) when {@code currency} is its country's, else null */
+    private static Currencies.Money bookMoney(Currency currency) {
+        Club club = club();
+        if (club == null || club.getBookCurrency() == null || Amount.GBP.equals(club.getBookCurrency())
+                || club.getCountry() == null || !currency.equals(club.getCountry().getCurrency())) {
+            return null;
+        }
+        return Currencies.table().get(club.getBookCurrency());
     }
 
     /**

@@ -150,6 +150,29 @@ public final class TeamSheets {
     }
 
     /**
+     * FIX-QUOTA: the editor's Auto-pick for {@code match} (null: as {@link #autoPick(Club)}): never more foreigners
+     * than the match's rule allows, nor a man its residency rule keeps out ({@code ForeignSheet}).
+     */
+    public static void autoPick(Club club, SaveGame game, Match match) {
+        autoPick(club);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+    }
+
+    /** FIX-QUOTA: {@link #applyMode(Club, com.rndmodgames.futtoboru.data.SelectionMode)} within the match's foreign rules. */
+    public static void applyMode(Club club, com.rndmodgames.futtoboru.data.SelectionMode mode, SaveGame game,
+            Match match) {
+        applyMode(club, mode);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+    }
+
+    /** FIX-QUOTA: {@link #bestSuggestion(Club)} within the foreign rules of {@code match} (null: no rule read). */
+    public static TeamSheet bestSuggestion(Club club, SaveGame game, Match match) {
+        TeamSheet suggestion = bestSuggestion(club);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(suggestion, club, game, match);
+        return suggestion;
+    }
+
+    /**
      * The sheet a side will play {@code match} with, as it stands now (the Match Preview): the frozen one once
      * played; for the player's club its standing sheet as it is (still editable); for an AI club the pick it makes
      * at kick-off (same seed, same pick while the squad does not change).
@@ -181,9 +204,12 @@ public final class TeamSheets {
         CommitteeNight.apply(frozen, change);
         // TRF-06: a man signed after the competition's transfer deadline may not play in it this season (every club)
         com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforce(frozen, match, club, game);
+        // TRF-12: residency and foreigners per sheet (every club alike, D31; nothing read before a rule)
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.enforce(frozen, match, club, game);
         // SUB-01: the bench the era names (rules.substitutesNamed; none before 1965), frozen with the eleven
         Bench.freeze(frozen, match, club, game);
         com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.enforceBench(frozen, match, club, game);
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.enforceBench(frozen, match, club, game);
         // MATCH-05: under the 1891 laws the sheet names its penalty man: the one chosen when he plays, else the best
         // by attributes (every club by the same rule, D31); nothing is named before the laws have the kick
         LocalDateTime day = match.getMatchDateTime() != null ? match.getMatchDateTime()
@@ -379,14 +405,25 @@ public final class TeamSheets {
         java.util.Set<Long> barred = game != null
                 ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, match)
                 : java.util.Collections.emptySet();
+        // TRF-12: men the foreign rules kept out (residency, foreigners beyond the sheet's limit)
+        java.util.Set<Long> foreign = game != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
+        List<Integer> overQuota = game != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.overQuota(standing, club, game, match)
+                : java.util.Collections.emptyList();
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player was = standing.getPlayerId(s) != null ? squad.get(standing.getPlayerId(s)) : null;
             boolean deadline = was != null && isAvailable(was) && barred.contains(was.getId());
-            if (was == null || (isAvailable(was) && !deadline) || was.getId().equals(frozen.getPlayerId(s))) {
+            boolean foreignOut = was != null && isAvailable(was) && !deadline
+                    && (foreign.contains(was.getId()) || overQuota.contains(s));
+            if (was == null || (isAvailable(was) && !deadline && !foreignOut)
+                    || was.getId().equals(frozen.getPlayerId(s))) {
                 continue;
             }
             Player in = frozen.getPlayerId(s) != null ? squad.get(frozen.getPlayerId(s)) : null;
-            out.add(new Swap(s, was, deadline ? Availability.Reason.DEADLINE : reasonOut(was), in));
+            out.add(new Swap(s, was, deadline ? Availability.Reason.DEADLINE
+                    : foreignOut ? Availability.Reason.FOREIGN : reasonOut(was), in));
         }
         return out;
     }
@@ -522,6 +559,13 @@ public final class TeamSheets {
         java.util.Set<Long> barred = game != null && match != null
                 ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.barredIds(game, club, match)
                 : java.util.Collections.emptySet();
+        // TRF-12: men the foreign rules keep out of the match (residency, foreigners beyond the sheet's limit)
+        java.util.Set<Long> foreign = game != null && match != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.barredIds(game, club, match)
+                : java.util.Collections.emptySet();
+        List<Integer> overQuota = game != null && match != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.overQuota(sheet, club, game, match)
+                : java.util.Collections.emptyList();
         Map<Long, Player> squad = squadById(club);
         List<Integer> out = new ArrayList<>();
         List<Unavailable> unavailable = new ArrayList<>();
@@ -536,6 +580,8 @@ public final class TeamSheets {
                 unavailable.add(new Unavailable(s, p, reasonOut(p)));
             } else if (barred.contains(p.getId())) {
                 unavailable.add(new Unavailable(s, p, Availability.Reason.DEADLINE));
+            } else if (foreign.contains(p.getId()) || overQuota.contains(s)) {
+                unavailable.add(new Unavailable(s, p, Availability.Reason.FOREIGN));
             }
             if (TeamRatings.outOfPosition(p, sheet.position(s))) {
                 out.add(s);
@@ -544,7 +590,7 @@ public final class TeamSheets {
         boolean noCaptain = sheet.getCaptainId() == null || !sheet.isSelected(sheet.getCaptainId());
         int fit = 0;
         for (Player p : available(club)) {
-            if (!barred.contains(p.getId())) {
+            if (!barred.contains(p.getId()) && !foreign.contains(p.getId())) {
                 fit++;
             }
         }

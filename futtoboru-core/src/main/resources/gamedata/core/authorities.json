@@ -48,7 +48,7 @@
       "https://en.wikipedia.org/wiki/Scottish_Football_Association",
       "https://en.wikipedia.org/wiki/Scotch_Professors"
     ],
-    "notes": "SCOT-PLAY-1: amateur until the SFA allowed professionals in May 1893 (the month recruitment/rules.json sfa-professional-ban ends; the vote was at the May 1893 annual meeting, exact day not read). Applied only in a career that starts in Scotland (amateurStartOnly, DatabaseLoader.startPlays): in English careers the Scots keep their old rules until the producer extends it (placeholder scope)."
+    "notes": "SCOT-PLAY-1: amateur until the SFA allowed professionals in May 1893 (the month recruitment/rules.json sfa-professional-ban ends; the vote was at the May 1893 annual meeting, exact day not read). Applied in a career that starts in Scotland (amateurStartOnly, DatabaseLoader.startPlays) and, SCOT-PLAY-2, in a career the Scots enter later (DatabaseLoader.entersLater: an 1888-89 or 1889-90 start, from 30 April 1890); a later English start that has the Scots in its world from day one keeps their old rules (placeholder scope)."
   },
   {
     "id": "fa-wales",

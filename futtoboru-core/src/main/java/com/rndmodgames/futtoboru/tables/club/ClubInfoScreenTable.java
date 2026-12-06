@@ -82,7 +82,7 @@ public class ClubInfoScreenTable extends VisTable {
         }
         Cards.section(clubCard, LanguageModLoader.getValue("club_staff"), 2);
         com.rndmodgames.futtoboru.data.Person secretary =
-                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(currentGame, club);
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(currentGame, club);
         String secretaryName = secretary == null ? LanguageModLoader.getValue("club_post_vacant")
                 : secretary == currentGame.getOwner()
                         ? LanguageModLoader.format("club_secretary_you", fullName(secretary)) : fullName(secretary);
