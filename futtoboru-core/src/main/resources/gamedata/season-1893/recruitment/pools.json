@@ -1,0 +1,65 @@
+[
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires and the southern suburbs",
+    "country": "argentina",
+    "community": "england",
+    "careerCountries": ["argentina"],
+    "places": ["Buenos Aires", "Lomas de Zamora", "Quilmes", "Belgrano", "Flores", "Banfield", "Temperley",
+      "Hurlingham", "Campana"],
+    "clubs": ["lomas-athletic", "quilmes-club", "flores-athletic", "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"],
+    "size": 18,
+    "monthly": 1,
+    "sourceKinds": ["amateur", "works-team", "local-junior"],
+    "originClubs": ["st-andrews-scots-school", "english-high-school", "bags-railway"],
+    "localClubs": ["{place} Athletic", "{place} Rovers", "{place} Cricket Club", "St George's ({place})",
+      "{place} Railway"],
+    "foreignBorn": { "england": 0.3, "scotland": 0.15, "ireland": 0.05 },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": { "dexterity": 1, "courage": 1, "teamwork": -1 },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": ["https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"],
+      "notes": "The British schools taught the English game of the 1880s (Watson Hutton, English High School 1884); no source on its style. Values are gameplay tuning."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Scots_School",
+      "https://en.wikipedia.org/wiki/Buenos_Aires_Great_Southern_Railway",
+      "https://en.wikipedia.org/wiki/British_Argentines"
+    ],
+    "notes": "ARG-POOL: the British community of Buenos Aires that made up the AAFL clubs: schoolboys and old boys (St Andrew's, English High School), railwaymen of the Great Southern, clerks of British firms. A man born here is of the British community (`community`: English names and home language). Built only in careers that include Argentina (`careerCountries`). Size, arrivals, birth shares and club patterns are placeholders (D30)."
+  },
+  {
+    "id": "rosario",
+    "name": "Rosario",
+    "country": "argentina",
+    "community": "england",
+    "careerCountries": ["argentina"],
+    "places": ["Rosario", "Cañada de Gómez", "San Lorenzo"],
+    "clubs": [],
+    "size": 8,
+    "monthly": 1,
+    "sourceKinds": ["works-team", "amateur", "local-junior"],
+    "originClubs": ["central-argentine-railway", "rosario-athletic"],
+    "localClubs": ["{place} Athletic", "{place} Railway", "{place} Wanderers"],
+    "foreignBorn": { "england": 0.35, "scotland": 0.15, "ireland": 0.05 },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": { "dexterity": 1, "courage": 1, "teamwork": -1 },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": [],
+      "notes": "As Buenos Aires; no source on its style. Values are gameplay tuning."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosario_Central",
+      "https://en.wikipedia.org/wiki/Rosario_Athletic_Club"
+    ],
+    "notes": "ARG-POOL: the British railwaymen of the Central Argentine Railway (its athletic club 1889) and the Rosario Athletic Club. No game club here yet. Built only in careers that include Argentina. Sizes and patterns are placeholders (D30)."
+  }
+]

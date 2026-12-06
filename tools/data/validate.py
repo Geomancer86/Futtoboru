@@ -500,13 +500,16 @@ SPECS = {
     "fan_rule": {"id": ("str", True), "rule": ("enum:fan_rule_kind", True), "value": ("num", True),
                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-03 (RECRUITMENT_AND_TRIALS.md 3.2): a candidate pool region; `foreignBorn` = share of its men born in that
-    # country (D28 Q13), `upbringing` = the football culture he learned the game in (Q14), `people` = real men first (Q2)
+    # country (D28 Q13), `upbringing` = the football culture he learned the game in (Q14), `people` = real men first (Q2);
+    # ARG-POOL: `community` = the country a man born here takes his names and home language from (a British community
+    # abroad), `careerCountries` = the region is built only in careers that include one of them (absent: every career)
     "pool_region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
                     "area": ("ref:area", False), "places": ("strs", True), "clubs": ("refs:club", True),
                     "size": ("int", True), "monthly": ("int", True), "sourceKinds": ("enums:source_kind", True),
                     "originClubs": ("refs:origin-club", False), "localClubs": ("strs", True),
                     "foreignBorn": ("shares:country", False), "upbringing": ("obj:upbringing", True),
-                    "people": ("list:pool_person", False), "confidence": ("enum:data_confidence", True),
+                    "people": ("list:pool_person", False), "community": ("ref:country", False),
+                    "careerCountries": ("refs:country", False), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
     # R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper the secretary may advertise in (cost in pence, expected replies,
     # replies arriving replyMinDays..replyMaxDays later) and an agent who sells names (fee per man, men a letter, how

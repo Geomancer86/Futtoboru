@@ -294,6 +294,9 @@ facts: `docs/data/history/RECRUITMENT_1888-1900.md`, `LANGUAGES_LITERACY_1880-19
   `foreignBorn` (country -> share of men born there, D28 Q13), `upbringing` (`style`, `tendencies` = small whole
   attribute nudges each taken with `chance`, Q14) and `people` (real men first, Q2: `person`, `from`..`until` season
   start years, `kind`, `playsFor`, optional `position`; never a man of that season's squads, never under 17).
+  ARG-POOL, optional: `community` (a country: a man born in the region takes its names and home language, the
+  British community of Buenos Aires) and `careerCountries` (the region is built only in a career whose countries
+  include one of them; absent = every career, so England careers never see the Argentine regions).
 - `professions.json` has `trainer`, `secretary`, `committee-member` (R-09). A person's `judgement` (saves, optional):
   `physical` / `technical` / `mental` / `keeper` (3..23), `bias` (local, pace, size, scots, flair), `network` (pool
   regions). Every club's trainer and AI secretary are in `Club.staff`; the player's club's secretary is the player.

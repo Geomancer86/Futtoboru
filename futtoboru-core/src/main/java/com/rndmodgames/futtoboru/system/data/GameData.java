@@ -438,8 +438,9 @@ public class GameData {
         spec("pool_region", "id", "str!", "name", "str!", "country", "ref:country!", "area", "ref:area", "places",
                 "strs!", "clubs", "refs:club!", "size", "int!", "monthly", "int!", "sourceKinds", "enums:source_kind!",
                 "originClubs", "refs:origin-club", "localClubs", "strs!", "foreignBorn", "shares:country",
-                "upbringing", "obj:upbringing!", "people", "list:pool_person", "confidence", "enum:data_confidence!",
-                "sources", "strs!", "notes", "str");
+                "upbringing", "obj:upbringing!", "people", "list:pool_person", "community", "ref:country",
+                "careerCountries", "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
+                "str");
         // R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper to advertise in, an agent who sells names
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",

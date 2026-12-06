@@ -21,6 +21,8 @@
     "competitions.json",
     "grounds.json",
     "people.json",
+    "recruitment/origin_clubs.json",
+    "recruitment/pools.json",
     "seasons/1893/contracts.json",
     "seasons/1893/economy.json",
     "seasons/1893/history.json",

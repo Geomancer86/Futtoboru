@@ -185,7 +185,7 @@ public final class CandidateSources {
         }
         List<String> regions = new ArrayList<>();
         boolean scottishClub = own != null && SCOTLAND.equals(own.country());
-        for (PoolRegion r : data().getPools().values()) {
+        for (PoolRegion r : CandidatePools.regions(game)) { // ARG-POOL: the regions this career builds
             boolean scottish = SCOTLAND.equals(r.country());
             if (r != own && (v < LETTER_SCOTTISH ? scottish && !scottishClub : !scottish)) {
                 regions.add(r.dataId());

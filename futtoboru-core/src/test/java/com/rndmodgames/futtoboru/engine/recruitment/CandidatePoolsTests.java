@@ -52,7 +52,7 @@ class CandidatePoolsTests extends BaseTest {
     void everyRegionHasItsSizeAndOnlyMenOfSeventeenOrMore() {
         SaveGame game = build(1888L, 1888, START);
         int total = 0;
-        for (PoolRegion region : data().getPools().values()) {
+        for (PoolRegion region : CandidatePools.regions(game)) {
             List<Candidate> men = CandidatePools.inRegion(game, region.dataId());
             assertEquals(region.size(), men.size(), region.dataId());
             total += men.size();
@@ -277,7 +277,7 @@ class CandidatePoolsTests extends BaseTest {
         assertTrue(CandidatePools.afterDay(game, LocalDateTime.of(1888, 10, 1, 0, 0), root), "October's arrivals");
         assertFalse(CandidatePools.afterDay(game, LocalDateTime.of(1888, 10, 1, 0, 0), root), "once a month");
         int changed = 0;
-        for (PoolRegion region : data().getPools().values()) {
+        for (PoolRegion region : CandidatePools.regions(game)) {
             List<Candidate> men = CandidatePools.inRegion(game, region.dataId());
             assertEquals(region.size(), men.size(), "as many leave as arrive: " + region.dataId());
             for (Candidate c : men) {

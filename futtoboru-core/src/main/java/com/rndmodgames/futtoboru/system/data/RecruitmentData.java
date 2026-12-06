@@ -86,7 +86,8 @@ public final class RecruitmentData {
             }
             out.pools.put(r.id(), new PoolRegion(r.id(), r.runtimeId(), r.str("name"), r.ref("country"), r.ref("area"),
                     r.strs("places"), r.refs("clubs"), r.integer("size"), r.integer("monthly"), r.strs("sourceKinds"),
-                    r.refs("originClubs"), r.strs("localClubs"), foreign, upbringing, people));
+                    r.refs("originClubs"), r.strs("localClubs"), foreign, upbringing, people, r.ref("community"),
+                    r.refs("careerCountries")));
         }
         // R-05 candidate sources
         for (DataRecord r : data.all(GameData.NEWSPAPER)) {
