@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| SUB-01 (D73, ERA_RULES): bench in the match sheet | WORKSTATION | `ws/SUB-01` | 2026-12-06 |
+| LD-02 (D73, LEAGUE_DETAIL): world options leagueDetail + overrides | WORKSTATION | `ws/LD-02` | 2026-12-06 |
 | ER65-02 (D73, ERA_RULES): new era parameters 1946-66 | WORKSTATION | `ws/ER65-02` | 2026-12-06 |
 | ECO-02 (D73, ECONOMY_1965): exchange_rates.json + FxRates | WORKSTATION | `ws/ECO-02` | 2026-12-06 |
 | C2-03 (D73, COMPETITIONS_V2): England pyramid data 1888-1939 | WORKSTATION | `ws/C2-03` | 2026-12-06 |
