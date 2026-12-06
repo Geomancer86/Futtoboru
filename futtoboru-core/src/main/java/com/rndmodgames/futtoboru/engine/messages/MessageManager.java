@@ -954,7 +954,7 @@ public class MessageManager {
     }
 
     /** "League Match", "Cup Match" or "Friendly" in the current language. */
-    private static String matchTypeName(com.rndmodgames.futtoboru.data.Match match) {
+    static String matchTypeName(com.rndmodgames.futtoboru.data.Match match) {
         if (match.isTestMatch()) {
             return LanguageModLoader.getValue("test_match_name"); // LG-1892f
         }

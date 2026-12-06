@@ -74,6 +74,7 @@ public class PreferencesManager {
 	public static final String GAME_LSD_STYLE_PREF = "game.lsd_style";
 	/** FIN-WORDS: "enabled" shows today's value of a sum on hover (an anachronism); off by default */
 	public static final String GAME_TODAY_VALUE_PREF = "game.today_value";
+	public static final String GAME_RESULTS_DIGEST_PREF = "game.results_digest";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
@@ -419,6 +420,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setTodayValue(on);
 		updateUserPreference(GAME_TODAY_VALUE_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** QOL-INBOX: other clubs' results in one weekly digest; on by default */
+	public boolean getResultsDigest() {
+
+		return !DISABLED.equals(prefs.getString(GAME_RESULTS_DIGEST_PREF, null));
+	}
+
+	/** QOL-INBOX: saves the results-digest choice and applies it at once */
+	public void updateResultsDigest(boolean on) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setResultsDigest(on);
+		updateUserPreference(GAME_RESULTS_DIGEST_PREF, on ? ENABLED : DISABLED);
 	}
 
 	/** DESK-01d (kept): true in the figures mode */
