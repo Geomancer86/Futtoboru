@@ -12,19 +12,6 @@
     "notes": "Minimal record. Runners-up of the 1898-99 Challenge Cup (1-4 to First Vienna, 5 Mar 1899, Jesuitenwiese); beat FC 98 3-1 in the semi-final. Founding year not read."
   },
   {
-    "id": "bristol-city",
-    "name": "Bristol City",
-    "fullName": "Bristol City Football Club",
-    "country": "england",
-    "founded": 1894,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
-    ],
-    "notes": "R-63: founded 1894 as Bristol South End; became Bristol City in 1897 on turning professional and joining the Southern League (Division One 1897-98, runners-up with 33 points; runners-up again 1898-99 and 1900-01). Western League winners 1897-98. Amalgamated with Bedminster in 1900 (reported 12 Apr 1900). St John's Lane ground until Ashton Gate in 1904. Left the Southern League for the Football League Second Division in 1901 after winning a ballot (first League match 7 Sep 1901, 2-0 v Blackpool)."
-  },
-  {
     "id": "first-vienna-fc",
     "name": "First Vienna",
     "fullName": "First Vienna Football Club 1894",
@@ -37,17 +24,6 @@
     "notes": "Founded 22 Aug 1894 in Dobling, Vienna; oldest club in Austria; colours from Rothschild racing uniforms; first official match 15 Nov 1894, lost 0-4 to the Vienna Cricket and Football Club; triskelion crest by Manx player William Beale; Challenge Cup winner 1899 and 1900. Founders not named on the page."
   },
   {
-    "id": "hucknall-st-johns",
-    "name": "Hucknall St John's",
-    "fullName": "Hucknall St John's Football Club",
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hucknall_St_John%27s_F.C."
-    ],
-    "notes": "R-406 minimal record: a club from Hucknall, Nottinghamshire, ground at Brickyard Lane, Nottinghamshire League; reached round 1 proper of the 1897-98 FA Cup and lost 0-2 to Liverpool. Founding year not printed on the page (infobox '?'), so none is staged."
-  },
-  {
     "id": "jarrow",
     "name": "Jarrow",
     "country": "england",
@@ -57,30 +33,5 @@
       "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
     ],
     "notes": "R-439: Jarrow (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Jarrow_F.C. (read 2026-12-03): the page describes an original club of 1894 that disbanded in 1902 (earlier names Jarrow Croft, Jarrow Croft Villa, Palmers Jarrow in the page text, no years read); the current club continues Jarrow Croft Villa. It prints no 1893-97 FA Cup tie, so which Jarrow club played the 1895-97 ties is not stated: no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
-  },
-  {
-    "id": "new-brighton-tower",
-    "name": "New Brighton Tower",
-    "fullName": "New Brighton Tower Football Club",
-    "founded": 1896,
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/New_Brighton_Tower_F.C.",
-      "https://en.wikipedia.org/wiki/Tower_Athletic_Ground"
-    ],
-    "notes": "R-65 minimal record: the works club of the New Brighton Tower company, formed 1896 (Wikipedia), Lancashire League champions 1897-98 in the first season there, elected to the Football League Second Division in 1898; played at the Tower Athletic Ground; resigned in September 1901 over finances (last match 27 April 1901, 1-0 Woolwich Arsenal). Finished fourth in 1900-01."
-  },
-  {
-    "id": "wigan-county",
-    "name": "Wigan County",
-    "fullName": "Wigan County Football Club",
-    "founded": 1897,
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Wigan_County_F.C."
-    ],
-    "notes": "R-406 minimal record: formed in May 1897 at Wigan, played at Springfield Park, Lancashire League; dissolved 29 June 1900. Reached round 1 proper of the 1897-98 FA Cup (beat Fleetwood Rangers, Hurst Ramblers, Blackburn Park Road, Nelson, then Darwen 4-0 in a 5th qualifying round replay on 15 Dec 1897; lost 0-1 at Manchester City on 29 Jan 1898)."
   }
 ]

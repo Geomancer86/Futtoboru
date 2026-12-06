@@ -9,17 +9,6 @@
     "notes": "START-89: generated ground for ac-viktoria-wien 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
-    "id": "athletic-grounds-blackpool",
-    "name": "Athletic Grounds",
-    "description": "Blackpool's ground in the present-day Stanley Park, used for all home games of 1897-98 and the first seven home games of 1898-99, before the club returned to Raikes Hall for the other ten.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Blackpool_F.C.",
-      "https://en.wikipedia.org/wiki/Raikes_Hall"
-    ],
-    "notes": "R-62: opening date, capacity, rent and the reason for the move from Raikes Hall are not given on the Blackpool page (the Raikes Hall ground note says it was to be upgraded; that reason was not seen on a page in this batch). The 1896-97 page does not name the ground, so Raikes Hall stays the 1896-97 home. The club merged with South Shore and moved to Bloomfield Road in 1899-1900, after a season out of the League. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
     "id": "bristol-city-ground",
     "name": "Bristol City ground",
     "capacity": 3000,
@@ -39,17 +28,6 @@
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
     ],
     "notes": "R-80: first used a week before the 1898 FA Cup final; officially opened at the first match of 1898-99, a Division One game v Blackburn Rovers on 3 September 1898 (15,000). Wooden main stand on the west side with a barrel roof, a narrow shelter over the Trent End, a shorter roof over part of the east side. Rent not given. 32,070 for an FA Cup first-round tie v Aston Villa 'in 1898' (no date; the page does not call it a record). Coordinates 52.9400, -1.1328. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
-  },
-  {
-    "id": "dunstable-road-luton",
-    "name": "Dunstable Road",
-    "description": "Luton Town's ground from 1897 to 1905, on a site between the railway and Dunstable Road, taken as the club entered the Football League after selling Dallow Lane.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Luton_Town_F.C.",
-      "https://en.wikipedia.org/wiki/Kenilworth_Road"
-    ],
-    "notes": "R-62: the Luton page says a financial loss in 1896-97 forced the sale of the old stadium and that the club moved to Dunstable Road while entering the League for 1897-98; dates 1897-1905 from the Kenilworth Road page's ground box. Capacity and opening not given. Left in 1905 when the landlord sold the site for housing at short notice; the first match at Kenilworth Road was a 0-0 draw with Plymouth Argyle on 4 September 1905. START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 10000
   },
   {
@@ -126,19 +104,5 @@
     ],
     "notes": "R-65: opening date not given. The New Brighton page claims a capacity of 80,000 (not repeated by the ground page and not used here). First League match 10 September 1898, New Brighton Tower 3-2 Gainsborough Trinity, 2,000; January 1899 10,000 v Manchester City (club league record then). The later club New Brighton AFC bought the ground in 1958 and it was sold in 1977; the 1957 and 1946 records on the ground page belong to that later club. Coordinates 53.436, -3.038. START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 10000
-  },
-  {
-    "id": "villa-park",
-    "name": "Villa Park",
-    "capacity": 40000,
-    "opened": 1897,
-    "ownedByClub": false,
-    "annualRent": 300,
-    "description": "Aston Villa's ground from 1897, on the Aston Lower Grounds (a Victorian pleasure ground) leased from Flower & Sons. Negotiated by the committee under Frederick Rinder from 1894; built 1895-97, months behind schedule.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Villa_Park",
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
-    ],
-    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847. R-179: venue of 3 matches of the 1966 World Cup: Argentina 2-1 Spain (13 July, 42,738); Argentina 0-0 West Germany (16 July, 46,587); West Germany 2-1 Spain (20 July, 42,187). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
   }
 ]

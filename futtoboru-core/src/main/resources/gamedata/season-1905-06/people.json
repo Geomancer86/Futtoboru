@@ -6917,25 +6917,6 @@
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for derby-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "jack-sharp-1878",
-    "firstName": "John",
-    "lastName": "Sharp",
-    "knownAs": "Jack",
-    "born": "1878-02-15",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Jack_Sharp",
-      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._players",
-      "https://www.lfchistory.net/games/4147",
-      "https://www.lfchistory.net/games/4128",
-      "https://www.wikidata.org/wiki/Q3124862"
-    ],
-    "notes": "R-67: England caps in the Home Championship 1900-01 to 1905-06 (2): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Everton; 1 Apr 1905 v Scotland (The Crystal Palace, London) for Everton. Birth: 1878-02-15 per https://en.wikipedia.org/wiki/Jack_Sharp (known as Jack). Name variants in the sources: Jack Sharp. Merged duplicate jack-sharp-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players (list of players with 100+ appearances; career span 1899-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). Merged duplicate jack-sharp-everton-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for everton in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "jack-shufflebotham-1865",
     "firstName": "Jack",
     "lastName": "Shufflebotham",
@@ -8044,28 +8025,6 @@
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for middlesbrough in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "jimmy-ashcroft-1878",
-    "firstName": "Jimmy",
-    "lastName": "Ashcroft",
-    "born": "1878-09-12",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Jimmy_Ashcroft",
-      "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players",
-      "https://bounder.friardale.co.uk/Results/1908.htm",
-      "https://bounder.friardale.co.uk/Results/1909.htm",
-      "https://www.lfchistory.net/games/4362",
-      "https://www.lfchistory.net/games/4383",
-      "https://www.lfchistory.net/games/4400",
-      "https://www.lfchistory.net/games/4420",
-      "https://www.wikidata.org/wiki/Q1380045"
-    ],
-    "notes": "R-409: Wikidata P54 span everton 1897-1899 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Jimmy_Ashcroft). Merged duplicate james-ashcroft-1878. R-67: England caps in the Home Championship 1900-01 to 1905-06 (3): 17 Feb 1906 v Ireland (Solitude, Belfast) for Woolwich Arsenal; 19 Mar 1906 v Wales (Cardiff Arms Park, Cardiff) for Woolwich Arsenal; 7 Apr 1906 v Scotland (Hampden Park, Glasgow) for Woolwich Arsenal. Birth: 1878-09-12 per https://en.wikipedia.org/wiki/Jimmy_Ashcroft. Name variants in the sources: Jimmy Ashcroft. Merged duplicate jimmy-ashcroft-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1900-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players (list of players with 100+ appearances; career span 1900-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). Merged duplicate jimmy-ashcroft-1865. R-542: printed in the line-up(s) at blackburn-rovers in 1909-10 and 1908-09 (https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4362, https://www.lfchistory.net/games/4383). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "jimmy-bannister-1865",
     "firstName": "Jimmy",
     "lastName": "Bannister",
@@ -8148,19 +8107,6 @@
       "https://www.lfchistory.net/games/4170"
     ],
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sheffield-united in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "jimmy-durrant-1865",
-    "firstName": "Jimmy",
-    "lastName": "Durrant",
-    "born": "1878",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players",
-      "https://en.wikipedia.org/wiki/Jimmy_Durrant_(footballer)"
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players (list of players with 100+ appearances; career span 1904-1909 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
     "id": "jimmy-dyer-1865",
@@ -9259,21 +9205,6 @@
       "https://www.londonhearts.com/scores/games/190409171.html"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (motherwell; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth."
-  },
-  {
-    "id": "john-napier-malloch-1865",
-    "firstName": "John Napier",
-    "lastName": "Malloch",
-    "born": "1877-11-02",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189710161.html",
-      "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189803051.html",
-      "https://en.wikipedia.org/wiki/Jock_Malloch"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
   {
     "id": "john-neilson-1865",
@@ -12203,22 +12134,6 @@
       "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
     ],
     "notes": "R-707: name as printed on https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer) for fulham. Wikipedia infobox span 1910–1923 (both years printed). Birth 1882-05-15 as printed in the infobox. Nationality unsourced: England used as the staged default. Merged duplicate wattie-white-1865. R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (2): 6 Apr 1907 v England (St James' Park, Newcastle) for Bolton Wanderers; 4 Apr 1908 v England (Hampden Park, Glasgow) for Bolton Wanderers. Clubs named in the cap sources: Bolton Wanderers. Birth (1882-05-15) per https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer): Bolton, 2 Scotland caps (R-85). Merged duplicate walter-white-1865. R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1903-04); birth not given, placeholder 1865; nationality from the list flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players (list of players with 100+ appearances; career span 1902-1908 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
-  },
-  {
-    "id": "walter-whittaker-1878",
-    "firstName": "Walter",
-    "lastName": "Whittaker",
-    "born": "1878-09-20",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Walter_Whittaker",
-      "https://www.wikidata.org/wiki/Q7966412",
-      "https://www.lfchistory.net/games/4144",
-      "https://www.lfchistory.net/games/4163",
-      "https://www.lfchistory.net/games/4143"
-    ],
-    "notes": "R-105: born Manchester, died Swansea 2 June 1917 (pneumonia). Goalkeeper (Newton Heath, Grimsby, Reading, Blackburn, Derby, Brentford, Clapton Orient, Exeter City, Swansea Town, Llanelly); Swansea Town's first manager (player-manager, July 1912 to 1914). Wikidata Q7966412. Merged duplicate walter-whittaker-blackburn-rovers-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for blackburn-rovers in 1902-03; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
     "id": "wattie-white-bolton-wanderers-1865",

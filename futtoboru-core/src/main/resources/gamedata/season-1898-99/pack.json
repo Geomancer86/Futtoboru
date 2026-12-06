@@ -4,7 +4,6 @@
   "version": 1,
   "dataVersion": 1,
   "seasons": [
-    "1897-98",
     "1898-99"
   ],
   "startSeasons": [
@@ -14,9 +13,6 @@
     "clubs.json",
     "grounds.json",
     "people.json",
-    "seasons/1897-98/history.json",
-    "seasons/1897-98/results.json",
-    "seasons/1897-98/season.json",
     "seasons/1898-99/contracts.json",
     "seasons/1898-99/economy.json",
     "seasons/1898-99/history.json",
