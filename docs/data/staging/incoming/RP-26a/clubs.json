@@ -1,0 +1,22 @@
+[
+  {
+    "id": "boldklubben-1909-1965",
+    "name": "Boldklubben 1909",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: Boldklubben 1909 of Odense, Dinamo București's preliminary-round opponent in the 1965-66 European Cup (Odense Stadion). Not merged with odense-boldklub on the name alone (B 1909 and Odense BK were separate clubs then); city Odense in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "stade-dudelange-1965",
+    "name": "Stade Dudelange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: Stade Dudelange, Luxembourg champions printed in the 1965-66 European Cup preliminary round against Benfica (home leg played at Stade de la Frontière, Esch-sur-Alzette). Not merged with f91-dudelange (founded 1991) on the name alone; city Dudelange in this note; no founding year read. confidence placeholder."
+  }
+]
