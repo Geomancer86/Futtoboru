@@ -91,6 +91,17 @@ public class ClubExpenses implements Serializable {
         this.tag = tag;
     }
 
+    /** ECO-10: a line explaining a one-off record (a fee across moneys names both amounts and the rate); or null. */
+    private String memo;
+
+    public String getMemo() {
+        return memo;
+    }
+
+    public void setMemo(String memo) {
+        this.memo = memo;
+    }
+
     private Integer rosterSize; // For scaling calculations
     private Integer stadiumCapacity; // For scaling calculations
     private BigDecimal stadiumValue; // For maintenance calculations

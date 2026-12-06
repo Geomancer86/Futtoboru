@@ -48,6 +48,16 @@ public class Approach implements Serializable {
     private java.math.BigDecimal feeOriginal;
     private String feeReceivedCurrency;
     private java.math.BigDecimal feeRate;
+    /**
+     * ECO-10 (D73 Q4): the fee as recorded across moneys: its record money (US$ when both moneys reach it, else the
+     * seller's), the sum in it, the seller's quote in its own money, the agreement day, and the payments (each
+     * converted on its own pay day). Null / empty for a fee in one money (optional, no save step).
+     */
+    private String feeRecordCurrency;
+    private java.math.BigDecimal feeRecordAmount;
+    private java.math.BigDecimal feeQuoted;
+    private LocalDateTime feeAgreed;
+    private java.util.List<FeeInstalment> feeInstalments = new java.util.ArrayList<>();
 
     public Approach() {
     }
@@ -191,6 +201,56 @@ public class Approach implements Serializable {
 
     public void setFeeRate(java.math.BigDecimal feeRate) {
         this.feeRate = feeRate;
+    }
+
+    public String getFeeRecordCurrency() {
+        return feeRecordCurrency;
+    }
+
+    public void setFeeRecordCurrency(String feeRecordCurrency) {
+        this.feeRecordCurrency = feeRecordCurrency;
+    }
+
+    public java.math.BigDecimal getFeeRecordAmount() {
+        return feeRecordAmount;
+    }
+
+    public void setFeeRecordAmount(java.math.BigDecimal feeRecordAmount) {
+        this.feeRecordAmount = feeRecordAmount;
+    }
+
+    public java.math.BigDecimal getFeeQuoted() {
+        return feeQuoted;
+    }
+
+    public void setFeeQuoted(java.math.BigDecimal feeQuoted) {
+        this.feeQuoted = feeQuoted;
+    }
+
+    public LocalDateTime getFeeAgreed() {
+        return feeAgreed;
+    }
+
+    public void setFeeAgreed(LocalDateTime feeAgreed) {
+        this.feeAgreed = feeAgreed;
+    }
+
+    /** @return the payments of a fee across moneys (never null) */
+    public java.util.List<FeeInstalment> getFeeInstalments() {
+        if (feeInstalments == null) {
+            feeInstalments = new java.util.ArrayList<>();
+        }
+        return feeInstalments;
+    }
+
+    /** @return true while a payment of the fee is still to come */
+    public boolean feeOwing() {
+        for (FeeInstalment i : getFeeInstalments()) {
+            if (!i.isPaid()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override
