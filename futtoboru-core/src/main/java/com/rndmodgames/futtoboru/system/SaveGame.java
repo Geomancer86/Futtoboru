@@ -273,6 +273,9 @@ public class SaveGame implements Serializable {
     /** MOR-02: unhappy men's requests of every club (engine/morale/UnrestRequests). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.UnrestRequest> unrestRequests = new ArrayList<>();
 
+    /** TRF-17: the claims for new terms after the maximum wage went (engine/contracts/WageRush). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.WageClaim> wageClaims = new ArrayList<>();
+
     /** MED-01: the treatment of every man hurt in a match, every club (engine/injuries/Treatments). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.Treatment> treatments = new ArrayList<>();
 
@@ -778,6 +781,14 @@ public class SaveGame implements Serializable {
             treatments = new ArrayList<>();
         }
         return treatments;
+    }
+
+    /** @return TRF-17: the claims for new terms after the maximum wage went (never null) */
+    public List<com.rndmodgames.futtoboru.data.WageClaim> getWageClaims() {
+        if (wageClaims == null) {
+            wageClaims = new ArrayList<>();
+        }
+        return wageClaims;
     }
 
     /** @return the unhappy men's requests (never null) */

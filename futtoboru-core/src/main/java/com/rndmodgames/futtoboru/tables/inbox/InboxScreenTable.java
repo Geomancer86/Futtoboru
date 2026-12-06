@@ -850,6 +850,13 @@ public class InboxScreenTable extends VisTable {
         if (unrest != null) {
             messageDetailTable.add(unrest).left().pad(UiTheme.space("xs")).row();
         }
+        // TRF-17: a man's claim for new terms after the maximum wage went (Accept / Negotiate / Refuse)
+        VisTable wageClaim = com.rndmodgames.futtoboru.tables.contracts.WageClaimLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), ((Futtoboru) game).random(),
+                () -> displayMessageDetail(message));
+        if (wageClaim != null) {
+            messageDetailTable.add(wageClaim).left().growX().pad(UiTheme.space("xs")).row();
+        }
         // DEL-01a: a supporters' petition (Receive their deputation / Promise new men / Stand by the men)
         VisTable petition = PetitionLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
