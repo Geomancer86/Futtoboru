@@ -28,6 +28,7 @@ import com.rndmodgames.futtoboru.engine.committee.CommitteeBodies;
  * ECO-15 (D73): member clubs book their socios' dues monthly, socios follow results, the election risk rises after a
  * bad run; a board club's dividend is capped; an English club before its board date is untouched.
  */
+@org.junit.jupiter.api.Tag("slow")
 class MemberClubsTests extends BaseTest {
 
     private static final LocalDate JAN = LocalDate.of(1894, 1, 1);

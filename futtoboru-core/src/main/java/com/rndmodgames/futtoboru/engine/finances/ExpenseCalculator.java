@@ -170,7 +170,10 @@ public class ExpenseCalculator {
         expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share));
         expenses.setStadiumRent(rent);
         expenses.setOtherExpenses(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share));
-        expenses.setSubscriptions(economy.weeklySubscriptions());
+        // FIX-DUES: a member club (MemberClubs counts its socios) takes their monthly dues instead of the weekly
+        // members' subscriptions, from the day its country's member row is in force; other clubs keep them
+        expenses.setSubscriptions(MemberClubs.memberRow(game != null ? game.getCurrentGame() : null, club,
+                gameDate.toLocalDate()) != null ? BigDecimal.ZERO : economy.weeklySubscriptions());
         
         // Player wages (v1.0: from PlayerContract system)
         // CRAM-POLISH: wages follow the price level; ECO-08: a contract's wage is money of the game's own days, so it
