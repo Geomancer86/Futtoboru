@@ -82,7 +82,8 @@ class EraEventSchedulerTests extends BaseTest {
         for (; day.isBefore(LocalDate.of(1891, 8, 3)); day = day.plusDays(1)) {
             scheduler.announce(world.game, day, day.plusDays(1));
         }
-        assertEquals(List.of("league-1891-goal-nets"), ids(world.game));
+        // ER65-01b: the Irish/Argentine nets placeholder is announced the same day (news only, never blocks)
+        assertEquals(List.of("league-1891-goal-nets", "press-1891-goal-nets-ireland-argentina"), ids(world.game));
         // one big jump over a whole season: everything in it, once
         List<Message> jump = scheduler.announce(world.game, LocalDate.of(1888, 9, 1), LocalDate.of(1892, 9, 1));
         assertFalse(jump.isEmpty());

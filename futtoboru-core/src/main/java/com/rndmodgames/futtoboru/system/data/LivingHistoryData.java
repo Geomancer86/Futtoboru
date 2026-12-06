@@ -254,7 +254,11 @@ public final class LivingHistoryData {
      */
     public Body ownerOf(EraProfile.Event e, LocalDate date) {
         if (e.power() != null) {
-            Body b = owner(e.power(), e.countries().size() == 1 ? e.countries().get(0) : null, date);
+            // FIX-RED502: an event without a country list stays in its own authority's country (W65-04 gave foreign
+            // associations powers; "any holder" handed English events to the KNVB)
+            Body own = body(e.authority());
+            String country = e.countries().size() == 1 ? e.countries().get(0) : own == null ? null : own.country();
+            Body b = owner(e.power(), country, date);
             if (b != null) {
                 return b;
             }

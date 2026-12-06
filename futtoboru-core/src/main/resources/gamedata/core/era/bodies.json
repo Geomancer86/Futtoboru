@@ -341,6 +341,7 @@
     {
       "id": "football-league",
       "name": "Football League annual general meeting",
+      "country": "england",
       "meets": "05-25",
       "from": "1888-04-17",
       "kind": "league",
