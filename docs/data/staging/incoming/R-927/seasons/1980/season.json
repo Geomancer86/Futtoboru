@@ -1,0 +1,120 @@
+{
+  "id": "1980",
+  "name": "1980 Season",
+  "description": "Staged pack for the 1980 season (calendar-year season): the Peruvian and Uruguayan Primera Divisions (rules and reference; start state stays 1888-89).",
+  "start": "1980-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1980"
+  ],
+  "countries": [
+    "peru",
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-11",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980",
+          "notes": "Printed: the page gives 11 April 1980 as the start of the edition (read through the fetch tool, unverified). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980",
+          "notes": "No close date within the calendar year (the page prints the edition as 11 April 1980 to 8 February 1981; the Liguilla ends 24 January 1981 and the repechaje 8 February 1981); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1980, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1980",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1980",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1980"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1980, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "peruvian-primera-division-1980",
+      "competition": "peruvian-primera-division",
+      "name": "1980 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "sporting-cristal",
+        "atletico-torino",
+        "asociacion-deportiva-tarma",
+        "alfonso-ugarte-peru",
+        "alianza-lima",
+        "deportivo-municipal-lima",
+        "deportivo-junin-peru",
+        "atletico-chalaco",
+        "universitario-de-deportes",
+        "union-huaral",
+        "juan-aurich",
+        "cni-peru",
+        "foot-ball-club-melgar",
+        "sport-boys",
+        "cd-coronel-bolognesi",
+        "juventud-la-palma"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980"
+      ],
+      "notes": "R-927: 16 clubs, 2-1-0 points (every row fits 2W+D except Juventud La Palma, 21 printed against 23 by rows: 2 points deducted). Primera etapa 30 rounds (grid staged, 240 rows, home = row, reproduces all 16 printed rows); then Liguilla por el titulo (top 4, double round robin, 12 matches staged) and Liguilla por la permanencia (bottom 4, 12 matches staged), both carrying over the first-stage points; the staged table is each club's last printed table (Liguilla tables are cumulative, 36 played; clubs 5-12 first stage, 30 played). Liguilla results with the day and month printed have the date column blank (year not printed). Repechaje Coronel Bolognesi v Union Gonzales Prada (0-2, 3-0, 1 and 8 February 1981) in the play-off file. Sporting Cristal champions (49 points), Atletico Torino second; both to the Copa Libertadores 1981. Juventud La Palma relegated to Copa Peru 1981."
+    },
+    {
+      "id": "uruguayan-primera-division-1980",
+      "competition": "uruguayan-primera-division",
+      "name": "1980 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "montevideo-wanderers-uruguay",
+        "curcc",
+        "bella-vista-montevideo",
+        "defensor-montevideo",
+        "cerro-montevideo",
+        "sud-america-montevideo",
+        "danubio-montevideo",
+        "progreso-montevideo",
+        "centro-atletico-fenix",
+        "club-sportivo-miramar-misiones",
+        "ca-river-plate-montevideo",
+        "club-huracan-buceo",
+        "club-atletico-rentistas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1980"
+      ],
+      "notes": "R-927: 14 clubs, 26 rounds (182 matches and 449 goals as printed, equal to the sums of the rows), 2-1-0 points fit every row, table only (no match list). Nacional champions (33rd title as printed). Liguilla Pre-Libertadores (6 clubs, 5 matches each, table only): Penarol 8, Bella Vista 7, Wanderers 6, Defensor 4, Cerro 4, Sud America 1; Penarol and Bella Vista to the Copa Libertadores 1981. Rentistas relegated to Primera B. Club ids as in R-919/R-922; Miramar Misiones = club-sportivo-miramar-misiones (the merged club of 1980), Progreso = progreso-montevideo."
+    }
+  ]
+}
