@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1975-76",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "cd-laguna-torreon",
+      "union-de-curtidores"
+    ],
+    "reason": "The 38 round lines of each club (re-read once, every line the same) compute Laguna GA 47 and Union de Curtidores GF 53; the printed Group 4 row of Laguna is GA 46 and the printed Group 2 row of U. de Curtidores GF 52 (W/D/L and points equal). The one match both share, round 16 Union de Curtidores 3-5 Laguna, prints scorers matching 3 and 5 goals, so the one-goal difference sits in the printed tables or in another line; no row changed. The staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex76.html"
+    ]
+  }
+]

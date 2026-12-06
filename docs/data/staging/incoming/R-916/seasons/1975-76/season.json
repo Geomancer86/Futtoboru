@@ -1,0 +1,45 @@
+{
+  "id": "1975-76",
+  "name": "1975-76 Season",
+  "description": "Staged pack for the 1975-76 season: the Mexico Primera Division (reference; start state stays 1888-89).",
+  "start": "1975-10-29T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex76.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1975-76",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1975-76 Primera Division",
+      "participants": [
+        "club-america-mexico-city",
+        "pumas-unam",
+        "club-leon",
+        "cruz-azul",
+        "monterrey-mexico-1956",
+        "leones-negros-udeg",
+        "deportivo-toluca",
+        "union-de-curtidores",
+        "cd-laguna-torreon",
+        "necaxa-mexico-city",
+        "atlas-guadalajara",
+        "tigres-uanl",
+        "tecos-uag",
+        "cd-guadalajara",
+        "cd-oro-guadalajara",
+        "club-atletico-zacatepec",
+        "cd-veracruz",
+        "puebla-fc",
+        "atlante-mexico-city",
+        "atletico-potosino-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex76.html"
+      ],
+      "notes": "R-916: Primera Division 1975-76: 20 clubs in four groups of five (the printed final tables), 38 rounds (380 matches, 383 rows: three suspended matches are scoreless rows plus their continuation rows), 2-1-0 points. Staged table = the four printed group tables as one table, ordered by points, goal difference, goals for (no overall table printed). Match dates blank (month and day printed, year not). Rescheduled matches (rounds 1, 2, 4, 11) staged once; rounds 22 and 36 matches suspended and continued; round 38 Puebla v Laguna and Atletico Potosino v U. de N.L. printed 'postponed match' without a separate date. Round 13 America v U. de G. is printed '0 3' (no hyphen) and staged 0-3. Play-offs (quarter-finals, semi-finals, final: America champions over U. de G. 3-0, 1-0) and the Atlante v Atletico Potosino relegation play-off (2-1, 0-0) are in the playoff file. Tecos U.A.G. = tecos-uag. 18 of 20 computed rows equal the printed rows; Laguna (goals against 47 against 46 printed) and U. de Curtidores (goals for 53 against 52): exception filed; the round 16 line U. de Curtidores 3-5 Laguna was re-read with its scorers (3 and 5 goals named)."
+    }
+  ]
+}
