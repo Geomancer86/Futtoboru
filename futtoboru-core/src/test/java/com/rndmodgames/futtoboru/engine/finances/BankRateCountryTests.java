@@ -26,7 +26,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * ECO-16 (D73): the Bank Rate series runs 1888-1971 and a country may carry its own series. A club's overdraft follows
  * its own country's series (Argentina's banks), the Bank of England's elsewhere; AI clubs alike (D31). England's rate
- * before the continued series starts (20 October 1892) is the FIN-OD series unchanged.
+ * from 1888 to 1893 is the staged R-411 table (ECO-16b, D68).
  */
 class BankRateCountryTests extends BaseTest {
 
@@ -94,19 +94,27 @@ class BankRateCountryTests extends BaseTest {
     }
 
     @Test
-    void englandIsUnchangedBeforeTheContinuedSeries() {
-        String[][] finOd = { { "1888-01-01", "3" }, { "1888-03-15", "2" }, { "1888-08-09", "3" }, { "1888-10-04", "5" },
-                { "1889-01-10", "4" }, { "1889-02-14", "3" }, { "1889-04-18", "2.5" }, { "1889-09-26", "4" },
-                { "1889-12-30", "6" }, { "1890-02-13", "4" }, { "1890-04-10", "3" }, { "1890-06-26", "4" },
-                { "1890-11-07", "6" }, { "1890-12-04", "5" }, { "1891-01-22", "3" }, { "1891-05-07", "5" },
-                { "1891-07-02", "2.5" }, { "1891-10-01", "3" }, { "1892-04-07", "2" } };
+    void englandBeforeTheContinuedSeriesIsTheSourcedTable() {
+        // ECO-16b re-pin: the 1888 - April 1892 placeholders gave way to the staged R-411 table (Palgrave, Table 13)
+        String[][] r411 = { { "1888-01-01", "4" }, { "1888-01-12", "3.5" }, { "1888-01-19", "3" }, { "1888-02-16", "2.5" },
+                { "1888-03-15", "2" }, { "1888-05-10", "3" }, { "1888-06-07", "2.5" }, { "1888-08-09", "3" },
+                { "1888-09-13", "4" }, { "1888-10-04", "5" }, { "1889-01-10", "4" }, { "1889-01-24", "3.5" },
+                { "1889-01-31", "3" }, { "1889-04-18", "2.5" }, { "1889-08-08", "3" }, { "1889-08-29", "4" },
+                { "1889-09-26", "5" }, { "1889-12-30", "6" }, { "1890-02-20", "5" }, { "1890-03-06", "4.5" },
+                { "1890-03-13", "4" }, { "1890-04-10", "3.5" }, { "1890-04-17", "3" }, { "1890-06-26", "4" },
+                { "1890-07-31", "5" }, { "1890-08-21", "4" }, { "1890-09-25", "5" }, { "1890-11-07", "6" },
+                { "1890-12-04", "5" }, { "1891-01-08", "4" }, { "1891-01-22", "3.5" }, { "1891-01-29", "3" },
+                { "1891-04-16", "3.5" }, { "1891-05-07", "4" }, { "1891-05-14", "5" }, { "1891-06-04", "4" },
+                { "1891-06-18", "3" }, { "1891-07-02", "2.5" }, { "1891-09-24", "3" }, { "1891-10-29", "4" },
+                { "1891-12-10", "3.5" }, { "1892-01-21", "3" }, { "1892-04-07", "2.5" }, { "1892-04-28", "2" } };
         List<BankRate.Change> england = BankRate.series(data);
-        for (int i = 0; i < finOd.length; i++) {
-            assertEquals(LocalDate.parse(finOd[i][0]), england.get(i).day());
-            same(finOd[i][1], england.get(i).rate(), finOd[i][0]);
+        for (int i = 0; i < r411.length; i++) {
+            assertEquals(LocalDate.parse(r411[i][0]), england.get(i).day());
+            same(r411[i][1], england.get(i).rate(), r411[i][0]);
         }
-        assertEquals(LocalDate.of(1892, 10, 20), england.get(finOd.length).day(), "the first continued change");
+        assertEquals(LocalDate.of(1892, 10, 20), england.get(r411.length).day(), "the first continued change");
         same("2", BankRate.on(england, LocalDate.of(1892, 10, 19)), "the day before it");
+        assertEquals("baring", BankRate.changeOn(england, LocalDate.of(1890, 11, 20)).reason());
     }
 
     @Test
