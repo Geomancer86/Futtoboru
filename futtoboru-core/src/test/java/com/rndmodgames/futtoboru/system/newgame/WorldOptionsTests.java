@@ -53,7 +53,7 @@ class WorldOptionsTests {
         game.setSeed(42L);
         WorldOptions.record(game, season(1890), "ecs");
         String text = SaveCodec.encode(game, "World", LocalDateTime.of(2000, 1, 1, 0, 0));
-        assertEquals(9, SaveCodec.SAVE_VERSION); // v9 = ECO-05 (book money), not the world options
+        assertEquals(10, SaveCodec.SAVE_VERSION); // v9 = ECO-05 (book money), v10 = ECO-11 (contract money); not the world options
         LoadResult result = SaveCodec.decode(text);
         assertNotNull(result.getGame(), String.valueOf(result.getMessage()));
         assertEquals("1890", result.getGame().getWorld().get(WorldOptions.START_SEASON));
