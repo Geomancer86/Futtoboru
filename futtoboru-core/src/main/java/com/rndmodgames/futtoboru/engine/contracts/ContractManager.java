@@ -1049,6 +1049,16 @@ public class ContractManager {
         }
     }
 
+    /**
+     * FIX-LINDEBT2 (D31): a professional retained with no wage offered was kept on expenses only (the committee's
+     * books carried no wage, {@link StartingTerms#booksBare}): his renewal is an amateur engagement. A wage cut never
+     * offers less than the least wage, so no other offer is nothing.
+     */
+    static boolean keptOnExpenses(PlayerContract old) {
+        return old != null && !old.isAmateur() && old.getRetain() == PlayerContract.Retain.RETAINED
+                && old.getOfferedWage() != null && old.getOfferedWage().signum() == 0;
+    }
+
     /** The accepted terms as a new one-season engagement (same man, club and type). */
     PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start) {
         return renew(old, band, season, start, ContractCalendar.seasonEnd(season));
@@ -1065,7 +1075,10 @@ public class ContractManager {
         c.setStartDate(start);
         c.setEndDate(end);
         c.setContractLengthMonths(12);
-        if (old.isAmateur()) {
+        if (keptOnExpenses(old)) {
+            c.setContractType(ContractType.AMATEUR); // FIX-LINDEBT2: kept on expenses only, an amateur now
+        }
+        if (c.isAmateur()) {
             c.setWeeklyWage(BigDecimal.ZERO);
             c.setSummerWage(BigDecimal.ZERO);
             c.setWeeklyExpenses(band.getAmateurExpenses());
@@ -1528,7 +1541,9 @@ public class ContractManager {
         // the overdraft facility. FIX-SOAK4 (soak #136, 18 of 35 clubs in debt in 1890): at what is left of its means,
         // never below the least wage, not at his asking up to the band's maximum (Stoke's bill went from 59 to 885
         // pounds a season on an income of 590, Preston's, Derby's and Forest's alike)
-        boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0;
+        // FIX-LINDEBT2 (D31): not when last year's books carry no wage at all: the men it lacks come as amateurs
+        boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0
+                && !StartingTerms.booksBare(club, season, today);
         BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
         BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
         // ECO-11: the least wage in the club's own money

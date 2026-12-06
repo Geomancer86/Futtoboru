@@ -41,8 +41,12 @@ public final class AdviceWords {
             keys.add(verdictKey(v));
         }
         keys.add("retained_verdict_keep_if_cheap_at");
+        keys.add(ON_EXPENSES);
         return keys;
     }
+
+    /** FIX-LINDEBT2: the committee keeps a professional on expenses only, as last year's books carry no wage */
+    public static final String ON_EXPENSES = "retained_verdict_keep_on_expenses";
 
     /** @return the bundle key of a verdict's word ({@code retained_verdict_keep}, {@code _keep_if_cheap}, {@code _let_go}) */
     public static String verdictKey(Verdict v) {
@@ -53,6 +57,9 @@ public final class AdviceWords {
     public static String verdict(Verdict v, BigDecimal wage) {
         if (v == Verdict.KEEP_IF_CHEAP && wage != null && wage.signum() > 0) {
             return LanguageModLoader.format("retained_verdict_keep_if_cheap_at", Money.format(wage));
+        }
+        if (v == Verdict.KEEP_IF_CHEAP && wage != null) {
+            return LanguageModLoader.getValue(ON_EXPENSES); // FIX-LINDEBT2: the books carry no wage
         }
         return LanguageModLoader.getValue(verdictKey(v));
     }
