@@ -29,9 +29,9 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * soak does, through {@link #SEASONS} rollovers (to the end of 1891-92); at each the save is encoded as the player's
  * save writes it (pruned, {@link SavePruning}) and its size noted with its biggest parts. With
  * {@code -Dsave.probe.unpruned=true} the same seed is played again never pruned, for the before/after numbers. The
- * sizes print as {@code SAVE-SIZE} lines; the last pruned save must stay under {@link #CEILING_BYTES} as JSON text and,
- * as its file is written (gzipped, SAVE-DIET), under {@link #FILE_CEILING_BYTES}. About a minute: the slow tier on
- * Jenkins.
+ * sizes print as {@code SAVE-SIZE} lines; the last pruned save's file (gzipped,
+ * SAVE-DIET) must stay under {@link #FILE_CEILING_BYTES}, its JSON text against {@link #CEILING_BYTES} is info only.
+ * A season ends on the played season's turn (FIX-SAVESIZE). A few minutes: the slow tier on Jenkins.
  */
 @Tag("slow")
 @Tag("season")
@@ -40,7 +40,10 @@ class SaveSizeProbeTests extends BaseTest {
     /** Rollovers played: 1889 to 1892, the four seasons of 1.0 (1888-89 to 1891-92). */
     static final int SEASONS = Integer.getInteger("save.probe.seasons", 4);
     static final int DAY_BUDGET = 800;
-    /** {@code placeholder} (D30): the most a save may weigh after four seasons, pretty-printed JSON bytes. */
+    /**
+     * SAVE-02's mark for the pretty-printed JSON text after four seasons; FIX-SAVESIZE: info only (the file is the
+     * budget since SAVE-DIET, 7c76fa5b7; size numbers are never a gate, D55).
+     */
     static final long CEILING_BYTES = 30L * 1024 * 1024;
     /**
      * {@code placeholder} (D30), SAVE-DIET: the most a save file may weigh on disk after four seasons (the JSON text
@@ -62,7 +65,13 @@ class SaveSizeProbeTests extends BaseTest {
             play(false, false, SEASONS); // the same seed never pruned, for the before/after numbers
         }
         long last = pruned.get(pruned.size() - 1);
-        assertTrue(last < CEILING_BYTES, "the save after " + SEASONS + " seasons weighs " + mb(last) + " MB");
+        // FIX-SAVESIZE: the JSON text is no budget since SAVE-DIET (7c76fa5b7: the file on disk is, the text only lives
+        // in memory while saving or loading) and size numbers are info only (D55): the text and the heap it takes
+        // print as SAVE-SIZE lines; the file stays the one ceiling
+        if (last >= CEILING_BYTES) {
+            System.out.println("SAVE-SIZE info: the text after " + SEASONS + " seasons is " + mb(last) + " MB, over the "
+                    + mb(CEILING_BYTES) + " MB mark of SAVE-02 (no gate since SAVE-DIET, D55)");
+        }
         assertTrue(file < FILE_CEILING_BYTES, "the save file after " + SEASONS + " seasons weighs " + mb(file) + " MB");
     }
 
@@ -112,13 +121,17 @@ class SaveSizeProbeTests extends BaseTest {
             LAST_FILE.set((long) SaveLoadSystem.saveBytes(first).length);
             System.out.println("SAVE-SIZE " + label + " new game: " + mb(sizes.get(0)) + " MB");
         }
+        int firstSeason = game.getGameStartDate().getYear(); // 1888-89 starts in spring 1888, before its season turns
         for (int season = 1; season <= seasons; season++) {
-            int before = app.getGameEngine().getAuthorityManager().getSeasonRollovers();
+            // FIX-SAVESIZE: a season ends when the played season turns (England's 1 May rollover), not at the first
+            // league's rollover: every league's (Scotland, Ireland) counts on the authority manager
             int day = 0;
-            while (app.getGameEngine().getAuthorityManager().getSeasonRollovers() == before) {
+            while (playedSeason(game) < firstSeason + season) {
                 assertTrue(++day <= DAY_BUDGET, "season " + season + " did not roll over (now " + game.getGameDate() + ")");
                 NewGameFixture.play(app, game, 1, true);
             }
+            int snapshotsBefore = game.getPlayerAttributeSnapshots().size();
+            int menGone = snapshotsOfMenGone(game);
             Supplier<String> encode = () -> SaveCodec.encode(game, "probe", LocalDateTime.of(2000, 1, 1, 0, 0));
             String text = pruning ? encode.get() : SavePruning.withoutPruning(encode);
             sizes.add(bytes(text));
@@ -130,7 +143,10 @@ class SaveSizeProbeTests extends BaseTest {
                     + " MB; match logs " + matchLogs(text)
                     + "; compact " + mb(compact(text)) + " MB; biggest " + biggest(text) + "; in clubs "
                     + clubParts(text) + "; in matches " + tableParts(text, "matches") + "; in persons "
-                    + tableParts(text, "persons") + "; in players " + tableParts(text, "players") + "; "
+                    + tableParts(text, "persons") + "; in players " + tableParts(text, "players") + "; snapshots "
+                    + snapshotsBefore + " -> " + game.getPlayerAttributeSnapshots().size() + " (" + menGone
+                    + " of men no page shows) for " + snapshotMen(game) + " men, in the world "
+                    + SavePruning.menShown(game).size() + "; "
                     + (System.nanoTime() - started) / 1_000_000_000L + " s");
             if (ecs && Boolean.getBoolean("save.probe.unpruned")) {
                 String raw = SavePruning.withoutPruning(encode);
@@ -138,7 +154,165 @@ class SaveSizeProbeTests extends BaseTest {
                         + matchLogs(raw));
             }
         }
+        if (pruning && !ecs) {
+            measureSaving(game);
+        }
         return sizes;
+    }
+
+    /**
+     * SAVE-ENCODE: the heap and time of saving the last world, the way before (compact text parsed back into a tree,
+     * the tree pretty-printed, the text gzipped into bytes) and now (compact JSON streamed into the file's gzip).
+     * "live" is the heap still in use after a full GC at the fullest moment (above the world itself), "pools" the
+     * heap pools' peak with garbage, "allocated" what the thread allocated. Info only (D55).
+     */
+    static void measureSaving(SaveGame game) {
+        LocalDateTime at = LocalDateTime.of(2000, 1, 1, 0, 0);
+        java.io.File file;
+        try {
+            file = java.nio.file.Files.createTempFile("save-encode", ".fsave").toFile();
+        } catch (java.io.IOException e) {
+            throw new java.io.UncheckedIOException(e);
+        }
+        file.deleteOnExit();
+        SaveCodec.encodeCompact(game, "probe", at); // prunes the live game once, so both ways write the same world
+        Runnable before = () -> {
+            String compact = SaveCodec.encodeCompact(game, "probe", at);
+            JsonValue tree = new JsonReader().parse(compact);
+            Heap.sample();
+            String pretty = tree.prettyPrint(OutputType.json, 100);
+            Heap.sample(); // the compact text, the tree and the pretty text at once, as encode held them
+            tree = null;
+            compact = null;
+            byte[] bytes = SaveLoadSystem.saveBytes(pretty);
+            Heap.sample();
+            Heap.keep(pretty.length() + bytes.length);
+        };
+        Runnable now = () -> {
+            try {
+                SaveLoadSystem.writeSaveFile(file, out -> SaveCodec.encodeTo(game, "probe", at, new Heap.Sampling(out)));
+            } catch (java.io.IOException e) {
+                throw new java.io.UncheckedIOException(e);
+            }
+        };
+        long t0 = System.nanoTime();
+        Heap.SAMPLING = false;
+        before.run();
+        long t1 = System.nanoTime();
+        now.run();
+        long t2 = System.nanoTime();
+        System.out.println("SAVE-ENCODE save time at " + game.getGameDate().toLocalDate() + ": before "
+                + (t1 - t0) / 1_000_000 + " ms, now " + (t2 - t1) / 1_000_000 + " ms; file now " + mb(file.length())
+                + " MB");
+        System.out.println("SAVE-ENCODE heap before: " + Heap.measure(before));
+        System.out.println("SAVE-ENCODE heap now: " + Heap.measure(now));
+    }
+
+    /** SAVE-ENCODE: heap readings for {@link #measureSaving}. */
+    static final class Heap {
+        static volatile boolean SAMPLING;
+        static long base;
+        static long maxLive;
+        static long kept;
+
+        static long usedAfterGc() {
+            System.gc();
+            System.gc();
+            java.lang.management.MemoryUsage u = java.lang.management.ManagementFactory.getMemoryMXBean().getHeapMemoryUsage();
+            return u.getUsed();
+        }
+
+        static void sample() {
+            if (SAMPLING) {
+                maxLive = Math.max(maxLive, usedAfterGc() - base);
+            }
+        }
+
+        static void keep(long n) {
+            kept += n;
+        }
+
+        static String measure(Runnable save) {
+            List<java.lang.management.MemoryPoolMXBean> pools = java.lang.management.ManagementFactory.getMemoryPoolMXBeans()
+                    .stream().filter(p -> p.getType() == java.lang.management.MemoryType.HEAP).toList();
+            com.sun.management.ThreadMXBean threads = (com.sun.management.ThreadMXBean) java.lang.management.ManagementFactory
+                    .getThreadMXBean();
+            // live: GC at the fullest moments
+            base = usedAfterGc();
+            maxLive = 0;
+            SAMPLING = true;
+            save.run();
+            SAMPLING = false;
+            long live = maxLive;
+            // pools and allocation: one plain run
+            usedAfterGc();
+            pools.forEach(java.lang.management.MemoryPoolMXBean::resetPeakUsage);
+            long allocatedBefore = threads.getCurrentThreadAllocatedBytes();
+            save.run();
+            long allocated = threads.getCurrentThreadAllocatedBytes() - allocatedBefore;
+            long peak = pools.stream().mapToLong(p -> p.getPeakUsage().getUsed()).sum();
+            return "live " + mb(live) + " MB above the world (" + mb(base) + " MB), pools peak " + mb(peak)
+                    + " MB, allocated " + mb(allocated) + " MB";
+        }
+
+        /** Samples the live heap every 8 M characters the save streams. */
+        static final class Sampling extends java.io.FilterWriter {
+            private long chars;
+
+            Sampling(java.io.Writer out) {
+                super(out);
+            }
+
+            private void count(int n) {
+                long before = chars;
+                chars += n;
+                if (before >> 23 != chars >> 23) {
+                    sample();
+                }
+            }
+
+            @Override
+            public void write(int c) throws java.io.IOException {
+                super.write(c);
+                count(1);
+            }
+
+            @Override
+            public void write(char[] cbuf, int off, int len) throws java.io.IOException {
+                super.write(cbuf, off, len);
+                count(len);
+            }
+
+            @Override
+            public void write(String str, int off, int len) throws java.io.IOException {
+                super.write(str, off, len);
+                count(len);
+            }
+
+            @Override
+            public void flush() throws java.io.IOException {
+                sample();
+                super.flush();
+            }
+        }
+    }
+
+    /** FIX-SAVESIZE: the season the game date is played in (1888 for 1888-89, turning on 1 May). */
+    static int playedSeason(SaveGame game) {
+        return com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.playedSeasonOf(game.getGameDate().toLocalDate());
+    }
+
+    /** FIX-SAVESIZE: the snapshots held for men no page shows any more (before the save drops them). */
+    static int snapshotsOfMenGone(SaveGame game) {
+        java.util.Set<Long> shown = SavePruning.menShown(game);
+        return (int) game.getPlayerAttributeSnapshots().stream()
+                .filter(s -> s != null && s.getPlayerId() != null && !shown.contains(s.getPlayerId())).count();
+    }
+
+    /** FIX-SAVESIZE: the men the snapshots are of. */
+    static long snapshotMen(SaveGame game) {
+        return game.getPlayerAttributeSnapshots().stream().filter(s -> s != null).map(s -> s.getPlayerId()).distinct()
+                .count();
     }
 
     /** ECS-SAVE: the match fields only the ECS engine writes, summed over the save (compact JSON bytes) and their share. */

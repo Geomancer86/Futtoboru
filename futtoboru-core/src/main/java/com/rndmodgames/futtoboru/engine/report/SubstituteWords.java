@@ -21,7 +21,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * "Sub: Peacock (12)" (the number from the era's {@code kit.substituteNumber}, left out when it is 0).</li>
  * <li>The report ({@link #reportLines}): "Charlton could not continue after 43 minutes and Peacock came on in his
  * place"; the keeper's case and a change for any reason have their own sentence; a man whose substitute the
- * foreigners-per-sheet limit refused has one too (FIX-UI65).</li>
+ * foreigners-per-sheet limit refused has one too (FIX-UI65), and so has a tactical order given at the interval and not
+ * carried out (FIX-SUBORDER).</li>
  * </ul>
  * A match with no bench on either sheet (every match before 1965) has no lines at all, so nothing older changes.
  */
@@ -122,6 +123,21 @@ public final class SubstituteWords {
             }
             String surname = man != null ? MatchVoices.surname(man) : null;
             lines.add(fill(text.apply("match_sub_report_quota"), surname != null ? surname : "?",
+                    club != null ? String.valueOf(club.getName()) : "?"));
+        }
+        // FIX-SUBORDER: a tactical order given at the interval and not carried out: the substitute had already gone on
+        // for a hurt man, or the referee would not allow it
+        for (Substitution d : match.getSubOrdersDropped()) {
+            if (d == null) {
+                continue;
+            }
+            Club club = game != null && d.getClubId() != null ? game.getClubById(d.getClubId()) : null;
+            boolean used = false;
+            for (Substitution s : made(match, d.getClubId())) {
+                used |= s.getReason() != Substitution.Reason.TACTICAL;
+            }
+            lines.add(fill(text.apply(used ? "match_sub_report_order_used" : "match_sub_report_order_refused"),
+                    name(club, d.getOnId()), name(club, d.getOffId()),
                     club != null ? String.valueOf(club.getName()) : "?"));
         }
         return lines;

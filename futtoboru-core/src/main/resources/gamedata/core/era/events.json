@@ -1800,7 +1800,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Argentina)",
       "https://es.wikipedia.org/wiki/Liga_Argentina_de_Football"
     ],
-    "notes": "ER65-04 (D73, ERA_RULES_1946_1966 5): the Liga Argentina de Football, founded 19 May 1931 by the clubs that broke with the amateur association, plays the first professional championship from 31 May 1931 (eighteen clubs, double round robin); the two bodies unite as the AFA on 3 November 1934. News only: no era parameter models professionalism. The staging rows press-1931-0519-liga-argentina-de-football-founded / press-1931-0531-liga-argentina-first-professional-matchday tell the same story: drop them when staging is promoted."
+    "notes": "ER65-04 (D73, ERA_RULES_1946_1966 5): the Liga Argentina de Football, founded 19 May 1931 by the clubs that broke with the amateur association, plays the first professional championship from 31 May 1931 (eighteen clubs, double round robin); the two bodies unite as the AFA on 3 November 1934. TRF-13 (D73): the news of the day the transfer market row market-argentina-1931 (transfers/markets.json) switches amateur.status off and brings in the pase for the top division (engine/era/Amateurism reads the row); the merger is afa-1934-merger. The staging rows press-1931-0519-liga-argentina-de-football-founded / press-1931-0531-liga-argentina-first-professional-matchday tell the same story: drop them when staging is promoted."
   },
   {
     "id": "press-1931-laceless-ball",
@@ -1873,6 +1873,31 @@
       "https://en.wikipedia.org/wiki/Donald_Colman"
     ],
     "notes": "VOICE-ERA (D30 placeholder): Donald Colman's dugout at Pittodrie (summer 1934) marks the bench sitting at the touchline; the date of the first dugout is sourced, the step to 2 (the touchline voice, orders in play) is gameplay."
+  },
+  {
+    "id": "afa-1934-merger",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-11-03",
+    "effective": "1934-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1934-merger",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "TRF-13 (D73, TRANSFERS_ABROAD 6.1): the amateur association and the professional Liga Argentina de Football unite on 3 November 1934 as the Asociacion del Futbol Argentino (the era body aafl's nameHistory has the same day). The news of the day the transfer market row market-argentina-1934 makes every level professional under the pase, with a foreigners' quota (placeholder)."
   },
   {
     "id": "ifab-1937-ball-weight",

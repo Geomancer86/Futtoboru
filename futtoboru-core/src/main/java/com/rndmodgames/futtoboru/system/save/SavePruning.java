@@ -15,6 +15,8 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.AttributeTrackingConstants;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerAttributeSnapshot;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
@@ -53,7 +55,9 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * after.</li>
  * <li><b>Attribute snapshots</b> (most of a save's bytes): the weekly ones of the last {@link #SNAPSHOT_FULL_DAYS}
  * stay; older ones are thinned to one every {@link #SNAPSHOT_THIN_WEEKS} weeks. Each man's oldest snapshot (the one
- * the squad's change arrows compare with) always stays.</li>
+ * the squad's change arrows compare with) always stays. FIX-SAVESIZE: none older than the engine's year
+ * ({@link AttributeTrackingConstants#MAX_SNAPSHOT_AGE_DAYS}) and none of a man no page can show any more; a loaded save
+ * is trimmed the same way ({@link #trimSnapshotsOnLoad}).</li>
  * <li><b>Old books</b> (SAVE-03): each club's expense records (the weekly books, and the one-off costs and takings)
  * dated more than {@link #BOOKS_DETAIL_DAYS} ago are rolled into one record per calendar month and kind, every
  * category (and the subscriptions and other income) summed exactly. No reader of the books looks back that far: the
@@ -318,11 +322,24 @@ public final class SavePruning {
 
     // ------------------------------------------------------------------------------------------------ snapshots
 
+    /**
+     * FIX-SAVESIZE: the history the change arrows read is bounded twice: by age (the engine's own window,
+     * {@link AttributeTrackingConstants#MAX_SNAPSHOT_AGE_DAYS}, applied here too so a save loaded or saved between two
+     * weekly steps, or written before, holds no more) and by the men a page can show (in a squad, the free-agent pool
+     * or the find box's list of players); a man gone from all three keeps none. In between, the weekly thinning.
+     */
     static int thinSnapshots(SaveGame game, LocalDateTime today) {
         List<PlayerAttributeSnapshot> all = game.getPlayerAttributeSnapshots();
         if (all.isEmpty()) {
             return 0;
         }
+        int dropped = 0;
+        LocalDateTime window = today.minusDays(AttributeTrackingConstants.MAX_SNAPSHOT_AGE_DAYS);
+        Set<Long> shown = menShown(game);
+        int start = all.size();
+        all.removeIf(s -> s == null || s.getSnapshotDate() != null && s.getSnapshotDate().isBefore(window)
+                || !shown.isEmpty() && s.getPlayerId() != null && !shown.contains(s.getPlayerId()));
+        dropped += start - all.size();
         LocalDateTime full = today.minusDays(SNAPSHOT_FULL_DAYS);
         Map<Long, PlayerAttributeSnapshot> oldest = new HashMap<>();
         for (PlayerAttributeSnapshot s : all) {
@@ -335,7 +352,43 @@ public final class SavePruning {
                 && "WEEKLY".equals(s.getSnapshotType()) && oldest.get(s.getPlayerId()) != s
                 && Math.floorMod(Math.floorDiv(s.getSnapshotDate().toLocalDate().toEpochDay(), 7L),
                         (long) SNAPSHOT_THIN_WEEKS) != 0);
-        return before - all.size();
+        return dropped + before - all.size();
+    }
+
+    /**
+     * FIX-SAVESIZE: a loaded save's attribute history trimmed as a save's would be (an older save may hold more), so a
+     * game loaded from an oversized save plays on with the bounded history. Off inside {@link #withoutPruning}.
+     *
+     * @return the snapshots dropped
+     */
+    static int trimSnapshotsOnLoad(SaveGame game) {
+        if (OFF.get() || game == null || game.getGameDate() == null) {
+            return 0;
+        }
+        return thinSnapshots(game, game.getGameDate());
+    }
+
+    /** FIX-SAVESIZE: the person ids of every man a page can show (squads, free agents, the players' list). */
+    static Set<Long> menShown(SaveGame game) {
+        Set<Long> ids = new HashSet<>();
+        if (game.getAllClubs() != null) {
+            for (Club c : game.getAllClubs()) {
+                if (c != null && c.getPlayers() != null) {
+                    c.getPlayers().forEach(p -> addMan(ids, p));
+                }
+            }
+        }
+        game.getFreeAgents().forEach(p -> addMan(ids, p));
+        if (game.getAllPlayers() != null) {
+            game.getAllPlayers().forEach(p -> addMan(ids, p));
+        }
+        return ids;
+    }
+
+    private static void addMan(Set<Long> ids, Player p) {
+        if (p != null && p.getPerson() != null && p.getPerson().getId() != null) {
+            ids.add(p.getPerson().getId());
+        }
     }
 
     // ------------------------------------------------------------------------------------------------ books
@@ -429,6 +482,7 @@ public final class SavePruning {
         month.setStadiumRent(month.getStadiumRent().add(e.getStadiumRent()));
         month.setOtherExpenses(month.getOtherExpenses().add(e.getOtherExpenses()));
         month.setInterestExpenses(month.getInterestExpenses().add(e.getInterestExpenses()));
+        month.setMenExpenses(month.getMenExpenses().add(e.getMenExpenses())); // SCOT-PLAY-2
         month.setSubscriptions(month.getSubscriptions().add(e.getSubscriptions()));
         month.setOtherIncome(month.getOtherIncome().add(e.getOtherIncome()));
         if (e.getPeriodStart().isBefore(month.getPeriodStart())) {
@@ -453,6 +507,7 @@ public final class SavePruning {
         m.setStadiumRent(zeroed(m.getStadiumRent()));
         m.setOtherExpenses(zeroed(m.getOtherExpenses()));
         m.setInterestExpenses(zeroed(m.getInterestExpenses()));
+        m.setMenExpenses(zeroed(m.getMenExpenses()));
         m.setSubscriptions(zeroed(m.getSubscriptions()));
         m.setOtherIncome(zeroed(m.getOtherIncome()));
         m.setTotalExpenses(zeroed(m.getTotalExpenses()));

@@ -727,7 +727,7 @@ public class ContractManager {
         }
         int[] counts = settleClubs(g, clubs, season, now, day, mine, summary, settled, releasedBy);
 
-        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
+        int signed = fillSquads(g, toFill(clubs, settled), next, start, day, mine, summary, releasedBy);
         standingSheets(settled);
         g.setContractsSeason(next);
         // GATE-02: the season tickets priced at the annual meeting are sold now, the money booked into the new season
@@ -758,12 +758,32 @@ public class ContractManager {
         List<Club> settled = new ArrayList<>();
         java.util.Map<Player, Club> releasedBy = new IdentityHashMap<>();
         int[] counts = settleClubs(g, clubs, season, now, day, mine, summary, settled, releasedBy);
-        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
+        int signed = fillSquads(g, toFill(clubs, settled), next, start, day, mine, summary, releasedBy);
         standingSheets(settled);
         Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover of " + ContractCalendar.countryOf(first) + " clubs to "
                 + ContractCalendar.seasonName(first, next) + ": " + counts[0] + " re-engaged, " + counts[1]
                 + " left their clubs, " + signed + " signed");
         settledLetters(g, mine, settled, summary, next, day, List.of());
+    }
+
+    /**
+     * FIX-FULLSEASON (D31): the clubs the rollover fills: those it settled, then (in game order) every other club with
+     * engagements, whose men were all engaged for the coming season already (a club that entered at the 1 April
+     * handover, CLUB-ARRIVALS: Darwen, engaged by the band of a non-league club, then voted into the League on 28
+     * April, kept its twelve men under the League's minimum of sixteen). Hand-built clubs without engagements are
+     * left alone, as before.
+     */
+    static List<Club> toFill(List<Club> clubs, List<Club> settled) {
+        List<Club> out = new ArrayList<>(settled);
+        Set<Club> in = Collections.newSetFromMap(new IdentityHashMap<>());
+        in.addAll(settled);
+        for (Club club : clubs) {
+            if (!in.contains(club) && club.getPlayerContracts() != null && !club.getPlayerContracts().isEmpty()) {
+                out.add(club);
+                in.add(club);
+            }
+        }
+        return out;
     }
 
     /** G-01: a standing team sheet keeps no man who left (his place, and the captaincy if his, are emptied) */
@@ -1168,6 +1188,29 @@ public class ContractManager {
         return signed;
     }
 
+    /**
+     * FIX-FULLSEASON (D31): a club that joins a league in the close season after the 1 May rollover (a founder of
+     * the Football Alliance, a club voted in after the rollover stopped waiting for the vote) kept the squad of the
+     * band it had then (a non-league club's twelve men); it now signs the men its new band needs by the rule every
+     * short club follows ({@link #fillFoundingClub}), the player's club alike. A club that joins before the rollover
+     * (at the vote it waits for) is filled by the rollover by its new band, so nothing is signed here. Seeded under
+     * {@code contracts:join} (the rollover's own local men keep their streams).
+     *
+     * @return how many men were signed
+     */
+    public static int topUpJoiningClub(SaveGame g, Club club, LocalDate day, RandomSource root) {
+        if (g == null || club == null || club.getId() == null || day == null || root == null
+                || g.getContractsSeason() == null || club.getPlayerContracts() == null
+                || club.getPlayerContracts().isEmpty() || !ContractCalendar.onCareerCalendar(club)) {
+            return 0; // a hand-built club without engagements, or a club on another calendar (its own rollover)
+        }
+        int season = g.getContractsSeason();
+        if (!day.isBefore(SeasonWindow.leagueMonthsStart(season))) {
+            return 0; // the season's football has begun: its next rollover fills the squad by the new band
+        }
+        return fillFoundingClub(g, club, season, day, root.fork("contracts:join"));
+    }
+
     /** The first day of a founding club's engagements for {@code season}: 1 May, or {@code day} when it is earlier. */
     private static LocalDateTime foundingStart(Club club, int season, LocalDate day) {
         LocalDateTime start = ContractCalendar.nextSeasonStart(club, season - 1);
@@ -1523,6 +1566,8 @@ public class ContractManager {
         }
         c.setIsActive(true);
         EngagementTerm.apply(c, club, p, c.getStartDate().toLocalDate()); // TRF-04: the era's term, every club
+        // TRF-13: a free foreigner under a residency rule starts his clock on arrival (AI clubs alike, D31)
+        com.rndmodgames.futtoboru.engine.recruitment.Residency.arrive(g, p, null, club, c.getStartDate().toLocalDate());
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());

@@ -217,3 +217,28 @@ def test_england_data_validates_in_a_core_only_tree(pack):
     """the Second Division record moved into core (number kept through `moved`), so core alone resolves the pyramid"""
     assert "football-league-second" in (pack / "core" / "competitions.json").read_text(encoding="utf-8")
     assert errors(pack) == ""
+
+
+def test_shipped_cup_tie_blocks_keep_1888_1926_on_the_legacy_path():
+    """C2-11: the FA Cup and Scottish Cup `ties` blocks start after 1926-27 (seeded old careers stay identical)."""
+    comps = {c["id"]: c for c in json.loads((ROOT / "core" / "competitions.json").read_text(encoding="utf-8"))}
+    for cid in ("fa-cup", "scottish-cup"):
+        ties = comps[cid]["ties"]
+        assert ties and min(validate.season_start(t["from"]) for t in ties) > 1926
+
+
+def test_malformed_tie_blocks_are_rejected(pack):
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["ties"] = [{"from": "1965-66", "tie": ["AGGREGATE"]},                      # one leg
+                   {"from": "1965-66", "rounds": "Semi", "legs": 2, "tie": ["EXTRA_TIME"]},
+                   {"from": "1965-66", "awayGoalsFrom": "1965-66", "legs": 2, "tie": ["PLAYOFF_NEUTRAL"]},
+                   {"from": "1965-66", "tie": ["PENALTY"]},
+                   {"from": "1965-66", "legs": 2, "tie": ["AGGREGATE", "AWAY_GOALS"], "awayGoalsFrom": "1965-66",
+                    "rounds": "SF", "confidence": "medium", "sources": ["x"]}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "ties[0].tie: `AGGREGATE` needs `legs: 2`" in out
+    assert "`Semi` is not a round" in out
+    assert "`awayGoalsFrom` without `AWAY_GOALS`" in out
+    assert "ties[3].tie" in out and "PENALTY" in out
+    assert "ties[4]" not in out

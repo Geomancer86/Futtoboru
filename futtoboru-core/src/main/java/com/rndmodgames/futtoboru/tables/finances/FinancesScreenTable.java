@@ -110,6 +110,14 @@ public class FinancesScreenTable extends VisTable {
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
         this.add(travelPolicyCard(club)).left().growX().pad(gap).row(); // TRAVEL-01
+        VisTable menExpenses = menExpensesCard(club); // SCOT-PLAY-2: a strictly amateur Scottish club only
+        if (menExpenses != null) {
+            this.add(menExpenses).left().growX().pad(gap).row();
+        }
+        VisTable members = membersCard(club); // ECO-15: socios and election risk, or the board's loans and dividend
+        if (members != null) {
+            this.add(members).left().growX().pad(gap).row();
+        }
 
         // ======================================== INCOME
         section(LanguageModLoader.getValue("finances_income_season"));
@@ -161,12 +169,26 @@ public class FinancesScreenTable extends VisTable {
         // BUG-09: the prize money and the members' subscriptions (season)
         plainRow(ledger, "finances_income_prize", club.getSeasonPrizeIncome());
         plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club));
+        // ECO-15: a member club's socio dues, booked monthly
+        BigDecimal dues = com.rndmodgames.futtoboru.engine.finances.MemberClubs.duesSince(club, getCurrentSeasonStart());
+        if (dues.signum() != 0 || memberRow(club) != null) {
+            category(ledger, LanguageModLoader.getValue("eco15_finances_dues"));
+            VisLabel d = hover(new WrapLabel(books(dues)), dues);
+            d.setName(DUES_ROW);
+            d.setAlignment(Align.right);
+            if (dues.signum() != 0) {
+                d.setColor(UiTheme.color("state.positive"));
+            }
+            ledger.add(d).right().minWidth(UiTheme.size("col.long"));
+            ledger.row();
+        }
         // FIX-LEDGER: one-off income (fines paid by the men, fees repaid, fees received)
         plainRow(ledger, "finances_income_other", seasonOtherIncome(club));
         // FIX-INCOME (bug 8): whatever the club booked as income this season and no line above names shows itself,
         // so the lines always add up to Total Income
         BigDecimal listed = matchDay.add(FriendlyGuarantee.received(club, getCurrentSeasonStart()))
-                .add(nz(club.getSeasonPrizeIncome())).add(seasonSubscriptions(club)).add(seasonOtherIncome(club));
+                .add(nz(club.getSeasonPrizeIncome())).add(seasonSubscriptions(club)).add(seasonOtherIncome(club))
+                .add(dues);
         BigDecimal unlisted = nz(club.getSeasonIncome()).subtract(listed);
         if (unlisted.abs().compareTo(PENNY) >= 0) {
             plainRow(ledger, "finances_unitemised_receipts", unlisted);
@@ -209,6 +231,10 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_interest"), breakdown.interest);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages);
+        if (breakdown.menExpenses.signum() != 0 || menExpensesApply(club)) { // SCOT-PLAY-2: amateur Scots' expenses
+            displayExpenseRow(expenses, LanguageModLoader.getValue("scotplay2_finances_men_expenses"),
+                    breakdown.menExpenses);
+        }
         // FIX-INCOME (bug 8): the journeys and the friendly guarantees paid were in the season's expenditure but in
         // no row; whatever else the club booked shows as its own line, so the rows add up to the total
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel);
@@ -367,6 +393,170 @@ public class FinancesScreenTable extends VisTable {
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.secondary"));
         card.add(hint).left().growX().padLeft(UiTheme.space("sm"));
+        return card;
+    }
+
+    /** SCOT-PLAY-2: names of the men's expenses card, its why line and its two choices, for the layout test */
+    public static final String MEN_EXPENSES_NAME = "finance-men-expenses";
+    public static final String MEN_EXPENSES_WHY = "finance-men-expenses-why";
+    public static final String MEN_EXPENSES_STRICT = "finance-expenses-strict";
+    public static final String MEN_EXPENSES_GENEROUS = "finance-expenses-generous";
+
+    /** SCOT-PLAY-2: true when the club pays its men expenses under a strictly amateur body today */
+    private boolean menExpensesApply(Club club) {
+        return currentGame != null && currentGame.getGameDate() != null
+                && com.rndmodgames.futtoboru.engine.era.AmateurExpenses.applies(currentGame, club,
+                        currentGame.getGameDate().toLocalDate());
+    }
+
+    /**
+     * SCOT-PLAY-2: what the club pays its men in "expenses" while its body allows no wages, why, and the choice:
+     * true travel only (cheap; the men grumble and England tempts them more) or lost time paid generously (dear; the
+     * men are content and refuse English offers more often). Null for any other club.
+     */
+    private VisTable menExpensesCard(Club club) {
+        if (!menExpensesApply(club)) {
+            return null;
+        }
+        String policy = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.policyOf(currentGame, club);
+        int men = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.menPaid(club);
+        int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
+        BigDecimal week = BigDecimal.valueOf((long) perMan * men).divide(BigDecimal.valueOf(240), 2,
+                java.math.RoundingMode.HALF_UP);
+        String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(currentGame, club);
+        VisTable card = Cards.card();
+        card.setName(MEN_EXPENSES_NAME);
+        Cards.section(card, LanguageModLoader.getValue("scotplay2_expenses_heading"), 2);
+        // ECO-06: the amounts are worked out in engine pounds and shown in the club's own money
+        VisLabel why = new WrapLabel(LanguageModLoader.format("scotplay2_expenses_why",
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)),
+                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
+                GameFormat.integer(men),
+                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)),
+                body != null ? body : "SFA")
+                + " " + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
+        why.setWrap(true);
+        why.setColor(UiTheme.color("text.secondary"));
+        why.setName(MEN_EXPENSES_WHY);
+        card.add(why).left().growX().colspan(2).row();
+        VisTable buttons = new VisTable(true);
+        buttons.add(policyButton(club, com.rndmodgames.futtoboru.engine.era.AmateurExpenses.STRICT, policy,
+                MEN_EXPENSES_STRICT, "scotplay2_expenses_strict",
+                "scotplay2_expenses_strict_tip")).left();
+        buttons.add(policyButton(club, com.rndmodgames.futtoboru.engine.era.AmateurExpenses.GENEROUS, policy,
+                MEN_EXPENSES_GENEROUS, "scotplay2_expenses_generous",
+                "scotplay2_expenses_generous_tip")).left();
+        card.add(buttons).left().colspan(2).row();
+        return card;
+    }
+
+    private com.kotcrab.vis.ui.widget.VisTextButton policyButton(Club club, String policy, String current, String name,
+            String key, String tipKey) {
+        int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
+        com.kotcrab.vis.ui.widget.VisTextButton button = new com.kotcrab.vis.ui.widget.VisTextButton(
+                LanguageModLoader.format(key, Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan)))));
+        button.setName(name);
+        button.setDisabled(policy.equals(current));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tipKey);
+        button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (button.isDisabled()) {
+                    return;
+                }
+                com.rndmodgames.futtoboru.engine.era.AmateurExpenses.choose(currentGame, club, policy);
+                updateDynamicComponents();
+            }
+        });
+        return button;
+    }
+
+    private static BigDecimal pence(int pence) {
+        return BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4, java.math.RoundingMode.HALF_UP);
+    }
+
+    /** ECO-15: names of the members' card, its lines and the dues row, for the layout test */
+    public static final String MEMBERS_NAME = "finance-members";
+    public static final String MEMBERS_SOCIOS = "finance-members-socios";
+    public static final String MEMBERS_RISK = "finance-members-risk";
+    public static final String MEMBERS_BOARD = "finance-members-board";
+    public static final String DUES_ROW = "finance-dues";
+
+    /** ECO-15: the member row the club counts socios by today, or null */
+    private com.rndmodgames.futtoboru.engine.finances.MemberClubs.Row memberRow(Club club) {
+        return currentGame == null || currentGame.getGameDate() == null ? null
+                : com.rndmodgames.futtoboru.engine.finances.MemberClubs.memberRow(currentGame, club,
+                        currentGame.getGameDate().toLocalDate());
+    }
+
+    /**
+     * ECO-15: a member club's socios (with their trend), last month's dues and the election risk in words + stars with
+     * its why; a board club's directors' loans and the dividend it last declared under the cap. Null for any other club
+     * (an English club before its board date sees nothing new).
+     */
+    private VisTable membersCard(Club club) {
+        com.rndmodgames.futtoboru.engine.finances.MemberClubs.Row row = memberRow(club);
+        java.time.LocalDate today = currentGame != null && currentGame.getGameDate() != null
+                ? currentGame.getGameDate().toLocalDate() : null;
+        boolean board = row == null && today != null
+                && com.rndmodgames.futtoboru.engine.finances.MemberClubs.boardRung(currentGame, club, today);
+        if (row == null && !board) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.ClubMembership m = club.getMembership();
+        VisTable card = Cards.card();
+        card.setName(MEMBERS_NAME);
+        if (row != null) {
+            Cards.section(card, LanguageModLoader.getValue("eco15_members_heading"), 3);
+            int socios = m != null && m.getSocios() > 0 ? m.getSocios()
+                    : com.rndmodgames.futtoboru.engine.finances.MemberClubs.target(club, row);
+            int before = m != null && m.getSociosBefore() > 0 ? m.getSociosBefore() : socios;
+            String trend = LanguageModLoader.getValue(socios > before ? "eco15_trend_up"
+                    : socios < before ? "eco15_trend_down" : "eco15_trend_level");
+            com.rndmodgames.futtoboru.data.DuesEntry last = com.rndmodgames.futtoboru.engine.finances.MemberClubs
+                    .lastDues(club);
+            String text = LanguageModLoader.format("eco15_socios_line", GameFormat.integer(socios), trend)
+                    + " " + (last != null ? LanguageModLoader.format("eco15_dues_last", books(last.getAmount()))
+                            : LanguageModLoader.getValue("eco15_dues_none"));
+            VisLabel line = new WrapLabel(text);
+            line.setName(MEMBERS_SOCIOS);
+            line.setColor(UiTheme.color("text.secondary"));
+            card.add(line).left().growX().colspan(3).row();
+            com.rndmodgames.futtoboru.engine.finances.MemberClubs.Risk risk = m != null && m.getElectionWhy() != null
+                    ? new com.rndmodgames.futtoboru.engine.finances.MemberClubs.Risk(m.getElectionRisk(),
+                            m.getElectionWhy())
+                    : com.rndmodgames.futtoboru.engine.finances.MemberClubs.electionRisk(club, today);
+            card.add(Cards.header(LanguageModLoader.getValue("eco15_risk_label"))).left();
+            VisTable words = new VisTable();
+            VisLabel word = Cards.tinted(LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.finances.MemberClubs.riskKey(risk.points())), "text.primary");
+            word.setName(MEMBERS_RISK);
+            words.add(word).left().padRight(UiTheme.space("sm"));
+            words.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(
+                    com.rndmodgames.futtoboru.engine.finances.MemberClubs.riskStars(risk.points()))).left();
+            card.add(words).left().colspan(2).row();
+            VisLabel why = new WrapLabel(LanguageModLoader.getValue(risk.whyKey()));
+            why.setName(MEMBERS_RISK + "-why");
+            why.setColor(UiTheme.color("text.secondary"));
+            card.add(why).left().growX().colspan(3).row();
+        } else {
+            Cards.section(card, LanguageModLoader.getValue("eco15_board_heading"), 3);
+            BigDecimal loans = m != null ? m.getDirectorsLoans() : BigDecimal.ZERO;
+            BigDecimal cap = com.rndmodgames.futtoboru.engine.finances.MemberClubs.dividendCap(today);
+            String text = LanguageModLoader.format("eco15_board_loans", books(loans),
+                    books(com.rndmodgames.futtoboru.engine.finances.MemberClubs.loanLimit(club, today)))
+                    + " " + (cap != null ? LanguageModLoader.format("eco15_board_cap",
+                            com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(cap),
+                            books(com.rndmodgames.futtoboru.engine.finances.MemberClubs.shareCapital(club, today)))
+                            : LanguageModLoader.getValue("eco15_board_nocap"))
+                    + (m != null && m.getLastDividendOn() != null
+                            ? " " + LanguageModLoader.format("eco15_board_dividend", books(m.getLastDividend()))
+                            : "");
+            VisLabel line = new WrapLabel(text);
+            line.setName(MEMBERS_BOARD);
+            line.setColor(UiTheme.color("text.secondary"));
+            card.add(line).left().growX().colspan(3).row();
+        }
         return card;
     }
 
@@ -782,9 +972,10 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal otherExpenses = BigDecimal.ZERO;
         BigDecimal interest = BigDecimal.ZERO;
         BigDecimal travel = BigDecimal.ZERO;
+        BigDecimal menExpenses = BigDecimal.ZERO;
         
         BigDecimal getTotal() {
-            return playerWages.add(staffWages)
+            return playerWages.add(menExpenses).add(staffWages)
                              .add(secretaryWage)
                              .add(stadiumMaintenance)
                              .add(pitchMaintenance)
@@ -826,6 +1017,7 @@ public class FinancesScreenTable extends VisTable {
                 breakdown.otherExpenses = breakdown.otherExpenses.add(expense.getOtherExpenses());
                 breakdown.interest = breakdown.interest.add(expense.getInterestExpenses());
                 breakdown.travel = breakdown.travel.add(nz(expense.getTravelExpenses()));
+                breakdown.menExpenses = breakdown.menExpenses.add(expense.getMenExpenses());
             }
         }
         

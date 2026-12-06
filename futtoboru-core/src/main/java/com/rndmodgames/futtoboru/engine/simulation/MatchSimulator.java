@@ -361,8 +361,17 @@ public class MatchSimulator {
      */
     public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        return computeAtInterval(p, said, calls, null);
+    }
+
+    /**
+     * SUB-07: as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map)}
+     * with the secretary's tactical substitution ({@code sub}; null: the trainer's plan).
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, roomShift(currentGame)));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)));
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
@@ -580,6 +589,19 @@ public class MatchSimulator {
         match.setSubsRefused(abandon > 0 && abandon <= 45 ? null : outcome.subsRefused());
         // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
         IntervalDecisions interval = outcome.interval();
+        // FIX-SUBORDER: a secretary's tactical order the referee never saw carried out (the one substitute already on
+        // for a hurt man), for the report; nothing when the match was abandoned before the interval
+        java.util.List<com.rndmodgames.futtoboru.data.Substitution> dropped = new java.util.ArrayList<>();
+        if (interval != null && !(abandon > 0 && abandon <= 45)) {
+            for (com.rndmodgames.futtoboru.data.Substitution d : new com.rndmodgames.futtoboru.data.Substitution[] {
+                    InstantSubstitutes.dropped(match.getHomeClubId(), outcome.substitutions(), interval.homeSub()),
+                    InstantSubstitutes.dropped(match.getAwayClubId(), outcome.substitutions(), interval.awaySub()) }) {
+                if (d != null) {
+                    dropped.add(d);
+                }
+            }
+        }
+        match.setSubOrdersDropped(dropped);
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);
         match.setAwayIntervalWord(interval != null && interval.awayWord() != null ? interval.awayWord().name() : null);
         // MATCH-04: the toss and the ends chosen (the instant result; null from the ECS engine)

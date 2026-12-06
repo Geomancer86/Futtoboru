@@ -127,8 +127,8 @@ class ResidencyQuotaTests extends BaseTest {
 
         Residency.arrive(italian, juve, torino, OCT_1965);
         assertNull(italian.getPerson().getResidentIn(), "a move inside one country starts nothing");
-        Residency.arrive(italian, null, arsenal, OCT_1965);
-        assertNull(italian.getPerson().getResidentIn(), "a free man keeps his clock");
+        Residency.arrive(italian, null, torino, OCT_1965);
+        assertNull(italian.getPerson().getResidentIn(), "a free man joining a club at home starts nothing");
 
         Residency.arrive(italian, juve, arsenal, OCT_1965);
         assertEquals("england", italian.getPerson().getResidentIn());

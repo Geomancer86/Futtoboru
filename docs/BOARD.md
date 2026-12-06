@@ -9,17 +9,16 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| MGR-08 (D73, MANAGER_CAREER): manager / secretary-manager posts on the job board | WORKSTATION | `ws/MGR-08` | 2026-12-06 |
+| MGR-05 (D73, MANAGER_CAREER): powers wired + Who decides panel | WORKSTATION | `ws/MGR-05` | 2026-12-06 |
+| C2-08 (D73, COMPETITIONS_V2): test matches + playoff links | WORKSTATION | `ws/C2-08` | 2026-12-06 |
+| C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
 | FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
-| C2-11 (D73, COMPETITIONS_V2): dated tie rules data | WORKSTATION | `ws/C2-11` | 2026-12-06 |
-| TRF-13 (D73, TRANSFERS_ABROAD): Argentina professional era | WORKSTATION | `ws/TRF-13` | 2026-12-06 |
-| ECO-10 (D73, ECONOMY_1965): cross-border fee conversion | WORKSTATION | `ws/ECO-10` | 2026-12-06 |
-| FIX-PARITY2 (D31): CompetitionParityTests baseline stale on develop (members line moved after 4bb9ee536) | WORKSTATION | `ws/FIX-PARITY2` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
-| SCOT-PLAY-2 (D69: the 9 Dec lever wait is void): SCOT-PLAY-1's held items: real expenses payments, a higher AI approach rate, perceived (not true) rank in the why line, the AI plea in English careers, Scottish amateurism in English careers (re-pins ScottishSeasonBotTest), an English 1890-91 start | BOOK3PRO | `b3/SCOT-PLAY-2` | 2026-12-06 |
-| FIX-FULLSEASON (D31): FullSeasonTests reds: Darwen keeps 12 men after joining the League (no squad top-up on joining?); the player's 1889-90 committee expectations letter missing | BOOK3PRO | `b3/FIX-FULLSEASON` | 2026-12-06 |
-| FIX-SAVESIZE (D31): SaveSizeProbeTests 45.7 MB: probe counts every league's rollover (stops Apr 1891), playerAttributeSnapshots 13.5 MB unbounded; fix the probe, cap the history | BOOK3PRO | `b3/FIX-SAVESIZE` | 2026-12-06 |
+| FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
+| FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
+| FIX-LINDEBT2 (D31, follows producer pick 'AI plans on real gates'): AiSigningRateTest Linfield slides (92/140/227) from rent, ground, admin, not wages; AI committee budgets on total costs vs real income | BOOK3PRO | `b3/FIX-LINDEBT2` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |

@@ -13,6 +13,7 @@
 #                     matches.simulate)
 #   jobs.openings     when the JobManager exists
 #   money.monthReset  on the 1st of a month
+#   money.members     on the 1st of a month (ECO-15)
 #   ui.refresh        when a MainMenuManager exists (null in tests)
 
 # startDay (today)
@@ -47,6 +48,7 @@ preseason
 money.redenominate
 jobs.openings?
 money.monthReset?
+money.members?
 loans
 contracts
 recruitment

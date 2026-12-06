@@ -663,13 +663,36 @@ public class FuttoboruGameEngine {
      */
     public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        giveIntervalOrders(word, calls, null);
+    }
+
+    /**
+     * SUB-07: as {@link #giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map)} with the
+     * secretary's tactical substitution ({@code sub}; null: the trainer's plan; refused unless the rule is ANY).
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
         }
         atInterval = null;
-        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls);
-        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls));
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls
+                + ", substitution: " + sub);
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub));
+    }
+
+    /**
+     * SUB-07: the player's tactical choice at the change of ends, his side {@code lead} goals up; {@code
+     * TacticalAt.NONE} when no match waits or the rule of the day is not ANY.
+     */
+    public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt intervalTactical(int lead) {
+        if (atInterval == null) {
+            return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
+        }
+        return com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.tacticalAt(atInterval.prepared.fixture(),
+                intervalHome(), lead);
     }
 
     /**
@@ -1063,6 +1086,9 @@ public class FuttoboruGameEngine {
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
         if (newDate.getDayOfMonth() == 1) {
             step("money.monthReset", this::resetMonthTotals);
+            // ECO-15: member clubs book their socios' dues, board clubs their directors' loans and dividend
+            step("money.members", () -> com.rndmodgames.futtoboru.engine.finances.MemberClubs.daily(
+                    gameInstance.getCurrentGame(), newDate.toLocalDate()));
             // W-04: Living History measures the world's pressures once a month (Historical returns at once)
             step("era.pressures", () -> com.rndmodgames.futtoboru.engine.era.PressureLedger.monthly(
                     gameInstance.getCurrentGame(), newDate.toLocalDate()));
@@ -1463,6 +1489,9 @@ public class FuttoboruGameEngine {
             if (budgetManager != null) {
                 budgetManager.afterBooking(club, expenses, currentDate);
             }
+            // SCOT-PLAY-2: the men paid expenses feel the club's policy
+            com.rndmodgames.futtoboru.engine.era.AmateurExpenses.afterBooking(gameInstance.getCurrentGame(), club,
+                    expenses.getMenExpenses());
             // BUG-09: one snapshot a week for every club
             com.rndmodgames.futtoboru.engine.finances.FinancialSnapshots.weekly(club, expenses, currentDate);
         }

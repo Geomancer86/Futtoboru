@@ -115,6 +115,8 @@ public class Club implements Serializable {
     /** FAN-01: the supporters' mood and its last causes ({@code engine.fans.Supporters}); optional in saves. */
     private SupportersMood supporters;
     private ClubRecords records;
+    /** ECO-15: socios and dues (member clubs) or directors' loans and dividend (board clubs); optional in saves. */
+    private ClubMembership membership;
 
     /**
      * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
@@ -564,6 +566,15 @@ public class Club implements Serializable {
 
     public void setStature(Double stature) {
         this.stature = stature;
+    }
+
+    /** ECO-15: the club's membership books, or null before the first month ({@code engine.finances.MemberClubs}). */
+    public ClubMembership getMembership() {
+        return membership;
+    }
+
+    public void setMembership(ClubMembership membership) {
+        this.membership = membership;
     }
 
     public ClubRecords getRecords() {

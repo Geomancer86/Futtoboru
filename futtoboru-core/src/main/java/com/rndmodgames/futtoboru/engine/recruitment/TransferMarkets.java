@@ -43,6 +43,11 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * <p>
  * TRF-12: {@code foreignOnField} (absent = no limit): the most foreign players a club may field in one team sheet,
  * read by {@link ForeignSheet}.
+ * <p>
+ * TRF-13: {@code amateur} is the body's {@code amateur.status} ({@code NONE} / {@code STRICT} / {@code STATE}), read by
+ * {@code engine/era/Amateurism} in place of the authority's {@code amateurUntil} wherever the country has a row;
+ * {@code professionalLevels} (absent = 0, every level) is how deep professionalism reaches while two bodies run the
+ * game (Argentina 1931-34: the professional league's top division pays, the amateur association below it does not).
  */
 public final class TransferMarkets {
 
@@ -56,7 +61,8 @@ public final class TransferMarkets {
             String eraCompetition, String retainParam, String feeCapParam, String wageCapParam, double feeWeeks,
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
             List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare,
-            String exitAllowed, Integer exitAge, boolean outsideFifa, Integer foreignOnField) {
+            String exitAllowed, Integer exitAge, boolean outsideFifa, Integer foreignOnField,
+            int professionalLevels) {
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
@@ -186,7 +192,8 @@ public final class TransferMarkets {
                 integer(f, "contractYears") != null ? integer(f, "contractYears") : 1,
                 f.apply("signingOnMax") != null ? num(f, "signingOnMax") : null, num(f, "playerShare"),
                 str(f, "exitAllowed") != null ? str(f, "exitAllowed") : "OPEN", integer(f, "exitAge"),
-                f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean(), integer(f, "foreignOnField"));
+                f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean(), integer(f, "foreignOnField"),
+                integer(f, "professionalLevels") != null ? integer(f, "professionalLevels") : 0);
     }
 
     private static String str(Function<String, JsonValue> f, String field) {

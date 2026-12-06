@@ -111,4 +111,21 @@ class LeagueRollCallTests extends BaseTest {
         League england = league(save, db, "football-league", "england", "stoke");
         assertTrue(LeagueRollCall.members(db, england, 1891).isEmpty(), "a league the data did not found: no roll call");
     }
+    /** FIX-LINDEBT: apply and the game invariants share one rule for when the roll call leaves a league alone */
+    @Test
+    void theRollCallRuleIsSharedByTheApplierAndTheInvariant() {
+        SaveGame save = world();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        League ireland = league(save, db, "irish-league", "ireland", "clarence", "cliftonville", "distillery",
+                "glentoran", "linfield", "milford", "oldpark", "ulster");
+        List<String> members = LeagueRollCall.members(db, ireland, 1891);
+        assertFalse(members.isEmpty(), "the 1891-92 Irish edition exists");
+        assertFalse(LeagueRollCall.playersLeague(save, ireland, members), "an AI-only league: the roll call is enforced");
+        League own = league(save, db, "irish-league", "ireland", "clarence", "cliftonville");
+        own.getLeagueClubs().add(save.getCurrentClub());
+        assertTrue(LeagueRollCall.playersLeague(save, own, members), "the player's club plays in it: skipped");
+        List<String> withPlayer = new ArrayList<>(members);
+        withPlayer.add(save.getCurrentClub().getDataId());
+        assertTrue(LeagueRollCall.playersLeague(save, ireland, withPlayer), "the player's club is a member: skipped");
+    }
 }

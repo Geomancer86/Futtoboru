@@ -188,6 +188,7 @@ public final class TieResolver {
                     break;
                 case COIN_TOSS:
                 case LOTS:
+                case PENALTIES: // C2-11: placeholder (D30), a seeded lot until a shoot-out is played
                     next = lots(tail, random, r.step.name());
                     break;
                 case UPPER_STAYS:
