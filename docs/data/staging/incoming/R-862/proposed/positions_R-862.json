@@ -567,6 +567,114 @@
       "position": "forward",
       "printedAs": "Inside right",
       "source": "https://en.wikipedia.org/wiki/Harry_Campbell_(footballer,_born_1867)"
+    },
+    {
+      "person": "charlie-perry-1864",
+      "nameAsPrinted": "Charlie Perry",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre-half",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Perry_(footballer,_born_1866)"
+    },
+    {
+      "person": "george-woodhall-1864",
+      "nameAsPrinted": "George Woodhall",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre forward / outside right",
+      "source": "https://en.wikipedia.org/wiki/George_Woodhall"
+    },
+    {
+      "person": "willie-groves-1865",
+      "nameAsPrinted": "Willie Groves",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Striker",
+      "source": "https://en.wikipedia.org/wiki/Willie_Groves"
+    },
+    {
+      "person": "dickie-baugh-1864",
+      "nameAsPrinted": "Dickie Baugh",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Right back",
+      "source": "https://en.wikipedia.org/wiki/Dickie_Baugh"
+    },
+    {
+      "person": "charlie-mason-1863",
+      "nameAsPrinted": "Charlie Mason",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Left back",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Mason_(footballer,_born_1863)"
+    },
+    {
+      "person": "harry-allen-1866",
+      "nameAsPrinted": "Harry Allen",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Harry_Allen_(footballer,_born_1866)"
+    },
+    {
+      "person": "albert-fletcher-1867",
+      "nameAsPrinted": "Albert Fletcher",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Right half",
+      "source": "https://en.wikipedia.org/wiki/Albert_Fletcher_(footballer,_born_1867)"
+    },
+    {
+      "person": "david-wykes-1867",
+      "nameAsPrinted": "David Wykes",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward / winger",
+      "source": "https://en.wikipedia.org/wiki/David_Wykes"
+    },
+    {
+      "person": "alf-shelton-1865",
+      "nameAsPrinted": "Alf Shelton",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Left half",
+      "source": "https://en.wikipedia.org/wiki/Alf_Shelton"
+    },
+    {
+      "person": "harry-daft-1866",
+      "nameAsPrinted": "Harry Daft",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside left",
+      "source": "https://en.wikipedia.org/wiki/Harry_Daft"
+    },
+    {
+      "person": "tom-mcinnes-1869",
+      "nameAsPrinted": "Tom McInnes",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
+    },
+    {
+      "person": "george-toone-1868",
+      "nameAsPrinted": "George Toone",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/George_Toone_(footballer,_born_1868)"
     }
   ]
 }
