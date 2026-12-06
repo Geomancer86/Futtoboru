@@ -124,6 +124,8 @@ public class SettingsScreen implements Screen {
     /** FIN-WORDS: the £sd style (ledger or short) and the today's-value hover */
     static final String LSD_STYLE = "money_lsd_style";
     static final String TODAY_VALUE = "today_value";
+    /** QOL-INBOX: other clubs' results in one weekly digest (on) or one letter each (off) */
+    static final String RESULTS_DIGEST = "results_digest";
     static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
@@ -295,6 +297,8 @@ public class SettingsScreen implements Screen {
         model.add(TAB_GAMEPLAY, LSD_STYLE, GameOptions.DEFAULT_LSD_STYLE.name(), GameOptions.lsdStyle().name());
         model.add(TAB_GAMEPLAY, TODAY_VALUE, Boolean.toString(GameOptions.DEFAULT_TODAY_VALUE),
                 Boolean.toString(GameOptions.todayValue()));
+        model.add(TAB_GAMEPLAY, RESULTS_DIGEST, Boolean.toString(GameOptions.DEFAULT_RESULTS_DIGEST),
+                Boolean.toString(GameOptions.resultsDigest()));
         model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
         model.add(TAB_GAMEPLAY, VICE_MODE, GameOptions.DEFAULT_VICE_MODE.name(), GameOptions.viceMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
@@ -530,6 +534,9 @@ public class SettingsScreen implements Screen {
                 i -> change(LSD_STYLE, styles[i].name()));
         row(pane, LSD_STYLE, text("settings_money_lsd_style"), style, text("settings_money_lsd_style_help"));
         row(pane, TODAY_VALUE, text("settings_today_value"), toggle(TODAY_VALUE), text("settings_today_value_help"));
+        // QOL-INBOX: other grounds' results in one weekly "Back numbers" item, or one letter each as before
+        row(pane, RESULTS_DIGEST, text("settings_results_digest"), toggle(RESULTS_DIGEST),
+                text("settings_results_digest_help"));
         // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
         GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
         String[] autosaveLabels = new String[autosaveModes.length];
@@ -1126,6 +1133,9 @@ public class SettingsScreen implements Screen {
             break;
         case TODAY_VALUE:
             game.preferences.updateTodayValue(Boolean.parseBoolean(value));
+            break;
+        case RESULTS_DIGEST:
+            game.preferences.updateResultsDigest(Boolean.parseBoolean(value));
             break;
         case FOLLOW_MODE:
             game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));

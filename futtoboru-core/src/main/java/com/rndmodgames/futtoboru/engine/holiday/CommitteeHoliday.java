@@ -64,7 +64,7 @@ public final class CommitteeHoliday {
         SaveGame g = app.getCurrentGame();
         LocalDate today = g.getGameDate().toLocalDate();
         this.until = until != null ? until : today;
-        this.seasonStart = SeasonCalendar.forSeason(SeasonCalendar.startYearOf(this.until) - 1).rolloverDay();
+        this.seasonStart = SeasonCalendar.rolloverOf(SeasonCalendar.startYearOf(this.until) - 1); // ARG-PLAY-2b
         Club c = g.getCurrentClub();
         this.club = c != null ? c.getId() : null;
         this.desk = new CommitteeDesk(app, Futtoboru.randomOf(app).fork("committee-holiday"));
@@ -86,16 +86,17 @@ public final class CommitteeHoliday {
             // ROLL-FLOW: the calendar's season turns on 1 April but the rollover is 1 May, so in April the season
             // "of today" is the next one: the coming rollover is the season before's (an April holiday ran 13 months,
             // and a carry-on from an April save had the committee play a whole extra season)
-            LocalDate before = SeasonCalendar.forSeason(cal.getStartYear() - 1).rolloverDay();
+            LocalDate before = SeasonCalendar.rolloverOf(cal.getStartYear() - 1); // ARG-PLAY-2b: the career's calendar
             if (before.isAfter(today)) {
                 return before;
             }
             LocalDate day = cal.rolloverDay();
-            return day.isAfter(today) ? day : SeasonCalendar.forSeason(cal.getStartYear() + 1).rolloverDay();
+            return day.isAfter(today) ? day : SeasonCalendar.rolloverOf(cal.getStartYear() + 1);
         }
         case LEAGUE_OPENING: {
             LocalDate day = cal.leagueOpening();
-            return day.isAfter(today) ? day : SeasonCalendar.forSeason(cal.getStartYear() + 1).leagueOpening();
+            return day.isAfter(today) ? day
+                    : SeasonCalendar.forSeason(cal.getStartYear() + 1, cal.getCountry()).leagueOpening();
         }
         default:
             return picked;

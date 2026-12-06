@@ -84,7 +84,8 @@ public final class Motions {
         if (RuleBook.isRuleKind(kind)) {
             return "motion_kind_" + kind;
         }
-        if (isPressKind(kind)) {
+        if (isPressKind(kind) || CommitteeMotion.SACK_TRAINER.equals(kind)
+                || CommitteeMotion.FRIENDLY_ABROAD.equals(kind) || CommitteeMotion.BAN_DRINK.equals(kind)) {
             return "motion_kind_" + kind; // PRESS-01
         }
         if (CommitteeMotion.WAGE_MEANS.equals(kind)) {
@@ -141,7 +142,7 @@ public final class Motions {
             return "motion_no_committee";
         }
         for (CommitteeMotion m : c.getMotions()) {
-            if (!m.isBooking() && m.getPutOn() != null && m.getPutOn().getYear() == now.getYear()
+            if (!m.isBooking() && !m.isTabled() && m.getPutOn() != null && m.getPutOn().getYear() == now.getYear()
                     && m.getPutOn().getMonthValue() == now.getMonthValue()) {
                 return "motion_this_month";
             }

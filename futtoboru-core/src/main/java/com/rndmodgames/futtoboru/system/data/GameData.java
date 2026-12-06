@@ -163,6 +163,8 @@ public class GameData {
         for (com.rndmodgames.futtoboru.data.Position p : com.rndmodgames.futtoboru.data.Position.values()) {
             positions.add(p.getDataId());
         }
+        // POS-91: the source names the line only ("a forward"): squadPositions gives him a free forward slot
+        positions.add(GameData.LINE_FORWARD);
         ENUMS.put("position", positions);
         // H-05: what kind of body a club grew out of (same list as tools/data/validate.py)
         ENUMS.put("club_origin", new TreeSet<>(Arrays.asList("church", "cricket", "works", "school", "old-boys",
@@ -274,7 +276,7 @@ public class GameData {
     static {
         spec("continent", "id", "str!", "name", "str!");
         spec("country", "id", "str!", "name", "str!", "formalName", "str", "continent", "ref:continent!",
-                "selectableByDefault", "bool");
+                "selectableByDefault", "bool", "southernHemisphere", "bool");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");
@@ -287,7 +289,9 @@ public class GameData {
                 // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                 "founded", "datetime", "founders", "refs?:club",
                 // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
-                "replaces", "ref:competition");
+                "replaces", "ref:competition",
+                // PACK-89: the country's clubs that enter the world on the founding day outside the league
+                "leaguelessClubs", "refs?:club");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",
@@ -295,7 +299,8 @@ public class GameData {
                 "dissolved", "datetime", "parentFrom", "datetime", "parentUntil", "datetime", "confidence",
                 "enum:confidence", "notes", "str");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
-        spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "country", "ref:country!",
+        spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "foundedOn", "date",
+                "country", "ref:country!",
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
                 "rivals", "refs:club", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
@@ -798,7 +803,9 @@ public class GameData {
         for (DataRecord c : all(COMPETITION)) {
             if (c.has("founded") && java.time.LocalDateTime.parse(c.str("founded")).isAfter(start)
                     && !playsCountry(season, c.ref("country"))) { // FOUND-DIV3: see playsCountry
-                for (String club : c.refs("founders")) {
+                java.util.Set<String> entering = new java.util.LinkedHashSet<>(c.refs("founders"));
+                entering.addAll(c.refs("leaguelessClubs")); // PACK-89
+                for (String club : entering) {
                     if (!participants.contains(club)) {
                         out.add(club);
                     }
@@ -840,16 +847,43 @@ public class GameData {
      */
     public Map<String, com.rndmodgames.futtoboru.data.Position> squadPositions(DataRecord squad) {
         Map<String, com.rndmodgames.futtoboru.data.Position> out = new LinkedHashMap<>();
+        List<String> lineForwards = new ArrayList<>();
+        Map<com.rndmodgames.futtoboru.data.Position, Integer> held = new java.util.EnumMap<>(
+                com.rndmodgames.futtoboru.data.Position.class);
         for (Map.Entry<String, JsonValue> e : squadTable(squad, "positions").entrySet()) {
             String person = resolve(PERSON, e.getKey());
-            com.rndmodgames.futtoboru.data.Position p = com.rndmodgames.futtoboru.data.Position
-                    .fromDataId(e.getValue().getString("position", null));
+            String id = e.getValue().getString("position", null);
+            com.rndmodgames.futtoboru.data.Position p = com.rndmodgames.futtoboru.data.Position.fromDataId(id);
             if (person != null && p != null) {
                 out.put(person, p);
+                held.merge(p, 1, Integer::sum);
+            } else if (person != null && LINE_FORWARD.equals(id)) {
+                out.put(person, null); // keeps the squad's order; the slot is given below
+                lineForwards.add(person);
             }
+        }
+        // POS-91: a man the source names only "a forward" takes the least-held forward slot of his squad (centre first,
+        // then the insides, then the wings), in the squad's order: deterministic, and the 2-3-5 stays filled
+        for (String person : lineForwards) {
+            com.rndmodgames.futtoboru.data.Position best = null;
+            for (com.rndmodgames.futtoboru.data.Position slot : FORWARD_FILL_ORDER) {
+                if (best == null || held.getOrDefault(slot, 0) < held.getOrDefault(best, 0)) {
+                    best = slot;
+                }
+            }
+            out.put(person, best);
+            held.merge(best, 1, Integer::sum);
         }
         return out;
     }
+
+    /** POS-91: the data value of a position that names the forward line only (no slot) */
+    public static final String LINE_FORWARD = "forward";
+
+    private static final com.rndmodgames.futtoboru.data.Position[] FORWARD_FILL_ORDER = {
+            com.rndmodgames.futtoboru.data.Position.CENTRE_FORWARD, com.rndmodgames.futtoboru.data.Position.INSIDE_RIGHT,
+            com.rndmodgames.futtoboru.data.Position.INSIDE_LEFT, com.rndmodgames.futtoboru.data.Position.RIGHT_WING,
+            com.rndmodgames.futtoboru.data.Position.LEFT_WING };
 
     /** RAT-01: a squad's sourced ratings (tier 1-5 and role notes) by canonical person id; a man without one has none. */
     public Map<String, SquadRating> squadRatings(DataRecord squad) {
@@ -1885,7 +1919,10 @@ public class GameData {
         default:
             if (type.startsWith("enum:")) {
                 Set<String> allowed = ENUMS.get(type.substring(5));
-                expect(v.isString() && allowed.contains(v.asString()), v, where, "one of " + allowed);
+                // POS-91: a position may name its source page directly (an http(s) link)
+                boolean url = "position_source".equals(type.substring(5)) && v.isString()
+                        && v.asString().matches("https?://\\S+");
+                expect(url || v.isString() && allowed.contains(v.asString()), v, where, "one of " + allowed);
             } else if (type.startsWith("enums:")) {
                 Set<String> allowed = ENUMS.get(type.substring(6));
                 if (!isListOfStrings(v)) {
@@ -3042,9 +3079,43 @@ public class GameData {
         long last = IdAllocator.REGISTRY_MAX;
         long next = Long.MAX_VALUE;
         final Map<String, Map<String, Long>> ids = new LinkedHashMap<>();
+        /** PACK-89: kind -> lower data id -> {number, from pack} of the records moved in from a season pack */
+        final Map<String, Map<String, Moved>> moved = new LinkedHashMap<>();
 
         Registry(String where) {
             this.where = where;
+        }
+    }
+
+    /** PACK-89: a record moved into a pack keeps the number the {@code from} pack registered for it. */
+    record Moved(long number, String from) {
+    }
+
+    /** PACK-89: reads {@code moved} (kind -> data id -> {number, from}); numbers outside the pack's range are allowed. */
+    private void readMoved(JsonValue data, String where, Registry reg) {
+        JsonValue moved = data.get("moved");
+        if (moved == null) {
+            return;
+        }
+        if (!moved.isObject()) {
+            report.error(where, "`moved` must be an object of kind -> {data id: {number, from}}");
+            return;
+        }
+        for (JsonValue kind = moved.child; kind != null; kind = kind.next) {
+            if (!ids.containsKey(kind.name) || !kind.isObject()) {
+                report.error(where + ".moved", "unknown kind `" + kind.name + "` or not an object");
+                continue;
+            }
+            Map<String, Moved> table = reg.moved.computeIfAbsent(kind.name, k -> new LinkedHashMap<>());
+            for (JsonValue e = kind.child; e != null; e = e.next) {
+                JsonValue n = e.isObject() ? e.get("number") : null;
+                JsonValue from = e.isObject() ? e.get("from") : null;
+                if (n == null || !n.isLong() || from == null || !from.isString()) {
+                    report.error(where + ".moved." + kind.name + "." + e.name, "expected {\"number\": n, \"from\": pack}");
+                    continue;
+                }
+                table.put(e.name.toLowerCase(), new Moved(n.asLong(), from.asString()));
+            }
         }
     }
 
@@ -3074,6 +3145,7 @@ public class GameData {
         } else {
             report.error(where, "`next` must be a whole number");
         }
+        readMoved(data, where, reg);
         JsonValue kinds = data.get("ids");
         if (kinds == null || !kinds.isObject()) {
             report.error(where, "`ids` must be an object of kind -> {data id: number}");
@@ -3122,6 +3194,38 @@ public class GameData {
                         continue;
                     }
                     if (entries.computeIfAbsent(k.getKey(), x -> new HashMap<>()).putIfAbsent(e.getKey(), e.getValue()) != null) {
+                        report.error(reg.where, k.getKey() + " `" + e.getKey() + "` has two entries");
+                    }
+                }
+            }
+        }
+        // PACK-89: a record moved in from a season pack keeps that pack's number. With the pack loaded its own entry
+        // must be there with the same number (one registration); without it the moved entry numbers the record.
+        for (Map.Entry<String, Registry> pr : registries.entrySet()) {
+            Registry reg = pr.getValue();
+            for (Map.Entry<String, Map<String, Moved>> k : reg.moved.entrySet()) {
+                for (Map.Entry<String, Moved> e : k.getValue().entrySet()) {
+                    Moved m = e.getValue();
+                    String label = pr.getKey() + " moved " + k.getKey() + " `" + e.getKey() + "`";
+                    if (reg.ids.getOrDefault(k.getKey(), Collections.emptyMap()).containsKey(e.getKey())) {
+                        report.error(reg.where, k.getKey() + " `" + e.getKey() + "` is both in `ids` and in `moved`");
+                        continue;
+                    }
+                    Registry from = registries.get(m.from());
+                    if (from != null) {
+                        Long had = from.ids.getOrDefault(k.getKey(), Collections.emptyMap()).get(e.getKey());
+                        if (had == null || had != m.number()) {
+                            report.error(reg.where, label + " has number " + m.number() + " but " + m.from()
+                                    + "/ids.json has " + had);
+                        }
+                        continue;
+                    }
+                    String prev = byNumber.putIfAbsent(m.number(), label);
+                    if (prev != null) {
+                        report.error(reg.where, "number " + m.number() + " is used twice (" + prev + " and " + label + ")");
+                        continue;
+                    }
+                    if (entries.computeIfAbsent(k.getKey(), x -> new HashMap<>()).putIfAbsent(e.getKey(), m.number()) != null) {
                         report.error(reg.where, k.getKey() + " `" + e.getKey() + "` has two entries");
                     }
                 }

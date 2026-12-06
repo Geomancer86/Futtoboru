@@ -159,7 +159,6 @@ public class LeagueDetailScreenTable extends VisTable {
                 VisTable row = new VisTable();
                 row.add(CompetitionUi.dim(match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : ""))
                     .width(UiTheme.size("col.label")).left();
-                row.add(ownLabel(homeClub, Align.right)).width(UiTheme.size("table.league.club")).right();
                 com.kotcrab.vis.ui.widget.LinkLabel scoreLink = new com.kotcrab.vis.ui.widget.LinkLabel(
                     match.getHomeGoals() + " - " + match.getAwayGoals());
                 scoreLink.setListener(url -> {
@@ -167,8 +166,8 @@ public class LeagueDetailScreenTable extends VisTable {
                         menuManager.showMatchResult(match);
                     }
                 });
-                row.add(scoreLink).width(UiTheme.size("col.score")).center().padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
-                row.add(ownLabel(awayClub, Align.left)).width(UiTheme.size("table.league.club")).left();
+                CompetitionUi.fixtureRow(row, ownLabel(homeClub, Align.right), scoreLink, ownLabel(awayClub, Align.left),
+                    UiTheme.size("table.league.club"), UiTheme.space("sm"));
                 row.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.KEEP_FONT); // a fixture line, not a data-table row
                 contentTable.add(row).padLeft(pad).padTop(UiTheme.space("xxs")).fill(false, false).row();
             }
@@ -187,10 +186,9 @@ public class LeagueDetailScreenTable extends VisTable {
                     VisTable row = new VisTable();
                     row.add(CompetitionUi.dim(match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : ""))
                         .width(UiTheme.size("col.label")).left();
-                    row.add(ownLabel(homeClub, Align.right)).width(UiTheme.size("table.league.club")).right();
-                    row.add(CompetitionUi.dim(LanguageModLoader.getValue("match_vs"))).width(UiTheme.size("col.score")).center()
-                        .padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
-                    row.add(ownLabel(awayClub, Align.left)).width(UiTheme.size("table.league.club")).left();
+                    CompetitionUi.fixtureRow(row, ownLabel(homeClub, Align.right),
+                        CompetitionUi.dim(LanguageModLoader.getValue("match_vs")), ownLabel(awayClub, Align.left),
+                        UiTheme.size("table.league.club"), UiTheme.space("sm"));
                     row.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.KEEP_FONT); // a fixture line, not a data-table row
                     contentTable.add(row).padLeft(pad).padTop(UiTheme.space("xxs")).fill(false, false).row();
                     count++;

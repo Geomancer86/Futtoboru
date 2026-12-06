@@ -44,6 +44,10 @@ public final class IndividualTraining {
     public static final String GOALKEEPING = "goalkeeping";
     public static final String OFF_THE_ROADS = "off-the-roads";
     public static final String REST = "rest";
+    /** DEPTH-INDIV: the narrower focuses (a man's own dribbling, his kicking, his heading and charging) */
+    public static final String EXTRA_DRIBBLING = "extra-dribbling";
+    public static final String EXTRA_KICKING = "extra-kicking";
+    public static final String HEADING_CHARGING = "heading-charging";
 
     /** The lengths offered, in weeks (0 = until stopped). */
     public static final int[] LENGTHS = { 1, 2, 4, 0 };
@@ -79,6 +83,24 @@ public final class IndividualTraining {
     static final double AI_WEEKS_REST = 1;
     static final double AI_WEEKS_WEAK = 3;
 
+    /** placeholder (D30), DEPTH-INDIV: what a man takes from work of his own by age (to 21, 25, 29, 32, older) */
+    static final int[] AGE_CUTS = { 21, 25, 29, 32 };
+    static final double[] AGE_GAIN = { 1.25, 1.1, 1.0, 0.8, 0.6 };
+    /** placeholder (D30): the strain of his own session by the same ages (an older man's legs pay more) */
+    static final double[] AGE_STRAIN = { 0.9, 1.0, 1.0, 1.15, 1.3 };
+    /** placeholder (D30): a hot head sticks less at lone work: temper 0 x(1+s), 50 x1, 100 x(1-s) */
+    static final double TEMPER_SPREAD = 0.2;
+    /** placeholder (D30): the step (sum of the kind's attributes) that counts as a week's progress */
+    static final double NOTE_STEP = 1.0;
+    /** placeholder (D30): weeks without a step before the trainer calls a man stale */
+    static final int STALE_WEEKS = 3;
+    /** placeholder (D30): the progress since the work began (attribute points summed) cut into five words */
+    static final double[] PROGRESS_CUTS = { 1, 2, 4, 6 };
+    /** placeholder (D30): the doubt of the progress stars (attribute points either side) without a trainer / at the
+     * worst trainer; the best trainer sees it exactly */
+    static final double PROGRESS_SPREAD_NONE = 3;
+    static final double PROGRESS_SPREAD_WORST = 2;
+
     private static final String G = "individual";
 
     /** Test hook (TrainingGridPinTests): true runs the path before TR-IND (no man has work of his own). */
@@ -107,6 +129,12 @@ public final class IndividualTraining {
     private static final List<Kind> KINDS = List.of(
             new Kind(EXTRA_SPRINTS, TrainingRules.PHYSICAL, "sprints", "normal", List.of("speed", "acceleration"),
                     true, false),
+            new Kind(EXTRA_DRIBBLING, TrainingRules.TECHNICAL, "ball-practice", "normal",
+                    List.of("dribbling", "oneTwos"), true, false),
+            new Kind(EXTRA_KICKING, TrainingRules.TECHNICAL, "ball-practice", "normal",
+                    List.of("kicking", "longShots"), true, false),
+            new Kind(HEADING_CHARGING, TrainingRules.TECHNICAL, "ball-practice", "normal",
+                    List.of("heading", "jumping", "strength"), true, false),
             new Kind(EXTRA_BALL, TrainingRules.TECHNICAL, "ball-practice", "normal",
                     List.of("passing", "dribbling", "kicking"), true, false),
             new Kind(WALKING_CURE, TrainingRules.PHYSICAL, "walking", "light", List.of("stamina", "endurance"), true,
@@ -250,7 +278,16 @@ public final class IndividualTraining {
             return Outcome.FULL;
         }
         LocalDateTime start = today.toLocalDate().atStartOfDay();
-        t.putWork(p.getId(), new IndividualWork(p.getId(), kindId, start, weeks > 0 ? start.plusWeeks(weeks) : null));
+        IndividualWork w = new IndividualWork(p.getId(), kindId, start, weeks > 0 ? start.plusWeeks(weeks) : null);
+        IndividualWork old = t.workOf(p.getId());
+        if (old != null && kindId.equals(old.getKind()) && old.getBase() != null) {
+            w.setBase(old.getBase()); // the same work again: his progress runs on
+            w.setLast(old.getLast());
+            w.setStill(old.getStill());
+        } else if (!k.attributes().isEmpty()) {
+            w.setBase((float) sum(p, k.attributes()));
+        }
+        t.putWork(p.getId(), w);
         return Outcome.SET;
     }
 
@@ -331,7 +368,8 @@ public final class IndividualTraining {
         double gain = a.condition() / 100.0 * in.condition() * Training.trainerScale(game, club, k.group(), rules)
                 * gainMul();
         double drain = rules.value("condition-session-drain") * in.drain() * drainMul();
-        double strain = in.injury() * ("sprints".equals(a.id()) ? Fatigue.sprintLoad() : 1.0) * strainMul();
+        double strain = in.injury() * ("sprints".equals(a.id()) ? Fatigue.sprintLoad() : 1.0) * strainMul()
+                * ageStrain(p, day);
         double chance = a.injury() * in.injury() * knockMul();
         if (TrainingRules.PHYSICAL.equals(k.group()) && ground == Fatigue.Ground.FROST) {
             gain *= Fatigue.frostRunGain();
@@ -347,13 +385,14 @@ public final class IndividualTraining {
      * @return the man's drift that day with his extra work on top of the team's ({@code team}, already without what
      *         he skipped): the kind's group trains the kind's attributes, the share grows; recovery kinds: the team's
      */
-    static TrainingDrift drift(SaveGame game, Club club, LocalDate day, TrainingRules rules, Fatigue.Ground ground,
-            Kind k, TrainingDrift team) {
+    static TrainingDrift drift(SaveGame game, Club club, Player p, LocalDate day, TrainingRules rules,
+            Fatigue.Ground ground, Kind k, TrainingDrift team) {
         if (!k.extra()) {
             return team;
         }
         TrainingRules.Intensity in = rules.intensity(k.pace());
         double add = in.trainedShare() * Training.trainerScale(game, club, k.group(), rules) * driftMul()
+                * manGain(p, day)
                 * (TrainingRules.PHYSICAL.equals(k.group()) && ground == Fatigue.Ground.FROST
                         ? Fatigue.frostRunGain() : 1.0);
         List<String> physical = team != null ? new ArrayList<>(team.physical()) : new ArrayList<>();
@@ -432,7 +471,8 @@ public final class IndividualTraining {
                     bestGap = feet - legs;
                 } else if (legs - feet > bestGap) {
                     best = p;
-                    bestKind = EXTRA_BALL;
+                    // DEPTH-INDIV: the weaker of his dribbling and his kicking
+                    bestKind = mean(p, "dribbling") <= mean(p, "kicking") ? EXTRA_DRIBBLING : EXTRA_KICKING;
                     bestGap = legs - feet;
                 }
             }
@@ -526,10 +566,125 @@ public final class IndividualTraining {
                 dayLoad += plan.strain();
                 risk += plan.chance() * 1000;
                 focus += rules.intensity(k.pace()).trainedShare() * Training.trainerScale(game, club, k.group(), rules)
-                        * driftMul();
+                        * driftMul() * manGain(p, day);
             }
             load = Math.max(load, dayLoad);
         }
         return new Forecast(k, days, paused, load, risk, focus);
+    }
+
+    // ----------------------------------------------------------------------------------- DEPTH-INDIV: the man
+
+    private static int ageBand(Player p, LocalDate day) {
+        int age = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.age(p, day);
+        int b = 0;
+        while (b < AGE_CUTS.length && age > AGE_CUTS[b]) {
+            b++;
+        }
+        return b;
+    }
+
+    /**
+     * DEPTH-INDIV: how much of his own work a man takes in: a young man more, an old one less; a steady man sticks at
+     * lone work, a hot head less (VH-3a temperament). About 1 for a man of 25 to 29 and average temper. No draw.
+     */
+    public static double manGain(Player p, LocalDate day) {
+        if (p == null) {
+            return 1;
+        }
+        double temper = p.getId() != null || p.getTemperament() != null
+                ? com.rndmodgames.futtoboru.engine.discipline.Temperament.of(p) : 50;
+        return AGE_GAIN[ageBand(p, day)] * (1 - TEMPER_SPREAD * (temper - 50) / 50.0);
+    }
+
+    /** DEPTH-INDIV: the strain of his own session by age (older legs pay more). */
+    static double ageStrain(Player p, LocalDate day) {
+        return p == null ? 1 : AGE_STRAIN[ageBand(p, day)];
+    }
+
+    static double sum(Player p, List<String> attributes) {
+        double s = 0;
+        for (String a : attributes) {
+            Float v = TrainingDrift.get(p, a);
+            s += v != null ? v : 0;
+        }
+        return s;
+    }
+
+    /** @return the man's progress at his work since it began (attribute points summed; 0 for a recovery kind) */
+    public static double progress(Player p, IndividualWork w) {
+        Kind k = w != null ? kind(w.getKind()) : null;
+        if (p == null || k == null || k.attributes().isEmpty() || w.getBase() == null) {
+            return 0;
+        }
+        return sum(p, k.attributes()) - w.getBase();
+    }
+
+    /** @return the band (1 nothing yet .. 5 transformed) of his progress */
+    public static int progressBand(Player p, IndividualWork w) {
+        return PerceptionStars.band(progress(p, w), PROGRESS_CUTS);
+    }
+
+    /**
+     * D46: his progress in stars as the club's trainer sees it: exact for the best trainer, doubtful for a poor one,
+     * more so without a trainer. No draw.
+     */
+    public static PerceptionStars.Rating progressStars(SaveGame game, Club club, Player p, IndividualWork w) {
+        Kind k = w != null ? kind(w.getKind()) : null;
+        String group = k != null && TrainingRules.TECHNICAL.equals(k.group()) ? TrainingRules.TECHNICAL
+                : TrainingRules.PHYSICAL;
+        int skill = game != null ? Training.trainerSkill(game, club, group) : -1;
+        return PerceptionStars.around(progress(p, w), PROGRESS_CUTS, progressSpread(skill));
+    }
+
+    /** @return the doubt (attribute points either side) of an observer of that trainer skill (-1: no trainer) */
+    static double progressSpread(int skill) {
+        return skill < 0 ? PROGRESS_SPREAD_NONE
+                : PROGRESS_SPREAD_WORST * (1 - Math.max(0, Math.min(1, (skill - Training.SKILL_MIN)
+                        / (double) Training.SKILL_SPAN)));
+    }
+
+    /**
+     * DEPTH-INDIV: the weekly look at every man on work with attributes to gain (every club, no draw): a step since
+     * last week is a note "up"; {@link #STALE_WEEKS} weeks without one, a note "stale" (once, then the count starts
+     * again). Notes go on the closing week's report as "man id|kind id|up/stale".
+     */
+    public static void weeklyLook(Club club, com.rndmodgames.futtoboru.data.TrainingWeekReport report) {
+        if (off || club == null || club.getTraining() == null || club.getTraining().getIndividual().isEmpty()
+                || club.getPlayers() == null) {
+            return;
+        }
+        for (IndividualWork w : club.getTraining().getIndividual()) {
+            Kind k = kind(w.getKind());
+            Player p = null;
+            for (Player q : club.getPlayers()) {
+                if (q != null && w.getPlayer() != null && w.getPlayer().equals(q.getId())) {
+                    p = q;
+                }
+            }
+            if (k == null || p == null || k.attributes().isEmpty()) {
+                continue;
+            }
+            double now = sum(p, k.attributes());
+            if (w.getBase() == null) {
+                w.setBase((float) now);
+            }
+            double before = w.getLast() != null ? w.getLast() : w.getBase();
+            if (now - before >= NOTE_STEP) {
+                w.setStill(0);
+                if (report != null) {
+                    report.addNote(p.getId() + "|" + k.id() + "|up");
+                }
+            } else {
+                w.setStill(w.getStill() + 1);
+                if (w.getStill() >= STALE_WEEKS) {
+                    w.setStill(0);
+                    if (report != null) {
+                        report.addNote(p.getId() + "|" + k.id() + "|stale");
+                    }
+                }
+            }
+            w.setLast((float) now);
+        }
     }
 }

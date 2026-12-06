@@ -78,20 +78,6 @@
     "generated": true
   },
   {
-    "id": "alex-mcleod-1865",
-    "firstName": "Alex",
-    "lastName": "McLeod",
-    "born": "1862-02-19",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
     "id": "alexander-mclardie-1865",
     "firstName": "Alexander",
     "lastName": "McLardie",
@@ -626,19 +612,6 @@
     "generated": true
   },
   {
-    "id": "charles-kelly-1865-2",
-    "firstName": "Charles",
-    "lastName": "Kelly",
-    "born": "1863-04-26",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189011011.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
     "id": "charles-mcghee-1865",
     "firstName": "Charles",
     "lastName": "McGhee",
@@ -1122,32 +1095,6 @@
     "notes": "Forward; Lincoln City 1892-93 (27 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
   },
   {
-    "id": "frank-watt-1865",
-    "firstName": "Frank",
-    "lastName": "Watt",
-    "born": "1866-02-16",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Rangers_F.C._season",
-      "https://en.wikipedia.org/wiki/Frank_Watt_(footballer)",
-      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18890309.html",
-      "https://www.londonhearts.com/scotland/games/18890415.html",
-      "https://www.londonhearts.com/scotland/games/18900322.html",
-      "https://www.londonhearts.com/scotland/games/18910404.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
-    ],
-    "notes": "Rangers 1891-92 (4 apps). No birth year found, 1865 is a placeholder estimate. Born Kilbirnie. Francis Watt (1866-1951); Kilbirnie, Queen's Park, Rangers. | id year is a placeholder (id never changes). | was: Rangers 1891-92 (4 apps). No birth year found, 1865 is a placeholder estimate. | R-11: Scotland caps in the 1888-92 Home Championship (4): 9 Mar 1889 v Ireland (7-0, Glasgow); 15 Apr 1889 v Wales (0-0, Wrexham); 22 Mar 1890 v Wales (5-0, Paisley); 4 Apr 1891 v England (1-2, Blackburn). Debut for Scotland on 9 Mar 1889. | R-812: birth date printed on the cited Wikipedia page; the 1865 in the id and older notes is stale."
-  },
-  {
     "id": "fred-beardsley-1856",
     "firstName": "Fred",
     "lastName": "Beardsley",
@@ -1224,22 +1171,6 @@
     "notes": "R-26: named in a Hearts match page line-up (newton-heath, 1889-90); full name as printed, no birth source found (1865 placeholder)."
   },
   {
-    "id": "george-anderson-1865",
-    "firstName": "George",
-    "lastName": "Anderson",
-    "born": "1870-04-16",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html",
-      "https://en.wikipedia.org/wiki/Geordie_Anderson",
-      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players",
-      "https://query.wikidata.org/"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. Merged duplicate geordie-anderson-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Centre half; Blackburn 1892-97 and 1898-1900 (200 apps) per the Wikipedia players list (no nationality given there: Scotland guessed from the name). Merged duplicate geordie-anderson-blackburn-rovers-1865. R-409: Wikidata P54 span blackburn-rovers 1892-1897 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. No usable birth on Wikidata: 1865 placeholder."
-  },
-  {
     "id": "george-davis-1865",
     "firstName": "George",
     "lastName": "Davis",
@@ -1269,25 +1200,6 @@
     "notes": "Forward, 1890, 1 app (Wikipedia list). Named on the cited squad list; no birth year found, estimated (placeholder 1865). Different man from george-evans-1865 (West Brom) unless a source says otherwise. Merged duplicate george-evans-1865. Named on the season page; no birth year found, estimated."
   },
   {
-    "id": "george-gillespie-1858",
-    "firstName": "George",
-    "lastName": "Gillespie",
-    "born": "1858-04",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18900322.html",
-      "https://www.londonhearts.com/scotland/games/18910328.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
-    ],
-    "notes": "Full name as sourced: George Gillespie. Clubs named in the cap sources: Rangers, Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 22 Mar 1890 v Wales (5-0, Paisley); 28 Mar 1891 v Ireland (2-1, Glasgow). Cap 6 for Scotland by 22 Mar 1890 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
-  },
-  {
     "id": "george-groves-1868",
     "firstName": "George",
     "lastName": "Groves",
@@ -1299,19 +1211,6 @@
       "https://www.wikidata.org/wiki/Q5539949"
     ],
     "notes": "Sheffield United; also first-class cricketer for Nottinghamshire. Birth and nationality from the Wikipedia article; club years from Wikidata (R-285 sweep)."
-  },
-  {
-    "id": "george-mcmillan-1865",
-    "firstName": "George",
-    "lastName": "McMillan",
-    "born": "1869-03-12",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189005101.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1889-90); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
   },
   {
     "id": "george-millar-1865",
@@ -1434,34 +1333,6 @@
     "notes": "national-football-teams.com 1889/90 squad. | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Blackburn. Merged duplicate harry-chippendale-1865. Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
   },
   {
-    "id": "hugh-mcaulay-1865",
-    "firstName": "Hugh",
-    "lastName": "McAulay",
-    "born": "1865-10-03",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189011011.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
-    "id": "hugh-mcqueen-1865",
-    "firstName": "Hugh",
-    "lastName": "McQueen",
-    "born": "1867-10-01",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/Hugh_McQueen"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92."
-  },
-  {
     "id": "hughie-wilson-1869",
     "firstName": "Hughie",
     "lastName": "Wilson",
@@ -1499,37 +1370,6 @@
     ],
     "notes": "R-26: named in a Hearts match page line-up (royal-arsenal, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
-  },
-  {
-    "id": "humphrey-jones-1862",
-    "firstName": "Humphrey",
-    "lastName": "Jones",
-    "born": "1862-12-07",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Humphrey_Jones",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
-      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18890415.html",
-      "https://www.londonhearts.com/scotland/games/18900322.html",
-      "https://www.londonhearts.com/scotland/games/18910321.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
-    ],
-    "notes": "Born 7 December 1862, died 10 June 1946, Bangor; Friars School, Bangor FC, Swifts, East Stirlingshire, Queen's Park. Wales half-back 1889-91 (listed at East Stirlingshire to 1890, Queen's Park in 1891). | R-11: Wales caps in the 1888-92 Home Championship (7): 23 Feb 1889 v England (1-4, Stoke); 15 Apr 1889 v Scotland (0-0, Wrexham); 8 Feb 1890 v Ireland (5-2, Shrewsbury); 15 Mar 1890 v England (1-3, Wrexham); 22 Mar 1890 v Scotland (0-5, Paisley); 7 Mar 1891 v England (1-4, Sunderland); 21 Mar 1891 v Scotland (3-4, Wrexham). First Wales cap of the 1888-92 matches read here: 23 Feb 1889 (earlier caps not checked)."
   },
   {
     "id": "ike-moore-1867",
@@ -1873,20 +1713,6 @@
     "notes": "Born Derby; may have left in the autumn of 1889."
   },
   {
-    "id": "james-gray-1865",
-    "firstName": "James",
-    "lastName": "Gray",
-    "born": "1864-11-23",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189003221.html",
-      "https://londonhearts.com/scores/games/189101101.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
     "id": "james-hamilton-1869",
     "firstName": "James",
     "lastName": "Hamilton",
@@ -1985,28 +1811,6 @@
     "generated": true
   },
   {
-    "id": "james-logan-1865",
-    "firstName": "James",
-    "lastName": "Logan",
-    "born": "1870-06-24",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season",
-      "https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18910321.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
-      "https://londonhearts.com/scores/games/189503301.html",
-      "https://en.wikipedia.org/wiki/James_Logan_(footballer,_born_1870)"
-    ],
-    "notes": "Named on the season page; no birth year found, estimated. | Forward; Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | SQUADS-02: born 1870-06-24 per https://www.national-football-teams.com/club/688/1891_1/Sunderland_Afc.html (id year 1865 is a placeholder). | R-11: Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Merged duplicate james-logan-1865-3. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "james-m-ure-1865",
     "firstName": "James M",
     "lastName": "Ure",
@@ -2067,23 +1871,6 @@
     ],
     "notes": "PM: placeholder for the pre-1915 man of this name; the modern namesake is `james-mcconnell-2004` (split after R-351 set a 2004 birth on this id). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
-  },
-  {
-    "id": "james-mcghee-1865-2",
-    "firstName": "James",
-    "lastName": "McGhee",
-    "born": "1862-04-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/188811241.html",
-      "https://en.wikipedia.org/wiki/James_McGhee",
-      "https://londonhearts.com/scores/games/189108151.html",
-      "https://londonhearts.com/scores/games/189110171.html",
-      "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1888-89); full name as printed, no birth source found (1865 placeholder). Merged duplicate james-mcghee-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1891-92."
   },
   {
     "id": "james-mclachlan-1865",
@@ -2231,19 +2018,6 @@
     "generated": true
   },
   {
-    "id": "james-quigley-1865",
-    "firstName": "James",
-    "lastName": "Quigley",
-    "born": "1869-06-03",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189305181.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1892-93); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
     "id": "james-rae-1865",
     "firstName": "James",
     "lastName": "Rae",
@@ -2267,19 +2041,6 @@
       "https://londonhearts.com/scores/games/189003221.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
-    "id": "james-white-1865",
-    "firstName": "James",
-    "lastName": "White",
-    "born": "1863-08-07",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/188903021.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
   },
   {
@@ -2711,19 +2472,6 @@
     "generated": true
   },
   {
-    "id": "john-dewar-1865",
-    "firstName": "John",
-    "lastName": "Dewar",
-    "born": "1863-01-05",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/188903021.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
     "id": "john-drummond-1865",
     "firstName": "John",
     "lastName": "Drummond",
@@ -2789,20 +2537,6 @@
       "https://en.wikipedia.org/wiki/John_Irving_(footballer,_born_1867)"
     ],
     "notes": "Forward; Lincoln City 1892-93 (25 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
-  },
-  {
-    "id": "john-lappin-1865",
-    "firstName": "John",
-    "lastName": "Lappin",
-    "born": "1867-01-16",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189003221.html",
-      "https://londonhearts.com/scores/games/189101101.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
   },
   {
     "id": "john-lindsay-1862",
@@ -2883,19 +2617,6 @@
       "https://londonhearts.com/scores/games/189004051.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
-    "id": "john-quigley-1865",
-    "firstName": "John",
-    "lastName": "Quigley",
-    "born": "1867-09-08",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189011011.html"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1890-91); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
   },
   {
@@ -3052,31 +2773,6 @@
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
-  },
-  {
-    "id": "matthew-mcqueen-1865",
-    "firstName": "Matthew",
-    "lastName": "McQueen",
-    "born": "1863-05-18",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18900322.html",
-      "https://www.londonhearts.com/scotland/games/18910321.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/Matt_McQueen",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (2): 22 Mar 1890 v Wales (5-0, Paisley); 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 22 Mar 1890. Merged duplicate matt-mcqueen-1865. R-60: name as printed on the 1895-96 Liverpool season page; first name and birth not given there; placeholder 1865."
   },
   {
     "id": "michael-murray-1865",
@@ -3351,23 +3047,6 @@
     "generated": true
   },
   {
-    "id": "robert-clements-1865",
-    "firstName": "Robert",
-    "lastName": "Clements",
-    "born": "1866-05",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18910328.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891."
-  },
-  {
     "id": "robert-crone-1870",
     "firstName": "Robert",
     "lastName": "Crone",
@@ -3414,20 +3093,6 @@
     "notes": "R-26: named in a Hearts match page line-up (st-bernards, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
   {
-    "id": "robert-laing-1865",
-    "firstName": "Robert",
-    "lastName": "Laing",
-    "born": "1863-07-14",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110241.html",
-      "https://londonhearts.com/scores/games/189204301.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: leith-athletic 1891-92. Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
-    "generated": true
-  },
-  {
     "id": "robert-stewart-1868",
     "firstName": "Robert",
     "lastName": "Stewart",
@@ -3450,20 +3115,6 @@
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
     ],
     "notes": "Full name as sourced: Robert Kennedy Stewart. Clubs named in the cap sources: St. Columb's Court, Cliftonville, Cliftonville Belfast. Ireland caps in the 1888-92 Home Championship (5): 15 Mar 1890 v England (1-9, Belfast); 29 Mar 1890 v Scotland (1-4, Belfast); 27 Feb 1892 v Wales (1-1, Bangor); 5 Mar 1892 v England (0-2, Belfast); 19 Mar 1892 v Scotland (2-3, Belfast). Cap 2 for Ireland by 15 Mar 1890 (first cap before the 1888-92 window). Birth date from englandfootballonline. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (4): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 8 Apr 1893 v Wales (Solitude) for Cliftonville; 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Cliftonville."
-  },
-  {
-    "id": "roddy-mcleod-1865",
-    "firstName": "Roddy",
-    "lastName": "McLeod",
-    "born": "1872-02-12",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season",
-      "https://en.wikipedia.org/wiki/Roddy_McLeod",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season"
-    ],
-    "notes": "Named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Kilsyth. Roderick McLeod; Partick Thistle 1889-91 before West Bromwich Albion. | id year is a placeholder (id never changes). | was: Named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | R-01b: Roderick McLeod b. 12 Feb 1872 Kilsyth, forward; WBA 1891-97, won the 1892 FA Cup. id year is a placeholder. Merged duplicate roddy-mcleod-1865-2. R-70: 1899-1900 Southampton squad table (Southern League; FA Cup finalist; secretary Ernest Arnfield, chairman Dr Ernest Stancomb; men with 0 appearances (Duncan McLean, Bert Paddington) and surname-only Mr. Scott skipped; includes the 1900 FA Cup final XI). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (roddy-mcleod-1865)."
   },
   {
     "id": "roger-doughty-1868",
@@ -3597,39 +3248,6 @@
     "notes": "Full name as sourced: Samuel Spencer. Clubs named in the cap sources: Distillery, Lisburn Distillery. Ireland caps in the 1888-92 Home Championship (5): 15 Mar 1890 v England (1-9, Belfast); 29 Mar 1890 v Scotland (1-4, Belfast); 27 Feb 1892 v Wales (1-1, Bangor); 5 Mar 1892 v England (0-2, Belfast); 19 Mar 1892 v Scotland (2-3, Belfast). Debut for Ireland on 15 Mar 1890. Birth date from englandfootballonline. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (1): 25 Feb 1893 v England (Wellington Road (Perry Barr))."
   },
   {
-    "id": "sandy-mcmahon-1870",
-    "firstName": "Sandy",
-    "lastName": "McMahon",
-    "born": "1870-10-16",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189108151.html",
-      "https://londonhearts.com/scores/games/189110171.html",
-      "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players",
-      "https://en.wikipedia.org/wiki/Sandy_McMahon",
-      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18920402.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
-      "https://londonhearts.com/scores/games/189403101.html",
-      "https://londonhearts.com/scores/games/189411031.html",
-      "https://londonhearts.com/scores/games/189502161.html",
-      "https://londonhearts.com/scores/games/189001251.html",
-      "https://londonhearts.com/scores/games/189003151.html",
-      "https://londonhearts.com/scores/games/189004121.html",
-      "https://londonhearts.com/scores/games/189008061.html",
-      "https://londonhearts.com/scores/games/189010111.html"
-    ],
-    "notes": "Born Selkirk; birth date from his own Wikipedia page. Seen in: celtic 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 2 Apr 1892 v England (1-4, Glasgow). Debut for Scotland on 2 Apr 1892. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (3): 25 Mar 1893 v Ireland (Celtic Park) for Celtic; 1 Apr 1893 v England (Richmond Athletic Ground) for Celtic; 7 Apr 1894 v England (Celtic Park) for Celtic. | R-67: Scotland caps in the Home Championship 1900-01 to 1905-06 (2): 23 Feb 1901 v Ireland (Celtic Park, Glasgow) for Celtic; 15 Mar 1902 v Wales (Cappielow Park, Greenock) for Celtic. Merged duplicate alexander-mcmahon-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate alexander-mcmahon-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "thomas-a-bowie-1865",
     "firstName": "Thomas A",
     "lastName": "Bowie",
@@ -3707,30 +3325,6 @@
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
-  },
-  {
-    "id": "thomas-robertson-1863",
-    "firstName": "Thomas",
-    "lastName": "Robertson",
-    "born": "1863-12",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18890309.html",
-      "https://www.londonhearts.com/scotland/games/18900405.html",
-      "https://www.londonhearts.com/scotland/games/18910321.html",
-      "https://www.londonhearts.com/scotland/games/18920319.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
-    ],
-    "notes": "Full name as sourced: Thomas Robertson. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (4): 9 Mar 1889 v Ireland (7-0, Glasgow); 5 Apr 1890 v England (1-1, Glasgow); 21 Mar 1891 v Wales (4-3, Wrexham); 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 9 Mar 1889. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
   },
   {
     "id": "thomas-white-1865",
@@ -3891,33 +3485,6 @@
     "notes": "Born Lochee; year only. Inside forward. Merged duplicate wallace-mcreddie-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
   },
   {
-    "id": "walter-arnott-1861",
-    "firstName": "Walter",
-    "lastName": "Arnott",
-    "born": "1861-05",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18890413.html",
-      "https://www.londonhearts.com/scotland/games/18900405.html",
-      "https://www.londonhearts.com/scotland/games/18910404.html",
-      "https://www.londonhearts.com/scotland/games/18920402.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
-    ],
-    "notes": "Full name as sourced: Walter Arnott. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (4): 13 Apr 1889 v England (3-2, London); 5 Apr 1890 v England (1-1, Glasgow); 4 Apr 1891 v England (1-2, Blackburn); 2 Apr 1892 v England (1-4, Glasgow). Cap 10 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park.",
-    "knownAs": "Wally Arnott"
-  },
-  {
     "id": "walter-gittins-1865",
     "firstName": "Walter",
     "lastName": "Gittins",
@@ -3959,28 +3526,6 @@
       "https://londonhearts.com/scores/games/189501191.html"
     ],
     "notes": "Half-back; Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Merged duplicate william-gibson-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "william-berry-1867",
-    "firstName": "William",
-    "lastName": "Berry",
-    "born": "1867-08",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18890413.html",
-      "https://www.londonhearts.com/scotland/games/18900405.html",
-      "https://www.londonhearts.com/scotland/games/18910404.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "Full name as sourced: William Hall Berry. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (3): 13 Apr 1889 v England (3-2, London); 5 Apr 1890 v England (1-1, Glasgow); 4 Apr 1891 v England (1-2, Blackburn). Cap 2 for Scotland by 13 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
   },
   {
     "id": "william-calder-1869",
@@ -4061,27 +3606,6 @@
     ],
     "notes": "R-26: named in a Hearts match page line-up (heart-of-midlothian, 1889-90); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
-  },
-  {
-    "id": "william-gulliland-1871",
-    "firstName": "William",
-    "lastName": "Gulliland",
-    "born": "1871-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18910321.html",
-      "https://www.londonhearts.com/scotland/games/18920319.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
-    ],
-    "notes": "Full name as sourced: William Gulliland. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 21 Mar 1891 v Wales (4-3, Wrexham); 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 7 Apr 1894 v England (Celtic Park) for Queen's Park; 6 Apr 1895 v England (Goodison Park) for Queen's Park."
   },
   {
     "id": "william-johnston-1865",
@@ -4205,26 +3729,6 @@
     "generated": true
   },
   {
-    "id": "william-paul-1866",
-    "firstName": "William",
-    "lastName": "Paul",
-    "born": "1866-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18890415.html",
-      "https://www.londonhearts.com/scotland/games/18900322.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36"
-    ],
-    "notes": "Full name as sourced: William Paul. Clubs named in the cap sources: Partick Thistle. Scotland caps in the 1888-92 Home Championship (2): 15 Apr 1889 v Wales (0-0, Wrexham); 22 Mar 1890 v Wales (5-0, Paisley). Cap 2 for Scotland by 15 Apr 1889 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
-  },
-  {
     "id": "william-rose-1861",
     "firstName": "William",
     "lastName": "Rose",
@@ -4252,26 +3756,6 @@
     ],
     "notes": "R-26: named in a Hearts match page line-up (st-bernards, 1888-89); full name as printed, no birth source found (1865 placeholder). Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one.",
     "generated": true
-  },
-  {
-    "id": "william-sellar-1864",
-    "firstName": "William",
-    "lastName": "Sellar",
-    "born": "1864-10",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
-      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18910404.html",
-      "https://www.londonhearts.com/scotland/games/18920402.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
-    ],
-    "notes": "Full name as sourced: William Sellar. Clubs named in the cap sources: Queen's Park. Scotland caps in the 1888-92 Home Championship (2): 4 Apr 1891 v England (1-2, Blackburn); 2 Apr 1892 v England (1-4, Glasgow). Cap 6 for Scotland by 4 Apr 1891 (first cap before the 1888-92 window). Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Queen's Park; 1 Apr 1893 v England (Richmond Athletic Ground) for Queen's Park."
   },
   {
     "id": "willie-groves-1865",

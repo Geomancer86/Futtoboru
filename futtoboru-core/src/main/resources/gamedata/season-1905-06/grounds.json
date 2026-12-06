@@ -176,15 +176,6 @@
     "notes": "START-89: generated ground for fulham 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
-    "id": "greenock-morton-ground",
-    "name": "Greenock Morton ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
-    ],
-    "notes": "START-89: generated ground for greenock-morton 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
     "id": "kings-lynn-ground",
     "name": "King's Lynn ground",
     "capacity": 3000,
@@ -303,17 +294,6 @@
       "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
     ],
     "notes": "START-89: generated ground for queens-park-rangers 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "rugby-park-1877",
-    "name": "Rugby Park (old)",
-    "opened": 1872,
-    "description": "Kilmarnock's ground off Dundonald Road: named Rugby Park in November 1872, left in April 1874 for The Grange, back at about the same field in December 1877 and used until 1899, when the club moved to the present site; the old field is now under Charles Street. Capacity not stated.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Rugby_Park"
-    ],
-    "notes": "R-29: The Grange 1874-76 and 1877 and Holm Quarry (single games) were the other early venues; Wards Park is thought the earliest. Capacity, landlord and rent not stated. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
   },
   {
     "id": "saltergate",

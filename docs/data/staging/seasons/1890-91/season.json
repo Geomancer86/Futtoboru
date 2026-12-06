@@ -207,8 +207,44 @@
         ],
         "notes": "PACK-90 (D58 rails, as SCO-1890): Ireland's own calendar. The season turns (and the Irish League rolls over) on 1 June, as Scotland's (placeholder, D30); `midweek` Wednesday is a placeholder."
       },
-      "cups": [],
-      "notes": "PACK-90: no Irish cup is played in the game yet (docs/data/irishcup_*.csv are reference), so no cup dates block League Saturdays."
+      "cups": [
+        {
+          "competition": "fa-cup",
+          "opens": {
+            "onOrAfter": "10-04",
+            "weekday": "saturday",
+            "confidence": "placeholder",
+            "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+            "notes": "Placeholder: facup_1890-91.csv has no qualifying rounds; the first Saturday of October as in 1889 (the qualifying competition ran four rounds, not sourced)."
+          },
+          "firstDraw": {
+            "onOrAfter": "01-01",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "final": {
+            "onOrBefore": "03-21",
+            "weekday": "saturday",
+            "confidence": "unverified",
+            "source": "https://en.wikipedia.org/wiki/1891_FA_Cup_final",
+            "notes": "The final was on Saturday 1891-03-21 (facup_1890-91.csv)."
+          },
+          "properFrom": "01-17",
+          "daysBetweenRounds": 14,
+          "earlyRoundsOn": "wednesday",
+          "maxEarlyRounds": 8,
+          "sources": [
+            "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+            "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+            "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+          ],
+          "notes": "SJ-89 (Q-4 A): proper rounds in the real file: R1 1891-01-17, R2 1891-01-31, R3 1891-02-14, SF 1891-02-28, SFR 1891-03-11, F 1891-03-21. `properFrom` is the real round-1 Saturday; rounds run two weeks apart (the real gaps were 14 to 21 days). The dates come from these rules, never from the real fixture list (D17)."
+        }
+      ],
+      "notes": "PACK-91 (D31): Irish clubs enter the FA Cup in the game, so Ireland's League keeps England's FA Cup dates free (a cup tie and an Irish League match fell on one day, 24 Jan 1891). No Irish cup is played yet (docs/data/irishcup_*.csv are reference)."
     }
   ]
 }

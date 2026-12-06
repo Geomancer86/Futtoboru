@@ -41,6 +41,8 @@ public class TrainingWeekReport implements Serializable {
     private String visitor;
     private Integer souredDays;
     private Integer overruledDays;
+    /** DEPTH-INDIV: training notes of the week, "man id|kind id|up" or "...|stale" (null: none, older saves) */
+    private java.util.List<String> notes;
 
     public TrainingWeekReport() {
     }
@@ -204,5 +206,17 @@ public class TrainingWeekReport implements Serializable {
         if (overruled) {
             overruledDays = getOverruledDays() + 1;
         }
+    }
+
+    /** @return the week's training notes ("man id|kind id|up/stale"); never null */
+    public java.util.List<String> getNotes() {
+        return notes != null ? notes : java.util.List.of();
+    }
+
+    public void addNote(String note) {
+        if (notes == null) {
+            notes = new java.util.ArrayList<>();
+        }
+        notes.add(note);
     }
 }

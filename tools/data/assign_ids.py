@@ -5,6 +5,8 @@ record's runtime id, so saved games keep pointing at the same records when the d
 adds: a new record gets the next free number of its pack, an existing entry is never changed, removed or reused.
 A renamed record (old id kept in aliases.json) needs nothing: it inherits the old id's number.
 A record removed for good: leave its entry and add its id to `retired` (by hand, in the same commit).
+A record moved from a season pack into core (PACK-89) keeps the pack's number: the pack's entry stays, and core's
+`moved` lists it as kind -> id -> {number, from}; core never numbers it again.
 
 Usage:  python tools/data/assign_ids.py [--root DIR] [--check] [--mod FOLDER ...]
   --check  change nothing; exit 1 when some record has no number yet (for CI and the pre-push routine)
@@ -40,6 +42,12 @@ def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list
     numbers = validate.record_numbers(s)
     taken = [tuple(reg["range"]) for reg, _w in s.registries.values()
              if isinstance(reg, dict) and isinstance(reg.get("range"), list)]
+    # PACK-89: a number core keeps for a record moved in from a season pack holds that pack's block taken, also when
+    # the pack itself is not loaded (a new pack never gets the block of a pack whose records core carries)
+    for _pack, _kind, _low, n, _from, _where in validate.moved_entries(s):
+        first = n // validate.BLOCK * validate.BLOCK
+        if (first, first + validate.BLOCK - 1) not in taken:
+            taken.append((first, first + validate.BLOCK - 1))
     changed: dict[str, dict] = {}
     added: list[str] = []
     for pack, kind, low, _where in s.records:
@@ -71,6 +79,8 @@ def write_registry(pdir: Path, reg: dict):
         ids.setdefault(k, t)
     out = {"range": reg["range"], "next": reg["next"], "ids": ids,
            "retired": {k: v for k, v in reg.get("retired", {}).items()}}
+    if reg.get("moved"):  # PACK-89: records moved in from a season pack keep that pack's number
+        out["moved"] = reg["moved"]
     write_json(pdir / "ids.json", out)
     manifest_path = pdir / "pack.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))

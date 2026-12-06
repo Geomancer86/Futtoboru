@@ -736,7 +736,8 @@ def founding_clubs(core: Path, season: str) -> set:
     played = {country.get(e.get("competition")) for e in (s.get("editions", []) if isinstance(s, dict) else [])}
     for comp in comps:
         if comp.get("founded", "") > start and comp.get("country") not in played:
-            out.update(c for c in comp.get("founders", []) if c not in inside)
+            entering = list(comp.get("founders", [])) + list(comp.get("leaguelessClubs", []))  # PACK-89
+            out.update(c for c in entering if c not in inside)
     return out
 
 

@@ -227,6 +227,9 @@ public final class GameOptions {
     /** FIN-WORDS: "Today's value" on hover over money, marked as an anachronism; off by default */
     public static final boolean DEFAULT_TODAY_VALUE = false;
     private static volatile boolean todayValue = DEFAULT_TODAY_VALUE;
+    /** QOL-INBOX: other clubs' results go into one weekly "Back numbers" digest (on) or arrive one letter each (off) */
+    public static final boolean DEFAULT_RESULTS_DIGEST = true;
+    private static volatile boolean resultsDigest = DEFAULT_RESULTS_DIGEST;
     private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
@@ -410,6 +413,15 @@ public final class GameOptions {
         todayValue = on;
     }
 
+    /** QOL-INBOX: true when other clubs' results are filed into the weekly digest instead of one letter each */
+    public static boolean resultsDigest() {
+        return resultsDigest;
+    }
+
+    public static void setResultsDigest(boolean on) {
+        resultsDigest = on;
+    }
+
     public static FiguresMode figuresMode() {
         return figuresMode;
     }
@@ -520,6 +532,7 @@ public final class GameOptions {
         moneyFormat = preferences.getMoneyFormat();
         lsdStyle = preferences.getLsdStyle();
         todayValue = preferences.getTodayValue();
+        resultsDigest = preferences.getResultsDigest();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
@@ -538,6 +551,7 @@ public final class GameOptions {
         moneyFormat = DEFAULT_MONEY_FORMAT;
         lsdStyle = DEFAULT_LSD_STYLE;
         todayValue = DEFAULT_TODAY_VALUE;
+        resultsDigest = DEFAULT_RESULTS_DIGEST;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;

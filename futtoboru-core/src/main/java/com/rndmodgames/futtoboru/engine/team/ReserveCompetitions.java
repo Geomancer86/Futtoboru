@@ -28,7 +28,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * RES-03b: the reserve competitions of a season (Lancashire Combination, The Combination, North-east Lancashire League...).
@@ -197,7 +198,8 @@ public final class ReserveCompetitions {
 
     /** @return the first Saturday of the season starting in year {@code startYear} */
     static LocalDate firstSaturday(int startYear) {
-        return LocalDate.of(startYear, 9, FIRST_DAY).with(TemporalAdjusters.nextOrSame(DayOfWeek.SATURDAY));
+        return SeasonWindow.leagueMonthsStart(startYear).withDayOfMonth(FIRST_DAY).with( // ARG-PLAY-2
+                TemporalAdjusters.nextOrSame(DayOfWeek.SATURDAY));
     }
 
     /**

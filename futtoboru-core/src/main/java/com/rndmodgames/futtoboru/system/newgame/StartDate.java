@@ -3,7 +3,7 @@ package com.rndmodgames.futtoboru.system.newgame;
 import java.time.LocalDateTime;
 import java.time.Month;
 
-import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * START-AUG (D57 Q-G6): when a new career begins, chosen at New Career. Not a lever: a start choice.
@@ -53,8 +53,9 @@ public enum StartDate {
         if (this == APRIL || seasonStart == null) {
             return seasonStart;
         }
-        LocalDateTime august = LocalDateTime.of(SeasonCalendar.startYearOf(seasonStart.toLocalDate()), Month.AUGUST, 1,
-                seasonStart.getHour(), seasonStart.getMinute());
+        // ARG-PLAY-2: the pre-season month (August; the month before the league on the calendar year, March 1893)
+        LocalDateTime august = SeasonWindow.preseasonStart(SeasonWindow.yearOf(seasonStart, Month.APRIL))
+                .atTime(seasonStart.getHour(), seasonStart.getMinute());
         return august.isAfter(seasonStart) ? august : seasonStart;
     }
 }

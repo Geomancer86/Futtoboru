@@ -856,15 +856,34 @@ public class InboxScreenTable extends VisTable {
         if (petition != null) {
             messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
         }
+        // DEPTH-PRESS: the committee's tabled motion (Support / Oppose / Amend) and the reporter's letter
+        VisTable tabledPress = TabledPressLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (tabledPress != null) {
+            messageDetailTable.add(tabledPress).left().pad(UiTheme.space("xs")).row();
+        }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {
             messageDetailTable.add(delegate).left().pad(UiTheme.space("xs")).row();
         }
+        // GB-2: the League management committee: Stand / Decline, and the committee's questions
+        VisTable committee = CommitteeLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (committee != null) {
+            messageDetailTable.add(committee).left().pad(UiTheme.space("xs")).row();
+        }
         // VOTE-91: the spring 1891 penalty-kick letter (For / Against, the why line) and its result
         VisTable penaltyVote = PenaltyVoteActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (penaltyVote != null) {
             messageDetailTable.add(penaltyVote).left().pad(UiTheme.space("xs")).row();
+        }
+        // ELECT-92: the 1892 expansion campaign (canvass acts with why lines and likely votes; the League's ballot)
+        VisTable expansion = ExpansionCampaignActions.of(currentGame, message,
+                () -> ((Futtoboru) game).getGameEngine().getAuthorityManager().getReElectionManager()
+                        .campaignField(currentGame.getGameDate().toLocalDate()),
+                () -> displayMessageDetail(message));
+        if (expansion != null) {
+            messageDetailTable.add(expansion).left().pad(UiTheme.space("xs")).row();
         }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {

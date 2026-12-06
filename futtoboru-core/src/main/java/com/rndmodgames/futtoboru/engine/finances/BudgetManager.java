@@ -24,7 +24,8 @@ import com.rndmodgames.futtoboru.finances.Budget;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * G-12: the season budget and the debt of every club (D31: the player's club and the AI's run on the same rules).
@@ -225,10 +226,10 @@ public class BudgetManager {
         BigDecimal season35 = ContractTerms.wageBill(club, false);
         BigDecimal summer = ContractTerms.wageBill(club, true);
         // FIX-ECO: the close season's running costs are lower than a playing week's; a budget planned in the close
-        // season prices its playing weeks on a sampled October week
+        // season prices its playing weeks on a sampled October week (ARG-PLAY-2: the league's second month, May 1893)
         ClubExpenses playingWeek = week;
         if (ContractCalendar.isCloseSeason(from) && weekSampler != null) {
-            ClubExpenses sample = weekSampler.apply(club, LocalDate.of(season, 10, 1).atStartOfDay());
+            ClubExpenses sample = weekSampler.apply(club, SeasonWindow.leagueMonthsStart(season).plusMonths(1).atStartOfDay());
             if (sample != null) {
                 playingWeek = sample;
             }

@@ -86,14 +86,14 @@ records when the data is corrected.
 | mod | 100 000-199 999 | third-party mods: `assign_ids.py --mod` gives each the lowest free block of 10 000 (an older mod's 100 000 block still loads) |
 | pack | 200 000-899 999 | season and start packs (in the jar or as mod folders, D56), one block of 10 000 each |
 
-Pack blocks taken: 800 000 season-1889-90, **810 000-819 999 reserved for `season-1890-91` (PACK-90)**,
+Pack blocks taken: 800 000 season-1889-90, **810 000-819 999 reserved for `season-1890-91` (PACK-90)**, 820 000 season-1891-92 (PACK-91),
 700 000 season-1892-93, 600 000 season-1893-94, 500 000 season-1898-99, 400 000 season-1905-06, 300 000
 season-1919-20, 200 000 season-1925-26 (each `x00 000-x09 999`). The English start packs once declared 100 000 each
 and used under 2 000; ID-SPACE cut each range to its first block of 10 000, so no number moved. **Hand-out order** for
 a new pack (`validate.free_block`, used by `assign_ids.py` and `build_start_pack.py`): its reserved block if
 `RESERVED_BLOCKS` names it, else the highest slab of 100 000 first (800 000, 700 000, ... 200 000) and the lowest free
-block of 10 000 inside it, skipping blocks reserved for other packs; so the next pack after PACK-90 gets 820 000. That
-leaves 62 free pack blocks. Reserve a block for a planned pack by adding it to `RESERVED_BLOCKS` in validate.py and to
+block of 10 000 inside it, skipping blocks reserved for other packs; so PACK-91 got 820 000 and the next pack gets 830 000. That
+leaves 61 free pack blocks. Reserve a block for a planned pack by adding it to `RESERVED_BLOCKS` in validate.py and to
 the list above. A pack that would outgrow 10 000 numbers needs a new rule (a second block is not supported).
 - **Checks:** a range crossing a band edge, a non-core pack in the core band, a shipped pack in the mod band or a pack
   in another pack's reserved block is an error; `tools/data/test_id_space.py` diffs every number against the
@@ -199,6 +199,10 @@ Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by
   `wp-season-1888-89` / `wp-season-1888-89-line` (the club's 1888-89 Wikipedia season article), `wp-player` /
   `wp-player-line` (the player's own Wikipedia article) and `fa-cup-final-1889`; their meaning and every URL are in
   `docs/data/history/POSITIONS_1888-89.md`. A new code goes in both `tools/data/validate.py` and `GameData`.
+  POS-91: the source may also be the page itself (an http(s) link, from a `proposed/positions_*.json` row), and
+  `position` may be `forward` when the source names the line only: the game gives such a man the least-held forward
+  slot of his squad (centre, insides, wings; `GameData.squadPositions`). `build_start_pack.py --evidence` carries
+  these rows and the RAT-E1 evidence ratings into a season pack.
   1888-89 now: 117 / 47 / 81 / 40 / 41 / 12 / 2 sourced, 208 `placeholder` of 548 squad places (League clubs: 4).
   Replace placeholders as sources are found (keep the source honest).
 - **`dribbling`** (D19-7): same 3-23 scale as every attribute. Most players have no source: the game **derives** it

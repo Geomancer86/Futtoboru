@@ -1,18 +1,5 @@
 [
   {
-    "id": "bury",
-    "name": "Bury",
-    "fullName": "Bury Football Club",
-    "country": "england",
-    "founded": 1885,
-    "origin": "church",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bury_F.C.",
-      "https://www.rsssf.org/tablese/englancashirehist.html"
-    ],
-    "notes": "Founded 24 April 1885 from the Bury Wesleyans and Bury Unitarians church teams, professional from the start; Gigg Lane from 1885-86 (first match 12 Sept 1885, 4-3 v Wigan). Lancashire League founder: 2nd 1889-90, champions 1890-91 and 1891-92. Lancashire Cup first won 1891-92; Shakers nickname from the 1892 cup final. Elected to the League 1894."
-  },
-  {
     "id": "dundee",
     "name": "Dundee",
     "fullName": "Dundee Football Club",

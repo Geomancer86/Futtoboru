@@ -33,7 +33,8 @@
     "id": "argentina",
     "name": "Argentina",
     "continent": "south-america",
-    "selectableByDefault": true
+    "selectableByDefault": true,
+    "southernHemisphere": true
   },
   {
     "id": "armenia",
@@ -43,7 +44,8 @@
   {
     "id": "australia",
     "name": "Australia",
-    "continent": "oceania"
+    "continent": "oceania",
+    "southernHemisphere": true
   },
   {
     "id": "austria",
@@ -98,7 +100,8 @@
   {
     "id": "bolivia",
     "name": "Bolivia",
-    "continent": "south-america"
+    "continent": "south-america",
+    "southernHemisphere": true
   },
   {
     "id": "bosnia-and-herzegovina",
@@ -108,12 +111,14 @@
   {
     "id": "botswana",
     "name": "Botswana",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "brazil",
     "name": "Brazil",
-    "continent": "south-america"
+    "continent": "south-america",
+    "southernHemisphere": true
   },
   {
     "id": "brunei",
@@ -168,7 +173,8 @@
   {
     "id": "chile",
     "name": "Chile",
-    "continent": "south-america"
+    "continent": "south-america",
+    "southernHemisphere": true
   },
   {
     "id": "china",
@@ -288,7 +294,8 @@
   {
     "id": "eswatini",
     "name": "Eswatini",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "ethiopia",
@@ -298,7 +305,8 @@
   {
     "id": "fiji",
     "name": "Fiji",
-    "continent": "oceania"
+    "continent": "oceania",
+    "southernHemisphere": true
   },
   {
     "id": "finland",
@@ -493,7 +501,8 @@
   {
     "id": "lesotho",
     "name": "Lesotho",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "liberia",
@@ -523,12 +532,14 @@
   {
     "id": "madagascar",
     "name": "Madagascar",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "malawi",
     "name": "Malawi",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "malaysia",
@@ -603,7 +614,8 @@
   {
     "id": "mozambique",
     "name": "Mozambique",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "myanmar",
@@ -613,7 +625,8 @@
   {
     "id": "namibia",
     "name": "Namibia",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "nauru",
@@ -633,7 +646,8 @@
   {
     "id": "new-zealand",
     "name": "New Zealand",
-    "continent": "oceania"
+    "continent": "oceania",
+    "southernHemisphere": true
   },
   {
     "id": "nicaragua",
@@ -693,7 +707,8 @@
   {
     "id": "paraguay",
     "name": "Paraguay",
-    "continent": "south-america"
+    "continent": "south-america",
+    "southernHemisphere": true
   },
   {
     "id": "peru",
@@ -823,7 +838,8 @@
   {
     "id": "south-africa",
     "name": "South Africa",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "south-sudan",
@@ -953,7 +969,8 @@
   {
     "id": "uruguay",
     "name": "Uruguay",
-    "continent": "south-america"
+    "continent": "south-america",
+    "southernHemisphere": true
   },
   {
     "id": "uzbekistan",
@@ -993,11 +1010,13 @@
   {
     "id": "zambia",
     "name": "Zambia",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   },
   {
     "id": "zimbabwe",
     "name": "Zimbabwe",
-    "continent": "africa"
+    "continent": "africa",
+    "southernHemisphere": true
   }
 ]

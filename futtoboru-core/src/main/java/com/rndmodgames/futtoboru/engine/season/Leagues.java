@@ -155,6 +155,28 @@ public final class Leagues {
     }
 
     /**
+     * CARRY-92: true when the league is a division of the Football League: the League itself (its First Division), the
+     * Second Division formed at the 1892 meeting ({@link SecondDivision#DATA_ID}), or a later division whose record
+     * the data gives the League's authority ({@link #dataLevel}: the Third Division sections). The Alliance and the
+     * other authorities' leagues are not.
+     */
+    public static boolean isFootballLeagueDivision(SaveGame game, League league) {
+        if (league == null) {
+            return false;
+        }
+        if (isFootballLeague(game, league)) {
+            return true;
+        }
+        String id = declaredIdOf(game, league);
+        return SecondDivision.DATA_ID.equals(id) || dataLevel(id) != null;
+    }
+
+    /** CARRY-92: true when the club plays in a division of the Football League ({@link #isFootballLeagueDivision}). */
+    public static boolean inFootballLeagueDivision(SaveGame game, Club club) {
+        return isFootballLeagueDivision(game, of(game, club));
+    }
+
+    /**
      * ALL-01e: the league below the Football League the club plays in (the Alliance), or null for a League club or a
      * club in no league.
      */
@@ -227,8 +249,23 @@ public final class Leagues {
         }
         if (!lists(league, club)) {
             league.getLeagueClubs().add(club);
+            // FIX-SOAK-LINFIELD (D31): a club's record (P, W, D, L, goals, points) is its row in its league's table;
+            // a club that moves to another league starts a fresh row there. Linfield, taken from the Alliance by the
+            // Irish League's founding on 14 March 1890, brought its 15 Alliance games into a 14-game league.
+            resetTableRow(club);
         }
         club.setCurrentLeague(league);
+    }
+
+    /** FIX-SOAK-LINFIELD: the club's league-table record back to zero (a new row in a new league). */
+    static void resetTableRow(Club club) {
+        club.setMatchesPlayed(0);
+        club.setMatchesWon(0);
+        club.setMatchesDrawn(0);
+        club.setMatchesLost(0);
+        club.setGoalsScored(0);
+        club.setGoalsConceded(0);
+        club.setPoints(0);
     }
 
     /**

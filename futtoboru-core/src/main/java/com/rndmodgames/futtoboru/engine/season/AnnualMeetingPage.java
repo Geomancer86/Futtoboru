@@ -46,6 +46,12 @@ public final class AnnualMeetingPage {
     public final String ticketWhy;
     /** GATE-02: how many would buy at that price, as things stand (the sale is made at the 1 May rollover). */
     public final int ticketHolders;
+    /** DEPTH-TICKETS: the band chosen and the committee's, the perks, and the price a holder pays with them. */
+    public final String ticketBand;
+    public final String ticketCommitteeBand;
+    public final boolean ticketStand;
+    public final boolean ticketCharity;
+    public final Integer ticketPrice;
     /** GRD-03c: the limited-company motion of this meeting (carried or lost) and the support; null when none. */
     public final String companyMotion;
     public final Integer companySupport;
@@ -88,10 +94,14 @@ public final class AnnualMeetingPage {
         this.ticketPence = r.getSeasonTicketPence();
         this.ticketWhy = r.getSeasonTicketWhy();
         this.ticketHolders = ticketPence != null && club != null && game.getGameDate() != null
-                ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holders(club,
-                        com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game, club,
-                                game.getGameDate().toLocalDate()), ticketPence)
+                ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.target(game, club, r,
+                        game.getGameDate().toLocalDate())
                 : 0;
+        this.ticketBand = r.getSeasonTicketBand();
+        this.ticketCommitteeBand = r.getSeasonTicketCommitteeBand();
+        this.ticketStand = r.isSeasonTicketStand();
+        this.ticketCharity = r.isSeasonTicketCharity();
+        this.ticketPrice = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.pricePence(r);
         this.companyMotion = r.getCompanyMotion();
         this.companySupport = r.getCompanySupport();
         this.companyText = AnnualMeeting.companyMotionText(r, r.getHeld());
@@ -158,6 +168,21 @@ public final class AnnualMeetingPage {
         if (ticketPence == null) {
             return null;
         }
+        if (ticketBand != null) { // DEPTH-TICKETS: the band, the perks' price, the summer sale
+            return com.rndmodgames.localization.LanguageModLoader.format("agm_tickets_sale_line",
+                    com.rndmodgames.futtoboru.data.Season.label(seasonYear + 1),
+                    com.rndmodgames.futtoboru.engine.finances.Money.format(
+                            com.rndmodgames.futtoboru.data.ClubEconomy.pounds(ticketPrice)),
+                    com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bandWord(ticketBand),
+                    com.rndmodgames.localization.LanguageModLoader.getValue(ticketWhy != null ? ticketWhy
+                            : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.WHY_USUAL),
+                    ticketHolders, com.rndmodgames.futtoboru.engine.finances.Money.format(
+                            com.rndmodgames.futtoboru.engine.finances.SeasonTickets.money(ticketHolders, ticketPrice)),
+                    com.rndmodgames.localization.LanguageModLoader.getValue(ticketStand ? "ticket_perk_stand_on"
+                            : "ticket_perk_stand_off"),
+                    com.rndmodgames.localization.LanguageModLoader.getValue(ticketCharity ? "ticket_perk_charity_on"
+                            : "ticket_perk_charity_off"));
+        }
         return com.rndmodgames.localization.LanguageModLoader.format("agm_tickets_line",
                 com.rndmodgames.futtoboru.data.Season.label(seasonYear + 1),
                 com.rndmodgames.futtoboru.engine.finances.Money.format(
@@ -166,6 +191,15 @@ public final class AnnualMeetingPage {
                         : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.WHY_USUAL),
                 ticketHolders, com.rndmodgames.futtoboru.engine.finances.Money.format(
                         com.rndmodgames.futtoboru.engine.finances.SeasonTickets.money(ticketHolders, ticketPence)));
+    }
+
+    /** DEPTH-TICKETS: the committee's view of the band, or null in an older save. */
+    public String committeeLine() {
+        if (ticketCommitteeBand == null) {
+            return null;
+        }
+        return com.rndmodgames.localization.LanguageModLoader.format("agm_tickets_committee",
+                com.rndmodgames.futtoboru.engine.finances.SeasonTickets.bandWord(ticketCommitteeBand));
     }
 
     /** GRD-03c: the minutes' line on the company motion, or null when there was none. */

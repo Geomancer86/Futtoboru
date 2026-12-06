@@ -4834,12 +4834,12 @@
     "areaControl": 12.22,
     "handToHand": 12.22,
     "areaPositioning": 12.22,
-    "concentration": 12.22
+    "concentration": 13.22
    },
    "otherCentre": 8.72,
    "draw": 2,
    "roles": [],
-   "age": "unknown",
+   "age": 32,
    "starsSpread": 1.88,
    "subscores": {
     "A": 0.0,

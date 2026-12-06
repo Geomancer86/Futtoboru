@@ -1632,11 +1632,62 @@
 - 2026-12-05 · MERGE (research) · R-848 (Uruguay 1931-35), R-849 (Rio + SP 1931-35), R-847 (Argentina 1929-30); gate: decided-on-points rows count; Argentina real 1893-1930 on research; develop merge waiting on the producer. CLAIM R-851, R-852.
 
 - 2026-12-05 · DONE · SCOT-PRO2 · merged (pointer letter + Candidates hint + paper lines; limit: quiet close-season weeks print no paper)
+
+- 2026-12-05 · DONE · PACK-91 · merged (season-1891-92 follow-on, block 820k; 3 D31 fixes: country calendar keying, foreign clubs out of Alliance, Irish calendars clear of FA Cup days; 7 G1/G2 gaps posted on BOARD for research) · CLAIM · CARRY-91
+- 2026-12-05 · NOTE · D69 · producer: no feature freeze (D57 12/20 Dec freezes + 9 Dec lever wait void); CLAUDE.md, ROADMAP D69, BOARD Ready queue refilled (FIX-SOAK-LINFIELD, CARRY-92/93, RES-PACK-A, PACK-94..97, ARG-PLAY-1, SCOT-PLAY-1, GB-2, DEPTH-*, QOL-INBOX/PREVIEW/DASH)
+- 2026-12-05 · CLAIM · FIX-SOAK-LINFIELD, QOL-INBOX, QOL-PREVIEW+QOL-DASH, GB-2 · WS PM (D69 queue)
+- 2026-12-05 · DONE · QOL-INBOX · merged 91d6a1a9 (other clubs' results in a weekly Back numbers digest, Settings > Gameplay toggle default on; own results/draws/mandatory stay letters; MessageManager EOL normalised, 1 real line)
+- 2026-12-05 · CLAIM · DEPTH-TICKETS · WS PM (D69 queue)
+- 2026-12-05 · DONE · QOL-PREVIEW + QOL-DASH · merged 7d045ac8 (follow choices beside venue card, above the fold at 1x/2x/borderless; CompetitionUi.fixtureRow shared + FixtureRowGuardTest) · CLAIM · ARG-PLAY-1 (design + calendar-year season code)
+
+- 2026-12-05 · DONE · CARRY-91 · merged (tests only, carry-on into 1891-92 clean; Carry91RolloverTests tagged slow by PM, 7-9 s). Batch done: S3-TAIL, VOTE-91, RULE-91, SCOT-PRO, SCOT-PRO2, PACK-91, CARRY-91. Next Season 4: 1891-92 research gaps (BOARD), a 1891-92 lever (D61 needs one new thing to do), PLACEHOLDERS regen
+- 2026-12-05 · DONE · GB-2 · merged 03cba900 (management committee seat, election, office cap, 4 question letters; follow-ups: seat votes/appeals/chair, AI answers, pressure-ledger readers, R-730c committee size, event-driven questions, GB-3 next)
+- 2026-12-05 · CLAIM · CARRY-92 + CARRY-93 (one lane) · WS PM
+- 2026-12-05 · DONE · FIX-SOAK-LINFIELD · merged 481a5311 (Leagues.join resets the table row on a new listing; open: a mid-season move leaves unplayed fixtures in the old league, no such move in data now). Watch the next Windows Soak.
+- 2026-12-05 · NOTE · Jenkins: DEV #472-476 green (5 in a row), Windows Soak #179 green after #174-178 red · CLAIM · DEPTH-PRESS
+- 2026-12-05 · DONE · DEPTH-TICKETS · merged f67c196c (bands + perks, weekly summer sale, charity holders + expected gate, AI; new 2s step moves a 3s club's poor-season proposal to 2s; follow-ups: stand split, derbies from fixtures, league sales column, stop/late discount, club-screen headless test) · CLAIM · DEPTH-INDIV
+- 2026-12-05 · DONE · ARG-PLAY-1 · merged 532db2da (design note + calendar-year contracts; 1893 start already offered by PACK-AR93) · next: ARG-PLAY-2 (~18 engine season windows on the English year), ARG-PLAY-3 (AAFL body + amateur rules), ARG-PLAY-4 (pesos or £: producer), ARG-PLAY-5 (New Game card + es_la text), ARG-PLAY-6 (manifest/gates to L2) · CLAIM · ARG-PLAY-2
+
+- 2026-12-05 · CLAIM · ES-LEVERS, ELECT-92 (producer go), S1 Toshiba soaks, Season 4 release notes (PM docs); 1891-92 gaps sent to research PM
+
+- 2026-12-05 · NOTE · S1 soaks stay with match-engine-council-review (its claim; asked it to run 3 Toshiba soaks); 1891-92 gaps sent to research PM. DONE · Season 4 release notes draft docs/release/SEASON_4_NETS_AND_PENALTIES.md; Season 3 notes: SCOT-PRO + VOTE-91 written in
+- 2026-12-06 · FIX · S1 · DEV #477 red on the data checks only (Java 3709/0): test_r574_pack_ready expected exactly the English five in the 1925-26 season file, R-846 added Mexico's leagues; the test now requires the five and allows others (11 passed). S1 count: DEV #472-476 five green; Windows Soak #179 (TOSHIBA, 8e9ffc1d, incl. FIX-SOAK175/CLUBREF) green = soak 1 of 3.
+
+- 2026-12-05 · DONE · ES-LEVERS · merged (23 fragments x sp_sp/sp_la/en_us) · CLAIM · ES-OLD (~30 older fragments, ~400 keys)
+- 2026-12-05 · NOTE · ARG-PLAY-4 researched (producer asked): Argentine football money was always pesos m$n, never a hard currency, until modern dollar-indexed contracts; recommendation pesos m$n + gold-premium era fact; R-ARG-GOLD posted
+
+- 2026-12-05 · DONE · ES-OLD · merged (30 fragments, 360 keys, no fragment English-only now); PM: W-06/W-13 Spanish drop the feminine article before the body name {0}
+- 2026-12-05 · DONE · DEPTH-PRESS · merged 1795137c (reporter letters, stance consequences, monthly tabled motions; AI too; watch Jenkins goldens/soak: AI clubs now get motions + stance nudges; follow-ups: desk/delegation for both letters, drink-ban benefit, friendly abroad as real fixture, open motion on committee screen)
+- 2026-12-05 · RED→FIX · DEV #477-479 red: (a) #477 pytest test_1925_26_season_files_shape (Argentine campeonato in set) gone by #479; (b) SpanishRegisterTest: tu forms in QOL-INBOX (mine), SCOT-PRO tip, u8_help_tip, DEPTH-INDIV stop label; fixed FIX-RED479/479b, register + bundle guards green · DONE · DEPTH-INDIV merged 5527abce (focuses, age/temper, stars progress, Training notes, AI; open producer call: 3-men-on-work cap from TR-IND; follow-ups: tuning.json rows, per-man focus column, AI heading for weak-headed defenders, lifetime progress)
+- 2026-12-05 · CLAIM · QOL-DESK, GB-3 · WS PM (D69 queue)
+
+- 2026-12-05 · DONE · ELECT-92 · merged (1892 expansion campaign player + AI; brief had asked Historical to force the real lists, reverted before merge: D17, game vote decides in every mode; numbers D30; League1892CareerBotTest slow, watch Jenkins). Season 4 release notes updated
+
+- 2026-12-05 · DONE · ES-ELECT92 · merged (usted register). FIX-RED479/479b (other WS session) fixed tu-register strings from ES-LEVERS/SCOT-PRO, thanks. CLAIM · PROMO-91 (promote R-859..861 into season-1891-92)
+- 2026-12-05 · DONE · ARG-PLAY-2 · merged 0c3ee74f (36 windows via SeasonWindow + SeasonWindowGuardTest; merge fix: TabledMotions/ExpansionCampaign guard hits; guard + register + touched tests green on merged tree) · leftovers -> ARG-PLAY-2b: SeasonCalendar.startYearOf/playedSeasonOf ~30 call sites (AuthorityManager, AnnualMeeting, TestMatches, ClubBooks keys, loadSeasons band keys 1893->1892); southern-hemisphere climate; ClubKits labels
+- 2026-12-05 · CLAIM · ARG-PLAY-2b · WS PM
+- 2026-12-06 · RELEASE · S1 green streak stood down (WS PM match-engine-council-review) per the producer's 5 Dec direction (stop over-testing; Windows Soak manual or pre-release only; a full queue means scale down). DEV #472-476 five green, Windows Soak #179 green; no more soak triggers. v0.6.2 gets ONE complete pass (full + Windows Soak) just before tagging on 15 Dec. Release-notes draft is ready (private).
+- 2026-12-05 · NOTE · D70 (producer via disk-e session): scale lanes by the Jenkins queue, no standalone test/soak/CAL cards, visible features/content first; S1 green-streak claim replaced by 'develop green at tag time'. WS lanes held at 4 (CARRY-92/93, QOL-DESK, GB-3, ARG-PLAY-2b), not scaling up.
+- 2026-12-05 · DONE · CARRY-92+93 · merged b0a66455 (3 handover fixes; no bot career played past 1891-92, Jenkins-only) · CLAIM · CLUB-ARRIVALS (gap found by CARRY-92: pack-added clubs (Sheffield United, Liverpool, Newcastle United, Royal Arsenal, Ardwick...) never enter a running 1888 world; WORLD_DIVERGENCE §6; goldens move on purpose)
+- 2026-12-05 · DONE · GB-3 · merged 0dfb0ef2 (FA council on shared Seat; conflict with ARG-PLAY-2 in Committee resolved: GB-3's move to Seat kept, SeasonWindow.leagueMonthsStart carried into Seat; guards + SeasonWindowGuard + Committee/Council tests green on merged tree; expect InboxDelegate/delegation.json text conflict with QOL-DESK; follow-ups: R-730 FA date + make-up, county rung meeting GBH-09, Scottish/Welsh/Irish councils, one scorer for both seats, GB-4 on Seat)
+- 2026-12-05 · DONE · QOL-DESK · merged e3d60810 (DeskAnswerScorer + holiday desk for motions/reporters/committee questions, Football preset, learning 35/20%; conflicts with GB-3 resolved: both scorers in InboxDelegate, Committee.middle re-added on GB-3's Seat structure; PLACEHOLDERS regenerated (2478); desk/committee/council tests + guards green on merged tree)
+- 2026-12-05 · DONE · ARG-PLAY-2b · merged 1e7ab300 (season keys follow the career calendar, '1893' bands/economy keyed apart (England 1892-93 bands no longer overwritten: 1892 goldens may move on Jenkins, re-pin with this reason), Climate + southernHemisphere, kits '1893'; guards + 2b tests green on merged tree) · NOTE · D71 Argentina starts (producer options page) · CLAIM · ARG-PLAY-3, ARG-PLAY-4
 - 2026-12-05 · MERGE (develop, producer-approved) · research into develop + build_foreign regenerated (Argentine AI league real 1893-1930, first simulated 1931), foreign tests re-pinned; foreign/history/start-season tests + 9 guards green; Jenkins #474/#475 SUCCESS, #476 running. MERGE (research) · R-850 (Argentina 1931 pro + amateur). Note: next develop merge must rerun build_foreign (1931 pro now researched). CLAIM R-853.
 - 2026-12-05 · MERGE (research) · R-851 (Paraguay + Chile 1931-35), R-852 (Peru/Bolivia/Venezuela/Ecuador 1931-35, Mexico 1930-35); validate 0. CLAIM R-854, R-855.
 - 2026-12-05 · MERGE (research) · R-854 (Uruguay 1936-40), R-853 (Argentina 1932-34), R-855 (Rio + SP 1936-40 incl. LFRJ); validate 0. CLAIM R-856..R-858.
 - 2026-12-05 · CLAIM (research) · WS PM (producer-approved): 1891-92 pack gaps ahead of LATAM 1930s -> R-859..R-861; no new LATAM batches until these fold (R-856..R-858 finish).
 - 2026-12-05 · MERGE (research) · R-859..R-861 (1891-92 gaps), R-856..R-858 (LATAM 1935-40); restored R-852 1931-35 Andean editions; gate Peru 3-2-1 points; 1891-92 squads: Lindsay (Renton) and Dalton (Belfast YMCA) removed per own articles. validate 0.
+
+- 2026-12-05 · DONE · PROMO-91 · merged (R-859..861 into season-1891-92, G1 PASS L2; LeagueRollCall for AI Scottish/Irish membership; follow-on rebuild keeps held records; PLACEHOLDERS conflict regenerated by validate: 0 errors, 2476 unsourced). Next: promote R-862/R-863 (1891-92 positions, G2) when research folds
+- 2026-12-05 · DONE · CLUB-ARRIVALS · merged 9ff6d361 (Sheffield United, Liverpool, Royal Arsenal, Ardwick, Newcastle United enter running careers; slow bot run: Sheffield United voted into the League by the save's meeting; goldens re-pinned with reason; register regenerated (2476); guards + arrivals/carry/save tests green on merged tree; watch Jenkins for League1892CareerBotTest/soak moves; leftovers: Newcastle East End vs United link, loughborough dupes, es/en_us keys, summer arrivals only by letter)
 - 2026-12-05 · MERGE (research) · R-862, R-863 (1891-92 positions; G2 21->48.5%), R-864 (Arg+Uru 1941-45). CLAIM R-865..R-867.
+
+- 2026-12-05 · MERGE (develop) · research (R-862 + R-863: 1891-92 positions in proposed/, G2 positions 21 -> 48.5%); validate 0 errors, PLACEHOLDERS regenerated. Promotion lane waits for R-865/R-866 (one batch; squad schema needs a forward slot + URL sources to carry positions)
+
+- 2026-12-05 · CLAIM · POS-91 · 1891-92 positions + evidence ratings (R-861..866) into season-1891-92 squads; squad schema forward slot + URL sources; rest generated (D65); research says free sources exhausted for 1891-92
 - 2026-12-05 · MERGE (research) · R-865, R-866 (1891-92 positions 56.2%, ratings 33.9%); develop fix: argentina.csv real seasons to 1945 + foreign tests re-pinned. CLAIM R-868.
 - 2026-12-05 · MERGE (research) · R-867..R-870 (Rio/SP 1941-50, Chile/Peru/Paraguay/Mexico 1941-45, Arg+Uru 1946-50); gate Peru 3-1-0 + noted deductions. CLAIM R-871..R-873.
+
+- 2026-12-05 · DONE · POS-91 · merged (1891-92 squads: 187 sourced positions incl. 96 forward, 107 evidence ratings; schema forward + URL sources; G2 pos 56.2% / ratings 33.9%, L2; 5 birth-year ties held staged; PLACEHOLDERS conflict regenerated, register + foreign drift tests green). 1891-92 research closed (free sources exhausted, rest generated D65)
+
+- 2026-12-05 · FIX · DEV #484/#485 red (ReferenceDataGuardTest: PROMO-91 LeagueRollCall reads edition members in play, LOAD-02) · WS PM exempted LeagueRollCall with reason (AI-only Scotland/Ireland have no vote; membership only; player league skipped; ARG-AI precedent). Producer may reverse (then revert LeagueRollCall: Scottish League stays 11)

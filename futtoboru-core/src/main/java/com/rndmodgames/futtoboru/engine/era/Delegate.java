@@ -203,6 +203,11 @@ public final class Delegate {
         return new Standing(p, PressureLedger.stars(p / 100.0));
     }
 
+    /** GB-2: moves Standing by {@code delta} (a committee answer, an election), clamped to 0-100. */
+    public static void adjust(SaveGame game, int delta) {
+        move(game, delta);
+    }
+
     private static void move(SaveGame game, int delta) {
         int p = game.getDelegateStanding() == null ? START : game.getDelegateStanding();
         game.setDelegateStanding(Math.max(0, Math.min(100, p + delta)));

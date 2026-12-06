@@ -62,7 +62,50 @@ public class PressBook implements Serializable {
     private String lastPaperId;
     private String lastStatement;
 
+    /** DEPTH-PRESS: the reporter's letter after a defeat: its id, the paper, the reply-by day and the answer given */
+    private Long reporterLetter;
+    private String reporterPaperId;
+    private LocalDateTime reporterReplyBy;
+    private String reporterAnswer;
+
     public PressBook() {
+    }
+
+    public Long getReporterLetter() {
+        return reporterLetter;
+    }
+
+    public void setReporterLetter(Long reporterLetter) {
+        this.reporterLetter = reporterLetter;
+    }
+
+    public String getReporterPaperId() {
+        return reporterPaperId;
+    }
+
+    public void setReporterPaperId(String reporterPaperId) {
+        this.reporterPaperId = reporterPaperId;
+    }
+
+    public LocalDateTime getReporterReplyBy() {
+        return reporterReplyBy;
+    }
+
+    public void setReporterReplyBy(LocalDateTime reporterReplyBy) {
+        this.reporterReplyBy = reporterReplyBy;
+    }
+
+    public String getReporterAnswer() {
+        return reporterAnswer;
+    }
+
+    public void setReporterAnswer(String reporterAnswer) {
+        this.reporterAnswer = reporterAnswer;
+    }
+
+    /** @return true while the reporter's letter waits for an answer */
+    public boolean isReporterOpen() {
+        return reporterLetter != null && reporterAnswer == null;
     }
 
     public List<Entry> getPapers() {

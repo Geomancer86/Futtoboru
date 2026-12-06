@@ -288,18 +288,6 @@
     "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (tenth); runners-up in 1899-1900 (lost the test match 1-5 to Thames Ironworks); fifth in 1900-01."
   },
   {
-    "id": "greenock-morton",
-    "name": "Greenock Morton",
-    "fullName": "Greenock Morton Football Club",
-    "founded": 1874,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Greenock_Morton_F.C.",
-      "https://londonhearts.com/scores/games/189011291.html"
-    ],
-    "notes": "R-34 minimal record: Founded 1874 as Morton Football Club (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
-  },
-  {
     "id": "hull-city",
     "name": "Hull City",
     "fullName": "Hull City Association Football Club",

@@ -249,12 +249,104 @@ public class AnnualMeetingScreenTable extends VisTable {
         VisLabel text = new WrapLabel(line);
         text.setName(TICKETS_NAME);
         text.setWrap(true);
-        if (!page.settled) {
+        if (!page.settled && page.ticketBand == null) { // an older save: the GATE-02 steps
             row.add(ticketButton("gate_price_less", -1, text)).left();
             row.add(ticketButton("gate_price_more", 1, text)).left();
         }
         row.add(text).left().growX().minWidth(UiTheme.space("none"));
         body.add(row).left().width(UiTheme.size("text.wrap")).row();
+        // DEPTH-TICKETS: the committee's view, then the bands and the perks to choose before answering
+        String committee = page.committeeLine();
+        if (committee != null) {
+            VisLabel view = new WrapLabel(committee);
+            view.setName(TICKETS_COMMITTEE_NAME);
+            view.setWrap(true);
+            view.setColor(UiTheme.color("text.secondary"));
+            body.add(view).left().width(UiTheme.size("text.wrap")).row();
+        }
+        if (!page.settled && page.ticketBand != null) {
+            VisTable choices = new VisTable(true);
+            for (String band : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BANDS) {
+                choices.add(bandButton(band, text, page.ticketBand)).left();
+            }
+            choices.add(perkButton(true, page.ticketStand, text)).left().padLeft(UiTheme.space("sm"));
+            choices.add(perkButton(false, page.ticketCharity, text)).left();
+            body.add(choices).left().row();
+        }
+    }
+
+    /** DEPTH-TICKETS: the band and perk buttons (tests find them by name). */
+    public static final String TICKETS_COMMITTEE_NAME = "agm-tickets-committee";
+    public static final String BAND_NAME = "agm-tickets-band-";
+    public static final String PERK_STAND_NAME = "agm-tickets-stand";
+    public static final String PERK_CHARITY_NAME = "agm-tickets-charity";
+
+    private VisTextButton bandButton(String band, VisLabel line, String chosen) {
+        String key = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BAND_CHEAP.equals(band)
+                ? "ticket_band_button_cheap"
+                : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BAND_DEAR.equals(band)
+                        ? "ticket_band_button_dear" : "ticket_band_button_fair";
+        String tip = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BAND_CHEAP.equals(band)
+                ? "tip_ticket_band_cheap"
+                : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BAND_DEAR.equals(band)
+                        ? "tip_ticket_band_dear" : "tip_ticket_band_fair";
+        VisTextButton b = new VisTextButton(text(key), UiTheme.style("button.toggle"));
+        b.setName(BAND_NAME + band);
+        b.setChecked(band.equals(chosen));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, tip);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                SaveGame save = game.getSession().getGame();
+                AnnualMeetingRecord r = AnnualMeeting.latestOf(save, club);
+                String committeeWhy = r != null && save.getGameDate() != null
+                        ? com.rndmodgames.futtoboru.engine.finances.SeasonTickets.propose(club,
+                                com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(save, club,
+                                        save.getGameDate().toLocalDate()), r.getPlace(), r.getLeagueSize()).why()
+                        : null;
+                com.rndmodgames.futtoboru.engine.finances.SeasonTickets.choose(r,
+                        com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(save, club,
+                                save.getGameDate().toLocalDate()), band, committeeWhy);
+                redrawTickets(line);
+            }
+        });
+        return b;
+    }
+
+    private VisTextButton perkButton(boolean stand, boolean on, VisLabel line) {
+        String key = stand ? "ticket_perk_stand_button" : "ticket_perk_charity_button";
+        VisTextButton b = new VisTextButton(text(key), UiTheme.style("button.toggle"));
+        b.setName(stand ? PERK_STAND_NAME : PERK_CHARITY_NAME);
+        b.setChecked(on);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, stand ? "tip_ticket_perk_stand" : "tip_ticket_perk_charity");
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                SaveGame save = game.getSession().getGame();
+                com.rndmodgames.futtoboru.engine.finances.SeasonTickets.perk(AnnualMeeting.latestOf(save, club), stand,
+                        b.isChecked());
+                redrawTickets(line);
+            }
+        });
+        return b;
+    }
+
+    /** Redraws the ticket line and the band buttons' checks in place (the answers stay). */
+    private void redrawTickets(VisLabel line) {
+        SaveGame save = game.getSession().getGame();
+        AnnualMeetingPage now = AnnualMeetingPage.of(save, club);
+        if (now == null || now.ticketLine() == null) {
+            return;
+        }
+        line.setText(now.ticketLine());
+        for (String band : com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BANDS) {
+            com.badlogic.gdx.scenes.scene2d.Actor a = findActor(BAND_NAME + band);
+            if (a instanceof VisTextButton) {
+                ((VisTextButton) a).setProgrammaticChangeEvents(false);
+                ((VisTextButton) a).setChecked(band.equals(now.ticketBand));
+                ((VisTextButton) a).setProgrammaticChangeEvents(true);
+            }
+        }
     }
 
     private VisTextButton ticketButton(String key, int direction, VisLabel line) {

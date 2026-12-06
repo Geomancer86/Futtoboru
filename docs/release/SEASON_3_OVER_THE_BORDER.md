@@ -39,8 +39,23 @@ Release check: <to be filled at tag time>
   to 1891. In close 1890-91 matches the report may carry the crowd's cry for the "Irish penalty".
 - January 1891: goal nets, patented by Mr Brodie of Liverpool, are tried for the first time in North v South at
   Nottingham (a press item; League clubs fit them from 1891-92).
-- (check) Scotch professors: Scottish players coming south (SCOT-PRO), if merged by the tag.
-- (check) The June 1891 penalty vote scene (VOTE-91), if merged by the tag.
+
+### Scotch professors (1890-93)
+- Scotland stays amateur until May 1893. An English club can send a man north (expenses paid) to lure one of the best
+  Scots south. Days later a letter tells you how it went: he refuses for fear of the SFA, his Scottish club keeps
+  him with a job "under the counter", or he comes south on professional terms and is banned by the SFA (no Scottish
+  club may sign him and Scotland's selectors pass him over while the ban stands).
+- English AI clubs lure Scots too, and Scottish AI clubs counter-offer; if you run a Scottish club you choose whether
+  to find a threatened man a job.
+- A committee letter from 1 August 1890 and a "Look north" line on the Candidates screen point you to it; the weekly
+  paper reports AI clubs' lures.
+- May 1893: Scotland legalises professionalism and the lever closes.
+
+### The penalty vote (spring 1891)
+- On 2 March 1891 a club with a seat is asked to vote on Mr McCrum's penalty kick, with a line on how the League
+  leans and what your word is worth. AI clubs take their positions too.
+- Historical: the kick is adopted on 2 June 1891 as in history. Living History: the vote can pass early (in force
+  from April 1891), pass in June, or fail (the kick waits until 1892-93).
 
 ### Fixes
 - A club already in the world (Linfield) joins the Irish League as itself, so its table points survive a save and load.

@@ -160,8 +160,9 @@ class RatingFromEvidenceTests {
     }
 
     /**
-     * Today's shipped data has hand tiers only, so no seeded result may move: every shipped rated man is a hand entry
-     * and gets exactly the attributes the RAT-01 code (copied below, as it was before RAT-E4) gave him on the same seed.
+     * No seeded result of a hand entry may move: every shipped hand-rated man gets exactly the attributes the RAT-01
+     * code (copied below, as it was before RAT-E4) gave him on the same seed. Re-pinned POS-91: season-1891-92 is the
+     * first pack with evidence (R) entries, so those are skipped here (RAT-E4's own tests cover them).
      */
     @Test
     void everyShippedRatedManKeepsHisAttributes() {
@@ -171,7 +172,9 @@ class RatingFromEvidenceTests {
             Map<String, Position> positions = data.squadPositions(squad);
             for (Map.Entry<String, GameData.SquadRating> e : data.squadRatings(squad).entrySet()) {
                 GameData.SquadRating rating = e.getValue();
-                assertFalse(rating.continuous(), e.getKey() + " is a hand entry");
+                if (rating.continuous()) {
+                    continue;
+                }
                 long seed = e.getKey().hashCode() * 31L + men;
                 Player now = new Player();
                 Player before = new Player();

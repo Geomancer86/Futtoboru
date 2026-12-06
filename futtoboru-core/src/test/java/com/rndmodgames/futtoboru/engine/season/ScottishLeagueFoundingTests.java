@@ -155,7 +155,8 @@ class ScottishLeagueFoundingTests extends BaseTest {
         assertEquals(sl, Leagues.byDataId(g, SCOTTISH));
         assertEquals(11, sl.getLeagueClubs().size());
         assertEquals(1, founded.size());
-        assertEquals(clubs + 11, g.getAllClubs().size(), "the founders enter the world");
+        // PACK-89 re-pin: the 19 league-less Scottish clubs enter the same day (LeaguelessClubsTests)
+        assertEquals(clubs + 11 + 19, g.getAllClubs().size(), "the founders enter the world");
         assertTrue(Leagues.inTwoLeagues(g).isEmpty());
         for (Club c : sl.getLeagueClubs()) {
             assertNotNull(g.getClubById(c.getId()));

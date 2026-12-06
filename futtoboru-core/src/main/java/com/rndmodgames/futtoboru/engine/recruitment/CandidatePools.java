@@ -33,7 +33,8 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.system.generators.LanguageGenerator;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
-import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * R-03 (docs/design/RECRUITMENT_AND_TRIALS.md §3.2): seeded candidate pools per region ({@code recruitment/pools.json})
@@ -130,8 +131,7 @@ public final class CandidatePools {
 
     /** @return true from September to April, when a few men a month come and go */
     static boolean inSeason(LocalDate day) {
-        int m = day.getMonthValue();
-        return m >= 9 || m <= 4;
+        return SeasonWindow.inPlayingSeason(day); // ARG-PLAY-2
     }
 
     private static String month(LocalDate day) {

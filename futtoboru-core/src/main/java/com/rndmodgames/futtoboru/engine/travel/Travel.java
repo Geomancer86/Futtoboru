@@ -12,7 +12,8 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.season.GroundPlaces;
-import com.rndmodgames.futtoboru.engine.training.Fatigue;
+import com.rndmodgames.futtoboru.engine.training.Fatigue;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * TRAVEL-01 (D60 P5): a side's journey to an away match. The distance is the great-circle distance between the two
@@ -277,7 +278,7 @@ public final class Travel {
         }
         String from = away.getStadium() != null ? away.getStadium().getDataId() : null;
         String to = home.getStadium() != null ? home.getStadium().getDataId() : null;
-        int season = now != null ? (now.getMonthValue() >= 7 ? now.getYear() : now.getYear() - 1) : 1888;
+        int season = now != null ? SeasonWindow.yearOf(now, java.time.Month.JULY) : 1888; // ARG-PLAY-2
         Journey j = journey(rules, from, to, season);
         Option o = option(rules, j, planFor(rules, match, away, j));
         if (costMul != 1.0) {

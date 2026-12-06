@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.season;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
@@ -174,11 +175,32 @@ class SeasonTicketsLayoutTest extends BaseTest {
                 assertFalse(before.contains("{") || before.contains("ticket_why") || before.contains("agm_"),
                         where + ": " + before);
                 assertInside(stage, line, where);
-                TextButton more = findButton(screen, "+");
-                assertNotNull(more, where + ": the dearer step");
-                more.fire(new ChangeEvent());
+                // DEPTH-TICKETS: the committee's view, the three bands and the two perks
+                Label view = screen.findActor(AnnualMeetingScreenTable.TICKETS_COMMITTEE_NAME);
+                assertNotNull(view, where + ": the committee's view");
+                assertFalse(view.getText().toString().contains("{"), where);
+                assertInside(stage, view, where);
+                TextButton dear = screen.findActor(AnnualMeetingScreenTable.BAND_NAME + "dear");
+                assertNotNull(dear, where + ": the dear band");
+                assertInside(stage, dear, where);
+                int fair = r.getSeasonTicketPence();
+                dear.setChecked(true);
                 assertNotEquals(before, line.getText().toString(), where + ": redrawn in place");
-                assertTrue(r.getSeasonTicketPence() > 36, where);
+                assertTrue(r.getSeasonTicketPence() > fair, where);
+                assertEquals(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.BAND_DEAR, r.getSeasonTicketBand());
+                TextButton stand = screen.findActor(AnnualMeetingScreenTable.PERK_STAND_NAME);
+                TextButton charity = screen.findActor(AnnualMeetingScreenTable.PERK_CHARITY_NAME);
+                assertNotNull(stand, where);
+                assertNotNull(charity, where);
+                assertInside(stage, charity, where);
+                String beforePerk = line.getText().toString();
+                stand.setChecked(!stand.isChecked());
+                assertEquals(stand.isChecked(), r.isSeasonTicketStand(), where);
+                assertNotEquals(beforePerk, line.getText().toString(), where + ": the perk redraws the line");
+                charity.setChecked(true);
+                assertTrue(r.isSeasonTicketCharity(), where);
+                settle(stage.getRoot());
+                assertInside(stage, line, where);
             } finally {
                 stage.dispose();
             }
@@ -204,6 +226,44 @@ class SeasonTicketsLayoutTest extends BaseTest {
                 String text = line.getText().toString();
                 assertTrue(text.contains("150") && !text.contains("{"), where + ": " + text);
                 assertInside(stage, line, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void anAcceptedCharityInvitationShowsTheExpectedGateAndTheCharitysShareAtTwoSizes() {
+        for (float[] size : SIZES) {
+            String where = (int) size[0] + "x" + (int) size[1];
+            EngineTestWorld world = world();
+            Club mine = world.club(0);
+            com.rndmodgames.futtoboru.data.CharityRecord rec = new com.rndmodgames.futtoboru.data.CharityRecord();
+            rec.setId(world.game.getIdAllocator().nextId());
+            rec.setSeason(1889);
+            rec.setCharity("the Royal Infirmary");
+            rec.setFirstRound(java.time.LocalDate.of(1889, 9, 21));
+            rec.getInvited().add(mine.getId());
+            world.game.getCharityRecords().add(rec);
+            com.rndmodgames.futtoboru.data.Message letter = new com.rndmodgames.futtoboru.data.Message();
+            letter.setMessageType(com.rndmodgames.futtoboru.engine.cup.CharityCups.MSG_INVITATION);
+            letter.setActionData(rec.getId());
+            Stage stage = stage(size);
+            try {
+                Table actions = com.rndmodgames.futtoboru.tables.inbox.CharityLetterActions.of(world.game, letter, null);
+                assertNotNull(actions, where);
+                Table holder = new Table();
+                holder.add(actions).width(size[0] / size[2] * 0.6f);
+                hold(stage, holder);
+                Label expected = actions.findActor(com.rndmodgames.futtoboru.tables.inbox.CharityLetterActions.EXPECTED_NAME);
+                assertNotNull(expected, where + ": the expected gate before answering");
+                String text = expected.getText().toString();
+                assertTrue(text.contains("Royal Infirmary") && !text.contains("{"), where + ": " + text);
+                assertInside(stage, expected, where);
+                rec.getAccepted().add(mine.getId());
+                Table after = com.rndmodgames.futtoboru.tables.inbox.CharityLetterActions.of(world.game, letter, null);
+                assertNotNull(after.findActor(com.rndmodgames.futtoboru.tables.inbox.CharityLetterActions.EXPECTED_NAME),
+                        where + ": and after accepting");
             } finally {
                 stage.dispose();
             }

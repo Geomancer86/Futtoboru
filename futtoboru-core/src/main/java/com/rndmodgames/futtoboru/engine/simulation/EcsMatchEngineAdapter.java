@@ -36,7 +36,8 @@ import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
 import com.rndmodgames.futtoboru.match.ecs.body.Traits;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
-import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * Plays a game fixture on the ECS engine (E-17a, D20): builds the {@link EcsMatchInput} from the two clubs' team
@@ -128,7 +129,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** Season (starting year) of a kick-off: seasons start in July. */
     static int seasonStartYear(java.time.LocalDateTime kickOff) {
-        return kickOff.getMonthValue() >= 7 ? kickOff.getYear() : kickOff.getYear() - 1;
+        return SeasonWindow.yearOf(kickOff, java.time.Month.JULY); // ARG-PLAY-2
     }
 
     /**

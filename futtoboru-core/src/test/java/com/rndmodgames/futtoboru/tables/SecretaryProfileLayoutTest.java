@@ -69,7 +69,13 @@ class SecretaryProfileLayoutTest extends ScreenHarness {
         DressingRoom.promise(me, false, LocalDate.of(1889, 3, 1));
         Spells.observe(mine, me, LocalDate.of(1888, 9, 1));
         FameLog.add(me, 1888, 6, List.of("title"));
-        check(me, "profile owner", LanguageModLoader.getValue("dr_why_promise_broken"), mine.getName());
+        check(me, "profile owner", LanguageModLoader.getValue("dr_why_promise_broken"), mine.getName(),
+                LanguageModLoader.getValue("sp_offices_none")); // GB-2: the offices row
+        save.getDelegateBook().put("office football-league committee", "1889");
+        check(me, "profile owner, committee", LanguageModLoader.format("sp_offices_committee", "1889"));
+        save.getDelegateBook().put("office fa council", "1890"); // GB-3: both routes in the one row
+        check(me, "profile owner, committee and council", LanguageModLoader.format("sp_offices_committee", "1889"),
+                LanguageModLoader.format("sp_offices_council", "1890"));
     }
 
     @Test

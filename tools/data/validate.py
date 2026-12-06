@@ -38,13 +38,17 @@ OCCUPATION_CATEGORIES = {"TEXTILE", "RAILWAY", "MINING", "CONSTRUCTION", "FACTOR
 COMPETITION_TYPES = {"LEAGUE", "CUP"}
 # E-01: the slots of the 1888 2-3-5 (DATA_MODEL.md "Positions and dribbling"); a squad entry's position this season
 POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right", "centre-forward", "inside-left",
-             "left-wing"}
+             "left-wing", "forward"}
+# POS-91: `forward` = the source names the line only (a forward, no slot); the game gives him a free forward slot of
+# his squad (GameData.squadPositions; same list there)
 # where a position comes from: the slot named in docs/data/history/PLAYERS_1888-89.md, only the line named there
 # (forward / winger / inside forward / defender; the slot within it assigned), or a placeholder to fill the 2-3-5.
 # H-04: the club's 1888-89 Wikipedia season article (slot / line), the player's own Wikipedia article (slot / line),
 # the 1889 FA Cup final line-up; docs/data/history/POSITIONS_1888-89.md lists each with its URLs
 POSITION_SOURCES = {"players-1888-89", "players-1888-89-line", "placeholder", "wp-season-1888-89",
                     "wp-season-1888-89-line", "wp-player", "wp-player-line", "fa-cup-final-1889"}
+# POS-91: a position may name its source page directly instead (an http(s) link: the sidecar row's `source`)
+URL_ENUMS = {"position_source"}
 # H-05 (HISTORY_DATA_PROPOSAL.md, D30): what kind of body a club grew out of, and the fan-love scale of a squad entry
 CLUB_ORIGINS = {"church", "cricket", "works", "school", "old-boys", "rugby", "merger", "other"}
 FAN_TIER_MIN, FAN_TIER_MAX = 0, 5
@@ -250,7 +254,8 @@ SPECS = {
                     "newsOnly": ("bool", False)},
     "continent": {"id": ("str", True), "name": ("str", True)},
     "country": {"id": ("str", True), "name": ("str", True), "formalName": ("str", False),
-                "continent": ("ref:continent", True), "selectableByDefault": ("bool", False)},
+                "continent": ("ref:continent", True), "selectableByDefault": ("bool", False),
+                "southernHemisphere": ("bool", False)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
@@ -268,7 +273,9 @@ SPECS = {
                     # SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                     "founded": ("datetime", False), "founders": ("refs?:club", False),
                     # FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
-                    "replaces": ("ref:competition", False)},
+                    "replaces": ("ref:competition", False),
+                    # PACK-89: the country's clubs that enter the world on the founding day outside the league
+                    "leaguelessClubs": ("refs?:club", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -278,6 +285,8 @@ SPECS = {
                   "notes": ("str", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
+             # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)
+             "foundedOn": ("date", False),
              "notes": ("str", False),
              # H-05: identity facts (the prose is in text/<lang>/history.json)
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),
@@ -999,7 +1008,9 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
             elif not isinstance(x, (int, float)) or isinstance(x, bool):
                 rep.error(f"{where}.{k}", "expected a number")
     elif typ.startswith("enum:"):
-        v in ENUMS[typ[5:]] or bad(f"one of {sorted(ENUMS[typ[5:]])}")
+        url_ok = typ[5:] in URL_ENUMS and isinstance(v, str) and re.match(r"https?://\S+$", v)
+        url_ok or v in ENUMS[typ[5:]] or bad(f"one of {sorted(ENUMS[typ[5:]])}"
+                                             + (" or an http(s) link" if typ[5:] in URL_ENUMS else ""))
     elif typ.startswith("ref:"):
         isinstance(v, str) and refs.append((typ[4:], v, where)) or (not isinstance(v, str) and bad("an id"))
     elif typ.startswith("refs:") or typ.startswith("refs?:"):
@@ -3490,7 +3501,25 @@ def resolve(kind: str, rid: str, aliases, ids, depth: int = 0):
 # its entry (listed in `retired`); a renamed record (old id in aliases.json) keeps the old entry and its new id
 # inherits that number, so runtime ids saved in games never shift. The game reads the same file (GameData).
 REGISTRY_MAX = 899_999       # numbers 900 000+ are for objects the game derives at load; 1 000 000+ for play
-REGISTRY_FIELDS = {"range", "next", "ids", "retired"}
+REGISTRY_FIELDS = {"range", "next", "ids", "retired", "moved"}
+
+
+def moved_entries(s: Scan) -> list:
+    """PACK-89: (holder pack, kind, lower id, number, from pack, where) of every well-formed `moved` entry. A record moved
+    from a season pack into core keeps the pack's number: the pack's `ids` entry stays (append-only) and core's `moved`
+    names it as kind -> id -> {"number": n, "from": pack}, so a core-only load numbers it the same."""
+    out = []
+    for pack, (reg, where) in s.registries.items():
+        moved = reg.get("moved") if isinstance(reg, dict) else None
+        if not isinstance(moved, dict):
+            continue
+        for kind, table in moved.items():
+            if kind not in KINDS or not isinstance(table, dict):
+                continue
+            for rid, e in table.items():
+                if isinstance(e, dict) and is_int(e.get("number")) and isinstance(e.get("from"), str):
+                    out.append((pack, kind, rid.lower(), e["number"], e["from"], f"{where}.moved.{kind}.{rid}"))
+    return out
 
 # ID-SPACE (5 Dec): the number bands (DATA_MODEL.md "Runtime numbers"). Every pack's range lies inside one band; no
 # existing number ever moved: the English start packs kept their first number, their range was cut to 10 000.
@@ -3548,6 +3577,8 @@ def registry_entries(s: Scan) -> dict:
             for rid, n in table.items():
                 if is_int(n):
                     out.setdefault((kind, rid.lower()), (n, pack))
+    for pack, kind, low, n, _src, _where in moved_entries(s):  # PACK-89: the pack's own entry, when loaded, is the same
+        out.setdefault((kind, low), (n, pack))
     return out
 
 
@@ -3650,6 +3681,45 @@ def check_registry(s: Scan):
                     rep.error(f"{where}.retired.{kind}", f"`{rid}` has no entry in `ids` (entries are never deleted)")
                 elif rid.lower() in s.ids[kind]:
                     rep.error(f"{where}.retired.{kind}", f"`{rid}` is retired but still a live record")
+    # PACK-89: `moved` (kind -> id -> {number, from}): a record moved into this pack keeps the number the `from` pack
+    # registered. With that pack loaded its entry must be there with the same number (one registration, not two);
+    # without it (a core-only load) the moved entry numbers the record. An id both in `ids` and `moved`, a number that
+    # differs from the pack's, or a moved entry with no record here is an error.
+    for pack, (reg, where) in s.registries.items():
+        moved = reg.get("moved") if isinstance(reg, dict) else None
+        if moved is None:
+            continue
+        if not isinstance(moved, dict):
+            rep.error(where, "`moved` must be an object of kind -> {data id: {number, from}}")
+            continue
+        for kind, table in moved.items():
+            if kind not in KINDS or not isinstance(table, dict):
+                rep.error(f"{where}.moved", f"unknown kind `{kind}` or not an object")
+                continue
+            for rid, e in table.items():
+                if not (isinstance(e, dict) and is_int(e.get("number")) and isinstance(e.get("from"), str)
+                        and set(e) <= {"number", "from"}):
+                    rep.error(f"{where}.moved.{kind}.{rid}", 'expected {"number": n, "from": pack}')
+    own_ids = {(p, k, rid.lower()) for p, (reg, _w) in s.registries.items() if isinstance(reg, dict)
+               and isinstance(reg.get("ids"), dict) for k, t in reg["ids"].items() if isinstance(t, dict) for rid in t}
+    live = {(p, k, low) for p, k, low, _w in s.records}
+    for pack, kind, low, n, src, where in moved_entries(s):
+        if (pack, kind, low) in own_ids:
+            rep.error(where, f"{kind} `{low}` is both in `ids` and in `moved` of {pack}/ids.json (one registration)")
+        if (pack, kind, low) not in live:
+            rep.error(where, f"{kind} `{low}` is moved into {pack} but {pack} has no such record")
+        if src in s.registries:
+            src_reg = s.registries[src][0]
+            had = ((src_reg.get("ids") or {}).get(kind) or {}).get(low) if isinstance(src_reg, dict) else None
+            if had != n:
+                rep.error(where, f"{kind} `{low}` moved from {src} with number {n}, but {src}/ids.json has {had}")
+        else:
+            key = (kind, low)
+            if key in seen_keys:
+                rep.error(where, f"{kind} `{low}` has two entries ({seen_keys[key]} and {pack} moved)")
+            if n in seen_numbers:
+                rep.error(where, f"number {n} is used twice ({seen_numbers[n]} and {pack} moved {kind} `{low}`)")
+            seen_numbers.setdefault(n, f"{pack} moved {kind} `{low}`")
     ranges.sort()
     for (_a1, b1, p1), (a2, _b2, p2) in zip(ranges, ranges[1:]):
         if a2 <= b1:
