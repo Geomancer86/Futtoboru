@@ -354,6 +354,25 @@
         "name": "Republic of Ireland"
       }
     ],
+    "memberships": [
+      {
+        "body": "fifa",
+        "from": "1923",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+        ],
+        "notes": "W65-04: the FAI admitted as the Football Association of the Irish Free State; only the year is printed"
+      },
+      {
+        "body": "uefa",
+        "from": "1954-06-15",
+        "confidence": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+        ]
+      }
+    ],
     "confidence": "verified",
     "sources": [
       "https://en.wikipedia.org/wiki/Southern_Ireland_(1921%E2%80%931922)",

@@ -2487,8 +2487,9 @@ def check_bodies(data, where: str, rep: Report):
 BODY_POWERS = {"laws", "eligibility", "wages-transfers", "competition", "internationals", "discipline", "grounds"}
 BODY_FIELDS = {"id", "name", "from", "meets", "majority", "members", "memberClubs", "seats", "confidence", "sources",
                "notes", "charter", "kind", "country", "authority", "parents", "powers", "offices", "dissolved",
-               "founding"}
-BODY_KINDS = {"international", "national", "league", "county", "regional", "federation"}
+               "founding", "nameHistory"}
+# W65-04 (D73, WORLD_1965 4.2): `world` (FIFA) and `confederation` (GOVERNING_BODIES 2.1)
+BODY_KINDS = {"international", "national", "league", "county", "regional", "federation", "world", "confederation"}
 
 
 def _body_date(v):
@@ -2538,12 +2539,47 @@ def check_body_v2(b: dict, w: str, rep: Report):
     for j, o in enumerate(b.get("offices", [])):
         if not isinstance(o, dict) or not isinstance(o.get("id"), str) or not is_int(o.get("seats")) or o["seats"] < 0:
             rep.error(f"{w}.offices[{j}]", "expected {id, seats 0 or more}")
+    check_body_names(b, w, rep)
     if "founding" in b:
         f = b["founding"]
         if not isinstance(f, dict) or _body_date(f.get("anchor")) is None:
             rep.error(f"{w}.founding", "expected {anchor yyyy-mm-dd, by, pressure}")
         elif start and abs((_body_date(f["anchor"]) - start).days) > 1:
             rep.error(f"{w}.founding.anchor", "differs from `from` by more than a day")
+
+
+def check_body_names(b: dict, w: str, rep: Report):
+    """W65-04: optional `nameHistory` [{from, until?, name}] (yyyy[-mm[-dd]], compared as text like a country's):
+    names run oldest first, none before the body's `from` or after its `dissolved`, no empty name."""
+    names = b.get("nameHistory")
+    if names is None:
+        return
+    if not isinstance(names, list) or not names:
+        rep.error(f"{w}.nameHistory", "expected a non-empty list of {from, until, name}")
+        return
+    start, end, last = str(b.get("from", "")), b.get("dissolved"), None
+    for i, n in enumerate(names):
+        nw = f"{w}.nameHistory[{i}]"
+        if not isinstance(n, dict) or not _dated(n.get("from")) or not isinstance(n.get("name"), str)                 or not n["name"].strip():
+            rep.error(nw, "expected {from yyyy[-mm[-dd]], until, name}")
+            continue
+        f, u = n["from"], n.get("until")
+        if set(n) - {"from", "until", "name"}:
+            rep.error(nw, f"unknown field(s) {sorted(set(n) - {'from', 'until', 'name'})}")
+        if u is not None and (not _dated(u) or u < f):
+            rep.error(f"{nw}.until", "expected a date not before `from`")
+        if last is not None and f <= last:
+            rep.error(f"{nw}.from", f"{f} is not after the name before ({last}): names run oldest first")
+        last = f
+        if _dated(start) and f < start[:len(f)]:
+            rep.error(f"{nw}.from", f"{f} is before the body's `from` {start}")
+        if isinstance(end, str) and f > end:
+            rep.error(f"{nw}.from", f"{f} is after the body was dissolved ({end})")
+
+
+def body_name_on(b: dict, day: str) -> str:
+    """W65-04: the name a body bore on `day` (same rule as country_name_on and Java LivingHistoryData.nameOn)."""
+    return country_name_on(b, day)
 
 
 def check_body_links(files, authority_ids: set, rep: Report):

@@ -128,6 +128,17 @@ public final class LivingHistoryData {
             return m == null ? majority : m;
         }
 
+        /** W65-04: every parent body id on {@code date}, in file order (the IFAB, FIFA and UEFA for the FA in 1965). */
+        public List<String> parentsOn(LocalDate date) {
+            List<String> out = new ArrayList<>();
+            for (Parent p : parents) {
+                if (p.on(date) && !out.contains(p.id())) {
+                    out.add(p.id());
+                }
+            }
+            return out;
+        }
+
         /** The parent body id on {@code date}, or null. */
         public String parentOn(LocalDate date) {
             for (Parent p : parents) {
@@ -172,15 +183,37 @@ public final class LivingHistoryData {
     private final Map<String, Body> bodies;
     private final Constants constants;
     private final Tuning tuning;
+    /** W65-04: the dated names of the bodies that have a {@code nameHistory}, by body id. */
+    private final Map<String, List<CountryName>> names;
 
     public LivingHistoryData(Map<String, Body> bodies, Constants constants) {
         this(bodies, constants, null);
     }
 
     public LivingHistoryData(Map<String, Body> bodies, Constants constants, Tuning tuning) {
+        this(bodies, constants, tuning, Map.of());
+    }
+
+    public LivingHistoryData(Map<String, Body> bodies, Constants constants, Tuning tuning,
+            Map<String, List<CountryName>> names) {
         this.tuning = tuning == null ? NO_TUNING : tuning;
         this.bodies = Collections.unmodifiableMap(new LinkedHashMap<>(bodies));
         this.constants = constants == null ? DEFAULTS : constants;
+        this.names = names == null ? Map.of() : Collections.unmodifiableMap(new LinkedHashMap<>(names));
+    }
+
+    /**
+     * W65-04 (D73, WORLD_1965 4.2): the name body {@code id} bore on {@code date} (its {@code nameHistory}, same rule
+     * as a country's: the AAFL of 1893 is the Asociacion del Futbol Argentino from 1934), else its {@code name}; null
+     * for an unknown body. Nothing in gameplay reads it yet.
+     */
+    public String nameOn(String id, LocalDate date) {
+        Body b = body(id);
+        if (b == null) {
+            return null;
+        }
+        List<CountryName> dated = names.get(id);
+        return dated == null || date == null ? b.name() : CountryName.nameOn(dated, date.toString(), b.name());
     }
 
     /** The body that decides events of {@code authority}, or null (that authority decides on its dates). */
@@ -255,15 +288,24 @@ public final class LivingHistoryData {
      */
     public static LivingHistoryData parse(List<String> bodiesJson, String constantsJson) {
         Map<String, Body> out = new LinkedHashMap<>();
+        Map<String, List<CountryName>> names = new LinkedHashMap<>();
         for (String text : bodiesJson) {
             JsonValue root = new JsonReader().parse(text);
             for (JsonValue b = root.get("bodies").child; b != null; b = b.next) {
                 Body body = body(b);
                 out.put(body.id(), body);
+                names.remove(body.id()); // a later pack's body replaces the names too
+                if (b.has("nameHistory")) {
+                    List<CountryName> dated = new ArrayList<>();
+                    for (JsonValue n = b.get("nameHistory").child; n != null; n = n.next) {
+                        dated.add(new CountryName(n.getString("from"), n.getString("until", null), n.getString("name")));
+                    }
+                    names.put(body.id(), Collections.unmodifiableList(dated));
+                }
             }
         }
         JsonValue c = constantsJson == null ? null : new JsonReader().parse(constantsJson);
-        return new LivingHistoryData(out, c == null ? null : constants(c), c == null ? null : tuning(c));
+        return new LivingHistoryData(out, c == null ? null : constants(c), c == null ? null : tuning(c), names);
     }
 
     private static LocalDate date(JsonValue v, String key) {
