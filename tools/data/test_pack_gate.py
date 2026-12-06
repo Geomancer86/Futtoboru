@@ -419,3 +419,10 @@ def test_peru_three_one_zero():
     a = dict(club_id="a", played="2", won="1", drawn="1", lost="0", gf="3", ga="1", points="4", note="")
     b = dict(club_id="b", played="2", won="0", drawn="1", lost="1", gf="1", ga="3", points="1", note="")
     assert pack_ready.table_problems([a, b], "peruvian-primera-division") == []
+
+
+def test_lp_wp_award_counts():
+    """RSSSF prints an unplayed match credited on points as "lp:wp" (Argentina 1958): an award, it counts."""
+    import pack_ready
+    r = {"home_goals": "", "away_goals": "", "note": "SRC:x;not played (printed lp:wp); River Plate 2 points deducted"}
+    assert pack_ready._void_row(r) is False

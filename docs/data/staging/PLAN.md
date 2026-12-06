@@ -827,4 +827,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-876 | Bolivia, Ecuador, Venezuela, Colombia 1946-1950 | merged (research) | Colombia 1949-50 full (walkover goals counted per printed footnote; 1949 final in _playoff), Ecuador Guayaquil 1949-50 full (1946-48 placings), Bolivia + Venezuela 1946-50 champions only |
 | R-877 | Sao Paulo Hespanha 1935-1940 identity check + Rio/Sao Paulo 1956-1960 | running | `ws/R-R-877` 2026-12-06 |
 | R-878 | Chile, Peru, Paraguay 1951-1955, Mexico 1950-51..1954-55 | merged (research, part) | Chile 1951-55 (1951 final in _playoff), Peru 1951-55 (2-1-0; 1955 tie-break in _playoff), Mexico 1950-51 + 1951-52 (tables equal); 3 exceptions; RESEARCH written by PM; Mexico 1952-53..1954-55 + Paraguay 1951-55 -> R-880 |
-| R-879 | Argentina + Uruguay 1956-1960 | running | `ws/R-R-879` 2026-12-06 |
+| R-879 | Argentina + Uruguay 1956-1960 | merged (research) | Argentina 1956-60 (1958 River lp:wp award + deduction, 1959 award; playoffs), Uruguay 1956-60 (1960 from es Wikipedia; playoffs 1959-60); argentina.csv real to 1960, foreign tests re-pinned 1960/1961/1962; gate: lp:wp is an award |

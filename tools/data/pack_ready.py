@@ -202,7 +202,8 @@ def _void_row(r: dict) -> bool:
         return False  # a replay / continuation is a match even when its score is not printed (its note cites the original)
     if "annulled" in s or "void" in s:  # an annulment (even of an award) removes the match from the table
         return True
-    if any(w in s for w in ("award", "walkover", "w.o.", "wp/lp", "wp-lp", "decided on points", "lost points",
+    if any(w in s for w in ("award", "walkover", "w.o.", "wp/lp", "wp-lp", "wp:lp", "lp:wp", "lp/wp", "lp-wp",
+                            "decided on points", "lost points",
                             "won the points", "lost the points")):
         return False  # abandoned / not played but awarded: counts
     return any(w in s for w in ("abandoned", "suspended", "cancel", "not played", "not realized"))

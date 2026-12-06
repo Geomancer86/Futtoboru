@@ -4588,5 +4588,44 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "uruguayan-primera-division",
+    "clubs": [
+      "curcc",
+      "liverpool-montevideo"
+    ],
+    "reason": "The printed table gives Penarol 50 goals for (rows: 52) and Liverpool 40 goals against (rows: 42); W, D, L, goals against for Penarol and goals for Liverpool, and points equal the rows. The page prints Penarol 5-1 Liverpool in both rounds 6 and 15; no correction or note is printed. Rows and table kept as printed. Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru56.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1958",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "river-plate-buenos-aires",
+      "club-atletico-huracan"
+    ],
+    "reason": "River Plate v Huracan of 2 Nov was not played (printed as lp:wp, River Plate 2 points deducted); the row has no goals. The printed table counts it: River Plate 30 played, 7 L, 35 points (rows: 29 played, 6 L, 37, with the 2 points deducted in the table), Huracan 30 played, 12 W, 27 points (rows: 29, 11 W, 25). Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg58.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "newells-old-boys",
+      "club-atletico-huracan"
+    ],
+    "reason": "Newell's Old Boys v Huracan of 14 Nov was abandoned at 1-1 in 66 minutes and awarded on 26 Nov to Huracan (printed lp 1-1 wp Huracan); the row has no goals. The printed table counts it with the printed 1-1: Newell's 30 played, 10 L, 35:36 goals (rows: 29, 9 L, 34:35), Huracan 30 played, 9 W, 46:57 goals, 30 points (rows: 29, 8 W, 45:56, 28). Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg59.html"
+    ]
   }
 ]
