@@ -31,3 +31,9 @@ Sources: es Wikipedia "Campeonato Descentralizado 1981" / "1982" and "Campeonato
 - `league_table_1981_peru.csv`, `league_table_1982_peru.csv`, `results_1981_peru_playoff.csv`, `results_1982_peru.csv`, `league_table_1981_uruguay.csv`, `league_table_1982_uruguay.csv`.
 - `seasons/1981/season.json`, `seasons/1982/season.json` (new, with countries, countryCalendars and both editions; calendar bounds placeholders D30).
 - `table_exceptions_R-928.json`: empty list (no staged row conflicts; the unstaged Peru 1981 grid differences are in this note).
+
+## Fold (R-928, 2026-12-06)
+- `incoming/R-928/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1981/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1982/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
