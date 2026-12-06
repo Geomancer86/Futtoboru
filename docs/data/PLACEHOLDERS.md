@@ -134,7 +134,7 @@ In the game's words: a guess 2744 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1428 marked lines in 447 files.
+1429 marked lines in 448 files.
 
 | File | Lines |
 |---|---|
@@ -325,7 +325,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/FoundingRule.java` | 29, 30, 32 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/GroundPlaces.java` | 7 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueFoundingDay.java` | 173 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/PyramidSeason.java` | 25 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/PyramidSeason.java` | 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionCanvass.java` | 21, 30 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionManager.java` | 79, 81, 83, 85, 98, 100, 306, 1046, 1056 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionRule.java` | 10, 81 |
@@ -540,6 +540,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/EventReportTests.java` | 45 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/MatchReportTests.java` | 41, 53, 172, 174, 182, 195, 196, 197, 242 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/report/MatchVoicesTests.java` | 90 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/PyramidLinkKindsTests.java` | 41 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/SecondDivisionTests.java` | 355, 362 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/SeasonGuards.java` | 30, 34 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/MatchEngineSeasonCalibrationContractTest.java` | 36, 37, 61, 188 |
