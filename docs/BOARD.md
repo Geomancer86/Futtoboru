@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| TRF-11 (D73, TRANSFERS_ABROAD): foreign approaches | WORKSTATION | `ws/TRF-11` | 2026-12-06 |
 | FIX-QUOTA (D31): substitutes and Auto-pick/Best obey the foreigners-per-sheet limit | WORKSTATION | `ws/FIX-QUOTA` | 2026-12-06 |
 | MGR-03b (D73, MANAGER_CAREER): topPostOf rename, rung latch on Club, contract title, save bump | WORKSTATION | `ws/MGR-03b` | 2026-12-06 |
 | MGR-04 (D73, MANAGER_CAREER): ClubCommittee.kind + chairman casting vote | WORKSTATION | `ws/MGR-04` | 2026-12-06 |
