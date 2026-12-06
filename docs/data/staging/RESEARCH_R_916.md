@@ -28,3 +28,11 @@ Sources: RSSSF `tablesm/mex75.html`, `tablesm/mex76.html`, `tablesc/chile77.html
 ## Files
 - Seasons: new `seasons/1974-75`, `seasons/1975-76` (minimal, mexico, edition each) and `seasons/1977` (chile, calendar placeholder as 1976, one edition). `clubs.json`: 2 new. `table_exceptions_R-916.json`: 4 entries, kind conflict.
 - Not done: the Mexico Segunda/Tercera Division, Copa Mexico, Chile Second Division and Copa Chile; pt/es Wikipedia cross-checks.
+
+## Fold (R-916, 2026-12-06)
+- `incoming/R-916/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1974-75/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1975-76/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1977/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
