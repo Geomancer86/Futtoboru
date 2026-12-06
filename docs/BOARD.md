@@ -13,6 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-FILLER-IDS (D31, from FIX-PROMOTE16 caveat): a fresh promotion must keep generated filler men's ids stable (same -g<n> per slot) | WORKSTATION | `ws/FIX-FILLER-IDS` | 2026-12-06 |
 | SCO-CUP2 (D31, SCO-CUP leftovers): no Scottish Cup in war years 1915-19 (calendar carries forward); build_start_pack --follow-on keeps hand-added scottish-cup editions | BOOK3PRO | `b3/SCO-CUP2` | 2026-12-06 |
+| SCOT-PLAY-1 (WS ready, after PACK-89): playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | BOOK3PRO | `b3/SCOT-PLAY-1` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
@@ -34,7 +35,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | ARG-PLAY-5..8 | Argentina (D71), after ARG-PLAY-3/4: **5** New Game card line, English default text with Spanish available (D71 Q7), Buenos Aires press (The Standard, Buenos Aires Herald) and officials; **6** pack manifest + gates to L2, squads of 16+; **7** START-ARG91: 1891 first-league start from staged R-16 (D71 Q1); **8** ARG-PRE: pre-league "beginnings" start with full club growing + jump-ahead-with-digest (D71 Q2/Q5), after research R-ARG-PRE (1867-1890: clubs, schools, railway/works sides, matches, tours) | Sonnet (8: Opus design) | D71, ARGENTINA_PLAYABLE.md |
-| SCOT-PLAY-1 | playable Scottish career 1890-91 on the D58 rails (manage a Scottish League club; the professors lever from the other side) | Sonnet | after PACK-89 |
 
 **Gameplay:**
 | Card | What | Model | Needs / source |
