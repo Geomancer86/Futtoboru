@@ -50,6 +50,25 @@ public final class BodySpawner {
         return out;
     }
 
+    /**
+     * SUB-05a: the named substitutes of both sides, home bench then away, as inactive {@link SpawnRole#BENCH} entities
+     * (identity and {@link BenchComponent} only: off the field, never simulated). Call after every other entity; a
+     * side with an empty bench spawns nothing, so a match without substitutes is unchanged.
+     *
+     * @return the entities, home bench then away bench
+     */
+    public static Entity[] spawnBench(MatchWorld world, TeamSheet home, TeamSheet away) {
+        Entity[] out = new Entity[home.bench().size() + away.bench().size()];
+        int k = 0;
+        for (int i = 0; i < home.bench().size(); i++) {
+            out[k++] = world.spawn(SpawnRole.BENCH).add(new BenchComponent(Team.HOME, i, home.bench().get(i)));
+        }
+        for (int i = 0; i < away.bench().size(); i++) {
+            out[k++] = world.spawn(SpawnRole.BENCH).add(new BenchComponent(Team.AWAY, i, away.bench().get(i)));
+        }
+        return out;
+    }
+
     /** Both teams as stubs in 2-3-5, home defending the west goal and kicking off, 1888-89 kit. */
     public static Entity[] spawnDefault(MatchWorld world, PitchGeometry pitch) {
         return spawnTeams(world, pitch, TeamSheet.stub(Shape.TWO_THREE_FIVE), TeamSheet.stub(Shape.TWO_THREE_FIVE),
