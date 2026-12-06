@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| TRF-06 (D73, TRANSFERS_ABROAD): transfer deadline | WORKSTATION | `ws/TRF-06` | 2026-12-06 |
 | FIX-ECOSEASON (D31): EconomySeasonTests red on develop (Burnley balance £4 off income-expenses; 11 founders not 12) | WORKSTATION | `ws/FIX-ECOSEASON` | 2026-12-06 |
 | PARITY-IDS (D31 follow-up of FIX-PARITY): seeded draws independent of runtime-id order | WORKSTATION | `ws/PARITY-IDS` | 2026-12-06 |
 | TRF-05 (D73, TRANSFERS_ABROAD): Eastham 1963 retain-and-transfer reform | WORKSTATION | `ws/TRF-05` | 2026-12-06 |
