@@ -485,10 +485,10 @@ public final class PlaythroughTour extends Futtoboru {
         act("type the manager", () -> {
             List<VisTextField> fields = new ArrayList<>();
             collect(stage().getRoot(), VisTextField.class, fields);
-            expect(fields.size() >= 3, "the manager form has " + fields.size() + " text fields, wanted 3");
+            // first and last name are text fields; the birth date is a select box (DateOfBirthSelectBox) left at its default
+            expect(fields.size() >= 2, "the manager form has " + fields.size() + " text fields, wanted 2");
             type(fields.get(0), "Tom");
             type(fields.get(1), "Tour");
-            type(fields.get(2), "01/06/1850");
         });
         click("create_manager");
         click("next"); // 2 Manager -> 3 World
