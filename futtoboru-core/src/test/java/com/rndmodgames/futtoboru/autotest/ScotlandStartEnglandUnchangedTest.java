@@ -31,7 +31,9 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     static final String START_DIGEST = "37edd75520ac828d/35/35";
     // SCOT-PLAY-2 re-pin (was d9a7ef70d99f4909/126/126): plain develop 4c7ab8ec5, after the WS money merges (ECO-06/08/11,
     // FIX-ECORATE), already gives 86e82a6751db6dfc/127/127 (run in a detached develop worktree); this branch the same
-    static final String PLAYED_DIGEST = "86e82a6751db6dfc/127/127";
+    // FIX-SCOTPIN re-pin (was 86e82a6751db6dfc/127/127): MGR-04 (0c9ce09ea) gives a tied committee wage vote to the
+    // chairman's casting vote, so some tied wage votes now carry (AI clubs alike): intended rule change, reseeds play
+    static final String PLAYED_DIGEST = "60e438c131164c75/125/125";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll

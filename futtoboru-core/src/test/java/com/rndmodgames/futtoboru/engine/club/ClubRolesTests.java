@@ -43,6 +43,27 @@ class ClubRolesTests {
         return c;
     }
 
+    private static Club ground(Club c, int capacity) {
+        com.rndmodgames.futtoboru.data.Stadium s = new com.rndmodgames.futtoboru.data.Stadium();
+        s.setCapacity(capacity);
+        c.setStadium(s);
+        return c;
+    }
+
+    @Test
+    void theSizeIsTheGroundAndNotTheStature() {
+        // FIX-STARTPOST: the New Game card reads the size before any stature exists; the game reads the same
+        assertEquals(3, ClubRoles.sizeBand(club("no-ground", "england", 95.0)));
+        assertEquals(1, ClubRoles.sizeBand(ground(club("a", "england", null), 1500)));
+        assertEquals(3, ClubRoles.sizeBand(ground(club("b", "england", null), 8000)));
+        assertEquals(5, ClubRoles.sizeBand(ground(club("c", "england", null), 25000)));
+        Club c = ground(club("d", "england", null), 12000);
+        ClubRoles r = roles(WorldMode.HISTORICAL, 9L);
+        LocalDate before = r.rungFrom(c, "manager");
+        c.setStature(90.0);
+        assertEquals(before, r.rungFrom(c, "manager"), "a stature set at the start moves no date");
+    }
+
     private static ClubRoles roles(WorldMode mode, long seed) {
         return roles(SHIPPED, mode, new HashMap<>(), seed);
     }
@@ -95,8 +116,8 @@ class ClubRolesTests {
         long parish = 0;
         for (int i = 0; i < 200; i++) {
             ClubRoles r = roles(WorldMode.HISTORICAL, i);
-            great += r.rungFrom(club("big-" + i, "england", 95.0), "manager").toEpochDay();
-            parish += r.rungFrom(club("small-" + i, "england", 5.0), "manager").toEpochDay();
+            great += r.rungFrom(ground(club("big-" + i, "england", 50.0), 30000), "manager").toEpochDay();
+            parish += r.rungFrom(ground(club("small-" + i, "england", 50.0), 1000), "manager").toEpochDay();
         }
         assertTrue(great < parish);
     }

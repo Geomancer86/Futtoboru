@@ -360,7 +360,11 @@ public class GameData {
                 // PACK-89: the country's clubs that enter the world on the founding day outside the league
                 "leaguelessClubs", "refs?:club",
                 // C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads them yet
-                "format", "list:competition_format", "table", "list:table_block", "stages", "list:stage_block");
+                "format", "list:competition_format", "table", "list:table_block", "stages", "list:stage_block",
+                // C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
+                "ties", "list:tie_block",
+                // C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
+                "structure", "list:cup_structure");
         // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
         spec("role_ladder", "id", "str!", "rungs", "list:ladder_rung", "posts", "list:ladder_post",
                 "countries", "list:ladder_country", "confidence", "enum:data_confidence!", "sources", "strs!",
@@ -392,6 +396,7 @@ public class GameData {
                 "tie", "enums:tie_rule", "upperPlaces", "nums", "lowerPlaces", "nums", "format", "enum:playoff_format",
                 "groupSize", "int", "qualify", "int", "seasons", "int", "minSeasons", "int", "by", "enum:assign_by",
                 "body", "str", "chairs", "int", "targetSize", "int", "fillFrom", "enums:pyramid_move", "eraKey", "str",
+                "blocking", "bool",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         spec("competition_format", "from", "seasonkey!", "until", "seasonkey", "entry", "obj:competition_entry",
                 "qualificationDay", "monthday", "venue", "enum:venue_kind", "finalGround", "ref:ground",
@@ -410,6 +415,21 @@ public class GameData {
                 "venue", "enum:venue_kind", "groups", "int", "groupSize", "int", "qualify", "int",
                 "order", "enums:table_order", "points", "nums",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("tie_block", "from", "seasonkey!", "until", "seasonkey", "rounds", "str", "legs", "int",
+                "tie", "enums:tie_rule!", "awayGoalsFrom", "seasonkey",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        // C2-11: a dated cup structure block (engine/cup/CupStructure), same fields as validate.py
+        spec("cup_structure", "from", "seasonkey!", "until", "seasonkey", "pyramid", "ref:pyramid",
+                "qualifyingRounds", "int", "stages", "list:structure_stage", "exemptRound", "list:structure_exempt",
+                "optIn", "obj:structure_opt_in", "sources", "strs", "confidence", "enum:data_confidence",
+                "notes", "str");
+        spec("structure_stage", "rounds", "str!", "draw", "enum:draw_kind!", "notes", "str",
+                // C2-12: a groups stage (sections as mini-leagues, `then` the knockout round they feed)
+                "kind", "enum:stage_kind", "groupSize", "int", "legs", "int", "maxMatches", "int", "qualify", "int",
+                "points", "nums", "order", "enums:table_order", "then", "str");
+        spec("structure_exempt", "round", "str!", "level", "int", "league", "ref:competition",
+                "who", "enum:structure_who", "notes", "str");
+        spec("structure_opt_in", "levels", "nums", "decline", "int", "notes", "str");
         spec("qualification", "to", "ref:competition!", "from", "seasonkey!", "until", "seasonkey",
                 "qualificationDay", "monthday", "edges", "list:qualification_edge!",
                 "constraints", "enums:qualification_constraint", "excludeIfIn", "refs:competition",
@@ -707,7 +727,8 @@ public class GameData {
                 "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
-                "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "confidence", "enum:data_confidence!",
+                "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
+                "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",

@@ -41,7 +41,9 @@ import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.tables.squad.FamiliarityLine;
 import com.rndmodgames.futtoboru.tables.squad.TacticLedgerView;
+import com.rndmodgames.futtoboru.ui.SideBySide;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -97,7 +99,8 @@ public class TacticSheetScreenTable extends VisTable {
         super(true);
         this.game = game;
         setName(NAME);
-        for (VisLabel l : new VisLabel[] { detailDoes, detailCounter, detailSource }) {
+        // FIX-SPILL: the title wraps too ("Passing game: Dribbling and backing up" is wider than the side column)
+        for (VisLabel l : new VisLabel[] { detailTitle, detailDoes, detailCounter, detailSource }) {
             l.setWrap(true);
         }
         detailTitle.setColor(UiTheme.color("text.heading"));
@@ -205,8 +208,8 @@ public class TacticSheetScreenTable extends VisTable {
         title.setColor(UiTheme.color("text.heading"));
         add(title).left().colspan(2).row();
         add(libraryBar(t)).left().colspan(2).row();
-        add(settings(t)).top().left();
-        add(side(t)).top().left().padLeft(UiTheme.space("sm"));
+        // FIX-SPILL: the side column goes under the settings when the panel is too narrow for both (960x540)
+        add(new SideBySide(settings(t), side(t), UiTheme.space("sm"), 0f, false)).top().left().colspan(2);
         row();
         // TAC-05: the captain's book (the standing sheet's: written at once, not part of the tactic being edited)
         VisTable book = new CaptainsBookPanel(club, this::sheet, today(), this::rebuild);
@@ -217,7 +220,7 @@ public class TacticSheetScreenTable extends VisTable {
         line.setName(STATUS);
         line.setWrap(true);
         line.setColor(UiTheme.color("text.secondary"));
-        add(line).left().colspan(2).width(UiTheme.size("text.wrap")).row();
+        add(line).left().colspan(2).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
     }
 
     /** a library tactic in the choice box */
@@ -293,7 +296,7 @@ public class TacticSheetScreenTable extends VisTable {
                 : "tip_tac_sheet_delete", this::delete);
         delete.setDisabled(last);
         one.add(delete);
-        bar.add(one).left().row();
+        bar.add(UiFit.fit(one)).left().row(); // FIX-SPILL: the choice box gives way at 960x540
 
         // row 2: name and rename; presets; files
         VisTable two = new VisTable(true);
@@ -320,7 +323,7 @@ public class TacticSheetScreenTable extends VisTable {
         VisTextButton loadPreset = button(PRESET_LOAD, "tac_sheet_preset_load", "tip_tac_sheet_preset_load",
                 () -> loadPreset(presetBox.getSelected()));
         two.add(loadPreset);
-        bar.add(two).left().row();
+        bar.add(UiFit.fit(two)).left().row();
 
         // row 3: files
         VisTable three = new VisTable(true);
@@ -344,7 +347,7 @@ public class TacticSheetScreenTable extends VisTable {
         three.add(fileBox).width(UiTheme.size("col.wide"));
         three.add(importButton);
         three.add(button(LEDGER, "ledger_open", "tip_ledger_open", this::openLedger));
-        bar.add(three).left();
+        bar.add(UiFit.fit(three)).left();
         return bar;
     }
 
@@ -384,7 +387,7 @@ public class TacticSheetScreenTable extends VisTable {
                 col.add(notches(t, s, season, maxRow)).left().row();
             }
         }
-        return col;
+        return UiFit.fit(col); // FIX-SPILL: the wrapped labels' column narrows at 960x540
     }
 
     /** a setting's steps as toggle buttons, wrapped into rows no wider than {@code maxRow} */
@@ -506,7 +509,7 @@ public class TacticSheetScreenTable extends VisTable {
         detail.setName(DETAIL);
         detail.setBackground(CompetitionUi.card());
         detail.pad(UiTheme.space("xs"));
-        detail.add(detailTitle).left().row();
+        detail.add(detailTitle).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailDoes).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailCounter).left().width(w - 2 * UiTheme.space("xs")).row();
         detail.add(detailSource).left().width(w - 2 * UiTheme.space("xs")).row();

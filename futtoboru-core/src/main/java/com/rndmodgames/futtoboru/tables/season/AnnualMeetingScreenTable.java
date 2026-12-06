@@ -147,12 +147,12 @@ public class AnnualMeetingScreenTable extends VisTable {
                         ? " " + LanguageModLoader.format("agm_screen_votes", page.votesFor) : ""));
         vote.setWrap(true);
         vote.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_OUT.equals(page.vote) ? "state.negative" : "text.primary"));
-        body.add(vote).left().width(UiTheme.size("text.wrap")).row();
+        body.add(vote).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         if (page.leagueGrowsTo != null && page.extraPlaces != null) { // LG-14: the meeting grew the League
             VisLabel grows = new WrapLabel(LanguageModLoader.format("agm_screen_league_grows", page.leagueGrowsTo,
                     page.extraPlaces));
             grows.setWrap(true);
-            body.add(grows).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+            body.add(grows).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         String second = page.secondBallotLine();
         if (second != null) { // LG-1892b: the second ballot, for the Second Division
@@ -161,7 +161,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             ballot.setWrap(true);
             ballot.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot) ? "state.positive"
                     : page.secondBallot != null ? "state.negative" : "text.primary"));
-            body.add(ballot).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+            body.add(ballot).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         String company = page.companyLine();
         if (company != null) { // GRD-03c: the limited-company motion, in the minutes
@@ -169,12 +169,12 @@ public class AnnualMeetingScreenTable extends VisTable {
             motion.setName(COMPANY_MOTION_NAME);
             motion.setWrap(true);
             motion.setColor(UiTheme.color(AnnualMeetingRecord.MOTION_CARRIED.equals(page.companyMotion) ? "state.positive" : "state.negative"));
-            body.add(motion).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+            body.add(motion).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         if (page.supporters != null) { // FAN-01: the supporters are heard
             VisLabel heard = new WrapLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));
             heard.setWrap(true);
-            body.add(heard).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+            body.add(heard).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
     }
 
@@ -184,7 +184,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             VisLabel hint = new WrapLabel(text("agm_screen_hint"));
             hint.setColor(UiTheme.color("text.muted"));
             hint.setWrap(true);
-            body.add(hint).left().width(UiTheme.size("text.wrap")).row();
+            body.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         for (int q = 0; q < page.questions.size(); q++) {
             Question question = page.questions.get(q);
@@ -192,7 +192,7 @@ public class AnnualMeetingScreenTable extends VisTable {
                     question.getMember().isEmpty() ? text("agm_screen_a_member") : question.getMember(),
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(question.getAmount())));
             ask.setWrap(true);
-            body.add(ask).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+            body.add(ask).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
             VisTable options = new VisTable(true);
             ButtonGroup<VisTextButton> group = new ButtonGroup<>();
             group.setMinCheckCount(0);
@@ -225,11 +225,11 @@ public class AnnualMeetingScreenTable extends VisTable {
         VisLabel next = new WrapLabel(page.nextTarget != null
                 ? LanguageModLoader.format("agm_screen_next_target", page.nextTarget) : text("agm_screen_next_none"));
         next.setWrap(true);
-        body.add(next).left().width(UiTheme.size("text.wrap")).row();
+        body.add(next).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         VisLabel terms = new WrapLabel(text(page.termsKey()));
         terms.setWrap(true);
         terms.setColor(UiTheme.color(page.termsOffered ? "state.positive" : "state.negative"));
-        body.add(terms).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+        body.add(terms).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
     }
 
     /** GATE-02: the season-ticket line (tests find it by name). */
@@ -254,7 +254,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             row.add(ticketButton("gate_price_more", 1, text)).left();
         }
         row.add(text).left().growX().minWidth(UiTheme.space("none"));
-        body.add(row).left().width(UiTheme.size("text.wrap")).row();
+        body.add(row).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         // DEPTH-TICKETS: the committee's view, then the bands and the perks to choose before answering
         String committee = page.committeeLine();
         if (committee != null) {
@@ -262,7 +262,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             view.setName(TICKETS_COMMITTEE_NAME);
             view.setWrap(true);
             view.setColor(UiTheme.color("text.secondary"));
-            body.add(view).left().width(UiTheme.size("text.wrap")).row();
+            body.add(view).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         if (!page.settled && page.ticketBand != null) {
             VisTable choices = new VisTable(true);

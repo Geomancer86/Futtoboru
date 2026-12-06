@@ -1485,6 +1485,18 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             clubs.set(i, clubs.get(j));
             clubs.set(j, t);
         }
+        // C2-11: a round its cup's structure draws regionally or seeded is paired so (same stream, after the shuffle)
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, edition);
+        if (structure != null) {
+            String kind = structure.drawFor(com.rndmodgames.futtoboru.engine.cup.CupStructure.token(round, lastRound,
+                    edition.getQualifyingRounds()));
+            List<Long> paired = com.rndmodgames.futtoboru.engine.cup.CupStructure.pair(kind, clubs,
+                    id -> com.rndmodgames.futtoboru.engine.cup.CupStructure.latitude(currentGame, id),
+                    id -> structure.strength(currentGame, id), rng);
+            clubs.clear();
+            clubs.addAll(paired);
+        }
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
         String roundName = com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, round, ties.size() * 2);
         Club player = currentGame.getCurrentClub();
@@ -1554,8 +1566,27 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(ids(),
                 Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId()));
         
+        // C2-11: an edition entered by its cup's structure: each club in at its round, the first round on its draw
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, edition);
+        List<Match> allMatches = structure != null
+            ? bracketGenerator.generateStructuredBracket(
+                structure.entryRounds(currentGame, edition, holderBefore(cup, edition)), cup.getId(), edition.getId(),
+                rounds -> {
+                    List<LocalDateTime> dates = new ArrayList<>(cupRoundDates(cup, rounds, currentDate));
+                    for (int i = 0; qualifyingDates != null && i < qualifyingDates.size() && i < dates.size(); i++) {
+                        dates.set(i, qualifyingDates.get(i));
+                    }
+                    return dates;
+                },
+                (round, clubs) -> com.rndmodgames.futtoboru.engine.cup.CupStructure.pair(
+                    structure.drawFor(com.rndmodgames.futtoboru.engine.cup.CupStructure.token(round, Integer.MAX_VALUE,
+                        edition.getQualifyingRounds())), clubs,
+                    id -> com.rndmodgames.futtoboru.engine.cup.CupStructure.latitude(currentGame, id),
+                    id -> structure.strength(currentGame, id),
+                    Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId() + ":R" + round)))
         // CUP-02: an edition entered by rule plays its qualifying rounds and gives the exempt clubs their places
-        List<Match> allMatches = edition.getExemptClubsIds().isEmpty()
+            : edition.getExemptClubsIds().isEmpty()
             ? bracketGenerator.generateCompleteBracket(
                 edition.getParticipantClubsIds(),
                 cup.getId(),
@@ -2710,7 +2741,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 lastEdition = e;
             }
         }
-        com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry = com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
+        // C2-11: a cup with a dated structure for the season enters its clubs by it (exempt rounds by level, opt-in
+        // decliners); without one (the FA Cup before 1927-28, every legacy save) the entry is as before
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, startYear);
+        com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry = structure != null
+                ? structure.entry(currentGame, cup, lastEdition)
+                : com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
                 currentGame, cup, lastEdition, getMatchesForEdition(lastEdition),
                 com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, startYear).earlyRoundsAfterFirstDraw(), cupFormatOf(cup, startYear));
         nextEdition.setParticipantClubsIds(new ArrayList<>(entry.entrants()));
@@ -2727,6 +2764,20 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // P2-14: drawn on the calendar's draw day by checkAndScheduleCupDraws (January), not on the opening day
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Opened the next cup edition: " + nextEdition.getName()
                 + ", drawn from " + cupCalendar(cup, nextEdition, currentDate).cupFirstDraw());
+    }
+
+    /** C2-11: the winners of the edition before {@code edition} of the cup (the holders), or null */
+    private static Long holderBefore(Competition cup, CompetitionEdition edition) {
+        Long holder = null;
+        for (CompetitionEdition e : cup.getEditions()) {
+            if (e == edition) {
+                return holder;
+            }
+            if (e != null && DatabaseLoader.getInstance().isPlayEdition(e)) {
+                holder = e.getChampionsId();
+            }
+        }
+        return holder;
     }
 
     /**

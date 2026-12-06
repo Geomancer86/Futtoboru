@@ -114,11 +114,16 @@ public final class TrainerHiring {
 
     /** @return the club's trainer search that is still open, or null */
     public static TrainerSearch searchOf(SaveGame game, Club club) {
-        if (game == null || club == null || club.getId() == null) {
+        return searchOf(game, club, Profession.TRAINER);
+    }
+
+    /** MGR-09: @return the club's open search for the post (a profession data id), or null */
+    public static TrainerSearch searchOf(SaveGame game, Club club, String post) {
+        if (game == null || club == null || club.getId() == null || post == null) {
             return null;
         }
         for (TrainerSearch s : game.getTrainerSearches()) {
-            if (s != null && s.isOpen() && club.getId().equals(s.getClub())) {
+            if (s != null && s.isOpen() && club.getId().equals(s.getClub()) && post.equals(s.getPost())) {
                 return s;
             }
         }
@@ -126,14 +131,44 @@ public final class TrainerHiring {
     }
 
     private static Profession trainerPost() {
-        return DatabaseLoader.getInstance().getProfessionByDataId(Profession.TRAINER);
+        return postOf(Profession.TRAINER);
+    }
+
+    /** @return the profession of a post (its data id) */
+    static Profession postOf(String post) {
+        return DatabaseLoader.getInstance().getProfessionByDataId(post);
+    }
+
+    /** MGR-09: @return the man in the club's post (the trainer or a coaching staff post), or null */
+    public static Person holderOf(SaveGame game, Club club, String post) {
+        if (Profession.TRAINER.equals(post)) {
+            return StaffRoles.trainerOf(game, club);
+        }
+        Profession p = game != null && club != null && post != null ? postOf(post) : null;
+        Long id = p != null && p.getId() != null ? club.getStaffId(p.getId()) : null;
+        return id != null ? personById(game, id) : null;
+    }
+
+    /** MGR-09: the wage map's key of a post (the trainer's is the club id alone, as TRN-01 stored it) */
+    public static String wageKey(Club club, String post) {
+        return Profession.TRAINER.equals(post) ? String.valueOf(club.getId()) : club.getId() + ":" + post;
+    }
+
+    /** the stream part of a post: none for the trainer (TRN-01's streams stay as they were) */
+    private static String streamPart(String post) {
+        return Profession.TRAINER.equals(post) ? "" : post + ":";
     }
 
     // ---------------------------------------------------------------------------------------------- the three steps
 
     /** @return true when the committee may give the club's trainer notice now (he is in the post, no search is open) */
     public static boolean canDismiss(SaveGame game, Club club) {
-        return game != null && club != null && searchOf(game, club) == null && StaffRoles.trainerOf(game, club) != null;
+        return canDismiss(game, club, Profession.TRAINER);
+    }
+
+    /** MGR-09: as {@link #canDismiss(SaveGame, Club)} for any post */
+    public static boolean canDismiss(SaveGame game, Club club, String post) {
+        return game != null && club != null && searchOf(game, club, post) == null && holderOf(game, club, post) != null;
     }
 
     /**
@@ -147,18 +182,24 @@ public final class TrainerHiring {
 
     /** TRN-02: {@link #dismiss} with the reason the market will give for it. */
     public static TrainerSearch dismiss(SaveGame game, Club club, LocalDateTime today, String reason) {
-        if (!canDismiss(game, club) || today == null) {
+        return dismiss(game, club, Profession.TRAINER, today, reason);
+    }
+
+    /** MGR-09: {@link #dismiss} for any post (the same week's notice, the same search). */
+    public static TrainerSearch dismiss(SaveGame game, Club club, String post, LocalDateTime today, String reason) {
+        if (!canDismiss(game, club, post) || today == null) {
             return null;
         }
-        Person trainer = StaffRoles.trainerOf(game, club);
+        Person trainer = holderOf(game, club, post);
         TrainerSearch s = new TrainerSearch(club.getId(), today, today.plusDays(NOTICE_DAYS + SEARCH_DAYS));
+        s.setPost(post);
         s.setNoticeEnds(today.plusDays(NOTICE_DAYS));
         s.setOutgoing(trainer.getId());
         s.setDismissedId(trainer.getId());
         s.setReason(reason);
         game.getTrainerSearches().add(s);
-        Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " gives its trainer notice (" + reason + ")");
-        if (club != game.getCurrentClub()) {
+        Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " gives its " + post + " notice (" + reason + ")");
+        if (club != game.getCurrentClub() && Profession.TRAINER.equals(post)) {
             news(game, today, "trainer_rival_dismissed", club.getName(), fullName(trainer), reasonText(game, s));
         }
         return s;
@@ -170,6 +211,13 @@ public final class TrainerHiring {
         return s != null && s.getAdvertised() == null && CandidateSources.canAfford(club, ADVERT_PENCE);
     }
 
+    /** MGR-09: true when the post may be advertised now: a search without an advert, or an empty post, and the means */
+    public static boolean canAdvertise(SaveGame game, Club club, String post) {
+        TrainerSearch s = searchOf(game, club, post);
+        boolean open = s != null ? s.getAdvertised() == null : holderOf(game, club, post) == null;
+        return game != null && club != null && open && CandidateSources.canAfford(club, ADVERT_PENCE);
+    }
+
     /**
      * Places the advert: its cost is booked now; the applicants arrive {@link #APPLICANTS_AFTER_DAYS} days later.
      * With no search open and the post empty, a search is opened for it.
@@ -177,12 +225,18 @@ public final class TrainerHiring {
      * @return false when there is nothing to advertise, it is advertised already or the club cannot pay
      */
     public static boolean advertise(SaveGame game, Club club, LocalDateTime today) {
-        if (game == null || club == null || today == null) {
+        return advertise(game, club, Profession.TRAINER, today);
+    }
+
+    /** MGR-09: {@link #advertise} for any post (the same cost, the same applicants' delay). */
+    public static boolean advertise(SaveGame game, Club club, String post, LocalDateTime today) {
+        if (game == null || club == null || today == null || post == null) {
             return false;
         }
-        TrainerSearch s = searchOf(game, club);
-        if (s == null && StaffRoles.trainerOf(game, club) == null) {
+        TrainerSearch s = searchOf(game, club, post);
+        if (s == null && holderOf(game, club, post) == null) {
             s = new TrainerSearch(club.getId(), today, today.plusDays(SEARCH_DAYS));
+            s.setPost(post);
             game.getTrainerSearches().add(s);
         }
         if (s == null || s.getAdvertised() != null || !CandidateSources.canAfford(club, ADVERT_PENCE)) {
@@ -203,7 +257,12 @@ public final class TrainerHiring {
      * ({@link Committee#approveWage}, no dice). A man the committee would not pay stays voted down.
      */
     public static Outcome engage(SaveGame game, Club club, Long personId, LocalDateTime today) {
-        TrainerSearch s = searchOf(game, club);
+        return engage(game, club, Profession.TRAINER, personId, today);
+    }
+
+    /** MGR-09: {@link #engage} for any post: the same vote, or the top post alone where he holds {@code staff}. */
+    public static Outcome engage(SaveGame game, Club club, String post, Long personId, LocalDateTime today) {
+        TrainerSearch s = searchOf(game, club, post);
         if (s == null || !s.isApplicantsIn() || s.getEngaged() != null || personId == null
                 || !s.getApplicants().contains(personId)) {
             return new Outcome(Result.NO_SEARCH, null);
@@ -216,7 +275,11 @@ public final class TrainerHiring {
         int ask = s.getAsks().get(s.getApplicants().indexOf(personId));
         // FIX-STOKE-2's means cap is the players' professional bill: a trainer is staff (paid as ExpenseCalculator's
         // staff wages are), so the vote is on the committee's band alone, not on the club's means
-        Committee.WageDecision vote = Committee.approveStaffWage(game, club, Shortlists.pounds(ask)); // FIX-RED6
+        // MGR-05: where the top post holds the staff power he engages the man alone, no vote (player and AI alike)
+        Committee.WageDecision vote = com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(game, club,
+                com.rndmodgames.futtoboru.engine.club.ClubPowers.STAFF)
+                        ? new Committee.WageDecision(true, false, 0, 0, Committee.bandWeekly(club))
+                        : Committee.approveStaffWage(game, club, Shortlists.pounds(ask)); // FIX-RED6
         if (!vote.approved()) {
             s.getVoted().add(personId);
             return new Outcome(Result.VOTED_DOWN, vote);
@@ -243,6 +306,15 @@ public final class TrainerHiring {
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null) {
                 continue;
+            }
+            // MGR-09: the coaching staff posts' searches run on the same day, by the same steps
+            for (String post : StaffPosts.POSTS) {
+                TrainerSearch ps = searchOf(game, club, post);
+                if (ps != null) {
+                    step(game, club, ps, today, root);
+                } else if (club != mine) {
+                    StaffPosts.aiAdvertise(game, club, post, today);
+                }
             }
             TrainerSearch s = searchOf(game, club);
             if (s != null) {
@@ -302,13 +374,17 @@ public final class TrainerHiring {
     private static void step(SaveGame game, Club club, TrainerSearch s, LocalDateTime today, RandomSource root) {
         if (root != null && !s.isApplicantsIn() && s.getApplicantsDue() != null && !today.isBefore(s.getApplicantsDue())) {
             drawApplicants(game, club, s, today, root);
-            if (club == game.getCurrentClub()) {
+            // MGR-07b: where the man appointed over the player holds the staff power, he chooses (as an AI club's)
+            if (club == game.getCurrentClub() && !com.rndmodgames.futtoboru.engine.club.ClubPowers.overThePlayer(game,
+                    club, com.rndmodgames.futtoboru.engine.club.ClubPowers.STAFF)) {
                 letter(game, club, s, today);
             } else {
                 aiChoose(game, club, s, today);
             }
         }
-        Long trainerId = trainerPost().getId();
+        String post = s.getPost();
+        boolean trainer = Profession.TRAINER.equals(post);
+        Long trainerId = postOf(post).getId();
         if (s.getOutgoing() != null && s.getNoticeEnds() != null && !today.isBefore(s.getNoticeEnds())) {
             Person out = personById(game, s.getOutgoing());
             if (s.getOutgoing().equals(club.getStaffId(trainerId))) {
@@ -317,7 +393,7 @@ public final class TrainerHiring {
             if (out != null && club.getId().equals(out.getCurrentClubId())) {
                 out.setCurrentClubId(null); // a man who left for another club is that club's now
             }
-            game.getTrainerWages().remove(String.valueOf(club.getId()));
+            game.getTrainerWages().remove(wageKey(club, post));
             s.setOutgoing(null);
         }
         if (s.getEngaged() != null && s.getOutgoing() == null && s.getStartsOn() != null
@@ -326,11 +402,11 @@ public final class TrainerHiring {
             if (man != null) {
                 club.setStaffId(trainerId, man.getId());
                 man.setCurrentClubId(club.getId());
-                game.getTrainerWages().put(String.valueOf(club.getId()), s.getEngagedPence());
+                game.getTrainerWages().put(wageKey(club, post), s.getEngagedPence());
                 s.setStatus(TrainerSearch.FILLED);
                 Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " engages " + man.getName() + " "
-                        + man.getLastname() + " as trainer");
-                if (club != game.getCurrentClub()) {
+                        + man.getLastname() + " as " + post);
+                if (club != game.getCurrentClub() && trainer) {
                     news(game, today, "trainer_rival_engaged", club.getName(), fullName(man),
                             LanguageModLoader.getValue(skillKey(man)));
                 }
@@ -348,8 +424,8 @@ public final class TrainerHiring {
 
     private static void drawApplicants(SaveGame game, Club club, TrainerSearch s, LocalDateTime today,
             RandomSource root) {
-        Profession post = trainerPost();
-        String stream = "trn:applicants:" + keyOf(club) + ":" + today.toLocalDate();
+        Profession post = postOf(s.getPost());
+        String stream = "trn:applicants:" + streamPart(s.getPost()) + keyOf(club) + ":" + today.toLocalDate();
         RandomSource rng = root.fork(stream);
         List<Person> pool = new ArrayList<>();
         Person owner = game.getOwner();
@@ -370,9 +446,9 @@ public final class TrainerHiring {
                 man = StaffRoles.generate(game, club, post, today, root, stream + ":new:" + i);
             }
             s.getApplicants().add(man.getId());
-            s.getAsks().add(askOf(club, man));
+            s.getAsks().add(askOf(club, man, s.getPost()));
         }
-        Club from = poachTarget(game, club, s);
+        Club from = Profession.TRAINER.equals(s.getPost()) ? poachTarget(game, club, s) : null; // TRN-02: trainers
         if (from != null && root.fork("trn:poach:" + keyOf(club) + ":" + today.toLocalDate()).nextDouble() < POACH_CHANCE) {
             Person man = StaffRoles.trainerOf(game, from);
             s.getApplicants().add(man.getId());
@@ -452,6 +528,15 @@ public final class TrainerHiring {
 
     /** What he asks a week, in pence: a placeholder band by skill; at Everton a middling man asks the sourced wage. */
     static int askOf(Club club, Person man) {
+        return askOf(club, man, Profession.TRAINER);
+    }
+
+    /** MGR-09: what a man asks for a post: the trainer's band by his skill for that post (placeholder, D30) */
+    static int askOf(Club club, Person man, String post) {
+        if (!Profession.TRAINER.equals(post)) {
+            double pence = ASK_MIN_PENCE + StaffPosts.share(man, post) * ASK_SPAN_PENCE;
+            return Math.max(SIXPENCE, (int) Math.round(pence / SIXPENCE) * SIXPENCE);
+        }
         double f = skillShare(man);
         double pence = EVERTON.equals(club.getDataId()) ? EVERTON_PENCE + (f - 0.5) * ASK_SPAN_PENCE * 0.7
                 : ASK_MIN_PENCE + f * ASK_SPAN_PENCE;
@@ -467,12 +552,13 @@ public final class TrainerHiring {
                 ranked.add(p);
             }
         }
+        String post = s.getPost();
         ranked.sort((a, b) -> {
-            int c = Double.compare(skillShare(b), skillShare(a));
+            int c = Double.compare(StaffPosts.share(b, post), StaffPosts.share(a, post));
             return c != 0 ? c : Long.compare(a.getId(), b.getId());
         });
         for (Person p : ranked) {
-            if (engage(game, club, p.getId(), today).result() == Result.ENGAGED) {
+            if (engage(game, club, post, p.getId(), today).result() == Result.ENGAGED) {
                 return;
             }
         }
@@ -600,6 +686,10 @@ public final class TrainerHiring {
 
     /** The applicants arrive by letter; it needs a reply until the post is filled or the committee gives up. */
     private static void letter(SaveGame game, Club club, TrainerSearch s, LocalDateTime now) {
+        if (!Profession.TRAINER.equals(s.getPost())) {
+            StaffPosts.letter(game, club, s, now); // MGR-09: a coaching post's applicants, a letter of their own
+            return;
+        }
         StringBuilder lines = new StringBuilder();
         for (int i = 0; i < s.getApplicants().size(); i++) {
             Person p = personById(game, s.getApplicants().get(i));
@@ -686,7 +776,7 @@ public final class TrainerHiring {
         return club.getDataId() != null ? club.getDataId() : "id" + club.getId();
     }
 
-    private static Person personById(SaveGame game, Long id) {
+    static Person personById(SaveGame game, Long id) {
         if (id == null) {
             return null;
         }

@@ -28,6 +28,10 @@ import com.rndmodgames.futtoboru.system.newgame.Detail;
  * calendar's default, and an absent calendar takes the country's ({@code countries.json} {@code calendar}, else CY).
  * Seasons are keyed by their start year: an AM/SJ season "1965" is 1965-66, a CY season "1966" is 1966, so a 1965
  * world runs England 1965-66 and Argentina 1966 side by side.
+ * <p>
+ * W65-09 (D73): an entry may carry {@code relegation: {mode: swap, count, pool}} ({@link Relegation}): at the end of
+ * each season that leads into a generated one, its bottom {@code count} leave and as many seeded picks from the named
+ * pool come in. Absent (or {@code closed}) = closed membership, the rule before W65-09.
  */
 public final class ForeignLeagueManifest {
 
@@ -59,9 +63,16 @@ public final class ForeignLeagueManifest {
      * @param detail    the LEAGUE_DETAIL level, read by {@link Detail#parse} (Scores when absent or unknown)
      * @param textKey   the language key of its name
      * @param rules     W65-08: the rules of its generated seasons
+     * @param relegation W65-09: who leaves and who comes in between generated seasons (closed when absent)
      */
     public record Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
-            String textKey, Rules rules) {
+            String textKey, Rules rules, Relegation relegation) {
+
+        /** an entry with closed membership */
+        public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
+                String textKey, Rules rules) {
+            this(id, country, resource, calendar, firstYear, detail, textKey, rules, Relegation.CLOSED_MEMBERSHIP);
+        }
 
         /** an entry on its calendar's default rules */
         public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
@@ -126,6 +137,36 @@ public final class ForeignLeagueManifest {
         }
     }
 
+    /**
+     * W65-09: a league's relegation between generated seasons (WORLD_1965 5.1, 5.3; Q9).
+     *
+     * @param mode  {@link #CLOSED} (the same members every season) or {@link #SWAP}
+     * @param count how many leave at the bottom (and come in from the pool) each season; {@code placeholder} (D30),
+     *              1 when the manifest names none
+     * @param pool  the named second-tier clubs that can come in, in manifest order
+     */
+    public record Relegation(String mode, int count, List<PoolClub> pool) {
+
+        public static final String CLOSED = "closed";
+        public static final String SWAP = "swap";
+        /** closed membership: the default */
+        public static final Relegation CLOSED_MEMBERSHIP = new Relegation(CLOSED, 0, List.of());
+
+        /** @return true when the bottom clubs swap with the pool (mode swap, a count and a pool) */
+        public boolean swaps() {
+            return SWAP.equals(mode) && count > 0 && !pool.isEmpty();
+        }
+    }
+
+    /**
+     * W65-09: one club of a relegation pool.
+     *
+     * @param id   its data id
+     * @param name its display name, or null (then the league resource's name, else the id)
+     */
+    public record PoolClub(String id, String name) {
+    }
+
     /** @return the game's manifest, read once */
     public static synchronized List<Entry> entries() {
         if (main == null) {
@@ -171,7 +212,8 @@ public final class ForeignLeagueManifest {
                     calendar = countryCalendar(country);
                 }
                 out.add(new Entry(r.getString("id"), country, r.getString("resource"), calendar, r.getInt("firstYear"),
-                        detail, r.getString("textKey", "foreign_" + country + "_name"), rules(r, calendar, resource)));
+                        detail, r.getString("textKey", "foreign_" + country + "_name"), rules(r, calendar, resource),
+                        relegation(r, resource)));
             }
         } catch (IOException | RuntimeException e) {
             Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "cannot read " + resource + ": " + e);
@@ -208,6 +250,35 @@ public final class ForeignLeagueManifest {
             tieBreak = d.tieBreak();
         }
         return new Rules(month, day, weekday, win, draw, tieBreak);
+    }
+
+    /** W65-09: @return the relegation of an entry; absent, closed or unknown = closed membership */
+    static Relegation relegation(JsonValue r, String resource) {
+        JsonValue rel = r.get("relegation");
+        if (rel == null || !rel.isObject()) {
+            return Relegation.CLOSED_MEMBERSHIP;
+        }
+        String mode = rel.getString("mode", Relegation.CLOSED);
+        if (Relegation.CLOSED.equals(mode)) {
+            return Relegation.CLOSED_MEMBERSHIP;
+        }
+        if (!Relegation.SWAP.equals(mode)) {
+            Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "unknown relegation mode '" + mode + "' in " + resource);
+            return Relegation.CLOSED_MEMBERSHIP;
+        }
+        List<PoolClub> pool = new ArrayList<>();
+        JsonValue p = rel.get("pool");
+        for (JsonValue c = p == null ? null : p.child; c != null; c = c.next) {
+            PoolClub club = c.isString() ? new PoolClub(c.asString(), null)
+                    : new PoolClub(c.getString("id", null), c.getString("name", null));
+            if (club.id() == null || club.id().isBlank()) {
+                Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "a relegation pool club with no id in " + resource);
+                continue;
+            }
+            pool.add(club);
+        }
+        int count = Math.max(0, rel.getInt("count", 1));
+        return new Relegation(Relegation.SWAP, count, Collections.unmodifiableList(pool));
     }
 
     /** @return the {@code calendar} of a country in {@code gamedata/core/countries.json}, else CY */

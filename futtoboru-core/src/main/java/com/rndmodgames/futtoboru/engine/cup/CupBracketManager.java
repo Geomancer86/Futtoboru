@@ -421,7 +421,34 @@ public class CupBracketManager {
         com.rndmodgames.futtoboru.data.Competition cup = getCupForEdition(match.getCompetitionEditionId());
         java.time.LocalDateTime when = match.getMatchDateTime() != null ? match.getMatchDateTime()
                 : currentGame.getGameDate();
-        return TieRules.at(currentGame, when != null ? when.toLocalDate() : null, cup != null ? cup.getDataId() : null);
+        return TieRules.at(currentGame, when != null ? when.toLocalDate() : null, cup != null ? cup.getDataId() : null,
+                roundToken(match));
+    }
+
+    /**
+     * C2-11: the match's round as a data token: {@code F}, {@code SF}, {@code QF} counted back from the edition's last
+     * round, else its number; null when unknown.
+     */
+    private String roundToken(Match match) {
+        if (match == null || match.getRound() == null || match.getCompetitionEditionId() == null) {
+            return null;
+        }
+        int lastRound = 0;
+        for (Match m : getAllMatchesForEdition(match.getCompetitionEditionId())) {
+            if (m.getRound() != null) {
+                lastRound = Math.max(lastRound, m.getRound());
+            }
+        }
+        // C2-11: an edition with qualifying rounds names them Q1.. and counts the rounds proper after them
+        int qualifying = 0;
+        com.rndmodgames.futtoboru.data.Competition cup = getCupForEdition(match.getCompetitionEditionId());
+        for (com.rndmodgames.futtoboru.data.CompetitionEdition e : cup != null && cup.getEditions() != null
+                ? cup.getEditions() : java.util.List.<com.rndmodgames.futtoboru.data.CompetitionEdition>of()) {
+            if (e != null && match.getCompetitionEditionId().equals(e.getId())) {
+                qualifying = e.getQualifyingRounds();
+            }
+        }
+        return CupStructure.token(match.getRound(), lastRound, qualifying);
     }
 
     /** The matches of the tie {@code last} belongs to, first match first. */

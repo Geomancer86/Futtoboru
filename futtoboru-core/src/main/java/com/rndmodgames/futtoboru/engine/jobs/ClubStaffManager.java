@@ -245,6 +245,9 @@ public class ClubStaffManager {
         }
         Person owner = currentGame.getOwner();
         Integer min = JobManager.minStanding(currentGame, club);
+        // MGR-08 (D73): a top post's rung today; a man two rungs below it needs the name (PostAdvert)
+        String rung = com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(profession)
+                ? com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(currentGame, club) : null;
         List<Person> pool = new ArrayList<>();
         for (Person person : currentGame.getAllPersons()) {
             if (person != null && person != owner && person.getId() != null && person.getCurrentClubId() == null
@@ -252,7 +255,8 @@ public class ClubStaffManager {
                     && person.getPrimaryProfession() != null
                     && profession.getId().equals(person.getPrimaryProfession().getId())
                     && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())
-                    && !JobManager.lacksStanding(person, min)) {
+                    && !JobManager.lacksStanding(person, min)
+                    && (rung == null || com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(person, rung))) {
                 pool.add(person); // G-05: never the man this club's committee dismissed; BUG-10: a man of its standing
             }
         }

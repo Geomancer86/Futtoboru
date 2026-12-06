@@ -63,7 +63,7 @@ public final class MarronCard {
             VisLabel why = muted(LanguageModLoader.format("marron_card_why", body != null ? body : "",
                     money(AmateurismoMarron.MONEY_PENCE), money(AmateurismoMarron.JOB_PENCE)));
             why.setName("marron-why");
-            t.add(why).left().colspan(5).width(UiTheme.size("text.wrap")).row();
+            t.add(why).left().colspan(5).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             List<AmateurismoMarron.Target> targets = AmateurismoMarron.targets(save, club, day);
             if (targets.isEmpty()) {
                 t.add(muted(text("marron_card_none"))).left().colspan(5).row();
@@ -76,12 +76,12 @@ public final class MarronCard {
             VisLabel r = new WrapLabel(lastResult);
             r.setColor(UiTheme.color("accent"));
             r.setName("marron-result");
-            t.add(r).left().colspan(5).width(UiTheme.size("text.wrap")).row();
+            t.add(r).left().colspan(5).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         for (int i = 0; i < Math.min(SHOWN_CASES, mine.size()); i++) {
             String line = caseLine(save, club, mine.get(i));
             if (line != null) {
-                t.add(muted(line)).left().colspan(5).width(UiTheme.size("text.wrap")).row();
+                t.add(muted(line)).left().colspan(5).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             }
         }
         return t;

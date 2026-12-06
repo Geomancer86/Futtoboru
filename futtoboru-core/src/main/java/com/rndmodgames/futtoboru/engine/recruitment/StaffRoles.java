@@ -124,6 +124,8 @@ public final class StaffRoles {
         }
         // MGR-03b: every club latches its rung, every top post without a title takes his club's (draw-free)
         com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
+        // MGR-07: a club whose rung rose writes its handover letter (the player's) or steps (an AI club's)
+        com.rndmodgames.futtoboru.engine.club.Handover.step(game);
         if (appointed > 0) {
             Log.info(Log.ENGINE_JOBS, "StaffRoles", appointed + " trainers and secretaries appointed");
         }
@@ -159,6 +161,10 @@ public final class StaffRoles {
      *         manager the job market appointed (a secretary-manager, {@code TopPost}) (or null)
      */
     public static Person topPostOf(SaveGame game, Club club) {
+        Person over = appointedOver(game, club);
+        if (over != null) {
+            return over; // MGR-07b: the man appointed over a top post who refused holds the post (and its powers)
+        }
         if (game != null && club != null && club == game.getCurrentClub() && game.getOwner() != null) {
             return game.getOwner();
         }
@@ -167,6 +173,35 @@ public final class StaffRoles {
             return secretary;
         }
         return holder(game, club, DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER));
+    }
+
+    /**
+     * MGR-07b: the man a club appointed over a top post who refused the new post ({@code Handover}): he holds the
+     * club's {@code manager} post (a real staff post) while he is at the club, so {@link #topPostOf} returns him and
+     * the powers of the post follow him; the man who refused keeps his lower post.
+     *
+     * @return that man, or null (no refusal, or he has left the club or the post)
+     */
+    public static Person appointedOver(SaveGame game, Club club) {
+        com.rndmodgames.futtoboru.data.RungHandover h = club != null ? club.getHandover() : null;
+        if (h == null || h.getAppointedId() == null
+                || !com.rndmodgames.futtoboru.engine.club.Handover.REFUSE.equals(h.getAnswer())) {
+            return null;
+        }
+        Person man = holder(game, club, DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER));
+        return man != null && h.getAppointedId().equals(man.getId()) && club.getId() != null
+                && club.getId().equals(man.getCurrentClubId()) ? man : null;
+    }
+
+    /**
+     * MGR-07b: the man in the club's secretary's post: the player at his own club (also under a man appointed over
+     * him: he keeps his post, his eyes and his word), else the club's top post ({@link #topPostOf}).
+     */
+    public static Person secretaryOf(SaveGame game, Club club) {
+        if (game != null && club != null && club == game.getCurrentClub() && game.getOwner() != null) {
+            return game.getOwner();
+        }
+        return topPostOf(game, club);
     }
 
     /** G-05's committee men get their judgement once their committee exists ({@code fork("judge:committee:...")}). */

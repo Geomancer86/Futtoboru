@@ -4,8 +4,10 @@ import java.time.LocalDate;
 import java.util.Collections;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -65,6 +67,25 @@ public final class RoleTitles {
     }
 
     /**
+     * MGR-07b: the shown title of a man's post at the club today: the club's top post reads the club's rung
+     * ({@link #shown}); a man who refused the step and kept his lower post (the player under the man appointed over
+     * him) reads the rung of his own engagement ({@link Person#getContractTitle}).
+     */
+    public static String shownFor(SaveGame game, Club club, Person person) {
+        String held = person != null ? person.getContractTitle() : null;
+        if (club == null || held == null || StaffRoles.topPostOf(game, club) == person) {
+            return shown(game, club);
+        }
+        Ladder ladder = ladder();
+        if (ladder.rung(held) == null) {
+            return shown(game, club);
+        }
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        LocalDate on = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : LocalDate.MIN;
+        return new Title(held, ladder.label(country, held, on), ladder.nativeLabel(country, held, on)).shown();
+    }
+
+    /**
      * @return the name of a post at the club as the job board and its letters show it: the club's top post (the
      *         secretary, or an old save's manager) by the club's rung today; any other post by its profession's name
      */
@@ -87,7 +108,8 @@ public final class RoleTitles {
                 RandomSource.seeded(seed));
     }
 
-    private static synchronized Ladder ladder() {
+    /** @return the ladder of the loaded packs (parsed once per loaded data; MGR-10: the New Game card) */
+    static synchronized Ladder ladder() {
         DatabaseLoader loader = DatabaseLoader.getInstance();
         GameData data = loader != null ? loader.getGameData() : null;
         if (data == null) {

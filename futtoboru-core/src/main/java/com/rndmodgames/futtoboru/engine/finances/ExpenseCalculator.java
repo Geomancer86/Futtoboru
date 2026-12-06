@@ -139,6 +139,17 @@ public class ExpenseCalculator {
         if (agreedPence != null) {
             staff[0] = BigDecimal.valueOf(agreedPence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
         }
+        // MGR-09: the coaching staff it engaged are paid the wages agreed, on top
+        if (game != null && game.getCurrentGame() != null) {
+            for (String post : com.rndmodgames.futtoboru.engine.jobs.StaffPosts.POSTS) {
+                Integer pence = game.getCurrentGame().getTrainerWages()
+                        .get(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.wageKey(club, post));
+                if (pence != null) {
+                    staff[0] = staff[0].add(BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4,
+                            RoundingMode.HALF_UP));
+                }
+            }
+        }
         BigDecimal admin = calculateAdministrativeExpenses(rules, rosterSize, monthlyRandom);
         BigDecimal[] other = calculateOtherExpenses(rules, monthlyRandom);
         BigDecimal staffWages = staff[0].add(staff[1]);
@@ -170,7 +181,10 @@ public class ExpenseCalculator {
         expenses.setAdministrativeExpenses(scaled(admin.setScale(2, RoundingMode.HALF_UP), share));
         expenses.setStadiumRent(rent);
         expenses.setOtherExpenses(scaled(otherCosts.setScale(2, RoundingMode.HALF_UP), share));
-        expenses.setSubscriptions(economy.weeklySubscriptions());
+        // FIX-DUES: a member club (MemberClubs counts its socios) takes their monthly dues instead of the weekly
+        // members' subscriptions, from the day its country's member row is in force; other clubs keep them
+        expenses.setSubscriptions(MemberClubs.memberRow(game != null ? game.getCurrentGame() : null, club,
+                gameDate.toLocalDate()) != null ? BigDecimal.ZERO : economy.weeklySubscriptions());
         
         // Player wages (v1.0: from PlayerContract system)
         // CRAM-POLISH: wages follow the price level; ECO-08: a contract's wage is money of the game's own days, so it

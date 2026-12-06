@@ -34,6 +34,7 @@ import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
 import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent;
+import com.badlogic.gdx.scenes.scene2d.utils.Layout;
 import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
@@ -286,9 +287,104 @@ abstract class SaveScreenHarness {
                         + Math.round(width));
             }
         }
+        findings.addAll(clippedByPanes(stage.getRoot()));
         if (!findings.isEmpty()) {
             fail(where + ": wider than the window:\n  " + String.join("\n  ", findings));
         }
+    }
+
+    /**
+     * FIX-FITPANE (D31): what a pane that never scrolls sideways clips. The game's content panel is a fit pane
+     * ({@code UiScale.newFitPane}: both directions off) and a screen's own list pane scrolls only down; either gives its
+     * content exactly its own width, so a screen whose minimum width is larger runs past the pane's right edge and is
+     * cut off, not past the window (the check above never saw it: it skips everything inside a pane). One finding a
+     * pane: its content's minimum width against the pane's, and the actor reaching furthest past its edge. A pane that
+     * does scroll sideways is the check above's (and {@code SIDEWAYS_BY_DESIGN}'s) business: what lies inside one is
+     * left alone.
+     */
+    static List<String> clippedByPanes(Actor root) {
+        List<String> findings = new ArrayList<>();
+        for (ScrollPane pane : visible(root, ScrollPane.class)) {
+            if (!pane.isScrollingDisabledX() || pane.getWidth() <= 0 || pane.getActor() == null
+                    || !pane.getActor().isVisible()) {
+                continue;
+            }
+            float left = pane.localToStageCoordinates(new Vector2(0, 0)).x;
+            float inset = pane.getStyle() != null && pane.getStyle().background != null
+                    ? pane.getStyle().background.getLeftWidth() : 0f;
+            float area = pane.getScrollWidth() > 0 ? pane.getScrollWidth() : pane.getWidth();
+            float clipLeft = left + inset;
+            float clipRight = clipLeft + area;
+            Actor worst = null;
+            float worstOver = EPS;
+            for (Actor a : visible(pane.getActor(), Actor.class)) {
+                if (a.getWidth() <= 0 || a.getHeight() <= 0 || nearestPane(a) != pane) {
+                    continue;
+                }
+                float l = a.localToStageCoordinates(new Vector2(0, 0)).x;
+                float r = a.localToStageCoordinates(new Vector2(a.getWidth(), 0)).x;
+                float over = Math.max(r - clipRight, clipLeft - l);
+                if (over > worstOver) {
+                    worstOver = over;
+                    worst = a;
+                }
+            }
+            float minWidth = pane.getActor() instanceof Layout ? ((Layout) pane.getActor()).getMinWidth() : 0f;
+            if (worst != null || minWidth > area + EPS) {
+                findings.add((pane.isScrollingDisabledY() ? "fit pane" : "list pane") + " clips "
+                        + pane.getActor().getClass().getSimpleName() + ": wants at least " + Math.round(minWidth)
+                        + " of " + Math.round(area)
+                        + (worst == null ? "" : "; " + describe(worst) + " runs " + Math.round(worstOver) + " past"
+                                + " (in " + ancestry(worst, pane) + ")")
+                        + "; widest: " + widestMin(pane.getActor()));
+            }
+        }
+        return findings;
+    }
+
+    /** the chain of children with the largest minimum width below {@code actor}: where a too-wide screen's width comes from */
+    static String widestMin(Actor actor) {
+        StringBuilder sb = new StringBuilder();
+        Actor at = actor;
+        for (int depth = 0; depth < 14 && at instanceof Group && !(at instanceof ScrollPane); depth++) {
+            Actor widest = null;
+            float most = -1f;
+            for (Actor child : ((Group) at).getChildren()) {
+                float w = child instanceof Layout ? ((Layout) child).getMinWidth() : child.getWidth();
+                if (child.isVisible() && w > most) {
+                    most = w;
+                    widest = child;
+                }
+            }
+            if (widest == null) {
+                break;
+            }
+            at = widest;
+            String what = describe(at);
+            sb.append(depth > 0 ? " > " : "").append(what.length() > 60 ? what.substring(0, 60) + "...'" : what)
+                    .append(' ').append(Math.round(most));
+        }
+        return sb.toString();
+    }
+
+    /** up to four parents of {@code a} below {@code pane}, nearest first, each with its width */
+    private static String ancestry(Actor a, ScrollPane pane) {
+        StringBuilder sb = new StringBuilder();
+        int n = 0;
+        for (Group p = a.getParent(); p != null && p != pane && n < 4; p = p.getParent(), n++) {
+            sb.append(n > 0 ? " < " : "").append(describe(p)).append(' ').append(Math.round(p.getWidth()));
+        }
+        return sb.toString();
+    }
+
+    /** the nearest scroll pane above {@code a}, or null */
+    private static ScrollPane nearestPane(Actor a) {
+        for (Group p = a.getParent(); p != null; p = p.getParent()) {
+            if (p instanceof ScrollPane) {
+                return (ScrollPane) p;
+            }
+        }
+        return null;
     }
 
     /** the common end of a screen check: fits, no error, every enabled button listens */
@@ -301,7 +397,9 @@ abstract class SaveScreenHarness {
     /** every visible, enabled push button has a listener of the game's */
     void assertButtonsListen(String where) {
         for (Button b : visible(stage().getRoot(), Button.class)) {
-            if (b.isDisabled() || b instanceof CheckBox || inWindow(b)) {
+            // a VisCheckBox is a TextButton, not a CheckBox: it ticks by itself (as ScreenSweepTest skips it)
+            if (b.isDisabled() || b instanceof CheckBox || b instanceof com.kotcrab.vis.ui.widget.VisCheckBox
+                    || inWindow(b)) {
                 continue;
             }
             boolean listens = false;

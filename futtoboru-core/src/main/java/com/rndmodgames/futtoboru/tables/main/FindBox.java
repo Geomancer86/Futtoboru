@@ -79,6 +79,14 @@ public class FindBox extends VisTable {
             }
         });
         add(field).prefWidth(UiTheme.size("col.wide")).minWidth(UiTheme.size("col.value")); // PT1-03: narrower at 1280x720; PT-FIX-SQUASH: narrower still on a match day
+        icon.setName(ICON);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(icon, "find_hint");
+        icon.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                focus();
+            }
+        });
         // a touch outside the box and its list closes the list
         stage.addCaptureListener(new InputListener() {
             @Override
@@ -88,13 +96,78 @@ public class FindBox extends VisTable {
                         && !target.isDescendantOf(field)) {
                     close();
                 }
+                if (floating.getStage() != null && target != null && !target.isDescendantOf(floating)
+                        && !target.isDescendantOf(popup) && !target.isDescendantOf(icon)) {
+                    floating.remove();
+                }
                 return false;
             }
         });
     }
 
+    // ------------------------------------------------------------------- FIX-TOPBAR: the compact form
+
+    /** the name of the search icon the box collapses to when the top bar is short of room */
+    public static final String ICON = "find-icon";
+
+    private final com.kotcrab.vis.ui.widget.VisImageButton icon =
+            new com.kotcrab.vis.ui.widget.VisImageButton(new SearchGlyph());
+    /** the field, floating under the icon while the box is compact and open */
+    private final VisTable floating = new VisTable();
+    private boolean compact;
+
+    /**
+     * FIX-TOPBAR: the top bar is short of room: the box gives way to a search icon (a click, or the key {@code /},
+     * opens the field floating under it); {@code false} puts the field back in the bar.
+     */
+    public void setCompact(boolean compact) {
+        if (this.compact == compact) {
+            return;
+        }
+        this.compact = compact;
+        floating.remove();
+        clearChildren();
+        if (compact) {
+            add(icon);
+        } else {
+            add(field).prefWidth(UiTheme.size("col.wide")).minWidth(UiTheme.size("col.value"));
+        }
+        invalidateHierarchy();
+    }
+
+    public boolean isCompact() {
+        return compact;
+    }
+
+    /** whether the field is on screen (in the bar, or floating under the icon) */
+    public boolean isFieldShown() {
+        return field.getStage() != null && field.isVisible();
+    }
+
+    /** how much narrower the bar is with the icon than with the field */
+    public float compactSaving() {
+        return Math.max(0f, UiTheme.size("col.value") - icon.getPrefWidth());
+    }
+
+    /** the compact box opens: the field floats under the icon, right edge in the window */
+    private void openFloating() {
+        if (floating.getStage() != null) {
+            return;
+        }
+        floating.clearChildren();
+        floating.add(field).width(UiTheme.size("col.wide"));
+        floating.pack();
+        Vector2 at = icon.localToStageCoordinates(new Vector2(0, 0));
+        floating.setPosition(Math.max(0f, Math.min(at.x, stage.getWidth() - floating.getWidth())),
+                at.y - floating.getHeight());
+        stage.addActor(floating);
+    }
+
     /** The key {@code /}: the cursor into the box, the word list built fresh. */
     public void focus() {
+        if (compact) {
+            openFloating();
+        }
         entries = gather();
         stage.setKeyboardFocus(field);
         field.selectAll();
@@ -103,6 +176,7 @@ public class FindBox extends VisTable {
     private void emptyBox() {
         field.setText("");
         close();
+        floating.remove();
         stage.setKeyboardFocus(null);
     }
 
@@ -157,6 +231,48 @@ public class FindBox extends VisTable {
         Vector2 at = field.localToStageCoordinates(new Vector2(0, 0));
         popup.setPosition(Math.min(at.x, stage.getWidth() - popup.getWidth()), at.y - popup.getHeight());
         stage.addActor(popup);
+    }
+
+    /** FIX-TOPBAR: a small magnifying glass painted once in the text colour (no icon font in the game) */
+    private static final class SearchGlyph extends com.badlogic.gdx.scenes.scene2d.utils.BaseDrawable {
+        private static final int ART = 16;
+        private static com.badlogic.gdx.graphics.Texture texture;
+
+        SearchGlyph() {
+            setMinWidth(UiTheme.size("swatch"));
+            setMinHeight(UiTheme.size("swatch"));
+        }
+
+        @Override
+        public void draw(com.badlogic.gdx.graphics.g2d.Batch batch, float x, float y, float width, float height) {
+            if (texture == null) {
+                texture = paint();
+            }
+            float side = Math.min(width, height);
+            batch.draw(texture, x + (width - side) / 2f, y + (height - side) / 2f, side, side);
+        }
+
+        private static com.badlogic.gdx.graphics.Texture paint() {
+            com.badlogic.gdx.graphics.Pixmap pixmap = new com.badlogic.gdx.graphics.Pixmap(ART, ART,
+                    com.badlogic.gdx.graphics.Pixmap.Format.RGBA8888);
+            int ink = com.badlogic.gdx.graphics.Color.rgba8888(UiTheme.color("text.primary"));
+            float c = ART * 0.4f;
+            for (int py = 0; py < ART; py++) {
+                for (int px = 0; px < ART; px++) {
+                    float d = (float) Math.hypot(px + 0.5f - c, py + 0.5f - c);
+                    boolean ring = d >= ART * 0.22f && d <= ART * 0.36f;
+                    boolean handle = px >= ART * 0.62f && py >= ART * 0.62f && px < ART - 1 && Math.abs(px - py) <= 1;
+                    if (ring || handle) {
+                        pixmap.drawPixel(px, py, ink);
+                    }
+                }
+            }
+            com.badlogic.gdx.graphics.Texture t = new com.badlogic.gdx.graphics.Texture(pixmap);
+            t.setFilter(com.badlogic.gdx.graphics.Texture.TextureFilter.Linear,
+                    com.badlogic.gdx.graphics.Texture.TextureFilter.Linear);
+            pixmap.dispose();
+            return t;
+        }
     }
 
     private static String kindKey(Kind kind) {

@@ -834,7 +834,11 @@ public class ReElectionManager {
             Club in = clubs.get(id);
             if (in != null && !vote.getRetiringIds().contains(id)) {
                 Leagues.join(save(), league, in); // ALL-01a: the one-league rule, it leaves any other league
-                Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", in.getName() + " elected to " + league.getName());
+                // FIX-FULLSEASON (D31): elected after the rollover, it signs the men its League band needs
+                int signed = com.rndmodgames.futtoboru.engine.contracts.ContractManager.topUpJoiningClub(save(), in,
+                        now.toLocalDate(), game.random().fork("reelection:join:" + season.getId()));
+                Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", in.getName() + " elected to " + league.getName()
+                        + (signed > 0 ? "; signed " + signed + " men for its League side" : ""));
             }
         }
 

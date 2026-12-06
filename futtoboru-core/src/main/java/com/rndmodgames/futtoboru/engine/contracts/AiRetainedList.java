@@ -65,6 +65,21 @@ public final class AiRetainedList {
     private AiRetainedList() {
     }
 
+    /** FIX-LINDEBT2: the log line when the committee's own view keeps professionals on expenses only */
+    private static void logOnExpenses(Club club, CommitteeView view) {
+        int n = 0;
+        for (CommitteeView.Choice c : view.choices()) {
+            if (c.undecided() && c.onExpenses()) {
+                n++;
+            }
+        }
+        if (n > 0) {
+            com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME, "AiRetainedList",
+                    club.getName() + "'s committee keeps " + n
+                            + " professionals on expenses only: last year's books carry no wage");
+        }
+    }
+
     /** @return true when the committee trusts its secretary enough for him to follow the trainer */
     public static boolean followsTrainer(ClubCommittee committee) {
         return committee != null && committee.getConfidence() >= TRUST_FROM;
@@ -88,6 +103,7 @@ public final class AiRetainedList {
                 }
             }
             FollowAdvice.applyCommittee(view);
+            logOnExpenses(club, view);
             return new Decision(Followed.COMMITTEE, out);
         }
         for (Advice a : advice) {
@@ -110,7 +126,17 @@ public final class AiRetainedList {
                 offers.add(a.contract());
             }
         }
-        CommitteeView.trimOffers(club, offers, view.means());
+        if (StartingTerms.booksBare(club, season + 1, day)) {
+            // FIX-LINDEBT2 (D31): last year's books carry no wage: the trainer's men are kept on expenses only
+            int turned = CommitteeView.toExpenses(offers);
+            if (turned > 0) {
+                com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME,
+                        "AiRetainedList", club.getName() + "'s committee keeps " + turned
+                                + " professionals on expenses only: last year's books carry no wage");
+            }
+        } else {
+            CommitteeView.trimOffers(club, offers, view.means());
+        }
         return new Decision(Followed.TRAINER, out);
     }
 }

@@ -364,7 +364,11 @@ SPECS = {
                     # C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads
                     # them yet (C2-06/C2-10/C2-11 will)
                     "format": ("list:competition_format", False), "table": ("list:table_block", False),
-                    "stages": ("list:stage_block", False)},
+                    "stages": ("list:stage_block", False),
+                    # C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
+                    "ties": ("list:tie_block", False),
+                    # C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
+                    "structure": ("list:cup_structure", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -702,6 +706,8 @@ SPECS = {
                         "outsideFifa": ("bool", False),
                         # TRF-12: the most foreign players a club may field in one team sheet (absent = no limit)
                         "foreignOnField": ("int", False),
+                        # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
+                        "professionalLevels": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -813,7 +819,7 @@ TABLE_ORDERS = {"POINTS", "GOAL_AVERAGE", "GOAL_DIFFERENCE", "GOALS_SCORED", "GO
                 "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"}
 TABLE_TIES = {"ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"}
 STAGE_KINDS = {"knockout", "groups", "table"}
-DRAW_KINDS = {"open", "seeded", "regional", "pots", "fixed"}
+DRAW_KINDS = {"open", "seeded", "regional", "pots", "fixed", "level"}  # C2-12 level: sections by the clubs' level
 VENUE_KINDS = {"home", "neutral", "data"}
 PAIRINGS = {"cross", "data"}  # cross: n-k+1 v k (the FL test matches)
 PLAYOFF_FORMATS = {"bracket", "mini-league"}
@@ -823,13 +829,13 @@ QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE"
                          "PYRAMID", "STAGE"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
-ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F)"
+ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
-              "qualification_fallback": QUALIFICATION_FALLBACKS})
+              "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"}})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
 SPECS.update({
@@ -849,7 +855,7 @@ SPECS.update({
                      "format": ("enum:playoff_format", False), "groupSize": ("int", False), "qualify": ("int", False),
                      "seasons": ("int", False), "minSeasons": ("int", False), "by": ("enum:assign_by", False),
                      "body": ("str", False), "chairs": ("int", False), "targetSize": ("int", False),
-                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), **_GRADE},
+                     "fillFrom": ("enums:pyramid_move", False), "eraKey": ("str", False), "blocking": ("bool", False), **_GRADE},
     # §2.2-2.4: dated blocks of a competition record (D73 Q2)
     "competition_format": {**_DATED, "entry": ("obj:competition_entry", False),
                            "qualificationDay": ("monthday", False), "venue": ("enum:venue_kind", False),
@@ -869,6 +875,22 @@ SPECS.update({
                     "venue": ("enum:venue_kind", False), "groups": ("int", False), "groupSize": ("int", False),
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
                     **_GRADE},
+    # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
+    "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
+                  "awayGoalsFrom": ("seasonkey", False), **_GRADE},
+    # C2-11: a dated cup structure block (CupStructure): the draw of each round range, who enters at which round,
+    # whether a club may decline the cup
+    "cup_structure": {**_DATED, "pyramid": ("ref:pyramid", False), "qualifyingRounds": ("int", False),
+                      "stages": ("list:structure_stage", False), "exemptRound": ("list:structure_exempt", False),
+                      "optIn": ("obj:structure_opt_in", False), **_GRADE},
+    "structure_stage": {"rounds": ("str", True), "draw": ("enum:draw_kind", True), "notes": ("str", False),
+                        # C2-12: a groups stage (sections as mini-leagues, `then` the knockout round they feed)
+                        "kind": ("enum:stage_kind", False), "groupSize": ("int", False), "legs": ("int", False),
+                        "maxMatches": ("int", False), "qualify": ("int", False), "points": ("nums", False),
+                        "order": ("enums:table_order", False), "then": ("str", False)},
+    "structure_exempt": {"round": ("str", True), "level": ("int", False), "league": ("ref:competition", False),
+                         "who": ("enum:structure_who", False), "notes": ("str", False)},
+    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "notes": ("str", False)},
     # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
     "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
                       "edges": ("list:qualification_edge", True),
@@ -1330,7 +1352,8 @@ MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "pla
               "assign": [("by",)], "closed": [], "expand": [("targetSize",)]}
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
-                         "entry_exempt"}
+                         "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
+                         "structure_opt_in"}
 POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
                    "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
                    "properClubs")
@@ -1389,6 +1412,30 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             for k in ("groupSize", "qualify"):
                 if rec.get(k) is None:
                     rep.error(where, f"a `groups` stage needs `{k}`")
+    elif spec_name == "tie_block":  # C2-11
+        rounds = rec.get("rounds")
+        if isinstance(rounds, str) and not ROUNDS_RE.match(rounds):
+            rep.error(f"{where}.rounds", f"`{rounds}` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)")
+        if rec.get("awayGoalsFrom") is not None and "AWAY_GOALS" not in tie:
+            rep.error(f"{where}.awayGoalsFrom", "`awayGoalsFrom` without `AWAY_GOALS` in `tie`")
+    elif spec_name in ("structure_stage", "structure_exempt"):  # C2-11
+        key = "rounds" if spec_name == "structure_stage" else "round"
+        r = rec.get(key)
+        if isinstance(r, str) and not ROUNDS_RE.match(r):
+            rep.error(f"{where}.{key}", f"`{r}` is not a round or range (Q1.., 1.., QF, SF, F)")
+        if spec_name == "structure_stage" and rec.get("kind") == "groups":  # C2-12
+            for k in ("groupSize", "qualify"):
+                if rec.get(k) is None:
+                    rep.error(where, f"a `groups` stage needs `{k}`")
+            then = rec.get("then")
+            if isinstance(then, str) and (not ROUNDS_RE.match(then) or then == "G"):
+                rep.error(f"{where}.then", f"`{then}` is not a knockout round (1.., QF, SF, F)")
+        elif spec_name == "structure_stage" and r == "G":
+            rep.error(f"{where}.rounds", "round `G` is a `groups` stage's: give `kind: groups`")
+        if spec_name == "structure_exempt":
+            named = [k for k in ("level", "league", "who") if rec.get(k) is not None]
+            if len(named) != 1:
+                rep.error(where, "an `exemptRound` rule names exactly one of `level` / `league` / `who`")
     elif spec_name == "entry_exempt":
         r = rec.get("round")
         if isinstance(r, str) and not ROUNDS_RE.match(r):
@@ -2276,6 +2323,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
             rep.error(f"{w}.exitAge", "is given with AGE, and only then")
         if isinstance(r.get("foreignOnField"), int) and r["foreignOnField"] < 0:  # TRF-12
             rep.error(f"{w}.foreignOnField", "must not be negative")
+        levels = r.get("professionalLevels")  # TRF-13
+        if isinstance(levels, int) and (levels < 0 or (levels > 0 and r.get("amateur", "NONE") != "NONE")):
+            rep.error(f"{w}.professionalLevels", "must not be negative, and only with a professional body (NONE)")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")

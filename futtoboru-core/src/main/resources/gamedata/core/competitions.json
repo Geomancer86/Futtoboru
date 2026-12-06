@@ -84,6 +84,125 @@
         "confidence": "placeholder",
         "notes": "C2-03 (F11): semi-finals and the final at neutral grounds (the season's neutralVenues); a drawn tie is replayed once at the same ground (1889: the semi-final replay at Crewe again), then a seeded random winner."
       }
+    ],
+    "ties": [
+      {
+        "from": "1927-28",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/FA_Cup#Format"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-11: a draw is replayed at the other ground, extra time in the replay, then second and later replays on neutral grounds until decided (FA Cup record: five replays, Alvechurch v Oxford City 1971-72). Seasons up to 1926-27 have no block and keep the legacy path (one replay, then the seeded lot), so 1888-1926 careers are unchanged. The year extra time in replays became the rule: verify."
+      },
+      {
+        "from": "1945-46",
+        "until": "1945-46",
+        "rounds": "1-QF",
+        "legs": 2,
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1945%E2%80%9346_FA_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "C2-11: the only season the rounds proper up to the sixth round (quarter-finals) were played over two legs; semi-finals and the final stayed single matches (the round-less block). Level on aggregate: extra time in the second leg, then a neutral replay (verify)."
+      },
+      {
+        "from": "1991-92",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/FA_Cup#Replays"
+        ],
+        "confidence": "medium",
+        "notes": "C2-11: one replay only from 1991-92; a drawn replay goes to extra time, then kicks from the penalty mark (first FA Cup shoot-out 1991-92). Penalties are a seeded lot until shoot-outs are played (placeholder, D30)."
+      },
+      {
+        "from": "1999-2000",
+        "rounds": "SF-F",
+        "tie": [
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/FA_Cup#Replays"
+        ],
+        "confidence": "medium",
+        "notes": "C2-11: no semi-final or final replays (the 1993 final was the last one replayed; the year semi-final replays ended: verify)."
+      },
+      {
+        "from": "2024-25",
+        "tie": [
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/FA_Cup#Replays"
+        ],
+        "confidence": "medium",
+        "notes": "C2-11: replays abolished from the first round proper in 2024-25: the end of the replay era."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1927-28",
+        "pyramid": "england-fl",
+        "qualifyingRounds": 4,
+        "stages": [
+          {
+            "rounds": "Q1-Q4",
+            "draw": "regional",
+            "notes": "the qualifying rounds were drawn within geographical divisions; the game splits north and south by the town's latitude"
+          },
+          {
+            "rounds": "1-F",
+            "draw": "open"
+          }
+        ],
+        "exemptRound": [
+          {
+            "level": 1,
+            "round": "3",
+            "notes": "First Division clubs enter at the third round proper"
+          },
+          {
+            "level": 2,
+            "round": "3",
+            "notes": "Second Division clubs enter at the third round proper"
+          },
+          {
+            "level": 3,
+            "round": "1",
+            "notes": "the Third Division (North and South sections, later the Third Division) enters at the first round proper"
+          },
+          {
+            "level": 4,
+            "round": "1",
+            "notes": "the Fourth Division (from 1958-59) enters at the first round proper"
+          },
+          {
+            "who": "holder",
+            "round": "3",
+            "notes": "the holders are never drawn before the third round proper (verify for a non-League holder)"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/FA_Cup#Format",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-11 (CupStructure): League clubs exempt by level, every other entrant in the qualifying rounds (at most four, fewer when the save's non-League clubs would not fill them; the real cup also had extra preliminary and preliminary rounds). The exemptions by division date from 1925-26; the block starts with the 1927-28 tie rules so 1888-1926 careers keep today's entry and draw (CupEntry). Seasons before have no block."
+      }
     ]
   },
   {
@@ -192,7 +311,35 @@
       "https://en.wikipedia.org/wiki/Scottish_Cup",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup"
     ],
-    "notes": "SCO-CUP (producer's pick): Scotland's national cup, open to members of the Scottish FA only (each club enters its own country's cup: no Scot plays the FA Cup, no English club the Scottish Cup). It joins a game with Scotland's clubs (30 April 1890 in an 1888 or 1889 start) and plays on Scotland's calendar (season.json countryCalendars `cups`). Each season's entry is made by rule from the game's own Scottish clubs (every club with eleven men and a ground), never from the real entry lists (docs/data/scottishcup_*.csv are reference, D17). AI clubs only while the player stays in England."
+    "notes": "SCO-CUP (producer's pick): Scotland's national cup, open to members of the Scottish FA only (each club enters its own country's cup: no Scot plays the FA Cup, no English club the Scottish Cup). It joins a game with Scotland's clubs (30 April 1890 in an 1888 or 1889 start) and plays on Scotland's calendar (season.json countryCalendars `cups`). Each season's entry is made by rule from the game's own Scottish clubs (every club with eleven men and a ground), never from the real entry lists (docs/data/scottishcup_*.csv are reference, D17). AI clubs only while the player stays in England.",
+    "ties": [
+      {
+        "from": "1946-47",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Scottish_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-11: a draw is replayed at the other ground with extra time, then neutral replays until decided (a neutral-ground tie replays on a neutral ground). Seasons before 1946-47 have no block and keep the legacy path, so Scottish Cup results in 1890-1925 careers are unchanged. Exact years: verify."
+      },
+      {
+        "from": "1989-90",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1990_Scottish_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "C2-11: one replay, then extra time and penalties; the 1990 final (Aberdeen v Celtic) was the first decided on penalties. The year the rule reached the early rounds: verify. Penalties are a seeded lot (placeholder, D30)."
+      }
+    ]
   },
   {
     "id": "football-league-third",

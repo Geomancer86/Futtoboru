@@ -25,6 +25,8 @@ import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.data.jobs.JobStatus;
 import com.rndmodgames.futtoboru.data.jobs.OfferStatus;
+import com.rndmodgames.futtoboru.engine.club.PostAdvert;
+import com.rndmodgames.futtoboru.engine.club.RoleTitles;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -735,8 +737,12 @@ public class JobManager {
         // BUG-10: a club wants a man of its standing
         Integer askedStanding = minStandingFor(currentGame, applicant, jobOpening.getMinReputation());
         boolean shortOfStanding = lacksStanding(applicant, askedStanding);
+        // MGR-08 (D73): a top post two rungs above his last one wants a name (PostAdvert.STEP_UP_STANDING)
+        Profession post = DatabaseLoader.getInstance().getProfessionById(jobOpening.getProfessionId());
+        boolean outOfReach = club != null && RoleTitles.isTopPost(post)
+                && !PostAdvert.mayApply(currentGame, applicant, club);
         // v1.0: Simple logic - make offer if match percentage >= 70%
-        if (!dismissedHere && !shortOfStanding && matchPercentage != null && matchPercentage >= 70
+        if (!dismissedHere && !shortOfStanding && !outOfReach && matchPercentage != null && matchPercentage >= 70
                 && makeOffer(jobOpening, applicant) != null) {
             application.setStatus(ApplicationStatus.OFFER_RECEIVED);
         } else {
@@ -747,8 +753,12 @@ public class JobManager {
                     + (dismissedHere ? ", dismissed here" : "") + ")");
             if (club != null && applicant == currentGame.getOwner()) {
                 // WHY-AUDIT: every turning-down of the player's letter says why
-                sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
-                        : shortOfStanding ? "job_refused_standing" : "job_refused_match", askedStanding);
+                if (outOfReach && !dismissedHere && !shortOfStanding) {
+                    sendRefusal(applicant, club, "mgr08_refused_rung", PostAdvert.STEP_UP_STANDING);
+                } else {
+                    sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
+                            : shortOfStanding ? "job_refused_standing" : "job_refused_match", askedStanding);
+                }
             }
         }
     }

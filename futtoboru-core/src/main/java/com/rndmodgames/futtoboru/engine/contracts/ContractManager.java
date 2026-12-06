@@ -727,7 +727,7 @@ public class ContractManager {
         }
         int[] counts = settleClubs(g, clubs, season, now, day, mine, summary, settled, releasedBy);
 
-        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
+        int signed = fillSquads(g, toFill(clubs, settled), next, start, day, mine, summary, releasedBy);
         standingSheets(settled);
         g.setContractsSeason(next);
         // GATE-02: the season tickets priced at the annual meeting are sold now, the money booked into the new season
@@ -758,12 +758,32 @@ public class ContractManager {
         List<Club> settled = new ArrayList<>();
         java.util.Map<Player, Club> releasedBy = new IdentityHashMap<>();
         int[] counts = settleClubs(g, clubs, season, now, day, mine, summary, settled, releasedBy);
-        int signed = fillSquads(g, settled, next, start, day, mine, summary, releasedBy);
+        int signed = fillSquads(g, toFill(clubs, settled), next, start, day, mine, summary, releasedBy);
         standingSheets(settled);
         Log.info(Log.ENGINE_GAME, "ContractManager", "Rollover of " + ContractCalendar.countryOf(first) + " clubs to "
                 + ContractCalendar.seasonName(first, next) + ": " + counts[0] + " re-engaged, " + counts[1]
                 + " left their clubs, " + signed + " signed");
         settledLetters(g, mine, settled, summary, next, day, List.of());
+    }
+
+    /**
+     * FIX-FULLSEASON (D31): the clubs the rollover fills: those it settled, then (in game order) every other club with
+     * engagements, whose men were all engaged for the coming season already (a club that entered at the 1 April
+     * handover, CLUB-ARRIVALS: Darwen, engaged by the band of a non-league club, then voted into the League on 28
+     * April, kept its twelve men under the League's minimum of sixteen). Hand-built clubs without engagements are
+     * left alone, as before.
+     */
+    static List<Club> toFill(List<Club> clubs, List<Club> settled) {
+        List<Club> out = new ArrayList<>(settled);
+        Set<Club> in = Collections.newSetFromMap(new IdentityHashMap<>());
+        in.addAll(settled);
+        for (Club club : clubs) {
+            if (!in.contains(club) && club.getPlayerContracts() != null && !club.getPlayerContracts().isEmpty()) {
+                out.add(club);
+                in.add(club);
+            }
+        }
+        return out;
     }
 
     /** G-01: a standing team sheet keeps no man who left (his place, and the captaincy if his, are emptied) */
@@ -796,27 +816,38 @@ public class ContractManager {
             }
             LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
             settled.add(club);
-            if (!managed) {
+            // MGR-07b: the man appointed over the player holds the list: he settles it as an AI club's top post does
+            boolean overHim = managed && com.rndmodgames.futtoboru.engine.club.ClubPowers.overThePlayer(g, club,
+                    com.rndmodgames.futtoboru.engine.club.ClubPowers.RETAINED_LIST);
+            if (!managed || overHim) {
                 for (PlayerContract c : ending) {
-                    c.clearRetainedList(); // a manager who left the club: his marks no longer count
+                    c.clearRetainedList(); // a manager who left the club (or holds no list): his marks no longer count
                 }
             }
+            // MGR-05: where the top post holds the retained list, the committee does not settle it: his list stands
+            boolean ownList = managed && !overHim && com.rndmodgames.futtoboru.engine.club.ClubPowers.topPostDecides(g,
+                    club, com.rndmodgames.futtoboru.engine.club.ClubPowers.RETAINED_LIST);
             // RET-02e: the men the secretary left undecided are the committee's to settle (named so in the summary)
             Set<PlayerContract> byCommittee = Collections.newSetFromMap(new IdentityHashMap<>());
             for (PlayerContract c : ending) {
-                if (c.getRetain() == null) {
+                if (c.getRetain() == null && !ownList && !overHim) {
                     byCommittee.add(c);
                 }
             }
             // RET-02g: the advice on the list as the secretary left it, for the committee's memory (no draws)
             List<RetainedAdvice.Advice> advice = null;
-            if (managed) {
+            if (managed && ownList) {
+                // MGR-05: no committee vote; the men he left undecided follow his own trainer's advice
+                advice = RetainedAdvice.forClub(g, random(), club, season, day);
+                FollowAdvice.apply(advice, true, bandOf(club, next), day);
+            } else if (managed && !overHim) {
                 advice = RetainedAdvice.forClub(g, random(), club, season, day);
                 committeeDecides(club, ending, season, day);
             } else {
-                // RET-02g: an AI club decides through the same advice (trainer or committee by confidence)
+                // RET-02g: an AI club decides through the same advice (trainer or committee by confidence); MGR-07b:
+                // so does the man appointed over the player (his own club's men are not "elsewhere" in his letter)
                 AiRetainedList.Decision decision = AiRetainedList.decide(g, random(), club, ending, season, day);
-                for (AiRetainedList.Choice choice : decision.letGo()) {
+                for (AiRetainedList.Choice choice : overHim ? List.<AiRetainedList.Choice>of() : decision.letGo()) {
                     summary.elsewhere.add(choice);
                     summary.elsewhereClub.put(choice, club.getName());
                 }
@@ -824,7 +855,7 @@ public class ContractManager {
             // TRF-05: after Eastham the same rule binds every club (D31): terms no worse, an AI club lists young men
             boolean eastham = Eastham.atRollover(g, club, season);
             if (eastham) {
-                if (!managed) {
+                if (!managed || overHim) {
                     Eastham.aiLists(club, ending, day);
                 }
                 for (PlayerContract c : ending) {
@@ -1029,6 +1060,16 @@ public class ContractManager {
         }
     }
 
+    /**
+     * FIX-LINDEBT2 (D31): a professional retained with no wage offered was kept on expenses only (the committee's
+     * books carried no wage, {@link StartingTerms#booksBare}): his renewal is an amateur engagement. A wage cut never
+     * offers less than the least wage, so no other offer is nothing.
+     */
+    static boolean keptOnExpenses(PlayerContract old) {
+        return old != null && !old.isAmateur() && old.getRetain() == PlayerContract.Retain.RETAINED
+                && old.getOfferedWage() != null && old.getOfferedWage().signum() == 0;
+    }
+
     /** The accepted terms as a new one-season engagement (same man, club and type). */
     PlayerContract renew(PlayerContract old, ContractBand band, int season, LocalDateTime start) {
         return renew(old, band, season, start, ContractCalendar.seasonEnd(season));
@@ -1045,7 +1086,10 @@ public class ContractManager {
         c.setStartDate(start);
         c.setEndDate(end);
         c.setContractLengthMonths(12);
-        if (old.isAmateur()) {
+        if (keptOnExpenses(old)) {
+            c.setContractType(ContractType.AMATEUR); // FIX-LINDEBT2: kept on expenses only, an amateur now
+        }
+        if (c.isAmateur()) {
             c.setWeeklyWage(BigDecimal.ZERO);
             c.setSummerWage(BigDecimal.ZERO);
             c.setWeeklyExpenses(band.getAmateurExpenses());
@@ -1166,6 +1210,29 @@ public class ContractManager {
             signed++;
         }
         return signed;
+    }
+
+    /**
+     * FIX-FULLSEASON (D31): a club that joins a league in the close season after the 1 May rollover (a founder of
+     * the Football Alliance, a club voted in after the rollover stopped waiting for the vote) kept the squad of the
+     * band it had then (a non-league club's twelve men); it now signs the men its new band needs by the rule every
+     * short club follows ({@link #fillFoundingClub}), the player's club alike. A club that joins before the rollover
+     * (at the vote it waits for) is filled by the rollover by its new band, so nothing is signed here. Seeded under
+     * {@code contracts:join} (the rollover's own local men keep their streams).
+     *
+     * @return how many men were signed
+     */
+    public static int topUpJoiningClub(SaveGame g, Club club, LocalDate day, RandomSource root) {
+        if (g == null || club == null || club.getId() == null || day == null || root == null
+                || g.getContractsSeason() == null || club.getPlayerContracts() == null
+                || club.getPlayerContracts().isEmpty() || !ContractCalendar.onCareerCalendar(club)) {
+            return 0; // a hand-built club without engagements, or a club on another calendar (its own rollover)
+        }
+        int season = g.getContractsSeason();
+        if (!day.isBefore(SeasonWindow.leagueMonthsStart(season))) {
+            return 0; // the season's football has begun: its next rollover fills the squad by the new band
+        }
+        return fillFoundingClub(g, club, season, day, root.fork("contracts:join"));
     }
 
     /** The first day of a founding club's engagements for {@code season}: 1 May, or {@code day} when it is earlier. */
@@ -1485,7 +1552,9 @@ public class ContractManager {
         // the overdraft facility. FIX-SOAK4 (soak #136, 18 of 35 clubs in debt in 1890): at what is left of its means,
         // never below the least wage, not at his asking up to the band's maximum (Stoke's bill went from 59 to 885
         // pounds a season on an income of 590, Preston's, Derby's and Forest's alike)
-        boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0;
+        // FIX-LINDEBT2 (D31): not when last year's books carry no wage at all: the men it lacks come as amateurs
+        boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0
+                && !StartingTerms.booksBare(club, season, today);
         BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
         BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
         // ECO-11: the least wage in the club's own money
@@ -1523,6 +1592,8 @@ public class ContractManager {
         }
         c.setIsActive(true);
         EngagementTerm.apply(c, club, p, c.getStartDate().toLocalDate()); // TRF-04: the era's term, every club
+        // TRF-13: a free foreigner under a residency rule starts his clock on arrival (AI clubs alike, D31)
+        com.rndmodgames.futtoboru.engine.recruitment.Residency.arrive(g, p, null, club, c.getStartDate().toLocalDate());
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());

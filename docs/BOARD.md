@@ -9,16 +9,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ECO-15 (D73, ECONOMY_1965): member-owned clubs (socios, dues, election hook) | WORKSTATION | `ws/ECO-15` | 2026-12-06 |
-| FIX-FITPANE (D31): SaveScreenHarness blind to clipping inside the game's fit pane; screens with fixed wrap widths | WORKSTATION | `ws/FIX-FITPANE` | 2026-12-06 |
-| C2-11 (D73, COMPETITIONS_V2): dated tie rules data | WORKSTATION | `ws/C2-11` | 2026-12-06 |
-| TRF-13 (D73, TRANSFERS_ABROAD): Argentina professional era | WORKSTATION | `ws/TRF-13` | 2026-12-06 |
-| FIX-PARITY2 (D31): CompetitionParityTests baseline stale on develop (members line moved after 4bb9ee536) | WORKSTATION | `ws/FIX-PARITY2` | 2026-12-06 |
+| FIX-TRAIN960 (D31): Training page week-plan and regime rows ~887 px in a 650 px panel at 960x540 | WORKSTATION | `ws/FIX-TRAIN960` | 2026-12-06 |
+| MGR-09b (D73 Q6): youth coach post | WORKSTATION | `ws/MGR-09b` | 2026-12-06 |
+| C2-13 (D73, COMPETITIONS_V2): qualification graph | WORKSTATION | `ws/C2-13` | 2026-12-06 |
+| C2-17 (D73, COMPETITIONS_V2): table zones from links | WORKSTATION | `ws/C2-17` | 2026-12-06 |
+| C2-09 (D73, COMPETITIONS_V2): election + formation links | WORKSTATION | `ws/C2-09` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
-| FIX-FULLSEASON (D31): FullSeasonTests reds: Darwen keeps 12 men after joining the League (no squad top-up on joining?); the player's 1889-90 committee expectations letter missing | BOOK3PRO | `b3/FIX-FULLSEASON` | 2026-12-06 |
 | FIX-PACKROLL (D31): SeasonPackRolloverTests reds (1888-89 plays differently with a later season pack; vote members diverge), older than 709396c8 | BOOK3PRO | `b3/FIX-PACKROLL` | 2026-12-06 |
+| FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |

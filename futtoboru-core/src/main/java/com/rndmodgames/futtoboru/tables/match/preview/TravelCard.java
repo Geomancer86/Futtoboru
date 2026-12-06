@@ -115,7 +115,7 @@ final class TravelCard {
             }
             VisLabel line = new WrapLabel(text);
             line.setWrap(true);
-            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padRight(UiTheme.space("sm"))
+            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).padRight(UiTheme.space("sm"))
                     .padTop(UiTheme.space("xs"));
             card.add(PerceptionCard.starsWithWord(word, Fatigue.freshStars(base + o.fatigueAdd()))).left()
                     .padTop(UiTheme.space("xs")).row();

@@ -22,14 +22,15 @@ final class CompetitionsV2Checks {
 
     /** 1888-89, 1899-1900, or 1891 (a calendar-year season). */
     static final Pattern SEASON_KEY_RE = Pattern.compile("^(\\d{4})(-(\\d{2}|\\d{4}))?$");
-    private static final String ROUND_TOKEN = "(?:Q[1-9]\\d*|[1-9]\\d*|QF|SF|F)";
+    private static final String ROUND_TOKEN = "(?:Q[1-9]\\d*|[1-9]\\d*|QF|SF|F|G)"; // C2-12: G = a groups stage
     /** One round or a range: {@code 1-SF}, {@code Q1-Q4}, {@code F}. */
     static final Pattern ROUNDS_RE = Pattern.compile("^" + ROUND_TOKEN + "(?:-" + ROUND_TOKEN + ")?$");
 
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
             "pyramid_move", "competition_format", "competition_entry", "table_block", "stage_block", "qualification",
-            "qualification_edge", "entry_exempt"));
+            "qualification_edge", "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
+            "structure_opt_in"));
 
     private static final String[] POSITIVE = { "count", "perGroup", "pairs", "groupSize", "qualify", "seasons",
             "minSeasons", "chairs", "targetSize", "level", "lower", "upper", "groups", "perAssociation",
@@ -64,7 +65,7 @@ final class CompetitionsV2Checks {
                 "HEAD_TO_HEAD", "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"));
         enums.put("table_tie", set("ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"));
         enums.put("stage_kind", set("knockout", "groups", "table"));
-        enums.put("draw_kind", set("open", "seeded", "regional", "pots", "fixed"));
+        enums.put("draw_kind", set("open", "seeded", "regional", "pots", "fixed", "level")); // C2-12: level
         enums.put("venue_kind", set("home", "neutral", "data"));
         enums.put("pairing", set("cross", "data"));
         enums.put("playoff_format", set("bracket", "mini-league"));
@@ -74,6 +75,7 @@ final class CompetitionsV2Checks {
                 "INVITATION", "NOMINEE", "PYRAMID", "STAGE"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
+        enums.put("structure_who", set("holder")); // C2-11
     }
 
     private static Set<String> set(String... values) {
@@ -198,6 +200,18 @@ final class CompetitionsV2Checks {
             }
             break;
         }
+        case "tie_block": { // C2-11
+            JsonValue rounds = v.get("rounds");
+            if (rounds != null && rounds.isString() && !ROUNDS_RE.matcher(rounds.asString()).matches()) {
+                report.error(where + ".rounds", "`" + rounds.asString()
+                        + "` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)");
+            }
+            Integer agf = seasonStart(v.get("awayGoalsFrom"));
+            if (agf != null && !listHas(v.get("tie"), "AWAY_GOALS")) {
+                report.error(where + ".awayGoalsFrom", "`awayGoalsFrom` without `AWAY_GOALS` in `tie`");
+            }
+            break;
+        }
         case "stage_block": {
             String kind = v.getString("kind", null);
             JsonValue rounds = v.get("rounds");
@@ -213,6 +227,37 @@ final class CompetitionsV2Checks {
                     if (!has(v, k)) {
                         report.error(where, "a `groups` stage needs `" + k + "`");
                     }
+                }
+            }
+            break;
+        }
+        case "structure_stage": // C2-11
+        case "structure_exempt": {
+            String key = "structure_stage".equals(spec) ? "rounds" : "round";
+            JsonValue r = v.get(key);
+            if (r != null && r.isString() && !ROUNDS_RE.matcher(r.asString()).matches()) {
+                report.error(where + "." + key, "`" + r.asString() + "` is not a round or range (Q1.., 1.., QF, SF, F)");
+            }
+            if ("structure_stage".equals(spec) && "groups".equals(v.getString("kind", null))) { // C2-12
+                for (String k : new String[] { "groupSize", "qualify" }) {
+                    if (!has(v, k)) {
+                        report.error(where, "a `groups` stage needs `" + k + "`");
+                    }
+                }
+                String then = v.getString("then", null);
+                if (then != null && (!ROUNDS_RE.matcher(then).matches() || "G".equals(then))) {
+                    report.error(where + ".then", "`" + then + "` is not a knockout round (1.., QF, SF, F)");
+                }
+            } else if ("structure_stage".equals(spec) && r != null && r.isString() && "G".equals(r.asString())) {
+                report.error(where + ".rounds", "round `G` is a `groups` stage's: give `kind: groups`");
+            }
+            if ("structure_exempt".equals(spec)) {
+                int named = 0;
+                for (String k : new String[] { "level", "league", "who" }) {
+                    named += has(v, k) ? 1 : 0;
+                }
+                if (named != 1) {
+                    report.error(where, "an `exemptRound` rule names exactly one of `level` / `league` / `who`");
                 }
             }
             break;

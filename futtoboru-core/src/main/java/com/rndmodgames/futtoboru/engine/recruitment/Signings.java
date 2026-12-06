@@ -646,7 +646,7 @@ public final class Signings {
         c.setIsActive(true);
         // TRF-04: the era's term for him (one season before the multi-season era), every club alike
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, club, p, day);
-        Residency.arrive(p, from != null ? game.getClubById(from) : null, club, day); // TRF-12: a move abroad
+        Residency.arrive(game, p, from != null ? game.getClubById(from) : null, club, day); // TRF-12/13
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);
@@ -764,7 +764,9 @@ public final class Signings {
             Offer last = lastOffer(game, club.getId(), best.getId());
             boolean pro = Registrations.professionalsAllowed(game, club, day) && band.getSeasonWageMax().signum() > 0
                     && (last != null ? last.isProfessional() : rng.nextDouble() < band.getProfessionalShare())
-                    && !gentleman(game, best);
+                    && !gentleman(game, best)
+                    // FIX-LINDEBT2 (D31): last year's books carry no wage: the committee asks him as an amateur
+                    && !com.rndmodgames.futtoboru.engine.contracts.StartingTerms.booksBare(club, season, day);
             int s = 0;
             if (pro) {
                 s = last != null && last.getAskedPence() != null ? last.getAskedPence() / 12

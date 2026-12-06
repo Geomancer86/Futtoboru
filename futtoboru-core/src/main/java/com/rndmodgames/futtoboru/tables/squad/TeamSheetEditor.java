@@ -442,8 +442,9 @@ public class TeamSheetEditor extends VisTable {
         main.add(eleven).growX().top().left();
         main.row();
         main.add(reserves).growX().top().left().padTop(UiTheme.space("sm"));
-        add(main).top().left();
-        add(tactics).top().left().padLeft(UiTheme.space("sm"));
+        // FIX-FITPANE: the tactics move under the eleven when the panel is too narrow for both (960x540)
+        add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
+                .colspan(2);
         // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over. Its table
         // is ~850 px wide, so it sits under both columns (beside the tactics it pushed them past a 1280x720 window)
         if (editable) {

@@ -201,6 +201,12 @@ public final class InstantMatchEngine implements MatchEngine {
         if (awaySettled.subs() != null) {
             awaySubs = awaySettled.subs();
         }
+        // SUB-07: under ANY, each side's tactical change: the secretary's order, else the trainer's plan from the
+        // half-time score (nothing read without a bench or before the rule, so earlier matches are draw for draw)
+        homeSubs = InstantSubstitutes.tactical(fixture, true, homeSubs, first.homeGoals - first.awayGoals,
+                decisions.homeSub(), random);
+        awaySubs = InstantSubstitutes.tactical(fixture, false, awaySubs, first.awayGoals - first.homeGoals,
+                decisions.awaySub(), random);
         // MATCH-03: each side's hurt men as the interval left them (kept on, on the wing, off; an injury that gets
         // worse is drawn on the side's own stream); with nobody decided the sides are the same objects
         List<MatchInjury> homeAfter = HurtMen.secondHalf(fixture.homeInjuries(), homeSettled.calls(),

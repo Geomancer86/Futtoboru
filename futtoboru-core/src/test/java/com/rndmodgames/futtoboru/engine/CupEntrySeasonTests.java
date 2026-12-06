@@ -126,6 +126,13 @@ class CupEntrySeasonTests extends BaseTest {
         for (Club c : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getLeagueClubs()) {
             league.add(c.getId());
         }
+        // the top-up reads the League's last final table (1888-89): a club voted out at the 1889 re-election is
+        // still in it (the seeded vote may elect another club in its place)
+        for (CompetitionEdition e : Leagues.topOf(run.save, Leagues.ENGLAND_FL).getEditions()) {
+            for (com.rndmodgames.futtoboru.data.LeagueStandingRow row : e.getFinalStandings()) {
+                league.add(row.getClubId());
+            }
+        }
         for (Long id : next.getExemptClubsIds()) {
             assertTrue(lastSixteen.contains(id) || league.contains(id), "exempt by this save's run or as a League club: " + id);
         }

@@ -111,7 +111,7 @@ class AmateurismoMarronTests extends BaseTest {
         LocalDate day = MAY_1893.toLocalDate();
         assertTrue(AmateurismoMarron.openTo(g, lomas, day));
         assertFalse(AmateurismoMarron.openTo(g, england, day), "England allows professionals: nothing to hide");
-        assertFalse(AmateurismoMarron.openTo(g, lomas, LocalDate.of(1931, 6, 1)), "professional from 1931");
+        assertFalse(AmateurismoMarron.openTo(g, lomas, LocalDate.of(1934, 11, 3)), "professional from the merger"); // TRF-13 re-pin: in no league, the amateur association to 1934
         List<AmateurismoMarron.Target> targets = AmateurismoMarron.targets(g, lomas, day);
         assertEquals(14, targets.size(), "the men of the other AAFL club only, none English, none ours");
         for (AmateurismoMarron.Target t : targets) {

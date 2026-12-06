@@ -88,7 +88,7 @@ public class HistoryScreenTable extends VisTable {
             VisLabel none = new WrapLabel(LanguageModLoader.getValue("history_none"));
             none.setWrap(true);
             none.setColor(UiTheme.color("text.secondary"));
-            content.add(none).left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm")).row();
+            content.add(none).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm")).row();
             addMeetings(); // LG-1892g: a meeting is on the record before the first table is final
             return;
         }
@@ -148,7 +148,7 @@ public class HistoryScreenTable extends VisTable {
         }
         content.addSeparator().pad(UiTheme.space("xs")).row();
         heading(LanguageModLoader.format("off_title", season));
-        content.add(prose(t("off_note"), "text.secondary")).left().width(UiTheme.size("text.wrap"))
+        content.add(prose(t("off_note"), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                 .padLeft(UiTheme.space("xs")).row();
         content.add(OfficialsView.list(rows, false)).left().pad(UiTheme.space("xs")).row();
     }
@@ -165,17 +165,17 @@ public class HistoryScreenTable extends VisTable {
             heading(t("history_meetings"));
             for (MeetingReport.Meeting m : meetings) {
                 content.add(prose(LanguageModLoader.format("history_meeting_title", m.league().getName(), m.season()),
-                        "text.primary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("xs")).row();
+                        "text.primary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs")).row();
                 content.add(prose(LanguageModLoader.format("history_ballot_one", m.one().places(), names(m.one().elected()),
-                        names(m.one().left())), "text.secondary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                        names(m.one().left())), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
                 if (m.two() != null) {
                     content.add(prose(LanguageModLoader.format("history_ballot_two", m.two().places(),
-                            names(m.two().elected()), names(m.two().left())), "text.secondary")).left().width(UiTheme.size("text.wrap"))
+                            names(m.two().elected()), names(m.two().left())), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                             .padLeft(UiTheme.space("md")).row();
                 }
                 if (m.excused() != null) {
                     content.add(prose(LanguageModLoader.format("history_meeting_excused", m.excused()), "text.secondary"))
-                            .left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                            .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
                 }
             }
         }
@@ -188,7 +188,7 @@ public class HistoryScreenTable extends VisTable {
                 }
                 String line = LanguageModLoader.format("history_testmatch_line", tie.first() + " v " + tie.second(),
                         scores + (tie.meaning() != null ? ". " + tie.meaning() : ""));
-                content.add(prose(line, "text.secondary")).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("md")).row();
+                content.add(prose(line, "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
             }
         }
     }
@@ -232,7 +232,7 @@ public class HistoryScreenTable extends VisTable {
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         label.setWrap(true);
-        content.add(label).left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("xs"))
+        content.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs"))
                 .padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
     }
 

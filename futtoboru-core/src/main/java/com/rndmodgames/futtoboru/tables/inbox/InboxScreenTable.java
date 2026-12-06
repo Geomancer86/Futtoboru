@@ -905,6 +905,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(application).left().pad(UiTheme.space("xs")).row();
         }
 
+        // MGR-07: the committee's handover letter (Accept the post / Decline)
+        VisTable handover = HandoverLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (handover != null) {
+            messageDetailTable.add(handover).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // CHARITY-01: a local charity cup's invitation (Accept / Decline)
         VisTable charity = CharityLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (charity != null) {

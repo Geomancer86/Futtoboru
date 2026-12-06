@@ -296,6 +296,7 @@ public class HomeScreenTable extends VisTable {
             if (view != null) {
                 VisLabel lead = new WrapLabel(text("dashboard_opponent_label"));
                 lead.setColor(UiTheme.color("text.secondary"));
+                lead.setWrap(true); // FIX-FITPANE: one line pinned the card (and the three columns) 250 wide
                 card.add(lead).left().growX().padBottom(UiTheme.space("xxs"));
                 card.row();
                 card.add(PerceptionCard.verdict(text(view.wordKey()), view.rating(), null, false)).left()
@@ -332,7 +333,8 @@ public class HomeScreenTable extends VisTable {
                 VisLabel rank = new WrapLabel(format("dashboard_table_rank", row.position(), row.club()));
                 rank.setColor(UiTheme.color(row.mine() ? (row.position() == 1 ? "state.winner" : "text.primary")
                         : "text.secondary"));
-                rows.add(rank).growX().left();
+                rank.setEllipsis(true); // FIX-FITPANE: a long club name gives way, the card narrows with the panel
+                rows.add(rank).growX().left().minWidth(UiTheme.size("col.long"));
                 VisLabel pts = new WrapLabel(format("dashboard_table_pts", row.points()));
                 pts.setColor(UiTheme.color(row.mine() ? "text.primary" : "text.secondary"));
                 rows.add(pts).right().padLeft(UiTheme.space("md"));

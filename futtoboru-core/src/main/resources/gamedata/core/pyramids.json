@@ -81,11 +81,13 @@
             "legs": 1,
             "venue": "neutral",
             "tie": [
-              "REPLAY:SAME",
+              "REPLAY:NEUTRAL",
+              "REPLAY:NEUTRAL",
               "UPPER_STAYS"
             ],
+            "blocking": true,
             "eraKey": "league.testMatchPairs",
-            "notes": "F8: First Division n-k+1..n v Second k..1, one match on a League ground neither club owns (seeded), the Saturday after both tables end; a draw replayed at the same ground at most MAX_REPLAYS = 2 times, then the First Division club stays. The same ties decide both ways (no separate `down`)."
+            "notes": "F8: First Division n-k+1..n v Second k..1, one match on a League ground neither club owns (seeded), the Saturday after both tables end; a draw is replayed (ends swapped, the next-nearest neutral ground when it is near, else the same) at most twice (TestMatches.MAX_REPLAYS, placeholder D30), then the First Division club stays. The same ties decide both ways (no separate `down`). C2-08: TestMatches reads pairs, pairing, tie and blocking from here (the era's league.testMatchPairs wins when the era has it); blocking: neither division's next season nor annual meeting before the ties are decided."
           }
         ],
         "eraKey": "league.promotion",
@@ -103,13 +105,15 @@
         "up": [
           {
             "kind": "auto",
-            "count": 2
+            "count": 2,
+            "eraKey": "league.automaticPlaces"
           }
         ],
         "down": [
           {
             "kind": "auto",
-            "count": 2
+            "count": 2,
+            "eraKey": "league.automaticPlaces"
           }
         ],
         "eraKey": "league.automaticPlaces",

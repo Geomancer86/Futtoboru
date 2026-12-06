@@ -218,7 +218,7 @@ public class AuthorityScreenTable extends VisTable {
         t.add(name).width(UiTheme.size("col.wide")).left().top().padRight(UiTheme.space("md"));
         VisLabel role = new WrapLabel(bodyText(ROLE_KEY, body));
         role.setWrap(true);
-        t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).left().top();
+        t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
             .padLeft(UiTheme.space("lg"));
         return t;
@@ -324,17 +324,17 @@ public class AuthorityScreenTable extends VisTable {
         t.defaults().left();
         Integer since = Committee.since(currentGame, Committee.BODY, Committee.OFFICE);
         if (since != null) {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_committee_seat", bodyName(Committee.BODY), since))).row();
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_committee_seat", bodyName(Committee.BODY), since))).row();
         } else {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_committee_none", bodyName(Committee.BODY),
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_committee_none", bodyName(Committee.BODY),
                     Committee.threshold()))).row();
         }
         // GB-3: the FA council (the Association route) and the county FA rung below it (ceremonial, D64-8)
         Integer council = Council.FA.since(currentGame);
         if (council != null) {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
         } else {
-            t.add(new WrapLabel(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
                     Council.FA.bar(currentGame)))).row();
         }
         Integer county = Council.countySince(currentGame);
@@ -360,7 +360,7 @@ public class AuthorityScreenTable extends VisTable {
             }
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year,
                     names.toString())));
-            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
         }
         int councilYear = today == null || council == null ? 0
                 : Council.FA.lastElection(currentGame, today.getYear());
@@ -372,7 +372,7 @@ public class AuthorityScreenTable extends VisTable {
             }
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
                     names.toString())));
-            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
         }
         return t;
     }
@@ -409,7 +409,7 @@ public class AuthorityScreenTable extends VisTable {
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("authority_meeting_last_line",
                     com.rndmodgames.futtoboru.engine.era.Delegate.titleOf(e.eventId()),
                     com.rndmodgames.futtoboru.engine.era.Minutes.outcomeText(e))));
-            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().row();
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().row();
         }
         return t;
     }
@@ -437,7 +437,7 @@ public class AuthorityScreenTable extends VisTable {
                     + GameFormat.mediumDate(e.announced()) + "  |  " + status)).left().row();
             VisLabel body = new WrapLabel(LanguageModLoader.format(e.messageKey() + BODY, args));
             body.setWrap(true);
-            t.add(body).width(CompetitionUi.PARAGRAPH_WIDTH).left().padBottom(UiTheme.space("sm")).row();
+            t.add(body).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("sm")).row();
         }
         return t;
     }
@@ -467,7 +467,8 @@ public class AuthorityScreenTable extends VisTable {
         if (shown == 0) {
             t.add(CompetitionUi.dim(text("authority_no_rules"))).row();
         }
-        return t;
+        // FIX-FITPANE: the four wrapped columns (~810 px) were cut off by the content panel at 960x540; they shrink
+        return com.rndmodgames.futtoboru.ui.UiFit.fit(t);
     }
 
     private static VisLabel wrapped(VisLabel label) {

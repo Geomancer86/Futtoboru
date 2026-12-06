@@ -138,6 +138,53 @@ class CompetitionsV2SchemaTests {
         }
     }
 
+    /** The shipped pack with a {@code structure} list on the Scottish Cup (C2-12). */
+    private static GameData shippedWithStructure(String structure) {
+        GameData.Source base = new GameData.ClasspathSource("gamedata");
+        return GameData.load(new GameData.Source() {
+            @Override
+            public String read(String path) {
+                String text = base.read(path);
+                return path.equals("core/competitions.json")
+                        ? text.replaceFirst("\"id\": \"scottish-cup\",", "\"id\": \"scottish-cup\", \"structure\": "
+                                + structure + ",")
+                        : text;
+            }
+
+            @Override
+            public List<String> listJson(String folder) {
+                return base.listJson(folder);
+            }
+
+            @Override
+            public List<String> listFolders() {
+                return base.listFolders();
+            }
+        });
+    }
+
+    @Test
+    void aGroupsStageWithThenLoadsAndAMalformedOneIsRefused() {
+        // C2-12: the Scottish League Cup sections' shape, on a shipped record for the test
+        String good = "{\"rounds\": \"G\", \"kind\": \"groups\", \"draw\": \"level\", \"groupSize\": 4, \"legs\": 2,"
+                + " \"maxMatches\": 6, \"qualify\": 1, \"points\": [2, 1, 0], \"order\": [\"POINTS\", \"GOAL_AVERAGE\"],"
+                + " \"then\": \"QF\"}";
+        GameData data = shippedWithStructure("[{\"from\": \"1965-66\", \"stages\": [" + good
+                + ", {\"rounds\": \"1-F\", \"draw\": \"open\"}]}]");
+        assertEquals("", data.getReport().errorsText());
+        JsonValue stage = data.get(GameData.COMPETITION, "scottish-cup").raw("structure").child.get("stages").child;
+        assertEquals("groups", stage.getString("kind"));
+        assertEquals("QF", stage.getString("then"));
+
+        String errors = shippedWithStructure("[{\"from\": \"1965-66\", \"stages\": ["
+                + "{\"rounds\": \"G\", \"kind\": \"groups\", \"draw\": \"open\", \"then\": \"G\"},"
+                + "{\"rounds\": \"G\", \"draw\": \"open\"}]}]").getReport().errorsText();
+        for (String expected : new String[] { "a `groups` stage needs `groupSize`", "a `groups` stage needs `qualify`",
+                "`G` is not a knockout round", "round `G` is a `groups` stage's" }) {
+            assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
+        }
+    }
+
     @Test
     void seasonKeys() {
         JsonValue ok = new JsonValue("1899-1900");

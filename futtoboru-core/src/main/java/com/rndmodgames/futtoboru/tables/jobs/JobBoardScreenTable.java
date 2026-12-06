@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.math.BigDecimal;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.ApplicationStatus;
 import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
+import com.rndmodgames.futtoboru.engine.club.PostAdvert;
 import com.rndmodgames.futtoboru.engine.club.RoleTitles;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -84,7 +86,7 @@ public class JobBoardScreenTable extends VisTable {
                 .padLeft(UiTheme.space("sm"));
         this.row();
         this.add(Cards.prose(LanguageModLoader.getValue("jobs_top_post_note"), "text.secondary")).colspan(2)
-                .left().width(UiTheme.size("text.wrap")).padLeft(UiTheme.space("sm"));
+                .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
 
@@ -159,7 +161,8 @@ public class JobBoardScreenTable extends VisTable {
         jobsListTable.add(controls.heading("jobs_division", Column.DIVISION, refresh)).width(UiTheme.size("col.number"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.label"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.value"));
-        jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"));
+        jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"))
+                .minWidth(UiTheme.size("col.value")); // FIX-FITPANE: the wage line cuts first
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.value"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.number"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
@@ -171,7 +174,7 @@ public class JobBoardScreenTable extends VisTable {
         if (shown.isEmpty()) {
             jobsListTable.row();
             jobsListTable.add(ListControls.noneLine("jobs_filter_none")).colspan(COLUMNS).left()
-                    .width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
+                    .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm"));
             return;
         }
         Club observer = currentGame.getCurrentClub();
@@ -197,7 +200,7 @@ public class JobBoardScreenTable extends VisTable {
             String word = LanguageModLoader.getValue(JobBoardData.WAGE_KEYS[JobBoardData.wageBand(r.salaryPence(),
                     salaries)]);
             jobsListTable.add(cut(LanguageModLoader.format("jobs_wage_line", word,
-                    Money.format(job.getSalary())))).width(UiTheme.size("col.wide"));
+                    Money.format(job.getSalary())))).width(UiTheme.size("col.wide")).minWidth(UiTheme.size("col.value"));
             jobsListTable.add(cut(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.value"));
             jobsListTable.add(cut(job.getApplicationDeadline() != null
                     ? JobOfferScreenTable.DATE.format(job.getApplicationDeadline())
@@ -208,6 +211,7 @@ public class JobBoardScreenTable extends VisTable {
             if (application != null) {
                 // one application per post: its state (a chip) instead of Apply
                 jobsListTable.add(StatusChip.of(application.getStatus())).left().width(UiTheme.size("col.number"));
+                powersRow(club, profession, owner);
                 continue;
             } else {
                 applyButton = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
@@ -222,7 +226,31 @@ public class JobBoardScreenTable extends VisTable {
                 });
             }
             jobsListTable.add(applyButton).width(UiTheme.size("col.number"));
+            powersRow(club, profession, owner);
         }
+        // FIX-FITPANE: the eight fixed columns ran 41 px past the list's pane at 1280x720 (cut off, not scrolled):
+        // they shrink with the panel (the club, division and post cut with an ellipsis), as every other data table
+        UiFit.fit(jobsListTable);
+    }
+
+    /**
+     * MGR-08 (D73): under a top post's advert, the powers it holds in words ("Decides: the side, signings. Proposes:
+     * staff.") and, when the player is two rungs short of it, why it is out of his reach.
+     */
+    private void powersRow(Club club, Profession profession, Person owner) {
+        if (!RoleTitles.isTopPost(profession)) {
+            return;
+        }
+        String text = PostAdvert.line(currentGame, club);
+        String reach = PostAdvert.reachLine(currentGame, owner, club);
+        if (reach != null) {
+            text = text + " " + reach;
+        }
+        jobsListTable.row();
+        VisLabel powers = Cards.prose(text, "text.secondary");
+        powers.setName("job-powers");
+        jobsListTable.add(powers).colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
     }
 
     /** FIX-RED: a cell's text, cut with an ellipsis past its column (the eight columns fit 1280x720 at 1.0x) */

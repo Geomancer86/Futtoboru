@@ -159,6 +159,7 @@ public class TrainingScreenTable extends VisTable {
         }
         trainerPost(body, current, club);
         market(body, current);
+        StaffPostsCard.add(body, current, club, this, this::updateDynamicComponents); // MGR-09: the coaching staff
 
         plan(body, club, training, rules, year);
         individual(body, current, club, rules);
@@ -295,7 +296,7 @@ public class TrainingScreenTable extends VisTable {
             no.setName("indRefused");
             no.setWrap(true);
             no.setColor(UiTheme.color("state.negative"));
-            body.add(no).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.add(no).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             body.row();
         }
     }
@@ -331,7 +332,7 @@ public class TrainingScreenTable extends VisTable {
             on.setName("trainAutoNote");
             on.setWrap(true);
             on.setColor(UiTheme.color("text.secondary"));
-            body.add(on).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.add(on).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             body.row();
         }
 
@@ -339,7 +340,7 @@ public class TrainingScreenTable extends VisTable {
         VisLabel who = new WrapLabel(text(whoKey));
         who.setWrap(true);
         who.setColor(UiTheme.color("text.secondary"));
-        body.add(who).colspan(2).left().width(UiTheme.size("text.wrap"));
+        body.add(who).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         body.row();
 
         // TR-2: the week grid, Monday to Saturday by morning and afternoon, each cell a session and its pace, with
@@ -436,7 +437,7 @@ public class TrainingScreenTable extends VisTable {
             VisLabel why = Cards.dim(whyOf(training, grid, d, fc, rules));
             why.setName("gridWhy_" + d);
             why.setWrap(true);
-            cell.add(why).colspan(3).left().width(UiTheme.size("text.wrap.narrow"));
+            cell.add(why).colspan(3).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
             cell.row();
             body.add(cell).colspan(1).left();
             body.row();
@@ -616,7 +617,7 @@ public class TrainingScreenTable extends VisTable {
         line.setName("leadToday");
         line.setWrap(true);
         line.setColor(UiTheme.color("text.secondary"));
-        body.add(line).colspan(2).left().width(UiTheme.size("text.wrap"));
+        body.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         body.row();
     }
 
@@ -663,7 +664,7 @@ public class TrainingScreenTable extends VisTable {
             whyLabel.setColor(UiTheme.color("text.secondary"));
             // FIX-TRAINUI: the why line on its own full-width row (as the locked-method lines below), not squeezed
             // into two columns at a fixed 600, which widened the whole grid past the panel.
-            body.add(whyLabel).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.add(whyLabel).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             body.row();
             // TR-7a: a method of a later year is shown locked, with the year it reaches this club and why not yet
             for (TrainingMethods.Method later : MethodArrivals.locked(club, kind, year)) {
@@ -675,7 +676,7 @@ public class TrainingScreenTable extends VisTable {
                 locked.setName("locked_" + later.id());
                 locked.setWrap(true);
                 locked.setColor(UiTheme.color("text.secondary"));
-                body.add(locked).colspan(2).left().width(UiTheme.size("text.wrap"));
+                body.add(locked).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
                 body.row();
             }
         }
@@ -801,7 +802,7 @@ public class TrainingScreenTable extends VisTable {
             answer.setWrap(true);
             answer.setColor(UiTheme.color(lastEngage.result() == TrainerHiring.Result.ENGAGED ? "state.positive"
                     : "state.warning"));
-            body.add(answer).colspan(2).left().width(UiTheme.size("text.wrap"));
+            body.add(answer).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             body.row();
             lastEngage = null;
         }
@@ -864,7 +865,7 @@ public class TrainingScreenTable extends VisTable {
             }
             VisLabel label = new WrapLabel(words);
             label.setWrap(true);
-            line.add(label).left().width(UiTheme.size("text.wrap"));
+            line.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             // STARS-02 (D46): his skill as stars, as unsure as a letter is
             line.add(PerceptionCard.stars(applicantStars(TrainerHiring.skillOf(man)))).left();
             VisTextButton engage = new VisTextButton(text("training_trainer_engage"));
@@ -904,7 +905,7 @@ public class TrainingScreenTable extends VisTable {
             VisTable line = new VisTable(true);
             VisLabel label = new WrapLabel(TrainerHiring.marketLine(m));
             label.setWrap(true);
-            line.add(label).left().width(UiTheme.size("text.wrap"));
+            line.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             // STARS-02 (D46): known by hearsay, as an applicant is
             line.add(PerceptionCard.stars(applicantStars(TrainerHiring.skillOf(m.man())))).left();
             body.add(line).colspan(2).left();
@@ -984,7 +985,7 @@ public class TrainingScreenTable extends VisTable {
                     q != null ? Money.format(Shortlists.pounds(q.totalPence())) : "-") + " "
                     + awayDetail(current, club, rules, w, q));
             name.setWrap(true);
-            line.add(name).left().width(UiTheme.size("text.wrap"));
+            line.add(name).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             VisTextButton book = new VisTextButton(text("training_week_book"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(book, "tip_ux_training_week_book");
             book.addListener(new ChangeListener() {
@@ -1128,7 +1129,7 @@ public class TrainingScreenTable extends VisTable {
     private static void wrap(VisTable body, String value) {
         VisLabel label = new WrapLabel(value);
         label.setWrap(true);
-        body.add(label).colspan(2).left().width(UiTheme.size("text.wrap"));
+        body.add(label).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
         body.row();
     }
 

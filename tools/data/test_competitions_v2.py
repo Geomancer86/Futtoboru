@@ -217,3 +217,76 @@ def test_england_data_validates_in_a_core_only_tree(pack):
     """the Second Division record moved into core (number kept through `moved`), so core alone resolves the pyramid"""
     assert "football-league-second" in (pack / "core" / "competitions.json").read_text(encoding="utf-8")
     assert errors(pack) == ""
+
+
+def test_shipped_cup_tie_blocks_keep_1888_1926_on_the_legacy_path():
+    """C2-11: the FA Cup and Scottish Cup `ties` blocks start after 1926-27 (seeded old careers stay identical)."""
+    comps = {c["id"]: c for c in json.loads((ROOT / "core" / "competitions.json").read_text(encoding="utf-8"))}
+    for cid in ("fa-cup", "scottish-cup"):
+        ties = comps[cid]["ties"]
+        assert ties and min(validate.season_start(t["from"]) for t in ties) > 1926
+
+
+def test_malformed_tie_blocks_are_rejected(pack):
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["ties"] = [{"from": "1965-66", "tie": ["AGGREGATE"]},                      # one leg
+                   {"from": "1965-66", "rounds": "Semi", "legs": 2, "tie": ["EXTRA_TIME"]},
+                   {"from": "1965-66", "awayGoalsFrom": "1965-66", "legs": 2, "tie": ["PLAYOFF_NEUTRAL"]},
+                   {"from": "1965-66", "tie": ["PENALTY"]},
+                   {"from": "1965-66", "legs": 2, "tie": ["AGGREGATE", "AWAY_GOALS"], "awayGoalsFrom": "1965-66",
+                    "rounds": "SF", "confidence": "medium", "sources": ["x"]}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "ties[0].tie: `AGGREGATE` needs `legs: 2`" in out
+    assert "`Semi` is not a round" in out
+    assert "`awayGoalsFrom` without `AWAY_GOALS`" in out
+    assert "ties[3].tie" in out and "PENALTY" in out
+    assert "ties[4]" not in out
+
+
+def test_shipped_fa_cup_structure_keeps_1888_1926_on_the_legacy_path():
+    """C2-11: the FA Cup `structure` block (League clubs exempt by level) starts after 1926-27."""
+    comps = {c["id"]: c for c in json.loads((ROOT / "core" / "competitions.json").read_text(encoding="utf-8"))}
+    blocks = comps["fa-cup"]["structure"]
+    assert blocks and min(validate.season_start(b["from"]) for b in blocks) > 1926
+    rounds = {e.get("level"): e["round"] for e in blocks[0]["exemptRound"] if "level" in e}
+    assert rounds[1] == "3" and rounds[2] == "3" and rounds[3] == "1"
+
+
+def test_malformed_structure_blocks_are_rejected(pack):
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["structure"] = [{"from": "1965-66", "stages": [{"rounds": "Q1-Q4", "draw": "lucky"}]},
+                        {"from": "1965-66", "exemptRound": [{"round": "Third", "level": 1}]},
+                        {"from": "1965-66", "exemptRound": [{"round": "3", "level": 1, "who": "holder"}]},
+                        {"from": "1965-66", "exemptRound": [{"round": "3"}]},
+                        {"from": "1965-66", "optIn": {"levels": [1], "decline": 5, "colour": "red"}},
+                        {"from": "1965-66", "qualifyingRounds": 4, "stages": [{"rounds": "1-F", "draw": "regional"}],
+                         "exemptRound": [{"level": 1, "round": "3"}, {"who": "holder", "round": "3"}],
+                         "optIn": {"levels": [1], "decline": 5}, "confidence": "placeholder"}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "structure[0].stages[0].draw" in out and "lucky" in out
+    assert "`Third` is not a round" in out
+    assert "structure[2].exemptRound[0]: an `exemptRound` rule names exactly one" in out
+    assert "structure[3].exemptRound[0]: an `exemptRound` rule names exactly one" in out
+    assert "structure[4].optIn" in out and "colour" in out
+    assert "structure[5]" not in out
+
+
+def test_groups_structure_stage_validates_and_malformed_ones_are_rejected(pack):
+    """C2-12: a `groups` stage (the Scottish League Cup sections) with `then`; missing fields and bad rounds caught."""
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    good = {"rounds": "G", "kind": "groups", "draw": "level", "groupSize": 4, "legs": 2, "maxMatches": 6,
+            "qualify": 1, "points": [2, 1, 0], "order": ["POINTS", "GOAL_AVERAGE"], "then": "QF"}
+    cup["structure"] = [{"from": "1965-66", "stages": [good, {"rounds": "1-F", "draw": "open"}],
+                         "confidence": "placeholder"},
+                        {"from": "1965-66", "stages": [{"rounds": "G", "kind": "groups", "draw": "open"}]},
+                        {"from": "1965-66", "stages": [dict(good, then="G")]},
+                        {"from": "1965-66", "stages": [{"rounds": "G", "draw": "open"}]}]
+    write(pack, cup=cup)
+    out = errors(pack)
+    assert "structure[0]" not in out
+    assert "structure[1].stages[0]: a `groups` stage needs `groupSize`" in out
+    assert "structure[1].stages[0]: a `groups` stage needs `qualify`" in out
+    assert "structure[2].stages[0].then" in out
+    assert "structure[3].stages[0].rounds" in out

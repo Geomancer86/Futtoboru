@@ -87,9 +87,9 @@ public final class FinanceReadout {
         card.add(w).left().padRight(UiTheme.space("sm"));
         card.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(stars(band, own))).left().padRight(UiTheme.space("sm"));
         String rest = figure == null ? why : LanguageModLoader.format("finances_why_with_figure", why, figure);
-        VisLabel reason = Cards.tinted(rest, "text.secondary");
+        VisLabel reason = Cards.prose(rest, "text.secondary"); // FIX-FITPANE: wraps, so the card narrows with the panel
         reason.setName(name + "-why");
-        card.add(reason).left().expandX();
+        card.add(reason).left().expandX().fillX();
         card.row();
     }
 }
