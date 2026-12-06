@@ -1645,3 +1645,4 @@
 - 2026-12-05 · CLAIM · CARRY-92 + CARRY-93 (one lane) · WS PM
 - 2026-12-05 · DONE · FIX-SOAK-LINFIELD · merged 481a5311 (Leagues.join resets the table row on a new listing; open: a mid-season move leaves unplayed fixtures in the old league, no such move in data now). Watch the next Windows Soak.
 - 2026-12-05 · NOTE · Jenkins: DEV #472-476 green (5 in a row), Windows Soak #179 green after #174-178 red · CLAIM · DEPTH-PRESS
+- 2026-12-05 · DONE · DEPTH-TICKETS · merged f67c196c (bands + perks, weekly summer sale, charity holders + expected gate, AI; new 2s step moves a 3s club's poor-season proposal to 2s; follow-ups: stand split, derbies from fixtures, league sales column, stop/late discount, club-screen headless test) · CLAIM · DEPTH-INDIV

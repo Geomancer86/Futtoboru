@@ -10,8 +10,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | CARRY-92 + CARRY-93 (1891-92 -> 1892-93 -> 1893-94 career chain) | WORKSTATION | `ws/CARRY-92` | 2026-12-05 |
+| DEPTH-INDIV (individual training on TR-2) | WORKSTATION | `ws/DEPTH-INDIV` | 2026-12-05 |
 | DEPTH-PRESS (press relations + committee motions) | WORKSTATION | `ws/DEPTH-PRESS` | 2026-12-05 |
-| DEPTH-TICKETS (season tickets + charity cups) | WORKSTATION | `ws/DEPTH-TICKETS` | 2026-12-05 |
 | ARG-PLAY-1 (Argentina playable start: design + calendar-year seasons) | WORKSTATION | `ws/ARG-PLAY-1` | 2026-12-05 |
 | PACK-89 (WS ready 5 Dec, producer pick): Scotland 1890-91 — the ~19 staged non-founder Scottish clubs as league-less clubs in the start world; goldens re-pinned on purpose | BOOK3PRO | `b3/PACK-89` | 2026-12-05 |
 
@@ -44,7 +44,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Card | What | Model | Needs / source |
 |---|---|---|---|
 | DEPTH-PRESS | press relations + monthly committee motions: deepen into real choices with consequences (only 2 merges so far) | Sonnet | D60 P5 |
-| DEPTH-TICKETS | season tickets + charity cups: pricing choice, sales over the summer, a line in the accounts | Sonnet | D60 P5 |
 | DEPTH-INDIV | individual training on TR-2: per-man focus, visible progress in stars | Sonnet | D60 P5, TR-2 |
 | Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
 
