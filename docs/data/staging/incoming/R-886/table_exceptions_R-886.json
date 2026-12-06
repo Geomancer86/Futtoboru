@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "The printed points sum to 178 against 180 for 90 matches (10 clubs, 18 each); the page itself notes Nacional's 11 presumably should read 13, or Nacional and Presidente Hayes (both 11) should have played off against relegation. No results printed, so the table cannot be checked against rows. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  }
+]

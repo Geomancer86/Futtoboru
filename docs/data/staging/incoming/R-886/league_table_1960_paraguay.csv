@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1960,1,olimpia-asuncion,27,16,6,5,63,22,38,"champion (printed ""Champions"")",SRC:https://www.rsssf.org/tablesp/para60.html
+1960,2,cerro-porteno,27,14,4,9,57,41,32,,SRC:https://www.rsssf.org/tablesp/para60.html
+1960,3,sportivo-luqueno,27,11,8,8,50,39,30,,SRC:https://www.rsssf.org/tablesp/para60.html
+1960,4,nacional-asuncion,27,12,5,10,47,40,29,,SRC:https://www.rsssf.org/tablesp/para60.html
+1960,5,sol-de-america-asuncion,27,9,9,9,39,42,27,,SRC:https://www.rsssf.org/tablesp/para60.html
+1960,6,libertad-asuncion,27,11,4,12,34,45,26,"the round 3 award v Tembetary (printed 2-2, awarded to Libertad) counts in GF-GA as 2-2 and in points as a win, which fits the printed row",SRC:https://www.rsssf.org/tablesp/para60.html
+1960,7,atletico-tembetary-paraguay,27,9,5,13,38,46,23,"the round 3 award to Libertad (printed 2-2) counts in GF-GA as 2-2 and in points as a loss, which fits the printed row",SRC:https://www.rsssf.org/tablesp/para60.html
+1960,8,general-caballero-zeballos-cue,27,8,6,13,44,56,22,"printed ""Demoted""; relegation was suspended after round 21 and all ten clubs were admitted to 1961, General Caballero was excluded from the 1961 championship (no own playing field) per the page",SRC:https://www.rsssf.org/tablesp/para60.html
+1960,9,river-plate-asuncion,27,9,4,14,41,64,22,,SRC:https://www.rsssf.org/tablesp/para60.html
+1960,10,guarani-asuncion,27,6,9,12,30,48,21,,SRC:https://www.rsssf.org/tablesp/para60.html
