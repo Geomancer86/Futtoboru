@@ -39,3 +39,8 @@ Reducido matches are printed on the page but not staged (no rows beyond the 42 f
 Table: 22 rows, results 462 (11 per fecha, 42 fechas). 20 clubs reproduce; Tigre and Central Cordoba (R) differ by exactly
 the fecha 20 result CC 0-1 Tigre (re-read: printed 0-1; the table fits 0-0): table_exceptions_RP-10.json.
 Dates as in 1965 (printed for the first match of a date block only).
+
+## Fold (RP-10, 2026-12-06)
+- `incoming/RP-10/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

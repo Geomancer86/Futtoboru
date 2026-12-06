@@ -811,5 +811,18 @@
       "https://en.wikipedia.org/wiki/Football_League_test_matches"
     ],
     "notes": "RES-PACK-A: end-of-season matches 1893-1898 between the bottom First Division clubs and the top Second Division clubs: single pairs 1893-95, a four-club mini-league 1896 (8 matches), a four-club mini-league 1897 and 1898 (8 matches each). Withdrawn at the April/May 1898 annual meeting in favour of automatic promotion and relegation (history-agm-1898-end-of-test-matches). The page does not label home and away: CSV columns home_id/away_id follow the printed order."
+  },
+  {
+    "id": "argentine-primera-b",
+    "name": "Argentine Primera B",
+    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ],
+    "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv (pack_ready.py LATAM_LEAGUES has no mapping for this competition yet)."
   }
 ]

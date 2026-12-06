@@ -498,6 +498,40 @@
         "https://www.rsssf.org/tablesp/para65.html"
       ],
       "notes": "R-897: 9 clubs, 18 rounds with a bye each (72 rows). Olimpia and Guarani tied on 23 points: the championship playoff (Jan 1966, three matches) is in the playoff file, Olimpia champions. San Lorenzo and Presidente Hayes tied on promedio: relegation playoff (5-1, 2-1; Presidente Hayes relegated) in the playoff file. The Rubio Nu v Nacional match abandoned at 1-2 (Nov 26) is staged once as the Dec 9 continuation, an award to Rubio Nu without goals; the printed table keeps its goals (exception for Rubio Nu and Nacional)."
+    },
+    {
+      "id": "argentine-primera-b-1965",
+      "competition": "argentine-primera-b",
+      "name": "1965 Argentine Primera B (Asociacion del Futbol Argentino)",
+      "participants": [
+        "all-boys",
+        "club-almagro",
+        "argentino-de-quilmes",
+        "arsenal-de-sarandi",
+        "central-cordoba-rosario",
+        "colon-santa-fe",
+        "club-atletico-defensores-de-belgrano",
+        "deportivo-espanol-buenos-aires",
+        "club-deportivo-moron",
+        "sportivo-dock-sud",
+        "club-el-porvenir",
+        "excursionistas-buenos-aires",
+        "deportivo-italiano-buenos-aires",
+        "club-atletico-los-andes",
+        "nueva-chicago",
+        "quilmes-cricket-club",
+        "club-atletico-san-telmo",
+        "club-atletico-sarmiento-junin",
+        "talleres-remedios-de-escalada",
+        "club-atletico-temperley",
+        "club-atletico-tigre",
+        "club-atletico-union-santa-fe",
+        "villa-dalmine"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+      ],
+      "notes": "RP-10: 23 clubs, 46 fechas (two rounds of 23, one club rests each fecha), 506 rows, dates printed for some fechas only (first and last match of a fecha block). Colon champions and Quilmes runners-up, both promoted to the Primera Division (1966); no relegation (suspended per the page). Central Cordoba (Rosario) had 10 points deducted (page footnote). The printed table disagrees with the printed results for Deportivo Italiano and Central Cordoba (see table_exceptions_RP-10.json)."
     }
   ]
 }
