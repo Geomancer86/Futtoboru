@@ -16,7 +16,7 @@ import com.badlogic.gdx.utils.JsonValue;
 /**
  * C2-01 (D73, COMPETITIONS_V2 §2): {@code pyramids.json}, a competition's dated {@code format} / {@code table} /
  * {@code stages} blocks and {@code qualification.json} load through the GameData spec, and a malformed example is
- * refused with the same messages as {@code tools/data/validate.py}. The shipped files are empty: nothing reads them.
+ * refused with the same messages as {@code tools/data/validate.py}. C2-03 ships England's data; nothing reads it yet.
  */
 class CompetitionsV2SchemaTests {
 
@@ -85,12 +85,18 @@ class CompetitionsV2SchemaTests {
     }
 
     @Test
-    void theShippedFilesAreEmptyAndLoad() {
+    void theShippedEnglandDataLoads() {
+        // C2-03: England 1888-1939 (pyramid, FA Cup 1888 format, its exemption edges); nothing reads it yet
         GameData shipped = GameData.loadDefault();
         assertEquals("", shipped.getReport().errorsText());
-        assertTrue(shipped.all(GameData.PYRAMID).isEmpty());
-        assertTrue(shipped.records("qualification", null).isEmpty());
-        assertNull(shipped.get(GameData.COMPETITION, "fa-cup").raw("stages"));
+        assertEquals(1, shipped.all(GameData.PYRAMID).size());
+        DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
+        assertEquals(4, fl.raw("levels").size);
+        assertEquals(1, shipped.records("qualification", null).size());
+        assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
+        DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
+        assertEquals("core", second.pack);
+        assertEquals(700026, second.runtimeId(), "moved into core, the pack's number kept");
     }
 
     @Test

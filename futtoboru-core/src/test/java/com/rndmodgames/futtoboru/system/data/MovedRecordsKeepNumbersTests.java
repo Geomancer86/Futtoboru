@@ -64,7 +64,8 @@ class MovedRecordsKeepNumbersTests extends BaseTest {
                 n++;
             }
         }
-        assertEquals(72, n, "11 clubs, 10 grounds and 51 men moved into core (13 men PACK-90 numbered in season-1890-91)");
+        assertEquals(73, n, "11 clubs, 10 grounds and 51 men moved into core (13 men PACK-90 numbered in season-1890-91);"
+                + " C2-03: the Second Division competition");
     }
 
     @Test

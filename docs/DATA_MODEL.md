@@ -517,8 +517,10 @@ spell never starts before the body's founding day, spells in one body run oldest
 `engine/era/Bodies.memberOn(country, body, day)`; nothing in gameplay reads it yet (CONT-xx will).
 
 ## Competitions v2: pyramids, format blocks, qualification (C2-01, D73)
-Schema only ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); the core files ship empty and nothing in the game
-reads them yet. Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key
+Schema ([COMPETITIONS_V2.md](design/COMPETITIONS_V2.md) §2); nothing in the game reads it yet. C2-03 ships England
+1888-1939 as the code plays it: pyramid `england-fl` (levels, test matches 1892-93..1897-98, automatic from 1898-99,
+Third Division moves, re-election exits), the FA Cup's 1888 `format`/`stages` and its exemption edges, `table` blocks
+on the League divisions; `football-league-second` moved into core (number kept via `moved`). Specs and rules are the same in `validate.py` and `GameData` (`CompetitionsV2Checks`). A season key
 (`from`/`until`) is `1888-89`, `1899-1900` or `1891` (calendar year); `until` is never before `from`.
 - `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
   D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional

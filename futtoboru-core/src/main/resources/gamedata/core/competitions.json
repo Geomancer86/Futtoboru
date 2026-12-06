@@ -8,6 +8,82 @@
     "authority": "football-association",
     "sources": [
       "https://en.wikipedia.org/wiki/FA_Cup"
+    ],
+    "format": [
+      {
+        "from": "1888-89",
+        "entry": {
+          "pyramid": "england-fl",
+          "qualifyingRounds": 4,
+          "properClubs": 32,
+          "exempt": [
+            {
+              "who": "holder",
+              "round": "1",
+              "notes": "the holders count as furthest (CupEntry: final round + 1)"
+            },
+            {
+              "who": "previous-run",
+              "round": "2",
+              "count": 16,
+              "notes": "CupEntry EXEMPT_LAST 16 and EXEMPT_COUNT 16: clubs that reached the last 16 (round 2 proper of a 32-club bracket) of last season's edition in this save, furthest run first"
+            },
+            {
+              "who": "level",
+              "level": 1,
+              "round": "1",
+              "notes": "topped up to 16 from the Football League's last final table, top first (CupEntry.lastTable)"
+            }
+          ],
+          "notes": "Entrants: every club of the save with eleven men and a ground, in the countries of the last edition and of the Football League. Qualifying rounds: as many as the entry needs, at most 4 and what the calendar fits; an entry too large is cut, League clubs and the player's club last. A season pack's cup `format` (CupFormat) overrides qualifyingRounds, properClubs and the exempt rule."
+        },
+        "venue": "home",
+        "finalGround": "kennington-oval",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+          "code: CupEntry PROPER_CLUBS, EXEMPT_COUNT, EXEMPT_LAST, MAX_QUALIFYING_ROUNDS"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-03 (F13): the 1888 placeholders of CupEntry as data (D30). 1888-89 had four qualifying rounds and 32 clubs in the first round proper; the exemption rule is the game's. The final ground is the season's neutral-venue list (Kennington Oval, 1889)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1888-89",
+        "kind": "knockout",
+        "rounds": "Q1-QF",
+        "legs": 1,
+        "draw": "open",
+        "venue": "home",
+        "tie": [
+          "REPLAY:SWAP",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "code: CupBracketManager.scheduleReplay and the replay-decider fork",
+          "code: CupBracketGenerator (power-of-two bracket, byes)"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-03 (F11, F12): one match at the first-drawn club's ground; a draw is replayed once with home and away swapped; a drawn replay goes to a seeded random winner (fork `replay-decider:<match id>`), no extra time. Open draw every round, byes drawn with the exempt first."
+      },
+      {
+        "from": "1888-89",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 1,
+        "draw": "open",
+        "venue": "neutral",
+        "tie": [
+          "REPLAY:SAME",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup",
+          "code: CupBracketManager.scheduleReplay (P2-14)"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-03 (F11): semi-finals and the final at neutral grounds (the season's neutralVenues); a drawn tie is replayed once at the same ground (1889: the semi-final replay at Crewe again), then a seeded random winner."
+      }
     ]
   },
   {
@@ -27,7 +103,29 @@
     "reElectionUntil": 1891,
     "annualMeetingAfterDays": 7,
     "annualMeetingConfidence": "placeholder",
-    "notes": "Not in the legacy competitions file; the league was created in code (ScriptsLoader). Re-election (G-08): the bottom four retire and seek re-election at the annual general meeting, with any other clubs wishing to join (1888-89 article); the single-division League did this for 1888-89 to 1891-92, from 1892 the Second Division and test matches follow (not in data). The AGM date is not sourced yet: placeholder, a week after the last League day."
+    "notes": "Not in the legacy competitions file; the league was created in code (ScriptsLoader). Re-election (G-08): the bottom four retire and seek re-election at the annual general meeting, with any other clubs wishing to join (1888-89 article); the single-division League did this for 1888-89 to 1891-92, from 1892 the Second Division and test matches follow (not in data). The AGM date is not sourced yet: placeholder, a week after the last League day.",
+    "table": [
+      {
+        "from": "1888-89",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+          "code: CompetitionRules.fromEra: league.pointsWin, league.pointsDraw, league.tieBreak; ALPHABETICAL last, not a table_order"
+        ],
+        "confidence": "medium",
+        "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
+      }
+    ]
   },
   {
     "id": "scottish-league",
@@ -139,7 +237,29 @@
       "brentford",
       "new-brompton"
     ],
-    "notes": "R-564: the Third Division of 1920-21, 22 clubs formed mainly from the Southern League Division One of 1919-20 (Wikipedia 1920-21 League page: \"in effect the Third Division South of the following season\"; from 1921-22 the division was split into North and South with 22 more clubs, per the City Ground). Staged so the 1920-21 season.json edition resolves. PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day. FOUND-DIV3: founded in a career that reaches the summer of 1920 (an earlier start played on): the 22 clubs of the 1920-21 table (21 of the Southern League's First Division of 1919-20 plus Grimsby Town) enter it on 1 June 1920, a placeholder day (D30: no page prints the meeting's day), after the Second Division's annual meeting. A founder still in a higher division in the career stays there and its place goes to a club voted out of it, else to one that applied at its meeting and lost. On 1 June 1921 the Third Division South takes it over (its `replaces`)."
+    "notes": "R-564: the Third Division of 1920-21, 22 clubs formed mainly from the Southern League Division One of 1919-20 (Wikipedia 1920-21 League page: \"in effect the Third Division South of the following season\"; from 1921-22 the division was split into North and South with 22 more clubs, per the City Ground). Staged so the 1920-21 season.json edition resolves. PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day. FOUND-DIV3: founded in a career that reaches the summer of 1920 (an earlier start played on): the 22 clubs of the 1920-21 table (21 of the Southern League's First Division of 1919-20 plus Grimsby Town) enter it on 1 June 1920, a placeholder day (D30: no page prints the meeting's day), after the Second Division's annual meeting. A founder still in a higher division in the career stays there and its place goes to a club voted out of it, else to one that applied at its meeting and lost. On 1 June 1921 the Third Division South takes it over (its `replaces`).",
+    "table": [
+      {
+        "from": "1920-21",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+          "code: CompetitionRules.fromEra: league.pointsWin, league.pointsDraw, league.tieBreak; ALPHABETICAL last, not a table_order"
+        ],
+        "confidence": "medium",
+        "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
+      }
+    ]
   },
   {
     "id": "football-league-third-north",
@@ -181,7 +301,29 @@
       "halifax-town",
       "rochdale"
     ],
-    "notes": "R-565: formed for 1921-22 from northern clubs (20 clubs, 38 matches each); the champions were promoted to the Second Division and the bottom two went to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42). PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day. FOUND-DIV3: founded on 1 June 1921 (placeholder day, D30; the pages print only the year) by the 20 clubs of the 1921-22 table: 18 elected, Grimsby Town transferred from the Third Division and Stockport County relegated from the Second. In a career, a founder still in a higher division stays there and its place goes to the club relegated into the Third Division that summer."
+    "notes": "R-565: formed for 1921-22 from northern clubs (20 clubs, 38 matches each); the champions were promoted to the Second Division and the bottom two went to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42). PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day. FOUND-DIV3: founded on 1 June 1921 (placeholder day, D30; the pages print only the year) by the 20 clubs of the 1921-22 table: 18 elected, Grimsby Town transferred from the Third Division and Stockport County relegated from the Second. In a career, a founder still in a higher division stays there and its place goes to the club relegated into the Third Division that summer.",
+    "table": [
+      {
+        "from": "1921-22",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+          "code: CompetitionRules.fromEra: league.pointsWin, league.pointsDraw, league.tieBreak; ALPHABETICAL last, not a table_order"
+        ],
+        "confidence": "medium",
+        "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
+      }
+    ]
   },
   {
     "id": "football-league-third-south",
@@ -206,6 +348,61 @@
       "aberdare-athletic",
       "charlton-athletic"
     ],
-    "notes": "R-565: the Third Division of 1920-21 renamed Third Division South in 1921 when the North was formed (22 clubs, 42 matches each); champions promoted, bottom two to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42). PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day. FOUND-DIV3: on 1 June 1921 (placeholder day, D30) it takes over the career's Third Division (`replaces`: its clubs, editions and history kept, renamed), and the two clubs that joined the League for the first time (Aberdare Athletic, Charlton Athletic; Third Division South page) join it."
+    "notes": "R-565: the Third Division of 1920-21 renamed Third Division South in 1921 when the North was formed (22 clubs, 42 matches each); champions promoted, bottom two to re-election (tables 1921-22 and 1922-23). Staged so the season.json editions resolve; core from 16 Dec (D42). PACK-25 (D68): moved from staging into core; level 3 (below the Second Division); the bottom two seek re-election at the annual meeting (the 1920-21 to 1925-26 tables mark the bottom two of each section re-elected); the meeting day is a placeholder (D30), a week after the last League day. FOUND-DIV3: on 1 June 1921 (placeholder day, D30) it takes over the career's Third Division (`replaces`: its clubs, editions and history kept, renamed), and the two clubs that joined the League for the first time (Aberdare Athletic, Charlton Athletic; Third Division South page) join it.",
+    "table": [
+      {
+        "from": "1921-22",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+          "code: CompetitionRules.fromEra: league.pointsWin, league.pointsDraw, league.tieBreak; ALPHABETICAL last, not a table_order"
+        ],
+        "confidence": "medium",
+        "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
+      }
+    ]
+  },
+  {
+    "id": "football-league-second",
+    "name": "Football League Second Division",
+    "longName": "The Football League, Second Division",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Second_Division"
+    ],
+    "notes": "SJ-91: the Second Division of 12 clubs from 1892-93 (docs/design/LEAGUE_1892.md, LG-1892a); the First Division stays `football-league`. Staged so the 1892-93 season.json edition resolves; core from 16 Dec (D42). Re-election, test-match and level fields follow in LG-1892a. C2-03 (D68 promotion): moved from the season-1892-93 pack into core so the England pyramid (pyramids.json) can name it in a core-only tree; its number stays the pack's (core ids.json `moved`).",
+    "table": [
+      {
+        "from": "1892-93",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League",
+          "code: CompetitionRules.fromEra: league.pointsWin, league.pointsDraw, league.tieBreak; ALPHABETICAL last, not a table_order"
+        ],
+        "confidence": "medium",
+        "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
+      }
+    ]
   }
 ]
