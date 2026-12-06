@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TRF-09 (D73, TRANSFERS_ABROAD): fees between currencies | WORKSTATION | `ws/TRF-09` | 2026-12-06 |
 | C2-07 (D73, COMPETITIONS_V2): generic PyramidSeason step (auto, assign); ThirdDivision as adapter | WORKSTATION | `ws/C2-07` | 2026-12-06 |
 | ECO-12 (D73, ECONOMY_1965): 1965 gates (admission tables 1946-66, visitors' share/levy) | WORKSTATION | `ws/ECO-12` | 2026-12-06 |
-| ECO-11 (D73, ECONOMY_1965): 1961-66 wages (cap off 1961, wages.json bands, m$n terms) | WORKSTATION | `ws/ECO-11` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
