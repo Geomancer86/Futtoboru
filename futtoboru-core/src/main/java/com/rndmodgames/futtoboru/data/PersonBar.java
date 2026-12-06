@@ -23,6 +23,15 @@ public class PersonBar implements Serializable {
     /** reason: he went south and was paid to play in England while the SFA barred professionals */
     public static final String REASON_WENT_SOUTH = "went_south";
 
+    /** TRF-15 kind: he may not play for any club anywhere while it stands (a defector's ban) */
+    public static final String KIND_DEFECTOR = "defector";
+
+    /** TRF-15 body: FIFA (its bar closes every country) */
+    public static final String BODY_FIFA = "fifa";
+
+    /** TRF-15 reason: he left a body that lets no man go (state football) without its leave */
+    public static final String REASON_DEFECTED = "defected";
+
     private String kind;
     private String body;
     /** the day it was laid; null when not known (an old save's bar): in force from the start */

@@ -1594,6 +1594,9 @@ public class ContractManager {
         EngagementTerm.apply(c, club, p, c.getStartDate().toLocalDate()); // TRF-04: the era's term, every club
         // TRF-13: a free foreigner under a residency rule starts his clock on arrival (AI clubs alike, D31)
         com.rndmodgames.futtoboru.engine.recruitment.Residency.arrive(g, p, null, club, c.getStartDate().toLocalDate());
+        // TRF-15: a strict amateur turning professional abroad is lost to his national side (AI clubs alike, D31)
+        com.rndmodgames.futtoboru.engine.recruitment.StateFootball.turnedPro(p, club, professional,
+                c.getStartDate().toLocalDate());
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());

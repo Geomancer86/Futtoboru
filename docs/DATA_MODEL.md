@@ -587,6 +587,8 @@ opening fee in weeks of the offered wage), `deadline` (MM-DD), `foreignImport` (
 `feeCapParam`, `wageCapParam` name a `league.*` era parameter, read for `eraCompetition` (`TransferFees`, `WageCap`).
 TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no limit) and `playerShare` (0-1, the
 man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
+TRF-15: `defectorBarMonths` (only with `exitAllowed` `NONE`/`AGE`; absent = 18, placeholder): how long a man who
+leaves the body without its leave may not play, read by `StateFootball`.
 
 ## Role ladder (MGR-01, D73)
 `roles/ladder.json` ([MANAGER_CAREER.md](design/MANAGER_CAREER.md) §2-§5), spec `role_ladder`, no id table; read by

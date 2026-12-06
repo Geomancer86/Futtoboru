@@ -195,6 +195,9 @@ public final class CallUps {
                         && com.rndmodgames.futtoboru.engine.recruitment.Registrations.scottishBan(fixture.date())) {
                     continue; // SCOT-PRO: a man the SFA barred for going south is never capped while barred
                 }
+                if (com.rndmodgames.futtoboru.engine.recruitment.StateFootball.lostTo(p, country)) {
+                    continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
+                }
                 double s = score(p, country);
                 if (s >= SCORE_MIN) {
                     scores.put(p, s);

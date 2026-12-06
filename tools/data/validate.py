@@ -710,6 +710,8 @@ SPECS = {
                         "foreignOnField": ("int", False),
                         # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
                         "professionalLevels": ("int", False),
+                        # TRF-15: months a man who leaves without his body's leave (a defector) may not play
+                        "defectorBarMonths": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -2358,6 +2360,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         levels = r.get("professionalLevels")  # TRF-13
         if isinstance(levels, int) and (levels < 0 or (levels > 0 and r.get("amateur", "NONE") != "NONE")):
             rep.error(f"{w}.professionalLevels", "must not be negative, and only with a professional body (NONE)")
+        bar = r.get("defectorBarMonths")  # TRF-15
+        if isinstance(bar, int) and (bar < 1 or r.get("exitAllowed", "OPEN") == "OPEN"):
+            rep.error(f"{w}.defectorBarMonths", "must be at least 1, and only where exits are barred (NONE or AGE)")
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")

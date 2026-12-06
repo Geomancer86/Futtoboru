@@ -753,6 +753,7 @@ public class GameData {
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
                 "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
+                "defectorBarMonths", "int", // TRF-15
                 "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
@@ -3304,6 +3305,10 @@ public class GameData {
         }
         if ("AGE".equals(v.getString("exitAllowed", "")) != v.has("exitAge")) {
             report.error(where + ".exitAge", "is given with AGE, and only then"); // TRF-10
+        }
+        if (v.has("defectorBarMonths") && v.get("defectorBarMonths").isLong() && (v.getLong("defectorBarMonths") < 1
+                || "OPEN".equals(v.getString("exitAllowed", "OPEN")))) { // TRF-15
+            report.error(where + ".defectorBarMonths", "must be at least 1, and only where exits are barred (NONE or AGE)");
         }
         String deadline = v.getString("deadline", null);
         if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {
