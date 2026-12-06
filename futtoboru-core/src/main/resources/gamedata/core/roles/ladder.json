@@ -898,6 +898,18 @@
             "notes": "member clubs led by an elected comision directiva and its presidente (verify, R-MGR-5)"
           }
         ],
+        "elections": [
+          {
+            "from": "1891",
+            "every": 1,
+            "month": 4,
+            "day": 10,
+            "spread": 20,
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "MGR-12: the socios elect the comision directiva at the asamblea, yearly in the autumn before the season (club by club a few weeks apart); cadence and dates unsourced (verify, R-MGR-5)"
+          }
+        ],
         "notes": "English UI by default (D71 Q7), the Spanish term shown in italics; the DT title date is a placeholder (R-MGR-5)"
       }
     ],

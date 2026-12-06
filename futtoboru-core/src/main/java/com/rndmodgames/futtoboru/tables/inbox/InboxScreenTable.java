@@ -911,6 +911,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(handover).left().growX().pad(UiTheme.space("xs")).row();
         }
 
+        // MGR-12: a comision directiva's election (the opposition's strength; the margin, confidence, why, paper)
+        VisTable election = ComisionElectionCard.of(currentGame, message);
+        if (election != null) {
+            messageDetailTable.add(election).left().pad(UiTheme.space("xs")).row();
+        }
+
         // CHARITY-01: a local charity cup's invitation (Accept / Decline)
         VisTable charity = CharityLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (charity != null) {

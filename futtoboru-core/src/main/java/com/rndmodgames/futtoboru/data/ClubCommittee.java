@@ -419,6 +419,27 @@ public class ClubCommittee implements Serializable {
         this.kind = kind;
     }
 
+    /** MGR-12: the last election of a comision directiva (optional in saves). */
+    private ComisionElection election;
+    /** MGR-12: the day the coming election was announced to the player, null when not yet (optional in saves). */
+    private LocalDateTime electionNotice;
+
+    public ComisionElection getElection() {
+        return election;
+    }
+
+    public void setElection(ComisionElection election) {
+        this.election = election;
+    }
+
+    public LocalDateTime getElectionNotice() {
+        return electionNotice;
+    }
+
+    public void setElectionNotice(LocalDateTime electionNotice) {
+        this.electionNotice = electionNotice;
+    }
+
     public void setCompany(LimitedCompany company) {
         this.company = company;
     }

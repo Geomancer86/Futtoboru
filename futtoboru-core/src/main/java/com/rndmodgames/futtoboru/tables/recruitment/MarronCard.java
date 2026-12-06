@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.engine.era.Amateurism;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron;
+import com.rndmodgames.futtoboru.engine.recruitment.HiddenCoach;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.ScotchProfessors;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
@@ -71,6 +72,7 @@ public final class MarronCard {
             for (int i = 0; i < Math.min(AmateurismoMarron.LISTED, targets.size()); i++) {
                 row(t, save, club, targets.get(i), today, root, refresh);
             }
+            coachRow(t, save, club, today, root, refresh);
         }
         if (lastResult != null) {
             VisLabel r = new WrapLabel(lastResult);
@@ -130,8 +132,50 @@ public final class MarronCard {
         return b;
     }
 
+    /**
+     * MGR-12: the hidden coach: a line (who he is, or the body's risk as a word and stars) and the lever's button
+     * ("Engage an entrenador quietly", the cost on it), disabled with its why when the club cannot.
+     */
+    private static void coachRow(VisTable t, SaveGame save, Club club, LocalDateTime today, RandomSource root,
+            Runnable refresh) {
+        com.rndmodgames.futtoboru.data.Person coach = HiddenCoach.coachOf(save, club);
+        String riskWord = text(HiddenCoach.riskKey());
+        VisLabel line = new WrapLabel(coach != null
+                ? LanguageModLoader.format("mgr12_coach_kept", CandidateSourcesText.name(coach),
+                        GameFormat.mediumDate(HiddenCoach.caseOf(save, club).getDue().toLocalDate()))
+                : LanguageModLoader.format("mgr12_coach_line", money(HiddenCoach.COST_PENCE)));
+        line.setWrap(true);
+        line.setName("marron-coach");
+        line.setColor(UiTheme.color("text.muted"));
+        t.add(line).left().colspan(2).width(UiTheme.size("col.club"));
+        t.add(new WrapLabel(riskWord)).left().width(UiTheme.size("col.number"));
+        t.add(PerceptionCard.starsWithWord(riskWord, HiddenCoach.riskStars())).left();
+        VisTextButton b = new VisTextButton(LanguageModLoader.format("mgr12_coach_engage", money(HiddenCoach.COST_PENCE)));
+        b.setName("marron-coach-engage");
+        String why = HiddenCoach.whyNot(save, club, today.toLocalDate());
+        b.setDisabled(why != null);
+        UiTooltips.tipText(b, why != null ? text(HiddenCoach.whyNotKey(why)) : text("mgr12_coach_engage_tip"));
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (b.isDisabled()) {
+                    return;
+                }
+                String result = HiddenCoach.engage(save, club, today, root);
+                lastResult = HiddenCoach.ENGAGED.equals(result) ? text("mgr12_coach_engaged")
+                        : text(HiddenCoach.whyNotKey(result));
+                refresh.run();
+            }
+        });
+        t.add(b).left().row();
+    }
+
     /** @return the line of one case of the club: a lure under way or settled, a keep paid, an inquiry's verdict */
     static String caseLine(SaveGame save, Club club, UnderTheTable c) {
+        if (c.isCoach()) {
+            String line = text(UnderTheTable.GIVEN.equals(c.getStatus()) ? "mgr12_case_coach" : "mgr12_case_coach_gone");
+            return c.getVerdict() != null ? line + " " + text(verdictKey(c.getVerdict())) : line;
+        }
         Player p = AmateurismoMarron.man(save, c);
         String name = p != null ? CandidateSourcesText.name(p.getPerson()) : "?";
         Club other = save.getClubById(c.getOtherClub());
