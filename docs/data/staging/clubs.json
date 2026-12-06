@@ -86436,5 +86436,16 @@
       "https://www.rsssf.org/tablesm/mex79.html"
     ],
     "notes": "R-924: printed 'Deportivo Neza' [Texcoco] in Group 4 of the 1978-79 Primera Division (last, 30 points); played home matches in Estadio 10 de Diciembre in rounds 1-3 and from round 4 in Estadio Municipal de Texcoco (printed note). Not merged with toros-neza (founded 1991) on the name. Founding date not printed. Read through the fetch tool, so facts are unverified."
+  },
+  {
+    "id": "union-gonzales-prada",
+    "name": "Union Gonzales Prada",
+    "fullName": "Union Gonzales Prada",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980"
+    ],
+    "notes": "R-927: printed 'Union Gonzales Prada' as the opponent of Coronel Bolognesi in the repechaje of the 1980 Descentralizado (0-2 and 0-3 as printed, 1 and 8 February 1981). No founding date or place printed; no other fact on the page. Not merged with any existing club on the name."
   }
 ]

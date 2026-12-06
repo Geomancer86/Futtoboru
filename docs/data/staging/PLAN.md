@@ -875,4 +875,5 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-924 | Colombia + Ecuador national 1978, Mexico 1978-79 | merged (research) | Colombia 1978 (Finalizacion grid rows home=row as in 1972-77 [lane flagged the convention], Apertura failed the bar; cuadrangulares in _playoff), Ecuador national 1978 (RSSSF rounds, all stages equal; bonus points; es-Wikipedia summary misattribution filed), Mexico 1978-79 (equal; award + semifinal one-goal exceptions) |
 | R-925 | Colombia + Ecuador national 1979, Mexico 1979-80 | running | `ws/R-R-925` 2026-12-06 |
 | R-926 | Rio + Sao Paulo 1979, Chile 1980 | running | `ws/R-R-926` 2026-12-06 |
-| R-927 | Peru + Uruguay 1980 | running | `ws/R-R-927` 2026-12-06 |
+| R-927 | Peru + Uruguay 1980 | merged (research) | Peru 1980 (grid 16/16 + cumulative Liguillas in results; La Palma printed -2; repechaje in _playoff), Uruguay 1980 table only |
+| R-928 | Peru + Uruguay 1981-1982 | running | `ws/R-R-928` 2026-12-06 |

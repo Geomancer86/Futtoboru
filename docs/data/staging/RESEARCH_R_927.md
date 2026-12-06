@@ -24,3 +24,9 @@ Sources: es Wikipedia "Campeonato Descentralizado 1980" and "Campeonato Uruguayo
 ## Files
 - `seasons/1980/season.json` (new: peru, uruguay with calendars and both editions; R-926 may create the same file in parallel, the PM merges). `clubs.json`: 1 new club. `table_exceptions_R-927.json`: empty list (no exceptions).
 - `league_table_1980_peru.csv`, `results_1980_peru.csv`, `results_1980_peru_playoff.csv`, `league_table_1980_uruguay.csv`.
+
+## Fold (R-927, 2026-12-06)
+- `incoming/R-927/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1980/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
