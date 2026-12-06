@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
+| QOL-DESK (delegate GB-2 questions, reporter letters, tabled motions) | WORKSTATION | `ws/QOL-DESK` | 2026-12-05 |
+| GB-3 FA council seat (Association route) | WORKSTATION | `ws/GB-3` | 2026-12-05 |
 | CARRY-92 + CARRY-93 (1891-92 -> 1892-93 -> 1893-94 career chain) | WORKSTATION | `ws/CARRY-92` | 2026-12-05 |
 | ARG-PLAY-2 (Argentina: engine season windows on the calendar year) | WORKSTATION | `ws/ARG-PLAY-2` | 2026-12-05 |
 | ELECT-92 Season 4 lever: 1892 League expansion / Second Division election campaign (canvass, AI clubs too) | WORKSTATION | `ws/ELECT-92` | 2026-12-05 |
