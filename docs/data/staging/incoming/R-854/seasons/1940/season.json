@@ -1,0 +1,66 @@
+{
+  "id": "1940",
+  "name": "1940 Season",
+  "description": "Staged pack for the 1940 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1940-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru40.html"
+  ],
+  "countries": [
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru40.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1940, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1940",
+      "competition": "uruguayan-primera-division",
+      "name": "1940 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "montevideo-wanderers-uruguay",
+        "curcc",
+        "liverpool-montevideo",
+        "ca-river-plate-montevideo",
+        "defensor-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo",
+        "central-football-club-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru40.html"
+      ],
+      "notes": "Eleven clubs, 22 rounds with a bye each round (110 matches), Nacional champions; Bella Vista (last) kept their place after two ties with Cerro (_playoff file). All 110 matches staged, undated (RSSSF uru40); one printed score (Wanderers 3-9 Penarol, round 12) disagrees with the printed table (exception filed)."
+    }
+  ]
+}
