@@ -398,7 +398,15 @@ public final class ForeignLeagues {
 
         synchronized int lastRealYear() {
             load();
-            return real.isEmpty() ? entry.firstYear() - 1 : real.lastKey();
+            // W65-07: a year with a printed table but no dated match (most early South American seasons) is real too
+            int last = entry.firstYear() - 1;
+            if (!real.isEmpty()) {
+                last = Math.max(last, real.lastKey());
+            }
+            for (int y : realTables.keySet()) {
+                last = Math.max(last, y);
+            }
+            return last;
         }
 
         synchronized String clubName(String id, int year) {
@@ -423,7 +431,7 @@ public final class ForeignLeagues {
             synchronized (this) {
                 load();
             }
-            if (real.containsKey(year)) {
+            if (real.containsKey(year) || realTables.containsKey(year)) {
                 return cache.computeIfAbsent("real:" + year, k -> real(year));
             }
             if (year <= lastRealYear()) {
@@ -439,7 +447,7 @@ public final class ForeignLeagues {
         }
 
         private Season real(int year) {
-            List<Result> results = new ArrayList<>(real.get(year));
+            List<Result> results = new ArrayList<>(real.getOrDefault(year, List.of()));
             results.sort(Comparator.comparing(Result::date));
             List<Result> playoffs = new ArrayList<>(realPlayoffs.getOrDefault(year, List.of()));
             playoffs.sort(Comparator.comparing(Result::date));
@@ -447,6 +455,16 @@ public final class ForeignLeagues {
             List<String> clubs = new ArrayList<>();
             for (Row r : rows) {
                 clubs.add(r.club());
+            }
+            if (rows.isEmpty()) { // W65-07: no printed table, the clubs of its matches (a generated season starts from them)
+                for (Result r : results) {
+                    if (!clubs.contains(r.home())) {
+                        clubs.add(r.home());
+                    }
+                    if (!clubs.contains(r.away())) {
+                        clubs.add(r.away());
+                    }
+                }
             }
             return new Season(year, false, clubs, Collections.unmodifiableList(results),
                     Collections.unmodifiableList(playoffs), rows);
