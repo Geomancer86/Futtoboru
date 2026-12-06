@@ -632,9 +632,13 @@ public class CommitteeScreenTable extends VisTable {
                         .padLeft(UiTheme.space("lg")).row();
             }
             if (GroundWorks.STAND.equals(kind) || GroundWorks.FENCING.equals(kind) || GroundWorks.PRESS.equals(kind)
-                    || GroundWorks.TURNSTILES.equals(kind) || GroundWorks.DRAINAGE.equals(kind)) {
+                    || GroundWorks.TURNSTILES.equals(kind) || GroundWorks.DRAINAGE.equals(kind)
+                    || GroundWorks.FLOODLIGHTS.equals(kind)) {
                 card.add(Cards.prose(LanguageModLoader.getValue(GroundWorks.effectKey(kind)), "text.secondary"))
                         .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).row();
+            }
+            if (GroundWorks.FLOODLIGHTS.equals(kind)) { // ECO-14: what lights are worth to this ground, word and stars
+                floodlitRow(card, club);
             }
             int lend = why == null ? GroundWorks.loanFor(club, kind) : 0;
             if (lend > 0) {
@@ -646,6 +650,30 @@ public class CommitteeScreenTable extends VisTable {
         card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).colspan(2).left()
                 .width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm"))
                 .row();
+    }
+
+    /**
+     * ECO-14: the lights' worth to this ground (its capacity) as a word and stars, and once they are up what the
+     * floodlit nights have brought this season.
+     */
+    private void floodlitRow(VisTable card, Club club) {
+        Integer cap = club.getStadium() != null ? club.getStadium().getCapacity() : null;
+        VisTable verdict = com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.format("floodlit_value_line",
+                        LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.grounds.Floodlights.valueKey(club))),
+                cap == null ? com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.NONE
+                        : com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(cap,
+                                com.rndmodgames.futtoboru.engine.grounds.Floodlights.VALUE_CUTS),
+                cap == null ? null : GameFormat.integer(cap), false);
+        card.add(verdict).colspan(2).left().padLeft(UiTheme.space("lg")).row();
+        if (com.rndmodgames.futtoboru.engine.grounds.Floodlights.lit(club)) {
+            java.math.BigDecimal nights = com.rndmodgames.futtoboru.engine.grounds.Floodlights.nightsSince(club,
+                    game.getCurrentGame() != null && game.getCurrentGame().getGameDate() != null
+                            ? game.getCurrentGame().getGameDate().minusYears(1) : null);
+            card.add(Cards.prose(LanguageModLoader.format("floodlit_nights_line", Money.format(
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club, nights))), "text.secondary"))
+                    .colspan(2).left().width(UiTheme.size("text.wrap.narrow")).padLeft(UiTheme.space("lg")).row();
+        }
     }
 
     /** WHY-01b: the mood and its last causes, the place against the target, how far the next warning is. */
