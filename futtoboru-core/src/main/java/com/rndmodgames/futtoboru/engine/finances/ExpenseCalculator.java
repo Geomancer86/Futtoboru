@@ -139,6 +139,17 @@ public class ExpenseCalculator {
         if (agreedPence != null) {
             staff[0] = BigDecimal.valueOf(agreedPence).divide(BigDecimal.valueOf(240), 4, RoundingMode.HALF_UP);
         }
+        // MGR-09: the coaching staff it engaged are paid the wages agreed, on top
+        if (game != null && game.getCurrentGame() != null) {
+            for (String post : com.rndmodgames.futtoboru.engine.jobs.StaffPosts.POSTS) {
+                Integer pence = game.getCurrentGame().getTrainerWages()
+                        .get(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.wageKey(club, post));
+                if (pence != null) {
+                    staff[0] = staff[0].add(BigDecimal.valueOf(pence).divide(BigDecimal.valueOf(240), 4,
+                            RoundingMode.HALF_UP));
+                }
+            }
+        }
         BigDecimal admin = calculateAdministrativeExpenses(rules, rosterSize, monthlyRandom);
         BigDecimal[] other = calculateOtherExpenses(rules, monthlyRandom);
         BigDecimal staffWages = staff[0].add(staff[1]);

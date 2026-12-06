@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1994,
+  "next": 1998,
   "ids": {
     "continent": {
       "africa": 38,
@@ -232,7 +232,11 @@
       "club-owner": 907,
       "trainer": 1002,
       "secretary": 1003,
-      "committee-member": 1004
+      "committee-member": 1004,
+      "coach": 1994,
+      "physio": 1995,
+      "chief-scout": 1996,
+      "assistant-manager": 1997
     },
     "occupation": {
       "spinner": 281,

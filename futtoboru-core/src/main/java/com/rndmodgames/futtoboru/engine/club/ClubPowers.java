@@ -46,6 +46,11 @@ public final class ClubPowers {
         return RoleTitles.roles(game);
     }
 
+    /** MGR-09: @return the ladder of the loaded packs (its staff posts and their dates) */
+    public static Ladder ladder() {
+        return RoleTitles.ladder();
+    }
+
     /** @return who decides the power at the club on the date, as these roles give its holder */
     public static Decision decide(ClubRoles roles, Club club, String power, LocalDate date) {
         String holder = club == null || date == null ? null : roles.holderOf(club, power, date);

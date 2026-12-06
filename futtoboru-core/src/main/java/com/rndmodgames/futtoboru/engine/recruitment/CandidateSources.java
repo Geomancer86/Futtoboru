@@ -175,13 +175,21 @@ public final class CandidateSources {
         }
     }
 
+    /**
+     * MGR-09: the chance a letter comes from beyond the club's own pool: {@link #LETTER_ELSEWHERE}, widened by a chief
+     * scout (the same draw, so a club without one is as before)
+     */
+    public static double elsewhereChance(SaveGame game, Club club) {
+        return Math.min(1, LETTER_ELSEWHERE * com.rndmodgames.futtoboru.engine.jobs.StaffPosts.reachFactor(game, club));
+    }
+
     /** the club's own pool, else (now and then) a region the secretary knows or a Scottish one */
     private static String letterRegion(SaveGame game, Club club, RandomSource rng) {
         PoolRegion own = CandidatePools.regionOf(club);
         double u = rng.nextDouble();
         double v = rng.nextDouble();
         int pick = rng.nextInt(1 << 16);
-        if (own != null && u >= LETTER_ELSEWHERE) {
+        if (own != null && u >= elsewhereChance(game, club)) {
             return own.dataId();
         }
         List<String> regions = new ArrayList<>();

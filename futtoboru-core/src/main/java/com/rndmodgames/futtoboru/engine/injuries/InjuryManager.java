@@ -84,6 +84,8 @@ public final class InjuryManager {
             // G-09: the club's trainer takes a little off (rubbing down and care; nothing off at the lowest skill)
             days = com.rndmodgames.futtoboru.engine.training.Training.recoveryDays(game, club, days,
                     com.rndmodgames.futtoboru.engine.training.TrainingRules.of(DatabaseLoader.getInstance()));
+            // MGR-09: a physio takes more off (no physio: nothing moves)
+            days = com.rndmodgames.futtoboru.engine.jobs.StaffPosts.physioDays(game, club, days);
             days = Constitution.scaleDays(p, days); // VH-3a: a delicate man takes longer, a hardy one less
             i.setDaysOut(days); // S-02: the match's record says the days he is really out (as the letter does)
             if (days > 0) {

@@ -159,6 +159,7 @@ public class TrainingScreenTable extends VisTable {
         }
         trainerPost(body, current, club);
         market(body, current);
+        StaffPostsCard.add(body, current, club, this, this::updateDynamicComponents); // MGR-09: the coaching staff
 
         plan(body, club, training, rules, year);
         individual(body, current, club, rules);

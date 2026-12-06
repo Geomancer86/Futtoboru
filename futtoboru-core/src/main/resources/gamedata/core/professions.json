@@ -53,5 +53,25 @@
     "id": "committee-member",
     "name": "Committee Member",
     "playerSelectable": false
+  },
+  {
+    "id": "coach",
+    "name": "Coach",
+    "playerSelectable": false
+  },
+  {
+    "id": "physio",
+    "name": "Physio",
+    "playerSelectable": false
+  },
+  {
+    "id": "chief-scout",
+    "name": "Chief scout",
+    "playerSelectable": false
+  },
+  {
+    "id": "assistant-manager",
+    "name": "Assistant manager",
+    "playerSelectable": false
   }
 ]
