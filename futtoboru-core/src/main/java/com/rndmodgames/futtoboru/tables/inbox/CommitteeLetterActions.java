@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.inbox;
 
+import java.util.List;
+
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -7,6 +9,8 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.era.Committee;
+import com.rndmodgames.futtoboru.engine.era.Council;
+import com.rndmodgames.futtoboru.engine.era.Seat;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.player.Cards;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -14,7 +18,7 @@ import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * GB-2: under the League's invitation, Stand / Decline; under a committee question, one button per answer with what
+ * GB-2 and GB-3 (the FA council, the same actions with the council's words): under the League's invitation, Stand / Decline; under a committee question, one button per answer with what
  * it moves (Safety, Spectacle, Solvency, Fairness, Standing) as the why line. Once answered, the answer in words.
  */
 public final class CommitteeLetterActions {
@@ -29,36 +33,45 @@ public final class CommitteeLetterActions {
     private CommitteeLetterActions() {
     }
 
-    /** @return the actions of this letter, or null when it is not a committee letter */
+    /** GB-2 and GB-3: the seats whose letters carry these actions. */
+    static final List<Seat> SEATS = List.of(Committee.LEAGUE, Council.FA);
+
+    /** @return the actions of this letter, or null when it is not a committee or council letter */
     public static VisTable of(SaveGame game, Message letter, Runnable refresh) {
-        Integer year = Committee.inviteYear(letter);
         if (game == null || letter == null) {
             return null;
         }
-        if (year != null) {
-            return invite(game, letter, year, refresh);
+        for (Seat seat : SEATS) {
+            if (!seat.owns(letter)) {
+                continue;
+            }
+            Integer year = seat.inviteYear(letter);
+            if (year != null) {
+                return invite(seat, game, letter, year, refresh);
+            }
+            Committee.Asked asked = seat.ofLetter(game, letter);
+            return asked == null ? null : question(seat, game, letter, asked, refresh);
         }
-        Committee.Asked asked = Committee.ofLetter(game, letter);
-        return asked == null ? null : question(game, letter, asked, refresh);
+        return null;
     }
 
-    private static VisTable invite(SaveGame game, Message letter, int year, Runnable refresh) {
+    private static VisTable invite(Seat seat, SaveGame game, Message letter, int year, Runnable refresh) {
         VisTable t = new VisTable(true);
         t.setName(TABLE_NAME);
-        if (Committee.answeredInvite(game, year)) {
-            done(t, LanguageModLoader.getValue(Committee.standing(game, year) ? "committee_invite_stood"
-                    : "committee_invite_declined"));
+        if (seat.answeredInvite(game, year)) {
+            done(t, LanguageModLoader.getValue(seat.prefix() + (seat.standing(game, year) ? "_invite_stood"
+                    : "_invite_declined")));
             return t;
         }
         for (boolean yes : new boolean[] { true, false }) {
-            String label = yes ? LanguageModLoader.getValue("committee_stand")
-                    : LanguageModLoader.getValue("committee_decline");
+            String label = yes ? LanguageModLoader.getValue(seat.prefix() + "_stand")
+                    : LanguageModLoader.getValue(seat.prefix() + "_decline");
             VisTextButton b = new VisTextButton(label);
             b.setName(INVITE_NAME + (yes ? "stand" : "decline"));
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    if (Committee.stand(game, year, yes)) {
+                    if (seat.stand(game, year, yes)) {
                         letter.setIsRead(true);
                     }
                     if (refresh != null) {
@@ -71,29 +84,30 @@ public final class CommitteeLetterActions {
         return t;
     }
 
-    private static VisTable question(SaveGame game, Message letter, Committee.Asked asked, Runnable refresh) {
+    private static VisTable question(Seat seat, SaveGame game, Message letter, Committee.Asked asked,
+            Runnable refresh) {
         VisTable t = new VisTable(true);
         t.setName(TABLE_NAME);
         String qid = asked.question().id();
-        String given = Committee.answer(game, asked.season(), qid);
+        String given = seat.answer(game, asked.season(), qid);
         if (given != null) {
-            String answerKey = "committee_q_" + qid + "_" + given;
-            done(t, LanguageModLoader.format("committee_answered", LanguageModLoader.getValue(answerKey)));
+            String answerKey = seat.prefix() + "_q_" + qid + "_" + given;
+            done(t, LanguageModLoader.format(seat.prefix() + "_answered", LanguageModLoader.getValue(answerKey)));
             return t;
         }
-        if (!Committee.seated(game)) {
-            done(t, LanguageModLoader.getValue("committee_not_seated"));
+        if (!seat.seated(game)) {
+            done(t, LanguageModLoader.getValue(seat.prefix() + "_not_seated"));
             return t;
         }
         float w = UiTheme.size("col.wide") * 2;
         for (Committee.Option o : asked.question().options()) {
             VisTable row = new VisTable(true);
-            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(o.labelKey(qid)));
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(seat.labelKey(qid, o)));
             b.setName(ANSWER_NAME + o.id());
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    if (Committee.answer(game, asked.season(), qid, o.id())) {
+                    if (seat.answer(game, asked.season(), qid, o.id())) {
                         letter.setIsRead(true);
                     }
                     if (refresh != null) {

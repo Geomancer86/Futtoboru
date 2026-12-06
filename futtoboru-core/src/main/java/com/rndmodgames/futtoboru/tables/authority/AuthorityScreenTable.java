@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.era.Committee;
+import com.rndmodgames.futtoboru.engine.era.Council;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
@@ -301,6 +302,18 @@ public class AuthorityScreenTable extends VisTable {
             t.add(new WrapLabel(LanguageModLoader.format("gb_committee_none", bodyName(Committee.BODY),
                     Committee.threshold()))).row();
         }
+        // GB-3: the FA council (the Association route) and the county FA rung below it (ceremonial, D64-8)
+        Integer council = Council.FA.since(currentGame);
+        if (council != null) {
+            t.add(new WrapLabel(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
+        } else {
+            t.add(new WrapLabel(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
+                    Council.FA.bar(currentGame)))).row();
+        }
+        Integer county = Council.countySince(currentGame);
+        if (county != null) {
+            t.add(CompetitionUi.dim(LanguageModLoader.format("gb_county_seat", county))).row();
+        }
         t.add(CompetitionUi.dim(LanguageModLoader.format("gb_offices_count", Committee.offices(currentGame).size(),
                 Committee.MAX_OFFICES))).row();
         for (Committee.Index i : Committee.Index.values()) {
@@ -319,6 +332,18 @@ public class AuthorityScreenTable extends VisTable {
                 names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
             }
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year,
+                    names.toString())));
+            t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
+        }
+        int councilYear = today == null || council == null ? 0
+                : Council.FA.lastElection(currentGame, today.getYear());
+        if (councilYear > 0) { // GB-3: the club men on the council, while he sits there
+            StringBuilder names = new StringBuilder();
+            for (Long id : Council.FA.members(currentGame, councilYear)) {
+                Club c = currentGame.getClubById(id);
+                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
+            }
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
                     names.toString())));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xs")).row();
         }
