@@ -19,3 +19,7 @@ No new clubs: all 20 ids exist (Quilmes = quilmes-cricket-club, Estudiantes = es
 
 ## Left
 Squads and Primera B are RP-09 / RP-10. The 1966 Argentine club calendar has no printed no-match day.
+
+## Fold (RP-08, 2026-12-06)
+- `incoming/RP-08/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

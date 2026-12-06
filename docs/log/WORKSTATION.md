@@ -1710,3 +1710,4 @@
 - 2026-12-06 · MERGE (research) · R-921 (Colombia 1976-77, Ecuador 1977), R-922 (Peru 1978 complete, Peru/Uruguay 1979), R-923 (Rio/SP 1978, Chile 1979), R-924 (Col/Ecu 1978, Mexico 1978-79). CLAIM R-925..R-927.
 - 2026-12-06 · PLAN (research) · producer: research lanes to help the 1965 era; LATAM expansion stops after R-925/926/928; queued RP-08, RP-01, RP-06 (RESEARCH_PLAN_1965 strength inputs), then RES-PACK-A, R-ARG-GOLD, RP-02 (BOARD research-PM cards).
 - 2026-12-06 · PLAN (research) · 1965 dev loop order: RP-08, RP-02 (+RP-04), RP-06, RP-01, League Cup/Charity Shield, RES-PACK-A, R-ARG-GOLD; MANAGER_CAREER research on a spare lane.
+- 2026-12-06 · MERGE (research) · R-925..R-928 (last LATAM batches to 1982), RP-08 (Argentina 1966; argentina.csv to 1966). 1965 era lanes: RP-02, RP-06, RP-04.

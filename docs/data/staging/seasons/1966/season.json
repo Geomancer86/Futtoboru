@@ -16,7 +16,8 @@
     "venezuela",
     "ecuador",
     "uruguay",
-    "paraguay"
+    "paraguay",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -242,6 +243,31 @@
           "https://www.rsssf.org/tablesp/para66.html"
         ],
         "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg66.html",
+          "notes": "First match printed 1966-03-06. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-08",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg66.html",
+          "notes": "Last match printed within 1966: 1966-12-08 (Argentinos Juniors v Estudiantes, a Thursday; es Wikipedia gives the season end as 6 December). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg66.html"
+        ],
+        "notes": "Matches mostly on Sundays, with some Wednesday, Thursday, Friday and Saturday dates printed; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
     }
@@ -501,6 +527,38 @@
         "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
       ],
       "notes": "R-914: champion Bolivar, runner-up 31 de Octubre (es Wikipedia \"Campeonato Boliviano de Futbol\", section \"Primera Division COPA SIMON BOLIVAR (1960 - 1976)\", three columns Temporada/Campeon/Subcampeon). No table, participants or results printed. Names matched to existing records by printed name and city."
+    },
+    {
+      "id": "argentine-primera-division-1966",
+      "competition": "argentine-primera-division",
+      "name": "1966 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "colon-santa-fe",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "quilmes-cricket-club",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg66.html",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)"
+      ],
+      "notes": "RP-08: 20 clubs, 38 rounds, 380 rows, none without goals; Racing Club champions; no club relegated (averages relegation annulled after round 37). Table equals rows for every club. Chacarita v Quilmes (round 30) abandoned at 0-0 after 21 minutes, completed 5 Oct, final score kept."
     }
   ]
 }
