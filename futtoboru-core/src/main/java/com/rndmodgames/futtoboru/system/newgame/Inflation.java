@@ -136,7 +136,7 @@ public final class Inflation {
         String money = currency != null ? currency : DEFAULT_CURRENCY;
         String country = countryOf(t, money);
         int startSeason = ContractCalendar.seasonOf(start);
-        double base = t.level(country, LocalDate.of(baseYear, 1, 1), money);
+        double base = t.level(country, LocalDate.of(baseYear, 1, 1), money); // SEASON-WINDOW-OK: a price index is kept by calendar year (1 January anchor), not a season window
         double atStart = t.level(country, seasonDay(startSeason), money);
         if (!(base > 0) || !(atStart > 0)) {
             return 1.0;
@@ -163,7 +163,7 @@ public final class Inflation {
     }
 
     private static LocalDate seasonDay(int season) {
-        return LocalDate.of(season, 1, 1);
+        return LocalDate.of(season, 1, 1); // SEASON-WINDOW-OK: a price index is kept by calendar year (1 January anchor), not a season window
     }
 
     private static BigDecimal round(double v) {

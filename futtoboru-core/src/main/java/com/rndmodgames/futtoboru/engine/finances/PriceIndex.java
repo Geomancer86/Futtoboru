@@ -106,7 +106,7 @@ public final class PriceIndex {
 
         /** @return the price level of {@code country} on 1 January of {@code year}, in its records' own money */
         public double level(String country, int year) {
-            return level(country, LocalDate.of(year, 1, 1), null);
+            return level(country, LocalDate.of(year, 1, 1), null); // SEASON-WINDOW-OK: a price index is kept by calendar year (1 January anchor), not a season window
         }
 
         /**
