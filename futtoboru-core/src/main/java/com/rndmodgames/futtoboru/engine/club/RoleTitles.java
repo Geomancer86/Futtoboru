@@ -87,7 +87,8 @@ public final class RoleTitles {
                 RandomSource.seeded(seed));
     }
 
-    private static synchronized Ladder ladder() {
+    /** @return the ladder of the loaded packs (parsed once per loaded data; MGR-10: the New Game card) */
+    static synchronized Ladder ladder() {
         DatabaseLoader loader = DatabaseLoader.getInstance();
         GameData data = loader != null ? loader.getGameData() : null;
         if (data == null) {

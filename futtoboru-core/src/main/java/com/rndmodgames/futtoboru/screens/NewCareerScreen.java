@@ -1759,6 +1759,16 @@ public class NewCareerScreen implements Screen {
                 ? backgroundName(choices.profession()) : null);
         summaryRow("newcareer_sum_club", !started ? null : choices.club() != null ? choices.club().getName()
                 : text("newcareer_sum_unattached"));
+        // MGR-10 (D73): the post the club's rung on the start day gives him, and its powers in words
+        com.rndmodgames.futtoboru.engine.club.StartPost.Card post = started && !unattached
+                ? builder.startPost(choices) : null;
+        if (post != null) {
+            summaryRow("mgr10_sum_post", post.title());
+            Label line = new WrapLabel(post.line(), skin.smallDimStyle);
+            line.setName("start-post-line");
+            line.setWrap(true);
+            summary.add(line).colspan(2).growX().minWidth(UiTheme.space("none")).left().row();
+        }
         skin.shell(summary);
     }
 
