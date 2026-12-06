@@ -262,20 +262,7 @@ public final class Leagues {
         return comparable && levelOf(game, from) > levelOf(game, to);
     }
 
-    // ------------------------------------------------------------------------------------------ F1/F5 (UI until C2-05b)
-
-    /**
-     * @return the Football League: the top of {@link #ENGLAND_FL} ({@link #topOf}). C2-05a: engine code asks
-     *         {@link #topOf}; this stays for UI/tables code until C2-05b.
-     */
-    public static League footballLeague(SaveGame game) {
-        return topOf(game, ENGLAND_FL);
-    }
-
-    /** @return true when the league is the Football League ({@link #footballLeague}) */
-    public static boolean isFootballLeague(SaveGame game, League league) {
-        return isTopOf(game, league, ENGLAND_FL);
-    }
+    // ------------------------------------------------------------------------------------------ membership (C2-05b)
 
     /** @return true when the league lists the club (by id) */
     public static boolean lists(League league, Club club) {
@@ -310,24 +297,6 @@ public final class Leagues {
         return null;
     }
 
-    /** @return true when the club is a member of the Football League (by id, not "any league"); UI until C2-05b */
-    public static boolean inFootballLeague(SaveGame game, Club club) {
-        return lists(footballLeague(game), club);
-    }
-
-    /**
-     * CARRY-92: true when the league is a division of the Football League (C2-05a: of the {@link #ENGLAND_FL}
-     * pyramid: the League, the Second Division, the Third Division sections). UI until C2-05b.
-     */
-    public static boolean isFootballLeagueDivision(SaveGame game, League league) {
-        return ENGLAND_FL.equals(pyramidOf(game, league));
-    }
-
-    /** CARRY-92: true when the club plays in a division of the Football League; UI until C2-05b. */
-    public static boolean inFootballLeagueDivision(SaveGame game, Club club) {
-        return inPyramid(game, club, ENGLAND_FL);
-    }
-
     /**
      * ALL-01e: the league the club plays in when it is not its pyramid's top division of {@code pyramidId} (the
      * Alliance, the Second Division), or null for a club of that top division or a club in no league.
@@ -335,16 +304,6 @@ public final class Leagues {
     public static League otherLeagueOf(SaveGame game, Club club, String pyramidId) {
         League l = of(game, club);
         return l != null && !isTopOf(game, l, pyramidId) ? l : null;
-    }
-
-    /** ALL-01e: {@link #otherLeagueOf(SaveGame, Club, String)} of England's pyramid; UI until C2-05b. */
-    public static League otherLeagueOf(SaveGame game, Club club) {
-        return otherLeagueOf(game, club, ENGLAND_FL);
-    }
-
-    /** @return true when the Football League has its clubs (it is formed); UI until C2-05b */
-    public static boolean footballLeagueFormed(SaveGame game) {
-        return formed(game, ENGLAND_FL);
     }
 
     // ------------------------------------------------------------------------------------------ the one-league rule
@@ -468,7 +427,7 @@ public final class Leagues {
 
     /**
      * @return the league whose matches carry this competition id; null for none. A league match saved before
-     *         ALL-01a has no competition id: it is the Football League's ({@link #footballLeague}).
+     *         ALL-01a has no competition id: it is the Football League's ({@link #topOf} of {@link #ENGLAND_FL}).
      */
     public static League ofMatchCompetition(SaveGame game, Long competitionId) {
         if (competitionId == null) {

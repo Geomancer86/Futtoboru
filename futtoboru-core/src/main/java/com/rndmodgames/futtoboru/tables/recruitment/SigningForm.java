@@ -42,6 +42,8 @@ public final class SigningForm {
     static final int EXPENSES_STEP = 6;
     /** a counter-offer: the rival's wage and this many shillings more */
     static final int COUNTER_OVER = 2;
+    /** TRF-08: actor name of the signing-on limit line */
+    public static final String SIGNING_ON_CAP = "signing-on-cap";
 
     /** BUG-05: the last answer to each counter-offer (shown on the row; not saved) */
     private static final java.util.Map<Long, String> ANSWERS = new java.util.HashMap<>();
@@ -131,9 +133,19 @@ public final class SigningForm {
             VisLabel signingOn = new WrapLabel(LanguageModLoader.format("signing_form_signing_on", termsMoney(draft.getSigningOnPence())));
             com.rndmodgames.futtoboru.ui.UiTooltips.term(signingOn, "signing_form_signing_on"); // QOL-06
             t.add(signingOn).left();
-            t.add(button(text("signing_less"), () -> Signings.stepSigningOn(draft, -SIGNING_ON_STEP), refresh)).left();
-            t.add(button(text("signing_more"), () -> Signings.stepSigningOn(draft, SIGNING_ON_STEP), refresh)).left()
+            java.time.LocalDate day = today.toLocalDate();
+            t.add(button(text("signing_less"), () -> Signings.stepSigningOn(draft, -SIGNING_ON_STEP, club, day), refresh)).left();
+            t.add(button(text("signing_more"), () -> Signings.stepSigningOn(draft, SIGNING_ON_STEP, club, day), refresh)).left()
                     .colspan(2).row();
+            // TRF-08: the signing-on limit of the club's market (or that there is none), when the term exists
+            String signOnCap = com.rndmodgames.futtoboru.engine.recruitment.TransferTerms.capLine(club, day);
+            if (signOnCap != null) {
+                VisLabel capOn = new WrapLabel(signOnCap);
+                capOn.setName(SIGNING_ON_CAP);
+                capOn.setWrap(true);
+                capOn.setColor(UiTheme.color("text.secondary"));
+                t.add(capOn).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+            }
             help(t, "rec_read_help_signing_on");
         } else {
             t.add(new WrapLabel(LanguageModLoader.format("signing_form_expenses", termsMoney(draft.getExpensesPence()))))

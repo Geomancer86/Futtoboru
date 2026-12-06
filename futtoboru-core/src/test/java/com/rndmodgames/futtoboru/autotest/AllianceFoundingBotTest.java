@@ -57,7 +57,7 @@ class AllianceFoundingBotTest extends BaseTest {
         int n = alliance.getLeagueClubs().size();
         assertTrue(n >= 6 && n <= 12, n + " clubs");
         for (Club c : alliance.getLeagueClubs()) {
-            assertFalse(Leagues.inFootballLeague(g, c), c.getName() + " is in the League");
+            assertFalse(Leagues.lists(Leagues.topOf(g, Leagues.ENGLAND_FL), c), c.getName() + " is in the League");
         }
         assertTrue(Leagues.inTwoLeagues(g).isEmpty(), "a club in two leagues");
 

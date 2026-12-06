@@ -675,7 +675,7 @@ public class GameData {
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
                 "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
-                "enums:foreign_count", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -3182,6 +3182,14 @@ public class GameData {
         if (v.has("contractYears") && v.get("contractYears").isLong()
                 && (v.getLong("contractYears") < 1 || v.getLong("contractYears") > 5)) {
             report.error(where + ".contractYears", "must be from 1 to 5"); // TRF-04
+        }
+        // TRF-08: the signing-on limit in pounds (0 = no limit) and the man's share of a fee (0-1)
+        if (v.has("signingOnMax") && v.get("signingOnMax").isNumber() && v.getDouble("signingOnMax") < 0) {
+            report.error(where + ".signingOnMax", "must not be negative");
+        }
+        if (v.has("playerShare") && v.get("playerShare").isNumber()
+                && (v.getDouble("playerShare") < 0 || v.getDouble("playerShare") > 1)) {
+            report.error(where + ".playerShare", "must be from 0 to 1");
         }
         String deadline = v.getString("deadline", null);
         if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {

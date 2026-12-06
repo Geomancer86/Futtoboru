@@ -173,7 +173,7 @@ class Carry91RolloverTests extends BaseTest {
                 .startingCountry(england).profession(db.getProfessionByDataId(Profession.SECRETARY))
                 .club(db.getClubByDataId("preston-north-end")).seed(1889L));
         // the League's script forms it a few days in: walk the career until it is there
-        for (int day = 0; day < 120 && Leagues.footballLeague(g) == null; day++) {
+        for (int day = 0; day < 120 && Leagues.topOf(g, Leagues.ENGLAND_FL) == null; day++) {
             for (com.rndmodgames.futtoboru.data.Message m : g.getAllMessages()) {
                 if (m != null && Boolean.TRUE.equals(m.getIsMandatory())) {
                     m.setIsRead(true);
@@ -189,7 +189,7 @@ class Carry91RolloverTests extends BaseTest {
     @Test
     void theSeptemberLevyChargesTheCarriedLeague() {
         SaveGame g = career1889();
-        League fl = Leagues.footballLeague(g);
+        League fl = Leagues.topOf(g, Leagues.ENGLAND_FL);
         assertNotNull(fl, "the Football League formed by " + g.getGameDate());
         Club mine = g.getCurrentClub();
         assertTrue(fl.getLeagueClubs().stream().anyMatch(c -> c.getId().equals(mine.getId())), "Preston is a member");
