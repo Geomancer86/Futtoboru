@@ -1662,3 +1662,5 @@
 - 2026-12-05 · CLAIM · QOL-DESK, GB-3 · WS PM (D69 queue)
 
 - 2026-12-05 · DONE · ELECT-92 · merged (1892 expansion campaign player + AI; brief had asked Historical to force the real lists, reverted before merge: D17, game vote decides in every mode; numbers D30; League1892CareerBotTest slow, watch Jenkins). Season 4 release notes updated
+
+- 2026-12-05 · DONE · ES-ELECT92 · merged (usted register). FIX-RED479/479b (other WS session) fixed tu-register strings from ES-LEVERS/SCOT-PRO, thanks. CLAIM · PROMO-91 (promote R-859..861 into season-1891-92)
