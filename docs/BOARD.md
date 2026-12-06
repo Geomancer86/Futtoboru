@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| W65-05 (D73, WORLD_1965): foreign/leagues.json manifest, Argentina byte-identical | WORKSTATION | `ws/W65-05` | 2026-12-06 |
 | W65-01 (D73, WORLD_1965): countries v2 schema | WORKSTATION | `ws/W65-01` | 2026-12-06 |
-| ER65-01 (D72/D73, ERA_RULES_1946_1966): scoped era reads (country + competition family), MatchInjuries scoped | WORKSTATION | `ws/ER65-01` | 2026-12-06 |
 | C2-01 (D73, COMPETITIONS_V2): pyramids/format/qualification schema + loader + validator, no behaviour | WORKSTATION | `ws/C2-01` | 2026-12-06 |
 | LD-01 (D73, LEAGUE_DETAIL): Detail vocabulary + presets.json + validator | WORKSTATION | `ws/LD-01` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
@@ -28,7 +28,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| W65-05 | foreign/leagues.json manifest, Argentina migrated byte-identical | Sonnet | WORLD_1965 |
+| ER65-01b | goal-nets event scope covers the FA Cup (and other cups that used nets), then scope the ECS pitch read + EraRules.goalNets/refereeOnField helpers; competitions.json record for football-league-second (country, family) | Sonnet | ER65-01 merge note |
 | ECO-01 | currencies.json + loader + dated currencies on countries | Sonnet | ECONOMY_1965 |
 | C2-02 | competitions parity harness 1888-1900, 1919-26 (slow tier) | Sonnet | COMPETITIONS_V2 |
 | W65-03 | FIFA + confederations as bodies | Sonnet | WORLD_1965 |
