@@ -274,6 +274,8 @@ public class SaveGame implements Serializable {
 
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
+    /** TRF-07: men lent between clubs from 1966-67 (engine/recruitment/Loans), kept after the return. Optional. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.Loan> loans = new ArrayList<>();
     /** SCOT-PRO: men sent north to lure a Scot south before 1893 (engine/recruitment/ScotchProfessors). Optional. */
     private List<com.rndmodgames.futtoboru.data.recruitment.ScotchApproach> scotchApproaches = new ArrayList<>();
     /** ARG-PLAY-3: "amateurismo marron" cases: money or a job slipped to a man under an amateur body. Optional. */
@@ -834,6 +836,14 @@ public class SaveGame implements Serializable {
             scotchApproaches = new ArrayList<>();
         }
         return scotchApproaches;
+    }
+
+    /** TRF-07: @return the loans, running and returned (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Loan> getLoans() {
+        if (loans == null) {
+            loans = new ArrayList<>();
+        }
+        return loans;
     }
 
     /** @return the close-season approaches (never null) */

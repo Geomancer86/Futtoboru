@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.tables.recruitment;
 import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -103,6 +104,22 @@ public class CandidatesScreenTable extends VisTable {
         if (currentClub == null || save == null || data == null || data.getPools().isEmpty()) {
             this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
+        }
+        // TRF-07: once the club's league allows loans (1966-67 on) the screen has two tabs, Candidates and Loans
+        LocalDate onDay = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        if (onDay != null && com.rndmodgames.futtoboru.engine.recruitment.Loans.cap(save, currentClub, onDay) > 0) {
+            this.add(tabs()).left().padBottom(UiTheme.space("sm")).row();
+            if (loansTab) {
+                VisLabel heading = new WrapLabel(LanguageModLoader.format("trf07_title", currentClub.getName()));
+                heading.setFontScale(UiTheme.fontScale("heading"));
+                this.add(heading).left().row();
+                this.add(LoansCard.card(save, currentClub, Futtoboru.randomOf(game), this::updateDynamicComponents))
+                        .grow().left().top().row();
+                this.align(Align.top);
+                return;
+            }
+        } else {
+            loansTab = false;
         }
         // BUG-07a: the screen only reads; the posts and pools are set up when the career is built (JobManager)
         // ARG-POOL: the regions this career builds (the Argentine ones only with Argentina)
@@ -292,6 +309,41 @@ public class CandidatesScreenTable extends VisTable {
         scroll.invalidateHierarchy(); // PT-E05: the content was refilled, the pane measures it again
         scroll.layout();
         this.align(Align.top);
+    }
+
+    /** TRF-07: the Loans tab is open (only while the club's league allows loans) */
+    private boolean loansTab;
+
+    /** TRF-07: the names of the two tab buttons (tests). */
+    public static final String TAB_CANDIDATES = "trf07-tab-candidates";
+    public static final String TAB_LOANS = "trf07-tab-loans";
+
+    /** TRF-07: open the Loans tab (true) or the candidate pools (false). */
+    public void showLoans(boolean loans) {
+        this.loansTab = loans;
+    }
+
+    private VisTable tabs() {
+        VisTable bar = new VisTable(true);
+        bar.add(tab(TAB_CANDIDATES, "trf07_tab_candidates", false)).left();
+        bar.add(tab(TAB_LOANS, "trf07_tab_loans", true)).left();
+        return bar;
+    }
+
+    private VisTextButton tab(String name, String key, boolean loans) {
+        VisTextButton b = new VisTextButton(text(key));
+        b.setName(name);
+        b.setDisabled(loansTab == loans); // the open tab is the one that cannot be pressed
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!b.isDisabled()) {
+                    loansTab = loans;
+                    updateDynamicComponents();
+                }
+            }
+        });
+        return b;
     }
 
     private void openShortlist() {

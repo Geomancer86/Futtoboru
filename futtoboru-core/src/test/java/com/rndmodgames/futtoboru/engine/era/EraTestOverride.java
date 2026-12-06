@@ -50,6 +50,23 @@ public final class EraTestOverride {
         EraRules.testLoaded = EraProfile.parse(base, List.of(events, extra));
     }
 
+    /**
+     * TRF-07: from {@code effective} (ISO date) on, the Football League (and its family) allows {@code perSeason}
+     * loans; with {@code deadline} (MM-DD, or null) also a transfer deadline.
+     */
+    public static void loans(int perSeason, String effective, String deadline) {
+        String base = read("gamedata/core/era/baseline.json");
+        String events = read("gamedata/core/era/events.json");
+        String effects = "{\"param\":\"league.loansPerSeason\",\"op\":\"set\",\"value\":" + perSeason + "}"
+                + (deadline != null ? ",{\"param\":\"league.transferDeadline\",\"op\":\"set\",\"value\":\"" + deadline
+                        + "\"}" : "");
+        String extra = "[{\"id\":\"test-trf-07\",\"kind\":\"authority\",\"authority\":\"football-league\","
+                + "\"announced\":\"" + effective + "\",\"effective\":\"" + effective + "\",\"scope\":"
+                + "{\"competitions\":[\"football-league\"]},\"effects\":[" + effects + "],"
+                + "\"message\":{\"key\":\"era.test-trf-07\"}}]";
+        EraRules.testLoaded = EraProfile.parse(base, List.of(events, extra));
+    }
+
     /** Back to the shipped era data. */
     public static void clear() {
         EraRules.testLoaded = null;

@@ -166,6 +166,11 @@ public class PlayerContract implements Serializable {
      * to offers (null = not listed; optional in saves)
      */
     private Boolean transferListed;
+    /**
+     * TRF-07: while he is on loan, the club that lent him (his engagement travels with him to the borrower, who pays
+     * his wage, and comes back at the season's end); null when he is at his own club. Optional in saves.
+     */
+    private Long loanFrom;
     /** TRF-05: the fee his club asks for a listed man, in pence (null = none) */
     private Integer listedFeePence;
     /** TRF-05: the day the tribunal hears his appeal against the fee (null = no appeal) */
@@ -825,6 +830,20 @@ public class PlayerContract implements Serializable {
         refusalShillings = null;
         refusalClub = null;
         offeredSeasons = null;
+    }
+
+    /** TRF-07: the club that lent him, or null when he is not on loan. */
+    public Long getLoanFrom() {
+        return loanFrom;
+    }
+
+    public void setLoanFrom(Long loanFrom) {
+        this.loanFrom = loanFrom;
+    }
+
+    /** TRF-07: true while he is on loan from another club. */
+    public boolean isOnLoan() {
+        return loanFrom != null;
     }
 
     public boolean isTransferListed() {
