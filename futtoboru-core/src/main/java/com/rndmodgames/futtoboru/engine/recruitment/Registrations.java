@@ -277,6 +277,11 @@ public final class Registrations {
                 ok = false;
                 why = COUNCIL_WHY_SPARE;
             }
+            if (ok && from != null && from.getPlayers().contains(p) && !club.getPlayers().contains(p)
+                    && !TransferGates.allowed(p, from, club, now.toLocalDate())) {
+                ok = false; // TRF-10: a move abroad the three gates refuse on the day is not registered
+                why = COUNCIL_WHY_GATE;
+            }
             if (ok) {
                 r.setStatus(Registration.APPROVED);
                 p.setRegistrationDue(null);
@@ -299,6 +304,8 @@ public final class Registrations {
     /** WHY-AUDIT: bundle keys of why the Council refuses its consent (a second registration; the old club cannot spare him). */
     public static final String COUNCIL_WHY_SECOND = "signing_council_why_second";
     public static final String COUNCIL_WHY_SPARE = "signing_council_why_spare";
+    /** TRF-10: the move abroad fails one of the three gates on the day */
+    public static final String COUNCIL_WHY_GATE = "trf10_council_why_gate";
 
     /** @param why null when the Council consented, else one of the {@code COUNCIL_WHY_*} keys */
     public static void councilLetter(SaveGame game, Club club, Club from, Player p, String why, LocalDateTime now) {

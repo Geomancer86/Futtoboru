@@ -36,6 +36,10 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * <p>
  * TRF-08: {@code signingOnMax} (pounds; absent = offers carry no signing-on term, 0 = no limit) and
  * {@code playerShare} (0-1, absent = 0: the man's share of a transfer fee), read by {@link TransferTerms}.
+ * <p>
+ * TRF-10: {@code exitAllowed} ({@code OPEN} / {@code AGE} with {@code exitAge} / {@code NONE}, absent = OPEN: may a man
+ * of this body sign abroad) and {@code outsideFifa} (absent = false: the body gives and takes no international
+ * clearance), read by {@link TransferGates}.
  */
 public final class TransferMarkets {
 
@@ -48,7 +52,8 @@ public final class TransferMarkets {
     public record Market(String id, String country, LocalDate from, String system, String amateur,
             String eraCompetition, String retainParam, String feeCapParam, String wageCapParam, double feeWeeks,
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
-            List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare) {
+            List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare,
+            String exitAllowed, Integer exitAge, boolean outsideFifa) {
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
@@ -176,7 +181,9 @@ public final class TransferMarkets {
                 str(f, "foreignImport") != null ? str(f, "foreignImport") : "OPEN", integer(f, "foreignYears"),
                 integer(f, "foreignQuota"), strs(f, "foreignCounts"), str(f, "confidence"),
                 integer(f, "contractYears") != null ? integer(f, "contractYears") : 1,
-                f.apply("signingOnMax") != null ? num(f, "signingOnMax") : null, num(f, "playerShare"));
+                f.apply("signingOnMax") != null ? num(f, "signingOnMax") : null, num(f, "playerShare"),
+                str(f, "exitAllowed") != null ? str(f, "exitAllowed") : "OPEN", integer(f, "exitAge"),
+                f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean());
     }
 
     private static String str(Function<String, JsonValue> f, String field) {

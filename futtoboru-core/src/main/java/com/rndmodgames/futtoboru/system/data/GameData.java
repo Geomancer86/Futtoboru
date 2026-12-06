@@ -212,6 +212,7 @@ public class GameData {
         ENUMS.put("amateur_status", new TreeSet<>(Arrays.asList("NONE", "STRICT", "STATE")));
         ENUMS.put("foreign_import", new TreeSet<>(Arrays.asList("OPEN", "RESIDENCY", "QUOTA", "CLOSED")));
         ENUMS.put("foreign_count", new TreeSet<>(Arrays.asList("citizen", "oriundo", "colonial", "home-nations")));
+        ENUMS.put("exit_allowed", new TreeSet<>(Arrays.asList("OPEN", "AGE", "NONE"))); // TRF-10
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         // REF-02 (same lists as tools/data/validate.py)
         ENUMS.put("official_role", new TreeSet<>(Arrays.asList("referee", "umpire", "linesman")));
@@ -686,7 +687,8 @@ public class GameData {
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
                 "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
-                "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
+                "exitAge", "int", "outsideFifa", "bool", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -3227,6 +3229,9 @@ public class GameData {
         if (v.has("playerShare") && v.get("playerShare").isNumber()
                 && (v.getDouble("playerShare") < 0 || v.getDouble("playerShare") > 1)) {
             report.error(where + ".playerShare", "must be from 0 to 1");
+        }
+        if ("AGE".equals(v.getString("exitAllowed", "")) != v.has("exitAge")) {
+            report.error(where + ".exitAge", "is given with AGE, and only then"); // TRF-10
         }
         String deadline = v.getString("deadline", null);
         if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {

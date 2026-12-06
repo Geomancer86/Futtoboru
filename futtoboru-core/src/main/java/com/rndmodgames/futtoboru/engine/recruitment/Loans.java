@@ -138,6 +138,9 @@ public final class Loans {
         if (!Objects.equals(ContractCalendar.countryOf(lender), ContractCalendar.countryOf(borrower))) {
             return "trf07_why_abroad";
         }
+        if (!TransferGates.allowed(p, lender, borrower, day)) {
+            return "trf10_loan_why_gate"; // TRF-10: the three gates (domestic loans pass without a read)
+        }
         if (ContractCalendar.isCloseSeason(borrower, day) || !day.isBefore(returnDay(lender, day))) {
             return "trf07_why_season";
         }
