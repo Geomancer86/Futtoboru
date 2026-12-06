@@ -287,7 +287,7 @@ public class NewCareerScreen implements Screen {
 
     /** the club stays when the background and country can still start there, else the first one (or none) */
     private void fitClub() {
-        List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
+        List<Club> clubs = builder.clubsFor(choices);
         if (clubs.isEmpty()) {
             choices.club(null);
         } else if (!unattached && (choices.club() == null || !clubs.contains(choices.club()))) {
@@ -1400,8 +1400,19 @@ public class NewCareerScreen implements Screen {
         }
 
         content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();
-        List<Club> clubs = builder.clubsFor(choices.profession(), choices.startingCountry());
+        List<Club> clubs = builder.clubsFor(choices);
+        // LD-05 (D73): a level the chosen world makes AI only offers no club; say why where the clubs would be
+        List<String> hidden = NewCareerBuilder.hasClub(choices.profession()) ? builder.hiddenWhy(choices) : List.of();
+        for (String why : hidden) {
+            Label aiOnly = new WrapLabel(why, skin.smallDimStyle);
+            aiOnly.setName("start-club-ai-only-why");
+            aiOnly.setWrap(true);
+            shareWidth(content.add(aiOnly), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
+        }
         if (clubs.isEmpty()) {
+            if (!hidden.isEmpty()) {
+                return;
+            }
             Label none = new WrapLabel(text("newcareer_no_club_background"), skin.dimStyle);
             none.setWrap(true);
             shareWidth(content.add(none), UiTheme.size("newcareer.content.w")).row();

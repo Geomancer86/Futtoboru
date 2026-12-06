@@ -44,7 +44,8 @@ def test_shipped_presets_validate():
 def test_historical_world_is_todays_world():
     tiers = {p["id"]: p for p in _shipped()}["tiers"]
     rows = {c["country"]: (c["detail"], c["playable"]) for c in tiers["countries"]}
-    assert rows == {"england": ("full", True), "scotland": ("full", False), "argentina": ("scores", False)}
+    assert rows == {"england": ("full", True), "scotland": ("full", False), "argentina": ("scores", False),
+                    "ireland": ("full", True), "wales": ("full", True)}
 
 
 def test_playable_needs_quick_or_full():

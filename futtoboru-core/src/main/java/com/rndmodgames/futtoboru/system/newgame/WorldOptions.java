@@ -191,6 +191,27 @@ public final class WorldOptions {
         }
     }
 
+    /** LD-05: the world key of the career's start country (data id); older saves have none */
+    public static final String START_COUNTRY = "startCountry";
+
+    /** LD-05: records the country the career starts in (the league-detail resolver's start country) */
+    public static void recordStartCountry(SaveGame game, String countryDataId) {
+        if (game == null) {
+            return;
+        }
+        if (countryDataId == null || countryDataId.isBlank()) {
+            game.getWorld().remove(START_COUNTRY);
+        } else {
+            game.getWorld().put(START_COUNTRY, countryDataId);
+        }
+    }
+
+    /** LD-05: the career's start country (data id), or null for a null game or a save from before LD-05 */
+    public static String startCountry(SaveGame game) {
+        String id = game != null ? game.getWorld().get(START_COUNTRY) : null;
+        return id == null || id.isBlank() ? null : id;
+    }
+
     /** LD-02: the game's league-detail preset id ({@link DetailPresets#TIERS} for a null game or an older save). */
     public static String leagueDetail(SaveGame game) {
         String id = game != null ? game.getWorld().get(LEAGUE_DETAIL) : null;
