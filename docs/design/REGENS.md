@@ -1,6 +1,6 @@
 # Regens: new men drawn from the record (design, analysis only)
 
-Status: **analysis and design, no build** (producer, 2026-12-06: "analysis and design for the random player
+Status: **designed and decided (D75), design only, no build** (producer, 2026-12-06: "analysis and design for the random player
 generator, to allow the usage of past databases, to create what they would be called regens on FM/CM; the option to
 have players touted the next X / believed to be better than Y; keep fresh the generator, and allow to reuse old
 databases/data; analysis for now, but needs to be part of the vision and goal"). Vision goal: VISION.md "Goals beyond
@@ -150,7 +150,22 @@ Tests: each lane its own unit tests + headless screen test where it touches a sc
 (same seed, same regens) and one distribution check (share of "next X" claims that reach the template's peak sits in
 a band, advisory, not a gate: no-early-calibration).
 
-## 9. Questions for the producer (recommended first)
+## 9. Decided (producer, 2026-12-06, D75)
+
+Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 waits with the rest).
+
+| Q | Decision |
+|---|---|
+| Q1 Names | generated name from the country and decade, never the template's (D72 Q3 kept) |
+| Q2 Ceiling | add a hidden ceiling; growth works toward it |
+| Q3 Sources | the record + this career by default; archives opt-in per career |
+| Q4 Hype accuracy | about one "next X" in four or five reaches the template's level |
+| Q5 Entry age | 17 through the pools; youth in P5 |
+| Q6 Historical | regens only where the generator already fills |
+| Q7 Cross-era | Sandbox only |
+| Q8 Order | **design only for now**; no build until the producer asks |
+
+### The questions as asked (recommended first)
 
 1. **Names.** A regen gets a generated name and never his template's (keeps D72 Q3) · *or* FM-style: a regen may
    carry a real past player's name.
