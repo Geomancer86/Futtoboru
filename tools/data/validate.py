@@ -364,7 +364,9 @@ SPECS = {
                     # C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads
                     # them yet (C2-06/C2-10/C2-11 will)
                     "format": ("list:competition_format", False), "table": ("list:table_block", False),
-                    "stages": ("list:stage_block", False)},
+                    "stages": ("list:stage_block", False),
+                    # C2-10/C2-11: dated cup tie rules, read by TieRules (a block may name its rounds)
+                    "ties": ("list:tie_block", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -869,6 +871,9 @@ SPECS.update({
                     "venue": ("enum:venue_kind", False), "groups": ("int", False), "groupSize": ("int", False),
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
                     **_GRADE},
+    # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
+    "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
+                  "awayGoalsFrom": ("seasonkey", False), **_GRADE},
     # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
     "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
                       "edges": ("list:qualification_edge", True),
@@ -1330,7 +1335,7 @@ MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "pla
               "assign": [("by",)], "closed": [], "expand": [("targetSize",)]}
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
-                         "entry_exempt"}
+                         "entry_exempt", "tie_block"}
 POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
                    "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
                    "properClubs")
@@ -1389,6 +1394,12 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             for k in ("groupSize", "qualify"):
                 if rec.get(k) is None:
                     rep.error(where, f"a `groups` stage needs `{k}`")
+    elif spec_name == "tie_block":  # C2-11
+        rounds = rec.get("rounds")
+        if isinstance(rounds, str) and not ROUNDS_RE.match(rounds):
+            rep.error(f"{where}.rounds", f"`{rounds}` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)")
+        if rec.get("awayGoalsFrom") is not None and "AWAY_GOALS" not in tie:
+            rep.error(f"{where}.awayGoalsFrom", "`awayGoalsFrom` without `AWAY_GOALS` in `tie`")
     elif spec_name == "entry_exempt":
         r = rec.get("round")
         if isinstance(r, str) and not ROUNDS_RE.match(r):

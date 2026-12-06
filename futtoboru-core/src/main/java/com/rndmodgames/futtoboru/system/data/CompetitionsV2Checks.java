@@ -29,7 +29,7 @@ final class CompetitionsV2Checks {
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
             "pyramid_move", "competition_format", "competition_entry", "table_block", "stage_block", "qualification",
-            "qualification_edge", "entry_exempt"));
+            "qualification_edge", "entry_exempt", "tie_block"));
 
     private static final String[] POSITIVE = { "count", "perGroup", "pairs", "groupSize", "qualify", "seasons",
             "minSeasons", "chairs", "targetSize", "level", "lower", "upper", "groups", "perAssociation",
@@ -195,6 +195,18 @@ final class CompetitionsV2Checks {
             if (order != null && order.isArray() && order.size > 0 && order.child.isString()
                     && !"POINTS".equals(order.child.asString())) {
                 report.error(where + ".order", "the order starts with `POINTS`");
+            }
+            break;
+        }
+        case "tie_block": { // C2-11
+            JsonValue rounds = v.get("rounds");
+            if (rounds != null && rounds.isString() && !ROUNDS_RE.matcher(rounds.asString()).matches()) {
+                report.error(where + ".rounds", "`" + rounds.asString()
+                        + "` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)");
+            }
+            Integer agf = seasonStart(v.get("awayGoalsFrom"));
+            if (agf != null && !listHas(v.get("tie"), "AWAY_GOALS")) {
+                report.error(where + ".awayGoalsFrom", "`awayGoalsFrom` without `AWAY_GOALS` in `tie`");
             }
             break;
         }

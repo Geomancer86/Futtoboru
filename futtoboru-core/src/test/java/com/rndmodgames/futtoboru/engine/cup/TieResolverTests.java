@@ -196,7 +196,7 @@ class TieResolverTests {
 
     @Test
     void wordsParseAndUnknownWordsAreSkipped() {
-        TieRules r = TieRules.of(1, Integer.MAX_VALUE, "replay:neutral*", "PENALTIES", "extra_time", "REPLAY");
+        TieRules r = TieRules.of(1, Integer.MAX_VALUE, "replay:neutral*", "CORNERS", "extra_time", "REPLAY");
         assertEquals("[REPLAY:NEUTRAL*, EXTRA_TIME, REPLAY:SWAP]", r.steps().toString());
         assertNull(TieRules.rule("REPLAY:MOON"));
         assertEquals(Venue.NEUTRAL, TieRules.rule("PLAYOFF_NEUTRAL").venue);

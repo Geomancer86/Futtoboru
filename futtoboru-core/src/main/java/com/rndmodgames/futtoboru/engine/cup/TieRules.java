@@ -30,7 +30,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * {@code legs} 1 or 2 (two legs are always decided on aggregate first); {@code tie} the ordered steps tried after
  * normal time ({@link Step}); {@code REPLAY:<venue>} is one replay, {@code REPLAY:<venue>*} replays until decided
  * (capped at {@link #UNLIMITED_REPLAY_CAP}, then lots); {@code AWAY_GOALS} counts only from the block's
- * {@code awayGoalsFrom} season. Steps exhausted: lots. {@link #LEGACY} is the FA Cup's path before this card (one
+ * {@code awayGoalsFrom} season. C2-11: a block may name its {@code rounds} (a two-legged semi-final, a final) and wins
+ * for those rounds over the competition's round-less block. Steps exhausted: lots. {@link #LEGACY} is the FA Cup's path before this card (one
  * replay at the other ground, then the {@code replay-decider:} coin), kept for every save whose {@code tieRules} is
  * not {@code dated} (older careers, D73 Q4) and for a competition with no block.
  */
@@ -50,6 +51,8 @@ public final class TieRules {
         COIN_TOSS,
         /** Drawing lots (the same stream). */
         LOTS,
+        /** C2-11: kicks from the penalty mark; placeholder (D30): a seeded lot on the same stream, no shoot-out yet. */
+        PENALTIES,
         /** The upper side keeps its place (test matches). */
         UPPER_STAYS,
         /** Both sides hold the trophy (a shield). */
@@ -155,8 +158,29 @@ public final class TieRules {
         return t != null ? t : LEGACY;
     }
 
+    /**
+     * C2-11: the rules of {@code competition} for the round {@code round} ({@code "3"}, {@code "QF"}, {@code "SF"},
+     * {@code "F"}; null: any round) of the season of {@code date} in {@code game}.
+     */
+    public static TieRules at(SaveGame game, LocalDate date, String competition, String round) {
+        if (legacySave(game)) {
+            return LEGACY;
+        }
+        TieRules t = at(date, competition, round);
+        return t != null ? t : LEGACY;
+    }
+
     /** The competition's dated block for the season of {@code date}, or null when it has none. */
     public static TieRules at(LocalDate date, String competition) {
+        return at(date, competition, null);
+    }
+
+    /**
+     * C2-11: the competition's dated block for the season of {@code date} and the round {@code round}, or null. A block
+     * with {@code rounds} (one round or a range, as stage blocks) wins over a block without for the rounds it names and
+     * is skipped for the others (and for a null round); among equals the latest {@code from} wins.
+     */
+    public static TieRules at(LocalDate date, String competition, String round) {
         if (competition == null) {
             return null;
         }
@@ -172,7 +196,16 @@ public final class TieRules {
             String untilKey = b.getString("until", null);
             int until = untilKey != null ? seasonYear(untilKey) : Integer.MAX_VALUE;
             boolean covers = date == null ? found == null : start <= season && season <= until;
-            if (covers && (found == null || start >= seasonYear(found.getString("from", null)))) {
+            String rounds = b.getString("rounds", null);
+            if (rounds != null && !roundIn(round, rounds)) {
+                continue;
+            }
+            if (!covers) {
+                continue;
+            }
+            boolean foundHasRounds = found != null && found.getString("rounds", null) != null;
+            if (found == null || (rounds != null && !foundHasRounds)
+                    || ((rounds != null) == foundHasRounds && start >= seasonYear(found.getString("from", null)))) {
                 found = b;
             }
         }
@@ -214,6 +247,50 @@ public final class TieRules {
         } catch (IllegalArgumentException e) {
             return null;
         }
+    }
+
+    /**
+     * C2-11: the order of a round token: {@code Q1..} first, then numbered rounds, then {@code QF}, {@code SF},
+     * {@code F}; -1 when unreadable.
+     */
+    static int roundOrder(String token) {
+        if (token == null) {
+            return -1;
+        }
+        String t = token.trim().toUpperCase(Locale.ROOT);
+        switch (t) {
+        case "QF":
+            return 10_000;
+        case "SF":
+            return 10_001;
+        case "F":
+            return 10_002;
+        default:
+            break;
+        }
+        try {
+            return t.startsWith("Q") ? Integer.parseInt(t.substring(1)) : 1_000 + Integer.parseInt(t);
+        } catch (NumberFormatException e) {
+            return -1;
+        }
+    }
+
+    /** C2-11: round {@code round} of a bracket whose last round is {@code lastRound} as a token (F, SF, QF, else n). */
+    public static String roundToken(int round, int lastRound) {
+        int back = lastRound - round;
+        return back == 0 ? "F" : back == 1 ? "SF" : back == 2 ? "QF" : String.valueOf(round);
+    }
+
+    /** C2-11: true when {@code round} is in {@code rounds} (one token or a range {@code a-b}); false for a null round. */
+    static boolean roundIn(String round, String rounds) {
+        int r = roundOrder(round);
+        if (r < 0 || rounds == null) {
+            return false;
+        }
+        int dash = rounds.indexOf('-');
+        int lo = roundOrder(dash >= 0 ? rounds.substring(0, dash) : rounds);
+        int hi = dash >= 0 ? roundOrder(rounds.substring(dash + 1)) : lo;
+        return lo >= 0 && hi >= 0 && lo <= r && r <= hi;
     }
 
     static int seasonYear(String key) {
