@@ -861,6 +861,11 @@ public class InboxScreenTable extends VisTable {
         if (delegate != null) {
             messageDetailTable.add(delegate).left().pad(UiTheme.space("xs")).row();
         }
+        // GB-2: the League management committee: Stand / Decline, and the committee's questions
+        VisTable committee = CommitteeLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (committee != null) {
+            messageDetailTable.add(committee).left().pad(UiTheme.space("xs")).row();
+        }
         // VOTE-91: the spring 1891 penalty-kick letter (For / Against, the why line) and its result
         VisTable penaltyVote = PenaltyVoteActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (penaltyVote != null) {

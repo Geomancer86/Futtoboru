@@ -26,6 +26,7 @@ reserves.play
 era.meetings
 era.hazards
 era.delegate
+era.committee
 era.penaltyVote
 era.minutes
 era.announce
