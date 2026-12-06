@@ -85644,5 +85644,28 @@
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
     ],
     "notes": "R-885: printed \"Union America\" in the 1959 Peruvian Primera Division (10th in the first stage, last in the relegation liguilla, relegated to the Segunda Division 1960); the page says it was promoted from the Segunda Division 1958. City and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Not merged with any other Union club on name alone."
+  },
+  {
+    "id": "monterrey-mexico-1956",
+    "name": "Monterrey",
+    "fullName": "Monterrey",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex57.html"
+    ],
+    "notes": "R-886: printed \"Monterrey\" in the 1956-57 Liga Mayor (last, 15 points, relegated; promoted in 1955-56 per the 1955-56 page; the page prints no city) and promoted again in 1959-60. Probable pair with cf-monterrey (founded 1945) and not with monterrey-mexico-1945 (RSSSF says that club dissolved before 1946-47); not merged on name alone. Founding date and ground not printed."
+  },
+  {
+    "id": "atletico-tembetary-paraguay",
+    "name": "Tembetary",
+    "fullName": "Atletico Tembetary",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/para60.html"
+    ],
+    "notes": "R-886: printed \"Atletico Tembetary\" as 1959 Segunda Division champion (promoted) and \"Tembetary\" in the 1960 Primera Division (7th, 23 points). City, founding date and ground not printed."
   }
 ]

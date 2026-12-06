@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -137,6 +138,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
         ],
         "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1959, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1959, every month in the start year (inverted)."
     }
@@ -289,6 +315,27 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
       ],
       "notes": "R-885: 10 clubs, 90 first-stage matches from the results grid; first-stage table staged; 2-1-0 fits; Centro Iqueno, Sport Boys and Mariscal Castilla goals differ from the rows (exception). Two liguillas of 22-game cumulative tables, not staged (matches not printed): Universitario champions (33 points); Union America last in the relegation liguilla and relegated. Union America new club."
+    },
+    {
+      "id": "paraguayan-primera-division-1959",
+      "competition": "paraguayan-primera-division",
+      "name": "1959 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "sportivo-luqueno",
+        "libertad-asuncion",
+        "general-caballero-zeballos-cue",
+        "sol-de-america-asuncion",
+        "guarani-asuncion",
+        "river-plate-asuncion",
+        "nacional-asuncion",
+        "presidente-hayes-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-886: 10 clubs, 18 played; points only (Olimpia also 15-3-0), 178 points against 180 for 90 matches; the page itself notes Nacional presumably should read 13 (exception). Presidente Hayes last, \"Relegated\". Atletico Tembetary won the Segunda (promoted). No results staged (a single Olimpia 4-1 Cerro Porteno line is printed without a round, not staged)."
     }
   ]
 }

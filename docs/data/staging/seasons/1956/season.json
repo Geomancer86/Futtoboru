@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956"
         ],
         "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1956, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1956, every month in the start year (inverted)."
     }
@@ -288,6 +314,25 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956"
       ],
       "notes": "R-885: 10 clubs, 90 matches from the results grid (no round or date), 18 games each; the table equals the rows for all 10 clubs; the printed points fit 2-1-0. Sporting Cristal champions; Carlos Concha last and relegated to the Segunda Division."
+    },
+    {
+      "id": "paraguayan-primera-division-1956",
+      "competition": "paraguayan-primera-division",
+      "name": "1956 Paraguayan Primera Division",
+      "participants": [
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "sol-de-america-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "presidente-hayes-asuncion",
+        "nacional-asuncion",
+        "general-genes-paraguay"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-886: 8 clubs, 14 matches each (First Phase, aggregate order only: no points or W-D-L printed). The top five played a 4-match Second Phase (Olimpia first, no table printed), then Olimpia beat Libertad in a 2-leg championship playoff (1-0, 5-1; _playoff file). General Genes last, \"Relegated\" (printed); Sportivo Luqueno won the Segunda and was promoted. No results staged."
     }
   ]
 }

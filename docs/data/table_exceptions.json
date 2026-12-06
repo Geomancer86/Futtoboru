@@ -4972,5 +4972,31 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1959",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "nacional-asuncion",
+      "presidente-hayes-asuncion"
+    ],
+    "reason": "The printed points sum to 178 against 180 for 90 matches (10 clubs, 18 each); the page itself notes Nacional's 11 presumably should read 13, or Nacional and Presidente Hayes (both 11) should have played off against relegation. No results printed, so the table cannot be checked against rows. Kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1960",
+    "competition": "paraguayan-primera-division",
+    "clubs": [
+      "libertad-asuncion",
+      "atletico-tembetary-paraguay"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: libertad-asuncion, atletico-tembetary-paraguay.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
   }
 ]

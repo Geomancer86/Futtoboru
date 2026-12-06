@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -138,6 +139,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
         ],
         "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
     }
@@ -290,6 +316,25 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
       ],
       "notes": "R-885: 10 clubs, 90 first-stage matches from the results grid; first-stage table staged; 2-1-0 fits; Sport Boys, Deportivo Municipal and Alianza Lima goals differ from the rows (exception). Two liguillas of 22-game cumulative tables, not staged (matches not printed): Sport Boys champions (26 points); Mariscal Sucre last in the relegation liguilla and relegated. Mariscal Castilla new club."
+    },
+    {
+      "id": "paraguayan-primera-division-1958",
+      "competition": "paraguayan-primera-division",
+      "name": "1958 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "sportivo-luqueno",
+        "sol-de-america-asuncion",
+        "libertad-asuncion",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-886: 8 clubs, 14 played; points only (Olimpia also 8-5-1), 112 points fit 56 matches. No clubs relegated, top level extended to 10 clubs (printed). Promoted: Presidente Hayes (Segunda champions) and General Caballero de Zeballos Cue. No results staged."
     }
   ]
 }

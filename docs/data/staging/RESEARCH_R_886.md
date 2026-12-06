@@ -26,3 +26,13 @@ Every page was read through the fetch tool's summary (no raw page), so a score m
 ## Gaps
 - Paraguay 1956-1959 have no results rows (parahist prints none for those years; es Wikipedia season pages not read in this lane). The 1957 and 1959 interior tournaments (Campeonato Nacional / Interligas) not staged.
 - Mexico: dates blank in rounds with several date lines (dates in the notes); matches whose date line the summary may have attached to the wrong match are marked "listed under".
+
+## Fold (R-886, 2026-12-06)
+- `incoming/R-886/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1955-56/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1956-57/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1957-58/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1958-59/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1959-60/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

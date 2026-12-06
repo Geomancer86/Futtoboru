@@ -12,7 +12,8 @@
     "argentina",
     "brazil",
     "chile",
-    "peru"
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -137,6 +138,31 @@
           "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
         ],
         "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para60.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/para60.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/para60.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1960, every month in the start year (inverted)."
     }
@@ -287,6 +313,27 @@
         "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
       ],
       "notes": "R-885: 10 clubs, 90 matches from the results grid, a single round robin of 18 games; 2-1-0 fits; Universitario, Deportivo Municipal, Centro Iqueno, Alianza Lima, Atletico Chalaco and Ciclista Lima goals differ from the rows (exception). Universitario champions; Mariscal Castilla last and relegated to the Segunda Division."
+    },
+    {
+      "id": "paraguayan-primera-division-1960",
+      "competition": "paraguayan-primera-division",
+      "name": "1960 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "sportivo-luqueno",
+        "nacional-asuncion",
+        "sol-de-america-asuncion",
+        "libertad-asuncion",
+        "atletico-tembetary-paraguay",
+        "general-caballero-zeballos-cue",
+        "river-plate-asuncion",
+        "guarani-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/para60.html"
+      ],
+      "notes": "R-886: 10 clubs, 27 rounds (triple round robin), 135 matches staged (round 3 Tembetary v Libertad printed 2-2 awarded to Libertad, no goals staged; the printed table counts it as 2-2 goals with the points to Libertad). Olimpia champions (printed). General Caballero printed \"Demoted\" (8th, 22 points, goal difference worse than River Plate on the same points); relegation was suspended after round 21 and all ten clubs were admitted to 1961, General Caballero excluded for lack of an own ground (printed notes). Round 1 Olimpia v Luqueno [Jul 20], round 9 Sol v Olimpia [Jun 16], round 10 Olimpia v Cerro [Sep 4] and round 19 Cerro v Olimpia [Sep 29] are staged once with their own printed dates; round 23 Libertad v Olimpia is a continuation (abandoned at 0-2 in 43 minutes, rest played [Dec 1], Libertad dns)."
     }
   ]
 }
