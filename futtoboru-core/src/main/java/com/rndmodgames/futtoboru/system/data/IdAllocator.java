@@ -42,6 +42,14 @@ public class IdAllocator implements Serializable {
     /** First runtime id of an object built at load from the data (a copy, a random contract, the IFAB...). */
     public static final long DERIVED_START = 900_000L;
 
+    /**
+     * PARITY-IDS: first runtime id of the later clubs' objects (clubs that enter on a league's founding day, their
+     * grounds and men). The start world's derived ids stay below it (about 902 000 in December 2026), so adding a
+     * start-world record never shifts a later club's id; above every later id older builds handed out, so an old
+     * save's stored ids never meet a fresh object of another club.
+     */
+    public static final long LATER_START = 950_000L;
+
     /** First runtime id of an object created during play; every data id is below it. */
     public static final long GAME_START = 1_000_000L;
 
