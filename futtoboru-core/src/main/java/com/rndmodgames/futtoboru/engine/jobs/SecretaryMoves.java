@@ -87,6 +87,16 @@ public final class SecretaryMoves {
         return person.getReputation() + SERVING_BONUS * (1 + rank(game, club));
     }
 
+    /**
+     * What a secretary serving {@code own} weighs with {@code club}'s committee: {@link #weighed}, less what distance
+     * takes off his name (MGR-11) and what he lacks of its language (CAREER-11). The player and AI men alike (D31).
+     */
+    static int weighedAt(SaveGame game, Person person, Club own, Club club) {
+        return weighed(game, person, own)
+                - com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameShort(game, person, club)
+                + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, person);
+    }
+
     /** what a club's own pick weighs: a stranger's standing (a generated man), at least the club's minimum */
     static int pickWeight(SaveGame game, Club club, Person pick) {
         if (pick != null) {
@@ -139,7 +149,11 @@ public final class SecretaryMoves {
                 continue;
             }
             // BUG-10's minimum asks what the committee weighs him at; CAREER-11: a club abroad adds his fit in its language
-            int weight = weighed(game, man, other) + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, man);
+            // MGR-11 (D73): a foreign man where the era bars one never applies; abroad his name is heard less
+            if (!com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(game, man, club)) {
+                continue;
+            }
+            int weight = weighedAt(game, man, other, club);
             if (weight <= pickWeight || (min != null && weight < min)) {
                 continue;
             }

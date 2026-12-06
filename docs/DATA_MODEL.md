@@ -552,7 +552,10 @@ on the League divisions; `football-league-second` moved into core (number kept v
   (`source` LEAGUE_PLACE with exactly one of `competition`/`pyramid`+`level`/`topFlights` and `places`; CUP_WINNER and
   CUP_RUNNER_UP_IF_DOUBLE with `competition`; HOLDER; INVITATION `clubs`; NOMINEE; PYRAMID `pyramid`; STAGE `stage`),
   `constraints` (oneClubPerCity, notAlreadyIn), `excludeIfIn`, `perAssociation`, `fallback` (NEXT_PLACE, RUNNER_UP,
-  NONE), `sources`, `confidence`.
+  NONE), `sources`, `confidence`. C2-13 (read by `engine/cup/Qualification`): record `count` (most clubs the edges
+  name; a pack format's exempt count wins) and `closed` (only the named clubs enter: a continental cup); edge `stage`
+  `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
+  `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
 
 ## Currencies (ECO-01, D73)
 `core/currencies.json`, kind `currency` (read by `engine/finances/Currencies`; the engine still counts in pounds until

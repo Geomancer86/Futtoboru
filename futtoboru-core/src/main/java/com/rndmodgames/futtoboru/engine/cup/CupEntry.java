@@ -3,17 +3,14 @@ package com.rndmodgames.futtoboru.engine.cup;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Comparator;
-import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
-import java.util.Map;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
-import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -28,7 +25,7 @@ import com.rndmodgames.futtoboru.system.data.CupFormat;
  * club too (AI parity, D31).</li>
  * <li><b>Exempt</b>: the clubs that reached the last {@link #EXEMPT_LAST} of last season's edition in this save go
  * straight to the first round proper, furthest run first, at most {@link #EXEMPT_COUNT}; topped up by the Football
- * League's last final table.</li>
+ * League's last final table. C2-13: these are the edges of the cup's qualification record ({@link Qualification}).</li>
  * <li><b>Qualifying rounds</b>: the other entrants play off for the remaining places of the first round proper
  * ({@link #PROPER_CLUBS}); as many rounds as the entry needs, at most what the season calendar fits after the first
  * draw and {@link #MAX_QUALIFYING_ROUNDS}. An entry larger than that is cut, League clubs and the player's club last.</li>
@@ -132,8 +129,23 @@ public final class CupEntry {
      */
     public static Entry next(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition last,
             Collection<Match> lastMatches, int calendarRounds, CupFormat format) {
+        return next(game, cup, last, lastMatches, calendarRounds, format, null, 0);
+    }
+
+    /**
+     * C2-13: as above with the cup's qualification record for the season ({@link Qualification#at}): its edges name
+     * the exempt clubs (the FA Cup: the holders, last season's last sixteen, the League's table). Null: the rule the
+     * code had before the graph ({@link Qualification#defaultExemptions}), the same edges.
+     *
+     * @param startYear the edition's start year (the record's qualification day)
+     */
+    public static Entry next(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup, CompetitionEdition last,
+            Collection<Match> lastMatches, int calendarRounds, CupFormat format, Qualification.Rule rule,
+            int startYear) {
         int properClubs = format != null && format.properClubs() > 0 ? format.properClubs() : PROPER_CLUBS;
-        int exemptCount = format != null ? Math.max(0, format.exemptCount()) : EXEMPT_COUNT;
+        Qualification.Rule exemptions = rule != null ? rule : Qualification.defaultExemptions();
+        int exemptCount = format != null ? Math.max(0, format.exemptCount())
+                : exemptions.count() != null ? exemptions.count() : EXEMPT_COUNT;
         int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : MAX_QUALIFYING_ROUNDS;
         League league = leagueOf(game, cup);
         List<Club> eligible = eligibleClubs(game, cup, last);
@@ -142,7 +154,11 @@ public final class CupEntry {
             eligibleIds.add(c.getId());
         }
 
-        List<Long> exempt = exempt(last, lastMatches, league, eligibleIds, exemptCount);
+        List<Long> exempt = exemptCount <= 0 ? new ArrayList<>()
+                : Qualification.resolve(exemptions,
+                        new QualificationWorld(game, cup != null ? cup.getDataId() : null, last,
+                                lastMatches != null ? lastMatches : List.of(), league),
+                        startYear, eligibleIds::contains, exemptCount).clubs();
         List<Long> others = new ArrayList<>();
         for (Long id : eligibleIds) {
             if (!exempt.contains(id)) {
@@ -260,81 +276,6 @@ public final class CupEntry {
         List<Long> kept = new ArrayList<>(ordered.subList(0, Math.max(0, Math.min(keep, ordered.size()))));
         kept.sort(Comparator.naturalOrder());
         return kept;
-    }
-
-    /** The clubs that reached the last {@link #EXEMPT_LAST} of last season, furthest first, topped up by the table */
-    static List<Long> exempt(CompetitionEdition last, Collection<Match> lastMatches, League league,
-            Set<Long> eligible) {
-        return exempt(last, lastMatches, league, eligible, EXEMPT_COUNT);
-    }
-
-    /** As above with the exempt count of the entry rule (the {@link #EXEMPT_LAST} reach stays the placeholder) */
-    static List<Long> exempt(CompetitionEdition last, Collection<Match> lastMatches, League league,
-            Set<Long> eligible, int exemptCount) {
-        Map<Long, Integer> furthest = new HashMap<>();
-        int finalRound = 0;
-        if (lastMatches != null) {
-            for (Match m : lastMatches) {
-                if (m != null && m.getRound() != null) {
-                    finalRound = Math.max(finalRound, m.getRound());
-                }
-            }
-            for (Match m : lastMatches) {
-                if (m == null || m.getRound() == null) {
-                    continue;
-                }
-                for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
-                    if (id != null) {
-                        furthest.merge(id, m.getRound(), Math::max);
-                    }
-                }
-            }
-        }
-        if (last != null && last.getChampionsId() != null) {
-            furthest.merge(last.getChampionsId(), finalRound + 1, Math::max); // the holders went furthest
-        }
-        // the round with EXEMPT_LAST clubs: that many rounds before the final's two
-        int fromFinal = Integer.numberOfTrailingZeros(Integer.highestOneBit(Math.max(2, EXEMPT_LAST))) - 1;
-        int reached = Math.max(1, finalRound - fromFinal);
-        List<Long> out = new ArrayList<>();
-        furthest.entrySet().stream()
-                .filter(e -> e.getValue() >= reached && eligible.contains(e.getKey()))
-                .sorted(Map.Entry.<Long, Integer>comparingByValue().reversed().thenComparing(Map.Entry.comparingByKey()))
-                .limit(exemptCount)
-                .forEach(e -> out.add(e.getKey()));
-        if (league != null && out.size() < exemptCount) {
-            for (Long id : lastTable(league)) {
-                if (out.size() >= exemptCount) {
-                    break;
-                }
-                if (eligible.contains(id) && !out.contains(id)) {
-                    out.add(id);
-                }
-            }
-        }
-        return out;
-    }
-
-    /** The Football League's last final table, top first (empty before a season completes) */
-    private static List<Long> lastTable(League league) {
-        List<Long> out = new ArrayList<>();
-        if (league.getEditions() == null) {
-            return out;
-        }
-        for (int i = league.getEditions().size() - 1; i >= 0; i--) {
-            CompetitionEdition e = league.getEditions().get(i);
-            if (e != null && !e.getFinalStandings().isEmpty()) {
-                List<LeagueStandingRow> rows = new ArrayList<>(e.getFinalStandings());
-                rows.sort(Comparator.comparing(r -> r.getPosition() == null ? Integer.MAX_VALUE : r.getPosition()));
-                for (LeagueStandingRow r : rows) {
-                    if (r.getClubId() != null) {
-                        out.add(r.getClubId());
-                    }
-                }
-                return out;
-            }
-        }
-        return out;
     }
 
     /** The countries of the last edition's entrants and of the League's clubs (empty: any country) */

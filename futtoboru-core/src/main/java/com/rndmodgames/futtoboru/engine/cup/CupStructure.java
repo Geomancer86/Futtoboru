@@ -95,6 +95,8 @@ public final class CupStructure {
     private final List<Integer> optInLevels;
     private final int decline;
     private final boolean optIn;
+    /** C2-13: the season this structure was read for (its qualification record), or {@code Integer.MIN_VALUE}. */
+    private int startYear = Integer.MIN_VALUE;
 
     CupStructure(int qualifyingRounds, String pyramid, List<Stage> stages, List<Exempt> exempt, boolean optIn,
             List<Integer> optInLevels, int decline) {
@@ -168,7 +170,12 @@ public final class CupStructure {
                 foundFrom = from;
             }
         }
-        return found != null ? parse(found) : null;
+        if (found == null) {
+            return null;
+        }
+        CupStructure s = parse(found);
+        s.startYear = startYear;
+        return s;
     }
 
     static CupStructure parse(JsonValue b) {
@@ -336,15 +343,59 @@ public final class CupStructure {
      * decliners; the exempt are those entering after the first round; the qualifying rounds sized to the rest.
      */
     public CupEntry.Entry entry(SaveGame game, Competition cup, CompetitionEdition last) {
-        List<Club> eligible = CupEntry.eligibleClubs(game, cup, last);
+        Qualification.Rule rule = cup != null && startYear != Integer.MIN_VALUE
+                ? Qualification.at(cup.getDataId(), startYear) : null;
+        return entry(game, cup, last, rule);
+    }
+
+    /**
+     * C2-13: the entry with the cup's qualification record: its {@code HOLDER} edges name the holders the
+     * {@code who: holder} rule exempts, an edge's {@code round} sets the round its clubs enter at (the latest wins), and
+     * a {@code closed} record lets in only the clubs its edges name (a continental cup). Null: the holders are the last
+     * edition's winners, as before the graph.
+     */
+    public CupEntry.Entry entry(SaveGame game, Competition cup, CompetitionEdition last, Qualification.Rule rule) {
+        List<Club> eligible;
+        if (rule != null && rule.closed()) {
+            eligible = new ArrayList<>();
+            for (Club c : game.getAllClubs()) {
+                if (CupEntry.eligible(c) && !eligible.contains(c)) {
+                    eligible.add(c);
+                }
+            }
+            eligible.sort(Comparator.comparing(Club::getId));
+        } else {
+            eligible = CupEntry.eligibleClubs(game, cup, last);
+        }
+        java.util.Set<Long> ids = new java.util.HashSet<>();
+        for (Club c : eligible) {
+            ids.add(c.getId());
+        }
+        Qualification.Result graph = rule == null ? null
+                : Qualification.resolve(rule, new QualificationWorld(game, cup != null ? cup.getDataId() : null, last,
+                        null, null), startYear, ids::contains, 0);
+        java.util.Set<Long> holders = new java.util.HashSet<>();
+        if (graph == null) {
+            if (last != null && last.getChampionsId() != null) {
+                holders.add(last.getChampionsId());
+            }
+        } else {
+            holders.addAll(graph.by(Qualification.HOLDER));
+        }
         Club player = game.getCurrentClub();
         List<Long> out = decliners(eligible, player != null ? player.getId() : null, c -> levelOf(game, c));
-        Long holder = last != null ? last.getChampionsId() : null;
         Map<Long, String> tokens = new LinkedHashMap<>();
         for (Club c : eligible) {
-            if (!out.contains(c.getId())) {
-                tokens.put(c.getId(), entryToken(levelOf(game, c), leagueIdOf(game, c), c.getId().equals(holder)));
+            if (out.contains(c.getId()) || (rule != null && rule.closed() && !graph.picks().containsKey(c.getId()))) {
+                continue;
             }
+            String token = entryToken(levelOf(game, c), leagueIdOf(game, c), holders.contains(c.getId()));
+            Qualification.Edge edge = graph != null ? graph.picks().get(c.getId()) : null;
+            if (edge != null && edge.round() != null
+                    && (token == null || TieRules.roundOrder(edge.round()) > TieRules.roundOrder(token))) {
+                token = edge.round();
+            }
+            tokens.put(c.getId(), token);
         }
         return entry(tokens);
     }

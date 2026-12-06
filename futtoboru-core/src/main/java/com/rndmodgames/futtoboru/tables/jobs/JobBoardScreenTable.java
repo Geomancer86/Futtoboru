@@ -60,6 +60,10 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class JobBoardScreenTable extends VisTable {
 
     private static final int COLUMNS = 8;
+    /** the narrowest the wage column goes (its words cut with an ellipsis first): a value column shrunk as UiFit does */
+    private static float wageMin() {
+        return UiTheme.size("col.value") * UiFit.SHRINK;
+    }
 
     /** QOL-13: sort and filter, kept while the screen lives (the session) */
     private final ListControls<Column> controls = new ListControls<>(null, JobBoardData::defaultDescending, false);
@@ -162,7 +166,7 @@ public class JobBoardScreenTable extends VisTable {
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.label"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.value"));
         jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"))
-                .minWidth(UiTheme.size("col.value")); // FIX-FITPANE: the wage line cuts first
+                .minWidth(wageMin()); // FIX-FITPANE: the wage line cuts first (MGR-11: 2 px over at 960x540, D31)
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.value"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_deadline"))).width(UiTheme.size("col.number"));
         jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_action"))).width(UiTheme.size("col.number"));
@@ -200,7 +204,7 @@ public class JobBoardScreenTable extends VisTable {
             String word = LanguageModLoader.getValue(JobBoardData.WAGE_KEYS[JobBoardData.wageBand(r.salaryPence(),
                     salaries)]);
             jobsListTable.add(cut(LanguageModLoader.format("jobs_wage_line", word,
-                    Money.format(job.getSalary())))).width(UiTheme.size("col.wide")).minWidth(UiTheme.size("col.value"));
+                    Money.format(job.getSalary())))).width(UiTheme.size("col.wide")).minWidth(wageMin());
             jobsListTable.add(cut(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.value"));
             jobsListTable.add(cut(job.getApplicationDeadline() != null
                     ? JobOfferScreenTable.DATE.format(job.getApplicationDeadline())
@@ -250,6 +254,26 @@ public class JobBoardScreenTable extends VisTable {
         VisLabel powers = Cards.prose(text, "text.secondary");
         powers.setName("job-powers");
         jobsListTable.add(powers).colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+        abroadRow(jobsListTable, currentGame, owner, club, COLUMNS);
+    }
+
+    /** the actor name of a post abroad's why line (advert and offer) */
+    static final String NAME_ABROAD = "job-abroad";
+
+    /**
+     * MGR-11 (D73): under an advert or offer abroad, why: his name as the club hears it (words and stars), the months
+     * he needs to settle for its language, or the era rule that closes the post to a foreign man. Nothing at home.
+     */
+    static void abroadRow(VisTable table, SaveGame game, Person owner, Club club, int colspan) {
+        String text = com.rndmodgames.futtoboru.engine.career.AbroadMoves.line(game, owner, club);
+        if (text == null) {
+            return;
+        }
+        table.row();
+        VisLabel abroad = Cards.prose(text, "text.secondary");
+        abroad.setName(NAME_ABROAD);
+        table.add(abroad).colspan(colspan).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                 .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
     }
 
