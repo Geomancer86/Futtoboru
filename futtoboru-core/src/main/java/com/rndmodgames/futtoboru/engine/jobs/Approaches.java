@@ -66,6 +66,9 @@ public final class Approaches {
         if (!jobs.playerMayHold(club)) {
             return null; // LD-05 (D73): a club of an AI-only level never writes to the player
         }
+        if (!com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(game, owner, club)) {
+            return null; // MGR-08 (D73): no club writes to a man two rungs below its post without the name for it
+        }
         Club own = game.getCurrentClub();
         int weight;
         String why;

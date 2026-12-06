@@ -133,6 +133,11 @@ public final class SecretaryMoves {
                     || Committee.hasDismissed(club, man.getId())) {
                 continue;
             }
+            // MGR-08 (D73): two rungs up wants a name, for AI men as for the player
+            if (com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(post)
+                    && !com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(game, man, club)) {
+                continue;
+            }
             // BUG-10's minimum asks what the committee weighs him at; CAREER-11: a club abroad adds his fit in its language
             int weight = weighed(game, man, other) + com.rndmodgames.futtoboru.engine.career.CareerLanguages.fit(club, man);
             if (weight <= pickWeight || (min != null && weight < min)) {
