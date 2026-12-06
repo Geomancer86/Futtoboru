@@ -1,0 +1,39 @@
+{
+  "id": "1962-63",
+  "name": "1962-63 Season",
+  "description": "Staged pack for the 1962-63 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1962-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex63.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1962-63",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1962-63 Liga Mayor",
+      "participants": [
+        "cd-oro-guadalajara",
+        "cd-guadalajara",
+        "club-america-mexico-city",
+        "atlas-guadalajara",
+        "monterrey-mexico-1956",
+        "nacional-guadalajara",
+        "deportivo-toluca",
+        "necaxa-mexico-city",
+        "club-leon",
+        "atlante-mexico-city",
+        "deportivo-irapuato",
+        "pumas-unam",
+        "atletico-morelia",
+        "tampico-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex63.html"
+      ],
+      "notes": "R-894: Liga Mayor 1962-63: 14 clubs, 26 rounds, 182 matches staged (28 Jun to 23 Dec 1962); table equals the rows for every club. Oro champions (printed), Tampico relegated, Zacatepec promoted from the second level (printed). Each round prints two or three dates, so match dates are blank and the dates are in the row notes. es Wikipedia table equals the RSSSF table except Morelia GF 27 (RSSSF 29, rows 29)."
+    }
+  ]
+}

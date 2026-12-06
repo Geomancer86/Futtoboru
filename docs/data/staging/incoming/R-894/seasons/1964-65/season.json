@@ -1,0 +1,41 @@
+{
+  "id": "1964-65",
+  "name": "1964-65 Season",
+  "description": "Staged pack for the 1964-65 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1964-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex65.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1964-65",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1964-65 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "cd-oro-guadalajara",
+        "monterrey-mexico-1956",
+        "club-america-mexico-city",
+        "atlante-mexico-city",
+        "pumas-unam",
+        "club-leon",
+        "cruz-azul",
+        "atlas-guadalajara",
+        "cd-veracruz",
+        "deportivo-toluca",
+        "necaxa-mexico-city",
+        "atletico-morelia",
+        "club-atletico-zacatepec",
+        "deportivo-irapuato",
+        "nacional-guadalajara"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex65.html"
+      ],
+      "notes": "R-894: Liga Mayor 1964-65: 16 clubs (Cruz Azul and Veracruz new), 30 rounds, 240 matches staged (4 Jun to 27 Dec 1964); table equals the rows for every club and the es Wikipedia table. Guadalajara champions, Nacional relegated, Ciudad Madero promoted from the second level (RSSSF). Each round prints two or three dates, so match dates are blank."
+    }
+  ]
+}
