@@ -53,7 +53,10 @@ class PeriodWordsGuardTest {
 
     /** A key prefix any key of which may keep a banned word, and why. */
     private static final Map<String, String> EXCEPTION_PREFIXES = Map.of(
-            "newcareer_bg_", "the later-era backgrounds (manager, agent...): not selectable in 1.0 (professions.json)");
+            "newcareer_bg_", "the later-era backgrounds (manager, agent...): not selectable in 1.0 (professions.json)",
+            "match_sub_", "SUB-06: line-ups and report lines written only for a match that named a bench (1965-66 on)",
+            "sub_news_", "SUB-06: the first-substitute news, sent only when a substitute comes on (1965-66 on)",
+            "player_sub_", "SUB-06: a man's substitute appearances, shown only when he has any (1965-66 on)");
 
     /** A key that may keep a banned word, and why. */
     private static final Map<String, String> EXCEPTIONS = Map.ofEntries(
