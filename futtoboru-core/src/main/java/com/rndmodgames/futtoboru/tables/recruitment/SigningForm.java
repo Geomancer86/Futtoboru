@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.recruitment;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
@@ -22,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
+import com.rndmodgames.futtoboru.engine.recruitment.TransferMoney;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -44,6 +46,8 @@ public final class SigningForm {
     static final int COUNTER_OVER = 2;
     /** TRF-08: actor name of the signing-on limit line */
     public static final String SIGNING_ON_CAP = "signing-on-cap";
+    /** TRF-09: the line under a fee from a club of another money: the original fee and the day's rate */
+    public static final String FEE_ORIGINAL = "fee-original";
 
     /** BUG-05: the last answer to each counter-offer (shown on the row; not saved) */
     private static final java.util.Map<Long, String> ANSWERS = new java.util.HashMap<>();
@@ -249,7 +253,7 @@ public final class SigningForm {
         }
         t.row(); // NEG-UX: the buttons and the context under the line, so a long letter line cannot squash them
         if (a.getFeePence() != null) {
-            feeActions(t, a, today, refresh);
+            feeActions(save, t, a, today, refresh);
             return t;
         }
         String note = counterNote(save, own, p, a);
@@ -296,12 +300,26 @@ public final class SigningForm {
      * RULE-FEE (retain and transfer, from 1893): the fee the rival offers, the rule (he cannot go without our consent)
      * and the League's limit when one is in force; Accept the fee / Ask more / Refuse, and what was done.
      */
-    static void feeActions(VisTable t, Approach a, LocalDateTime today, Runnable refresh) {
-        VisLabel offer = new WrapLabel(LanguageModLoader.format("fee_line", money(a.getFeePence())));
+    static void feeActions(SaveGame save, VisTable t, Approach a, LocalDateTime today, Runnable refresh) {
+        // TRF-09: a fee from a club of another money reads in ours, the original and the day's rate under it
+        Club buyer = save != null ? save.getClubById(a.getClub()) : null;
+        Club seller = save != null ? save.getClubById(a.getOwnClub()) : null;
+        LocalDate day = today.toLocalDate();
+        java.util.function.IntFunction<String> fee = pence -> TransferMoney.sellerText(buyer, seller, pence, day);
+        VisLabel offer = new WrapLabel(LanguageModLoader.format("fee_line", fee.apply(a.getFeePence())));
         offer.setName("fee-line");
         offer.setWrap(true);
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(offer, "fee_line_tip");
         t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        String original = TransferMoney.whyLine(buyer, seller, a.getFeePence(), day);
+        if (original != null) {
+            VisLabel o = new WrapLabel(original);
+            o.setName(FEE_ORIGINAL);
+            o.setWrap(true);
+            o.setColor(UiTheme.color("text.secondary"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(o, "trf09_fee_original_tip");
+            t.add(o).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
+        }
         String cap = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.capLine(today.toLocalDate());
         if (cap != null) {
             VisLabel c = new WrapLabel(cap);
@@ -318,7 +336,7 @@ public final class SigningForm {
             t.add(r).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).row();
         }
         if (a.getAskedFeePence() != null) {
-            VisLabel c = new WrapLabel(LanguageModLoader.format("fee_asked", money(a.getAskedFeePence())));
+            VisLabel c = new WrapLabel(LanguageModLoader.format("fee_asked", fee.apply(a.getAskedFeePence())));
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left().colspan(4).row();
         } else if (a.isReleased()) {
@@ -330,9 +348,9 @@ public final class SigningForm {
         int ask = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.askStep(base);
         VisTable buttons = new VisTable(true);
         buttons.add(button(text("fee_accept"), () -> Poaching.letGo(a), refresh)).left();
-        buttons.add(button(LanguageModLoader.format("fee_ask", money(ask)), () -> {
-            String result = Poaching.askFee(a, ask, today.toLocalDate());
-            String said = Poaching.askAnswer(result, ask, today.toLocalDate());
+        buttons.add(button(LanguageModLoader.format("fee_ask", fee.apply(ask)), () -> {
+            String result = Poaching.askFee(save, a, ask, day);
+            String said = Poaching.askAnswer(result, fee.apply(ask), day);
             ANSWERS.put(a.getId(), said);
             if (toaster != null) {
                 toaster.accept(said);

@@ -235,6 +235,9 @@ public final class Poaching {
                 ? own.getContractForPlayer(p.getId()) : null;
         int fee = held != null && held.getTribunalFeePence() != null ? held.getTribunalFeePence()
                 : TransferFees.openingFeePence(rival, p.getId(), weeklyPence, day, root);
+        if (TransferMoney.crossed(rival, own) && TransferFees.overCap(rival, own, fee, day)) {
+            return -1; // TRF-09: across moneys the limit is read in its owner's money; no offer above it
+        }
         return TransferFees.affords(rival, weeklyPence, fee) ? fee : -1;
     }
 
@@ -361,7 +364,7 @@ public final class Poaching {
                 LanguageModLoader.format("poach_body", name, rival.getName(), Signings.money(offeredPence),
                         Signings.money(c != null ? Signings.pence(c.getWeeklyWage()) : 0),
                         GameFormat.mediumDate(a.getDue().toLocalDate()))
-                        + (feePence != null ? "\n\n" + feeLetterLines(rival, feePence, now.toLocalDate()) : ""));
+                        + (feePence != null ? "\n\n" + feeLetterLines(rival, mine, feePence, now.toLocalDate()) : ""));
         a.setLetter(m.getId());
         return a;
     }
@@ -435,7 +438,17 @@ public final class Poaching {
 
     /** RULE-FEE: the fee letter's lines: the fee offered and the rule, and the limit when one is in force. */
     static String feeLetterLines(Club rival, int feePence, LocalDate day) {
-        String lines = LanguageModLoader.format("fee_offer_body", rival.getName(), Signings.money(feePence));
+        return feeLetterLines(rival, null, feePence, day);
+    }
+
+    /** TRF-09: the same for the club approached: a fee across moneys in its own money, with the original and rate */
+    static String feeLetterLines(Club rival, Club own, int feePence, LocalDate day) {
+        String lines = LanguageModLoader.format("fee_offer_body", rival.getName(),
+                TransferMoney.sellerText(rival, own, feePence, day));
+        String why = TransferMoney.whyLine(rival, own, feePence, day);
+        if (why != null) {
+            lines += " " + why;
+        }
         String cap = TransferFees.capLine(day);
         return cap != null ? lines + " " + cap : lines;
     }
@@ -449,13 +462,19 @@ public final class Poaching {
      *         or {@link Signings#GONE}
      */
     public static String askFee(Approach a, int feePence, LocalDate day) {
+        return askFee(null, a, feePence, day);
+    }
+
+    /** TRF-09: the same, the limit read in its owner's money when the fee crosses moneys ({@code game} finds the clubs) */
+    public static String askFee(SaveGame game, Approach a, int feePence, LocalDate day) {
         if (a == null || !a.isOpen()) {
             return Signings.GONE;
         }
         if (a.getFeePence() == null) {
             return TransferFees.NO_FEE;
         }
-        if (TransferFees.overCap(feePence, day)) {
+        if (game != null ? TransferFees.overCap(game.getClubById(a.getClub()), game.getClubById(a.getOwnClub()),
+                feePence, day) : TransferFees.overCap(feePence, day)) {
             return TransferFees.OVER_CAP;
         }
         a.setAskedFeePence(feePence);
@@ -466,8 +485,13 @@ public final class Poaching {
 
     /** RULE-FEE: the answer to "ask more", in words (the limit named when it refused). */
     public static String askAnswer(String result, int feePence, LocalDate day) {
+        return askAnswer(result, Signings.money(feePence), day);
+    }
+
+    /** TRF-09: the same with the fee already in words (in the approached club's money) */
+    public static String askAnswer(String result, String feeText, LocalDate day) {
         if (TransferFees.ASKED.equals(result)) {
-            return LanguageModLoader.format("fee_ask_result_sent", Signings.money(feePence));
+            return LanguageModLoader.format("fee_ask_result_sent", feeText);
         }
         if (TransferFees.OVER_CAP.equals(result)) {
             String cap = TransferFees.capLine(day);
@@ -487,8 +511,14 @@ public final class Poaching {
 
     /** RULE-FEE: the rival meets an asked fee within its stretch, the League's limit and its means. */
     static boolean rivalMeets(Approach a, Club rival, LocalDate day) {
+        return rivalMeets(a, rival, null, day);
+    }
+
+    /** TRF-09: the same, the limit read in its owner's money when the fee crosses moneys */
+    static boolean rivalMeets(Approach a, Club rival, Club own, LocalDate day) {
         int ask = a.getAskedFeePence();
-        return ask <= Math.floor(a.getFeePence() * TransferFees.RIVAL_STRETCH) && !TransferFees.overCap(ask, day)
+        boolean over = own != null ? TransferFees.overCap(rival, own, ask, day) : TransferFees.overCap(ask, day);
+        return ask <= Math.floor(a.getFeePence() * TransferFees.RIVAL_STRETCH) && !over
                 && TransferFees.affords(rival, a.getOfferedPence(), ask);
     }
 
@@ -523,13 +553,13 @@ public final class Poaching {
             String feeWhy = null;
             if (a.getFeePence() != null && !a.isReleased()) {
                 // RULE-FEE: retain and transfer: he goes only with his club's consent to a fee
-                if (a.getAskedFeePence() != null && rivalMeets(a, rival, today)) {
+                if (a.getAskedFeePence() != null && rivalMeets(a, rival, own, today)) {
                     a.setFeePence(a.getAskedFeePence());
                     a.setReleased(true);
                 } else {
                     feeWhy = a.getAskedFeePence() != null
                             ? LanguageModLoader.format("fee_withdrawn_body", rival.getName(),
-                                    Signings.money(a.getAskedFeePence()))
+                                    TransferMoney.sellerText(rival, own, a.getAskedFeePence(), today))
                             : LanguageModLoader.getValue("fee_refused_body");
                 }
             }
@@ -570,7 +600,12 @@ public final class Poaching {
                 }
             }
             if (go && a.getFeePence() != null) {
-                body += " " + LanguageModLoader.format("fee_agreed_body", Signings.money(a.getFeePence()));
+                body += " " + LanguageModLoader.format("fee_agreed_body",
+                        TransferMoney.sellerText(rival, own, a.getFeePence(), today));
+                String why = TransferMoney.whyLine(rival, own, a.getFeePence(), today); // TRF-09
+                if (why != null) {
+                    body += " " + why;
+                }
                 String share = TransferTerms.shareLine(rival, today, a.getFeePence()); // TRF-08
                 if (share != null) {
                     body += " " + share;
@@ -629,8 +664,15 @@ public final class Poaching {
         }
         if (a != null && a.getFeePence() != null && a.getFeePence() > 0) {
             // RULE-FEE: the transfer fee his club accepted passes at the move
-            Shortlists.book(to, a.getFeePence(), now);
-            Shortlists.receive(from, a.getFeePence(), now);
+            if (TransferMoney.crossed(to, from)) {
+                // TRF-09: the buyer pays in its money, the seller gets it in its own at the day's rate, on the record
+                TransferMoney.Fee f = TransferMoney.of(to, from, a.getFeePence(), now.toLocalDate());
+                TransferMoney.stamp(a, f, to, from);
+                TransferMoney.book(to, from, f, now);
+            } else {
+                Shortlists.book(to, a.getFeePence(), now);
+                Shortlists.receive(from, a.getFeePence(), now);
+            }
             // TRF-08: the man's share of the fee, paid by the buyer (none before the market names one)
             TransferTerms.book(to, p, c, a.getFeePence(), now);
         }
