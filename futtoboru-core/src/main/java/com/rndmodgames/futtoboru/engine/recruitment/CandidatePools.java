@@ -33,7 +33,7 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.system.generators.LanguageGenerator;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
-import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -247,6 +247,24 @@ public final class CandidatePools {
     public static PoolRegion regionOf(Club club) {
         RecruitmentData data = data();
         return data == null || club == null ? null : data.poolOfClub(club.getDataId());
+    }
+
+    /**
+     * FIX-ARG-WORLD: the region a screen opens on for a club: its own region, else the first region of its country,
+     * else null (the caller picks)
+     */
+    public static PoolRegion homeRegionOf(Club club) {
+        PoolRegion own = regionOf(club);
+        RecruitmentData data = data();
+        if (own != null || data == null || club == null || club.getCountry() == null) {
+            return own;
+        }
+        for (PoolRegion r : data.getPools().values()) {
+            if (club.getCountry().getDataId() != null && club.getCountry().getDataId().equals(r.country())) {
+                return r;
+            }
+        }
+        return null;
     }
 
     /** @return his age on {@code day} */

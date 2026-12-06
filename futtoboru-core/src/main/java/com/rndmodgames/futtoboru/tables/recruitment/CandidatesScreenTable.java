@@ -52,6 +52,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class CandidatesScreenTable extends VisTable {
 
+    /** FIX-ARG-WORLD: the line shown when the club's country keeps no pool of its own (headless tests find it) */
+    public static final String NO_HOME_POOL_NAME = "candidates-no-home-pool";
+
     private final Futtoboru game;
     private Club currentClub;
     /** the region shown, kept while the screen is reopened */
@@ -103,15 +106,24 @@ public class CandidatesScreenTable extends VisTable {
         }
         // BUG-07a: the screen only reads; the posts and pools are set up when the career is built (JobManager)
         List<PoolRegion> regions = new ArrayList<>(data.getPools().values());
+        // FIX-ARG-WORLD: the club's own region, else one of its country's
+        PoolRegion home = CandidatePools.homeRegionOf(currentClub);
         if (regionId == null || !data.getPools().containsKey(regionId)) {
-            PoolRegion own = CandidatePools.regionOf(currentClub);
-            regionId = own != null ? own.dataId() : regions.get(0).dataId();
+            regionId = home != null ? home.dataId() : regions.get(0).dataId();
         }
         PoolRegion region = data.getPools().get(regionId);
 
         VisLabel title = new WrapLabel(LanguageModLoader.format("candidates_title", region.name()));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
+        if (home == null && currentClub.getCountry() != null && currentClub.getCountry().getCommonName() != null) {
+            // FIX-ARG-WORLD: say why the screen shows another country's pools (no pool for his own yet)
+            VisLabel none = new WrapLabel(LanguageModLoader.format("candidates_no_home_pool",
+                    currentClub.getCountry().getCommonName()));
+            none.setName(NO_HOME_POOL_NAME);
+            none.setColor(UiTheme.color("state.warning"));
+            this.add(none).left().row();
+        }
 
         // QOL2-U8: one line of intro and a "?" that opens the rest
         VisTable intro = new VisTable(true);

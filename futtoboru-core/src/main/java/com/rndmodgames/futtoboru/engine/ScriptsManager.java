@@ -581,7 +581,8 @@ public class ScriptsManager {
                     Log.info(Log.ENGINE_SCRIPTS, "Fixtures status: " + (fixtures != null ? "NOT NULL" : "NULL") + 
                                      ", Size: " + (fixtures != null ? fixtures.size() : 0));
                     
-                    if (fixtures != null && fixtures.size() > 0) {
+                    // FIX-ARG-WORLD: only a league of the player's club or of his club's country stops time for its draw
+                    if (fixtures != null && fixtures.size() > 0 && leagueDrawConcernsPlayer(currentGame, league)) {
                         Log.info(Log.ENGINE_SCRIPTS, "Calling createLeagueDrawMessage()...");
                         com.rndmodgames.futtoboru.data.Message drawMessage = 
                             messageManager.createLeagueDrawMessage(league);
@@ -643,6 +644,31 @@ public class ScriptsManager {
             Log.error(Log.ENGINE_SCRIPTS, e);
             Log.error(Log.ENGINE_SCRIPTS, "ScriptsManager", "Error creating messages", e);
         }
+    }
+
+    /**
+     * FIX-ARG-WORLD: true when a new league's draw is the player's business: his club plays in it, or it is played in
+     * his club's country (his own country without a club). Unknown country on either side: true, as before.
+     */
+    static boolean leagueDrawConcernsPlayer(com.rndmodgames.futtoboru.system.SaveGame game, League league) {
+        if (game == null || league == null) {
+            return true;
+        }
+        Club club = game.getCurrentClub();
+        if (club != null && league.getLeagueClubs() != null) {
+            for (Club c : league.getLeagueClubs()) {
+                if (c != null && c.getId() != null && c.getId().equals(club.getId())) {
+                    return true;
+                }
+            }
+        }
+        com.rndmodgames.futtoboru.data.Country country = club != null ? club.getCountry()
+                : game.getOwner() != null ? game.getOwner().getCurrentCountry() : null;
+        String leagueCountry = league.getCountryDataId();
+        if (country == null || country.getDataId() == null || leagueCountry == null) {
+            return true;
+        }
+        return leagueCountry.equals(country.getDataId());
     }
 
     /**

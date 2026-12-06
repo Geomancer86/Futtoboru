@@ -177,12 +177,14 @@ public class CompetitionsScreenTable extends VisTable {
             this.add(filterBar(countries)).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
         }
         boolean grouping = countries.size() > 1;
+        // FIX-ARG-WORLD: the player's own country's competitions first (his club's country)
+        Country home = currentGame.getCurrentClub() == null ? null : currentGame.getCurrentClub().getCountry();
 
         // --- LEAGUES SECTION ---
         VisTable leagueTable = section(LanguageModLoader.getValue("competitions_leagues"),
             LanguageModLoader.getValue("competitions_league_name"), LanguageModLoader.getValue("competitions_clubs"),
             LanguageModLoader.getValue("competitions_country"));
-        addRows(leagueTable, CompetitionListing.grouped(CompetitionListing.filter(leagueRows, filter)), grouping);
+        addRows(leagueTable, CompetitionListing.grouped(CompetitionListing.filter(leagueRows, filter), home), grouping);
 
         if (abroad != null && foreignOpen && (filter == null || CompetitionListing.sameCountry(abroad, filter))) {
             this.add(foreignCard()).padLeft(pad).padTop(UiTheme.space("md")).left().row();
@@ -196,7 +198,7 @@ public class CompetitionsScreenTable extends VisTable {
         }
 
         // --- CUPS SECTION ---
-        List<CompetitionListing.Row> shownCups = CompetitionListing.grouped(CompetitionListing.filter(cupRows, filter));
+        List<CompetitionListing.Row> shownCups = CompetitionListing.grouped(CompetitionListing.filter(cupRows, filter), home);
         if (!shownCups.isEmpty()) {
             VisTable cupTable = section(LanguageModLoader.getValue("competitions_cups"),
                 LanguageModLoader.getValue("competitions_cup_name"), LanguageModLoader.getValue("competitions_teams"),

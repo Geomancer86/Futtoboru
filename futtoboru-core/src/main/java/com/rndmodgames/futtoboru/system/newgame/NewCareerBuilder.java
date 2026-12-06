@@ -218,6 +218,49 @@ public final class NewCareerBuilder {
         return out;
     }
 
+    /**
+     * FIX-ARG-WORLD: the countries the world step ticks before the player touches it. A calendar-year start
+     * (Argentina 1893, {@link #calendarYearStart}) ticks only the start season's own countries: the British clubs
+     * loaded by the other packs stay out of the career (the Argentine league abroad runs as background, ARG-AI), so
+     * no English cup draw, body or letter reaches it. Any other start ticks every country with clubs, as before.
+     */
+    public List<Country> defaultCountries(Season season, List<CountryOption> options) {
+        List<Country> available = new ArrayList<>();
+        for (CountryOption option : options) {
+            if (option.available()) {
+                available.add(option.country());
+            }
+        }
+        if (!calendarYearStart(season)) {
+            return available;
+        }
+        List<Country> own = new ArrayList<>();
+        for (Country country : available) {
+            if (season.getCountries().contains(country)) {
+                own.add(country);
+            }
+        }
+        return own.isEmpty() ? available : own;
+    }
+
+    /**
+     * FIX-ARG-WORLD: true when the season's first country plays a calendar-year season on its start date (the same
+     * test the loader makes for the engagements' year, {@code DatabaseLoader.useContractYear})
+     */
+    public static boolean calendarYearStart(Season season) {
+        if (season == null || season.getStartDate() == null || season.getCountries() == null
+                || season.getCountries().isEmpty() || season.getCountries().get(0) == null) {
+            return false;
+        }
+        String country = season.getCountries().get(0).getDataId();
+        if (!com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(country)) {
+            return false;
+        }
+        int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                .startYearOf(season.getStartDate().toLocalDate(), country);
+        return com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeason(year, country).isInverted();
+    }
+
     CountryOption countryOption(Country country) {
         List<Club> clubs = clubsOf(country);
         List<String> leagues = new ArrayList<>();
