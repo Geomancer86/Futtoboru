@@ -228,7 +228,7 @@ public class GameData {
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
         ENUMS.put("rule_body", new TreeSet<>(Arrays.asList("fa", "fa-council", "football-league", "sfa")));
         ENUMS.put("applies_to", new TreeSet<>(Arrays.asList("professional", "amateur", "all")));
-        ENUMS.put("wage_type", new TreeSet<>(Arrays.asList("example", "band")));
+        ENUMS.put("wage_type", new TreeSet<>(Arrays.asList("example", "band", "cap")));
         ENUMS.put("standing", new TreeSet<>(Arrays.asList("leading", "middling", "small", "any")));
         ENUMS.put("source_kind", new TreeSet<>(Arrays.asList("local-junior", "works-team", "scottish-import",
                 "league-poach", "released", "amateur", "veteran", "schoolboy")));
@@ -525,8 +525,10 @@ public class GameData {
                 "pence", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("wage", "id", "str!", "type", "enum:wage_type!", "from", "date!", "until", "date", "standing",
                 "enum:standing!", "club", "ref:club", "person", "ref:person", "weeklyPence", "int",
-                "summerWeeklyPence", "int", "minWeeklyPence", "int", "maxWeeklyPence", "int", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "summerWeeklyPence", "int", "minWeeklyPence", "int", "maxWeeklyPence", "int",
+                // ECO-11: a country's own bands in its money (minWeekly/maxWeekly), a country's cap (maxMonthly)
+                "country", "ref:country", "currency", "ref:currency", "minWeekly", "num", "maxWeekly", "num",
+                "maxMonthly", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("origin", "id", "str!", "name", "str!", "occupations", "refs:occupation!", "sourceKinds",
                 "enums:source_kind!", "nudges", "attrs!", "literacyShift", "int!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -2858,7 +2860,20 @@ public class GameData {
             if ("example".equals(v.getString("type", null)) && !v.has("weeklyPence")) {
                 report.error(where, "an `example` needs `weeklyPence`");
             }
-            if ("band".equals(v.getString("type", null))) {
+            if ("cap".equals(v.getString("type", null))
+                    && (!v.has("country") || !v.has("currency") || !v.has("maxMonthly"))) {
+                report.error(where, "a `cap` needs `country`, `currency` and `maxMonthly`");
+            }
+            boolean ownMoney = v.has("currency") && !"gbp".equals(v.getString("currency", null));
+            if ("band".equals(v.getString("type", null)) && ownMoney) {
+                JsonValue lo = v.get("minWeekly");
+                JsonValue hi = v.get("maxWeekly");
+                if (lo == null || hi == null) {
+                    report.error(where, "a `band` in another money needs `minWeekly` and `maxWeekly`");
+                } else if (lo.isNumber() && hi.isNumber() && lo.asDouble() > hi.asDouble()) {
+                    report.error(where, "minWeekly " + lo.asDouble() + " is above maxWeekly " + hi.asDouble());
+                }
+            } else if ("band".equals(v.getString("type", null))) {
                 JsonValue lo = v.get("minWeeklyPence");
                 JsonValue hi = v.get("maxWeeklyPence");
                 if (lo == null || hi == null) {
@@ -2867,7 +2882,8 @@ public class GameData {
                     report.error(where, "minWeeklyPence " + lo.asLong() + " is above maxWeeklyPence " + hi.asLong());
                 }
             }
-            for (String f : new String[] { "weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence" }) {
+            for (String f : new String[] { "weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence",
+                    "minWeekly", "maxWeekly", "maxMonthly" }) {
                 JsonValue x = v.get(f);
                 if (x != null && x.isNumber() && x.asDouble() < 0) {
                     report.error(where + "." + f, "must not be negative");

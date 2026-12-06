@@ -465,17 +465,17 @@ public class PlayerDetailScreenTable extends VisTable {
             if (contract.isAmateur()) {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));
                 contractTable.add(com.rndmodgames.futtoboru.ui.UiTooltips.term(new WrapLabel(LanguageModLoader.format("player_amateur_expenses",
-                        com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getWeeklyExpenses()))), "player_amateur_expenses")).left();
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(contract, contract.getWeeklyExpenses()))), "player_amateur_expenses")).left();
                 contractTable.row();
             } else {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_weekly_wage"))).left().width(UiTheme.size("col.label"));
                 contractTable.add(new WrapLabel(LanguageModLoader.format("player_wage_in_season",
-                        com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getWeeklyWage())))).left();
+                        com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(contract, contract.getWeeklyWage())))).left();
                 contractTable.row();
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_summer_pay"))).left().width(UiTheme.size("col.label"));
                 contractTable.add(new WrapLabel(contract.hasSummerPay()
                         ? LanguageModLoader.format("player_summer_pay_weekly",
-                                com.rndmodgames.futtoboru.engine.finances.Money.format(contract.getSummerWage()))
+                                com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(contract, contract.getSummerWage()))
                         : LanguageModLoader.getValue("player_summer_pay_none"))).left();
                 contractTable.row();
             }
@@ -694,7 +694,8 @@ public class PlayerDetailScreenTable extends VisTable {
         VisTextButton release = new VisTextButton(LanguageModLoader.getValue("release_button"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(release, "tip_ux_release");
         String reason = why != null ? LanguageModLoader.getValue(why)
-                : com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.whyNot(mine, pence);
+                : com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.whyNot(mine,
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(mine, pence)); // ECO-11
         release.setDisabled(reason != null);
         release.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
@@ -703,7 +704,8 @@ public class PlayerDetailScreenTable extends VisTable {
                     return;
                 }
                 com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.releaseMidSeason(release.getStage(), mine,
-                        man.getPerson().getName() + " " + man.getPerson().getLastname(), pence, () -> {
+                        man.getPerson().getName() + " " + man.getPerson().getLastname(),
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(mine, pence), () -> {
                             com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.release(save, mine, man,
                                     save.getGameDate(), true);
                             // HL-B3b: he is no longer ours (no contract to look up): the squad, not his page again
@@ -743,7 +745,7 @@ public class PlayerDetailScreenTable extends VisTable {
         String why = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.whyNot(save, mine, man,
                 save.getGameDate().toLocalDate()); // RULE-WAGE: also the League's maximum wage
         VisTextButton terms = new VisTextButton(LanguageModLoader.format("terms_button",
-                com.rndmodgames.futtoboru.engine.finances.Money.format(
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(
                         com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(newPence))));
         terms.setDisabled(why != null);
         terms.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
@@ -798,7 +800,7 @@ public class PlayerDetailScreenTable extends VisTable {
             final boolean semi = terms.semi();
             VisTextButton b = new VisTextButton(LanguageModLoader.format(
                     semi ? "turnpro_button_semi" : "turnpro_button_pro",
-                    com.rndmodgames.futtoboru.engine.finances.Money.format(terms.weekly())));
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(terms.weekly())));
             b.setDisabled(why != null || terms.weekly().signum() <= 0);
             b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override

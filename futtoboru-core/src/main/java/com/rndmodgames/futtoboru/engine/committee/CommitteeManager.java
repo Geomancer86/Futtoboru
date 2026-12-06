@@ -44,7 +44,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.system.newgame.DifficultyDial;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
+
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -381,9 +382,11 @@ public final class CommitteeManager {
             c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
         }
+        // ECO-11: the club's country's own bands (in its money) first, else England's
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
-                ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate()) : null;
-        c.setWageBandPence(wageBandPence(band, ContractManager.bandOf(game, club, year)));
+                ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
+                        club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
+        c.setWageBandPence(wageBandPence(club, band, ContractManager.bandOf(game, club, year)));
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + ": top "
                 + c.getTargetPosition() + ", balance " + balance + ", cup " + c.getCupTiesExpected());
     }
@@ -395,14 +398,41 @@ public final class CommitteeManager {
      * (20-50s): without the floor the committee voted down every ordinary League signing (FIX-07).
      */
     static int wageBandPence(WageRecord band, ContractBand contract) {
-        int pence = band != null && band.getMaxWeeklyPence() != null ? band.getMaxWeeklyPence()
-                : Committee.DEFAULT_BAND_PENCE;
+        return wageBandPence(null, band, contract);
+    }
+
+    /**
+     * ECO-11: {@link #wageBandPence(WageRecord, ContractBand)} in the club's own money (its terms are in it): a band of
+     * that money is read as it is, a pound band (and the default) turned into it; "pence" are 1/240 of that money.
+     */
+    static int wageBandPence(Club club, WageRecord band, ContractBand contract) {
+        String money = com.rndmodgames.futtoboru.engine.finances.BookMoney.ledgerMoney(club);
+        int pence;
+        if (band != null && band.weeklyMax() != null && !"gbp".equals(band.getCurrency())) {
+            pence = money.equals(band.getCurrency()) ? toPence(band.weeklyMax())
+                    : poundPence(club, band.getMaxWeeklyPence() != null ? band.getMaxWeeklyPence() : Committee.DEFAULT_BAND_PENCE);
+        } else {
+            pence = poundPence(club, band != null && band.getMaxWeeklyPence() != null ? band.getMaxWeeklyPence()
+                    : Committee.DEFAULT_BAND_PENCE);
+        }
         if (contract != null && contract.getSeasonWageMax().signum() > 0) {
             int mid = (ContractBand.shillings(contract.getSeasonWageMin())
                     + ContractBand.shillings(contract.getSeasonWageMax())) / 2;
             pence = Math.max(pence, mid * 12);
         }
         return pence;
+    }
+
+    /** pound pence in the club's money's 1/240 units (the same number for a £ club) */
+    private static int poundPence(Club club, int pence) {
+        java.math.BigDecimal rate = com.rndmodgames.futtoboru.engine.finances.BookMoney.rate(club);
+        return rate == null ? pence : java.math.BigDecimal.valueOf(pence).multiply(rate)
+                .setScale(0, java.math.RoundingMode.HALF_UP).intValueExact();
+    }
+
+    private static int toPence(java.math.BigDecimal amount) {
+        return amount.multiply(java.math.BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.HALF_UP)
+                .intValueExact();
     }
 
     /**

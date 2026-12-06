@@ -129,7 +129,7 @@ public final class LoansCard {
             PlayerContract c = o.lender().getContractForPlayer(p.getId());
             wrapped(content, LanguageModLoader.format("trf07_why_take", o.lender().getName(),
                     o.lender().getPlayers().size(), ContractTerms.age(p, day),
-                    Money.format(Loans.borrowerShare(c != null ? c.getWeeklyWage() : null))), "text.secondary", WHY);
+                    com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(c, Loans.borrowerShare(c != null ? c.getWeeklyWage() : null))), "text.secondary", WHY);
         }
     }
 

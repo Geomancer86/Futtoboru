@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1981,
+  "next": 1994,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1407,7 +1407,20 @@
       "band-leading-1893": 992,
       "band-middling-1893": 993,
       "band-small-1893": 994,
-      "band-capped-1901": 995
+      "band-capped-1901": 995,
+      "band-capped-1946": 1981,
+      "band-capped-1958": 1982,
+      "haynes-fulham-1961": 1983,
+      "band-leading-1961": 1984,
+      "band-middling-1961": 1985,
+      "band-small-1961": 1986,
+      "band-argentina-leading-1946": 1987,
+      "band-argentina-middling-1946": 1988,
+      "band-argentina-small-1946": 1989,
+      "band-argentina-leading-1956": 1990,
+      "band-argentina-middling-1956": 1991,
+      "band-argentina-small-1956": 1992,
+      "cap-bundesliga-1963": 1993
     },
     "origin": {
       "mill": 967,

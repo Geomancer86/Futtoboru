@@ -116,7 +116,7 @@ RULE_KINDS = {"registration", "residence", "second-registration-consent", "regis
 RULE_VALUES = {"residence": ("miles", "years"), "registration-wait": ("days",), "max-wage": ("pence",)}
 RULE_BODIES = {"fa", "fa-council", "football-league", "sfa"}
 APPLIES_TO = {"professional", "amateur", "all"}
-WAGE_TYPES = {"example", "band"}
+WAGE_TYPES = {"example", "band", "cap"}
 STANDINGS = {"leading", "middling", "small", "any"}
 # docs/design/RECRUITMENT_AND_TRIALS.md §3.1 candidate source kinds
 SOURCE_KINDS = {"local-junior", "works-team", "scottish-import", "league-poach", "released", "amateur", "veteran",
@@ -540,7 +540,11 @@ SPECS = {
     "wage": {"id": ("str", True), "type": ("enum:wage_type", True), "from": ("date", True), "until": ("date", False),
              "standing": ("enum:standing", True), "club": ("ref:club", False), "person": ("ref:person", False),
              "weeklyPence": ("int", False), "summerWeeklyPence": ("int", False), "minWeeklyPence": ("int", False),
-             "maxWeeklyPence": ("int", False), "confidence": ("enum:data_confidence", True),
+             "maxWeeklyPence": ("int", False),
+             # ECO-11: a country's own bands in its money (minWeekly/maxWeekly) and a country's cap (maxMonthly)
+             "country": ("ref:country", False), "currency": ("ref:currency", False), "minWeekly": ("num", False),
+             "maxWeekly": ("num", False), "maxMonthly": ("num", False),
+             "confidence": ("enum:data_confidence", True),
              "sources": ("strs", True), "notes": ("str", False)},
     "origin": {"id": ("str", True), "name": ("str", True), "occupations": ("refs:occupation", True),
                "sourceKinds": ("enums:source_kind", True), "nudges": ("attrs", True), "literacyShift": ("int", True),
@@ -1666,13 +1670,23 @@ def check_wages(data, where: str, rep: Report):
         check_span(r, w, rep)
         if r.get("type") == "example" and r.get("weeklyPence") is None:
             rep.error(w, "an `example` needs `weeklyPence`")
-        if r.get("type") == "band":
+        if r.get("type") == "cap" and any(r.get(f) is None for f in ("country", "currency", "maxMonthly")):
+            rep.error(w, "a `cap` needs `country`, `currency` and `maxMonthly`")
+        own_money = r.get("currency") not in (None, "gbp")
+        if r.get("type") == "band" and own_money:
+            lo, hi = r.get("minWeekly"), r.get("maxWeekly")
+            if lo is None or hi is None:
+                rep.error(w, "a `band` in another money needs `minWeekly` and `maxWeekly`")
+            elif is_num(lo) and is_num(hi) and lo > hi:
+                rep.error(w, f"minWeekly {lo} is above maxWeekly {hi}")
+        elif r.get("type") == "band":
             lo, hi = r.get("minWeeklyPence"), r.get("maxWeeklyPence")
             if lo is None or hi is None:
                 rep.error(w, "a `band` needs `minWeeklyPence` and `maxWeeklyPence`")
             elif is_num(lo) and is_num(hi) and lo > hi:
                 rep.error(w, f"minWeeklyPence {lo} is above maxWeeklyPence {hi}")
-        for f in ("weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence"):
+        for f in ("weeklyPence", "summerWeeklyPence", "minWeeklyPence", "maxWeeklyPence", "minWeekly", "maxWeekly",
+                  "maxMonthly"):
             if is_num(r.get(f)) and r[f] < 0:
                 rep.error(f"{w}.{f}", "must not be negative")
 

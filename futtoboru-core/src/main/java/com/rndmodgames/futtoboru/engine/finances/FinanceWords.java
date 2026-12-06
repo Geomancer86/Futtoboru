@@ -135,7 +135,7 @@ public final class FinanceWords {
             }
         }
         if (n == 0) {
-            return BookMoney.toBooks(club, ContractTerms.wageBill(club, false)); // ECO-06: as the books are
+            return ContractTerms.wageBill(club, false); // ECO-06: as the books are
         }
         return sum.divide(BigDecimal.valueOf(n), 4, java.math.RoundingMode.HALF_UP);
     }

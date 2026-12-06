@@ -224,8 +224,8 @@ public class BudgetManager {
         int playing = 0;
         BigDecimal wages = BigDecimal.ZERO;
         // ECO-06: the wage bill is contract terms (engine pounds), the budget is books (the club's money)
-        BigDecimal season35 = BookMoney.toBooks(club, ContractTerms.wageBill(club, false));
-        BigDecimal summer = BookMoney.toBooks(club, ContractTerms.wageBill(club, true));
+        BigDecimal season35 = ContractTerms.wageBill(club, false);
+        BigDecimal summer = ContractTerms.wageBill(club, true);
         // FIX-ECO: the close season's running costs are lower than a playing week's; a budget planned in the close
         // season prices its playing weeks on a sampled October week (ARG-PLAY-2: the league's second month, May 1893)
         ClubExpenses playingWeek = week;

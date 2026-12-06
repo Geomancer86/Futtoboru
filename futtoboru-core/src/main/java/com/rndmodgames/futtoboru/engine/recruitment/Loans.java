@@ -414,7 +414,9 @@ public final class Loans {
             }
             BigDecimal rest = ContractTerms.weeklyPay(borrower, c, day).subtract(
                     share(ContractTerms.weeklyPay(borrower, c, day), share));
-            total = in ? total.subtract(rest) : total.add(rest);
+            // ECO-11: the engagement is in the borrower's money; the lender pays its part in its own
+            total = in ? total.subtract(rest)
+                    : total.add(com.rndmodgames.futtoboru.engine.finances.BookMoney.convert(borrower, club, rest));
         }
         return total.setScale(2, RoundingMode.HALF_UP);
     }

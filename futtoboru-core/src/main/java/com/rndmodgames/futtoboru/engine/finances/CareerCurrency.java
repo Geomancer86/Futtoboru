@@ -67,6 +67,16 @@ public final class CareerCurrency {
         return club;
     }
 
+    /** ECO-11: a club of the career's game by id (null without a game or such a club), for its terms' money */
+    public static Club clubOfGame(Long id) {
+        SaveGame g = game;
+        if (g == null || id == null) {
+            return null;
+        }
+        Club career = club();
+        return career != null && id.equals(career.getId()) ? career : g.getClubById(id);
+    }
+
     /** @return the career's own money, or null for pounds sterling */
     public static Currency active() {
         Country c = country();
