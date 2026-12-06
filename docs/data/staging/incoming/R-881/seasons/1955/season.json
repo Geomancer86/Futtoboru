@@ -1,0 +1,359 @@
+{
+  "id": "1955",
+  "name": "1955 Season",
+  "description": "Staged pack for the 1955 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1955-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru55.html",
+    "https://www.rsssf.org/tablesa/arg55.html",
+    "https://es.wikipedia.org/wiki/Campeonato_colombiano_1955",
+    "https://es.wikipedia.org/wiki/Campeonato_de_Guayaquil",
+    "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+    "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru55.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru55.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru55.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-30",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg55.html",
+          "notes": "First match printed 1955-04-30. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg55.html",
+          "notes": "Last match printed within 1955: 1955-12-11 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg55.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-30",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1955.htm",
+          "notes": "First match printed 1955-07-30 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1955.htm",
+          "notes": "Last match printed 1955-12-31 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1955.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1955.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1955",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1955",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1955"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1955, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1955",
+          "notes": "Not read; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1955",
+          "notes": "Not read; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1955"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1955",
+      "competition": "uruguayan-primera-division",
+      "name": "1955 Uruguayan Primera Division",
+      "participants": [
+        "ca-river-plate-montevideo",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru55.html"
+      ],
+      "notes": "R-873: 10 clubs, 18 rounds, 90 matches, undated; Nacional champions; River Plate relegated. Table differs from the rows in points for Sud America and Liverpool (exception filed). Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1955",
+      "competition": "argentine-primera-division",
+      "name": "1955 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg55.html"
+      ],
+      "notes": "R-873: 16 clubs, 30 rounds, 243 rows (5 without goals: three abandoned matches and two awards; one continuation row); River Plate champions; Platense relegated. Table differs from the rows for River Plate, San Lorenzo and Estudiantes (exception filed)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1955",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1955 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "america-football-club-rio",
+        "vasco-da-gama",
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "bonsucesso-rio",
+        "botafogo-football-club",
+        "portuguesa-rio",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "canto-do-rio-niteroi",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1955.htm"
+      ],
+      "notes": "R-874: 12 clubs, 150 rows (first two turns, third turn of six clubs, and a three-match Flamengo-America series 26 Mar-4 Apr 1956 that the final classification counts); Flamengo champions; the 19 Mar 1956 America 2-0 Fluminense title match is in the playoff file (not counted in the classification)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1955",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1955 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "guarani-campinas",
+        "xv-de-novembro-jau",
+        "ec-taubate",
+        "ponte-preta-campinas",
+        "xv-de-novembro-piracicaba",
+        "sao-bento-sao-caetano-do-sul",
+        "clube-atletico-linense",
+        "esporte-clube-noroeste",
+        "jabaquara-atletico-clube-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1955.htm"
+      ],
+      "notes": "R-874: 14 clubs, 182 rows (to 15 Jan 1956; one Guarani-Sao Bento row dated 31 May 1956); Santos champions; Taubate and Sao Bento (SCS) enter. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "colombian-primera-division-1955",
+      "competition": "colombian-primera-division",
+      "name": "1955 Colombian Primera Division",
+      "participants": [
+        "independiente-medellin",
+        "atletico-nacional",
+        "deportes-quindio",
+        "millonarios",
+        "boca-juniors-de-cali",
+        "america-de-cali",
+        "deportes-tolima",
+        "cucuta-deportivo",
+        "santa-fe",
+        "deportivo-cali"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1955"
+      ],
+      "notes": "R-881: 10 clubs, three rounds (27 fechas of 5 matches, 135 rows), fecha dates printed (24 April to 6 November 1955). Independiente Medellin champions, Atletico Nacional runners-up, no play-off (the page text mentions a 1-3 win in Medellin over Nacional that is not in the fecha lists). The club table prints the third place as Caldas, the fecha lists Quindio: staged as deportes-quindio. Fecha 1 Cucuta 2-2 Millonarios: Millonarios began with 8 players (one plane for the squad). Table agrees with the rows for all 10 clubs. Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1955",
+      "competition": "guayaquil-professional-championship",
+      "name": "1955 Campeonato de Futbol del Guayas",
+      "participants": [
+        "barcelona-sc",
+        "emelec"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Guayaquil"
+      ],
+      "notes": "R-881: champion Barcelona, runner-up Emelec (es Wikipedia \"Campeonato de Guayaquil\" list). The season page, table, participants and results were not read in this batch."
+    },
+    {
+      "id": "la-paz-football-association-championship-1955",
+      "competition": "la-paz-football-association-championship",
+      "name": "1955 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "chaco-petrolero",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-881: champion Chaco Petrolero, runner-up Bolivar (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). Same competition id as the 1950 edition, which es Wikipedia calls the first Campeonato Profesional Paceno season. No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1955",
+      "competition": "venezuelan-primera-division",
+      "name": "1955 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "la-salle-caracas",
+        "deportivo-espanol-venezuela"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-881: champion La Salle, runner-up Deportivo Espanol (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; no score or third place printed). Participants, table and results not printed."
+    }
+  ]
+}

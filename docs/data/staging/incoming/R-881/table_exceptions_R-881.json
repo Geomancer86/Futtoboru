@@ -1,0 +1,153 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "boca-juniors-de-cali",
+      "cucuta-deportivo",
+      "deportivo-cali",
+      "deportes-quindio",
+      "santa-fe",
+      "sporting-barranquilla",
+      "junior-barranquilla",
+      "once-deportivo-de-manizales",
+      "deportes-caldas-manizales",
+      "deportivo-pereira",
+      "atletico-bucaramanga",
+      "america-de-cali",
+      "deportivo-samarios",
+      "atletico-nacional",
+      "universidad-nacional-bogota",
+      "huracan-medellin"
+    ],
+    "reason": "The printed table and the 306 staged rows differ for 17 of 18 clubs differences are mostly 1 to 5 goals and 1 to 2 results per club (e.g. Cucuta Deportivo 21-6-7 printed v 19-7-8 rows, Boca Juniors de Cali gf 110 v 107, Millonarios 28-4-2 v 28-5-1, Universidad Nacional 5-4-25 v 7-3-24). The page prints no walkover or award. The page was read through the fetch tool summary (no raw text), so a transcription slip is possible; rows kept as printed in the fecha lists.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "boca-juniors-de-cali",
+      "deportivo-pereira",
+      "deportivo-cali",
+      "junior-barranquilla",
+      "america-de-cali",
+      "santa-fe",
+      "universidad-nacional-bogota",
+      "deportivo-samarios",
+      "deportivo-manizales",
+      "atletico-nacional",
+      "sporting-colombia",
+      "atletico-bucaramanga"
+    ],
+    "reason": "The printed table and the 210 staged rows differ for 12 of 15 clubs. The round-10 \"rests\" labels name Deportivo Manizales although it plays: the rows give Manizales 30 games and Atletico Nacional 26 against 28 printed for both, so the fecha lists carry a mis-keyed fixture. Bucaramanga lost its walkover at Samarios (awarded, no goals).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "millonarios",
+      "deportes-quindio",
+      "boca-juniors-de-cali",
+      "santa-fe",
+      "deportivo-cali",
+      "cucuta-deportivo",
+      "junior-barranquilla",
+      "sporting-colombia",
+      "deportivo-pereira",
+      "atletico-bucaramanga"
+    ],
+    "reason": "The printed table and the 132 staged rows differ by one goal or one result for 10 of 12 clubs: the table counts the printed walkover scores as goals (e.g. Bucaramanga GA 45 v 36 in rows, 9 games awarded 0-1/1-0) and credits Quindio with the win printed 1-0 although DIMAYOR awarded the game to Santa Fe (Quindio 14 W in table v 13, Santa Fe 12 W v 13). Awards staged without goals.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1953"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1954",
+    "competition": "colombian-primera-division",
+    "clubs": [
+      "atletico-manizales",
+      "millonarios"
+    ],
+    "reason": "Atletico Manizales gf 31 printed v 32 in rows, Millonarios ga 28 v 29: one goal each. Eight of ten clubs agree. Four unplayed fixtures and six matrix walkovers are not in the rows (listed in the edition notes).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "rio-guayas-guayaquil",
+      "patria-guayaquil",
+      "barcelona-sc",
+      "emelec",
+      "norteamerica-guayaquil"
+    ],
+    "reason": "Goals agree with the rows for all clubs but wins/draws/losses differ for Rio Guayas (8-3-3 printed v 8-5-1 rows), Patria (7-2-5 v 7-3-4), Barcelona (7-2-5 v 8-1-5), Emelec (5-5-4 v 5-4-5) and Norte America (2-2-10 v 3-2-9). Round 14 is printed identically to round 7; the printed points do not follow the rows.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1952",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "norteamerica-guayaquil",
+      "everest-guayaquil",
+      "barcelona-sc",
+      "9-de-octubre-guayaquil",
+      "valdez-sporting-club",
+      "emelec"
+    ],
+    "reason": "The printed table and the 56 staged rows differ for Norte America (9-2-3 v 9-4-1), Everest (8-1-5 v 8-2-4), Barcelona gf 26 v 27, 9 de Octubre (5-2-7 gf 23 ga 27 v 2-6-6 ga 31), Valdez gf 25 v 26, Emelec ga 38 v 39. The page itself flags the Norte America row. Page read through the fetch tool summary.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1952"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "valdez-sporting-club",
+      "barcelona-sc",
+      "everest-guayaquil",
+      "patria-guayaquil",
+      "norteamerica-guayaquil",
+      "chacarita-guayaquil"
+    ],
+    "reason": "First-stage table v the 72 first-stage rows: Valdez (10-2-4 gf 25 ga 20 v 9-3-4 27-19), Barcelona (9-1-6 ga 21 v 9-2-5 ga 22), Everest (6-5-5 v 6-6-4 gf 27), Patria (5-5-6 v 5-6-5), Norte America (4-6-6 v 4-7-5) and Chacarita (14 played, ga 40 v 16 played, ga 39).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1954",
+    "competition": "guayaquil-professional-championship",
+    "clubs": [
+      "valdez-sporting-club",
+      "emelec",
+      "patria-guayaquil",
+      "norteamerica-guayaquil",
+      "panama-sporting-guayaquil"
+    ],
+    "reason": "First-stage table v the 72 rows: Valdez gf 33 ga 18 v 34-19, Emelec ga 26 v 25, Patria ga 29 v 31, Norte America ga 33 v 32, Panama 4-2-10 v 5-2-9. The printed points do not follow 2 per win for Valdez either.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954"
+    ]
+  }
+]

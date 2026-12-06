@@ -1,0 +1,374 @@
+{
+  "id": "1951",
+  "name": "1951 Season",
+  "description": "Staged pack for the 1951 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1951-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru51.html",
+    "https://www.rsssf.org/tablesa/arg51.html",
+    "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951",
+    "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951",
+    "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o",
+    "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "colombia",
+    "ecuador",
+    "bolivia",
+    "venezuela"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru51.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg51.html",
+          "notes": "First match printed 1951-04-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg51.html",
+          "notes": "Last match printed within 1951: 1951-12-05 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg51.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-02",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1951.htm",
+          "notes": "First match printed 1951-06-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1951.htm",
+          "notes": "Last match printed 1951-12-30 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1951.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951",
+          "notes": "Not printed; placeholder bound (D30)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+        ],
+        "notes": "Round dates are not printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "07-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951",
+          "notes": "Span start as printed; weekday not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-25",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951",
+          "notes": "Span end as printed; weekday not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1951",
+      "competition": "uruguayan-primera-division",
+      "name": "1951 Uruguayan Primera Division",
+      "participants": [
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru51.html"
+      ],
+      "notes": "R-873: 10 clubs, 18 rounds, 90 matches, undated; Penarol champions; Montevideo Wanderers relegated. Table differs from the rows for Nacional and Danubio (exception filed). Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1951",
+      "competition": "argentine-primera-division",
+      "name": "1951 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "quilmes-cricket-club",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg51.html"
+      ],
+      "notes": "R-873: 17 clubs, 34 rounds, 272 rows + a two-leg championship playoff (Racing Club v Banfield, 1 and 5 Dec, Racing champions); Quilmes and Gimnasia y Esgrima relegated. Table (arghist) equals the rows for every club (Racing printed without a position)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1951",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1951 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "canto-do-rio-niteroi"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1951.htm"
+      ],
+      "notes": "R-874: 11 clubs, 110 rows (5 dated Jan 1952); Fluminense and Bangu level on 31 points, Fluminense champions by two tie-break matches (13 and 20 Jan 1952) in results_1951_rio-lfrj_playoff.csv. Madureira 2-1 Botafogo (9 Dec): Botafogo claim for the points not upheld, match counted."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1951",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1951 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "radium-fc",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "juventus-sao-paulo",
+        "xv-de-novembro-piracicaba",
+        "sao-paulo-railway-fc-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "jabaquara-atletico-clube-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+      ],
+      "notes": "R-874: 15 clubs, 210 rows (to 27 Jan 1952); Corinthians champions; XV de Jau v Jabaquara 3-match playoff (Feb 1952) in the playoff file. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "colombian-primera-division-1951",
+      "competition": "colombian-primera-division",
+      "name": "1951 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "boca-juniors-de-cali",
+        "cucuta-deportivo",
+        "deportivo-cali",
+        "deportes-quindio",
+        "santa-fe",
+        "sporting-barranquilla",
+        "junior-barranquilla",
+        "once-deportivo-de-manizales",
+        "deportes-caldas-manizales",
+        "deportivo-pereira",
+        "atletico-bucaramanga",
+        "america-de-cali",
+        "deportivo-samarios",
+        "atletico-nacional",
+        "independiente-medellin",
+        "universidad-nacional-bogota",
+        "huracan-medellin"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+      ],
+      "notes": "R-881: 18 clubs, double round-robin of 34 fechas (306 rows). Millonarios champions, Boca Juniors de Cali runners-up, no play-off. No match date printed. The page infobox says 210 matches but the fecha lists give 306. Fecha lists print \"Atletico Quindio\", the table \"Deportes Quindio\" (one club, deportes-quindio); \"Sporting Barranquilla\" is staged as new club sporting-barranquilla. 17 clubs disagree between the printed table and the rows (exception filed; the fetch tool returns a page summary, so a transcription slip is possible). Points 2-1-0."
+    },
+    {
+      "id": "guayaquil-professional-championship-1951",
+      "competition": "guayaquil-professional-championship",
+      "name": "1951 Campeonato de Futbol del Guayas",
+      "participants": [
+        "rio-guayas-guayaquil",
+        "patria-guayaquil",
+        "barcelona-sc",
+        "everest-guayaquil",
+        "emelec",
+        "reed-club-guayaquil",
+        "9-de-octubre-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+      ],
+      "notes": "R-881: 8 clubs, home and away, 14 rounds of 4 matches (56 rows), 5 July to 25 November 1951 (only the span is printed). Rio Guayas champions (first professional title), Patria runners-up on goal average over level Barcelona and Everest (16 points each). Round 14 is printed identically to round 7 (staged as printed). Goals agree with the rows for every club but 5 clubs differ on wins/draws/losses (exception filed). First professional season after the amateur championship (es Wikipedia); Norte America staged as the existing norteamerica-guayaquil and Barcelona as barcelona-sc (the page prints no link). Points 2-1-0."
+    },
+    {
+      "id": "la-paz-football-association-championship-1951",
+      "competition": "la-paz-football-association-championship",
+      "name": "1951 Campeonato Profesional Paceno (La Paz)",
+      "participants": [
+        "always-ready-la-paz",
+        "bolivar-la-paz"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-881: champion Always Ready, runner-up Bolivar (es Wikipedia \"Competiciones oficiales del futbol paceno\", table \"Campeonato Profesional Paceno (1950-1976)\"). Same competition id as the 1950 edition, which es Wikipedia calls the first Campeonato Profesional Paceno season. No table, participants or results printed."
+    },
+    {
+      "id": "venezuelan-primera-division-1951",
+      "competition": "venezuelan-primera-division",
+      "name": "1951 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "universidad-central-de-venezuela-fc",
+        "loyola-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-881: champion Universidad Central, runner-up Loyola S.C. (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; no score or third place printed). Participants, table and results not printed."
+    }
+  ]
+}
