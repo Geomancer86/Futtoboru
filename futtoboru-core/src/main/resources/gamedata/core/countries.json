@@ -197,9 +197,80 @@
     "continent": "africa"
   },
   {
+    "id": "czechoslovakia",
+    "name": "Czechoslovakia",
+    "continent": "europe",
+    "from": "1918-10-28",
+    "until": "1992-12-31",
+    "successors": [
+      "czech-republic",
+      "slovakia"
+    ],
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czechoslovakia",
+      "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+    ],
+    "notes": "W65-02: independence proclaimed 28 Oct 1918; split into the Czech Republic and Slovakia on 1 Jan 1993"
+  },
+  {
     "id": "democratic-republic-of-the-congo",
     "name": "Democratic Republic of the Congo",
     "continent": "africa"
+  },
+  {
+    "id": "east-germany",
+    "name": "East Germany",
+    "formalName": "German Democratic Republic",
+    "continent": "europe",
+    "from": "1949-10-07",
+    "until": "1990-10-02",
+    "successors": [
+      "germany"
+    ],
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Germany",
+      "https://en.wikipedia.org/wiki/German_reunification"
+    ],
+    "notes": "W65-02: GDR founded 7 Oct 1949; joined the Federal Republic on 3 Oct 1990"
+  },
+  {
+    "id": "republic-of-ireland",
+    "name": "Republic of Ireland",
+    "continent": "europe",
+    "friendlyReach": "british-isles",
+    "from": "1921-05-03",
+    "nameHistory": [
+      {
+        "from": "1921-05-03",
+        "until": "1922-12-05",
+        "name": "Southern Ireland"
+      },
+      {
+        "from": "1922-12-06",
+        "until": "1937-12-28",
+        "name": "Irish Free State"
+      },
+      {
+        "from": "1937-12-29",
+        "until": "1949-04-17",
+        "name": "Ireland"
+      },
+      {
+        "from": "1949-04-18",
+        "name": "Republic of Ireland"
+      }
+    ],
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Ireland_(1921%E2%80%931922)",
+      "https://en.wikipedia.org/wiki/Irish_Free_State",
+      "https://en.wikipedia.org/wiki/Constitution_of_Ireland",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_Act_1948",
+      "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+    ],
+    "notes": "W65-02 (D73 Q3): the FAI side and the League of Ireland (both 1921); partition took effect 3 May 1921; Free State 6 Dec 1922; constitution 29 Dec 1937; Republic of Ireland Act in force 18 Apr 1949"
   },
   {
     "id": "republic-of-the-congo",
@@ -418,7 +489,19 @@
     "id": "ireland",
     "name": "Ireland",
     "continent": "europe",
-    "friendlyReach": "british-isles"
+    "friendlyReach": "british-isles",
+    "nameHistory": [
+      {
+        "from": "1921-05-03",
+        "name": "Northern Ireland"
+      }
+    ],
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Government_of_Ireland_Act_1920",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+    ],
+    "notes": "W65-02 (D73 Q3): the IFA side; Northern Ireland from partition (3 May 1921)"
   },
   {
     "id": "israel",
@@ -855,6 +938,38 @@
     "continent": "africa"
   },
   {
+    "id": "soviet-union",
+    "name": "Soviet Union",
+    "formalName": "Union of Soviet Socialist Republics",
+    "continent": "europe",
+    "from": "1922-12-30",
+    "until": "1991-12-26",
+    "successors": [
+      "russia",
+      "ukraine",
+      "belarus",
+      "moldova",
+      "estonia",
+      "latvia",
+      "lithuania",
+      "georgia",
+      "armenia",
+      "azerbaijan",
+      "kazakhstan",
+      "kyrgyzstan",
+      "tajikistan",
+      "turkmenistan",
+      "uzbekistan"
+    ],
+    "calendar": "CY",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_USSR",
+      "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+    ],
+    "notes": "W65-02 (D73 Q2): treaty of union 30 Dec 1922; dissolved by Declaration 142-N on 26 Dec 1991; the fifteen republics succeed it (the Baltic states' independence 1918-1940 is not modelled)"
+  },
+  {
     "id": "spain",
     "name": "Spain",
     "continent": "europe"
@@ -1013,9 +1128,61 @@
     "friendlyReach": "british-isles"
   },
   {
+    "id": "west-germany",
+    "name": "West Germany",
+    "formalName": "Federal Republic of Germany",
+    "continent": "europe",
+    "from": "1949-05-23",
+    "until": "1990-10-02",
+    "successors": [
+      "germany"
+    ],
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Germany",
+      "https://en.wikipedia.org/wiki/Basic_Law_for_the_Federal_Republic_of_Germany",
+      "https://en.wikipedia.org/wiki/German_reunification"
+    ],
+    "notes": "W65-02 (D73 Q1 B): its own id; Basic Law promulgated 23 May 1949; reunified as germany on 3 Oct 1990"
+  },
+  {
     "id": "yemen",
     "name": "Yemen",
     "continent": "asia"
+  },
+  {
+    "id": "yugoslavia",
+    "name": "Yugoslavia",
+    "continent": "europe",
+    "from": "1918-12-01",
+    "until": "1992-04-27",
+    "successors": [
+      "slovenia",
+      "croatia",
+      "bosnia-and-herzegovina",
+      "serbia",
+      "montenegro",
+      "north-macedonia",
+      "kosovo"
+    ],
+    "nameHistory": [
+      {
+        "from": "1918-12-01",
+        "until": "1929-10-02",
+        "name": "Kingdom of Serbs, Croats and Slovenes"
+      },
+      {
+        "from": "1929-10-03",
+        "name": "Yugoslavia"
+      }
+    ],
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia",
+      "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia",
+      "https://en.wikipedia.org/wiki/Breakup_of_Yugoslavia"
+    ],
+    "notes": "W65-02 (D73 Q2): proclaimed 1 Dec 1918, renamed Yugoslavia 3 Oct 1929; the SFRY ended 27 Apr 1992 (the FR Yugoslavia that kept the name is serbia/montenegro here)"
   },
   {
     "id": "zambia",

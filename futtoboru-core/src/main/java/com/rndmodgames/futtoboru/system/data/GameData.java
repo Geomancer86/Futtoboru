@@ -298,7 +298,9 @@ public class GameData {
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
                 "from", "date", "until", "date", "successors", "refs:country", "nameHistory", "list:country_name",
-                "calendar", "enum:country_calendar");
+                "calendar", "enum:country_calendar",
+                // W65-02: where a historical state's dates come from
+                "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         // W65-01: one dated name of a country (from..until inclusive, else to the next entry)
         spec("country_name", "from", "date!", "until", "date", "name", "str!");
         spec("profession", "id", "str!", "name", "str!", "playerSelectable", "bool!");

@@ -288,7 +288,9 @@ SPECS = {
                 # W65-01 (WORLD_1965 §5.4): a dated state (1965 USSR, GDR...): its first and last day, the states
                 # that took its place, its names by date, and the default calendar of its AI leagues
                 "from": ("date", False), "until": ("date", False), "successors": ("refs:country", False),
-                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False)},
+                "nameHistory": ("list:country_name", False), "calendar": ("enum:country_calendar", False),
+                # W65-02: where a historical state's dates come from
+                "confidence": ("enum:confidence", False), "sources": ("strs", False), "notes": ("str", False)},
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
     "profession": {"id": ("str", True), "name": ("str", True), "playerSelectable": ("bool", True)},

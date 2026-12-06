@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1959,
+  "next": 1965,
   "ids": {
     "continent": {
       "africa": 38,
@@ -213,7 +213,13 @@
       "wales": 240,
       "yemen": 241,
       "zambia": 242,
-      "zimbabwe": 243
+      "zimbabwe": 243,
+      "czechoslovakia": 1959,
+      "east-germany": 1960,
+      "republic-of-ireland": 1961,
+      "soviet-union": 1962,
+      "west-germany": 1963,
+      "yugoslavia": 1964
     },
     "profession": {
       "player": 900,
