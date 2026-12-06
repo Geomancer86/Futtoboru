@@ -1,0 +1,47 @@
+[
+  {
+    "id": "deportivo-barranquilla",
+    "name": "Deportivo Barranquilla",
+    "fullName": "Deportivo Barranquilla",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+    ],
+    "notes": "R-876: printed \"Barranquilla\" and \"Deportivo Barranquilla\" in the 1949 Colombian Primera Division, which it left before the end of the season (withdrew). Page prints no link: not merged with barranquilla-futbol-club (a 2005 club) or junior-barranquilla on name similarity."
+  },
+  {
+    "id": "huracan-medellin",
+    "name": "Huracan de Medellin",
+    "fullName": "Huracan de Medellin",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+    ],
+    "notes": "R-876: printed \"Huracan\" in the 1949 table and rows and \"Huracan de Medellin\" on first mention in the 1950 round list (14th in 1949 and 1950 per the tables). Staged as one club for both seasons (same league, same page family); not merged with club-atletico-huracan (Argentina)."
+  },
+  {
+    "id": "sporting-colombia",
+    "name": "Sporting",
+    "fullName": "Sporting",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+    ],
+    "notes": "R-876: printed \"Sporting\" only (11th of 16, 1950 Colombian Primera Division); city not printed on the page. Not merged with any other Sporting."
+  },
+  {
+    "id": "union-maestranza-viacha",
+    "name": "Union Maestranza de Viacha",
+    "fullName": "Union Maestranza de Viacha",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-876: La Paz championship runner-up 1948 (RSSSF prints \"Union Maestranza de Viacha\", es Wikipedia \"Union Maestranza\"); nothing else read. Not merged with huracan-viacha or any La Paz club."
+  }
+]
