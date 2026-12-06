@@ -1,0 +1,63 @@
+[
+ {
+  "club": "southampton",
+  "players": [
+   "terry-paine-1939",
+   "john-sydenham-1939",
+   "cliff-huxford-1937",
+   "tony-knapp-1936",
+   "ken-wimshurst-1938",
+   "martin-chivers-1945",
+   "stuart-williams-1930",
+   "denis-hollywood-1944",
+   "jimmy-melia-1937",
+   "tony-byrne-1946",
+   "dave-walker-1941",
+   "david-chadwick-1943",
+   "ian-white-1935",
+   "ken-jones-1944",
+   "fred-kemp-1946",
+   "campbell-forsyth-1934"
+  ],
+  "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Southampton_F.C._players, https://en.wikipedia.org/wiki/List_of_Southampton_F.C._players_(25%E2%80%9399_appearances), club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ },
+ {
+  "club": "coventry-city",
+  "players": [
+   "george-curtis-1939",
+   "brian-hill-1941",
+   "mick-kearns-1938",
+   "ron-farmer-1936",
+   "dietmar-bruck-1944",
+   "george-hudson-1937",
+   "ken-hale-1939",
+   "john-sillett-1936",
+   "ronnie-rees-1944",
+   "ernie-machin-1944",
+   "dave-clements-1945",
+   "bill-glazier-1943",
+   "bobby-gould-1946"
+  ],
+  "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ },
+ {
+  "club": "bristol-city",
+  "players": [
+   "john-atyeo-1932",
+   "alec-briggs-1939",
+   "gordon-parr-1938",
+   "jantzen-derrick-1943",
+   "terry-bush-1943",
+   "brian-clark-1943",
+   "jack-connor-1934",
+   "gordon-low-1940",
+   "lou-peters-1944",
+   "tony-ford-1944",
+   "mike-gibson-1939",
+   "danny-bartley-1947",
+   "gerry-sharpe-1946",
+   "trevor-tainton-1948"
+  ],
+  "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+ }
+]
