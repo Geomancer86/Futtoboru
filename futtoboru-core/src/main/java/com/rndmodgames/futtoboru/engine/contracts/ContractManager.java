@@ -27,7 +27,6 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.career.CraftEffects;
@@ -1489,7 +1488,9 @@ public class ContractManager {
         boolean shortRelief = professional && WageRelief.menShort(g, club, band) > 0;
         BigDecimal means = professional ? StartingTerms.engagingMeans(g, club, season, today) : null;
         BigDecimal room = means != null ? means.subtract(ContractTerms.wageBill(club, false)) : null;
-        if (!shortRelief && room != null && ContractBand.shillings(room) < StartingTerms.MIN_WAGE_SHILLINGS) {
+        // ECO-11: the least wage in the club's own money
+        int least = StartingTerms.minWageShillings(club);
+        if (!shortRelief && room != null && ContractBand.shillings(room) < least) {
             professional = false;
         }
         PlayerContract c = new PlayerContract();
@@ -1505,7 +1506,7 @@ public class ContractManager {
             c.setContractType(ContractType.PROFESSIONAL);
             BigDecimal wage = ContractTerms.askingWage(p, band, start.toLocalDate());
             if (room != null) { // FIX-STOKE-2: what is left of the club's means, never below the least wage
-                wage = ContractBand.ofShillings(Math.max(StartingTerms.MIN_WAGE_SHILLINGS,
+                wage = ContractBand.ofShillings(Math.max(least,
                         Math.min(ContractBand.shillings(wage), ContractBand.shillings(room))));
             }
             if (shortRelief && band.getSeasonWageMax() != null && wage.compareTo(band.getSeasonWageMax()) > 0) {
@@ -1608,11 +1609,17 @@ public class ContractManager {
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
         if (club != null && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
                 ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate())) {
-            return band.amateurOnly();
+            return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, band.amateurOnly());
         }
         // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
-        return ContractBand.LEAGUE.equals(band.getStanding()) ? WageCap.capped(band, WageCap.forStanding(standing, season))
-                : band;
+        ContractBand capped = ContractBand.LEAGUE.equals(band.getStanding())
+                ? WageCap.capped(band, WageCap.forStanding(standing, season,
+                        g != null && g.getGameDate() != null ? g.getGameDate().toLocalDate() : null)) : band;
+        // ECO-11 (D73): the club's terms are in its own money (an Argentine club's in pesos m$n), its band with them;
+        // a country's own cap in that money (ECO-11: the Bundesliga's) cuts it there
+        ContractBand own = com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, capped);
+        return WageCap.capped(own, WageCap.forCountryClub(club, ContractCalendar.nextSeasonStart(club, season - 1)
+                .toLocalDate()));
     }
 
     /**
@@ -1721,19 +1728,19 @@ public class ContractManager {
         return false;
     }
 
-    /** "45s a week, 20s in summer" style text of an engagement's pay (Money.format amounts) */
+    /** "45s a week, 20s in summer" style text of an engagement's pay (in its club's money, ECO-11) */
     public static String terms(PlayerContract c) {
         if (c == null) {
             return "";
         }
         if (c.isAmateur()) {
-            return LanguageModLoader.format("contracts_terms_amateur", Money.format(c.getWeeklyExpenses()));
+            return LanguageModLoader.format("contracts_terms_amateur", money(c, c.getWeeklyExpenses()));
         }
         if (c.hasSummerPay()) {
-            return LanguageModLoader.format("contracts_terms_summer", Money.format(c.getWeeklyWage()),
-                    Money.format(c.getSummerWage()));
+            return LanguageModLoader.format("contracts_terms_summer", money(c, c.getWeeklyWage()),
+                    money(c, c.getSummerWage()));
         }
-        return LanguageModLoader.format("contracts_terms", Money.format(c.getWeeklyWage()));
+        return LanguageModLoader.format("contracts_terms", money(c, c.getWeeklyWage()));
     }
 
     /** RET-02f: the sentence of each reason with no sum or club in it */
@@ -1766,7 +1773,7 @@ public class ContractManager {
             Integer more = c.getRefusalShillings();
             return more != null && more > 0
                     ? LanguageModLoader.format("retained_answer_declined_wage", name,
-                            Money.format(ContractBand.ofShillings(more)))
+                            money(c, ContractBand.ofShillings(more)))
                     : LanguageModLoader.format("retained_answer_declined_wage_plain", name);
         }
         if (ContractTerms.REFUSED_ELSEWHERE.equals(reason)) {
@@ -1811,8 +1818,13 @@ public class ContractManager {
         BigDecimal wage = c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage();
         BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
         return summer != null && summer.signum() > 0
-                ? LanguageModLoader.format("contracts_terms_summer", Money.format(wage), Money.format(summer))
-                : LanguageModLoader.format("contracts_terms", Money.format(wage));
+                ? LanguageModLoader.format("contracts_terms_summer", money(c, wage), money(c, summer))
+                : LanguageModLoader.format("contracts_terms", money(c, wage));
+    }
+
+    /** ECO-11: a term of an engagement as money text in its club's own money */
+    public static String money(PlayerContract c, BigDecimal amount) {
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsText(c != null ? c.getClubId() : null, amount);
     }
 
     /** RET-02e: the full name the letters and the list use for a man */

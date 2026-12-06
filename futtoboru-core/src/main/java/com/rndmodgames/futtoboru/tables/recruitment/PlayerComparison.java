@@ -57,7 +57,7 @@ public final class PlayerComparison {
             if (k != null && k.isAmateur()) {
                 wage = LanguageModLoader.getValue("signing_kind_amateur");
             } else if (k != null && k.getWeeklyWage() != null) {
-                wage = Money.format(k.getWeeklyWage());
+                wage = com.rndmodgames.futtoboru.engine.contracts.ContractManager.money(k, k.getWeeklyWage());
             }
             if (k != null && !k.isAmateur() && k.getEndDate() != null) {
                 contract = GameFormat.mediumDate(k.getEndDate().toLocalDate());

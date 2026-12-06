@@ -86,7 +86,7 @@ public final class SaveCodec {
      * 9: clubs have a {@code bookCurrency} and their books are written in it (an Argentine club's in pesos m$n), the
      * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05).
      */
-    public static final int SAVE_VERSION = 9;
+    public static final int SAVE_VERSION = 10;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
@@ -201,8 +201,7 @@ public final class SaveCodec {
         }
         json.writeObjectEnd();
         JsonValue tree = new JsonReader().parse(out.toString());
-        // ECO-06: the books are in each club's money in memory too; only contract terms (pounds until ECO-11) convert
-        com.rndmodgames.futtoboru.engine.finances.BookMoney.contractsToBooks(tree, data);
+        // ECO-06 + ECO-11: the books and the contract terms are in each club's money in memory and in the save alike
         return tree.prettyPrint(OutputType.json, 100);
     }
 
@@ -501,9 +500,7 @@ public final class SaveCodec {
             // START-89: the database is built for the season the game started in (1888-89 when the save says none)
             DatabaseLoader.chooseStartSeason(startSeasonOf(root));
             DatabaseLoader.rebuild();
-            // ECO-06: the books stay in each club's money; contract terms come back to the engine's pounds
-            com.rndmodgames.futtoboru.engine.finances.BookMoney.contractsToEngine(root,
-                    DatabaseLoader.getInstance().getGameData());
+            // ECO-06 + ECO-11: the books and the contract terms stay in each club's money (no conversion)
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {
                 // E-01b: a player the save and the data give no position (e.g. moved in the data since) gets the

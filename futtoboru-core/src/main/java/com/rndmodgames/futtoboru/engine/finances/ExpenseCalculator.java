@@ -175,11 +175,14 @@ public class ExpenseCalculator {
         // Player wages (v1.0: from PlayerContract system)
         // CRAM-POLISH: wages follow the price level; ECO-08: a contract's wage is money of the game's own days, so it
         // drifts from the career start only (a 1965 start's wages do not take the jump from the 1888 base year)
-        expenses.setPlayerWages(com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
+        BigDecimal playerWages = com.rndmodgames.futtoboru.system.newgame.Inflation.apply(
                 calculatePlayerWages(club, gameDate).add(com.rndmodgames.futtoboru.engine.recruitment.Loans
                         .wageAdjustment(game != null ? game.getCurrentGame() : null, club, gameDate.toLocalDate())),
                 com.rndmodgames.futtoboru.system.newgame.Inflation.drift(
-                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate()))); // TRF-07: a loan's wage share
+                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate())); // TRF-07: a loan's wage share
+        // ECO-11: the contract terms are in the club's own money already; the rest of the week converts below
+        boolean ownMoney = BookMoney.rate(club) != null;
+        expenses.setPlayerWages(ownMoney ? BigDecimal.ZERO : playerWages);
         
         // Travel expenses (calculated per match, not weekly)
         expenses.setTravelExpenses(BigDecimal.ZERO); // Calculated separately per away match
@@ -191,6 +194,10 @@ public class ExpenseCalculator {
         expenses.setTotalExpenses(expenses.calculateTotal());
         // ECO-06: worked out in engine pounds, booked in the club's own money (an Argentine club's in pesos m$n)
         BookMoney.weekToBooks(club, expenses);
+        if (ownMoney) {
+            expenses.setPlayerWages(playerWages.setScale(2, RoundingMode.HALF_UP));
+            expenses.setTotalExpenses(expenses.calculateTotal());
+        }
         
         return expenses;
     }

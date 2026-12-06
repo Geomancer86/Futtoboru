@@ -583,8 +583,11 @@ public class CommitteeScreenTable extends VisTable {
         if (means == null) {
             return null;
         }
-        String line = LanguageModLoader.format("means_wages_line", Money.format(means), Money.format(
-                com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)));
+        // ECO-11: the means and the bill are in the club's own money
+        String line = LanguageModLoader.format("means_wages_line",
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, means),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                        com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false)));
         int pct = com.rndmodgames.futtoboru.engine.contracts.WageRelief.grantPercent(club, season);
         return pct <= 0 ? line : line + " " + LanguageModLoader.format("means_grant_line", GameFormat.integer(pct));
     }

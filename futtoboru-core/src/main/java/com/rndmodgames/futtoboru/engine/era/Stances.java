@@ -17,7 +17,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -81,7 +82,7 @@ final class Stances {
             if (c.getSeasonIncome() != null && c.getSeasonPrizeIncome() != null) {
                 double income = c.getSeasonIncome().add(c.getSeasonPrizeIncome()).doubleValue();
                 if (income > 0) {
-                    wageShare = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(c, ContractTerms.wageBill(c, false)).doubleValue() * seasonWeeks(date) / income;
+                    wageShare = ContractTerms.wageBill(c, false).doubleValue() * seasonWeeks(date) / income;
                 }
             }
             int[] pos = table.get(c.getId());

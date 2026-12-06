@@ -45,6 +45,9 @@ public final class SaveMigrations {
         // ECO-05: v8 -> v9 tags each club with its book money and turns an Argentine club's books into pesos once
         STEPS.put(8, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrate(root,
                 DatabaseLoader.getInstance().getGameData()));
+        // ECO-11: v9 -> v10 turns a club's committee wage band into its book money (its terms are in it now)
+        STEPS.put(9, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrateTerms(root,
+                DatabaseLoader.getInstance().getGameData()));
     }
 
     private SaveMigrations() {

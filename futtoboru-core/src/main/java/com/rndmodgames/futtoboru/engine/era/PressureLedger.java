@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -296,7 +297,7 @@ public final class PressureLedger {
         for (Club c : uniqueClubs(game)) {
             BigDecimal income = c.getSeasonIncome().add(c.getSeasonPrizeIncome());
             if (income.signum() > 0) {
-                shares.add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(c, ContractTerms.wageBill(c, false)).multiply(BigDecimal.valueOf(weeks)).doubleValue()
+                shares.add(ContractTerms.wageBill(c, false).multiply(BigDecimal.valueOf(weeks)).doubleValue()
                         / income.doubleValue());
             }
         }

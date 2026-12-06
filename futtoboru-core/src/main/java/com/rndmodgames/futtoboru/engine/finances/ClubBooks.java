@@ -50,7 +50,7 @@ public final class ClubBooks {
 
     /**
      * @return what the club may pay its men a playing week next season by its books (wages and expenses, as
-     *         {@code ContractTerms.wageBill}, in engine pounds): last year's mean playing-week pay times
+     *         {@code ContractTerms.wageBill}, in the club's book money, ECO-11): last year's mean playing-week pay times
      *         {@link #carriedShare}; null without a year of books
      */
     public static BigDecimal means(Club club, LocalDate day) {
@@ -59,9 +59,9 @@ public final class ClubBooks {
         if (y == null || y.playingWeeks == 0) {
             return null;
         }
-        // ECO-06: the books are in the club's money, the wage bill it is weighed against in engine pounds
-        return BookMoney.toPounds(club, y.playingPay.multiply(BigDecimal.valueOf(share))
-                .divide(BigDecimal.valueOf(y.playingWeeks), 2, RoundingMode.HALF_UP)).setScale(2, RoundingMode.HALF_UP);
+        // ECO-11: the books and the wage bill they are weighed against are both in the club's own money
+        return y.playingPay.multiply(BigDecimal.valueOf(share))
+                .divide(BigDecimal.valueOf(y.playingWeeks), 2, RoundingMode.HALF_UP).setScale(2, RoundingMode.HALF_UP);
     }
 
     /** The year to {@code day}: the balance's change, the pay booked, and the playing weeks' pay. */

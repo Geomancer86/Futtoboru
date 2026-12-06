@@ -390,7 +390,7 @@ public final class Poaching {
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
                     LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
                             CandidateSources.name(p.getPerson()), Signings.money(weeklyPence),
-                            Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
+                            com.rndmodgames.futtoboru.engine.finances.BookMoney.text(own, vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {
             // PT-FIX-RECRUIT: a vote that refuses the stretch must not leave the secretary empty-handed: he counters
