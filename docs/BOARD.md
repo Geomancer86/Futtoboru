@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| TRF-08 (D73, TRANSFERS_ABROAD): signing-on fee and player's share | WORKSTATION | `ws/TRF-08` | 2026-12-06 |
 | SUB-04 (D73, SUBSTITUTES): interval and letters | WORKSTATION | `ws/SUB-04` | 2026-12-06 |
 | ECO-08 (D73, ECONOMY_1965): money figures carry baseYear/currency; Inflation.costFactor from price index | WORKSTATION | `ws/ECO-08` | 2026-12-06 |
 | C2-05b (D73, COMPETITIONS_V2): pyramid levels UI/tables half + stature/hearsay level fix | WORKSTATION | `ws/C2-05b` | 2026-12-06 |
