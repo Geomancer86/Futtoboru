@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1949-12-14,platense,river-plate-buenos-aires,1,2,,"SRC:https://www.rsssf.org/tablesa/arg49.html;runner-up playoff, first leg"
+1949-12-26,river-plate-buenos-aires,platense,4,0,,"SRC:https://www.rsssf.org/tablesa/arg49.html;runner-up playoff, second leg"
+1949-12-18,club-atletico-huracan,club-atletico-lanus,1,0,,"SRC:https://www.rsssf.org/tablesa/arg49.html;relegation playoff, first leg"
+1949-12-24,club-atletico-lanus,club-atletico-huracan,4,1,,"SRC:https://www.rsssf.org/tablesa/arg49.html;relegation playoff, second leg"
+1950-01-08,club-atletico-huracan,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg49.html;relegation playoff, third leg: ended 3-3 after 90 minutes, no extra time; annulled 12 Jan 1950"
+1950-02-16,club-atletico-lanus,club-atletico-huracan,2,3,,"SRC:https://www.rsssf.org/tablesa/arg49.html;replay of the relegation playoff, abandoned at 2-3 after 80 minutes; score stood (decided 23 Feb 1950)"

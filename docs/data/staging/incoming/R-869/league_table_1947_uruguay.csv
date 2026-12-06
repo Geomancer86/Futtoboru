@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1947,1,nacional-uruguay,18,11,5,2,44,15,27,champions,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,2,curcc,18,9,3,6,41,26,21,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,3,rampla-juniors-montevideo,18,9,3,6,35,27,21,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,4,defensor-montevideo,18,9,3,6,33,28,21,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,5,ca-river-plate-montevideo,18,6,8,4,25,19,20,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,6,liverpool-montevideo,18,9,2,7,33,35,20,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,7,central-football-club-montevideo,18,6,2,10,36,44,14,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,8,cerro-montevideo,18,5,4,9,28,42,14,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,9,montevideo-wanderers-uruguay,18,4,5,9,24,36,13,,SRC:https://www.rsssf.org/tablesu/uru47.html
+1947,10,sportivo-miramar-montevideo,18,2,5,11,19,46,9,relegated,SRC:https://www.rsssf.org/tablesu/uru47.html

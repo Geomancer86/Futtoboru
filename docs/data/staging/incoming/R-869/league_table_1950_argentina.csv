@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1950,1,racing-club-avellaneda,34,23,1,10,86,48,47,champions,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,2,boca-juniors,34,15,9,10,59,46,39,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,3,club-atletico-independiente,34,18,3,13,69,55,39,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,4,river-plate-buenos-aires,34,15,8,11,68,57,38,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,5,san-lorenzo-de-almagro,34,15,7,12,77,60,37,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,6,estudiantes-la-plata,34,14,8,12,57,61,36,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,7,banfield-athletic-club,34,12,11,11,60,51,35,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,8,chacarita-juniors,34,13,8,13,54,54,34,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,9,platense,34,11,12,11,66,74,34,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,10,velez-sarsfield,34,14,5,15,47,58,33,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,11,newells-old-boys,34,13,6,15,58,53,32,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,12,gimnasia-y-esgrima-la-plata,34,11,10,13,59,56,32,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,13,ferro-carril-oeste,34,10,12,12,53,60,32,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,14,club-atletico-atlanta,34,12,7,15,58,73,31,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,15,quilmes-cricket-club,34,11,8,15,57,65,30,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,16,club-atletico-huracan,34,12,5,17,54,65,29,,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,17,club-atletico-tigre,34,10,9,15,51,79,29,relegated after playoff,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1950,18,rosario-central,34,9,7,18,52,70,25,relegated,SRC:https://www.rsssf.org/tablesa/arg50.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html

@@ -1,0 +1,116 @@
+{
+  "id": "1947",
+  "name": "1947 Season",
+  "description": "Staged pack for the 1947 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1947-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru47.html",
+    "https://www.rsssf.org/tablesa/arg47.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru47.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru47.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru47.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1947, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg47.html",
+          "notes": "First match printed 1947-04-13. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-16",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg47.html",
+          "notes": "Last match printed within 1947: 1947-11-16. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg47.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1947, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1947",
+      "competition": "uruguayan-primera-division",
+      "name": "1947 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "rampla-juniors-montevideo",
+        "defensor-montevideo",
+        "ca-river-plate-montevideo",
+        "liverpool-montevideo",
+        "central-football-club-montevideo",
+        "cerro-montevideo",
+        "montevideo-wanderers-uruguay",
+        "sportivo-miramar-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru47.html"
+      ],
+      "notes": "R-869: 10 clubs, 18 rounds, 90 matches, undated; Nacional champions; Miramar relegated; three-way second-place playoff (two matches played, the third printed n/p) in results_1947_uruguay_playoff.csv. Table equals the rows for every club. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1947",
+      "competition": "argentine-primera-division",
+      "name": "1947 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "estudiantes-la-plata",
+        "san-lorenzo-de-almagro",
+        "racing-club-avellaneda",
+        "chacarita-juniors",
+        "velez-sarsfield",
+        "platense",
+        "rosario-central",
+        "club-atletico-huracan",
+        "newells-old-boys",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "banfield-athletic-club",
+        "club-atletico-atlanta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg47.html"
+      ],
+      "notes": "R-869: 240 rows, champions River Plate, 16 clubs, 30 rounds (two halves of 15); Atlanta relegated. Four matches carry a printed suspension note (final scores kept). Table (arghist) equals the rows for every club."
+    }
+  ]
+}
