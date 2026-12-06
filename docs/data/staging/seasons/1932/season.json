@@ -5,11 +5,19 @@
   "start": "1932-01-01T04:00:00",
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
-    "https://www.rsssf.org/tablesu/uru32.html"
+    "https://www.rsssf.org/tablesu/uru32.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile",
+    "paraguay",
+    "ecuador",
+    "argentina",
+    "peru",
+    "bolivia",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -63,6 +71,182 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1932, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1932",
+          "notes": "Printed start 8 May 1932 (es Wikipedia). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-08",
+          "weekday": "thursday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1932",
+          "notes": "Decisive match 8 December 1932, abandoned. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1932",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Match dates mostly not printed."
+      },
+      "notes": "Calendar-year season: label 1932, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No dates printed for the Torneo pro Hospital del Chaco; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No official championship (Chaco War)."
+      },
+      "notes": "Calendar-year season: label 1932, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg32.html",
+          "notes": "First match printed 1932-03-13. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg32.html",
+          "notes": "Last match printed within 1932: 1932-11-13. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg32.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1932, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol32.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/bol32.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/bol32.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -133,6 +317,183 @@
         "http://www.rsssfbrasil.com/tablessz/sp1932.htm"
       ],
       "notes": "R-849: 12 clubs in the printed table, 66 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "paraguayan-primera-division-1932",
+      "competition": "paraguayan-primera-division",
+      "name": "1932 Torneo pro Hospital del Chaco (no official championship)",
+      "participants": [
+        "cerro-porteno",
+        "sol-de-america-asuncion",
+        "calt-asuncion",
+        "nacional-asuncion",
+        "general-caballero-asuncion",
+        "atlantida-sport-club-asuncion",
+        "libertad-asuncion",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Paraguay"
+      ],
+      "notes": "R-851: No official championship (RSSSF: 'not organised due to the Guerra del Chaco'; es Wikipedia: 1932-1934 'torneos no disputados por la Guerra del Chaco'). RSSSF prints only the top of the table of the Torneo pro Hospital del Chaco: Cerro Porteno and Sol de America level first on 11 points after 7 (middle columns blank; read as played, points); no champion declared, no rows. Other participants without a record: C.A.L.T., Nacional, General Caballero, Atlantida, Libertad, River Plate (record-less here)."
+    },
+    {
+      "id": "santiago-football-association-league-1932",
+      "competition": "santiago-football-association-league",
+      "name": "1932 Asociacion de Football de Santiago (Division de Honor)",
+      "participants": [
+        "audax-italiano",
+        "colo-colo",
+        "badminton-santiago",
+        "union-espanola",
+        "magallanes",
+        "green-cross-santiago",
+        "santiago-national",
+        "liverpool-wanderers-santiago"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Divisi%C3%B3n_de_Honor_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1932"
+      ],
+      "notes": "R-851: 8 clubs, double round robin, 8 May to 8 December 1932; 56 rows (55 matches + the decisive Audax Italiano v Colo-Colo, abandoned at 35 minutes when a stand collapsed, not replayed, title shared: void row without goals). Joint champions Audax Italiano and Colo-Colo (22 points each). Table equals the rows for 7 of 8 clubs (Union Espanola played/losses typo: table_exceptions). Round 1 of the matrix is read from the upper triangle (the summary's Liverpool Wanderers and Magallanes rows disagree with the other rows in 4 cells; the upper triangle matches the table). es Wikipedia also mentions Audax 3-2 Colo-Colo on 31 July and 4-2 on 11 September that the matrix does not show (not staged: competition not stated). The six clubs that stayed up left the Asociacion in 1933 and founded the Liga Profesional. Home/away not printed."
+    },
+    {
+      "id": "football-association-of-chile-championship-1932",
+      "competition": "football-association-of-chile-championship",
+      "name": "1932 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "societa-sportiva-italiana-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-851: Champion only, no CSV: Societa Sportiva Italiana (merger of Ciclista Italiana de Vina del Mar and Veloce Ciclista Italiano de Valparaiso; runner-up Vina del Mar; RSSSF)."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1932",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1932 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "athletic-club-guayaquil",
+        "panama-guayaquil-amateur",
+        "italia-guayaquil",
+        "patria-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-852: 10 teams; Athletic Club champions (unbeaten), then Panama, Italia, Patria. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1932",
+      "competition": "argentine-primera-division",
+      "name": "1932 Argentine Primera Division (Liga Argentina de Football, professional)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "club-atletico-independiente",
+        "racing-club-avellaneda",
+        "boca-juniors",
+        "san-lorenzo-de-almagro",
+        "estudiantes-la-plata",
+        "gimnasia-y-esgrima-la-plata",
+        "velez-sarsfield",
+        "club-atletico-huracan",
+        "platense",
+        "ferro-carril-oeste",
+        "quilmes-cricket-club",
+        "chacarita-juniors",
+        "argentinos-juniors",
+        "club-atletico-lanus",
+        "talleres-remedios-de-escalada",
+        "club-atletico-tigre",
+        "club-atletico-atlanta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg32.html"
+      ],
+      "notes": "R-853: 18 clubs, 34 matches each; River Plate and Independiente level on 50 points, River Plate champions after a play-off (3-0, 20 Nov, at San Lorenzo; separate playoff file). Eight abandoned matches: two resumed on 13 Jul (continuation rows), two awarded 23 Jun, four decided as printed lp/wp (rows without goals)."
+    },
+    {
+      "id": "argentine-aaaf-primera-division-amateur-1932",
+      "competition": "argentine-aaaf-primera-division-amateur",
+      "name": "1932 Argentine AAAF Primera Division (amateur)",
+      "participants": [
+        "sportivo-barracas",
+        "barracas-central",
+        "club-atletico-colegiales-argentina",
+        "club-atletico-defensores-de-belgrano",
+        "all-boys",
+        "club-almagro",
+        "club-el-porvenir",
+        "estudiantes-buenos-aires",
+        "banfield-athletic-club",
+        "excursionistas-buenos-aires",
+        "club-atletico-liberal-argentino",
+        "estudiantil-porteno",
+        "argentino-de-quilmes",
+        "club-atletico-temperley",
+        "nueva-chicago",
+        "sportivo-buenos-aires",
+        "sportivo-palermo-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg32a.html"
+      ],
+      "notes": "R-853: 17 clubs, 32 matches each; Sportivo Barracas champions; Sportivo Palermo lost its affiliation and forfeited its last matches; late in the season a run of withdrawals/forfeits (awarded rows without goals). Three decided-on-points rows (Liberal Argentino, Almagro, Defensores de Belgrano). Relegation play-off Nueva Chicago v Sportivo Buenos Aires: 3 draws, the fourth match never played (separate playoff file). 'Argentino de Temperley' is club-atletico-temperley (its record: 1932 merger with Argentino de Banfield); 'Estudiantes BA' is estudiantes-buenos-aires (printed name; relation to atletico-estudiantes-buenos-aires undecided)."
+    },
+    {
+      "id": "peruvian-primera-division-1932",
+      "competition": "peruvian-primera-division",
+      "name": "1932 Campeonato Peruano de Futbol",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "sporting-tabaco-lima",
+        "ciclista-lima",
+        "sport-progreso-lima",
+        "sportivo-union-lima",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "circolo-sportivo-italiano-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1932",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1932_peru.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "la-paz-football-association-championship-1932",
+      "competition": "la-paz-football-association-championship",
+      "name": "1932 La Paz Football Association championship",
+      "participants": [
+        "bolivar-la-paz",
+        "the-strongest"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol32.html",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1932_bolivia.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "venezuelan-primera-division-1932",
+      "competition": "venezuelan-primera-division",
+      "name": "1932 Venezuelan championship",
+      "participants": [
+        "union-sport-club-caracas",
+        "deportivo-venezuela-caracas",
+        "dos-caminos-sport-club-caracas",
+        "loyola-sport-club-caracas",
+        "centro-atletico-sport-club-caracas",
+        "alemania-fc-venezuela",
+        "nueva-esparta-caracas",
+        "italia-fc-venezuela"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1932_(Venezuela)"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1932_venezuela.csv as printed; see RESEARCH_R_852.md."
     }
   ]
 }

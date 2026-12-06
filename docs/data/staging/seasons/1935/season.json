@@ -5,11 +5,19 @@
   "start": "1935-01-01T04:00:00",
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
-    "https://www.rsssf.org/tablesu/uru35.html"
+    "https://www.rsssf.org/tablesu/uru35.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
   ],
   "countries": [
     "uruguay",
-    "brazil"
+    "brazil",
+    "chile",
+    "paraguay",
+    "ecuador",
+    "peru",
+    "bolivia",
+    "venezuela",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -63,6 +71,183 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1935, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile35.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile35.html",
+          "notes": "No date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile35.html",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1935, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "09-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row [Sep 15] (RSSSF, no year, taken from its section). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-08",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Final round [Dec 8] (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html",
+          "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1935"
+        ],
+        "notes": "Half championship only."
+      },
+      "notes": "Calendar-year season: label 1935, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1935",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1935",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1935"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1935_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1935_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1935_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-17",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg35.html",
+          "notes": "First scored match printed 1935-03-17 (Copa Campeonato rows). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg35.html",
+          "notes": "Last scored match printed within 1935: 1935-12-29. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg35.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1935, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -160,6 +345,155 @@
         "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
       ],
       "notes": "R-849: 7 clubs in the printed table, 42 rows (0 without goals: walkovers, awards, void or annulled, see the row notes); first in the table santos-futebol-clube. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "paraguayan-primera-division-1935",
+      "competition": "paraguayan-primera-division",
+      "name": "1935 Paraguayan Liga (half championship)",
+      "participants": [
+        "cerro-porteno",
+        "sol-de-america-asuncion",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "nacional-asuncion",
+        "calt-asuncion",
+        "guarani-asuncion",
+        "atlantida-sport-club-asuncion",
+        "presidente-hayes-asuncion",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1935"
+      ],
+      "notes": "R-851: 10 clubs, only a half championship organised (RSSSF), first row [Sep 15] to final round [Dec 8]. Cerro Porteno champions (fifth title; RSSSF lists it first, es Wikipedia names it champion). Table as printed: played 9 and points for all, W-D-L only for Cerro Porteno (8-0-1); 3 rows (one abandoned: Nacional walked off, void row without goals). C.A.L.T. in RSSSF's table where es Wikipedia's list shows Atletico Corrales (not merged). On 7 July 1935 clubs without a field in Asuncion were excluded, C.A.L.T. later readmitted. Top scorer Pedro Osorio (Cerro Porteno), 16 (RSSSF) or 17 (es Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1935",
+      "competition": "chilean-primera-division",
+      "name": "1935 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "magallanes",
+        "audax-italiano",
+        "badminton-santiago",
+        "colo-colo",
+        "union-espanola",
+        "santiago-fc-santiago"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile35.html"
+      ],
+      "notes": "R-851: 6 clubs, single round robin of 10 rounds, 30 rows from RSSSF (no dates). Magallanes champions. Table equals the rows for W-D-L and goals on every club; printed points carry adjustments for 4 clubs (table_exceptions). Serie B (RSSSF: Santiago National 10 points, Carlos Walker 9, Universidad de Chile 7, Morning Star 6, Ferroviarios 2, Alianza 2, 6 played each) is not staged."
+    },
+    {
+      "id": "football-association-of-chile-championship-1935",
+      "competition": "football-association-of-chile-championship",
+      "name": "1935 Liga de Valparaiso",
+      "participants": [
+        "santiago-wanderers",
+        "societa-sportiva-italiana-valparaiso",
+        "vina-del-mar-valparaiso",
+        "las-zorras-valparaiso",
+        "ferroviarios-valparaiso",
+        "la-cruz-valparaiso",
+        "florida-valparaiso",
+        "escuela-naval-valparaiso",
+        "ued-valparaiso",
+        "jorge-v-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "R-851: 10 clubs, table as printed (P W D L Pts, no headers; every row equals 2 points a win), no results. Santiago Wanderers champions, Societa Sportiva Italiana runner-up."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1935",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1935 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "italia-guayaquil",
+        "patria-guayaquil",
+        "lde-g-guayaquil",
+        "panama-guayaquil-amateur"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-852: 7 teams; Italia champions, then Patria, LDE(G), Panama; first season with home-and-away matches. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "peruvian-primera-division-1935",
+      "competition": "peruvian-primera-division",
+      "name": "1935 Campeonato Peruano de Futbol",
+      "participants": [
+        "sport-boys",
+        "alianza-lima",
+        "universitario-de-deportes",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "sucre-fbc-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1935",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1935_peru.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "la-paz-football-association-championship-1935",
+      "competition": "la-paz-football-association-championship",
+      "name": "1935 La Paz Football Association championship",
+      "participants": [
+        "the-strongest",
+        "ayacucho-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1935_bolivia.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "venezuelan-primera-division-1935",
+      "competition": "venezuelan-primera-division",
+      "name": "1935 Venezuelan championship",
+      "participants": [
+        "union-sport-club-caracas",
+        "dos-caminos-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1935_(Venezuela)"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1935_venezuela.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "argentine-primera-division-1935",
+      "competition": "argentine-primera-division",
+      "name": "1935 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-independiente",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield",
+        "river-plate-buenos-aires",
+        "club-atletico-huracan",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "racing-club-avellaneda",
+        "talleres-remedios-de-escalada",
+        "club-atletico-lanus",
+        "platense",
+        "gimnasia-y-esgrima-la-plata",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "argentinos-juniors",
+        "quilmes-cricket-club",
+        "club-atletico-tigre"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg35.html",
+        "https://www.rsssf.org/tablesa/arghist-pro1930s.html"
+      ],
+      "notes": "R-856: 306 rows, champions Boca Juniors. 18 clubs, 34 rounds, no relegation printed; round 27 has no date printed. Table differences are filed in table_exceptions."
     }
   ]
 }

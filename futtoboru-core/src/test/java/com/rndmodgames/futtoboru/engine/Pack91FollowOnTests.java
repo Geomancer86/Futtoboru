@@ -24,7 +24,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * PACK-91 (D61 L1): the 1891-92 follow-on pack {@code season-1891-92}. A career that reaches 1 May 1891 reads the
  * pack: the real 1891-92 calendar (League from 5 September 1891, the FA Cup final by 19 March 1892), Scotland's own
  * 1891-92 dates (15 August 1891 to 21 May 1892; the 1890-91 rules would open it on the 22nd), the season's wage bands,
- * economy and FA Cup format; the season is not a New Game start. Ireland keeps its 1890-91 calendar (no dated source).
+ * economy and FA Cup format; the season is not a New Game start. PROMO-91: Ireland's own 1891-92 dates (R-859: 5
+ * September 1891 to 4 May 1892), the Irish League of 10 and the Scottish League of 12 (R-860).
  */
 class Pack91FollowOnTests extends BaseTest {
 
@@ -63,8 +64,14 @@ class Pack91FollowOnTests extends BaseTest {
                 "the 1891-92 record's Scottish calendar is 1891-92's, not 1890-91's (its 1 April start is Scottish 1890)");
         assertEquals(LocalDate.of(1888, 6, 1), SeasonCalendar.forSeason(1887, "scotland").rolloverDay(),
                 "the first Scottish calendar still covers the season its record's start day falls in");
-        assertEquals(SeasonCalendar.forSeason(1890, "ireland").leagueOpening().getDayOfWeek(),
-                SeasonCalendar.forSeason(1891, "ireland").leagueOpening().getDayOfWeek(), "Ireland keeps its rules");
+        assertEquals(LocalDate.of(1891, 9, 5), SeasonCalendar.forSeason(1891, "ireland").leagueOpening(),
+                "PROMO-91: Ireland's sourced 1891-92 opening");
+        assertEquals(LocalDate.of(1892, 4, 30), SeasonCalendar.forSeason(1891, "ireland").leagueClosing(),
+                "PROMO-91: the last Saturday on or before 4 May 1892");
+        assertEquals(10, data.get(GameData.EDITION, "irish-league-1891-92").refs("participants").size(),
+                "PROMO-91: the Irish League of 10");
+        assertEquals(12, data.get(GameData.EDITION, "scottish-league-1891-92").refs("participants").size(),
+                "PROMO-91: the Scottish League of 12");
 
         ContractBand league = db.getContractBands(1891).stream()
                 .filter(b -> ContractBand.LEAGUE.equals(b.getStanding())).findFirst().orElseThrow();

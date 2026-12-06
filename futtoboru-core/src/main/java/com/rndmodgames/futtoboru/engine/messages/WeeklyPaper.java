@@ -186,7 +186,7 @@ public final class WeeklyPaper {
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
                 "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
-                "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_abroad", "paper_abroad_row",
+                "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_new_clubs", "paper_abroad", "paper_abroad_row",
                 "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
@@ -1126,23 +1126,56 @@ public final class WeeklyPaper {
             return;
         }
         List<String> titles = new ArrayList<>();
+        List<String> clubs = new ArrayList<>();
         for (Message m : game.getAllMessages()) {
             if (m != null && m.getCategory() == MessageCategory.AUTHORITY && m.getTitle() != null
                     && !Boolean.TRUE.equals(m.getIsDeleted()) && m.getMessageTime() != null) {
                 LocalDateTime t = m.getMessageTime();
                 if (!t.toLocalDate().isBefore(from) && !t.toLocalDate().isAfter(monday)) {
-                    titles.add(m.getTitle());
+                    if (isArrival(m)) {
+                        clubs.addAll(arrivalLines(m)); // CLUB-ARRIVALS: one line per new club, in its own section
+                    } else {
+                        titles.add(m.getTitle());
+                    }
                 }
             }
         }
-        if (titles.isEmpty()) {
-            return;
+        if (!titles.isEmpty()) {
+            out.append('\n');
+            section(out, "paper_authority");
+            for (String t : titles) {
+                out.append(t("paper_authority_row", t)).append('\n');
+            }
         }
-        out.append('\n');
-        section(out, "paper_authority");
-        for (String t : titles) {
-            out.append(t("paper_authority_row", t)).append('\n');
+        if (!clubs.isEmpty()) {
+            out.append('\n');
+            section(out, "paper_new_clubs");
+            for (String line : clubs) {
+                out.append(t("paper_authority_row", line)).append('\n');
+            }
         }
+    }
+
+    private static boolean isArrival(Message m) {
+        return com.rndmodgames.futtoboru.engine.season.ClubArrivals.MSG_ARRIVED.equals(m.getMessageType())
+                || com.rndmodgames.futtoboru.engine.season.ClubArrivals.MSG_SINCE.equals(m.getMessageType());
+    }
+
+    /** CLUB-ARRIVALS: the club lines of an arrivals letter (its "- " lines). */
+    static List<String> arrivalLines(Message m) {
+        List<String> out = new ArrayList<>();
+        String text = m.getPlainTextMessage();
+        if (text != null) {
+            for (String line : text.split("\n")) {
+                if (line.startsWith("- ")) {
+                    out.add(line.substring(2).trim());
+                }
+            }
+        }
+        if (out.isEmpty()) {
+            out.add(m.getTitle());
+        }
+        return out;
     }
 
     // ------------------------------------------------------------------------------------------------ abroad (ARG-AI)

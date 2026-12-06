@@ -1,0 +1,117 @@
+{
+  "id": "1941",
+  "name": "1941 Season",
+  "description": "Staged pack for the 1941 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1941-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru41.html",
+    "https://www.rsssf.org/tablesa/arg41.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru41.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru41.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru41.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg41.html",
+          "notes": "First match printed 1941-03-30. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-15",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg41.html",
+          "notes": "Last match printed within 1941: 1941-11-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg41.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1941",
+      "competition": "uruguayan-primera-division",
+      "name": "1941 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "rampla-juniors-montevideo",
+        "central-football-club-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo",
+        "ca-river-plate-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "defensor-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru41.html"
+      ],
+      "notes": "R-864: 11 clubs, 22 rounds with a bye each round; 109 of 110 matches staged, undated; Nacional champions with 20 wins; Bella Vista relegated. Round 18 prints Sud America 1-0 Sud America (a team against itself), not staged; the table fits Sud America 1-0 Liverpool (exception filed)."
+    },
+    {
+      "id": "argentine-primera-division-1941",
+      "competition": "argentine-primera-division",
+      "name": "1941 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "newells-old-boys",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "club-atletico-huracan",
+        "racing-club-avellaneda",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "club-atletico-tigre",
+        "club-atletico-atlanta",
+        "gimnasia-y-esgrima-la-plata",
+        "platense",
+        "club-atletico-lanus",
+        "banfield-athletic-club",
+        "rosario-central"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg41.html"
+      ],
+      "notes": "R-864: 241 rows (240 scheduled + one replay of the abandoned Rosario Central v Boca Juniors match), champions River Plate, 16 clubs, 30 rounds; Banfield was suspended 60 days for bribery after round 10 and had 2 points deducted per match (printed footnote), Rosario Central relegated. Table equals the rows for every club."
+    }
+  ]
+}

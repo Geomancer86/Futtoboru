@@ -455,6 +455,16 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
     kept_ids = _read(out / "ids.json")
+    # PROMO-91 (D31): a rebuilt follow-on pack keeps the records it already held (moved in from a later pack on its first
+    # build, PACK-90): they are no longer in the later pack, so without this a rebuild lost them (Burton Swifts, Bury)
+    prev, prev_text = {}, {}
+    if follow_on and out.exists():
+        for kind, fname in promote_season.KIND_FILE.items():
+            for r in _read(out / fname) or []:
+                if isinstance(r, dict) and r.get("id"):
+                    prev.setdefault(kind, {})[r["id"]] = r
+        for tf in sorted((out / "text").glob("*/history.json")) if (out / "text").is_dir() else []:
+            prev_text[tf.parent.name] = _read(tf) or {}
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -492,6 +502,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                     if isinstance(r, dict) and r.get("id"):
                         later.setdefault(kind, {}).setdefault(r["id"], (p, r))
         staged_clubs = {r["id"]: r for r in _read(staging / "clubs.json") or [] if isinstance(r, dict) and r.get("id")}
+        for kind, recs in prev.items():  # PROMO-91: what the pack held counts as held by a later pack (it stays here)
+            for rid, r in recs.items():
+                later.setdefault(kind, {}).setdefault(rid, (out, r))
         dropped = sorted({sq["club"] for sq in squads})
         squads = follow_squads(squads, season_rec.get("editions", []), have["club"],
                                {k: v[1] for k, v in later.get("club", {}).items()}, staged_clubs)
@@ -537,7 +550,14 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for kind, fname in promote_season.KIND_FILE.items():
         staged = {r["id"]: r for r in _read(staging / fname) or [] if isinstance(r, dict) and r.get("id")}
         for rid in sorted(need[kind] - have[kind]):
-            if rid in later.get(kind, {}):
+            if rid in prev.get(kind, {}) and rid in staged:
+                # PROMO-91: a record the pack held is refreshed from staging (new research: births, positions)
+                rec = dict(staged[rid])
+                for f in STRIP:
+                    rec.pop(f, None)
+                added[kind].append(rec)
+                moved[kind].add(rid)
+            elif rid in later.get(kind, {}):
                 # PACK-90: a later pack's copy moves here as it is (a later start keeps the same record and number)
                 added[kind].append(dict(later[kind][rid][1]))
                 moved[kind].add(rid)
@@ -692,6 +712,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                 for rid in moved[kind]:
                     if rid in (ptext.get(kind) or {}):
                         texts[lang].setdefault(kind, {})[rid] = ptext[kind][rid]
+    for lang, ptext in prev_text.items() if follow_on else []:  # PROMO-91: a held record keeps its text
+        for kind in ("club", "person"):
+            for rid, entry in (ptext.get(kind) or {}).items():
+                if lang in texts:
+                    texts[lang].setdefault(kind, {}).setdefault(rid, entry)
     for lang in langs:
         own = {}
         for kind in ("club", "person"):

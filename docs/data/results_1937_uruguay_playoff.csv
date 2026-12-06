@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,liverpool-montevideo,racing-club-montevideo,4,1,,SRC:https://www.rsssf.org/tablesu/uru37.html;promotion/relegation first leg; no date printed
+,racing-club-montevideo,liverpool-montevideo,4,1,,SRC:https://www.rsssf.org/tablesu/uru37.html;promotion/relegation second leg; no date printed
+,liverpool-montevideo,racing-club-montevideo,1,0,,"SRC:https://www.rsssf.org/tablesu/uru37.html;promotion/relegation playoff; printed outcome: Liverpool (Intermedia 1937 champions) promoted, Racing allowed to remain in the first division; no date printed"

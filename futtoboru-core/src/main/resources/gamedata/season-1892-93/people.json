@@ -2268,20 +2268,6 @@
     "notes": "R-731: full name and birth as printed on the Wikipedia article (lead, infobox); infobox row 1892-1893 Accrington, 29 apps. Staged short forms charlie-ditchfield-1865 and charlie-ditchfield-1865-2 (same birth, Ardwick 1895-97 = Manchester City row) not merged on name (R-716): possible later merge. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "john-cherrie-1865",
-    "firstName": "John",
-    "lastName": "Cherrie",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92."
-  },
-  {
     "id": "john-clarkin-1865",
     "firstName": "John",
     "lastName": "Clarkin",
@@ -2467,20 +2453,6 @@
       "https://londonhearts.com/scores/games/189302041.html"
     ],
     "notes": "R-26: named in a Hearts match page line-up (queens-park, 1892-93); full name as printed, no birth source found (1865 placeholder)."
-  },
-  {
-    "id": "john-mclachlan-1865",
-    "firstName": "John",
-    "lastName": "McLachlan",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92."
   },
   {
     "id": "john-patrick-1865",
@@ -3419,20 +3391,6 @@
     "notes": "R-731: full name as printed in the lead; infobox row 1892-1893 Accrington, 29 apps. Staged tom-lea-1865 (placeholder, short form) not merged on name (R-716). Birth not printed: the year in born and id is a placeholder. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "thomas-mcintosh-1865",
-    "firstName": "Thomas",
-    "lastName": "McIntosh",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92."
-  },
-  {
     "id": "thomas-smith-waddell-1865",
     "firstName": "Thomas",
     "lastName": "Smith Waddell",
@@ -3712,25 +3670,6 @@
       "https://en.wikipedia.org/wiki/Willie_Almond"
     ],
     "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
-  },
-  {
-    "id": "william-bowie-1865",
-    "firstName": "William",
-    "lastName": "Bowie",
-    "born": "1869-12-31",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18910328.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/William_Bowie_(footballer)"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891."
   },
   {
     "id": "william-brady-1865",

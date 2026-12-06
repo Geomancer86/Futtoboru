@@ -1,17 +1,5 @@
 {
   "club": {
-    "clyde": {
-      "hook": "Un club de socios de Barrowfield que dijo no a la primera Liga.",
-      "history": [
-        "El Clyde se fundó en 1877 en Barrowfield, Glasgow, como club de socios con remo y otros deportes. Rechazó la invitación de 1890 para unirse a la Liga.",
-        "Ingresó en 1891-92 y debutó con una victoria por 10-3 sobre el Vale of Leven el 15 de agosto de 1891, acabando octavo."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Clyde_F.C.",
-        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
-        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
-      ]
-    },
     "stockton": {
       "hook": "Un socio fundador de la Northern League en el Teesside.",
       "history": [
