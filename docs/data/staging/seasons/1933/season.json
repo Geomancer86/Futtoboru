@@ -5,14 +5,17 @@
   "start": "1933-01-01T04:00:00",
   "sources": [
     "https://www.rsssf.org/tablesu/uruhist.html",
-    "https://www.rsssf.org/tablesu/uru33.html"
+    "https://www.rsssf.org/tablesu/uru33.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
   ],
   "countries": [
     "uruguay",
     "brazil",
     "chile",
     "ecuador",
-    "argentina"
+    "argentina",
+    "peru",
+    "venezuela"
   ],
   "countryCalendars": [
     {
@@ -143,6 +146,56 @@
         "notes": "Matches mostly on Sundays; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1933, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1933_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1933_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1933_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -331,6 +384,41 @@
         "https://www.rsssf.org/tablesa/arg33a.html"
       ],
       "notes": "R-853: 20 clubs, single round robin (19 matches each, 190 rows), Sportivo Dock Sud champions. The page prints no dates between 11 Jun and 30 Jul and one stray 'Nov 12' heading between 8 Oct and 12 Oct (kept as printed). 'Palermo' = palermo-buenos-aires (the exact printed name; relation to sportivo-palermo-buenos-aires undecided). Withdrawals as awarded rows."
+    },
+    {
+      "id": "peruvian-primera-division-1933",
+      "competition": "peruvian-primera-division",
+      "name": "1933 Campeonato Peruano de Futbol",
+      "participants": [
+        "alianza-lima",
+        "universitario-de-deportes",
+        "sucre-fbc-lima",
+        "sport-boys",
+        "ciclista-lima",
+        "sportivo-tarapaca-ferrocarril-lima",
+        "sporting-tabaco-lima",
+        "circolo-sportivo-italiano-lima",
+        "sport-progreso-lima",
+        "sportivo-union-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1933_peru.csv as printed; see RESEARCH_R_852.md."
+    },
+    {
+      "id": "venezuelan-primera-division-1933",
+      "competition": "venezuelan-primera-division",
+      "name": "1933 Venezuelan championship",
+      "participants": [
+        "deportivo-venezuela-caracas",
+        "dos-caminos-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1933_(Venezuela)"
+      ],
+      "notes": "R-852 (edition restored at PM fold): participants from league_table_1933_venezuela.csv as printed; see RESEARCH_R_852.md."
     }
   ]
 }

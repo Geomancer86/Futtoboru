@@ -135,16 +135,29 @@ def divisions_of(season: str, sj) -> list[tuple[str, str]]:
     return [("football-league", "")]
 
 
-def table_problems(rows: list[dict]) -> list[str]:
-    """Internal checks of a reference table: P = W+D+L, points = 2W+D, goals for = goals against in total."""
+# points per win / draw / loss where a league printed another system than 2-1-0 (both are accepted for it):
+# Peru scored 3 a win, 2 a draw, 1 a loss (RSSSF peruhist; 1931-35 tables reproduce it)
+POINTS = {"peruvian-primera-division": (3, 2, 1)}
+
+
+def _deducted(note: str) -> bool:
+    """A sourced deduction is noted: "2 points deducted", "lost 1 point for a walkover"."""
+    n = note.lower()
+    return "deduct" in n or ("lost" in n and "point" in n and "lost the points" not in n)
+
+
+def table_problems(rows: list[dict], comp: str = "") -> list[str]:
+    """Internal checks of a reference table: P = W+D+L, points = 2W+D (or the league's POINTS system),
+    goals for = goals against in total."""
     out = []
+    alt = POINTS.get(comp)
     for r in rows:
         v = [_int(r.get(k)) for k in ("played", "won", "drawn", "lost", "gf", "ga", "points")]
         if None in v:
             out.append(f"{r.get('club_id')} has a missing figure")
         elif v[0] != v[1] + v[2] + v[3]:
             out.append(f"{r.get('club_id')} played {v[0]} != W+D+L {v[1] + v[2] + v[3]}")
-        elif v[6] != 2 * v[1] + v[2] and "deduct" not in (r.get("note") or ""):  # a sourced deduction is noted
+        elif v[6] != 2 * v[1] + v[2] and not (alt and v[6] == alt[0] * v[1] + alt[1] * v[2] + alt[2] * v[3])                 and not _deducted(r.get("note") or ""):
             out.append(f"{r.get('club_id')} points {v[6]} != 2W+D {2 * v[1] + v[2]}")
     if rows and all(_int(r.get(k)) is not None for r in rows for k in ("gf", "ga"))             and not any("goals do not balance" in (r.get("note") or "") for r in rows)             and sum(_int(r["gf"]) for r in rows) != sum(_int(r["ga"]) for r in rows):
         out.append("goals for and against do not total the same")
@@ -207,7 +220,7 @@ def division_report(data: Path, season: str, suffix: str, label: str, adj: dict[
            # a row without goals that the source marks annulled / void / abandoned / suspended is not a match;
            # a row with a printed score always counts (an abandoned match whose score stood)
            "void_rows": sum(1 for r in results if _void_row(r))}
-    out["table_problems"] = table_problems(table_rows)
+    out["table_problems"] = table_problems(table_rows, label)
     if results and table_rows:
         calc = table_from_results(results)
         exc = table_exceptions(data, season, label)
