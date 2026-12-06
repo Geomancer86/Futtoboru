@@ -495,8 +495,17 @@ public final class PlaythroughTour extends Futtoboru {
         waitForStep(2);
         click("next"); // 3 World -> 4 Your start
         waitForStep(3);
-        selectProfession(plan.club != null ? Profession.MANAGER
-                : System.getProperty("futtoboru.playthrough.profession", Profession.MANAGER));
+        String role = plan.club != null ? Profession.MANAGER
+                : System.getProperty("futtoboru.playthrough.profession", Profession.MANAGER);
+        // a start with one role (D36-9a: secretary only, e.g. Argentina 1893) shows no profession chips
+        step("press profession:" + role + " (if offered)", () -> {
+            Actor chip = stage().getRoot().findActor("profession:" + role);
+            if (chip != null) {
+                pressButton(chip);
+            }
+            return true;
+        });
+        settle();
         if (plan.club != null) {
             pressNamed("club:" + plan.club);
         }
