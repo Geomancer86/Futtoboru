@@ -80,6 +80,7 @@ public final class Poaching {
     /** The day: approaches due are decided; on Mondays of the poaching season new ones are made. */
     static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
         resolve(game, now, root);
+        CrossBorderFees.daily(game, now); // ECO-10: instalments and delayed payments of fees across moneys
         LocalDate day = now.toLocalDate();
         if (day.getDayOfWeek() == DayOfWeek.MONDAY) {
             if (season(day)) {
@@ -262,7 +263,7 @@ public final class Poaching {
     /** Settled approaches between two AI clubs are forgotten after a while (the player's own stay for the screen). */
     private static void prune(SaveGame game, LocalDate day) {
         game.getApproaches().removeIf(a -> !a.isOpen() && a.getMade() != null
-                && a.getMade().toLocalDate().plusDays(PRUNE_DAYS).isBefore(day)
+                && a.getMade().toLocalDate().plusDays(PRUNE_DAYS).isBefore(day) && !a.feeOwing()
                 && !Shortlists.isHuman(game, game.getClubById(a.getOwnClub())));
     }
 
@@ -456,6 +457,10 @@ public final class Poaching {
         if (why != null) {
             lines += " " + why;
         }
+        String terms = own != null ? CrossBorderFees.termsLine(rival, own, feePence, day) : null; // ECO-10
+        if (terms != null) {
+            lines += " " + terms;
+        }
         String cap = TransferFees.capLine(day);
         return cap != null ? lines + " " + cap : lines;
     }
@@ -627,6 +632,10 @@ public final class Poaching {
                 String why = TransferMoney.whyLine(rival, own, a.getFeePence(), today); // TRF-09
                 if (why != null) {
                     body += " " + why;
+                }
+                String terms = CrossBorderFees.termsLine(rival, own, a.getFeePence(), today); // ECO-10
+                if (terms != null) {
+                    body += " " + terms;
                 }
                 String share = TransferTerms.shareLine(rival, today, a.getFeePence()); // TRF-08
                 if (share != null) {
@@ -800,10 +809,9 @@ public final class Poaching {
         if (a != null && a.getFeePence() != null && a.getFeePence() > 0) {
             // RULE-FEE: the transfer fee his club accepted passes at the move
             if (TransferMoney.crossed(to, from)) {
-                // TRF-09: the buyer pays in its money, the seller gets it in its own at the day's rate, on the record
-                TransferMoney.Fee f = TransferMoney.of(to, from, a.getFeePence(), now.toLocalDate());
-                TransferMoney.stamp(a, f, to, from);
-                TransferMoney.book(to, from, f, now);
+                // TRF-09 / ECO-10: set in the seller's money, recorded in US$, each payment converted on its day,
+                // one memo on both ledgers; instalments and exchange-control delays paid later by the daily step
+                CrossBorderFees.settle(game, a, to, from, p, now);
             } else {
                 Shortlists.book(to, a.getFeePence(), now);
                 Shortlists.receive(from, a.getFeePence(), now);
