@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1969-70",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "cruz-azul",
+      "club-leon",
+      "deportivo-irapuato",
+      "pumas-unam"
+    ],
+    "reason": "The page prints three matches as awarded after a 4-point deduction of Pumas UNAM (irregular registration of Juan Armenta): Cruz Azul 1-1 UNAM (round 4, awarded to Cruz Azul), UNAM 2-1 Irapuato (round 5, awarded to Irapuato), UNAM 3-3 Leon (round 7, awarded to Leon). Staged as decided on points without goals (printed score and credited side in the row note); the page says the goals of these matches were not deducted and the table counts them: beyond the rows Cruz Azul +1 GF/+1 GA, Leon +3/+3, Irapuato +1 GF/+2 GA, UNAM +6 GF/+5 GA. Results (W/D/L) and points equal the printed table with the awards applied.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1969-70",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "club-america-mexico-city",
+      "cf-pachuca"
+    ],
+    "reason": "The table prints America 49 GA and Pachuca 49 GA; the 30 lines of each club (re-read verbatim once) give America 48 GA and Pachuca 50 GA. Rows kept as printed, table kept as printed. W/D/L, GF and points equal the rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ]
+  }
+]
