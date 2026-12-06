@@ -73,12 +73,38 @@ class PostwarRulesTests {
         return root.toJson(JsonWriter.OutputType.json);
     }
 
+    /**
+     * ER65-04: the events that set a new parameter (all after 1939: Argentina's from 1946, England's 1946-66) cannot
+     * load against a baseline without it; dropping them from the "before" profile changes no 1888-1939 read.
+     */
+    private static String eventsWithout(String text) {
+        JsonValue root = new JsonReader().parse(text);
+        JsonValue kept = new JsonValue(JsonValue.ValueType.array);
+        for (JsonValue e = root.child; e != null;) {
+            JsonValue next = e.next;
+            boolean touches = false;
+            for (JsonValue f = e.get("effects").child; f != null; f = f.next) {
+                touches |= NEW.containsKey(f.getString("param"));
+            }
+            if (!touches) {
+                e.parent = null;
+                e.prev = null;
+                e.next = null;
+                kept.addChild(e);
+            } else {
+                assertTrue(LocalDate.parse(e.getString("effective")).getYear() > 1939, e.getString("id"));
+            }
+            e = next;
+        }
+        return kept.toJson(JsonWriter.OutputType.json);
+    }
+
     @Test
     void everyEraReadFrom1888To1939IsUnchanged() throws IOException {
         String base = read("gamedata/core/era/baseline.json");
         String events = read("gamedata/core/era/events.json");
         EraProfile now = EraProfile.parse(base, List.of(events));
-        EraProfile before = EraProfile.parse(baselineWithout(base), List.of(events));
+        EraProfile before = EraProfile.parse(baselineWithout(base), List.of(eventsWithout(events)));
         TreeSet<LocalDate> days = new TreeSet<>();
         for (int y = 1888; y <= 1939; y++) {
             days.add(LocalDate.of(y, 9, 1));
