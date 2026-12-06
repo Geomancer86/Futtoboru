@@ -113,6 +113,42 @@ class AgeingTests extends BaseTest {
         assertTrue(mean(old) < 11.5, "old men fall: " + mean(old));
     }
 
+    /** MGR-09b: a youth coach makes the club's young men grow more; the old and the clubs without one as before */
+    @Test
+    void aYouthCoachMakesTheYoungGrowMoreAndNothingElseMoves() {
+        Player bare = man(18);
+        Player coached = twin(bare);
+        Player none = twin(bare);
+        Player prime = man(28);
+        Player primeBare = twin(prime);
+        Ageing.age(world.game, SEASON, DAY, bare, mine); // no youth coach: as with no club
+        Ageing.age(world.game, SEASON, DAY, none);
+        assertEquals(mean(none), mean(bare), 1e-6, "without the man, play identical");
+
+        com.rndmodgames.futtoboru.data.Profession post = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
+                .getProfessionByDataId(com.rndmodgames.futtoboru.data.Profession.YOUTH_COACH);
+        Person coach = new Person();
+        coach.setId(world.game.getIdAllocator().nextId());
+        coach.setJudgement(new com.rndmodgames.futtoboru.data.StaffJudgement(18, 18, 18, 18, null,
+                java.util.Collections.emptyList()));
+        coach.setCurrentClubId(mine.getId());
+        world.game.getAllPersons().add(coach);
+        mine.setStaffId(post.getId(), coach.getId());
+        Ageing.age(world.game, SEASON, DAY, coached, mine);
+        assertTrue(mean(coached) > mean(bare), "coached " + mean(coached) + " > " + mean(bare));
+        Ageing.age(world.game, SEASON, DAY, prime, mine);
+        Ageing.age(world.game, SEASON, DAY, primeBare, ai);
+        assertEquals(mean(primeBare), mean(prime), 1e-6, "a man past the youth age is not his");
+    }
+
+    /** a man of the same age and id (so the same dice), attributes at 12 */
+    private Player twin(Player of) {
+        Player p = man(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.age(of, DAY));
+        p.getPerson().setId(of.getPerson().getId());
+        p.setId(of.getId());
+        return p;
+    }
+
     @Test
     void retireChanceRisesWithAgeAndFallsForGoodMen() {
         assertEquals(0.0, Ageing.retireChance(25, 0.3, false));

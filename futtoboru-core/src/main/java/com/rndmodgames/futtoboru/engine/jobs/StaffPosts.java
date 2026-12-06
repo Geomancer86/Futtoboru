@@ -28,7 +28,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * MGR-09 (D73, docs/design/MANAGER_CAREER.md §8): the coaching staff posts, coach, physio, chief scout and assistant
- * manager. Each post opens in a country on its dated row of {@code gamedata/core/roles/ladder.json} {@code posts}
+ * manager, and (MGR-09b, D73 Q6) the youth coach. Each post opens in a country on its dated row of {@code gamedata/core/roles/ladder.json} {@code posts}
  * ({@link Ladder#postOpen}); before that date it is not offered (no line, no advert). A post is filled through
  * {@link TrainerHiring}'s path (advert, applicants, the committee's vote or, where the top post holds {@code staff}
  * (MGR-05 {@link ClubPowers}), his word alone). Every club alike (D31): an AI club advertises an open, empty post when
@@ -43,6 +43,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@link #SCOUT_REACH}).</li>
  * <li><b>assistant manager</b>: the second eleven's men take more from a game ({@link #reserveFactor}, up to
  * {@link #ASSISTANT_LIFT}).</li>
+ * <li><b>youth coach</b> (MGR-09b): a young man's yearly growth at the rollover is larger ({@link #youthFactor}, up
+ * to {@link #YOUTH_GAIN}, for men of {@link #YOUTH_AGE} or under; the years' dice are the same).</li>
  * </ul>
  * Draw-free: the effects read the man in the post only; a club without him plays exactly as before.
  */
@@ -50,7 +52,7 @@ public final class StaffPosts {
 
     /** the posts this card fills, in the order the Training page lists them */
     public static final List<String> POSTS = Collections.unmodifiableList(Arrays.asList(Profession.COACH,
-            Profession.PHYSIO, Profession.CHIEF_SCOUT, Profession.ASSISTANT_MANAGER));
+            Profession.PHYSIO, Profession.CHIEF_SCOUT, Profession.ASSISTANT_MANAGER, Profession.YOUTH_COACH));
     public static final String MSG_APPLICANTS = "STAFF_POST_APPLICANTS";
 
     /** placeholder (D30): the most a coach speeds familiarity's growth (a share of each match's weight) */
@@ -61,6 +63,10 @@ public final class StaffPosts {
     public static final double SCOUT_REACH = 0.6;
     /** placeholder (D30): the most an assistant adds to the second eleven's lift of spirits */
     public static final double ASSISTANT_LIFT = 0.5;
+    /** placeholder (D30): the most a youth coach adds to a young man's yearly growth (a share of it) */
+    public static final double YOUTH_GAIN = 0.4;
+    /** placeholder (D30): the oldest a man is still one of the youth coach's young men */
+    public static final int YOUTH_AGE = 20;
     /** the share of an effect the weakest man still gives */
     static final double FLOOR = 0.5;
     /** a man's skill for a post as words and stars: the trainer's cuts (a raw hand .. first-rate) */
@@ -111,7 +117,8 @@ public final class StaffPosts {
         return TrainerHiring.holderOf(game, club, post);
     }
 
-    /** @return his skill for the post (3..23): coach technical, physio physical, assistant mental, scout all four */
+    /** @return his skill for the post (3..23): coach technical, physio physical, assistant mental, scout all four,
+     *  youth coach technical and mental (teaching the game) */
     public static int skillOf(Person man, String post) {
         StaffJudgement j = man != null ? man.getJudgement() : null;
         if (j == null) {
@@ -124,6 +131,8 @@ public final class StaffPosts {
             return j.getPhysical();
         case Profession.ASSISTANT_MANAGER:
             return j.getMental();
+        case Profession.YOUTH_COACH:
+            return Math.round((j.getTechnical() + j.getMental()) / 2f);
         case Profession.CHIEF_SCOUT:
             return Math.round((j.getPhysical() + j.getTechnical() + j.getMental() + j.getKeeper()) / 4f);
         default:
@@ -167,6 +176,17 @@ public final class StaffPosts {
     /** assistant: @return what the second eleven's lift of spirits is multiplied by (1 without an assistant) */
     public static double reserveFactor(SaveGame game, Club club) {
         return 1 + ASSISTANT_LIFT * strength(game, club, Profession.ASSISTANT_MANAGER);
+    }
+
+    /**
+     * youth coach: @return what a man's yearly growth is multiplied by at the rollover (1 without a youth coach, for a
+     * man over {@link #YOUTH_AGE}, or for no club)
+     */
+    public static double youthFactor(SaveGame game, Club club, int age) {
+        if (age > YOUTH_AGE) {
+            return 1;
+        }
+        return 1 + YOUTH_GAIN * strength(game, club, Profession.YOUTH_COACH);
     }
 
     // ------------------------------------------------------------------------------------------------ the words

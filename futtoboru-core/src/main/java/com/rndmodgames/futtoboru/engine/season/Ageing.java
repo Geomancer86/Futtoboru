@@ -96,9 +96,17 @@ public final class Ageing {
 
     /** Ages one man: his attributes move; @return true when he retires */
     static boolean age(SaveGame g, int season, LocalDate day, Player p) {
+        return age(g, season, day, p, null);
+    }
+
+    /** Ages one man of the club (null: none); MGR-09b: its youth coach makes a young man grow more (same dice) */
+    static boolean age(SaveGame g, int season, LocalDate day, Player p, Club club) {
         Random r = randomFor(g, season, p);
         int age = ContractTerms.age(p, day);
         double mean = yearlyChange(age);
+        if (mean > 0 && club != null) {
+            mean *= com.rndmodgames.futtoboru.engine.jobs.StaffPosts.youthFactor(g, club, age);
+        }
         for (String name : ATTRIBUTES) {
             Float v = TrainingDrift.get(p, name);
             if (v == null) {
@@ -175,7 +183,7 @@ public final class Ageing {
                 if (first) {
                     learn(club, p, day);
                 }
-                if (first && age(g, season, day, p)) {
+                if (first && age(g, season, day, p, club)) {
                     retire(g, club, p, season);
                     out.add(new Retirement(p, club, ContractTerms.age(p, day)));
                 }
