@@ -249,7 +249,7 @@ public class JobBoardScreenTable extends VisTable {
         jobsListTable.row();
         VisLabel powers = Cards.prose(text, "text.secondary");
         powers.setName("job-powers");
-        jobsListTable.add(powers).colspan(COLUMNS).left().width(UiTheme.size("text.wrap"))
+        jobsListTable.add(powers).colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
                 .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
     }
 
