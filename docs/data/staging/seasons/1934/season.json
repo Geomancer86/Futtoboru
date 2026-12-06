@@ -11,7 +11,8 @@
     "uruguay",
     "brazil",
     "chile",
-    "ecuador"
+    "ecuador",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -118,6 +119,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg34.html",
+          "notes": "First match printed 1934-03-18. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg34.html",
+          "notes": "Last match printed within 1934: 1934-12-23. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg34.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1934, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -247,6 +273,32 @@
         "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
       ],
       "notes": "R-852: 6 teams; Daring champions, then Panama, Norteamerica, Italia. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1934",
+      "competition": "argentine-primera-division",
+      "name": "1934 Argentine Primera Division (Asociacion del Football Argentino, merged)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-independiente",
+        "san-lorenzo-de-almagro",
+        "river-plate-buenos-aires",
+        "estudiantes-la-plata",
+        "racing-club-avellaneda",
+        "platense",
+        "velez-sarsfield",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-huracan",
+        "chacarita-juniors",
+        "union-talleres-lanus",
+        "ferro-carril-oeste",
+        "argentinos-juniors",
+        "atlanta-argentinos-juniors"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg34.html"
+      ],
+      "notes": "R-853: the Asociacion Argentina de Football and the Liga Argentina de Football merged (printed) into the Asociacion del Football Argentino: one 14-club championship, 39 rounds, Boca Juniors champions. Atlanta-Argentinos Juniors played rounds 1-25 and was replaced by Argentinos Juniors from 23 Sep (printed). One match abandoned and one resumed on 5 Dec; one abandoned and awarded, one awarded at 1:2 (no dates printed)."
     }
   ]
 }

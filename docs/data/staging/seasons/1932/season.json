@@ -12,7 +12,8 @@
     "brazil",
     "chile",
     "paraguay",
-    "ecuador"
+    "ecuador",
+    "argentina"
   ],
   "countryCalendars": [
     {
@@ -142,6 +143,31 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg32.html",
+          "notes": "First match printed 1932-03-13. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg32.html",
+          "notes": "Last match printed within 1932: 1932-11-13. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg32.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1932, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -278,6 +304,63 @@
         "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
       ],
       "notes": "R-852: 10 teams; Athletic Club champions (unbeaten), then Panama, Italia, Patria. Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "argentine-primera-division-1932",
+      "competition": "argentine-primera-division",
+      "name": "1932 Argentine Primera Division (Liga Argentina de Football, professional)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "club-atletico-independiente",
+        "racing-club-avellaneda",
+        "boca-juniors",
+        "san-lorenzo-de-almagro",
+        "estudiantes-la-plata",
+        "gimnasia-y-esgrima-la-plata",
+        "velez-sarsfield",
+        "club-atletico-huracan",
+        "platense",
+        "ferro-carril-oeste",
+        "quilmes-cricket-club",
+        "chacarita-juniors",
+        "argentinos-juniors",
+        "club-atletico-lanus",
+        "talleres-remedios-de-escalada",
+        "club-atletico-tigre",
+        "club-atletico-atlanta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg32.html"
+      ],
+      "notes": "R-853: 18 clubs, 34 matches each; River Plate and Independiente level on 50 points, River Plate champions after a play-off (3-0, 20 Nov, at San Lorenzo; separate playoff file). Eight abandoned matches: two resumed on 13 Jul (continuation rows), two awarded 23 Jun, four decided as printed lp/wp (rows without goals)."
+    },
+    {
+      "id": "argentine-aaaf-primera-division-amateur-1932",
+      "competition": "argentine-aaaf-primera-division-amateur",
+      "name": "1932 Argentine AAAF Primera Division (amateur)",
+      "participants": [
+        "sportivo-barracas",
+        "barracas-central",
+        "club-atletico-colegiales-argentina",
+        "club-atletico-defensores-de-belgrano",
+        "all-boys",
+        "club-almagro",
+        "club-el-porvenir",
+        "estudiantes-buenos-aires",
+        "banfield-athletic-club",
+        "excursionistas-buenos-aires",
+        "club-atletico-liberal-argentino",
+        "estudiantil-porteno",
+        "argentino-de-quilmes",
+        "club-atletico-temperley",
+        "nueva-chicago",
+        "sportivo-buenos-aires",
+        "sportivo-palermo-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg32a.html"
+      ],
+      "notes": "R-853: 17 clubs, 32 matches each; Sportivo Barracas champions; Sportivo Palermo lost its affiliation and forfeited its last matches; late in the season a run of withdrawals/forfeits (awarded rows without goals). Three decided-on-points rows (Liberal Argentino, Almagro, Defensores de Belgrano). Relegation play-off Nueva Chicago v Sportivo Buenos Aires: 3 draws, the fourth match never played (separate playoff file). 'Argentino de Temperley' is club-atletico-temperley (its record: 1932 merger with Argentino de Banfield); 'Estudiantes BA' is estudiantes-buenos-aires (printed name; relation to atletico-estudiantes-buenos-aires undecided)."
     }
   ]
 }

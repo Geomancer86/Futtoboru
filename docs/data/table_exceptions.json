@@ -3468,5 +3468,111 @@
       "https://www.rsssf.org/tablesu/uruhist.html"
     ],
     "kind": "conflict"
+  },
+  {
+    "season": "1932",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "sportivo-barracas",
+      "estudiantil-porteno",
+      "barracas-central",
+      "club-atletico-colegiales-argentina",
+      "club-atletico-defensores-de-belgrano",
+      "all-boys",
+      "club-almagro",
+      "club-el-porvenir",
+      "estudiantes-buenos-aires",
+      "banfield-athletic-club",
+      "excursionistas-buenos-aires",
+      "club-atletico-liberal-argentino",
+      "argentino-de-quilmes",
+      "club-atletico-temperley",
+      "sportivo-buenos-aires",
+      "sportivo-palermo-buenos-aires"
+    ],
+    "reason": "The rows give Sportivo Barracas GF 75 and Estudiantil Porteno GA 62 against the printed 74 and 61 (W/D/L equal): the two clubs met twice (3 Apr Sportivo Barracas 2-0 Estudiantil Porteno, 25 Sep Estudiantil Porteno 2-4 Sportivo Barracas) and both printed scores were re-read on the page; the printed table is one goal lower for both, so one of the two printed scores or the table is misprinted. The rows keep the printed scores. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: barracas-central, club-atletico-colegiales-argentina, club-atletico-defensores-de-belgrano, all-boys, club-almagro, club-el-porvenir, estudiantes-buenos-aires, banfield-athletic-club, excursionistas-buenos-aires, club-atletico-liberal-argentino, argentino-de-quilmes, club-atletico-temperley, sportivo-buenos-aires, sportivo-palermo-buenos-aires.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg32a.html"
+    ],
+    "kind": "conflict"
+  },
+  {
+    "season": "1934",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "estudiantes-la-plata",
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "kind": "conflict",
+    "reason": "The rows give Estudiantes de La Plata GF 69 and Gimnasia y Esgrima La Plata GA 85 against the printed 70 and 86 (W/D/L equal): the printed table computes the goals 0-1 of Gimnasia v Estudiantes (abandoned at 0:1 in 15, then awarded to Gimnasia, no date printed), which is a row without goals here.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "racing-club-avellaneda",
+      "chacarita-juniors"
+    ],
+    "kind": "conflict",
+    "reason": "The rows give Racing Club GF 82 GA 62 and Chacarita Juniors GF 61 GA 73 against the printed 83-64 and 63-74 (W/D/L equal): the printed table computes the goals 1-2 of Racing v Chacarita (abandoned at 1:2 in 83, printed 'Racing Club 1:2 Chacarita Juniors [awarded]', no date printed), which is a row without goals here.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ]
+  },
+  {
+    "season": "1934",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "argentinos-juniors",
+      "atlanta-argentinos-juniors"
+    ],
+    "kind": "conflict",
+    "reason": "The printed table lists one 'Argentinos Juniors' row (39 played, 2-5-32, 38-113) for the whole season, merging the 25 rows of Atlanta-Argentinos Juniors (rounds 1 to 25) and the 14 rows of Argentinos Juniors (rounds 26 to 39; the page says the first replaced the second for administrative issues found in Atlanta). The rows keep the two printed names as two ids, so neither alone equals the printed row; together they do (W/D/L and goals).",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1932",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "club-atletico-independiente",
+      "racing-club-avellaneda",
+      "boca-juniors",
+      "gimnasia-y-esgrima-la-plata",
+      "velez-sarsfield",
+      "club-atletico-huracan",
+      "platense",
+      "club-atletico-lanus",
+      "club-atletico-atlanta"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: club-atletico-independiente, racing-club-avellaneda, boca-juniors, gimnasia-y-esgrima-la-plata, velez-sarsfield, club-atletico-huracan, platense, club-atletico-lanus, club-atletico-atlanta.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1933",
+    "competition": "argentine-aaaf-primera-division-amateur",
+    "clubs": [
+      "nueva-chicago",
+      "club-atletico-defensores-de-belgrano",
+      "barracas-central",
+      "club-atletico-liberal-argentino",
+      "club-atletico-temperley",
+      "sportivo-buenos-aires",
+      "estudiantil-porteno",
+      "palermo-buenos-aires",
+      "club-el-porvenir"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: nueva-chicago, club-atletico-defensores-de-belgrano, barracas-central, club-atletico-liberal-argentino, club-atletico-temperley, sportivo-buenos-aires, estudiantil-porteno, palermo-buenos-aires, club-el-porvenir.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
   }
 ]
