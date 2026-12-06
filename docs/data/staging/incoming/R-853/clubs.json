@@ -1,0 +1,44 @@
+[
+  {
+    "id": "union-talleres-lanus",
+    "name": "Union Talleres-Lanus",
+    "fullName": "Union Talleres-Lanus",
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ],
+    "notes": "R-853: printed 'Union Talleres-Lanus' in the 1934 Argentine championship (12th of 14, dissolved). RSSSF arg33 prose: 'Promoted: Atlanta-Argentinos Juniors and Union Talleres-Lanus. Note: These four teams were forced to merge.' Kept apart from talleres-remedios-de-escalada and club-atletico-lanus: no link decided beyond the printed merger."
+  },
+  {
+    "id": "atlanta-argentinos-juniors",
+    "name": "Atlanta-Argentinos Juniors",
+    "fullName": "Atlanta-Argentinos Juniors",
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg34.html"
+    ],
+    "notes": "R-853: printed 'Atlanta-Argentinos Juniors' in the 1934 championship rounds 1 to 25; RSSSF: 'was replaced by Argentinos Juniors due to administrative issues found in Atlanta' (note under 19 Sep; Argentinos Juniors first match 23 Sep). Kept apart from club-atletico-atlanta and argentinos-juniors; the printed 1934 table lists one 'Argentinos Juniors' row for the whole season."
+  },
+  {
+    "id": "sportivo-alsina",
+    "name": "Sportivo Alsina",
+    "fullName": "Sportivo Alsina",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg33a.html"
+    ],
+    "notes": "R-853: printed 'Sportivo Alsina' in the 1933 amateur championship (5th of 20). Town and founding not researched."
+  },
+  {
+    "id": "sportivo-acassuso",
+    "name": "Sportivo Acassuso",
+    "fullName": "Sportivo Acassuso",
+    "country": "argentina",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg33a.html"
+    ],
+    "notes": "R-853: printed 'Sportivo Acassuso' in the 1933 amateur championship (11th of 20). Not identified with club-atletico-acassuso (name differs; no link printed)."
+  }
+]
