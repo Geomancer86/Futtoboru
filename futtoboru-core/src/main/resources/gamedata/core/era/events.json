@@ -2020,6 +2020,34 @@
     "notes": "ER65-04 placeholder (D30): an Argentine tie on points for the title (and, in 1959, for the last relegation place) is settled by a deciding match or a desempate table, not by goal average: the 1968 Nacional's three-way tie went to a triangular at El Gasometro (19-29 December), the 1959 relegation tie to an ad hoc table. When the rule started is not sourced; it is anchored on the opening day of the first post-war season (21 April 1946) so 1888-1939 reads stay as they were."
   },
   {
+    "id": "sfl-1946-league-resumes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-08-10",
+    "effective": "1946-08-10",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.sfl-1946-league-resumes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_A"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): the Scottish League resumes for 1946-47 after the wartime regional leagues, as Divisions A and B (One and Two from 1956-57; COMPETITIONS_V2 owns the shape). News only: no core event suspends the Scottish League in 1939, so there is nothing to undo (staging press-1946-scottish-league-resumes-1946-47 is the same fact). Opening day (verify)."
+  },
+  {
     "id": "league-1946-resumption",
     "kind": "authority",
     "authority": "football-league",
@@ -2083,6 +2111,36 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "figc-1946-title-playoff",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1946-09-22",
+    "effective": "1946-09-22",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.titleTie",
+        "op": "set",
+        "value": "PLAYOFF"
+      }
+    ],
+    "message": {
+      "key": "era.figc-1946-title-playoff"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Serie_A"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): placeholder (D30): Italian leagues settle a tie for the title (and the relegation places) with a deciding match, the spareggio (Bologna v Inter, 7 June 1964); the rule's start and its extent to relegation (verify). Scoped by country until COMPETITIONS_V2 adds serie-a, serie-b and coppa-italia: a country-scoped event never reaches a competition read with no country (UEFA cups, the World Cup)."
   },
   {
     "id": "league-1947-maximum-wage-twelve",
@@ -2685,6 +2743,102 @@
       "https://en.wikipedia.org/wiki/Substitute_(association_football)"
     ],
     "notes": "ER65-03 (D73): from 1965-66 a Football League side names one substitute, who may replace an injured man. The first came on on the opening day, 21 August 1965: Keith Peacock of Charlton Athletic for the injured goalkeeper Mick Rose at Bolton (Keith Peacock page). The injury-only wording is from the gap analysis (verify). Scoped to the League family (the Third Divisions and later the Fourth); the FA Cup, the European cups and the World Cup keep 0."
+  },
+  {
+    "id": "figc-1965-injured-keeper",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1965-09-05",
+    "effective": "1965-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "GOALKEEPER_INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.figc-1965-injured-keeper"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://it.wikipedia.org/wiki/Sostituzione_(calcio)",
+      "https://it.wikipedia.org/wiki/Serie_A_1965-1966"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): from 1965-66 an Italian side may replace an injured goalkeeper (Sostituzione page: substitutions possible from 1965-66; an extra outfield man on the bench only from 1968-69). The keeper-only reason is from the gap analysis (verify); the number 12 is a stand-in (placeholder). Effective on the Serie A opening day, 5 September 1965 (Serie A 1965-66 page). Scoped by country until COMPETITIONS_V2 adds the Italian competition ids; the European Cup and the World Cup keep 0."
+  },
+  {
+    "id": "sfl-1966-one-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league",
+        "scottish-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-one-substitute",
+      "priority": "HIGH"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): Scottish football names one substitute from 1966-67: Archie Gemmill (St Mirren) came on for Jim Clunie on 13 August 1966 in a League Cup tie at Shawfield, 'the first tactical substitute in Scottish football history' (Archie Gemmill page). 1965-66 had none (Q3). The reason ANY follows 'tactical' (verify whether injury-only came first); the Scottish Cup taking it the same season and the number 12 are placeholders. The Scottish League Cup has no competition id yet: add it here when COMPETITIONS_V2 does."
   },
   {
     "id": "league-1966-substitute-any-reason",
