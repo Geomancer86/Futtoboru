@@ -10,9 +10,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
+| ARG-PLAYTEST (D71 Q6: jar + PM plays one Lomas season, then producer build) | WORKSTATION | (PM) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| ARG-PLAY-3 (D71 Q4: AAFL body + strict amateurism + under-the-table lever) | WORKSTATION | `ws/ARG-PLAY-3` | 2026-12-05 |
-| ARG-PLAY-4 (D71 Q3: pesos m$n + £ line + gold premium era fact) | WORKSTATION | `ws/ARG-PLAY-4` | 2026-12-05 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
