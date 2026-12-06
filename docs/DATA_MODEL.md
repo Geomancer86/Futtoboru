@@ -19,6 +19,8 @@ futtoboru-core/src/main/resources/gamedata/
     continents.json countries.json professions.json occupations.json names.json
     competitions.json        football-league, fa-cup (type LEAGUE / CUP); optional re-election rule (G-08): reElectionPlaces,
                              reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence;
+                             SCO-CUP2: a cup that was not played has `suspendedFrom`/`suspendedUntil` (season start
+                             years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)

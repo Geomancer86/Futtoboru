@@ -197,6 +197,31 @@ class ScottishCupTests extends BaseTest {
     }
 
     @Test
+    void noScottishCupIsStagedInTheWarSeasonsAndItResumesAfter() {
+        PlayerBot bot = newGame();
+        SaveGame g = bot.game();
+        found(bot);
+        Competition sc = cup(g, CUP);
+        Competition fa = cup(g, "fa-cup");
+        for (int y = 1913; y <= 1919; y++) {
+            boolean war = y >= 1914 && y <= 1918;
+            assertEquals(war, NationalCups.suspended(sc, y), "scottish cup suspended in " + y);
+            assertFalse(NationalCups.suspended(fa, y), "the FA Cup is not suspended by data in " + y);
+        }
+        com.rndmodgames.futtoboru.engine.AuthorityManager am = bot.app.getGameEngine().getAuthorityManager();
+        for (int y = 1914; y <= 1918; y++) {
+            g.setGameDate(LocalDateTime.of(y, 8, 2, 9, 0));
+            am.checkCompetitionsSchedule();
+            assertTrue(sc.getEditions().isEmpty(), "no Scottish Cup edition in " + y);
+            assertFalse(hasLetter(bot, "CUP_OPENS_ABROAD"), "no entry letter in " + y);
+        }
+        g.setGameDate(LocalDateTime.of(1919, 8, 2, 9, 0));
+        am.checkCompetitionsSchedule();
+        assertEquals(1, sc.getEditions().size(), "the cup resumes in 1919-20");
+        assertEquals("Scottish Cup 1919-20", sc.getEditions().get(0).getName());
+    }
+
+    @Test
     void aSaveKeepsTheCupAndAnOlderSaveGetsItOnItsNextDay() {
         PlayerBot bot = newGame();
         SaveGame g = bot.game();

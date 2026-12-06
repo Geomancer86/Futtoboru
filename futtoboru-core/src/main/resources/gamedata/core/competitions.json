@@ -85,6 +85,11 @@
     "type": "CUP",
     "country": "scotland",
     "authority": "scottish-fa",
+    "suspendedFrom": 1914,
+    "suspendedUntil": 1918,
+    "suspendedSources": [
+      "https://en.wikipedia.org/wiki/Scottish_Cup (winners list: finals 1915-1919 not held; seasons 1914-1919 between 1913-14 and 1919-20)"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Scottish_Cup",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup"

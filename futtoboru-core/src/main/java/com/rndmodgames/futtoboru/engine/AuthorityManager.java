@@ -2643,6 +2643,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (currentDate.toLocalDate().isBefore(nextCalendar.cupOpens())) {
             return false;
         }
+        if (com.rndmodgames.futtoboru.engine.cup.NationalCups.suspended(cup, nextYear)) {
+            return false; // SCO-CUP2: not played that season (a war): no edition, no draw
+        }
         // SCO-CUP: a cup on its country's calendar opens a season only up to its first draw (a cup joining the game in
         // April 1890 waits for 1890-91) and only with two clubs that may enter it
         if (national && (currentDate.toLocalDate().isAfter(nextCalendar.cupFirstDraw())
