@@ -30,7 +30,7 @@ class TestMatchLetterLayoutTest extends SaveScreenHarness {
 
     @Test
     void theFixtureLetterOpensInTheInboxAndFits() {
-        League fl = Leagues.footballLeague(game);
+        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
         assertNotNull(fl, "the save has the League");
         League second = new League();
         second.setId(game.getIdAllocator().nextId());

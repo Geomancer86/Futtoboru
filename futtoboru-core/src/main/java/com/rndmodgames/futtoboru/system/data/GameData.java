@@ -603,8 +603,9 @@ public class GameData {
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         // CAL-01e: one record per club running-cost figure (ExpenseCalculator via FinanceRules)
-        spec("finance_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
-                "strs!", "notes", "str");
+        // ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's base year and money (absent = 1888 pounds)
+        spec("finance_rule", "id", "str!", "value", "num!", "baseYear", "int", "currency", "ref:currency",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("advice_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
         // FLU-01 (D-5): an influenza wave, its arrival day per pool region, the share of a squad laid low, days abed

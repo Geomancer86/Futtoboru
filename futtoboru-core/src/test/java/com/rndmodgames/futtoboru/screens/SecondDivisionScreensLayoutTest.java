@@ -80,7 +80,7 @@ class SecondDivisionScreensLayoutTest extends SaveScreenHarness {
         open(GameScreenId.COMPETITIONS);
         String page = text(stage().getRoot());
         assertTrue(page.contains("Football League Second Division"), page);
-        assertTrue(page.contains(Leagues.footballLeague(game).getName()), page);
+        assertTrue(page.contains(Leagues.topOf(game, Leagues.ENGLAND_FL).getName()), page);
         assertTrue(page.contains("Your club plays in the Football League Second Division"), page);
         assertSound("Competitions, two divisions");
     }
@@ -96,7 +96,7 @@ class SecondDivisionScreensLayoutTest extends SaveScreenHarness {
         LinkLabel toFirst = null;
         for (LinkLabel l : visible(stage().getRoot(), LinkLabel.class)) {
             assertFalse("Football Alliance".contentEquals(l.getText()), "a lapsed league is not in the switch");
-            if (Leagues.footballLeague(game).getName().contentEquals(l.getText())) {
+            if (Leagues.topOf(game, Leagues.ENGLAND_FL).getName().contentEquals(l.getText())) {
                 toFirst = l;
             }
         }

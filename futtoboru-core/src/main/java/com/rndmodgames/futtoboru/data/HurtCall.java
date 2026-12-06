@@ -11,6 +11,9 @@ import java.util.Locale;
  *   <li>{@link #WING}: he goes to outside-forward, where he is asked less (worth more, less risk), and the fit winger
  *       takes his place;</li>
  *   <li>{@link #SHORT}: he goes off, the side plays a man short, no further risk.</li>
+ *   <li>{@link #SUBSTITUTE}: SUB-04 (D73): he goes off and the named substitute takes his place for the second half;
+ *       offered only where the rules of the day allow a substitute for his reason and the bench is unused
+ *       ({@code engine.simulation.InstantSubstitutes#atInterval}).</li>
  * </ul>
  * Worths and risks live in {@code engine.injuries.HurtMen} (placeholders, D30).
  */
@@ -18,7 +21,8 @@ public enum HurtCall {
 
     KEEP,
     WING,
-    SHORT;
+    SHORT,
+    SUBSTITUTE;
 
     /** @return the bundle key of the choice's name ({@code hurt_call_keep}) */
     public String labelKey() {

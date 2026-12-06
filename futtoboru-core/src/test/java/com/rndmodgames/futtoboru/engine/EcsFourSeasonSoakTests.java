@@ -250,7 +250,7 @@ class EcsFourSeasonSoakTests extends BaseTest {
         /** The matches first seen played this season (ids not in {@code seen}), and the fixtures left behind. */
         void read(SaveGame game, Set<Long> seen) {
             LocalDate today = game.getGameDate().toLocalDate();
-            footballLeagueId = Leagues.competitionIdOf(game, Leagues.footballLeague(game));
+            footballLeagueId = Leagues.competitionIdOf(game, Leagues.topOf(game, Leagues.ENGLAND_FL));
             Map<Long, Match> fresh = new TreeMap<>();
             Set<Long> left = new HashSet<>();
             for (Club c : game.getAllClubs()) {

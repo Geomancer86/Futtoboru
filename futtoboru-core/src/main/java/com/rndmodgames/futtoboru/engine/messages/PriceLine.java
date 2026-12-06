@@ -6,6 +6,7 @@ import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.finances.PriceIndex;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -46,7 +47,9 @@ public final class PriceLine {
         String mode = mode(game);
         int start = startYear(game, day);
         int seasons = ContractCalendar.seasonOf(day) - start + 1; // the coming season's level
-        BigDecimal next = Inflation.apply(BASKET, BigDecimal.valueOf(Inflation.factor(mode, seasons)));
+        // ECO-08: the price index's drift from the start season to the coming one (the costs' own ratio, rebased)
+        BigDecimal next = Inflation.apply(BASKET, BigDecimal.valueOf(
+                Inflation.drift(PriceIndex.table(), mode, start, start + seasons)));
         String key = Inflation.OFF.equals(mode) ? "price_line_held"
                 : Inflation.REDUCED.equals(mode) ? "price_line_rose_little" : "price_line_rose";
         return fill(text.apply(key), Money.format(BASKET), String.valueOf(start), Money.format(next));
@@ -59,7 +62,7 @@ public final class PriceLine {
         if (Inflation.OFF.equals(mode)) {
             return fill(text.apply("finances_prices_held"), Money.format(BASKET), String.valueOf(start), "");
         }
-        BigDecimal now = Inflation.apply(BASKET, Inflation.costFactor(game, day));
+        BigDecimal now = Inflation.apply(BASKET, Inflation.drift(game, day)); // ECO-08: since the start, not 1888
         return fill(text.apply("finances_prices_since"), Money.format(BASKET), String.valueOf(start),
                 Money.format(now));
     }

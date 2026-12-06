@@ -16,42 +16,63 @@ import java.util.stream.Stream;
 import org.junit.jupiter.api.Test;
 
 /**
- * C2-05a guard (D73, COMPETITIONS_V2 F1/F5): engine code ({@code com/rndmodgames/futtoboru/engine/**}) asks a
- * pyramid ({@code Leagues.topOf}, {@code isTopOf}, {@code inPyramid}, {@code levelOf}, {@code formed}), never the
- * hard-wired Football League: no call of the F1/F5 helpers ({@code footballLeague}, {@code isFootballLeague},
- * {@code inFootballLeague}, {@code isFootballLeagueDivision}, {@code inFootballLeagueDivision},
- * {@code footballLeagueFormed}, the two-argument {@code otherLeagueOf}, {@code dataLevel}) and no comparison with
- * {@code FOOTBALL_LEAGUE}; the constant stays only as a data id (an era scope, a lookup). {@code Leagues.java} defines
- * the helpers (kept for UI/tables code until C2-05b) and is not scanned.
+ * C2-05a/b guard (D73, COMPETITIONS_V2 F1/F5): all main code (core and desktop, engine, UI and tables) asks a pyramid
+ * ({@code Leagues.topOf}, {@code isTopOf}, {@code inPyramid}, {@code levelOf}, {@code formed}), never the hard-wired
+ * Football League: the F1/F5 helpers ({@code footballLeague}, {@code isFootballLeague}, {@code inFootballLeague},
+ * {@code isFootballLeagueDivision}, {@code inFootballLeagueDivision}, {@code footballLeagueFormed}, the
+ * two-argument {@code otherLeagueOf}, {@code dataLevel}) are gone and must not come back, and nothing compares with
+ * {@code FOOTBALL_LEAGUE} or the literal {@code "football-league"}: those stay only as data ids (an era scope, a body
+ * id, a lookup).
  */
 class PyramidCallsGuardTest {
 
-    private static final Path ENGINE = Paths.get("src", "main", "java", "com", "rndmodgames", "futtoboru", "engine");
+    private static final List<Path> ROOTS = List.of(Paths.get("src", "main", "java"),
+            Paths.get("..", "futtoboru-desktop", "src", "main", "java"));
 
-    private static final Pattern FORBIDDEN = Pattern.compile(
+    static final Pattern FORBIDDEN = Pattern.compile(
             "\\b(footballLeague|isFootballLeague|inFootballLeague|isFootballLeagueDivision|inFootballLeagueDivision"
                     + "|footballLeagueFormed|dataLevel)\\s*\\("
                     + "|\\botherLeagueOf\\s*\\([^(),]*(\\(\\))?\\s*,\\s*[^(),]*(\\(\\))?\\s*\\)"
-                    + "|FOOTBALL_LEAGUE\\s*\\.\\s*equals\\s*\\("
-                    + "|equals\\s*\\(\\s*([\\w.]*\\.)?FOOTBALL_LEAGUE\\s*\\)"
-                    + "|(==|!=)\\s*([\\w.]*\\.)?FOOTBALL_LEAGUE\\b");
+                    + "|(FOOTBALL_LEAGUE|\"football-league\")\\s*\\.\\s*equals\\s*\\("
+                    + "|equals\\s*\\(\\s*(([\\w.]*\\.)?FOOTBALL_LEAGUE|\"football-league\")\\s*\\)"
+                    + "|(==|!=)\\s*([\\w.]*\\.)?FOOTBALL_LEAGUE\\b"
+                    + "|case\\s+(([\\w.]*\\.)?FOOTBALL_LEAGUE|\"football-league\")\\s*[:\\-]");
 
     @Test
-    void engineCodeAsksThePyramidNotTheFootballLeague() throws IOException {
+    void mainCodeAsksThePyramidNotTheFootballLeague() throws IOException {
         List<String> hits = new ArrayList<>();
-        try (Stream<Path> files = Files.walk(ENGINE)) {
-            for (Path f : (Iterable<Path>) files.filter(p -> p.toString().endsWith(".java"))::iterator) {
-                if (f.getFileName().toString().equals("Leagues.java")) {
-                    continue;
-                }
-                String text = Files.readString(f, StandardCharsets.UTF_8);
-                Matcher m = FORBIDDEN.matcher(text);
-                while (m.find()) {
-                    int line = text.substring(0, m.start()).split("\n", -1).length;
-                    hits.add(ENGINE.relativize(f) + ":" + line + " " + m.group());
+        int scanned = 0;
+        for (Path root : ROOTS) {
+            if (!Files.isDirectory(root)) {
+                continue;
+            }
+            try (Stream<Path> files = Files.walk(root)) {
+                for (Path f : (Iterable<Path>) files.filter(p -> p.toString().endsWith(".java"))::iterator) {
+                    scanned++;
+                    String text = Files.readString(f, StandardCharsets.UTF_8);
+                    Matcher m = FORBIDDEN.matcher(text);
+                    while (m.find()) {
+                        int line = text.substring(0, m.start()).split("\n", -1).length;
+                        hits.add(root.relativize(f) + ":" + line + " " + m.group());
+                    }
                 }
             }
         }
-        assertTrue(hits.isEmpty(), "engine code asks Leagues.topOf/inPyramid/levelOf, not the Football League: " + hits);
+        assertTrue(scanned > 100, "the guard scanned the main tree (" + scanned + " files)");
+        assertTrue(hits.isEmpty(), "main code asks Leagues.topOf/inPyramid/levelOf, not the Football League: " + hits);
+    }
+
+    @Test
+    void thePatternCatchesTheOldHelpers() {
+        for (String bad : List.of("Leagues.footballLeague(game)", "Leagues.isFootballLeague(g, l)",
+                "inFootballLeague(g, c)", "Leagues.footballLeagueFormed(g)", "Leagues.otherLeagueOf(g, club)",
+                "Leagues.FOOTBALL_LEAGUE.equals(id)", "id.equals(Leagues.FOOTBALL_LEAGUE)", "\"football-league\".equals(x)",
+                "id == FOOTBALL_LEAGUE", "case \"football-league\":")) {
+            assertTrue(FORBIDDEN.matcher(bad).find(), bad);
+        }
+        for (String ok : List.of("EraRules.at(day, Leagues.FOOTBALL_LEAGUE)", "Leagues.topOf(g, Leagues.ENGLAND_FL)",
+                "Leagues.otherLeagueOf(g, club, Leagues.ENGLAND_FL)", "m.setSender(\"football-league\")")) {
+            assertTrue(!FORBIDDEN.matcher(ok).find(), ok);
+        }
     }
 }
