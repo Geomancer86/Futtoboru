@@ -16,6 +16,8 @@ public class UnderTheTable implements Serializable {
 
     public static final String LURE = "lure";
     public static final String KEEP = "keep";
+    /** MGR-12: an entrenador paid under the table (the case runs to {@link #due}, the season's end) */
+    public static final String COACH = "coach";
 
     public static final String MONEY = "money";
     public static final String JOB = "job";
@@ -63,6 +65,8 @@ public class UnderTheTable implements Serializable {
     private boolean hinted;
     /** a human club whose man it is chose to let the lure ride */
     private boolean ridden;
+    /** MGR-12: the hidden coach of a {@link #COACH} case (a Person id), else null (optional in saves) */
+    private Long person;
 
     public UnderTheTable() {
     }
@@ -100,6 +104,19 @@ public class UnderTheTable implements Serializable {
 
     public boolean isLure() {
         return LURE.equals(purpose);
+    }
+
+    /** MGR-12: a paid coach kept hidden under the amateur body ({@link #COACH}); {@link #person} is the man */
+    public boolean isCoach() {
+        return COACH.equals(purpose);
+    }
+
+    public Long getPerson() {
+        return person;
+    }
+
+    public void setPerson(Long person) {
+        this.person = person;
     }
 
     public boolean isJob() {

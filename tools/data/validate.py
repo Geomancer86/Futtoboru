@@ -951,7 +951,11 @@ SPECS.update({
     "ladder_country": {"country": ("ref:country", True), "rungs": ("list:ladder_step", True),
                        "posts": ("list:ladder_step", False), "labels": ("list:ladder_label", True),
                        "clubs": ("list:ladder_club", False), "bodies": ("list:ladder_step", False),
-                       "notes": ("str", False)},
+                       "elections": ("list:ladder_election", False), "notes": ("str", False)},
+    # MGR-12: when a country's club bodies hold their elections (from a date, every N years, on a day, a club spread)
+    "ladder_election": {"from": ("date", True), "every": ("int", True), "month": ("int", True), "day": ("int", True),
+                        "spread": ("int", False), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True), "notes": ("str", False)},
     # MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
     "ladder_club": {"club": ("ref:club", True), "rungs": ("list:ladder_step", True),
                     "select": ("enum:power_holder", False), "notes": ("str", False)},

@@ -257,7 +257,7 @@ class AmateurismoMarronTests extends BaseTest {
         Club b = club(3, "argentina", 14, 12f);
         Club c = club(4, "argentina", 14, 14f);
         SaveGame g = game(human, a, b, c);
-        RandomSource root = RandomSource.seeded(11L);
+        RandomSource root = RandomSource.seeded(12L);
         LocalDateTime monday = MAY_1893;
         for (int week = 0; week < 52; week++, monday = monday.plusDays(7)) {
             AmateurismoMarron.daily(g, monday, root);
@@ -268,7 +268,9 @@ class AmateurismoMarronTests extends BaseTest {
         long aiLures = g.getUnderTheTable().stream()
                 .filter(x -> x.isLure() && !x.getClub().equals(human.getId())).count();
         assertTrue(aiLures > 0, "AI clubs slip men money or jobs (D31)");
-        assertTrue(g.getUnderTheTable().stream().anyMatch(x -> !x.isLure()), "AI clubs keep their men too");
+        // MGR-12 re-pin: AI hidden coaches take ids too, so the cases' streams moved (seed 11 -> 12)
+        assertTrue(g.getUnderTheTable().stream().anyMatch(x -> UnderTheTable.KEEP.equals(x.getPurpose())),
+                "AI clubs keep their men too");
 
         Club e1 = club(5, "england", 14, 10f);
         Club e2 = club(6, "england", 14, 15f);

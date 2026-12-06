@@ -58,6 +58,13 @@ public final class Ladder {
     private record Label(String label, String nativeLabel, LocalDate from) {
     }
 
+    /**
+     * MGR-12: when the country's club bodies hold their elections: from a date, every {@code every} years, on
+     * {@code month}/{@code day}, each club up to {@code spread} days later.
+     */
+    public record Election(LocalDate from, int every, int month, int day, int spread) {
+    }
+
     private static final class Country {
         final Map<String, LocalDate> rungs = new LinkedHashMap<>();
         final Map<String, LocalDate> posts = new LinkedHashMap<>();
@@ -67,6 +74,8 @@ public final class Ladder {
         /** MGR-02: club id -> who picks its side on the secretary-manager rung, where sourced */
         final Map<String, String> select = new LinkedHashMap<>();
         final Map<String, LocalDate> bodies = new LinkedHashMap<>();
+        /** MGR-12: the election rows, oldest first */
+        final List<Election> elections = new ArrayList<>();
     }
 
     private final Map<String, Rung> rungs = new LinkedHashMap<>();
@@ -113,6 +122,11 @@ public final class Ladder {
                 for (JsonValue s = child(c, "bodies"); s != null; s = s.next) {
                     country.bodies.put(s.getString("of"), date(s.getString("from")));
                 }
+                for (JsonValue s = child(c, "elections"); s != null; s = s.next) {
+                    country.elections.add(new Election(date(s.getString("from")), Math.max(1, s.getInt("every", 1)),
+                            s.getInt("month", 1), s.getInt("day", 1), Math.max(0, s.getInt("spread", 0))));
+                }
+                country.elections.sort((a, b) -> a.from().compareTo(b.from()));
                 for (JsonValue x = child(c, "labels"); x != null; x = x.next) {
                     String from = x.getString("from", null);
                     country.labels.computeIfAbsent(x.getString("of"), k -> new ArrayList<>()).add(new Label(
@@ -196,6 +210,24 @@ public final class Ladder {
             if (!e.getValue().isAfter(date) && (bestFrom == null || e.getValue().isAfter(bestFrom))) {
                 best = e.getKey();
                 bestFrom = e.getValue();
+            }
+        }
+        return best;
+    }
+
+    /**
+     * MGR-12: the election row in force in the country on the date (the latest {@code from} not after it), or null
+     * when the country holds none
+     */
+    public Election electionAt(String country, LocalDate date) {
+        Country c = countries.get(country);
+        if (c == null || date == null) {
+            return null;
+        }
+        Election best = null;
+        for (Election e : c.elections) {
+            if (!e.from().isAfter(date)) {
+                best = e;
             }
         }
         return best;

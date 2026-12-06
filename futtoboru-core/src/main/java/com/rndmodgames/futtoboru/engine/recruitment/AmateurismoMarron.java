@@ -323,8 +323,10 @@ public final class AmateurismoMarron {
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
             aiLures(game, now, root);
         }
+        HiddenCoach.daily(game, now, root); // MGR-12: a coach paid under the table
         LocalDate day = now.toLocalDate();
         game.getUnderTheTable().removeIf(c -> !c.isOpen() && (c.getInquiry() == null || c.getVerdict() != null)
+                && !(c.isCoach() && UnderTheTable.GIVEN.equals(c.getStatus()))
                 && c.getMade() != null && last(c).plusDays(PRUNE_DAYS).isBefore(day)
                 && !Shortlists.isHuman(game, game.getClubById(c.getClub()))
                 && !Shortlists.isHuman(game, game.getClubById(c.getOtherClub())));
@@ -479,9 +481,12 @@ public final class AmateurismoMarron {
     /** The body's verdict on one case (stream {@code marron:verdict:<id>}). */
     static void rule(SaveGame game, UnderTheTable c, Club club, LocalDateTime now, RandomSource root) {
         double v = root.fork("marron:verdict:" + c.getId()).nextDouble();
-        Player p = Registrations.findMan(game, c.getPlayer());
+        Player p = c.isCoach() ? null : Registrations.findMan(game, c.getPlayer());
         String bodyName = Amateurism.bodyName(game, club);
-        String name = p != null ? CandidateSources.name(p.getPerson()) : "?";
+        String name = c.isCoach() ? HiddenCoach.name(game, c) : p != null ? CandidateSources.name(p.getPerson()) : "?";
+        if (c.isCoach()) {
+            HiddenCoach.sendAway(game, c, UnderTheTable.LAPSED); // MGR-12: the body's verdict ends the hidden coach
+        }
         String key;
         if (v < VERDICT_FINE || p == null && v >= VERDICT_FINE + VERDICT_POINTS) {
             c.setVerdict(UnderTheTable.FINE);

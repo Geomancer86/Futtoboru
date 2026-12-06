@@ -173,6 +173,11 @@ public final class CommitteeManager {
             }
         }
 
+        // MGR-12: a comision directiva's socios vote on its election day (may seat a new comision, dismiss the top post)
+        if (ComisionElections.day(game, club, c, today, root, staff)) {
+            holder = judgedId(game, club);
+        }
+
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
         if (newSeason && c.getSeasonYear() != null && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())) {
             if (leagueSeasonPending(league, c.getSeasonYear()) && today.toLocalDate().isBefore(SeasonWindow.leagueWaitEnds(today.getYear()))) {
@@ -316,7 +321,11 @@ public final class CommitteeManager {
 
     /** The club's seeded members (president, treasurer, 2-4 committee men) added to {@code c}. */
     private static void seatMembers(SaveGame game, Club club, ClubCommittee c, RandomSource root) {
-        RandomSource rng = root.fork("committee:" + key(club));
+        seatFrom(game, club, c, root.fork("committee:" + key(club)));
+    }
+
+    /** MGR-12: the same seat drawn from {@code rng} (a new comision directiva's own stream). */
+    static void seatFrom(SaveGame game, Club club, ClubCommittee c, RandomSource rng) {
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {

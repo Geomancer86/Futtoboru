@@ -137,6 +137,35 @@ class MarronCardTest extends ScreenHarness {
         }
     }
 
+    /** MGR-12: the hidden coach's row (risk as word + stars, the lever's button) fits; pressing it engages him. */
+    @Test
+    void theHiddenCoachRowFitsAndEngagesHim() {
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                CandidatesScreenTable screen = screen(mine);
+                place(stage, size, screen);
+                assertNotNull(screen.findActor("marron-coach"), where("hidden coach", size));
+                assertFits(stage, screen, where("hidden coach", size));
+            } finally {
+                stage.dispose();
+            }
+        }
+        Stage stage = stage();
+        try {
+            CandidatesScreenTable screen = screen(mine);
+            place(stage, SIZES[0], screen);
+            press((Button) screen.findActor("marron-coach-engage"));
+            settle(stage);
+            assertNotNull(com.rndmodgames.futtoboru.engine.recruitment.HiddenCoach.coachOf(save, mine), "engaged");
+            assertTrue(text(screen).contains(LanguageModLoader.getValue("mgr12_coach_engaged")), text(screen));
+            assertTrue(((Button) screen.findActor("marron-coach-engage")).isDisabled(), "one coach at a time");
+            assertFits(stage, screen, "after the coach");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     @Test
     void anEnglishClubNeverSeesTheBlock() {
         save.getOwner().setCurrentClubId(english.getId());
