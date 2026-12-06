@@ -27,3 +27,8 @@ Sources: es Wikipedia "Campeonato Descentralizado 1973" and "1974", "Campeonato 
 
 ## Left over
 Peru 1973 and 1974 match results (es Wikipedia prints none for the stage rounds; the 1974 Grupo Final grid needs a direct read), a second source for every season (RSSSF peru74 untried), the meaning of the 1974 "(D)" marks.
+
+## Fold (R-909, 2026-12-06)
+- `incoming/R-909/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
