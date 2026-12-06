@@ -83,6 +83,54 @@ public final class LeagueRollCall {
     }
 
     /**
+     * FIX-SOUTHERN-ROLL (D31): the game's own club for a member id, or null when it is not in the world yet. A club the
+     * database does not know by the game's id (New Brompton, in Division Two since 1894) is found by its data id: a
+     * fresh copy (same id, no fixtures) was listed in Division One while its matches scored the game's club, so the
+     * copy never reached 18 games, the 1895-96 season never completed and the 1896-97 edition never came.
+     */
+    static Club inGame(SaveGame save, DatabaseLoader db, String id) {
+        Club club = db.getClubByDataId(id);
+        Club inGame = club != null ? save.getClubById(club.getId()) : null;
+        return inGame != null ? inGame : ClubArrivals.inGame(save, id);
+    }
+
+    /**
+     * FIX-SOUTHERN-ROLL (D31): true while the roll call would take a club out of another league whose season is still
+     * being played (Division One finishing before Division Two took Sheppey United and Wolverton out of Division Two's
+     * 1895-96 table): the next season is made once that season is over. Up to that season's end date only, so a season
+     * that never completes cannot hold the league back for ever.
+     */
+    public static boolean waitsForAnotherSeason(SaveGame save, DatabaseLoader db, League league, int startYear,
+            LocalDateTime now) {
+        List<String> ids = members(db, league, startYear);
+        if (save == null || now == null || ids.isEmpty() || playersLeague(save, league, ids)) {
+            return false;
+        }
+        for (String id : ids) {
+            Club club = inGame(save, db, id);
+            League other = club != null ? Leagues.of(save, club) : null;
+            if (other != null && other != league && playing(other, now)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** a season of the league has started, has no final table yet and is not past its end date */
+    private static boolean playing(League league, LocalDateTime now) {
+        if (league.isLapsed() || league.getEditions() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getFinalStandings().isEmpty() && e.getStartDate() != null
+                    && !e.getStartDate().isAfter(now) && e.getEndDate() != null && !now.isAfter(e.getEndDate())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
      * Sets the league's members to the season's edition before its next season is made: clubs not in it leave (they
      * stay in the world, in no league), clubs in it join (a club not in the world yet is made from its record and
      * signs men as a founder does). Skipped when the player's club is in the league or would be moved by it.
@@ -101,11 +149,8 @@ public final class LeagueRollCall {
         }
         List<Club> target = new ArrayList<>();
         for (String id : ids) {
-            Club club = db.getClubByDataId(id);
-            Club inGame = club != null ? save.getClubById(club.getId()) : null;
-            if (inGame != null) {
-                club = inGame;
-            }
+            Club inGame = inGame(save, db, id);
+            Club club = inGame != null ? inGame : db.getClubByDataId(id);
             if (club == null) {
                 club = db.foundingClubFromRecord(id, startYear, save.getIdAllocator());
             }
