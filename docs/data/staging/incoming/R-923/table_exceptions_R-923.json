@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": ["sport-club-corinthians-paulista"],
+    "reason": "PM 2026-12-06 (R-923): the printed 1st turn row of Corinthians (9 wins, 8 draws, 2 losses, 24-17, 26 points) differs from the page's own match list (re-read verbatim for all 19 Corinthians matches, same scores printed): 9-9-1, 24-15, 27 points. The staged table is the sum of the printed stage tables, so the rows give 1 more point, 1 more draw, 1 fewer loss and 2 fewer goals against than the printed row. The page's Final Points list agrees with the printed row (48).",
+    "sources": ["http://www.rsssfbrasil.com/tablessz/sp1978.htm"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "chilean-primera-division",
+    "clubs": ["cobreloa", "cd-ohiggins"],
+    "reason": "PM 2026-12-06 (R-923): the printed Campeonato Oficial table gives Cobreloa 61-36 and O'Higgins 47-40; the 306 staged rows give 60-35 and 46-39 (all other 16 clubs equal). Both clubs' lines were re-read verbatim: Cobreloa 2-1 O'Higgins (round 16) and O'Higgins 2-1 Cobreloa (round 33) are printed, one goal each short of the table.",
+    "sources": ["https://www.rsssf.org/tablesc/chile79.html"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "chilean-primera-division",
+    "clubs": ["colo-colo", "cobreloa", "union-espanola", "universidad-de-chile"],
+    "reason": "PM 2026-12-06 (R-923): the printed Campeonato Oficial table carries bonus points (Universidad de Chile 2; Colo Colo, Cobreloa and Union Espanola 1 each) for Apertura wins by 4 or more goals; points are staged as printed (2W+D+bonus), so they exceed the 2-1-0 sum of the staged rows.",
+    "sources": ["https://www.rsssf.org/tablesc/chile79.html"]
+  }
+]
