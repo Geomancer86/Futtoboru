@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-SOAK-LINFIELD (Windows Soak red #174-178) | WORKSTATION | `ws/FIX-SOAK-LINFIELD` | 2026-12-05 |
 | CARRY-92 + CARRY-93 (1891-92 -> 1892-93 -> 1893-94 career chain) | WORKSTATION | `ws/CARRY-92` | 2026-12-05 |
 | DEPTH-TICKETS (season tickets + charity cups) | WORKSTATION | `ws/DEPTH-TICKETS` | 2026-12-05 |
 | ARG-PLAY-1 (Argentina playable start: design + calendar-year seasons) | WORKSTATION | `ws/ARG-PLAY-1` | 2026-12-05 |
@@ -24,7 +23,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Fix first (red):**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| FIX-SOAK-LINFIELD | Windows Soak red 5 runs in a row (#174-178): `GameplayLongTests.fiveSeasons` "seed 101, 1890-03-17 Irish League Linfield: played 15 of 14". Not fixed by FIX-SOAK175 or FIX-CLUBREF. The Irish League founding (14 Mar 1890) counts a game twice or schedules one too many. D31: fix the bug class, then add a guard | Sonnet | Jenkins Windows Soak #178 console |
 
 **Content: the career chain, in order (D56):**
 | Card | What | Model | Needs / source |
