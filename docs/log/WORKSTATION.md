@@ -1695,3 +1695,4 @@
 - 2026-12-06 · MERGE (research) · R-874 (Rio/SP 1951-55; Paulista Jabaquara 1941-55 = Santos club), R-875 (Mexico to 1949-50, Paraguay 1946-50), R-876 (Colombia 1949-50, BEV 1946-50); argentina.csv real to 1955 on research. CLAIM R-877..R-879.
 - 2026-12-06 · MERGE (research) · R-877 (Hespanha 1935-40 = Santos club; Rio 1956-60, SP 1956-58), R-878 (Chile/Peru 1951-55, Mexico to 1951-52), R-879 (Arg+Uru 1956-60; argentina.csv to 1960, tests re-pinned). CLAIM R-880..R-882.
 - 2026-12-06 · MERGE (research) · R-880 (Mexico to 1954-55, Paraguay to 1955), R-882 (SP 1959-60, Chile 1956-58). R-881 held for verify (R-884 running). PAUSE: producer cut agents until the 5 am weekly reset (usage 94%); R-883 stopped, watchdog cron replaced by one resume prompt at 05:17.
+- 2026-12-06 · RESUME (research) · weekly usage reset: watchdog cron back (hourly :17); R-881 folded after R-884 verify; R-883 resumed on its wip branch; CLAIM R-885, R-886.
