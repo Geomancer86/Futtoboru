@@ -10,7 +10,10 @@
   "countries": [
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru",
+    "paraguay"
   ],
   "countryCalendars": [
     {
@@ -88,6 +91,81 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1942, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile42.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile42.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile42.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1942, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1942, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1942, every month in the start year (inverted)."
     }
   ],
   "editions": [
@@ -181,6 +259,69 @@
         "http://www.rsssfbrasil.com/tablessz/sp1942.htm"
       ],
       "notes": "R-867: 11 clubs in the printed table, 110 rows (1 without goals: awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1942",
+      "competition": "chilean-primera-division",
+      "name": "1942 Campeonato Oficial (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "santiago-morning",
+        "magallanes",
+        "colo-colo",
+        "green-cross-santiago",
+        "universidad-de-chile",
+        "audax-italiano",
+        "union-espanola",
+        "badminton-santiago",
+        "universidad-catolica",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile42.html"
+      ],
+      "notes": "R-868: 10 clubs, 18 rounds, 90 rows (89 scored) from RSSSF (no dates). Santiago Morning champions. Round 15 Santiago National v Colo Colo is staged without goals (decided on points: printed as awarded 0-1 to Colo Colo, originally 2-1); the printed table counts it (table_exceptions: Colo Colo, Santiago National). Santiago National is the club of 1933-39 (the merger with Juventus was dissolved). Campeonato de Apertura (Santiago National 2-1 Badminton in the final) not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1942",
+      "competition": "peruvian-primera-division",
+      "name": "1942 Peruvian Primera Division",
+      "participants": [
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "universitario-de-deportes",
+        "sucre-fbc-lima",
+        "alianza-lima",
+        "atletico-chalaco",
+        "sporting-tabaco-lima",
+        "centro-iqueno-lima",
+        "telmo-carbajo-lima",
+        "santiago-barranco-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942"
+      ],
+      "notes": "R-868: 10 clubs (Centro Iqueno and Santiago Barranco added), one round robin of 9 rounds, 45 rows (es Wikipedia, no dates printed). Sport Boys champions on 23 points (3-2-1 as printed); table equals the rows for every club. Telmo Carbajo and Santiago Barranco relegated (es Wikipedia)."
+    },
+    {
+      "id": "paraguayan-primera-division-1942",
+      "competition": "paraguayan-primera-division",
+      "name": "1942 Paraguayan Primera Division",
+      "participants": [
+        "nacional-asuncion",
+        "cerro-porteno",
+        "guarani-asuncion",
+        "olimpia-asuncion",
+        "libertad-asuncion",
+        "sol-de-america-asuncion",
+        "sportivo-luqueno",
+        "presidente-hayes-asuncion",
+        "atlantida-sport-club-asuncion",
+        "river-plate-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-868: 10 clubs, table as printed (from the Nacional club site; the page calls the bottom four records absurd, alternative lines kept in the notes). Nacional and Cerro Porteno level on 26; Nacional champion after the title playoff (3-0, then a walkover when Cerro Porteno withdrew). No results staged."
     }
   ]
 }

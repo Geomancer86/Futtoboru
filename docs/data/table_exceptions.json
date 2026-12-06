@@ -3959,5 +3959,224 @@
     "sources": [
       "http://www.rsssfbrasil.com/tablessz/sp1945.htm"
     ]
+  },
+  {
+    "season": "1942",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "colo-colo",
+      "santiago-national"
+    ],
+    "reason": "R-868: round-15 Santiago National v Colo Colo is printed as awarded 0-1 to Colo Colo (originally 2-1) and staged without goals (decided on points); the printed table counts it as a played win: Colo Colo printed 18 played, 10 won, GF 42 against rows 17, 9, 41; Santiago National printed 18 played, 15 lost, GA 65 against rows 17, 14, 64.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile42.html"
+    ]
+  },
+  {
+    "season": "1943",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "audax-italiano",
+      "badminton-santiago"
+    ],
+    "reason": "R-868: the round-17 list prints Santiago Morning in two matches (Santiago Morning 6-3 Santiago National and Audax Italiano 3-4 Santiago Morning) and Badminton in none; the second is not staged. Audax Italiano and Badminton show 17 played in the rows against 18 printed; a missing Audax Italiano 3-4 Badminton fits both printed lines exactly (Audax 4-6-8, GF 29 GA 35; Badminton 6-4-8, GF 36 GA 39), and the other clubs equal their rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile43.html"
+    ]
+  },
+  {
+    "season": "1944",
+    "competition": "chilean-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "universidad-catolica",
+      "santiago-national",
+      "everton-vina-del-mar"
+    ],
+    "reason": "R-868: (1) round 7 Everton v Santiago National is printed 2-1 with the win awarded to Santiago National and staged without goals; the printed table counts it (Santiago National 22 played, 10 won, GF 60 GA 57 against rows 21, 9, 59, 55; Everton 4-5-13, GF 41 GA 65 against rows without it). (2) round 13 prints Santiago Morning twice (Magallanes 2-2 Santiago Morning and Everton 0-2 Santiago Morning) and Universidad Catolica in no match; the Everton row is not staged (it fits Everton 0-2 Universidad Catolica: Universidad Catolica rows 21 played, 10 won, GF 53 against 22, 11, 55 printed; Everton rows 20 played). Every other club equals its rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile44.html"
+    ]
+  },
+  {
+    "season": "1941",
+    "competition": "peruvian-primera-division",
+    "kind": "conflict",
+    "clubs": [
+      "deportivo-municipal-lima",
+      "sporting-tabaco-lima",
+      "sport-boys",
+      "sucre-fbc-lima",
+      "atletico-chalaco",
+      "telmo-carbajo-lima"
+    ],
+    "reason": "R-868: the page prints 166 goals in its table but its 56 match rows add up to 164 (re-read once). Win/draw/loss columns equal the rows for every club; goals differ: Municipal GA 15 printed against 16 in the rows, Sporting Tabaco GA 18 against 17, Sport Boys GA 26 against 25, Sucre GF 14 against 13, Chalaco GA 20 against 19, Telmo Carbajo GF 14 against 13. The page also lists a Telmo Carbajo 1-3 Alianza Lima result in its matrix that matches no round row.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941"
+    ]
+  },
+  {
+    "season": "1940-41",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "kind": "conflict",
+    "clubs": [
+      "asturias-mexico-city",
+      "seleccion-jalisco-guadalajara",
+      "atlante-mexico-city",
+      "club-america-mexico-city",
+      "moctezuma-orizaba"
+    ],
+    "reason": "R-868: the three awarded rows (Asturias v Seleccion Jalisco 15 Dec, Asturias v Atlante 22 Dec, America v Asturias 29 Dec, printed 0-1, 0-1 and 1-0 after the Asturias ineligible-player ruling of 5 Feb 1941) are staged without goals; the printed official table counts them as played results. Rows give Atlante 13 played 10 won GF 47 against printed 14, 11, 48; Seleccion Jalisco 13, 7, 33 against 14, 8, 34; America 13 played 3 won GF 30 against 14, 4, 31; Asturias 11 played 4 lost GA 18 against 14, 7, 20 (the printed GA also is one lower than the awards give). Moctezuma printed GF 25, the rows (incl. Moctezuma 2-1 Asturias of 27 Oct, re-read as printed) give 26.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex41.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "argentine-primera-division",
+    "clubs": [
+      "racing-club-avellaneda",
+      "san-lorenzo-de-almagro",
+      "banfield-athletic-club"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: racing-club-avellaneda, san-lorenzo-de-almagro, banfield-athletic-club.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1946",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "sao-cristovao-rio",
+      "madureira-esporte-clube"
+    ],
+    "reason": "The 7 Jul match Sao Cristovao 1-1 Madureira is printed with a note that the points were awarded to Sao Cristovao (Madureira fielded Geraldino Esteves without a medical exam), so the row has no goals. The printed table counts it as a Sao Cristovao win with the printed 1-1 (9 W, 38 GF, 32 GA, 20 points; Madureira 18 played, 13 L, 31 GF, 64 GA, 8 points). The rows give 17 played, 8 W, 37 GF, 31 GA, 18 points (Sao Cristovao) and 17 played, 12 L, 30 GF, 63 GA, 8 points (Madureira). Row and table kept as printed. en Wikipedia prints the same two lines; it prints America GA 33 where RSSSF and the rows have 32.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1946.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "campeonato-carioca-lfrj",
+    "clubs": [
+      "america-football-club-rio",
+      "sao-cristovao-rio"
+    ],
+    "reason": "The 15 Aug match America 2-3 Sao Cristovao is printed with a note that the points were awarded to America (a Sao Cristovao player was not registered; the STJD upheld it 3-2), so the row has no goals. The printed table counts it as an America win with the printed 2-3 (America 20 played, 8 W, 31 GF, 39 GA, 18 points; Sao Cristovao 20 played, 11 L, 41 GF, 52 GA, 14 points). The rows give 19 played, 7 W, 29 GF, 36 GA, 16 points (America) and 19 played, 11 L, 38 GF, 50 GA, 14 points (Sao Cristovao). Row and table kept as printed. en Wikipedia has America 7 W 11 L and Sao Cristovao 7 W 11 L (W/L differ from RSSSF).",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1948.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1946",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "comercial-fc-sao-paulo"
+    ],
+    "reason": "The printed table has Santos 37 GF 32 GA (rows 36, 31) and Comercial 38 GF 55 GA (rows 37, 54). Their two meetings (9 Jun 0-0, 1 Nov 3-3) were re-read as printed; the table counts one goal more for each side, no cause stated. pt Wikipedia prints the same table. Rows and table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1946",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "club-athletico-ypiranga-sao-paulo",
+      "hespanha-sao-paulo"
+    ],
+    "reason": "The printed table has Ypiranga 48 GA (rows 50) and Jabaquara (hespanha-sao-paulo) 27 GF (rows 29). Their two meetings (19 Jun Jabaquara 0-2 Ypiranga, 21 Sep Ypiranga 4-2 Jabaquara) were re-read as printed; the table fits a 4-0 on 21 Sep, which is not printed. Rows and table kept as printed. pt Wikipedia prints the same table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1946.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1947",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "sao-paulo-railway-fc-sao-paulo"
+    ],
+    "reason": "The printed table has Sao Paulo 26 -> 27 GA and Nacional (sao-paulo-railway-fc-sao-paulo, renamed per the page footnote) 25 GF (rows 24): one goal more each, no W/D/L change. Their two printed rows (31 May Sao Paulo 1-0 Nacional, 15 Nov Nacional 1-2 Sao Paulo) were re-read verbatim. pt Wikipedia prints the same table and says one match Sao Paulo 1x1 Nacional was awarded to Sao Paulo, which would fit; the RSSSF row has no award note and prints 1-0. Rows kept as printed, table as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1947.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "juventus-sao-paulo",
+      "comercial-fc-sao-paulo"
+    ],
+    "reason": "The printed table has Sao Paulo 20 played, 2 D, 54 GF, 19 GA, 34 points and Juventus 20 played, 5 D, 32 GF, 49 GA, 19 points; the rows give Sao Paulo 19 played, 1 D, 52 GF, 17 GA, 33 points and Juventus 21 played, 6 D, 34 GF, 51 GA, 20 points. The page has three Comercial-Juventus rows (16 May 2-2, 27 Jun Comercial 2-0, 29 Oct Juventus 2-0, all re-read) and only one Comercial-Sao Paulo row (19 Sep 3-0). pt Wikipedia lists Comercial 2-2 Sao Paulo on 9 May 1948 and prints the 19 Sep 3-0; the 16 May 2-2 row would fit it, but the RSSSF row names Juventus and no side is credited that the page does not print. Rows and table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1948",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "sao-paulo-railway-fc-sao-paulo"
+    ],
+    "reason": "The printed table has Portuguesa 9 W, 49 GF, 34 GA, 20 points and Nacional (sao-paulo-railway-fc-sao-paulo) 2 W, 18 GF, 55 GA, 7 points; the rows give Portuguesa 10 W, 50 GF, 33 GA, 22 points and Nacional 1 W, 17 GF, 56 GA, 5 points. The table fits the 1 Aug match read as Nacional 2-1 Portuguesa; the row (re-read) prints Portuguesa 2 x 1 Nacional. Row and table kept as printed. pt Wikipedia prints the same table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1949",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "santos-futebol-clube",
+      "sao-paulo-railway-fc-sao-paulo"
+    ],
+    "reason": "The printed table has Santos 51 GF and Nacional 70 GA; the rows give 52 and 71 (one goal more each). Their two meetings (7 Aug Santos 4-2 Nacional, 2 Oct Nacional 3-2 Santos) were re-read as printed; the table fits one of them with a goal less for Santos and Nacional, no cause stated. pt Wikipedia prints the same table. Rows and table kept as printed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1949.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-santista-santos",
+      "hespanha-sao-paulo"
+    ],
+    "reason": "The 17 Dec match Portuguesa Santista ? x 1 Jabaquara has no printed home score (\"Home score missing in source\"), so the row has no goals. The printed table counts it as a played Portuguesa Santista win (22 played, 6 W, 34 GF, 16 points; Jabaquara 22 played, 17 L, 23 GF, 57 GA); the rows give 21 played, 5 W, 32 GF, 14 points (Portuguesa Santista) and 21 played, 16 L, 22 GF, 55 GA (Jabaquara). The table would fit a 2-1 but no score is credited. pt Wikipedia does not list the result.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1950.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1950",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube",
+      "guarani-campinas",
+      "club-athletico-ypiranga-sao-paulo"
+    ],
+    "reason": "The printed table has Sao Paulo 54 GF 26 GA (rows 55, 27), Guarani 34 GF 41 GA (rows 35, 42) and Ypiranga 40 GA (rows 39). The Sao Paulo-Guarani rows (11 Nov 10-0, 7 Jan 1951 2-2) and all 22 Ypiranga rows were re-read as printed. Rows and table kept as printed, no cause stated. pt Wikipedia prints the same table.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1950.htm"
+    ]
   }
 ]

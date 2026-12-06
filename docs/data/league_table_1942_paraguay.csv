@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1942,1,nacional-asuncion,18,12,2,4,64,36,26,"champions (title playoff v Cerro Porteno: 3-0, then a walkover when Cerro withdrew); level on points with Cerro Porteno",SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,1,cerro-porteno,18,12,2,4,50,30,26,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,3,guarani-asuncion,18,11,3,4,43,26,25,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,4,olimpia-asuncion,18,9,5,4,47,28,23,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,5,libertad-asuncion,18,8,3,7,41,36,19,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,6,sol-de-america-asuncion,18,5,7,6,33,35,17,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,7,sportivo-luqueno,18,5,2,11,30,42,12,"printed 5-2-11, 30-42 (a second version of the line prints 42-30)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,8,presidente-hayes-asuncion,18,,,,,,11,"only points printed here (an alternative line reads 4-4-10, 51-24, 12 points)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,8,atlantida-sport-club-asuncion,18,,,,,,11,"only points printed here (an alternative line reads 5-3-10, 40-58, 13 points)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1942,10,river-plate-asuncion,18,,,,,,10,"only points printed here (an alternative line reads 3-2-13, 29-29, 8 points)",SRC:https://www.rsssf.org/tablesp/parahist.html
