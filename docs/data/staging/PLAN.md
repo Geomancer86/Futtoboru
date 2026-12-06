@@ -858,4 +858,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | R-907 | Chile 1973-1974, Rio + Sao Paulo 1973 | merged (research) | Chile 1973 (9-club goal page-own conflict) + 1974 (equal; Liguilla in _playoff), Rio 1973 (all stages, equal), Sao Paulo 1973 (both turns equal; table = sum of turns; final in _playoff) |
 | R-908 | Mexico 1970-71..1971-72, Colombia + Ecuador national 1972 | running | `ws/R-R-908` 2026-12-06 |
 | R-909 | Peru + Uruguay 1973-1974 | merged (research) | Uruguay 1973-74 (equal first pass; 1974 Liguilla in _playoff), Peru 1973-74 first-stage tables only (no results printed; 2-1-0) |
-| R-910 | Rio + Sao Paulo 1974, Chile 1975 | running | `ws/R-R-910` 2026-12-06 |
+| R-910 | Rio + Sao Paulo 1974, Chile 1975 | merged (research) | Rio 1974 (all stages equal), Sao Paulo 1974 (turn tables; 7-club page-own exception; finals in _playoff), Chile 1975 (equal; Liguilla + relegation in _playoff) |

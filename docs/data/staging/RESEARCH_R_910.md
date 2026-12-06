@@ -27,3 +27,9 @@ Sources: RSSSF Brasil `tablesr/rj1974.htm`, `tablessz/sp1974.htm`, pt Wikipedia 
 - `seasons/1974/season.json` (brazil added with a Brazil calendar, 2 new editions, existing Chile content kept) and new `seasons/1975/season.json` (chile, one edition, Chile placeholder calendar).
 - `clubs.json`: 1 new (`saad-sao-paulo-lpf`). `table_exceptions_R-910.json`: 1 entry, kind conflict, 7 clubs.
 - Left over: pt Wikipedia cross-checks (Rio 1974, Chile 1975); Chile Copa Chile and Second Division; SP preliminary competition.
+
+## Fold (R-910, 2026-12-06)
+- `incoming/R-910/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1975/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

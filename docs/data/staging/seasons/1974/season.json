@@ -9,7 +9,8 @@
   "countries": [
     "chile",
     "peru",
-    "uruguay"
+    "uruguay",
+    "brazil"
   ],
   "countryCalendars": [
     {
@@ -82,6 +83,32 @@
         },
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1974"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1974, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "08-03",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1974.htm",
+          "notes": "First match printed 1974-08-03 (earliest of the editions: Rio 1st turno and Sao Paulo 1st turno). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+          "notes": "Last match printed 1974-12-22 within the year (Rio final phase and the Sao Paulo final). Weekday is the calendar day of 12-31, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1974.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1974.htm"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -173,6 +200,55 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1974"
       ],
       "notes": "R-909: 12 clubs (Fenix promoted from the Segunda), one stage of 22 rounds of 6 (132 rows, undated), 2-1-0, table equals rows for all 12 clubs. Penarol champions (36 points, 31st title), Nacional and Liverpool 31 points each (Nacional second). Liguilla Pre-Libertadores (six clubs, 15 matches staged in the playoff file, equal to its printed table): Penarol 9 (champions, Copa Libertadores 1975), Montevideo Wanderers 6, Nacional 5, Danubio 5, Liverpool 4, Cerro 1. Repechaje (Huracan Buceo 4, Bella Vista 3, Central Espanol 3, Colon 2): Huracan Buceo stayed up, Bella Vista and Central Espanol relegated; only Bella Vista v Huracan Buceo (1-1) is staged. Home side = the side printed first. No points deduction printed. RSSSF uru74.html is 404."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1974",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1974 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "campo-grande-atletico-clube",
+        "sao-cristovao-rio",
+        "portuguesa-rio",
+        "olaria-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1974.htm"
+      ],
+      "notes": "R-910: 12 clubs, 125 rows (3 Aug to 22 Dec 1974). 1st turno (Taca Guanabara, 12 clubs, 66), 2nd turno (Taca Oscar Wright da Silva, 8, 28), 3rd turno (Taca Pedro Magalhaes Correa, 8, 28) and the final phase (3 matches among the three turno winners America, Vasco, Flamengo: Flamengo 2-1 America, America 2-2 Vasco, Flamengo 0-0 Vasco, Maracana). The printed final classification (PG final phase, TPG, games) counts all of them; the four printed stage tables and the classification equal the rows for all 12 clubs. Flamengo champions (39 TPG, 3 PG)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1974",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1974 Campeonato Paulista",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "santos-futebol-clube",
+        "sao-paulo-futebol-clube",
+        "guarani-campinas",
+        "portuguesa-sao-paulo",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "ponte-preta-campinas",
+        "juventus-sao-paulo",
+        "esporte-clube-noroeste",
+        "america-fc-sao-jose-do-rio-preto",
+        "comercial-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "saad-sao-paulo-lpf"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1974"
+      ],
+      "notes": "R-910: 14 clubs in the main phase, 182 rows (3 Aug to 15 Dec 1974): 1st and 2nd turno, each a single round robin of 91. The two finals Corinthians (1st turno winner) 1-1 Palmeiras (18 Dec) and Palmeiras (2nd turno winner) 1-0 Corinthians (22 Dec) are in the playoff file; Palmeiras champions. The 14-club preliminary competition (points only) is not staged. No combined table on RSSSF: the staged table is the sum of the two turn tables in the order of the pt Wikipedia final classification. Seven clubs differ from a printed turn table line (exception)."
     }
   ]
 }
