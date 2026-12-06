@@ -115,12 +115,14 @@ public class GameData {
     // REF-02 (D68): real match officials and what each did in a season, history only (D17); `officials.json`, `official_seasons.json`
     public static final String MATCH_OFFICIAL = "match-official";
     public static final String OFFICIAL_SEASON = "official-season";
+    // C2-01 (D73): a governing body's pyramid of divisions (pyramids.json); data only, nothing reads it yet
+    public static final String PYRAMID = "pyramid";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
             TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
-            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON);
+            FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -223,6 +225,17 @@ public class GameData {
         ENUMS.put("cup_round", new TreeSet<>(Arrays.asList("quarter-final", "semi-final", "final")));
         ENUMS.put("neutral_gate", new TreeSet<>(Arrays.asList("association", "shared", "home")));
         ENUMS.put("later_draws", new TreeSet<>(Arrays.asList("open-draw", "bracket")));
+        // LD-01 (LEAGUE_DETAIL 3.1-3.2): the six detail words, a preset rule's scope (a D72 tier or the start country)
+        // and which levels of that scope's pyramids it sets (`all`, the top flight, the levels below it, name-only feeders)
+        Set<String> details = new TreeSet<>();
+        for (com.rndmodgames.futtoboru.system.newgame.Detail d : com.rndmodgames.futtoboru.system.newgame.Detail.values()) {
+            details.add(d.id());
+        }
+        ENUMS.put("league_detail", details);
+        ENUMS.put("detail_scope", new TreeSet<>(Arrays.asList("start", "T1", "T2", "T3", "T4")));
+        ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
+        // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
+        CompetitionsV2Checks.enums(ENUMS);
     }
 
     /** H-05: the fan-love scale of a squad entry. */
@@ -299,7 +312,49 @@ public class GameData {
                 // ER65-01 (D73 Q4): the scope family: an era event scoped to it reaches this competition
                 "family", "ref:competition",
                 // PACK-89: the country's clubs that enter the world on the founding day outside the league
-                "leaguelessClubs", "refs?:club");
+                "leaguelessClubs", "refs?:club",
+                // C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads them yet
+                "format", "list:competition_format", "table", "list:table_block", "stages", "list:stage_block");
+        // C2-01 (D73, COMPETITIONS_V2 §2): same specs as tools/data/validate.py; rules in CompetitionsV2Checks
+        spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
+                "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs", "sources", "strs!",
+                "confidence", "enum:data_confidence!", "notes", "str");
+        spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
+                "divisions", "refs:competition!", "notes", "str");
+        spec("pyramid_link", "from", "seasonkey!", "until", "seasonkey", "upper", "int", "lower", "int!",
+                "up", "list:pyramid_move", "down", "list:pyramid_move", "exit", "list:pyramid_move", "eraKey", "str",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("pyramid_move", "kind", "enum:pyramid_move!", "count", "int", "perGroup", "int", "places", "nums",
+                "pairs", "int", "pairing", "enum:pairing", "legs", "int", "venue", "enum:venue_kind",
+                "tie", "enums:tie_rule", "upperPlaces", "nums", "lowerPlaces", "nums", "format", "enum:playoff_format",
+                "groupSize", "int", "qualify", "int", "seasons", "int", "minSeasons", "int", "by", "enum:assign_by",
+                "body", "str", "chairs", "int", "targetSize", "int", "fillFrom", "enums:pyramid_move", "eraKey", "str",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("competition_format", "from", "seasonkey!", "until", "seasonkey", "entry", "obj:competition_entry",
+                "qualificationDay", "monthday", "venue", "enum:venue_kind", "finalGround", "ref:ground",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("competition_entry", "optIn", "bool", "pyramid", "ref:pyramid", "levels", "nums",
+                "qualifyingRounds", "int", "properClubs", "int", "exempt", "list:entry_exempt", "notes", "str");
+        spec("entry_exempt", "who", "enum:exempt_who!", "round", "str!", "level", "int", "count", "int",
+                "notes", "str");
+        spec("table_block", "from", "seasonkey!", "until", "seasonkey", "points", "nums!",
+                "order", "enums:table_order!", "tableTie", "obj:table_tie_rules", "deductions", "bool",
+                "eraKey", "str", "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("table_tie_rules", "title", "enum:table_tie", "promotion", "enum:table_tie",
+                "relegation", "enum:table_tie");
+        spec("stage_block", "from", "seasonkey!", "until", "seasonkey", "kind", "enum:stage_kind!",
+                "rounds", "str", "legs", "int", "draw", "enum:draw_kind", "tie", "enums:tie_rule",
+                "venue", "enum:venue_kind", "groups", "int", "groupSize", "int", "qualify", "int",
+                "order", "enums:table_order", "points", "nums",
+                "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
+        spec("qualification", "to", "ref:competition!", "from", "seasonkey!", "until", "seasonkey",
+                "qualificationDay", "monthday", "edges", "list:qualification_edge!",
+                "constraints", "enums:qualification_constraint", "excludeIfIn", "refs:competition",
+                "perAssociation", "int", "fallback", "enum:qualification_fallback", "sources", "strs!",
+                "confidence", "enum:data_confidence!", "notes", "str");
+        spec("qualification_edge", "source", "enum:qualification_source!", "competition", "ref:competition",
+                "pyramid", "ref:pyramid", "level", "int", "topFlights", "bool", "places", "nums",
+                "perAssociation", "int", "stage", "str", "count", "int", "clubs", "refs:club", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",
@@ -526,6 +581,15 @@ public class GameData {
                 "sources", "strs!", "notes", "str",
                 // CAREER-04a: the standing-policy share of the delegated-learning row (optional)
                 "policyEasy", "num", "policyNormal", "num", "policyHard", "num");
+        // LD-01 (D73, LEAGUE_DETAIL 3.2): a league-detail preset, D72 tiers -> the two dials (detail, playable), with
+        // per-country rows that win over the tier rules; nothing in play reads it yet
+        spec("detail_preset", "id", "str!", "textKey", "str!", "default", "bool", "rules", "list:detail_rule!",
+                "countries", "list:detail_country", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("detail_rule", "scope", "enum:detail_scope!", "levels", "enum:detail_levels!", "detail",
+                "enum:league_detail!", "playable", "bool!", "notes", "str");
+        spec("detail_country", "country", "ref:country!", "level", "int", "detail", "enum:league_detail!", "playable",
+                "bool!", "notes", "str");
         // CAREER-11: one language-use number (placeholder, D30)
         spec("language_use", "id", "str!", "name", "str!", "value", "num!", "unit", "str!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -633,6 +697,7 @@ public class GameData {
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
+        PACK_FILES.put("detail/presets.json", new String[] { "detail_preset", null });
         PACK_FILES.put("cups/charity_cups.json", new String[] { "charity_cup", null });
         PACK_FILES.put("cups/charity_tuning.json", new String[] { "charity_tuning", null });
         PACK_FILES.put("training/tuning.json", new String[] { "training_tuning", null });
@@ -644,6 +709,9 @@ public class GameData {
         PACK_FILES.put("officials.json", new String[] { "match_official", MATCH_OFFICIAL });
         PACK_FILES.put("official_seasons.json", new String[] { "official_season", OFFICIAL_SEASON });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
+        // C2-01 (D73): data only, nothing reads them yet
+        PACK_FILES.put("pyramids.json", new String[] { "pyramid", PYRAMID });
+        PACK_FILES.put("qualification.json", new String[] { "qualification", null });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         // reference only (D17, ReferenceDataGuardTest): read through history/SeasonHistory
         SEASON_FILES.put("history.json", new String[] { "season_history", null });
@@ -1932,6 +2000,10 @@ public class GameData {
         case "monthday":
             expect(isMonthDay(v), v, where, "a month-day MM-DD");
             break;
+        case "seasonkey":
+            expect(CompetitionsV2Checks.seasonStart(v) != null, v, where,
+                    "a season key like 1888-89, 1899-1900 or 1891");
+            break;
         case "monthdays": {
             boolean ok = v.isArray();
             for (JsonValue x = ok ? v.child : null; x != null; x = x.next) {
@@ -2084,6 +2156,10 @@ public class GameData {
 
     /** P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in validate.py). */
     private void checkRules(JsonValue v, String specName, String where) {
+        if (CompetitionsV2Checks.SPECS.contains(specName)) {
+            CompetitionsV2Checks.check(specName, v, where, report);
+            return;
+        }
         switch (specName) {
         case "day_rule": {
             int anchors = (v.get("onOrAfter") != null && !v.get("onOrAfter").isNull() ? 1 : 0)
@@ -2539,6 +2615,10 @@ public class GameData {
             checkSourced(v, where);
             checkFanRule(v, where);
             return;
+        case "detail_preset":
+            checkSourced(v, where);
+            checkDetailPreset(v, where);
+            return;
         case "institution":
         case "match_official":
             checkLinkSources(v, where);
@@ -2824,6 +2904,48 @@ public class GameData {
         JsonValue s = v.get("strength");
         if (s != null && s.isLong() && (s.asLong() < 0 || s.asLong() > 3)) {
             report.error(where + ".strength", s.asLong() + " is outside 0-3");
+        }
+    }
+
+    /**
+     * LD-01, same as validate.py check_detail_presets (the one-default check across records stays in validate.py
+     * and DetailPresets): playable needs Quick or Full; every tier T1-T4 has a rule; a scope + levels pair and a
+     * country + level pair once each.
+     */
+    private void checkDetailPreset(JsonValue v, String where) {
+        Set<String> tiers = new TreeSet<>(Arrays.asList("T1", "T2", "T3", "T4"));
+        Set<String> seen = new HashSet<>();
+        JsonValue rules = v.get("rules");
+        int i = 0;
+        for (JsonValue r = rules == null || !rules.isArray() ? null : rules.child; r != null; r = r.next, i++) {
+            checkDetailPlayable(r, where + ".rules[" + i + "]");
+            String key = r.getString("scope", "") + "/" + r.getString("levels", "");
+            if (!seen.add(key)) {
+                report.error(where + ".rules[" + i + "]", "`" + key + "` is set twice");
+            }
+            tiers.remove(r.getString("scope", ""));
+        }
+        if (!tiers.isEmpty()) {
+            report.error(where + ".rules", "no rule for " + String.join(", ", tiers));
+        }
+        seen.clear();
+        JsonValue countries = v.get("countries");
+        i = 0;
+        for (JsonValue c = countries == null || !countries.isArray() ? null : countries.child; c != null; c = c.next, i++) {
+            checkDetailPlayable(c, where + ".countries[" + i + "]");
+            String key = c.getString("country", "") + "/" + (c.has("level") ? c.get("level").toString() : "all");
+            if (!seen.add(key)) {
+                report.error(where + ".countries[" + i + "]", "`" + key + "` is set twice");
+            }
+        }
+    }
+
+    private void checkDetailPlayable(JsonValue r, String where) {
+        com.rndmodgames.futtoboru.system.newgame.Detail d = com.rndmodgames.futtoboru.system.newgame.Detail
+                .parse(r.getString("detail", null));
+        JsonValue p = r.get("playable");
+        if (d != null && p != null && p.isBoolean() && p.asBoolean() && !d.canBePlayable()) {
+            report.error(where, "playable needs `quick` or `full`, not `" + d.id() + "`");
         }
     }
 

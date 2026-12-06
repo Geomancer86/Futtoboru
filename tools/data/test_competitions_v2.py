@@ -1,0 +1,147 @@
+"""C2-01 (D73, COMPETITIONS_V2 §2): pyramids.json, competition format/table/stages blocks, qualification.json.
+Run: python -m pytest tools/data/test_competitions_v2.py"""
+import copy
+import json
+import shutil
+import sys
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import assign_ids  # noqa: E402
+import packcopy  # noqa: E402
+import validate  # noqa: E402
+
+ROOT = validate.DEFAULT_ROOT
+
+# a tiny example of each file (the FL of 1888 and its Third Division sections; the numbers are illustrative)
+PYRAMID = {
+    "id": "england-fl", "name": "Football League", "body": "football-league", "country": "england",
+    "levels": [
+        {"from": "1888-89", "level": 1, "divisions": ["football-league"]},
+        {"from": "1921-22", "until": "1957-58", "level": 3,
+         "divisions": ["football-league-third-north", "football-league-third-south"]}],
+    "links": [
+        {"from": "1898-99", "upper": 1, "lower": 3, "up": [{"kind": "auto", "perGroup": 1}],
+         "down": [{"kind": "auto", "count": 2}, {"kind": "assign", "by": "latitude"}],
+         "eraKey": "league.automaticPlaces"},
+        {"from": "1921-22", "lower": 3, "exit": [{"kind": "reElection", "count": 2, "body": "football-league"}]}],
+    "feeders": ["southern-league"], "sources": [], "confidence": "placeholder"}
+FA_CUP_BLOCKS = {
+    "format": [{"from": "1888-89", "entry": {"qualifyingRounds": 4, "properClubs": 32,
+                                             "exempt": [{"who": "previous-run", "round": "1", "count": 16}]},
+                "qualificationDay": "08-01", "venue": "home", "confidence": "placeholder"}],
+    "stages": [{"from": "1888-89", "kind": "knockout", "rounds": "Q1-SF", "legs": 1, "draw": "open",
+                "tie": ["REPLAY:SWAP", "REPLAY:NEUTRAL*"]},
+               {"from": "1888-89", "kind": "knockout", "rounds": "F", "venue": "neutral", "tie": ["REPLAY:NEUTRAL"]}]}
+FL_TABLE = [{"from": "1888-89", "points": [2, 1, 0], "order": ["POINTS", "GOAL_AVERAGE"],
+             "tableTie": {"title": "ORDER"}, "confidence": "placeholder"}]
+QUALIFICATION = {"to": "fa-cup", "from": "1888-89", "qualificationDay": "08-01",
+                 "edges": [{"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1, 2, 3]},
+                           {"source": "HOLDER"}],
+                 "constraints": ["notAlreadyIn"], "fallback": "NEXT_PLACE", "sources": [], "confidence": "placeholder"}
+
+
+@pytest.fixture
+def pack(tmp_path):
+    dst = tmp_path / "gamedata"
+    packcopy.copy_core(ROOT, dst)
+    shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
+    return dst
+
+
+def write(root: Path, pyramid=None, cup=None, table=None, qualification=None):
+    core = root / "core"
+    (core / "pyramids.json").write_text(json.dumps([pyramid or PYRAMID]), encoding="utf-8")
+    (core / "qualification.json").write_text(json.dumps([qualification or QUALIFICATION]), encoding="utf-8")
+    comps = json.loads((core / "competitions.json").read_text(encoding="utf-8"))
+    for c in comps:
+        if c["id"] == "fa-cup":
+            c.update(copy.deepcopy(cup or FA_CUP_BLOCKS))
+        if c["id"] == "football-league":
+            c["table"] = copy.deepcopy(table or FL_TABLE)
+    (core / "competitions.json").write_text(json.dumps(comps, ensure_ascii=False), encoding="utf-8")
+    assign_ids.assign(root, strict=False)  # the example pyramid gets its number, as a real one would
+
+
+def errors(root):
+    return "\n".join(validate.validate(root).errors)
+
+
+def test_shipped_files_are_listed_and_load():
+    core = ROOT / "core"
+    files = json.loads((core / "pack.json").read_text(encoding="utf-8"))["files"]
+    for f in ("pyramids.json", "qualification.json"):
+        assert f in files
+        assert isinstance(json.loads((core / f).read_text(encoding="utf-8")), list)
+
+
+def test_example_validates(pack):
+    write(pack)
+    assert errors(pack) == ""
+
+
+def test_unknown_field_in_a_pyramid_link_is_an_error(pack):
+    p = copy.deepcopy(PYRAMID)
+    p["links"][0]["promotion"] = 2
+    write(pack, pyramid=p)
+    assert "unknown field `promotion`" in errors(pack)
+
+
+def test_malformed_pyramid_is_rejected(pack):
+    p = copy.deepcopy(PYRAMID)
+    p["body"] = "no-such-body"
+    p["levels"][1]["from"] = "1921-23"                     # not a season key
+    p["links"][0]["up"] = [{"kind": "auto"}]               # auto without count
+    p["links"][0]["upper"] = 5                             # not a level of the pyramid
+    p["links"][1]["exit"][0]["kind"] = "relegate"          # unknown move kind
+    p["levels"][0]["divisions"] = ["no-such-league"]
+    write(pack, pyramid=p)
+    out = errors(pack)
+    assert "`no-such-body` is not in authorities.json" in out
+    assert "a season key" in out
+    assert "a `auto` move needs `count` or `perGroup`" in out
+    assert "level 5 is not in `levels`" in out
+    assert '"relegate"' in out
+    assert "unknown competition `no-such-league`" in out
+
+
+def test_malformed_blocks_are_rejected(pack):
+    cup = copy.deepcopy(FA_CUP_BLOCKS)
+    cup["stages"][0]["tie"] = ["AGGREGATE"]                # one leg
+    cup["stages"][1]["rounds"] = "Final"
+    cup["format"][0]["until"] = "1887-88"                  # before from
+    table = copy.deepcopy(FL_TABLE)
+    table[0]["points"] = [2, 1]
+    table[0]["order"] = ["GOAL_AVERAGE", "POINTS"]
+    write(pack, cup=cup, table=table)
+    out = errors(pack)
+    assert "`AGGREGATE` needs `legs: 2`" in out
+    assert "`Final` is not a round" in out
+    assert "is before `1888-89`" in out
+    assert "three whole numbers" in out
+    assert "starts with `POINTS`" in out
+
+
+def test_malformed_qualification_is_rejected(pack):
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"][0] = {"source": "LEAGUE_PLACE", "pyramid": "england-fl", "competition": "football-league",
+                     "places": [1]}
+    q["edges"].append({"source": "CUP_WINNER"})
+    q["edges"].append({"source": "LEAGUE_PLACE", "pyramid": "nowhere", "level": 1, "places": [1]})
+    q["sources"] = []
+    q["confidence"] = "high"
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "names exactly one of" in out
+    assert "a `CUP_WINNER` edge needs `competition`" in out
+    assert "unknown pyramid `nowhere`" in out
+    assert "only an `estimate` or `placeholder` may have no source" in out
+
+
+@pytest.mark.parametrize("key,ok", [("1888-89", True), ("1899-1900", True), ("1891", True), ("1888-90", False),
+                                    ("88-89", False), ("1899-00", True)])
+def test_season_keys(key, ok):
+    assert (validate.season_start(key) is not None) == ok

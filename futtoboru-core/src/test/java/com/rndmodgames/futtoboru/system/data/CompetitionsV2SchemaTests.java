@@ -1,0 +1,142 @@
+package com.rndmodgames.futtoboru.system.data;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.List;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.utils.JsonValue;
+
+/**
+ * C2-01 (D73, COMPETITIONS_V2 §2): {@code pyramids.json}, a competition's dated {@code format} / {@code table} /
+ * {@code stages} blocks and {@code qualification.json} load through the GameData spec, and a malformed example is
+ * refused with the same messages as {@code tools/data/validate.py}. The shipped files are empty: nothing reads them.
+ */
+class CompetitionsV2SchemaTests {
+
+    private static final String PYRAMID = "[{\"id\": \"england-fl\", \"name\": \"Football League\","
+            + " \"body\": \"football-league\", \"country\": \"england\", \"levels\": ["
+            + "{\"from\": \"1888-89\", \"level\": 1, \"divisions\": [\"football-league\"]},"
+            + "{\"from\": \"1921-22\", \"until\": \"1957-58\", \"level\": 3,"
+            + " \"divisions\": [\"football-league-third-north\", \"football-league-third-south\"]}],"
+            + " \"links\": [{\"from\": \"1898-99\", \"upper\": 1, \"lower\": 3,"
+            + " \"up\": [{\"kind\": \"auto\", \"perGroup\": 1}],"
+            + " \"down\": [{\"kind\": \"auto\", \"count\": 2}, {\"kind\": \"assign\", \"by\": \"latitude\"}]},"
+            + "{\"from\": \"1921-22\", \"lower\": 3,"
+            + " \"exit\": [{\"kind\": \"reElection\", \"count\": 2, \"body\": \"football-league\"}]}],"
+            + " \"sources\": [], \"confidence\": \"placeholder\"}]";
+    private static final String QUALIFICATION = "[{\"to\": \"fa-cup\", \"from\": \"1888-89\", \"edges\": ["
+            + "{\"source\": \"LEAGUE_PLACE\", \"pyramid\": \"england-fl\", \"level\": 1, \"places\": [1, 2, 3]},"
+            + "{\"source\": \"HOLDER\"}], \"fallback\": \"NEXT_PLACE\", \"sources\": [], \"confidence\": \"placeholder\"}]";
+    private static final String CUP_BLOCKS = "\"format\": [{\"from\": \"1888-89\", \"entry\": {\"qualifyingRounds\": 4,"
+            + " \"properClubs\": 32, \"exempt\": [{\"who\": \"previous-run\", \"round\": \"1\", \"count\": 16}]}}],"
+            + " \"stages\": [{\"from\": \"1888-89\", \"kind\": \"knockout\", \"rounds\": \"Q1-SF\", \"legs\": 1,"
+            + " \"tie\": [\"REPLAY:SWAP\", \"REPLAY:NEUTRAL*\"]},"
+            + "{\"from\": \"1888-89\", \"kind\": \"knockout\", \"rounds\": \"F\", \"venue\": \"neutral\"}],";
+    private static final String TABLE = "\"table\": [{\"from\": \"1888-89\", \"points\": [2, 1, 0],"
+            + " \"order\": [\"POINTS\", \"GOAL_AVERAGE\"], \"tableTie\": {\"title\": \"ORDER\"}}],";
+
+    /** The shipped pack with the given pyramids, qualification records and competition blocks. */
+    private static GameData shippedWith(String pyramids, String qualification, String cupBlocks, String table) {
+        GameData.Source base = new GameData.ClasspathSource("gamedata");
+        return GameData.load(new GameData.Source() {
+            @Override
+            public String read(String path) {
+                if (path.equals("core/pyramids.json")) {
+                    return pyramids;
+                }
+                if (path.equals("core/qualification.json")) {
+                    return qualification;
+                }
+                String text = base.read(path);
+                if (path.equals("core/competitions.json")) {
+                    return text.replaceFirst("\"id\": \"fa-cup\",", "\"id\": \"fa-cup\", " + cupBlocks)
+                            .replaceFirst("\"id\": \"football-league\",", "\"id\": \"football-league\", " + table);
+                }
+                if (path.equals("core/ids.json")) {
+                    // the example pyramid takes the file's live `next` number, as assign_ids.py would give it
+                    Matcher m = Pattern.compile("\"next\": (\\d+)").matcher(text);
+                    if (!m.find()) {
+                        throw new IllegalStateException("core/ids.json has no next");
+                    }
+                    int next = Integer.parseInt(m.group(1));
+                    return text.replace("\"pyramid\": {}", "\"pyramid\": {\"england-fl\": " + next + "}")
+                            .replace(m.group(), "\"next\": " + (next + 1));
+                }
+                return text;
+            }
+
+            @Override
+            public List<String> listJson(String folder) {
+                return base.listJson(folder);
+            }
+
+            @Override
+            public List<String> listFolders() {
+                return base.listFolders();
+            }
+        });
+    }
+
+    @Test
+    void theShippedFilesAreEmptyAndLoad() {
+        GameData shipped = GameData.loadDefault();
+        assertEquals("", shipped.getReport().errorsText());
+        assertTrue(shipped.all(GameData.PYRAMID).isEmpty());
+        assertTrue(shipped.records("qualification", null).isEmpty());
+        assertNull(shipped.get(GameData.COMPETITION, "fa-cup").raw("stages"));
+    }
+
+    @Test
+    void theExampleLoadsWithItsBlocks() {
+        GameData data = shippedWith(PYRAMID, QUALIFICATION, CUP_BLOCKS, TABLE);
+        assertEquals("", data.getReport().errorsText());
+        DataRecord fl = data.get(GameData.PYRAMID, "england-fl");
+        assertNotNull(fl);
+        assertEquals("football-league", fl.str("body"));
+        assertEquals("england", fl.ref("country"));
+        assertTrue(fl.runtimeId() > 0);
+        assertEquals(2, fl.raw("levels").size);
+        List<DataRecord> q = data.records("qualification", null);
+        assertEquals(1, q.size());
+        assertEquals("fa-cup", q.get(0).ref("to"));
+        JsonValue stages = data.get(GameData.COMPETITION, "fa-cup").raw("stages");
+        assertEquals(2, stages.size);
+        assertEquals("Q1-SF", stages.child.getString("rounds"));
+        JsonValue table = data.get(GameData.COMPETITION, "football-league").raw("table");
+        assertEquals("GOAL_AVERAGE", table.child.get("order").child.next.asString());
+    }
+
+    @Test
+    void aMalformedExampleIsRefused() {
+        String pyramid = PYRAMID.replace("\"body\": \"football-league\", \"country\"", "\"body\": \"football-league\","
+                + " \"tier\": 1, \"country\"")
+                .replace("{\"kind\": \"auto\", \"perGroup\": 1}", "{\"kind\": \"auto\"}")
+                .replace("\"until\": \"1957-58\"", "\"until\": \"1957-59\"")
+                .replace("\"upper\": 1, \"lower\": 3", "\"upper\": 5, \"lower\": 3");
+        String qualification = QUALIFICATION.replace("{\"source\": \"HOLDER\"}", "{\"source\": \"CUP_WINNER\"}");
+        String cup = CUP_BLOCKS.replace("\"legs\": 1,", "\"legs\": 3,").replace("\"rounds\": \"F\"",
+                "\"rounds\": \"Final\"");
+        String table = TABLE.replace("[2, 1, 0]", "[2, 1]");
+        String errors = shippedWith(pyramid, qualification, cup, table).getReport().errorsText();
+        for (String expected : new String[] { "unknown field `tier`", "a `auto` move needs `count` or `perGroup`",
+                "a season key", "level 5 is not in `levels`", "a `CUP_WINNER` edge needs `competition`",
+                "3 is not 1 or 2", "`Final` is not a round", "three whole numbers" }) {
+            assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
+        }
+    }
+
+    @Test
+    void seasonKeys() {
+        JsonValue ok = new JsonValue("1899-1900");
+        assertEquals(1899, CompetitionsV2Checks.seasonStart(ok));
+        assertEquals(1891, CompetitionsV2Checks.seasonStart(new JsonValue("1891")));
+        assertNull(CompetitionsV2Checks.seasonStart(new JsonValue("1888-90")));
+    }
+}
