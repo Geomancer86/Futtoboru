@@ -1,0 +1,37 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1938-09-25,progresista-apurimac-lima,sucre-fbc-lima,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1938-09-25,universitario-de-deportes,sporting-tabaco-lima,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1938-09-25,atletico-chalaco,alianza-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1938-09-25,sport-boys,ciclista-lima,6,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1938-10-02,deportivo-municipal-lima,sporting-tabaco-lima,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2
+1938-10-02,atletico-chalaco,ciclista-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2
+1938-10-02,alianza-lima,progresista-apurimac-lima,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2
+1938-10-02,sport-boys,sucre-fbc-lima,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2
+1938-10-09,sucre-fbc-lima,alianza-lima,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1938-10-09,universitario-de-deportes,sport-boys,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1938-10-09,atletico-chalaco,progresista-apurimac-lima,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1938-10-09,deportivo-municipal-lima,ciclista-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1938-10-16,deportivo-municipal-lima,atletico-chalaco,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1938-10-16,sporting-tabaco-lima,alianza-lima,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1938-10-16,ciclista-lima,progresista-apurimac-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1938-10-16,universitario-de-deportes,sucre-fbc-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1938-10-23,sport-boys,atletico-chalaco,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1938-10-23,deportivo-municipal-lima,progresista-apurimac-lima,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1938-10-23,ciclista-lima,sporting-tabaco-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1938-10-23,universitario-de-deportes,alianza-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+,atletico-chalaco,universitario-de-deportes,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6; no date printed; matchday dates printed only as 30 Oct-1 Nov 1938, no date per match"
+,alianza-lima,sport-boys,3,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6; no date printed; matchday dates printed only as 30 Oct-1 Nov 1938, no date per match"
+,deportivo-municipal-lima,sucre-fbc-lima,2,4,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6; no date printed; matchday dates printed only as 30 Oct-1 Nov 1938, no date per match"
+,progresista-apurimac-lima,sporting-tabaco-lima,1,4,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6; no date printed; matchday dates printed only as 30 Oct-1 Nov 1938, no date per match"
+1938-11-06,alianza-lima,ciclista-lima,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1938-11-06,deportivo-municipal-lima,universitario-de-deportes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1938-11-06,sport-boys,progresista-apurimac-lima,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1938-11-06,sporting-tabaco-lima,sucre-fbc-lima,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1938-11-13,deportivo-municipal-lima,alianza-lima,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1938-11-13,universitario-de-deportes,ciclista-lima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1938-11-13,sport-boys,sporting-tabaco-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1938-11-13,atletico-chalaco,sucre-fbc-lima,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1938-11-20,sucre-fbc-lima,ciclista-lima,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9
+1938-11-20,deportivo-municipal-lima,sport-boys,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9; title decided (es Wikipedia)
+1938-11-20,atletico-chalaco,sporting-tabaco-lima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9
+1938-11-20,progresista-apurimac-lima,universitario-de-deportes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9

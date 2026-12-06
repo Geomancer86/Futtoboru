@@ -1,0 +1,84 @@
+[
+  {
+    "id": "telmo-carbajo-lima",
+    "name": "Telmo Carbajo",
+    "fullName": "Telmo Carbajo",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: Peruvian Primera Division club of 1937 (relegated), printed \"Telmo Carbajo\"; returned for the 1940 promotion liguilla (es Wikipedia: Telmo Carbajo won the tiebreak and went up to the 1941 Primera Division). Nothing else read; not merged with any other club."
+  },
+  {
+    "id": "sportivo-melgar",
+    "name": "Sportivo Melgar",
+    "fullName": "Sportivo Melgar",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1937",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: Peruvian Primera Division club of 1937 (relegated), printed \"Sportivo Melgar\" (RSSSF and es Wikipedia). Not merged with foot-ball-club-melgar (Arequipa): neither page prints a city or links them."
+  },
+  {
+    "id": "progresista-apurimac-lima",
+    "name": "Progresista Apurimac",
+    "fullName": "Progresista Apurimac",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1938",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: promoted for 1938 (RSSSF 1937 notes), ninth and relegated in 1938. Nothing else read."
+  },
+  {
+    "id": "atletico-cordoba-lima",
+    "name": "Atletico Cordoba",
+    "fullName": "Atletico Cordoba",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939",
+      "https://www.rsssf.org/tablesp/peruhist.html"
+    ],
+    "notes": "R-857: promoted for 1939 (RSSSF 1938 notes); last in 1939 (es Wikipedia and RSSSF list it as relegated, es Wikipedia also lists it as entering by the Lima-Callao champions final, a contradiction the page does not resolve). Nothing else read."
+  },
+  {
+    "id": "metropolitano-santiago",
+    "name": "Metropolitano",
+    "fullName": "Metropolitano",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile39.html",
+      "https://www.rsssf.org/tablesc/chile38.html"
+    ],
+    "notes": "R-857: Serie B winner of 1938 (RSSSF chile38) and a club of the 1939 Primera Division (first stage only, 9 matches, 1 point; RSSSF chile39). Nothing else read."
+  },
+  {
+    "id": "santiago-national-juventus",
+    "name": "Santiago National Juventus",
+    "fullName": "Santiago National Juventus",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile40.html"
+    ],
+    "notes": "R-857: RSSSF chile40 footnote: \"Santiago National and Juventus (a new club) merged into Santiago National Juventus\". Kept apart from santiago-national (1933-39); printed \"Santiago N. Juventus\" / \"Santiago Nat. Juventus\" in the rounds."
+  },
+  {
+    "id": "gimnastico-administracion-del-puerto-valparaiso",
+    "name": "Gimnastico-Administracion del Puerto",
+    "fullName": "Gimnastico-Administracion del Puerto",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+    ],
+    "notes": "R-857: Liga de Valparaiso runner-up 1936 and 1937 and champion 1938 (RSSSF \"Palmares Primera Division A\"). Not merged with gimnastico-arturo-prat-santiago (a Santiago club); nothing else read."
+  }
+]

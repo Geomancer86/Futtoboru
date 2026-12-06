@@ -1,0 +1,281 @@
+{
+  "id": "1940",
+  "name": "1940 Season",
+  "description": "Staged pack for the 1940 season (calendar-year season): the Uruguayan Primera Division (rules and reference; start state stays 1888-89); the Chilean, Paraguayan and Peruvian first divisions (R-857).",
+  "start": "1940-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://www.rsssf.org/tablesu/uru40.html",
+    "https://www.rsssf.org/tablesc/chile40.html",
+    "https://www.rsssf.org/tablesp/parahist.html",
+    "https://www.rsssf.org/tablesc/chilevalparaiso.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+    "https://www.rsssf.org/tablesp/peruhist.html"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "chile",
+    "paraguay",
+    "peru"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uruhist.html",
+          "https://www.rsssf.org/tablesu/uru40.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year 1940, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-21",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1940.htm",
+          "notes": "First match printed 1940-04-21 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-29",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1940.htm",
+          "notes": "Last match printed 1940-12-29 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1940.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1940, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile40.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile40.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1940, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No season dates printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Only a few match dates printed (no year in RSSSF)."
+      },
+      "notes": "Calendar-year season: label 1940, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-12",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+          "notes": "First match printed 1940-05-12 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-24",
+          "weekday": "tuesday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+          "notes": "Last match printed 1940-09-24. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940"
+        ],
+        "notes": "Midweek or no-match days are not printed."
+      },
+      "notes": "Calendar-year season: label 1940, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1940",
+      "competition": "uruguayan-primera-division",
+      "name": "1940 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "montevideo-wanderers-uruguay",
+        "curcc",
+        "liverpool-montevideo",
+        "ca-river-plate-montevideo",
+        "defensor-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo",
+        "central-football-club-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://www.rsssf.org/tablesu/uru40.html"
+      ],
+      "notes": "Eleven clubs, 22 rounds with a bye each round (110 matches), Nacional champions; Bella Vista (last) kept their place after two ties with Cerro (_playoff file). All 110 matches staged, undated (RSSSF uru40); one printed score (Wanderers 3-9 Penarol, round 12) disagrees with the printed table (exception filed)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1940",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1940 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "botafogo-football-club",
+        "madureira-esporte-clube",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "sao-cristovao-rio",
+        "bangu-athletic-club"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1940.htm"
+      ],
+      "notes": "R-855: 9 clubs in the printed table, 108 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1940",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1940 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "portuguesa-santista-santos",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "comercial-fc-sao-paulo",
+        "juventus-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1940.htm"
+      ],
+      "notes": "R-855: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table palestra-italia-sao-paulo. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "chilean-primera-division-1940",
+      "competition": "chilean-primera-division",
+      "name": "1940 Primera Division (Liga Profesional de Football de Santiago)",
+      "participants": [
+        "universidad-de-chile",
+        "audax-italiano",
+        "santiago-national-juventus",
+        "colo-colo",
+        "green-cross-santiago",
+        "magallanes",
+        "santiago-morning",
+        "badminton-santiago",
+        "universidad-catolica",
+        "union-espanola"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile40.html"
+      ],
+      "notes": "R-857: 10 clubs, 18 rounds, 90 rows from RSSSF (no dates). Universidad de Chile champions. Table equals the rows for every club. Santiago National and Juventus merged into Santiago National Juventus (new club). Campeonato de Apertura (Colo-Colo, 3-2 v Universidad de Chile in the final) and Serie B (Deportivo Flecha) not staged."
+    },
+    {
+      "id": "paraguayan-primera-division-1940",
+      "competition": "paraguayan-primera-division",
+      "name": "1940 Paraguayan Liga",
+      "participants": [
+        "cerro-porteno",
+        "sol-de-america-asuncion",
+        "guarani-asuncion",
+        "libertad-asuncion",
+        "nacional-asuncion",
+        "sportivo-luqueno",
+        "atletico-corrales-asuncion",
+        "river-plate-asuncion",
+        "presidente-hayes-asuncion",
+        "olimpia-asuncion",
+        "atlantida-sport-club-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-857: 11 clubs, one number per club read as points; RSSSF prints no champion label (Cerro Porteno first). Footnote: Olimpia lost the points of a 2-1 win over Atlantida (14 points, last, v Atlantida 17 at the season end); in 1944 the points were restored, giving the printed table (Olimpia 16, Atlantida 15); the page says 2 points are missing against a 20-match programme. No matches printed. Top scorer Jose Vinsac (Cerro Porteno), 30."
+    },
+    {
+      "id": "peruvian-primera-division-1940",
+      "competition": "peruvian-primera-division",
+      "name": "1940 Peruvian Primera Division",
+      "participants": [
+        "deportivo-municipal-lima",
+        "universitario-de-deportes",
+        "alianza-lima",
+        "atletico-chalaco",
+        "sport-boys",
+        "sporting-tabaco-lima",
+        "sucre-fbc-lima",
+        "ciclista-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1940",
+        "https://www.rsssf.org/tablesp/peruhist.html"
+      ],
+      "notes": "R-857: 8 clubs, 14 rounds (56 rows, es Wikipedia; rounds 3, 5, 10, 11, 12, 13 carry only date pairs). Deportivo Municipal champions. The es Wikipedia table is staged (Atletico Chalaco 6-3-5, 23-28, 29; Sport Boys 6-1-7, 27-23, 27); RSSSF prints Chalaco 5-3-6, 20-31, 27 and Sport Boys 7-1-6, 30-23, 29 (conflict). The rows give Sport Boys GA 26 where both pages print 23 (table_exceptions). Sucre and Ciclista Lima in a promotion liguilla (1941: Sucre first, Telmo Carbajo won the tiebreak v Santiago Barranco), not staged."
+    }
+  ]
+}
