@@ -673,7 +673,9 @@ SPECS = {
                      "currency": ("ref:currency", False), "confidence": ("enum:data_confidence", True),
                      "sources": ("strs", True), "notes": ("str", False)},
     # FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
-    "bank_rate": {"id": ("str", True), "date": ("date", True), "rate": ("num", True), "reason": ("str", False),
+    # ECO-16 (D73): `country` names a country's own series (absent = the Bank of England's, used where a country has none)
+    "bank_rate": {"id": ("str", True), "country": ("ref:country", False), "date": ("date", True), "rate": ("num", True),
+                  "reason": ("str", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
     "league_distribution": {"id": ("str", True), "body": ("str", True), "kind": ("str", True),
@@ -2212,18 +2214,20 @@ def check_internationals(data, where: str, rep: Report):
 
 
 def check_bank_rate(data, where: str, rep: Report):
-    """FIN-OD: ids once; days in order, each once; a rate from 0 to 20 per cent; a source or `placeholder`."""
-    seen, last = set(), None
+    """FIN-OD: ids once; each series' days in order, each once (ECO-16: one series per `country`, absent = the Bank of
+    England's); a rate from 0 to 20 per cent; a source or `placeholder`."""
+    seen, last = set(), {}
     for r, w in recs(data, where):
         check_sourced(r, w, rep)
         if r.get("id") in seen:
             rep.error(w, f"bank rate `{r.get('id')}` is listed twice")
         seen.add(r.get("id"))
-        day = r.get("date")
+        day, series = r.get("date"), r.get("country")
         if isinstance(day, str):
-            if last is not None and day <= last:
-                rep.error(f"{w}.date", f"{day} is not after the day before it ({last})")
-            last = day
+            before = last.get(series)
+            if before is not None and day <= before:
+                rep.error(f"{w}.date", f"{day} is not after the day before it ({before})")
+            last[series] = day
         if is_num(r.get("rate")) and not 0 <= r["rate"] <= 20:
             rep.error(f"{w}.rate", "must be a rate from 0 to 20 per cent")
 

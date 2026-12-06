@@ -722,8 +722,9 @@ public class GameData {
                 "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
-        spec("bank_rate", "id", "str!", "date", "date!", "rate", "num!", "reason", "str", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)
+        spec("bank_rate", "id", "str!", "country", "ref:country", "date", "date!", "rate", "num!", "reason", "str",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
         spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
                 "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",

@@ -108,6 +108,16 @@ public final class Overdraft {
      *         without a series
      */
     public static String whyKey(List<BankRate.Change> series, LocalDate day) {
+        return whyKey(series, day, null);
+    }
+
+    /**
+     * ECO-16: the why line's key for a club borrowing at {@code country}'s own series ({@code null}: the Bank of
+     * England's): a change's own reason as above, else the country's raised/lowered/stands line
+     * ({@code finances_bank_why_argentina_up}...).
+     */
+    public static String whyKey(List<BankRate.Change> series, LocalDate day, String country) {
+        String generic = country == null ? "finances_bank_why_" : "finances_bank_why_" + country.replace('-', '_') + "_";
         BankRate.Change c = BankRate.changeOn(series, day);
         if (c == null) {
             return null;
@@ -117,8 +127,13 @@ public final class Overdraft {
         }
         BankRate.Change before = BankRate.previous(series, c);
         if (before == null) {
-            return "finances_bank_why_stands";
+            return generic + "stands";
         }
-        return c.rate().compareTo(before.rate()) >= 0 ? "finances_bank_why_up" : "finances_bank_why_down";
+        return generic + (c.rate().compareTo(before.rate()) >= 0 ? "up" : "down");
+    }
+
+    /** ECO-16: the key of the screen's rate line: "Bank Rate 6 per cent..." or the country's own bank's line */
+    public static String rateLineKey(String country) {
+        return country == null ? "finances_bank_rate_line" : "finances_bank_rate_line_" + country.replace('-', '_');
     }
 }
