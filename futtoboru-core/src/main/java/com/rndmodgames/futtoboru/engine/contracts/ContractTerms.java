@@ -150,6 +150,11 @@ public final class ContractTerms {
      * expenses.
      */
     public static BigDecimal weeklyPay(PlayerContract c, LocalDate day) {
+        return weeklyPay(null, c, day);
+    }
+
+    /** FIX-CAL-COUNTRY: the same at a club, its close season on its country's calendar (null = the career's) */
+    public static BigDecimal weeklyPay(com.rndmodgames.futtoboru.data.Club club, PlayerContract c, LocalDate day) {
         if (c == null || day == null || !Boolean.TRUE.equals(c.getIsActive())) {
             return BigDecimal.ZERO;
         }
@@ -159,7 +164,7 @@ public final class ContractTerms {
         if (c.getEndDate() != null && day.isAfter(c.getEndDate().toLocalDate())) {
             return BigDecimal.ZERO;
         }
-        if (ContractCalendar.isCloseSeason(day)) {
+        if (ContractCalendar.isCloseSeason(club, day)) {
             return c.getSummerWage();
         }
         return c.getWeeklyWage().add(c.getWeeklyExpenses());

@@ -104,7 +104,7 @@ public class RetainedListScreenTable extends VisTable {
             this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
-        int season = manager.runningSeason(save);
+        int season = manager.runningSeason(save, currentClub);
         RetainedListState listState = manager.retainedListState();
         readAdvice(save, season);
         if (!listState.offersActions()) {
@@ -115,7 +115,7 @@ public class RetainedListScreenTable extends VisTable {
         selected = pickSelected(ending);
 
         VisLabel title = new WrapLabel(LanguageModLoader.format("contracts_retained_list_title",
-                ContractCalendar.seasonName(season + 1)));
+                ContractCalendar.seasonName(currentClub, season + 1)));
         title.setFontScale(UiTheme.fontScale("heading"));
         com.rndmodgames.futtoboru.ui.UiTooltips.term(title, "contracts_retained_list_title"); // QOL-06
         this.add(title).left().row();
@@ -124,7 +124,7 @@ public class RetainedListScreenTable extends VisTable {
 
         // RET-02d header: the deadline, the counts and the money line, all moved by every press
         LocalDate today = save.getGameDate().toLocalDate();
-        LocalDate end = ContractCalendar.seasonEnd(season).toLocalDate();
+        LocalDate end = ContractCalendar.seasonEnd(currentClub, season).toLocalDate();
         VisLabel stateLabel = new WrapLabel(LanguageModLoader.format("retained_open_deadline",
                 ContractManager.formatDate(end), Math.max(0, java.time.temporal.ChronoUnit.DAYS.between(today, end))));
         stateLabel.setColor(UiTheme.color("state.positive"));
@@ -137,7 +137,7 @@ public class RetainedListScreenTable extends VisTable {
         this.add(countsLabel).left().row();
 
         VisLabel bill = new WrapLabel(LanguageModLoader.format("retained_open_bill",
-                Money.format(ContractTerms.wageBill(currentClub, false)), ContractCalendar.seasonName(season + 1),
+                Money.format(ContractTerms.wageBill(currentClub, false)), ContractCalendar.seasonName(currentClub, season + 1),
                 Money.format(RetainedTerms.billAsListStands(currentClub, season))));
         bill.setName("bill-line");
         this.add(bill).left().row();
@@ -210,20 +210,20 @@ public class RetainedListScreenTable extends VisTable {
     private void buildRegister(ContractManager manager, SaveGame save, int season, RetainedListState listState) {
         LocalDate today = save.getGameDate().toLocalDate();
         VisLabel title = new WrapLabel(LanguageModLoader.format("retained_books_title",
-                ContractCalendar.seasonName(season)));
+                ContractCalendar.seasonName(currentClub, season)));
         title.setFontScale(UiTheme.fontScale("heading"));
         this.add(title).left().row();
         this.addSeparator();
         this.row();
 
-        String end = ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate());
+        String end = ContractManager.formatDate(ContractCalendar.seasonEnd(currentClub, season).toLocalDate());
         String banner;
         if (listState == RetainedListState.SETTLED) {
-            banner = LanguageModLoader.format("retained_books_settled", end, ContractCalendar.seasonName(season + 1));
+            banner = LanguageModLoader.format("retained_books_settled", end, ContractCalendar.seasonName(currentClub, season + 1));
         } else {
             banner = LanguageModLoader.format("retained_books_banner", end,
-                    ContractManager.formatDate(ContractCalendar.retainedListOpens(season)),
-                    RetainedListState.daysUntilOpen(season, today), ContractCalendar.seasonName(season + 1));
+                    ContractManager.formatDate(ContractCalendar.retainedListOpens(currentClub, season)),
+                    RetainedListState.daysUntilOpen(currentClub, season, today), ContractCalendar.seasonName(currentClub, season + 1));
         }
         VisTable card = Cards.card(); // a banner card, not a grey line (RETAINED_LIST.md 3.1)
         VisLabel bannerLabel = new WrapLabel(banner);
@@ -287,7 +287,7 @@ public class RetainedListScreenTable extends VisTable {
             int season, RetainedListState listState) {
         VisTable card = Cards.card();
         card.setName("settled-summary");
-        String next = ContractCalendar.seasonName(settled.getSeason());
+        String next = ContractCalendar.seasonName(currentClub, settled.getSeason());
         card.add(PerceptionCard.strong(LanguageModLoader.format("retained_settled_title", next))).left().row();
         settledPart(card, "retained_settled_stayed", settled.getStayed(), "settled-stayed", "state.positive");
         settledPart(card, "retained_settled_left", settled.getLeft(), "settled-left", "state.negative");
@@ -363,7 +363,7 @@ public class RetainedListScreenTable extends VisTable {
     /** RET-01: the weekly wage he asks for next season (his asking wage in next season's band) */
     private BigDecimal asking(ContractManager manager, Player p) {
         SaveGame save = game.getSession().getGame();
-        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save) + 1);
+        ContractBand band = manager.bandOf(currentClub, manager.runningSeason(save, currentClub) + 1);
         return ContractTerms.askingWage(p, band, save.getGameDate().toLocalDate());
     }
 
@@ -403,7 +403,7 @@ public class RetainedListScreenTable extends VisTable {
 
     /** The row's sentence for his state ("Offer ready: 28s a week, 14s in summer. Likely answer: may refuse.") */
     String rowSentence(Player p, PlayerContract c, BigDecimal asking, LocalDate today) {
-        int season = contracts().runningSeason(game.getSession().getGame());
+        int season = contracts().runningSeason(game.getSession().getGame(), currentClub);
         switch (RetainedTerms.stateOf(c)) {
             case DRAFTED:
                 return LanguageModLoader.format("retained_row_drafted", offerTerms(c),
@@ -417,7 +417,7 @@ public class RetainedListScreenTable extends VisTable {
                 return ContractManager.replyLine(p, c); // RET-02e: the replies letter's sentence, word for word
             case NOT_RETAINED:
                 return LanguageModLoader.format("retained_row_not_retained",
-                        ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
+                        ContractManager.formatDate(ContractCalendar.seasonEnd(currentClub, season).toLocalDate()));
             default:
                 RetainedAdvice.Advice a = advice.get(c);
                 return a == null ? text("retained_row_undecided_plain")
@@ -495,7 +495,7 @@ public class RetainedListScreenTable extends VisTable {
                                     manager.release(c);
                                     afterPress(false, LanguageModLoader.format("retained_status_let_go", man,
                                             ContractManager.formatDate(ContractCalendar
-                                                    .seasonEnd(manager.runningSeason(game.getSession().getGame()))
+                                                    .seasonEnd(currentClub, manager.runningSeason(game.getSession().getGame(), currentClub))
                                                     .toLocalDate()),
                                             nextSeason(), nextBill()));
                                 });
@@ -520,12 +520,12 @@ public class RetainedListScreenTable extends VisTable {
     }
 
     private String nextSeason() {
-        return ContractCalendar.seasonName(contracts().runningSeason(game.getSession().getGame()) + 1);
+        return ContractCalendar.seasonName(currentClub, contracts().runningSeason(game.getSession().getGame(), currentClub) + 1);
     }
 
     private String nextBill() {
         return Money.format(RetainedTerms.billAsListStands(currentClub,
-                contracts().runningSeason(game.getSession().getGame())));
+                contracts().runningSeason(game.getSession().getGame(), currentClub)));
     }
 
     private static String lastName(Player p) {
@@ -649,7 +649,7 @@ public class RetainedListScreenTable extends VisTable {
     private String changeLine(PlayerContract c, int season) {
         BigDecimal change = RetainedTerms.weeklyChange(c);
         String bill = Money.format(RetainedTerms.billAsListStands(currentClub, season));
-        String next = ContractCalendar.seasonName(season + 1);
+        String next = ContractCalendar.seasonName(currentClub, season + 1);
         if (change.signum() == 0) {
             return LanguageModLoader.format("retained_terms_same", next, bill);
         }

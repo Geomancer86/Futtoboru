@@ -18,13 +18,26 @@ public enum RetainedListState {
 
     /** @return the state on {@code today} for the engagements of season {@code runningSeason} (1888 = 1888-89) */
     public static RetainedListState of(int runningSeason, LocalDate today) {
+        return of((com.rndmodgames.futtoboru.data.Club) null, runningSeason, today);
+    }
+
+    /** FIX-CAL-COUNTRY: the same for a club's list, on its country's calendar (null = the career's) */
+    public static RetainedListState of(com.rndmodgames.futtoboru.data.Club club, int runningSeason, LocalDate today) {
         if (today == null) {
             return CLOSED;
         }
-        if (today.isAfter(ContractCalendar.seasonEnd(runningSeason).toLocalDate())) {
+        if (today.isAfter(ContractCalendar.seasonEnd(club, runningSeason).toLocalDate())) {
             return SETTLED;
         }
-        return today.isBefore(ContractCalendar.retainedListOpens(runningSeason)) ? CLOSED : OPEN;
+        return today.isBefore(ContractCalendar.retainedListOpens(club, runningSeason)) ? CLOSED : OPEN;
+    }
+
+    /** FIX-CAL-COUNTRY: the days until a club's list opens, on its country's calendar */
+    public static long daysUntilOpen(com.rndmodgames.futtoboru.data.Club club, int runningSeason, LocalDate today) {
+        if (today == null) {
+            return 0;
+        }
+        return Math.max(0, ChronoUnit.DAYS.between(today, ContractCalendar.retainedListOpens(club, runningSeason)));
     }
 
     /** @return true only when the list can be changed: Retain, Release, the offer and Send are drawn */

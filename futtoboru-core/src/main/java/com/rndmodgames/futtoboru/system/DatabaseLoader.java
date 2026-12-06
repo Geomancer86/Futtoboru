@@ -1794,8 +1794,16 @@ public class DatabaseLoader {
 
         // The season's engagement (ids from the data range: they are made at load)
         // ARG-PLAY-1: on the calendar year the engagement is the start day's year (1893 ends 31 December 1893)
-        int contractSeason = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear()
-                && start != null ? start.getYear() : startYear;
+        // FIX-CAL-COUNTRY: on the club's country's calendar (an Irish club in an Argentine 1893 career is in its
+        // 1892-93 engagements on 1 January 1893, to 30 April)
+        String clubCountry = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.countryOf(club);
+        int contractSeason = start == null ? startYear
+                : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear(clubCountry)
+                        ? start.getYear()
+                        : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCalendarYear()
+                                ? com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(clubCountry,
+                                        start.toLocalDate())
+                                : startYear;
         PlayerContract contract = PlayerContractGenerator.generateSeasonContract(player, club, seasonStartDate,
                 contractSeason, band, dataIds, playerRng.fork("contract"));
         if (contract != null) {

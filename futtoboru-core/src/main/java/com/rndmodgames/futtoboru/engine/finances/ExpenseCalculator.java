@@ -119,7 +119,7 @@ public class ExpenseCalculator {
 
         // FIX-ECO: the close season (May-August) costs only what a club paid without football; every draw is still
         // made, so the playing season's figures and the month's stream stay as they were
-        boolean closeSeason = ContractCalendar.isCloseSeason(gameDate.toLocalDate());
+        boolean closeSeason = ContractCalendar.isCloseSeason(club, gameDate.toLocalDate());
         boolean tenant = stadium != null && !stadium.isOwned();
 
         // Calculate each expense category
@@ -354,7 +354,7 @@ public class ExpenseCalculator {
         }
         BigDecimal totalWages = BigDecimal.ZERO;
         for (PlayerContract contract : club.getPlayerContracts()) {
-            totalWages = totalWages.add(ContractTerms.weeklyPay(contract, gameDate.toLocalDate()));
+            totalWages = totalWages.add(ContractTerms.weeklyPay(club, contract, gameDate.toLocalDate()));
         }
         return totalWages.setScale(2, RoundingMode.HALF_UP);
     }

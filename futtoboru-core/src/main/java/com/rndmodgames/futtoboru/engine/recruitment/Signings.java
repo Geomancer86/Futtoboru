@@ -582,9 +582,9 @@ public final class Signings {
         c.setId(game.getIdAllocator().nextId());
         c.setPlayerId(p.getId());
         c.setClubId(club.getId());
-        c.setSeason(season);
+        c.setSeason(ContractCalendar.contractSeason(club, season, day)); // FIX-CAL-COUNTRY
         c.setStartDate(now);
-        c.setEndDate(ContractCalendar.seasonEnd(season));
+        c.setEndDate(ContractCalendar.seasonEnd(club, c.getSeason()));
         c.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(now, c.getEndDate())));
         if (o.isPaid()) {
             c.setContractType(o.isSemiProfessional() ? ContractType.SEMI_PROFESSIONAL : ContractType.PROFESSIONAL);
