@@ -178,7 +178,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/discipline/HealthRumours.java` | 42, 59 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/discipline/RuleBook.java` | 31, 47, 49, 57, 59, 65, 292, 294 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/discipline/Temperament.java` | 15, 19, 21 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/AmateurExpenses.java` | 29, 36, 38, 40, 42, 45, 48 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/AmateurExpenses.java` | 30, 37, 39, 41, 43, 46, 49 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Committee.java` | 30, 47, 54, 56, 58, 61, 68, 71, 117 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Council.java` | 18, 27, 34, 36, 38, 40, 42, 46 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/era/Delegate.java` | 37, 57, 59 |
