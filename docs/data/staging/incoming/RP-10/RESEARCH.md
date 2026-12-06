@@ -25,3 +25,17 @@ Exceptions (1965): Deportivo Italiano (table 12W 9D, rows 11W 10D) and Central C
 after a 10-point deduction; rows 13/9/22, GF 62). All other 21 clubs reproduce. Dates: the page prints a date only for the
 first match of a block (Saturday) and for the last (Sunday/Monday); the other rows are left undated, nothing inferred.
 Results are read through a page-summarising fetch tool, not verbatim text; 506 rows, 11 per fecha throughout.
+
+## 1966
+**Pool (22)**: the 1965 list minus Colon and Quilmes (promoted) plus club-almirante-brown (up from Primera C):
+all-boys, club-almagro, club-almirante-brown, argentino-de-quilmes, arsenal-de-sarandi, central-cordoba-rosario,
+club-atletico-defensores-de-belgrano, deportivo-espanol-buenos-aires, deportivo-italiano-buenos-aires, club-deportivo-moron,
+sportivo-dock-sud, club-el-porvenir, excursionistas-buenos-aires, club-atletico-los-andes, nueva-chicago,
+club-atletico-san-telmo, club-atletico-sarmiento-junin, talleres-remedios-de-escalada, club-atletico-temperley,
+club-atletico-tigre, club-atletico-union-santa-fe, villa-dalmine. The page intro says 24 clubs; its list, table and infobox
+show 22 (used). Union champions (promoted). Promotion text is inconsistent: prose says Deportivo Espanol took the second
+place via the Torneo Reducido; the "Ascensos y descensos" section lists Colon and Quilmes (the 1965 pair). The Torneo
+Reducido matches are printed on the page but not staged (no rows beyond the 42 fechas). No relegation to Primera C.
+Table: 22 rows, results 462 (11 per fecha, 42 fechas). 20 clubs reproduce; Tigre and Central Cordoba (R) differ by exactly
+the fecha 20 result CC 0-1 Tigre (re-read: printed 0-1; the table fits 0-0): table_exceptions_RP-10.json.
+Dates as in 1965 (printed for the first match of a date block only).

@@ -14,5 +14,13 @@
     "clubs": ["central-cordoba-rosario"],
     "reason": "The printed table gives Central Cordoba (Rosario) 13 won 8 drawn 23 lost, goals 68-89, 24 points (after a 10-point deduction per the page footnote); the printed results give 13 won 9 drawn 22 lost, goals 62-89 (35 points before the deduction, 25 after). Every opponent's row reproduces, so the printed table or one result of the page is wrong; kept as printed.",
     "sources": ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"]
+  },
+  {
+    "kind": "conflict",
+    "season": "1966",
+    "competition": "argentine-primera-b",
+    "clubs": ["club-atletico-tigre", "central-cordoba-rosario"],
+    "reason": "The printed fecha 20 result Central Cordoba (R) 0-1 Tigre (23 Jul 1966, no footnote, re-read twice) gives Tigre 18 won 8 drawn, 57 goals for (43+1 points) and Central Cordoba 12 won 9 drawn 21 lost, 55 against; the printed table has Tigre 17/9/16, 56-55, 43 points and Central Cordoba 12/10/20, 43-54, 34 points, which is what a 0-0 would give. Every other club reproduces. Kept as printed.",
+    "sources": ["https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"]
   }
 ]
