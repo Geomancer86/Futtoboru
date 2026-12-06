@@ -1,0 +1,81 @@
+[
+  {
+    "id": "estrella-guayaquil",
+    "name": "Estrella",
+    "fullName": "Estrella (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945"
+    ],
+    "notes": "R-871: printed \"Estrella\" in the 1943 and 1945 Guayaquil amateur championships (1943 fifth, 1945 tenth and relegated to Serie B). Page prints no link: not merged with any other club."
+  },
+  {
+    "id": "california-guayaquil",
+    "name": "California",
+    "fullName": "California (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943"
+    ],
+    "notes": "R-871: printed \"California\"; promoted to the first division after 1943, ninth in 1945 and relegated to Serie B. The page prints a Guayaquil flag, no link."
+  },
+  {
+    "id": "huancavilca-guayaquil",
+    "name": "Huancavilca",
+    "fullName": "Huancavilca (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945"
+    ],
+    "notes": "R-871: printed \"Huancavilca\", eleventh in the 1945 Guayaquil amateur championship, relegated to Serie B. The page prints a Guayaquil flag, no link."
+  },
+  {
+    "id": "atletico-ilimani-la-paz",
+    "name": "Atletico Ilimani",
+    "fullName": "Atletico Ilimani (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"Atletico Ilimani\", second in Serie A of the 1941 La Paz league. Not merged with any other club."
+  },
+  {
+    "id": "san-carlos-la-paz",
+    "name": "San Carlos",
+    "fullName": "San Carlos (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"San Carlos\", last of Serie A in the 1941 La Paz league. Not merged with San Calixto or any other club."
+  },
+  {
+    "id": "san-jose-la-paz",
+    "name": "San Jose",
+    "fullName": "San Jose (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"San Jose\", second in Serie B of the 1941 La Paz league. Not merged with club-san-jose-oruro (Oruro)."
+  },
+  {
+    "id": "liceo-la-paz",
+    "name": "Liceo La Paz",
+    "fullName": "Liceo La Paz",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"Liceo La Paz\", last of Serie B in the 1941 La Paz league."
+  }
+]

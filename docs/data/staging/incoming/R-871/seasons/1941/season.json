@@ -1,0 +1,321 @@
+{
+  "id": "1941",
+  "name": "1941 Season",
+  "description": "Staged pack for the 1941 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1941-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru41.html",
+    "https://www.rsssf.org/tablesa/arg41.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru41.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru41.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru41.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg41.html",
+          "notes": "First match printed 1941-03-30. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-15",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg41.html",
+          "notes": "Last match printed within 1941: 1941-11-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg41.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-09",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1941.htm",
+          "notes": "First match printed 1941-03-09 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "11-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1941.htm",
+          "notes": "Last match printed 1941-11-23 within the year (latest of the editions; some matches may fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1941.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1941, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1941",
+      "competition": "uruguayan-primera-division",
+      "name": "1941 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "rampla-juniors-montevideo",
+        "central-football-club-montevideo",
+        "sud-america-montevideo",
+        "racing-club-montevideo",
+        "ca-river-plate-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "defensor-montevideo",
+        "bella-vista-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru41.html"
+      ],
+      "notes": "R-864: 11 clubs, 22 rounds with a bye each round; 109 of 110 matches staged, undated; Nacional champions with 20 wins; Bella Vista relegated. Round 18 prints Sud America 1-0 Sud America (a team against itself), not staged; the table fits Sud America 1-0 Liverpool (exception filed)."
+    },
+    {
+      "id": "argentine-primera-division-1941",
+      "competition": "argentine-primera-division",
+      "name": "1941 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "newells-old-boys",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "club-atletico-huracan",
+        "racing-club-avellaneda",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "club-atletico-tigre",
+        "club-atletico-atlanta",
+        "gimnasia-y-esgrima-la-plata",
+        "platense",
+        "club-atletico-lanus",
+        "banfield-athletic-club",
+        "rosario-central"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg41.html"
+      ],
+      "notes": "R-864: 241 rows (240 scheduled + one replay of the abandoned Rosario Central v Boca Juniors match), champions River Plate, 16 clubs, 30 rounds; Banfield was suspended 60 days for bribery after round 10 and had 2 points deducted per match (printed footnote), Rosario Central relegated. Table equals the rows for every club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1941",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1941 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "madureira-esporte-clube",
+        "bangu-athletic-club",
+        "america-football-club-rio",
+        "canto-do-rio-niteroi",
+        "sao-cristovao-rio",
+        "bonsucesso-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1941.htm"
+      ],
+      "notes": "R-867: 10 clubs in the printed table, 120 rows (0 without goals: awards, void or annulled, see the row notes); first in the table fluminense-football-club. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1941",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1941 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "sao-paulo-futebol-clube",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "sao-paulo-railway-fc-sao-paulo",
+        "hespanha-sao-paulo",
+        "portuguesa-santista-santos",
+        "club-athletico-ypiranga-sao-paulo",
+        "juventus-sao-paulo",
+        "comercial-fc-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1941.htm"
+      ],
+      "notes": "R-867: 11 clubs in the printed table, 110 rows (0 without goals: awards, void or annulled, see the row notes); first in the table sport-club-corinthians-paulista. Rows or table differences are filed in table_exceptions."
+    },
+    {
+      "id": "la-paz-football-association-championship-1941",
+      "competition": "la-paz-football-association-championship",
+      "name": "1941 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "bolivar-la-paz",
+        "atletico-ilimani-la-paz",
+        "the-strongest",
+        "san-carlos-la-paz",
+        "ferroviario-la-paz",
+        "san-jose-la-paz",
+        "atletico-la-paz",
+        "liceo-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/bol41.html",
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-871: 8 clubs in two series of 4 (Serie A: Bolivar, Atletico Ilimani, The Strongest, San Carlos; Serie B: Ferroviario, San Jose, Atletico La Paz, Liceo La Paz), 3 matches each, started 21 Sep 1941; RSSSF bol41 (based on es Wikipedia, column headings not printed). The series winners met in a championship playoff on 18 Jan 1942: Bolivar 4-1 Ferroviario (results_1941_bolivia_playoff.csv); RSSSF boldeptchamp and es Wikipedia list Bolivar champions, Ferroviario runners-up. Serie B: San Jose and Atletico La Paz print only played and points. No other matches printed. The table CSV holds both series (positions 1-4 each, series in the note)."
+    },
+    {
+      "id": "venezuelan-primera-division-1941",
+      "competition": "venezuelan-primera-division",
+      "name": "1941 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "litoral-osp-la-guaira",
+        "dos-caminos-sport-club-caracas",
+        "deportivo-espanol-venezuela",
+        "union-sport-club-caracas",
+        "loyola-sport-club-caracas",
+        "deportivo-venezuela-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1941_(Venezuela)"
+      ],
+      "notes": "R-871: 21st edition, amateur era, 6 clubs. Litoral OSP champions (first title; also won the Copa Venezuela in 1941), Dos Caminos runners-up, defending champions Union Sport Club; Deportivo Espanol (the only colony club) led early and was passed by Litoral and Dos Caminos in the last matches. No table or results printed."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1941",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1941 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "panama-guayaquil-amateur",
+        "9-de-octubre-guayaquil",
+        "italia-guayaquil",
+        "guayaquil-sc-guayaquil",
+        "patria-guayaquil",
+        "norteamerica-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1941",
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-871: 6 clubs, single round-robin of 5 rounds, 16 Nov-14 Dec 1941 (infobox); Panama champions on goal difference (both on 8 points), 9 de Octubre runners-up, Italia third, Guayaquil Sport fourth; no relegation (the infobox names Barcelona promoted). The page prints \"Guayaquil Sport\" in the table and rows; staged as guayaquil-sc-guayaquil, the club the same page family prints as \"Guayaquil SC\" (1943 champion list). 15 rows, no dates printed; the table differs from the rows for 3 clubs (exception filed). The infobox says 87 goals, the scores add up to 87."
+    }
+  ]
+}
