@@ -2658,6 +2658,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // members: newcomers join, movers change division, clubs gone leave; no edition for the season: nothing changes
         com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
                 league, startYear, currentDate, Futtoboru.randomOf(game));
+        // LD-11: a detail change asked for this league in a running game applies now, before the LD-10 crossing
+        com.rndmodgames.futtoboru.engine.foreign.DetailChanges.atRollover(currentGame, league, startYear,
+                Futtoboru.randomOf(game), currentDate.toLocalDate());
         // LD-10: a club promoted or relegated into a level of other detail changes with it (all Full: nothing)
         com.rndmodgames.futtoboru.engine.foreign.DetailCrossing.atRollover(currentGame, league, startYear,
                 Futtoboru.randomOf(game), currentDate.toLocalDate());
