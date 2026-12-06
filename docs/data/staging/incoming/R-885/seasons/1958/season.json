@@ -1,0 +1,295 @@
+{
+  "id": "1958",
+  "name": "1958 Season",
+  "description": "Staged pack for the 1958 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1958-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru58.html",
+    "https://www.rsssf.org/tablesa/arg58.html"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile",
+    "peru"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru58.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru58.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru58.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-23",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg58.html",
+          "notes": "First match printed 1958-03-23. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg58.html",
+          "notes": "Last match printed within 1958: 1958-12-28 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg58.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-25",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1958.htm",
+          "notes": "First match printed 1958-05-25 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1958.htm",
+          "notes": "Last match printed 1958-12-27 within the year (latest of the editions; later matches, if any, fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1958.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1958.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile58.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile58.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile58.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958",
+          "notes": "No match date printed on the page; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
+        ],
+        "notes": "No round or date per match on the page."
+      },
+      "notes": "Calendar-year season: label 1958, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1958",
+      "competition": "uruguayan-primera-division",
+      "name": "1958 Uruguayan Primera Division",
+      "participants": [
+        "centro-atletico-fenix",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru58.html"
+      ],
+      "notes": "R-879: 10 clubs, 18 rounds, 90 matches, undated; Penarol champions; Fenix relegated. Table equals the rows. Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1958",
+      "competition": "argentine-primera-division",
+      "name": "1958 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "boca-juniors",
+        "central-cordoba-rosario",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "club-atletico-tigre",
+        "estudiantes-la-plata",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg58.html"
+      ],
+      "notes": "R-879: 16 clubs, 30 rounds, 240 rows (one River Plate v Huracan row not played, no goals; three matches abandoned with the score standing); Racing Club champions; Boca Juniors beat San Lorenzo in a two-leg playoff for second place (April 1959, in the playoff file); Tigre relegated. Table counts the unplayed match for River Plate and Huracan (exception filed). New: club central-cordoba-rosario (existing record) enters."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1958",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1958 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "fluminense-football-club",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "portuguesa-rio",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube",
+        "canto-do-rio-niteroi",
+        "bonsucesso-rio",
+        "olaria-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1958.htm"
+      ],
+      "notes": "R-877: 12 clubs, 132 rows (1958-07-13 to 1959-01-17); 6 play-off rows in the playoff file; vasco-da-gama champions."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1958",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1958 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "santos-futebol-clube",
+        "sao-paulo-futebol-clube",
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "xv-de-novembro-piracicaba",
+        "portuguesa-sao-paulo",
+        "esporte-clube-noroeste",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "ec-taubate",
+        "sao-paulo-railway-fc-sao-paulo",
+        "associacao-ferroviaria-de-esportes",
+        "portuguesa-santista-santos",
+        "america-fc-sao-jose-do-rio-preto",
+        "ponte-preta-campinas",
+        "juventus-sao-paulo",
+        "guarani-campinas",
+        "comercial-futebol-clube-ribeirao-preto",
+        "xv-de-novembro-jau",
+        "jabaquara-atletico-clube-santos",
+        "club-athletico-ypiranga-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1958.htm"
+      ],
+      "notes": "R-877: 20 clubs, 380 rows (1958-05-25 to 1958-12-20); santos-futebol-clube champions. 20 clubs, one double round (380 rows); Ypiranga relegated. Comercial is read as the Ribeirao Preto club and America-SP as the Sao Jose do Rio Preto club (pt Wikipedia 1958 participants links); Nacional-SP is Nacional Atletico Clube (Sao Paulo) per the same page."
+    },
+    {
+      "id": "chilean-primera-division-1958",
+      "competition": "chilean-primera-division",
+      "name": "1958 Primera Division (Chile)",
+      "participants": [
+        "santiago-wanderers",
+        "colo-colo",
+        "deportes-la-serena",
+        "palestino",
+        "universidad-de-chile",
+        "universidad-catolica",
+        "club-deportivo-ferrobadminton",
+        "everton-vina-del-mar",
+        "cd-ohiggins",
+        "union-espanola",
+        "audax-italiano",
+        "green-cross-santiago",
+        "rangers-talca",
+        "magallanes"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile58.html"
+      ],
+      "notes": "R-882: 14 clubs, 26 rounds, 182 rows, no dates; table equals the rows for all 14 clubs; santiago-wanderers champions on 34 points (Colo Colo and La Serena 33); Green Cross relegated on the 1956-58 average; Ferrobadminton not relegated (the page's rule: it competed in the first championship, 1933). La Serena = existing deportes-la-serena."
+    },
+    {
+      "id": "peruvian-primera-division-1958",
+      "competition": "peruvian-primera-division",
+      "name": "1958 Peruvian Primera Division",
+      "participants": [
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "atletico-chalaco",
+        "universitario-de-deportes",
+        "mariscal-castilla",
+        "centro-iqueno-lima",
+        "alianza-lima",
+        "sporting-cristal",
+        "ciclista-lima",
+        "mariscal-sucre-fc"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958"
+      ],
+      "notes": "R-885: 10 clubs, 90 first-stage matches from the results grid; first-stage table staged; 2-1-0 fits; Sport Boys, Deportivo Municipal and Alianza Lima goals differ from the rows (exception). Two liguillas of 22-game cumulative tables, not staged (matches not printed): Sport Boys champions (26 points); Mariscal Sucre last in the relegation liguilla and relegated. Mariscal Castilla new club."
+    }
+  ]
+}
