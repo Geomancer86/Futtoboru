@@ -203,7 +203,7 @@ public final class Words {
                 if (fit) {
                     close(p, WordPromise.BROKEN, today);
                     com.rndmodgames.futtoboru.engine.career.DressingRoom.promise(
-                            com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club), false,
+                            com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club), false,
                             today.toLocalDate());
                     Spirits.shift(man, BROKEN_LOSS);
                     if (messages != null && TeamSheets.isManaged(club, game)) {
@@ -216,7 +216,7 @@ public final class Words {
         if (seen >= p.getMatches()) {
             close(p, WordPromise.KEPT, today);
             com.rndmodgames.futtoboru.engine.career.DressingRoom.promise(
-                    com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club), true,
+                    com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club), true,
                     today.toLocalDate());
             Spirits.shift(man, KEPT_GAIN);
         }

@@ -415,7 +415,7 @@ public final class DisciplineCases {
             default -> Spirits.shift(p, rules.get("accept-gain"));
         }
         com.rndmodgames.futtoboru.engine.career.DressingRoom.discipline(
-                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club), a, c.isRepeat(),
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club), a, c.isRepeat(),
                 today.toLocalDate()); // CAREER-08: fair or harsh, in his men's eyes
         if (!TeamSheets.isManaged(club, game) || messages == null) {
             return null;

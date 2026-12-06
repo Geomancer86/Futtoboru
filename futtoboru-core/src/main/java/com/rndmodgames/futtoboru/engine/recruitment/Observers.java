@@ -85,7 +85,7 @@ public final class Observers {
         if (game == null || club == null) {
             return out;
         }
-        Person secretary = StaffRoles.secretaryOf(game, club);
+        Person secretary = StaffRoles.topPostOf(game, club);
         if (secretary != null && secretary.getId() != null && secretary.getJudgement() != null) {
             out.add(new Observer(personKey(secretary), SECRETARY, fullName(secretary), secretary.getJudgement()));
         }

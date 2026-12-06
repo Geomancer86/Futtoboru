@@ -216,7 +216,7 @@ public final class PressRelations {
         double[] move = rules.move(statement);
         PressBook book = c.press();
         PressBook.Entry e = book.entry(paper.id());
-        Person secretary = StaffRoles.secretaryOf(game, club);
+        Person secretary = StaffRoles.topPostOf(game, club);
         double factor = CraftEffects.pressFactor(secretary, move[0]);
         int delta = (int) Math.round(move[0] * attention(club, rules) * factor);
         if (game != null && secretary == game.getOwner()) {

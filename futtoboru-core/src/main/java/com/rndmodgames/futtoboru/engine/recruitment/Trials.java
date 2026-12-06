@@ -243,7 +243,7 @@ public final class Trials {
         String who = person != null ? ((person.getName() == null ? "" : person.getName()) + " "
                 + (person.getLastname() == null ? "" : person.getLastname())).trim() : "?";
         List<String> judges = new ArrayList<>();
-        if (StaffRoles.secretaryOf(game, club) != null) {
+        if (StaffRoles.topPostOf(game, club) != null) {
             judges.add(LanguageModLoader.getValue("trial_judge_secretary"));
         }
         if (StaffRoles.trainerOf(game, club) != null) {

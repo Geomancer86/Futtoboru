@@ -408,7 +408,7 @@ public final class ContractTerms {
     public static Odds odds(SaveGame g, Club club, Player p, PlayerContract c, BigDecimal asking, LocalDate day) {
         Odds base = odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
                 standingOf(g, club, p, day));
-        Person secretary = StaffRoles.secretaryOf(g, club);
+        Person secretary = StaffRoles.topPostOf(g, club);
         return withRoom(withHand(base, secretary), secretary);
     }
 

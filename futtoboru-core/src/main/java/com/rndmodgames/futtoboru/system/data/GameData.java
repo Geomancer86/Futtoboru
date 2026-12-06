@@ -371,7 +371,7 @@ public class GameData {
                 "proposer", "enum:power_holder", "notes", "str");
         spec("ladder_post", "id", "enum:ladder_post!", "name", "str!", "coveredBy", "enum:ladder_post", "notes", "str");
         spec("ladder_country", "country", "ref:country!", "rungs", "list:ladder_step!", "posts", "list:ladder_step",
-                "labels", "list:ladder_label!", "clubs", "list:ladder_club", "notes", "str");
+                "labels", "list:ladder_label!", "clubs", "list:ladder_club", "bodies", "list:ladder_step", "notes", "str");
         // MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
         spec("ladder_club", "club", "ref:club!", "rungs", "list:ladder_step!", "select", "enum:power_holder",
                 "notes", "str");

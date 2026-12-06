@@ -340,7 +340,7 @@ public final class GameInvariants {
             String w = where + " " + c.getName();
             check(c.getStadium() != null, w, "no ground");
             // D36-9b: the player is his own club's secretary (never stored)
-            Object sec = com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, c);
+            Object sec = com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, c);
             check(sec != null || advertised.contains(c.getId()), w, "no secretary and the post is not advertised");
             check(c.getPlayers().size() >= TeamShape.SLOTS, w, "only " + c.getPlayers().size() + " registered men");
         }

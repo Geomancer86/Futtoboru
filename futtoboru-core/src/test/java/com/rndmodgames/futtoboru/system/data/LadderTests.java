@@ -92,6 +92,19 @@ class LadderTests {
     }
 
     @Test
+    void bodiesByCountryAndDate() {
+        Ladder l = shipped();
+        assertEquals("members-committee", l.bodyAt("england", LocalDate.of(1888, 9, 8)));
+        assertEquals("board", l.bodyAt("england", LocalDate.of(1900, 1, 1)));
+        assertEquals("comision-directiva", l.bodyAt("argentina", LocalDate.of(1893, 4, 1)));
+        assertNull(l.bodyAt("england", LocalDate.of(1860, 1, 1)), "before the first body");
+        assertNull(l.bodyAt("italy", LocalDate.of(1965, 1, 1)), "no row yet");
+        String bad = LADDER.replace("\"labels\": [", "\"bodies\": [{\"of\": \"soviet\", \"from\": \"1891\","
+                + " \"confidence\": \"placeholder\", \"sources\": []}], \"labels\": [");
+        assertTrue(shippedWith(bad).getReport().errorsText().contains("`soviet` is not one of"));
+    }
+
+    @Test
     void labelsPerCountryAndDate() {
         Ladder l = shipped();
         assertEquals("Secretary-manager", l.label("england", "secretary-manager", LocalDate.of(1890, 1, 1)));

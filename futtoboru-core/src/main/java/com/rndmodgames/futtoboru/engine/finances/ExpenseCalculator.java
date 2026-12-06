@@ -208,12 +208,12 @@ public class ExpenseCalculator {
     }
     
     /**
-     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#secretaryOf}: the player at his own club,
+     * BUG-10: the week's salary of the club's secretary ({@link StaffRoles#topPostOf}: the player at his own club,
      * an AI club's secretary), {@code wage} ({@code secretary-wage}, CAL-01e) times the club's overhead share;
      * nothing while the post is empty (the day after a dismissal).
      */
     static BigDecimal secretaryWage(SaveGame save, Club club, BigDecimal share, BigDecimal wage) {
-        if (save == null || club == null || StaffRoles.secretaryOf(save, club) == null) {
+        if (save == null || club == null || StaffRoles.topPostOf(save, club) == null) {
             return BigDecimal.ZERO;
         }
         return scaled(wage, share);

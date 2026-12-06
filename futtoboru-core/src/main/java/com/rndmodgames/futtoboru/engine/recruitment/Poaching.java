@@ -58,7 +58,7 @@ public final class Poaching {
     static final double AI_APPROACH_A_WEEK = 0.03;
     /** a settled approach between AI clubs is kept this long (a consented move reads its terms) */
     static final int PRUNE_DAYS = 40;
-    static final int ANSWER_DAYS = 7;
+    public static final int ANSWER_DAYS = 7;
     /** the rival offers his wage times 1.15 to 1.5 */
     static final double RAISE_MIN = 1.15;
     static final double RAISE_SPAN = 0.35;
@@ -576,9 +576,17 @@ public final class Poaching {
                             : LanguageModLoader.getValue("fee_refused_body");
                 }
             }
+            int offeredInHis = TransferMoney.pence(rival, own, a.getOfferedPence()); // TRF-09: in his money
+            double chance = goes(a, offeredInHis, current);
+            String abroadWhy = null;
+            if (feeWhy == null && TransferGates.crossBorder(own, rival)) {
+                // TRF-11: abroad, the man weighs language and distance as well as the wage (no extra draw)
+                ForeignAnswer.Answer fa = ForeignAnswer.of(p, rival, own, offeredInHis, keep(a, current), today);
+                chance = fa.weigh(chance);
+                abroadWhy = fa.why();
+            }
             boolean go = feeWhy == null
-                    && root.fork("recruit:poach:answer:" + a.getId()).nextDouble()
-                    < goes(a, TransferMoney.pence(rival, own, a.getOfferedPence()), current); // TRF-09: in his money
+                    && root.fork("recruit:poach:answer:" + a.getId()).nextDouble() < chance;
             if (go && !Shortlists.isHuman(game, own) && !canLose(own, p)) {
                 go = false; // an AI club never falls under eleven men or a side it can field
             }
@@ -625,10 +633,121 @@ public final class Poaching {
                     body += " " + share;
                 }
             }
+            if (abroadWhy != null) {
+                body += " " + abroadWhy; // TRF-11: why he went abroad, or would not
+            }
             if (Shortlists.isHuman(game, own)) {
                 Signings.post(game, own, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name), body);
+            } else if (Shortlists.isHuman(game, rival)) {
+                // TRF-11: the player's own approach abroad: the answer comes to the buyer
+                Signings.post(game, rival, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name),
+                        LanguageModLoader.format(go ? "trf11_bought_left" : "trf11_bought_stayed", name,
+                                rival.getName(), own.getName()) + (feeWhy != null ? " " + feeWhy : "")
+                                + (abroadWhy != null ? " " + abroadWhy : ""));
             }
         }
+    }
+
+    /** @return what he keeps by staying: his wage, or his club's counter-offer above it */
+    static int keep(Approach a, int currentPence) {
+        return a.getCounterPence() != null ? Math.max(a.getCounterPence(), currentPence) : currentPence;
+    }
+
+    // ------------------------------------------------------------------------------------------------ TRF-11 abroad
+
+    /** TRF-11: the result of the player's own approach abroad */
+    public static final String ABROAD_SENT = "abroad-sent";
+    public static final String ABROAD_REFUSED = "abroad-refused";
+    public static final String ABROAD_BUSY = "abroad-busy";
+    public static final String ABROAD_CANNOT_PAY = "abroad-cannot-pay";
+
+    /** TRF-11: one man the player's club may approach abroad, with his club and the gates' and his answer's lines. */
+    public record AbroadMan(Player man, Club club, String country, ForeignAnswer.Answer answer) {
+    }
+
+    /**
+     * TRF-11 (TRANSFERS_ABROAD 8, Q9): the men of clubs in other countries the club may approach: professionals his
+     * club could spare, not lent, not pending, not already approached, and only where the three gates pass on the day
+     * (residency, TRF-12, inside the entry gate). Best first by the club's own judges; at most {@code limit}.
+     */
+    public static List<AbroadMan> abroad(SaveGame game, Club mine, LocalDate day, RandomSource root, int limit) {
+        List<AbroadMan> out = new ArrayList<>();
+        if (game == null || mine == null || mine.getId() == null || day == null) {
+            return out;
+        }
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)) {
+                continue;
+            }
+            for (Player p : club.getPlayers()) {
+                if (approachable(game, club, p) && TransferGates.allowed(p, club, mine, day)) {
+                    int wage = ContractBand.shillings(club.getContractForPlayer(p.getId()).getWeeklyWage());
+                    int offer = (int) Math.ceil(Math.max(1, wage) * RAISE_MIN) * 12;
+                    out.add(new AbroadMan(p, club, ContractCalendar.countryOf(club),
+                            ForeignAnswer.of(p, mine, club, offer, Math.max(12, wage * 12), day)));
+                }
+            }
+        }
+        ClubJudges judges = ClubJudges.of(game, mine, root);
+        out.sort(Comparator.comparingDouble((AbroadMan m) -> -judges.ability(m.man()))
+                .thenComparing(m -> m.man().getId()));
+        return out.size() > limit ? new ArrayList<>(out.subList(0, limit)) : out;
+    }
+
+    /**
+     * TRF-11 (D31): the player's club approaches a man abroad by the same approach AI clubs make: his wage times
+     * {@link #RAISE_MIN} in our money, a fee from 1893, the gates checked first; his club answers at once
+     * ({@link #answerAsClub}), the man on the day ({@link #resolve}, the answer letter to us).
+     *
+     * @return {@link #ABROAD_SENT}, {@link #ABROAD_REFUSED} (his club will not sell), {@link #ABROAD_BUSY},
+     *         {@link #ABROAD_CANNOT_PAY}, a gate's why line, or {@link Signings#GONE}
+     */
+    public static String approachAbroad(SaveGame game, Club mine, Club own, Player p, LocalDateTime now,
+            RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        if (game == null || mine == null || own == null || p == null || !TransferGates.crossBorder(own, mine)
+                || !approachable(game, own, p)) {
+            return Signings.GONE;
+        }
+        String why = TransferGates.refusal(p, own, mine, day);
+        if (why != null) {
+            return why;
+        }
+        if (rivalBusy(game, mine)) {
+            return ABROAD_BUSY;
+        }
+        int wage = ContractBand.shillings(own.getContractForPlayer(p.getId()).getWeeklyWage());
+        int offered = TransferMoney.shillings(own, mine, (int) Math.ceil(Math.max(1, wage) * RAISE_MIN));
+        if (!canPay(game, mine, offered, day)) {
+            return ABROAD_CANNOT_PAY;
+        }
+        Integer fee = fee(game, mine, own, p, offered * 12, day, root);
+        if (fee != null && fee < 0) {
+            return ABROAD_CANNOT_PAY;
+        }
+        Approach a = make(game, mine, own, p, offered * 12, now, fee);
+        answerAsClub(game, a, own, p, now);
+        return a.isOpen() || Approach.LEFT.equals(a.getStatus()) ? ABROAD_SENT : ABROAD_REFUSED;
+    }
+
+    /** TRF-11: the result of {@link #approachAbroad} in words */
+    public static String abroadAnswer(String result, String name, LocalDate due) {
+        if (ABROAD_SENT.equals(result)) {
+            return LanguageModLoader.format("trf11_result_sent", name, GameFormat.mediumDate(due));
+        }
+        if (ABROAD_REFUSED.equals(result)) {
+            return LanguageModLoader.format("trf11_result_refused", name);
+        }
+        if (ABROAD_BUSY.equals(result)) {
+            return LanguageModLoader.getValue("trf11_result_busy");
+        }
+        if (ABROAD_CANNOT_PAY.equals(result)) {
+            return LanguageModLoader.format("trf11_result_cannot_pay", name);
+        }
+        if (Signings.GONE.equals(result)) {
+            return LanguageModLoader.getValue("poach_counter_result_gone");
+        }
+        return result; // a gate's why line
     }
 
     /**

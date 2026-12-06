@@ -125,7 +125,10 @@ public final class SecretaryMoves {
                     || rank(game, other) >= rank) {
                 continue;
             }
-            Person man = staff.getPersonById(other.getStaffId(post.getId()));
+            // MGR-03b: for a top post, the other club's top post (its secretary, a legacy secretary-manager too)
+            Person man = com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(post)
+                    ? com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, other)
+                    : staff.getPersonById(other.getStaffId(post.getId()));
             if (man == null || man == owner || man.getId() == null || !other.getId().equals(man.getCurrentClubId())
                     || Committee.hasDismissed(club, man.getId())) {
                 continue;

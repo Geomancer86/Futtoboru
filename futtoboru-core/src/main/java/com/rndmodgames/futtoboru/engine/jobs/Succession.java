@@ -253,6 +253,10 @@ public final class Succession {
         man.setPredecessorId(old.getId());
         man.setPreviousClubId(old.getPreviousClubId());
         man.setCurrentClubId(club != null ? club.getId() : null);
+        if (club != null) {
+            // MGR-03b: he takes the top post under the club's rung today
+            man.setContractTitle(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(game, club));
+        }
         int fame = successful ? legacyFame(old) : 0;
         if (fame > 0) {
             int made = SecretaryFame.move(man, fame);
@@ -295,8 +299,9 @@ public final class Succession {
         LocalDateTime today = game.getGameDate();
         Person owner = game.getOwner();
         for (Person p : new ArrayList<>(game.getAllPersons())) {
-            if (p != null && p != owner && p.getId() != null && !p.isRetired() && p.getPrimaryProfession() != null
-                    && Profession.SECRETARY.equals(p.getPrimaryProfession().getDataId())) {
+            // MGR-03b: every top post's man (a secretary, a legacy secretary-manager) by the same age rule
+            if (p != null && p != owner && p.getId() != null && !p.isRetired()
+                    && com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(p.getPrimaryProfession())) {
                 retireAi(game, p, today, root, staff);
             }
         }
