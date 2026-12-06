@@ -14,3 +14,8 @@ Notes:
 - Clubs: reused existing staged ids where the club is the same continuous side: `tsv-1860-muenchen`, `borussia-dortmund`, `fc-bayern-muenchen`, `werder-bremen`, `1-fc-koeln`, `1-fc-nuernberg`, `eintracht-frankfurt`, `msv-duisburg` (the Meidericher SV of the staged record, renamed 1967), `hamburger-sv`, `eintracht-braunschweig`, `vfb-stuttgart`, `hannover-96`, `borussia-monchengladbach`, `fc-schalke-04`, `1-fc-kaiserslautern`, `karlsruher-sc`. These staged records carry country `germany`; not changed here. New `-1965` ids with country `germany` (D73: club records keep the modern country; first written as west-germany, changed before commit): `borussia-neunkirchen-1965`, `tasmania-berlin-1965` (not merged with `bfc-tasmania-1890`). Grounds are in the club notes (no city field).
 - Competition `bundesliga` (level 1, country `germany`), edition `bundesliga-1965-66` in `seasons/1965-66/season.json`, which is a copy of the current top-level file with the edition and the country `west-germany` added; at fold the top-level file keeps its content, so copy the edition and the country by hand (as RP-19a). Participants include 16 existing ids whose clubs have country `germany`; only the season-level countries list names `west-germany` (the state on the date).
 - `table_exceptions_RP-19d.json` is an empty list.
+
+## Fold (RP-19d, 2026-12-06)
+- `incoming/RP-19d/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

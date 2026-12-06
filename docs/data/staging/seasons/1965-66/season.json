@@ -16,7 +16,8 @@
     "spain",
     "france",
     "netherlands",
-    "portugal"
+    "portugal",
+    "west-germany"
   ],
   "editions": [
     {
@@ -1150,6 +1151,35 @@
         "https://www.rsssf.org/ec/ec196566.html"
       ],
       "notes": "RP-26a: 48 clubs staged. fairscup_1965-66.csv: every tie both legs, play-offs and semi-final replays as separate rows (round suffix -PO). FC Barcelona winners (4-3 on aggregate over Real Zaragoza, 14 and 21 September 1966). Mappings by continuous club: Royal Antwerp = antwerp-fc, Spartak Brno = fc-zbrojovka-brno (Spartak ZJŠ Brno), SC Leipzig = 1-fc-lokomotive-leipzig, Steagul Roșu Brașov = fc-brasov-1936, Újpesti Dózsa = ujpest-fc, RFC Liégeois = rfc-liege."
+    },
+    {
+      "id": "bundesliga-1965-66",
+      "competition": "bundesliga",
+      "name": "1965-66 Bundesliga",
+      "participants": [
+        "tsv-1860-muenchen",
+        "borussia-dortmund",
+        "fc-bayern-muenchen",
+        "werder-bremen",
+        "1-fc-koeln",
+        "1-fc-nuernberg",
+        "eintracht-frankfurt",
+        "msv-duisburg",
+        "hamburger-sv",
+        "eintracht-braunschweig",
+        "vfb-stuttgart",
+        "hannover-96",
+        "borussia-monchengladbach",
+        "fc-schalke-04",
+        "1-fc-kaiserslautern",
+        "karlsruher-sc",
+        "borussia-neunkirchen-1965",
+        "tasmania-berlin-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga",
+        "https://www.rsssf.org/tablesd/duit66.html"
+      ]
     }
   ],
   "calendar": {

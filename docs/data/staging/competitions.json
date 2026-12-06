@@ -1323,5 +1323,18 @@
       "https://www.rsssf.org/sacups/copa65.html"
     ],
     "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965 edition: nine clubs in three first-round groups of three (home and away), holders Independiente had a bye to the semi-finals, which were two groups of two clubs (two legs, and a play-off when the clubs were level); final over two legs and a neutral-ground play-off. Colombia sent no club."
+  },
+  {
+    "id": "bundesliga",
+    "name": "Bundesliga",
+    "longName": "Fußball-Bundesliga (West German top flight)",
+    "type": "LEAGUE",
+    "country": "germany",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga",
+      "https://www.rsssf.org/tablesd/duit66.html"
+    ],
+    "notes": "RP-19d: West Germany's top flight, level 1; 1965-66 has 18 clubs (enlarged from 16), 34 games each, 2 points a win; Borussia Neunkirchen and Tasmania Berlin relegated (as printed)."
   }
 ]
