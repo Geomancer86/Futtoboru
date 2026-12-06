@@ -67,7 +67,7 @@ class GoldPremiumFxIdentityTests extends BaseTest {
         GameData data = GameData.loadDefault();
         assertEquals("", data.getReport().errorsText());
         FxRates.Table fx = FxRates.table(data);
-        assertEquals(12, fx.records("ars-mn", FxRates.GOLD_PREMIUM).size());
+        assertEquals(18, fx.records("ars-mn", FxRates.GOLD_PREMIUM).size());
         assertTrue(fx.records("ars-mn").stream().noneMatch(r -> FxRates.GOLD_COIN.equals(r.pivot())));
         assertEquals(fx.records("ars-mn"), fx.records("ars-mn", FxRates.OFFICIAL));
         // before the first official m$n record the 1930 rate still holds (the premium is not a rate to the dollar)

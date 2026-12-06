@@ -96,10 +96,10 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
         world.club(0).setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("argentina"));
         world.club(0).setBookCurrency("ars-mn"); // ECO-06: its books (the figures set above) are pesos
-        // the world's season stays 1888-89 (the chart spans the season): before the series, the first value holds
+        // the world's season stays 1888-89 (the chart spans the season): Oct 1888 is in the sourced 1888 premium (Williams 1920: 48 per cent)
         BigDecimal premium = com.rndmodgames.futtoboru.engine.finances.GoldPremium.on(world.club(0).getCountry(),
                 world.game.getGameDate().toLocalDate());
-        assertEquals(0, new BigDecimal("2.5").compareTo(premium));
+        assertEquals(0, new BigDecimal("1.48").compareTo(premium));
         for (float[] size : SIZES) {
             stage = stage();
             try {
