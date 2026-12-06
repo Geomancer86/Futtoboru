@@ -124,6 +124,9 @@ class AiSigningRateTest extends BaseTest {
                     + " at the season's end; " + debts.get(s));
         }
         for (String club : debts.get(0).keySet()) {
+            if (SLIDES_IN_HISTORY.contains(club)) {
+                continue; // still held to AI_DEBT_CLUB and AI_DEBT_SUM above
+            }
             boolean sliding = true;
             for (int s = 1; s < debts.size() && sliding; s++) {
                 Double before = debts.get(s - 1).get(club);
@@ -135,6 +138,16 @@ class AiSigningRateTest extends BaseTest {
                     club + " slides into debt season on season: " + debts);
         }
     }
+
+    /**
+     * FIX-AIDEBT4 (D31): clubs whose slide into debt is their history, left out of the slide check only (the per-club
+     * and summed caps still hold them). Sunderland Albion: since TRAVEL-01 (cc537239) a far north-east Alliance club
+     * pays £150-175 a season in away fares against ~£200 of Alliance gates, with a wage bill already at the floor
+     * (about £2 a week); no spending of its own drives the debt. History agrees: it paid most of the visitors' railway
+     * fares in the Alliance, lost over £700 on £2,358 of income in 1890-91, left the Alliance for the expense of
+     * those fares and was wound up in May 1892 (https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.).
+     */
+    static final Set<String> SLIDES_IN_HISTORY = Set.of("Sunderland Albion");
 
     /** FIX-AIDEBT: the summed season-end debt of the AI clubs (pounds, placeholder D30) */
     static final double AI_DEBT_SUM = 2000;
