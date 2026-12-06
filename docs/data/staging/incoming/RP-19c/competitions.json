@@ -1,0 +1,51 @@
+[
+  {
+    "id": "eredivisie",
+    "name": "Eredivisie",
+    "longName": "Eredivisie (Dutch top flight)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: Netherlands' top flight, level 1; 1965-66 has 16 clubs, 30 games each, 2 points a win; Heracles last and relegated (as printed)."
+  },
+  {
+    "id": "eerste-divisie",
+    "name": "Eerste Divisie",
+    "longName": "Eerste Divisie (Dutch second tier)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: Netherlands' second tier, level 2; 1965-66 has 15 clubs, 28 games each, 2 points a win; Sittardia promoted, VVV-Venlo relegated to the Tweede Divisie (as printed)."
+  },
+  {
+    "id": "primeira-divisao",
+    "name": "Primeira Divisão",
+    "longName": "Primeira Divisão (Portuguese top flight)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's top flight, level 1; 1965-66 has 14 clubs, 26 games each, 2 points a win; Sporting champions; Lusitano de Évora and Barreirense relegated (as printed)."
+  },
+  {
+    "id": "segunda-divisao-portugal",
+    "name": "Segunda Divisão",
+    "longName": "II Divisão (Portuguese second tier)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 2,
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html",
+      "https://pt.wikipedia.org/wiki/Campeonato_Portugu%C3%AAs_de_Futebol_-_II_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's second tier, level 2; 1965-66 first phase in two zones (Norte, Sul) of 14 clubs, then a final phase; Sanjoanense champions beat Atlético CP 0-0 and 2-1 in the final (as printed). Participants only: no tables read."
+  }
+]
