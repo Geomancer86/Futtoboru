@@ -869,7 +869,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 age = years;
             }
         }
-        double handling = (v(p.getShotStopping()) + v(p.getHandToHand())) / 2;
+        double handling = InstantSubstitutes.handling(p); // SUB-05c: the one reading, shared with the keeper swap
         return new AthleteInputs(slot, v(p.getSpeed()), v(p.getAcceleration()), v(p.getDexterity()),
                 v(p.getStamina()), v(p.getEndurance()), v(p.getStrength()), age, condition(p), null,
                 v(p.getKicking()), v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()),

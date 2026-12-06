@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.body;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 import com.badlogic.ashley.core.Engine;
@@ -44,6 +45,11 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * {@link BenchComponent#active} with the slot it took, the tick and the reason, all in the state hash. Each change is
  * queued for the event log ({@link #drain}) with the voice beat {@link #VOICE_KEY}.
  *
+ * <p><b>Keeper hurt, outfield substitute</b> (SUB-05c, 6.4): the best-handling fit outfield man on the field takes the
+ * gloves ({@link InstantSubstitutes#bestHandler}, as the instant result) and the substitute plays his place
+ * ({@link TeamTacticsComponent#gloves}). A passenger is replaced only when hurt before 70': the minute he was first seen
+ * hurt, not the dead ball the substitute waits for.
+ *
  * <p>No bench, or a season without substitutes (every match before 1965), and this system reads nothing and draws
  * nothing: the match is bit for bit as before.
  */
@@ -70,10 +76,18 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
     private final int[] planDue = {-1, -1};
     private final InstantSubstitutes.Plan[] plan = new InstantSubstitutes.Plan[2];
     private final List<Change> pending = new ArrayList<>();
+    /** SUB-05c: per side and original slot, the minute (of the 90) the man was first seen hurt (passenger or off), -1. */
+    private final int[][] hurtMinute = new int[2][MAX_SLOTS];
+
+    /** Original slots a side may have (the tactics' slot bit mask). */
+    private static final int MAX_SLOTS = 32;
 
     public SubstitutionSystem(MatchWorld world) {
         super(SystemPriority.SUBSTITUTION);
         this.world = world;
+        for (int[] side : hurtMinute) {
+            Arrays.fill(side, -1);
+        }
     }
 
     public void setPitch(PitchGeometry pitch) {
@@ -97,6 +111,7 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         if (!play.started || play.fullTime()) {
             return;
         }
+        noteInjuries(play);
         if (play.half == 2 && !planned[0]) {
             planHalfTime(play);
         }
@@ -125,6 +140,38 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
             }
         }
         return n;
+    }
+
+    /**
+     * SUB-05c: notes the minute each man is first seen a passenger or off, so the 70' cut-off for a passenger (6.4) is
+     * read at the minute he was hurt, not at the dead ball the substitute waits for.
+     */
+    private void noteInjuries(PlayStateComponent play) {
+        int n = players.refresh();
+        int minute = -1;
+        for (int i = 0; i < n; i++) {
+            BodyComponent b = players.body[i];
+            InjuryComponent inj = players.injury[i];
+            if (inj == null || inj.state < InjuryComponent.PASSENGER || b.slot < 0 || b.slot >= MAX_SLOTS) {
+                continue;
+            }
+            int[] side = hurtMinute[b.team.ordinal()];
+            if (side[b.slot] < 0) {
+                if (minute < 0) {
+                    minute = minute(play);
+                }
+                side[b.slot] = minute;
+            }
+        }
+    }
+
+    /** SUB-05c: the minute the man of {@code slot} was hurt, or {@code fallback} when it is not known. */
+    private int hurtAt(Team team, int slot, int fallback) {
+        if (slot < 0 || slot >= MAX_SLOTS) {
+            return fallback;
+        }
+        int m = hurtMinute[team.ordinal()][slot];
+        return m >= 0 ? m : fallback;
     }
 
     /** The minute of the 90 (the halves scaled to 45 minutes each, so short test matches read the same). */
@@ -202,7 +249,7 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
                     continue;
                 }
                 if (!InstantSubstitutes.replaceable(inj.carriedOff, inj.state == InjuryComponent.PASSENGER,
-                        minute)) {
+                        hurtAt(t, b.slot, minute))) {
                     continue;
                 }
                 bringOn(t, i, b.slot == 0, keeperOnly,
@@ -251,7 +298,7 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
             }
         }
         if (man >= 0 && pick >= 0) {
-            takeOver(t, man, unusedEntity(t, pick), Substitution.Reason.TACTICAL);
+            takeOver(t, man, unusedEntity(t, pick), Substitution.Reason.TACTICAL, -1);
         }
     }
 
@@ -318,14 +365,46 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
     }
 
     private void bringOn(Team t, int i, boolean keeperSlot, boolean keeperOnly, Substitution.Reason reason) {
-        int pick = InstantSubstitutes.pickIndex(benchPositions(t), keeperSlot, keeperOnly);
+        List<Position> positions = benchPositions(t);
+        int pick = InstantSubstitutes.pickIndex(positions, keeperSlot, keeperOnly);
         if (pick >= 0) {
-            takeOver(t, i, unusedEntity(t, pick), reason);
+            // SUB-05c (6.4): an outfield man for the keeper: the best-handling outfield man takes the gloves
+            int gloves = keeperSlot && positions.get(pick) != Position.GOALKEEPER ? bestHandler(t, i) : -1;
+            takeOver(t, i, unusedEntity(t, pick), reason, gloves);
         }
     }
 
-    /** The bench man of {@code benchEntity} takes over the slot of slice member {@code i}. */
-    private void takeOver(Team t, int i, Entity benchEntity, Substitution.Reason reason) {
+    /**
+     * SUB-05c (6.4): the original slot of {@code team}'s best-handling fit outfield man on the field (not the keeper of
+     * slice member {@code keeper}, not hurt, not sent off), by {@link InstantSubstitutes#bestHandler} on the slots in
+     * order, as the instant result picks; -1 when there is none.
+     */
+    private int bestHandler(Team team, int keeper) {
+        PlayStateComponent play = balls.get(0).getComponent(PlayStateComponent.class);
+        List<Double> handling = new ArrayList<>();
+        for (int i = 0; i < players.refresh(); i++) {
+            BodyComponent b = players.body[i];
+            if (b.team != team || i == keeper || b.slot < 0 || b.slot >= MAX_SLOTS) {
+                continue;
+            }
+            InjuryComponent inj = players.injury[i];
+            if ((inj != null && inj.state >= InjuryComponent.PASSENGER) || play.sentOff(players.index[i])) {
+                continue;
+            }
+            while (handling.size() <= b.slot) {
+                handling.add(null);
+            }
+            SkillComponent skill = players.skill[i];
+            handling.set(b.slot, skill != null ? skill.handling : SkillComponent.AVERAGE.handling);
+        }
+        return InstantSubstitutes.bestHandler(handling);
+    }
+
+    /**
+     * The bench man of {@code benchEntity} takes over the slot of slice member {@code i}; {@code gloves} (SUB-05c, an
+     * original slot or -1) is the outfield man who keeps goal for a keeper replaced by an outfield substitute.
+     */
+    private void takeOver(Team t, int i, Entity benchEntity, Substitution.Reason reason, int gloves) {
         if (benchEntity == null) {
             return;
         }
@@ -361,18 +440,21 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         sub.slot = b.slot;
         sub.tickOn = world.tickCount();
         sub.reason = reason.ordinal();
-        relayout(t, b.slot);
+        if (b.slot >= 0 && b.slot < MAX_SLOTS) {
+            hurtMinute[t.ordinal()][b.slot] = -1; // the new man is unhurt
+        }
+        relayout(t, b.slot, gloves);
         pending.add(new Change(t.ordinal(), b.slot, sub.benchIndex, world.tickCount(), reason, b.x, b.y));
     }
 
     /** The side lays out its places again with the new man in, and the holder of the keeper slot keeps goal. */
-    private void relayout(Team t, int slot) {
+    private void relayout(Team t, int slot, int gloves) {
         for (int k = 0; k < teams.size(); k++) {
             TeamTacticsComponent tc = teams.get(k).getComponent(TeamTacticsComponent.class);
             if (tc.team != t) {
                 continue;
             }
-            tc.substituted(slot);
+            tc.substituted(slot, gloves);
             for (int i = 0; i < players.refresh(); i++) {
                 BodyComponent b = players.body[i];
                 if (b.team == t && players.athlete[i] != null && b.slot >= 0 && b.slot < tc.slotOf.length) {

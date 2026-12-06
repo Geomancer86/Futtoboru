@@ -26,6 +26,11 @@ public class Substitution implements Serializable {
     private Long offId;
     private Long onId;
     private Reason reason;
+    /**
+     * SUB-05c (6.4): the outfield man (player id) who took the gloves when the keeper was replaced by an outfield
+     * substitute (the substitute plays his place); null for every other change and in older saves.
+     */
+    private Long keeperId;
 
     public Substitution() {
     }
@@ -36,6 +41,12 @@ public class Substitution implements Serializable {
         this.offId = offId;
         this.onId = onId;
         this.reason = reason;
+    }
+
+    /** SUB-05c: a keeper replaced by an outfield substitute, {@code keeperId} going in goal. */
+    public Substitution(Long clubId, int minute, Long offId, Long onId, Reason reason, Long keeperId) {
+        this(clubId, minute, offId, onId, reason);
+        this.keeperId = keeperId;
     }
 
     public Long getClubId() {
@@ -58,8 +69,14 @@ public class Substitution implements Serializable {
         return reason;
     }
 
+    /** SUB-05c: the outfield man who went in goal for the replaced keeper, null when nobody did. */
+    public Long getKeeperId() {
+        return keeperId;
+    }
+
     @Override
     public String toString() {
-        return clubId + " " + minute + "' " + onId + " for " + offId + " (" + reason + ")";
+        return clubId + " " + minute + "' " + onId + " for " + offId + " (" + reason + ")"
+                + (keeperId != null ? ", " + keeperId + " in goal" : "");
     }
 }
