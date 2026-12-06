@@ -6084,5 +6084,18 @@
     "sources": [
       "http://www.rsssfbrasil.com/"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1973-74",
+    "competition": "campeonato-de-primera-fuerza-mexico",
+    "clubs": [
+      "necaxa-mexico-city",
+      "atlante-mexico-city"
+    ],
+    "reason": "The 34 round lines of each club (re-read once, every line the same) compute Atletico Espanol 14-13-7 (GF 66, GA 47, 41 points) and Atlante 6-12-16 (GF 44, GA 67, 24 points); the printed group rows are Atletico Espanol 15-11-8 and Atlante 5-14-15 with the same goals and points. Rows kept as printed in the results; the staged table rows are the printed rows.",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex74.html"
+    ]
   }
 ]

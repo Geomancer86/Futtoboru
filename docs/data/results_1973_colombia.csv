@@ -80,7 +80,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1973-04-22,deportes-tolima,deportes-quindio,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12
 1973-04-22,atletico-nacional,union-magdalena,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12
 1973-04-22,junior-barranquilla,independiente-medellin,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12
-1973-04-22,deportivo-pereira,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12; the results matrix of the page prints 0-1 for this pairing (fecha list 0-0 kept; see table_exceptions_R-911.json)
+1973-04-22,deportivo-pereira,deportivo-cali,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12; matrix score 0-1 staged: the page's results matrix and its printed tournament table agree on it; the fecha list prints 0-0 (PM 2026-12-06)
 1973-04-22,millonarios,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12
 1973-04-22,cucuta-deportivo,santa-fe,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 12
 1973-04-29,santa-fe,america-de-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 13
@@ -104,7 +104,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1973-05-13,deportivo-pereira,independiente-medellin,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 15
 1973-05-13,deportes-tolima,atletico-bucaramanga,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 15
 1973-05-13,cucuta-deportivo,junior-barranquilla,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 15
-1973-05-20,santa-fe,atletico-nacional,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 16; the results matrix of the page prints 2-1 for this pairing (fecha list 2-0 kept; see table_exceptions_R-911.json)
+1973-05-20,santa-fe,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 16; matrix score 2-1 staged: the page's results matrix and its printed tournament table agree on it; the fecha list prints 2-0 (PM 2026-12-06)
 1973-05-20,deportivo-cali,atletico-bucaramanga,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 16
 1973-05-20,independiente-medellin,millonarios,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 16
 1973-05-20,junior-barranquilla,america-de-cali,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Apertura fecha 16
@@ -291,7 +291,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1973-10-28,deportes-quindio,independiente-medellin,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 18
 1973-11-01,millonarios,junior-barranquilla,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19
 1973-11-01,america-de-cali,santa-fe,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19
-1973-11-01,independiente-medellin,atletico-bucaramanga,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19; the results matrix of the page prints 1-0 for this pairing (fecha list 0-0 kept; see table_exceptions_R-911.json)
+1973-11-01,independiente-medellin,atletico-bucaramanga,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19; matrix score 1-0 staged: the page's results matrix and its printed tournament table agree on it; the fecha list prints 0-0 (PM 2026-12-06)
 1973-11-01,union-magdalena,deportivo-pereira,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19
 1973-11-01,deportes-tolima,atletico-nacional,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19
 1973-11-01,once-caldas,deportes-quindio,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Torneo Finalización fecha 19

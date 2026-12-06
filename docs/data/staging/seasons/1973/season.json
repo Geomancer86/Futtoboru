@@ -12,7 +12,8 @@
     "brazil",
     "chile",
     "peru",
-    "uruguay"
+    "uruguay",
+    "colombia"
   ],
   "countryCalendars": [
     {
@@ -111,6 +112,31 @@
         },
         "sources": [
           "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1973"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1973, every month in the start year (inverted)."
+    },
+    {
+      "country": "colombia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-11",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973",
+          "notes": "First match printed 11/02/1973 (Apertura fecha 1). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973",
+          "notes": "Last match printed 07/12/1973 (Finalizacion fecha 26) within the year. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
         ],
         "notes": "No midweek day or no-match day is printed."
       },
@@ -244,6 +270,31 @@
         "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1973"
       ],
       "notes": "R-909: 12 clubs, one stage of 22 rounds of 6 (132 rows, undated), 2-1-0, table equals rows for all 12 clubs. Penarol champions (35 points) ending Nacional's four titles, Penarol and Nacional to the Copa Libertadores 1974. Montevideo Wanderers promoted from the Segunda; their 1973 points are doubled in the accumulated table (the page's total 42). The bottom two of the accumulated 1972+1973 table (Central Espanol, Bella Vista) played a Repechaje with Colon and Rampla Juniors (Segunda): Bella Vista 5, Central Espanol 4, Colon 3, Rampla 0; Central Espanol relegated. Only the Bella Vista v Central Espanol match (1-1) is staged in the playoff file (the others involve Colon and Rampla, not participants). Sud America relegated after 1972 (no longer in the table). Several pairings appear twice in the same home/away order with different scores (page layout, as in R-905): kept as printed, each pairing exactly twice. Home side = the side printed first. No points deduction printed. RSSSF uru73.html is 404."
+    },
+    {
+      "id": "colombian-primera-division-1973",
+      "competition": "colombian-primera-division",
+      "name": "1973 Colombian Primera Division",
+      "participants": [
+        "millonarios",
+        "atletico-nacional",
+        "deportivo-cali",
+        "independiente-medellin",
+        "junior-barranquilla",
+        "santa-fe",
+        "deportes-quindio",
+        "deportivo-pereira",
+        "once-caldas",
+        "atletico-bucaramanga",
+        "union-magdalena",
+        "deportes-tolima",
+        "america-de-cali",
+        "cucuta-deportivo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_colombiano_1973"
+      ],
+      "notes": "R-911: 14 clubs in the Apertura (26 fechas, 182 matches, 11/02 to 15/07/1973), 13 in the Finalizacion (Cucuta did not take part; 26 fechas with one club resting, 156 matches, 29/07 to 07/12/1973), all with dates from the per-fecha lists; the Apertura fecha 4 and 5 dates are printed out of order and are not staged. Table = club-by-club sum of the two printed tournament tables (no aggregate printed). Triangular final (Nacional, Millonarios, Cali; 6 matches, no dates): Atletico Nacional champions on 6 points; desempate for second place (2 matches): Millonarios beat Cali on points (3-1). Computed rows equal the printed rows for 24 of 27 tournament rows (4 Apertura and 2 Finalizacion rows differ); the page results matrix prints different scores than the fecha lists for 3 matches (Pereira v Cali 0-1, Santa Fe v Nacional 2-1, Medellin v Bucaramanga 1-0); exception filed, fecha lists kept. No promotion or relegation printed."
     }
   ]
 }

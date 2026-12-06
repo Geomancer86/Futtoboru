@@ -27,3 +27,9 @@ Sources: RSSSF `tablesm/mex73.html` and `mex74.html`; es Wikipedia `Campeonato_c
 
 ## Files
 - Seasons: `seasons/1972-73`, `seasons/1973-74` (new, minimal, edition each); `seasons/1973/season.json` (all existing content kept; country colombia added with a countryCalendars entry and one edition). No new clubs, so no `clubs.json`. `table_exceptions_R-911.json`: 4 entries, kind conflict.
+
+## Fold (R-911, 2026-12-06)
+- `incoming/R-911/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `seasons/1972-73/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973-74/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
