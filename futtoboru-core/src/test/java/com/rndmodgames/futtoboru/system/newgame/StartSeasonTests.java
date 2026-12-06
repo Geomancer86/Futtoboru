@@ -196,6 +196,17 @@ class StartSeasonTests extends BaseTest {
         }
         assertEquals(110, fixtures(scottish).size());
         assertTrue(Leagues.inTwoLeagues(game).isEmpty());
+        // PACK-89: the league-less Scottish clubs are there from the start too, outside the League
+        int outside = 0;
+        for (String id : java.util.List.of("queens-park", "hibernian", "leith-athletic", "motherwell", "ayr")) {
+            Club c = DatabaseLoader.getInstance().getClubByDataId(id);
+            if (c != null && game.getClubById(c.getId()) != null) {
+                outside++;
+                assertNull(Leagues.of(game, c), id + " plays in no league");
+                assertNotNull(c.getCommittee(), id + " has its committee");
+            }
+        }
+        assertEquals(5, outside, "the league-less Scots in an 1892 world");
 
         // an 1888-89 start: the Scottish League is still founded on its day, not at the start
         DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));

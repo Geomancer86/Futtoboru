@@ -147,19 +147,6 @@
     ]
   },
   {
-    "id": "kilmarnock",
-    "name": "Kilmarnock",
-    "fullName": "Kilmarnock Football Club",
-    "founded": 1869,
-    "country": "scotland",
-    "origin": "cricket",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Kilmarnock_F.C.",
-      "https://en.wikipedia.org/wiki/Rugby_Park"
-    ],
-    "notes": "Founded 5 January 1869 per the infobox (1868, 1869 and 1872 are all quoted) at Kilmarnock, Ayrshire, by cricket enthusiasts; football began among Academy pupils at Barbadoes Green in autumn 1868 under rugby-like rules, rugby union rules from 1872. Played in the first Scottish Cup tie (v Renton, 1873). Not eligible when the Scottish League formed in 1890; elected in 1895. Black and white stripes 1887-90. Ground 1877-99: Rugby Park near Dundonald Road (rugby-park-1877). Capped men: James Campbell (1891-92), David McPherson and James Orr (1892)."
-  },
-  {
     "id": "millwall-athletic",
     "name": "Millwall Athletic",
     "fullName": "Millwall Athletic Football Club",

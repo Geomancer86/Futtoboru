@@ -395,17 +395,28 @@ public final class AllianceFounding {
 
     /** true when the club is of the Football League's country (or the League has no country yet) */
     boolean ofLeagueCountry(Club club) {
-        Long countryId = null;
+        String country = null;
         League fl = Leagues.footballLeague(save());
         if (fl != null && fl.getLeagueClubs() != null) {
             for (Club c : fl.getLeagueClubs()) {
-                if (c != null && c.getCountry() != null) {
-                    countryId = c.getCountry().getId();
+                if (countryKey(c) != null) {
+                    country = countryKey(c);
                     break;
                 }
             }
         }
-        return countryId == null || (club.getCountry() != null && countryId.equals(club.getCountry().getId()));
+        return country == null || country.equals(countryKey(club));
+    }
+
+    /** The club's country by data id, else by runtime id (a country made by a save migration carries no runtime id). */
+    private static String countryKey(Club c) {
+        if (c == null || c.getCountry() == null) {
+            return null;
+        }
+        if (c.getCountry().getDataId() != null) {
+            return c.getCountry().getDataId();
+        }
+        return c.getCountry().getId() != null ? "#" + c.getCountry().getId() : null;
     }
 
     /** Non-League clubs of the League's country with an XI and a ground, not invited, by id. */

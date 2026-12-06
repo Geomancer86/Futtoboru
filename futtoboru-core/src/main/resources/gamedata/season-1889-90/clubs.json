@@ -1,19 +1,5 @@
 [
   {
-    "id": "alloa-athletic",
-    "name": "Alloa Athletic",
-    "fullName": "Alloa Athletic Football Club",
-    "founded": 1880,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C.",
-      "https://londonhearts.com/scores/games/188911091.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18910321.html"
-    ],
-    "notes": "R-34 minimal record: The club's official history gives 1878, disputed; recent research says formed 6 Aug 1880 (Wikipedia). 1880 used. Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-38: James 'Jock' Hepburn, capped v Wales on 21 Mar 1891 (Scotland XI of that match), was an Alloa Athletic man; staged in the 1890-91 squad as james-hepburn-1865 (the R-34 placeholder james-hepburn-1865-2 in the 1889-90 squad may be the same man; unchecked)."
-  },
-  {
     "id": "arbroath",
     "name": "Arbroath",
     "fullName": "Arbroath Football Club",
@@ -239,43 +225,6 @@
     "notes": "R-38: founded 1881 (perhaps at the Denny shipyard); St James' Park on Glasgow Road, Burnside Park 1885-86, back to St James' Park from 1887-88; Scottish Cup quarter-finalists 1888-89; won the Greenock Charity Cup 1887-88. Dissolved 8 Aug 1889 when it merged into Dumbarton (took over debts of 168 pounds). Alex Latta, capped v Scotland 13 Apr 1889, was its man."
   },
   {
-    "id": "east-stirlingshire",
-    "name": "East Stirlingshire",
-    "fullName": "East Stirlingshire Football Club",
-    "founded": 1881,
-    "country": "scotland",
-    "origin": "cricket",
-    "sources": [
-      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C.",
-      "https://londonhearts.com/scores/games/189012201.html"
-    ],
-    "notes": "Founded as Bainsford Britannia (infobox 1 October 1880; official formation 1881) by the Bainsford Bluebonnets cricket club, Falkirk; took its present name after its first match in August 1881. Nickname The Shire. Stirlingshire Cup winners four years running from the first final (a 9-0 win v Falkirk in 1888); Scottish Cup quarter-finals 1888-89 and 1890-91; regional leagues 1891-99 (Midland League, Central Combination); elected to the Scottish League second tier in 1900-01. Black and white hoops from 1882. Capped men: Humphrey Jones (Wales, 1889-90), Archibald Ritchie (Scotland, 1891). R-34 minimal record: Founded as Bainsford Britannia (infobox date 1 Oct 1880; the article text gives 1881 as the official formation year; 1881 used). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
-  },
-  {
-    "id": "hibernian",
-    "name": "Hibernian",
-    "fullName": "Hibernian Football Club",
-    "founded": 1875,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hibernian_F.C.",
-      "https://londonhearts.com/scores/games/188811241.html",
-      "https://en.wikipedia.org/wiki/Easter_Road",
-      "https://en.wikipedia.org/wiki/1914_Scottish_Cup_final"
-    ],
-    "notes": "R-26 minimal record: founded 6 August 1875 in Edinburgh (Wikipedia). Needed as the opponent in Hearts matches of 1888-89 and later; ground, history and origins not researched here. | R-77: Easter Road (easter-road) first used 4 Feb 1893; Division One champions 1902-03 (first league title, 37 points, 16-5-1); in 1902 considered moving to Aberdeen; 1913-14 Scottish Cup finalists (lost 4-1 to Celtic in the replay). | Colours 1888-93 (R-456): green and white hoops adopted 1876 (original kit white with an Irish harp); green and white colours since 1875"
-  },
-  {
-    "id": "kilbirnie",
-    "name": "Kilbirnie",
-    "fullName": "Kilbirnie Football Club",
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Kilbirnie"
-    ],
-    "notes": "Ayrshire (North Ayrshire) club of the 1880s that supplied Frank Watt to Scotland in 1889, 1890 and 1891 (also Queen's Park and Rangers). Founding date, ground and history not sourced: the Wikipedia page of Kilbirnie Ladeside (founded 1901) is a different, later junior club. Name-only record."
-  },
-  {
     "id": "leicester-fosse",
     "name": "Leicester Fosse",
     "fullName": "Leicester Fosse Football Club",
@@ -306,19 +255,6 @@
     ]
   },
   {
-    "id": "leith-athletic",
-    "name": "Leith Athletic",
-    "fullName": "Leith Athletic Football Club",
-    "founded": 1887,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C.",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
-    ],
-    "notes": "Founded 1887 in the Port of Leith, Edinburgh. Replaced Cowlairs in the League in 1891 and finished 4th in 1891-92 (25 points). Relegated 1895, wound up 1905. Exact founding date not stated."
-  },
-  {
     "id": "lincoln-city",
     "name": "Lincoln City",
     "fullName": "Lincoln City Football Club",
@@ -330,20 +266,6 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
     ],
     "notes": "Founded 1884 after Lincoln Rovers disbanded, as an amateur club; turned professional in 1891-92, the year they joined the Football Alliance (9th); founder member of the League's Second Division in 1892. Origin not given by the source."
-  },
-  {
-    "id": "motherwell",
-    "name": "Motherwell",
-    "fullName": "Motherwell Football Club",
-    "founded": 1886,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Motherwell_F.C.",
-      "https://londonhearts.com/scores/games/189003221.html",
-      "https://londonhearts.com/scores/games/189101101.html",
-      "https://en.wikipedia.org/wiki/Fir_Park"
-    ],
-    "notes": "R-34 minimal record: Formed 17 May 1886 by the merger of the works teams Glencairn and Alpha at Baillie's pub, Merry Street (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-77: Fir Park (fir-park) from 1895/96; Division Two runners-up 1902-03 and promoted for 1903-04; 17th of 18 in Division One 1910-11 (20 points); claret and amber from 1913. History text added in R-77."
   },
   {
     "id": "newcastle-west-end",
@@ -428,20 +350,6 @@
     "notes": "Formed 9 November 1871. FA Cup winners 1874 (2-0 v Royal Engineers), runners-up 1873, 1877, 1880 (last Cup year). Plays the annual Varsity match v Cambridge from 30 March 1874. Ground in 1888-92 not stated (Iffley Road only from 1921, shared with the rugby club). Amateur students; origin 'other' (university). Supplied England men (Currey, Jackson, Wilkinson, Hammond, Wreford-Brown) to the 1889-91 XIs. | PREP-DEDUPE2: amateurDual: its men also hold a League/Alliance place in the same season (era-true dual membership, not a move); see the club sources."
   },
   {
-    "id": "partick-thistle",
-    "name": "Partick Thistle",
-    "fullName": "Partick Thistle Football Club",
-    "founded": 1876,
-    "country": "scotland",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C.",
-      "https://en.wikipedia.org/wiki/Firhill_Stadium",
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One"
-    ],
-    "notes": "Formed 1876 in the then independent burgh of Partick, first recorded match a February win over Valencia at Overnewton Park. Moved 'from home to home' (Kelvingrove, Jordanvale, Muirpark, Inchview; no dates read), so no ground is staged for 1888-92. Joined the Scottish Football Alliance in 1891 (not the Scottish League of 1890); first honour the Second Division 1897. Blue with red and white trimmings until 1900. Nicknames The Jags, The Maryhill Magyars. Capped men: William Paul (1889, 1890), John McCorkindale (1891). Origin 'other' is an interpretation. | R-77: Meadowside (meadowside-partick) 1891-1908, then Firhill (firhill) from September 1909; relegated from Division One 1900-01, promoted 1901-02, 18th and last in 1908-09 (8 points, 2-4-28)."
-  },
-  {
     "id": "queen-of-the-south-wanderers",
     "name": "Queen of the South Wanderers",
     "fullName": "Queen of the South Wanderers Football Club",
@@ -451,22 +359,6 @@
       "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
     ],
     "notes": "Dumfries club founded 1876 (the name from a poet's phrase for the town). Grounds: Nunholm 1879-86, Caledonian Park 1886-87, Cresswell Park 1887-89. Its stalwart David Calderhead was capped by Scotland v Ireland on 9 Mar 1889 (7-0). Dissolved in 1889: the Scottish FA expelled the club, its committee and two players for professionalism; a new club Leafield Swifts later took the name Queen of the South Wanderers (this record is the 1876-89 club as named in the cap source)."
-  },
-  {
-    "id": "queens-park",
-    "name": "Queen's Park",
-    "fullName": "Queen's Park Football Club",
-    "founded": 1867,
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C.",
-      "https://londonhearts.com/scores/games/189302041.html",
-      "https://en.wikipedia.org/wiki/Cathkin_Park",
-      "https://en.wikipedia.org/wiki/Hampden_Park",
-      "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
-    ],
-    "notes": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history). R-29: first played at the Queen's Park recreation ground, Crosshill (1867); first enclosed Hampden Park 1873, lost to the Cathcart Circle railway in 1883 (a year at Clydesdale's Titwood), second Hampden Park opened October 1884 (hampden-park-1884). Strictly amateur: motto 'Ludere causa ludendi', declined to join the Scottish League formed in 1890 (joined 1900), so no league in 1890-92. Scottish Cup winners 1874-76, 1880-82, 1884, 1886, 1890, 1893 (runners-up 1892); Glasgow Cup 1889 and 1890; Glasgow Merchants Charity Cup 1891; FA Cup finalists 1884 and 1885. 13 men capped in the 1888-92 Home Championship XIs. Colours black and white hoops from 1873 (David Wotherspoon), nickname 'the Spiders'. | R-77: Third Hampden (hampden-park-1903) opened 31 October 1903 (1-0 v Celtic); last in Division One in 1905-06 (14 points), 1910-11 (14) and 1912-13 (13), 17th in 1911-12 (25 points); received 500 pounds from the SFA after the 1909 Cup final riot (press-1909-hampden-riot-cup-withheld).",
-    "origin": "other"
   },
   {
     "id": "rotherham-town",

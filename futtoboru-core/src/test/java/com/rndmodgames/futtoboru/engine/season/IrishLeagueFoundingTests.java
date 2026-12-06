@@ -129,6 +129,30 @@ class IrishLeagueFoundingTests extends BaseTest {
     }
 
     /**
+     * PACK-89 (the 1888 bot's "squad man has no engagement" on 17 March 1890): a founder short of men in mid-season
+     * (Clarence has no squad in the data) engages every man it signs from the founding day, not from 1 May.
+     */
+    @Test
+    void aFounderShortOfMenMidSeasonEngagesThemFromTheFoundingDay() {
+        SaveGame g = newGame().game();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        LeagueFoundingDay.Context ctx = new LeagueFoundingDay.Context(g, db, application.random(), null);
+        g.setGameDate(FOUNDED);
+        League il = LeagueFoundingDay.daily(ctx, g.getGameDate()).get(0);
+        Club clarence = il.getLeagueClubs().stream().filter(c -> "clarence".equals(c.getDataId())).findFirst()
+                .orElseThrow();
+        assertTrue(clarence.getPlayers().size() >= 11, "Clarence signed its men");
+        for (com.rndmodgames.futtoboru.data.Player p : clarence.getPlayers()) {
+            com.rndmodgames.futtoboru.data.PlayerContract k = clarence.getPlayerContracts().stream()
+                    .filter(c -> c != null && Boolean.TRUE.equals(c.getIsActive()) && p.getId().equals(c.getPlayerId()))
+                    .findFirst().orElse(null);
+            assertNotNull(k, p.getId() + " has an engagement");
+            assertFalse(k.getStartDate().isAfter(FOUNDED), p.getId() + " engaged from " + k.getStartDate());
+            assertTrue(k.getEndDate().isAfter(FOUNDED), p.getId() + " engaged to " + k.getEndDate());
+        }
+    }
+
+    /**
      * FIX-SOAK175 (Jenkins soak #175, save/load equality in 1890-91): a founder already in the game (Linfield) joins
      * the league as the game's own club object, not the database's copy, so the table counts the points its matches
      * score and the save (which stores clubs by id) loads back the same table.

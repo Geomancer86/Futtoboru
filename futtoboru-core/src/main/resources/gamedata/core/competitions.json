@@ -55,7 +55,28 @@
       "https://en.wikipedia.org/wiki/Scottish_Football_League",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League"
     ],
-    "notes": "SCO-1890 (D58, D60 P2): founded 30 April 1890 after Renton's secretary wrote to 13 clubs in March (all but Queen's Park and Clyde accepted; St Bernard's not elected). The eleven founders enter the world that day and play their own seasons on Scotland's calendar (season.json countryCalendars), AI only. Format: one division, double round robin, 2 points a win and 1 a draw, ranked on points only (1890-91 ended in a shared title after a 2-2 play-off); the game ranks equal points by goal average for now (placeholder). Renton were expelled on 30 September 1890 for professionalism and their record expunged: not modelled. Re-election at the June meeting (1891: Leith Athletic for Cowlairs) is not modelled yet."
+    "notes": "SCO-1890 (D58, D60 P2): founded 30 April 1890 after Renton's secretary wrote to 13 clubs in March (all but Queen's Park and Clyde accepted; St Bernard's not elected). The eleven founders enter the world that day and play their own seasons on Scotland's calendar (season.json countryCalendars), AI only. Format: one division, double round robin, 2 points a win and 1 a draw, ranked on points only (1890-91 ended in a shared title after a 2-2 play-off); the game ranks equal points by goal average for now (placeholder). Renton were expelled on 30 September 1890 for professionalism and their record expunged: not modelled. Re-election at the June meeting (1891: Leith Athletic for Cowlairs) is not modelled yet. PACK-89 (producer's pick): `leaguelessClubs`, the staged Scottish clubs of 1890-91 that were not founders, enter the world the same day outside the League (friendlies, local cups, finances; no table row).",
+    "leaguelessClubs": [
+      "leith-athletic",
+      "hibernian",
+      "kilmarnock",
+      "mossend-swifts",
+      "queens-park",
+      "partick-thistle",
+      "east-stirlingshire",
+      "kilbirnie",
+      "montrose",
+      "hurlford",
+      "greenock-morton",
+      "motherwell",
+      "raith-rovers",
+      "ayr",
+      "alloa-athletic",
+      "linthouse",
+      "royal-albert",
+      "moffat",
+      "dykebar"
+    ]
   },
   {
     "id": "football-league-third",

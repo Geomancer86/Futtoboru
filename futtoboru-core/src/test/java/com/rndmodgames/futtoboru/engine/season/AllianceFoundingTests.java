@@ -232,6 +232,41 @@ class AllianceFoundingTests extends BaseTest {
         assertTrue(messages(AllianceFounding.MSG_FOUNDED).get(0).getPlainTextMessage().contains("\n"));
     }
 
+    /**
+     * Only clubs of the League's country stand for the empty chairs, the player's own club too (the 1888 bot's
+     * secretary, moved to Linfield, stood and was elected to the English Alliance, and Linfield then founded the Irish
+     * League mid-season with an Alliance record), also when the countries carry no runtime id.
+     */
+    @Test
+    void onlyClubsOfTheLeaguesCountryStandThePlayersOwnClubToo() {
+        build(1888, 40, false);
+        com.rndmodgames.futtoboru.data.Country england = new com.rndmodgames.futtoboru.data.Country();
+        england.setDataId("england");
+        com.rndmodgames.futtoboru.data.Country ireland = new com.rndmodgames.futtoboru.data.Country();
+        ireland.setDataId("ireland");
+        List<Long> irish = new ArrayList<>();
+        for (int i = 0; i < 40; i++) {
+            boolean abroad = i >= 30;
+            world.club(i).setCountry(abroad ? ireland : england);
+            if (abroad) {
+                irish.add(world.club(i).getId());
+            }
+        }
+        owner(world.club(35)); // the player's club is Irish and asks to stand
+        FoundingRule r = rule(List.of("nl-12", "nl-13", "nl-14", "nl-15", "nl-16"), 12, 6);
+        AllianceFounding founding = founding(r);
+        founding.step(world.game.getGameDate());
+        LeagueFounding state = world.game.getAllianceFounding();
+        assertNotNull(state);
+        state.setPlayerAnswer(LeagueFounding.JOIN);
+        world.game.setGameDate(state.getMeeting().withHour(12));
+        founding.step(world.game.getGameDate());
+        assertFalse(state.getCandidateIds().isEmpty(), "English clubs stood");
+        for (Long id : irish) {
+            assertFalse(state.getCandidateIds().contains(id), "an Irish club stood for the Alliance: " + id);
+        }
+    }
+
     @Test
     void theEmptyChairsGoToABallotAmongTheOtherNonLeagueClubs() {
         build(1888, 40, false); // 28 clubs outside the League

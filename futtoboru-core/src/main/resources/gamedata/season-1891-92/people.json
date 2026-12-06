@@ -2621,22 +2621,6 @@
     "notes": "Bury, Lancashire Cup final 23 April 1892. No birth year found; 1865 placeholder."
   },
   {
-    "id": "thomas-hamilton-1872",
-    "firstName": "Thomas",
-    "lastName": "Hamilton",
-    "born": "1872-03-22",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18910328.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891."
-  },
-  {
     "id": "thomas-mcinnes-1865",
     "firstName": "Thomas",
     "lastName": "McInnes",
@@ -2896,25 +2880,6 @@
       "https://londonhearts.com/scores/games/190010271.html"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for Third Lanark. Merged duplicate william-blair-1865-2. R-50: named in the printed line-up of the London Hearts match page(s) cited (greenock-morton, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: william-blair-1865."
-  },
-  {
-    "id": "william-bowie-1865",
-    "firstName": "William",
-    "lastName": "Bowie",
-    "born": "1869-12-31",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18910328.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/William_Bowie_(footballer)"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 28 Mar 1891 v Ireland (2-1, Glasgow). Debut for Scotland on 28 Mar 1891."
   },
   {
     "id": "william-egan-1872",

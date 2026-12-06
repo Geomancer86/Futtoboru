@@ -92,6 +92,11 @@ public class DatabaseLoader {
     private List<com.rndmodgames.futtoboru.system.data.FoundedLeague> foundedLeagues = new ArrayList<>();
     /** SCO-1890: the founders' squads, built after the start world (their own date, ids after every start id) */
     private List<Season> laterSquadSeasons = new ArrayList<>();
+    /**
+     * PACK-89: a league-less club of a league founded before the start (Queen's Park in an 1892-93 start) is borrowed
+     * only from a squad listed in a season starting at most this many years before the start (placeholder, D30).
+     */
+    public static final int LEAGUELESS_SQUAD_YEARS = 5;
     /** SCO-1890: data ids of the clubs that enter the world on a later founding day, not at the start */
     private Set<String> laterClubs = new HashSet<>();
     /** People already given to a squad at load (a second listing gets a copy), over both squad passes */
@@ -724,7 +729,8 @@ public class DatabaseLoader {
             if (r.has("founded")) { // SCO-1890: a league founded during the game
                 foundedLeagues.add(new com.rndmodgames.futtoboru.system.data.FoundedLeague(r.id(), r.ref("country"),
                         LocalDateTime.parse(r.str("founded")), r.refs("founders"),
-                        r.ref("replaces"))); // FOUND-DIV3: the league it takes over, or null
+                        r.ref("replaces"), // FOUND-DIV3: the league it takes over, or null
+                        r.refs("leaguelessClubs"))); // PACK-89: the country's clubs that enter outside it
             }
         }
         Log.info(Log.DATA_LOADING, "Finished loading " + competitions.size() + " Competitions.");
@@ -1009,7 +1015,7 @@ public class DatabaseLoader {
                 // FOUND-DIV3: a league of a country the start season already plays (the Third Division of 1920)
                 // keeps its founders in the start world: they are that country's clubs outside the League
                 if (f.founded().isAfter(season.getStartDate()) && !data.playsCountry(r, f.countryDataId())) {
-                    for (String club : f.founders()) {
+                    for (String club : f.entering()) { // PACK-89: the league-less clubs enter that day too
                         if (!participants.contains(club)) {
                             laterClubs.add(club);
                         }
@@ -1156,6 +1162,14 @@ public class DatabaseLoader {
                 int startYear = com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.firstSeason(
                         f.founded().toLocalDate(), f.countryDataId());
                 loadSquads(data, season, dataIds, rng, startYear, only, only, f.founded());
+                // PACK-89: then the league-less clubs that enter that day (after the founders: their draws never move),
+                // paid as clubs outside the league
+                Set<String> outside = new java.util.LinkedHashSet<>(f.leagueless());
+                outside.retainAll(laterClubs);
+                outside.removeAll(only);
+                if (!outside.isEmpty()) {
+                    loadSquads(data, season, dataIds, rng, startYear, new HashSet<>(), outside, f.founded());
+                }
             }
             loadFoundedBeforeStart(data, season, dataIds, rng);
         }
@@ -1183,6 +1197,14 @@ public class DatabaseLoader {
                     missing.add(id);
                 }
             }
+            // PACK-89: the league-less clubs too, after the founders, and only from a squad at most
+            // LEAGUELESS_SQUAD_YEARS old (an 1890-91 Queen's Park is not borrowed for a 1925 start: it stays out)
+            Set<String> outside = new java.util.LinkedHashSet<>();
+            for (String id : f.leagueless()) {
+                if (!missing.contains(id) && !clubsByDataId.containsKey(canonical(GameData.CLUB, id))) {
+                    outside.add(id);
+                }
+            }
             List<DataRecord> earlier = new ArrayList<>(data.all(GameData.SEASON));
             java.util.Collections.reverse(earlier);
             for (DataRecord r : earlier) {
@@ -1207,6 +1229,30 @@ public class DatabaseLoader {
                 source.setClubs(new ArrayList<>());
                 loadSquads(data, source, dataIds, rng, startYear, here, here, start.getStartDate());
                 missing.removeAll(here);
+            }
+            for (DataRecord r : earlier) {
+                if (outside.isEmpty()) {
+                    break;
+                }
+                LocalDateTime from = LocalDateTime.parse(r.str("start"));
+                if (r.id().equals(start.getDataId()) || from.isAfter(start.getStartDate())
+                        || from.getYear() < start.getStartDate().getYear() - LEAGUELESS_SQUAD_YEARS) {
+                    continue;
+                }
+                Set<String> here = new java.util.LinkedHashSet<>();
+                for (DataRecord sq : data.records("squad", r.id())) {
+                    if (outside.contains(sq.ref("club"))) {
+                        here.add(sq.ref("club"));
+                    }
+                }
+                if (here.isEmpty()) {
+                    continue;
+                }
+                Season source = new Season();
+                source.setDataId(r.id());
+                source.setClubs(new ArrayList<>());
+                loadSquads(data, source, dataIds, rng, startYear, new HashSet<>(), here, start.getStartDate());
+                outside.removeAll(here);
             }
         }
     }

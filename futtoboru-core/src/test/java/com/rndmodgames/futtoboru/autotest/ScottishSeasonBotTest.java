@@ -42,11 +42,15 @@ class ScottishSeasonBotTest extends BaseTest {
     /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest, without the Scottish League. */
     // PACK-91 (D31): re-pinned: the bot (at Linfield by May 1889) no longer stands for the English Alliance, which
     // the Irish League then raided mid-season; England's run before May 1890 moves with the Alliance's members
-    static final String ENGLAND_TO_FOUNDING = "b3cc94dd3d1460b9/1100";
+    // PACK-89 re-pin (was b3cc94dd3d1460b9/1100, 07b5decc7f2d61bb/278, fd43075f67a1ed03/1758): develop 3a454d7bf alone
+    // already gives the first two (England's own run moved after the PACK-91 pin: its 1890 Alliance elects five, 7 -> 12
+    // clubs, so 1890-91 has 132 + 132 + 56 Irish League fixtures); PACK-89 leaves them bit-identical. Only the reported
+    // 1891 digest moves (develop 3a454d7bf: b9b9a374d0029b1e/1771): the league-less Scots join the AI friendlies
+    static final String ENGLAND_TO_FOUNDING = "f2555e3ddc76ddc0/1102";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
-    static final String ENGLAND_FIXTURES_1890 = "07b5decc7f2d61bb/278";
+    static final String ENGLAND_FIXTURES_1890 = "fb350ad15cb33c32/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
-    static final String ENGLAND_TO_1891 = "fd43075f67a1ed03/1758";
+    static final String ENGLAND_TO_1891 = "ca3b9ae18f857fb1/1776";
 
     @AfterAll
     static void finish() {
@@ -111,13 +115,24 @@ class ScottishSeasonBotTest extends BaseTest {
         assertEquals(SeasonCalendar.forSeason(1891, "scotland").leagueOpening(), second.getStartDate().toLocalDate());
         assertEquals(11, second.getParticipantClubsIds().size());
 
+        // PACK-89 re-pin: a Scot plays only in a Scottish cup (the Glasgow and East of Scotland charity cups), and the
+        // Scottish clubs outside the League do enter them; no Scot is ever in an English cup
+        boolean scottishCupPlayed = false;
         for (Competition cup : g.getAllCups()) {
             for (CompetitionEdition e : cup.getEditions()) {
+                boolean scots = false;
+                boolean others = false;
                 for (Long id : e.getParticipantClubsIds()) {
-                    assertFalse(sl.getLeagueClubs().contains(g.getClubById(id)), cup.getName() + " entered a Scot");
+                    Club c = g.getClubById(id);
+                    boolean scot = c != null && c.getCountry() != null && "scotland".equals(c.getCountry().getDataId());
+                    scots |= scot;
+                    others |= !scot;
                 }
+                assertFalse(scots && others, cup.getName() + " mixed Scots and English clubs");
+                scottishCupPlayed |= scots;
             }
         }
+        assertTrue(scottishCupPlayed, "a Scottish charity cup was held in May 1891");
         CompetitionEdition fl90 = edition(Leagues.footballLeague(g), "1890-91");
         assertNotNull(fl90);
         assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");

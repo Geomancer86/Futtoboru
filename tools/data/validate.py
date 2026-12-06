@@ -269,7 +269,9 @@ SPECS = {
                     # SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                     "founded": ("datetime", False), "founders": ("refs?:club", False),
                     # FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)
-                    "replaces": ("ref:competition", False)},
+                    "replaces": ("ref:competition", False),
+                    # PACK-89: the country's clubs that enter the world on the founding day outside the league
+                    "leaguelessClubs": ("refs?:club", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
                   "country": ("ref:country", True), "parent": ("str", False), "level": ("int", False),
                   "founded": ("datetime", True), "sources": ("strs", True),
@@ -3493,7 +3495,25 @@ def resolve(kind: str, rid: str, aliases, ids, depth: int = 0):
 # its entry (listed in `retired`); a renamed record (old id in aliases.json) keeps the old entry and its new id
 # inherits that number, so runtime ids saved in games never shift. The game reads the same file (GameData).
 REGISTRY_MAX = 899_999       # numbers 900 000+ are for objects the game derives at load; 1 000 000+ for play
-REGISTRY_FIELDS = {"range", "next", "ids", "retired"}
+REGISTRY_FIELDS = {"range", "next", "ids", "retired", "moved"}
+
+
+def moved_entries(s: Scan) -> list:
+    """PACK-89: (holder pack, kind, lower id, number, from pack, where) of every well-formed `moved` entry. A record moved
+    from a season pack into core keeps the pack's number: the pack's `ids` entry stays (append-only) and core's `moved`
+    names it as kind -> id -> {"number": n, "from": pack}, so a core-only load numbers it the same."""
+    out = []
+    for pack, (reg, where) in s.registries.items():
+        moved = reg.get("moved") if isinstance(reg, dict) else None
+        if not isinstance(moved, dict):
+            continue
+        for kind, table in moved.items():
+            if kind not in KINDS or not isinstance(table, dict):
+                continue
+            for rid, e in table.items():
+                if isinstance(e, dict) and is_int(e.get("number")) and isinstance(e.get("from"), str):
+                    out.append((pack, kind, rid.lower(), e["number"], e["from"], f"{where}.moved.{kind}.{rid}"))
+    return out
 
 # ID-SPACE (5 Dec): the number bands (DATA_MODEL.md "Runtime numbers"). Every pack's range lies inside one band; no
 # existing number ever moved: the English start packs kept their first number, their range was cut to 10 000.
@@ -3551,6 +3571,8 @@ def registry_entries(s: Scan) -> dict:
             for rid, n in table.items():
                 if is_int(n):
                     out.setdefault((kind, rid.lower()), (n, pack))
+    for pack, kind, low, n, _src, _where in moved_entries(s):  # PACK-89: the pack's own entry, when loaded, is the same
+        out.setdefault((kind, low), (n, pack))
     return out
 
 
@@ -3653,6 +3675,45 @@ def check_registry(s: Scan):
                     rep.error(f"{where}.retired.{kind}", f"`{rid}` has no entry in `ids` (entries are never deleted)")
                 elif rid.lower() in s.ids[kind]:
                     rep.error(f"{where}.retired.{kind}", f"`{rid}` is retired but still a live record")
+    # PACK-89: `moved` (kind -> id -> {number, from}): a record moved into this pack keeps the number the `from` pack
+    # registered. With that pack loaded its entry must be there with the same number (one registration, not two);
+    # without it (a core-only load) the moved entry numbers the record. An id both in `ids` and `moved`, a number that
+    # differs from the pack's, or a moved entry with no record here is an error.
+    for pack, (reg, where) in s.registries.items():
+        moved = reg.get("moved") if isinstance(reg, dict) else None
+        if moved is None:
+            continue
+        if not isinstance(moved, dict):
+            rep.error(where, "`moved` must be an object of kind -> {data id: {number, from}}")
+            continue
+        for kind, table in moved.items():
+            if kind not in KINDS or not isinstance(table, dict):
+                rep.error(f"{where}.moved", f"unknown kind `{kind}` or not an object")
+                continue
+            for rid, e in table.items():
+                if not (isinstance(e, dict) and is_int(e.get("number")) and isinstance(e.get("from"), str)
+                        and set(e) <= {"number", "from"}):
+                    rep.error(f"{where}.moved.{kind}.{rid}", 'expected {"number": n, "from": pack}')
+    own_ids = {(p, k, rid.lower()) for p, (reg, _w) in s.registries.items() if isinstance(reg, dict)
+               and isinstance(reg.get("ids"), dict) for k, t in reg["ids"].items() if isinstance(t, dict) for rid in t}
+    live = {(p, k, low) for p, k, low, _w in s.records}
+    for pack, kind, low, n, src, where in moved_entries(s):
+        if (pack, kind, low) in own_ids:
+            rep.error(where, f"{kind} `{low}` is both in `ids` and in `moved` of {pack}/ids.json (one registration)")
+        if (pack, kind, low) not in live:
+            rep.error(where, f"{kind} `{low}` is moved into {pack} but {pack} has no such record")
+        if src in s.registries:
+            src_reg = s.registries[src][0]
+            had = ((src_reg.get("ids") or {}).get(kind) or {}).get(low) if isinstance(src_reg, dict) else None
+            if had != n:
+                rep.error(where, f"{kind} `{low}` moved from {src} with number {n}, but {src}/ids.json has {had}")
+        else:
+            key = (kind, low)
+            if key in seen_keys:
+                rep.error(where, f"{kind} `{low}` has two entries ({seen_keys[key]} and {pack} moved)")
+            if n in seen_numbers:
+                rep.error(where, f"number {n} is used twice ({seen_numbers[n]} and {pack} moved {kind} `{low}`)")
+            seen_numbers.setdefault(n, f"{pack} moved {kind} `{low}`")
     ranges.sort()
     for (_a1, b1, p1), (a2, _b2, p2) in zip(ranges, ranges[1:]):
         if a2 <= b1:

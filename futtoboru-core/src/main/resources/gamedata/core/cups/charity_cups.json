@@ -61,5 +61,44 @@
   "confidence": "placeholder",
   "sources": [],
   "notes": "CHARITY-01 placeholder (D30): local charity cups on Saturdays late in the season were common, but no Lancashire cup of this name is staged yet. The name, roster and charity are a game estimate until researched (a Liverpool, Lancashire or Manchester charity cup may replace it)."
+ },
+ {
+  "id": "glasgow-charity-cup",
+  "name": "Glasgow Charity Cup",
+  "region": "Glasgow",
+  "charity": "the Glasgow hospitals and charities",
+  "clubs": [
+   "queens-park",
+   "rangers",
+   "celtic",
+   "third-lanark",
+   "partick-thistle",
+   "cowlairs",
+   "linthouse"
+  ],
+  "startMonth": 5,
+  "from": 1890,
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Glasgow_Merchants_Charity_Cup"
+  ],
+  "notes": "PACK-89: the Glasgow Merchants' Charity Cup (from 1877) was played in May after the Scottish season, its gates for the city's charities. Held in the game from 1890-91, when the Scottish clubs are in the world (the Scottish League's founding day). The roster (the Glasgow clubs of our game) and the charity are game estimates; the real invitation list changed each year."
+ },
+ {
+  "id": "east-of-scotland-charity-cup",
+  "name": "East of Scotland Charity Cup",
+  "region": "Edinburgh and the Lothians",
+  "charity": "the Edinburgh Royal Infirmary",
+  "clubs": [
+   "heart-of-midlothian",
+   "hibernian",
+   "leith-athletic",
+   "mossend-swifts"
+  ],
+  "startMonth": 5,
+  "from": 1890,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "PACK-89 placeholder (D30): the Edinburgh clubs played local charity ties in May (the Rosebery Charity Cup from 1882-83 is the likely one, not staged yet). Name, roster and charity are a game estimate until researched; held in the game from 1890-91."
  }
 ]
