@@ -40,10 +40,19 @@ public class MatchScheduler {
      * friendly, 2d League, 2.5d Cup for every club).
      */
     BigDecimal ticketPrice(Club seller, Match match) {
-        BigDecimal price = com.rndmodgames.futtoboru.data.ClubEconomy.pounds(com.rndmodgames.futtoboru.engine.finances.GatePrice
-                .matchPence(seller, economyOf(seller, match), match));
+        com.rndmodgames.futtoboru.data.ClubEconomy economy = economyOf(seller, match);
+        double pence = com.rndmodgames.futtoboru.engine.finances.GatePrice.matchPence(seller, economy, match);
+        BigDecimal price = com.rndmodgames.futtoboru.data.ClubEconomy.pounds(pence);
         // ECO-08 (ECONOMY_1965 §4.1): admission is football rule/market money, not a price index, so it no longer
-        // takes the inflation factor (dated admission tables come with ECO-12)
+        // takes the inflation factor. ECO-12: from 1946 the country's dated admission table sets the League price;
+        // the club's own step, the kind of match and the occasion step keep their ratio to the League data price.
+        BigDecimal table = com.rndmodgames.futtoboru.engine.finances.AdmissionTables.leaguePounds(seller,
+                matchDay(match));
+        double base = table == null ? 0 : economy.admissionPence(Match.LEAGUE_MATCH);
+        if (table != null && base > 0) {
+            price = pence == base ? table
+                    : table.multiply(BigDecimal.valueOf(pence / base)).setScale(6, java.math.RoundingMode.HALF_UP);
+        }
         price = price.multiply(BigDecimal.valueOf(
                 com.rndmodgames.futtoboru.engine.finances.ExhibitionGate.admissionFactorOf(match))); // E-05
         if (seller != null && seller.getCommittee() != null && seller.getCommittee().getAdmissionPercent() != 100) {
@@ -54,9 +63,13 @@ public class MatchScheduler {
         return price;
     }
 
-    private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {
-        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
+    private java.time.LocalDate matchDay(Match match) {
+        return match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
                 : game.getCurrentGame().getGameDate().toLocalDate();
+    }
+
+    private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {
+        java.time.LocalDate day = matchDay(match);
         return com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game.getCurrentGame(), seller, day);
     }
 
@@ -374,10 +387,12 @@ public class MatchScheduler {
                     book(scheduled, awayClub, 0, dayCash.subtract(half));
                     break;
                 }
-                default:
-                    book(scheduled, club, randomTickets, dayCash);
-                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, dayCash, currentDate); // GRD-01b
+                default: {
+                    BigDecimal kept = bookGateShares(scheduled, club, awayClub, dayCash);
+                    book(scheduled, club, randomTickets, kept);
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, kept, currentDate); // GRD-01b
                     break;
+                }
                 }
 
             } else {
@@ -401,6 +416,40 @@ public class MatchScheduler {
         friendlies.answerProposals(club);
     }
     
+    /**
+     * ECO-12: the rule money off a League gate at the home ground (from 1946, finances/gate_shares.json): the
+     * league's levy goes to its pool (no club books it until ECO-13 pays the pool out) and the visitors' share is
+     * booked to the away club. Both are kept as ledger records on the match's gate entries, in each club's book
+     * money: the home club's {@code leagueLevy} and {@code visitorsShare} (negative, paid), the visitors'
+     * {@code visitorsShare} (positive, received, also in its gate takings). Every club alike (D31).
+     *
+     * @return what the home club keeps (the whole gate when no rule applies)
+     */
+    BigDecimal bookGateShares(Match match, Club home, Club away, BigDecimal gate) {
+        if (match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH || away == null) {
+            return gate;
+        }
+        com.rndmodgames.futtoboru.engine.finances.AdmissionTables.Share rule =
+                com.rndmodgames.futtoboru.engine.finances.AdmissionTables.shareOn(home, matchDay(match));
+        if (rule == null) {
+            return gate;
+        }
+        com.rndmodgames.futtoboru.engine.finances.AdmissionTables.Split split =
+                com.rndmodgames.futtoboru.engine.finances.AdmissionTables.split(rule, gate);
+        MatchIncome homeEntry = findOrCreateMatchIncome(match, home);
+        homeEntry.setLeagueLevy(homeEntry.getLeagueLevy()
+                .add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, split.levy())));
+        homeEntry.setVisitorsShare(homeEntry.getVisitorsShare()
+                .subtract(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, split.visitors())));
+        if (split.visitors().signum() > 0) {
+            book(match, away, 0, split.visitors());
+            MatchIncome awayEntry = findOrCreateMatchIncome(match, away);
+            awayEntry.setVisitorsShare(awayEntry.getVisitorsShare()
+                    .add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(away, split.visitors())));
+        }
+        return split.kept();
+    }
+
     /** Books a share of a match's gate to a club: its gate entry, balance and period income (P2-12: once a day). */
     private void book(Match match, Club club, int tickets, BigDecimal pounds) {
         // ECO-06: the match keeps engine pounds; the club books its share in its own money

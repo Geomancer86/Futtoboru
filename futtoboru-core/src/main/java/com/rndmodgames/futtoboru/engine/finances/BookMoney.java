@@ -45,7 +45,8 @@ public final class BookMoney {
     static final Map<String, Set<String>> LIST_FIELDS = Map.of(
             "financialHistory", Set.of("balance", "income", "expenditure", "matchDayIncome", "ticketSales",
                     "otherIncome", "playerWages", "staffWages", "facilityCosts", "otherExpenditure"),
-            "matchIncomes", Set.of("ticketRevenue", "hospitalityRevenue", "merchandiseRevenue", "guarantee"),
+            "matchIncomes", Set.of("ticketRevenue", "hospitalityRevenue", "merchandiseRevenue", "guarantee",
+                    "leagueLevy", "visitorsShare"),
             "expensesHistory", Set.of("playerWages", "staffWages", "secretaryWage", "stadiumMaintenance",
                     "pitchMaintenance", "materialsEquipment", "travelExpenses", "matchdayExpenses",
                     "administrativeExpenses", "stadiumRent", "otherExpenses", "interestExpenses", "totalExpenses",
