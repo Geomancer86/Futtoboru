@@ -501,6 +501,25 @@ public final class InstantSubstitutes {
     }
 
     /**
+     * FIX-SUBORDER: the secretary's tactical {@code order} for club {@code clubId} as a substitution at the change of
+     * ends when it was not carried out ({@code made}: the match's substitutions, both sides), null when there was no
+     * order (none, {@link Order#KEEP}) or it was made. With one substitute allowed and him gone on for a hurt man, the
+     * order is dropped; the report says so.
+     */
+    public static Substitution dropped(Long clubId, List<Substitution> made, Order order) {
+        if (clubId == null || order == null || order.keep()) {
+            return null;
+        }
+        for (Substitution s : made != null ? made : List.<Substitution>of()) {
+            if (s != null && clubId.equals(s.getClubId()) && s.getReason() == Substitution.Reason.TACTICAL
+                    && order.offId().equals(s.getOffId()) && order.onId().equals(s.getOnId())) {
+                return null;
+            }
+        }
+        return new Substitution(clubId, HurtMen.HALF, order.offId(), order.onId(), Substitution.Reason.TACTICAL);
+    }
+
+    /**
      * SUB-07: one side's substitutions with its tactical change added at the change of ends ({@code subs}, those
      * decided so far): the secretary's {@code order} when given, else the trainer's {@link Plan} from {@code lead}
      * (goals up at half time). Nothing is read (era or stream) when the side names no bench; nothing changes unless

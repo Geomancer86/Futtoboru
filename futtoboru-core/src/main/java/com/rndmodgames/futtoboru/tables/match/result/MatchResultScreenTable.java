@@ -136,6 +136,8 @@ public class MatchResultScreenTable extends VisTable {
     private VisTable hurtButtons;
     /** SUB-04: true when the rules allow the substitute for the hurt man the panel asks about */
     private boolean substituteOffered;
+    /** FIX-SUBORDER: the hurt man's surname, for the tactical row's "why" line */
+    private String hurtName = "?";
 
     private VisTable intervalPanel;
     private boolean intervalShown;
@@ -163,7 +165,7 @@ public class MatchResultScreenTable extends VisTable {
         java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null
                 ? java.util.Map.of(hurtMan.getPersonId(), hurtCall) : java.util.Map.of();
         // SUB-07: the tactical substitution goes with the word (none chosen: the trainer's plan)
-        engine.giveIntervalOrders(word, calls, tacticalOrder); // records the match; the menu may rebuild this screen
+        engine.giveIntervalOrders(word, calls, tacticalBlocked() ? null : tacticalOrder); // records the match; the menu may rebuild this screen
         if (tickerFlow.pending()) {
             updateDynamicComponents();
         }
@@ -180,6 +182,46 @@ public class MatchResultScreenTable extends VisTable {
             com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
     /** SUB-07: the order given (null: the trainer's plan; {@code Order.KEEP}: no change) */
     private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order tacticalOrder;
+    /** FIX-SUBORDER: the tactical row's choices and its "why" line (null when the row is not shown) */
+    private com.kotcrab.vis.ui.widget.VisSelectBox<String> tacticalOff;
+    private com.kotcrab.vis.ui.widget.VisSelectBox<String> tacticalOn;
+    private VisTable tacticalWhy;
+    /** FIX-SUBORDER: name of the tactical row's "why" line (the single substitute goes on for the hurt man) */
+    public static final String TACTICAL_WHY_NAME = "tactical-sub-why";
+
+    /**
+     * FIX-SUBORDER: true while the substitute is sent on for the hurt man and that uses the last one allowed: no
+     * tactical change can be made this half, the secretary's or the trainer's.
+     */
+    public boolean tacticalBlocked() {
+        return tactical.open() && tactical.left() <= 1 && hurtMan != null && substituteOffered
+                && hurtCall == com.rndmodgames.futtoboru.data.HurtCall.SUBSTITUTE;
+    }
+
+    /** FIX-SUBORDER: the tactical row as the hurt man's call leaves it: disabled with its "why" line, or open. */
+    private void refreshTacticalBlock() {
+        if (tacticalOff == null || tacticalWhy == null) {
+            return;
+        }
+        boolean blocked = tacticalBlocked();
+        if (blocked) {
+            tacticalOrder = null;
+            tacticalOff.setSelectedIndex(0); // the trainer's way, which has nobody left either
+        }
+        tacticalOff.setDisabled(blocked);
+        if (tacticalOn != null) {
+            tacticalOn.setDisabled(blocked);
+        }
+        tacticalWhy.clear();
+        if (blocked) {
+            VisLabel why = CompetitionUi.dim(LanguageModLoader.format("interval_sub_used_line", hurtName));
+            why.setWrap(true);
+            why.setName(TACTICAL_WHY_NAME);
+            tacticalWhy.add(why).width(tacticalWrap).left();
+        }
+    }
+
+    private float tacticalWrap;
 
     /** SUB-07: the tactical choice the panel offers (tests). */
     public com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt tactical() {
@@ -196,8 +238,8 @@ public class MatchResultScreenTable extends VisTable {
      * unless the rules of the day allow any substitution and both men are where the order says.
      */
     public void chooseTacticalSub(com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order order) {
-        if (!tactical.open()) {
-            return;
+        if (!tactical.open() || order != null && tacticalBlocked()) {
+            return; // FIX-SUBORDER: the one substitute goes on for the hurt man
         }
         if (order != null && !order.keep()
                 && (!tactical.field().contains(order.offId()) || !tactical.bench().contains(order.onId()))) {
@@ -216,6 +258,9 @@ public class MatchResultScreenTable extends VisTable {
         tactical = engine != null ? engine.intervalTactical(lead)
                 : com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.TacticalAt.NONE;
         tacticalOrder = null;
+        tacticalOff = null;
+        tacticalOn = null;
+        tacticalWhy = null;
         if (!tactical.open()) {
             return;
         }
@@ -286,6 +331,13 @@ public class MatchResultScreenTable extends VisTable {
             row.add(on).pad(UiTheme.space("xxs")); // with one man on the bench the line names him
         }
         intervalPanel.add(row).center().padTop(UiTheme.space("xxs")).row();
+        // FIX-SUBORDER: with the one substitute sent on for the hurt man the row is disabled and says why
+        tacticalOff = off;
+        tacticalOn = on;
+        tacticalWrap = wrap;
+        tacticalWhy = new VisTable();
+        intervalPanel.add(tacticalWhy).width(wrap).left().row();
+        refreshTacticalBlock();
     }
 
     private static String surnameOf(Player p) {
@@ -305,6 +357,7 @@ public class MatchResultScreenTable extends VisTable {
         }
         hurtCall = call;
         fillHurtButtons();
+        refreshTacticalBlock(); // FIX-SUBORDER
     }
 
     /**
@@ -326,6 +379,7 @@ public class MatchResultScreenTable extends VisTable {
         com.rndmodgames.futtoboru.data.Player man =
                 com.rndmodgames.futtoboru.engine.simulation.IntervalWords.playerOf(mine, hurtMan.getPersonId());
         String name = man != null && MatchVoices.surname(man) != null ? MatchVoices.surname(man) : "?";
+        hurtName = name;
         // SUB-04: the substitute is a call only where the rules of the day allow him for this man
         com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval bench = engine.intervalBench();
         substituteOffered = bench.offers(hurtMan.getPersonId());

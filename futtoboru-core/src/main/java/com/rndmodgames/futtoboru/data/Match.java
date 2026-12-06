@@ -87,6 +87,11 @@ public class Match implements Serializable {
      * (FIX-QUOTA2): they stayed on. Optional; null = none, as every old save.
      */
     private java.util.List<Long> subsRefused;
+    /**
+     * FIX-SUBORDER: the secretaries' tactical substitutions given at the interval that were not carried out (the one
+     * substitute already gone on for a hurt man, or refused), both sides. Optional; null = none, as every old save.
+     */
+    private java.util.List<Substitution> subOrdersDropped;
 
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
@@ -590,6 +595,17 @@ public class Match implements Serializable {
     /** FIX-UI65: records the refused men (null or empty stores nothing, so a match with none saves nothing new). */
     public void setSubsRefused(java.util.List<Long> refused) {
         this.subsRefused = refused == null || refused.isEmpty() ? null : new java.util.ArrayList<>(refused);
+    }
+
+    /** FIX-SUBORDER: the tactical orders given at the interval and not carried out, a read-only view; never null. */
+    public java.util.List<Substitution> getSubOrdersDropped() {
+        return subOrdersDropped != null ? java.util.Collections.unmodifiableList(subOrdersDropped)
+                : java.util.Collections.emptyList();
+    }
+
+    /** FIX-SUBORDER: records the dropped orders (null or empty stores nothing). */
+    public void setSubOrdersDropped(java.util.List<Substitution> dropped) {
+        this.subOrdersDropped = dropped == null || dropped.isEmpty() ? null : new java.util.ArrayList<>(dropped);
     }
 
     /** G-03: the minute of each home goal, ascending (empty when unknown). Never null. */
