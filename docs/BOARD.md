@@ -17,7 +17,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
 | SCOT-PLAY-2 (D69: the 9 Dec lever wait is void): SCOT-PLAY-1's held items: real expenses payments, a higher AI approach rate, perceived (not true) rank in the why line, the AI plea in English careers, Scottish amateurism in English careers (re-pins ScottishSeasonBotTest), an English 1890-91 start | BOOK3PRO | `b3/SCOT-PLAY-2` | 2026-12-06 |
-| FIX-DEVREDS2 (D31): reds SCOT-PLAY-2 saw on develop: EconomySeasonTests (sheffield-united joined during the year), SaveSizeProbeTests (45 MB), FullSeasonTests (4), Carry91RolloverTests (2), SeasonPackRolloverTests (2): rerun on current develop, fix what is still red | BOOK3PRO | `b3/FIX-DEVREDS2` | 2026-12-06 |
+| FIX-FULLSEASON (D31): FullSeasonTests reds: Darwen keeps 12 men after joining the League (no squad top-up on joining?); the player's 1889-90 committee expectations letter missing | BOOK3PRO | `b3/FIX-FULLSEASON` | 2026-12-06 |
+| FIX-SAVESIZE (D31): SaveSizeProbeTests 45.7 MB: probe counts every league's rollover (stops Apr 1891), playerAttributeSnapshots 13.5 MB unbounded; fix the probe, cap the history | BOOK3PRO | `b3/FIX-SAVESIZE` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 | # | Card | Goal | Model | Needs / source |
