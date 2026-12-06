@@ -91,7 +91,8 @@ class NewGameEntersLaterTests {
                 missing.append(' ').append(id).append(c == null ? "(no db club)" : "");
             }
         }
-        assertEquals(onTheDay, scots(g), "the Scottish clubs of the world on the day; missing:" + missing);
+        assertEquals("", missing.toString(), "every club of the founding day is in the world");
+        assertEquals(onTheDay, scots(g), "the Scottish clubs of the world on the day; missing:" + missing + " have:" + g.getAllClubs().stream().filter(c -> c.getCountry() != null && "scotland".equals(c.getCountry().getDataId())).map(Club::getDataId).sorted().toList());
         assertNotNull(Leagues.byDataId(g, "scottish-league"));
     }
 
@@ -102,9 +103,17 @@ class NewGameEntersLaterTests {
 
     @Test
     void anEighteenEightyNineCareerWithEveryCountryTickedHasNoScotBeforeTheFoundingDay() {
-        // 11 league-less clubs have no 1889-90 squad to build from (data gap, not this fix), so 21 enter.
-        // Third Lanark and Queen's Park are in the 1889-90 squads (FA Cup entrants), so they are there from day one
-        enterOnTheFoundingDay(uiCareer("1889-90", "preston-north-end"), 2, 21);
+        // FIX-ENTERS89: all 30 Scots of the league's founding day (11 founders + 19 league-less, competitions.json
+        // scottish-league) enter on 30 April 1890. The 1889-90 squads add two Scottish clubs outside those 30
+        // (Newmilns, St Bernard's: in the world from day one), so 32 in all. 11 league-less clubs have only 1888-89
+        // squads and are built from them, as the 1888-89 start builds them
+        SaveGame g = uiCareer("1889-90", "preston-north-end");
+        enterOnTheFoundingDay(g, 2, 32);
+        for (String id : List.of("kilmarnock", "mossend-swifts", "montrose", "hurlford", "greenock-morton",
+                "raith-rovers", "ayr", "linthouse", "royal-albert", "moffat", "dykebar")) {
+            Club c = g.getClubById(DatabaseLoader.getInstance().getClubByDataId(id).getId());
+            assertTrue(c.getPlayers().size() >= 11, id + " has its squad: " + c.getPlayers().size());
+        }
     }
 
     @Test

@@ -1284,6 +1284,39 @@ public class DatabaseLoader {
                 if (!outside.isEmpty()) {
                     loadSquads(data, season, dataIds, rng, startYear, new HashSet<>(), outside, f.founded());
                 }
+                // FIX-ENTERS89: entrants with no squad in the start season (11 league-less Scots in an 1889-90 start)
+                // are built the way the 1888-89 start builds them, from the latest earlier season that lists them
+                Set<String> founders = new java.util.LinkedHashSet<>(f.founders());
+                Set<String> unbuilt = new java.util.LinkedHashSet<>(f.entering());
+                unbuilt.retainAll(laterClubs);
+                unbuilt.removeIf(id -> clubsByDataId.containsKey(canonical(GameData.CLUB, id)));
+                List<DataRecord> earlier = new ArrayList<>(data.all(GameData.SEASON));
+                java.util.Collections.reverse(earlier);
+                for (DataRecord r : earlier) {
+                    if (unbuilt.isEmpty()) {
+                        break;
+                    }
+                    if (r.id().equals(season.getDataId())
+                            || LocalDateTime.parse(r.str("start")).isAfter(season.getStartDate())) {
+                        continue;
+                    }
+                    Set<String> here = new java.util.LinkedHashSet<>();
+                    for (DataRecord sq : data.records("squad", r.id())) {
+                        if (unbuilt.contains(sq.ref("club"))) {
+                            here.add(sq.ref("club"));
+                        }
+                    }
+                    if (here.isEmpty()) {
+                        continue;
+                    }
+                    Set<String> league = new HashSet<>(here);
+                    league.retainAll(founders);
+                    Season source = new Season(); // the squads' own season, only to read them (never a season of play)
+                    source.setDataId(r.id());
+                    source.setClubs(new ArrayList<>());
+                    loadSquads(data, source, dataIds, rng, startYear, league, here, f.founded());
+                    unbuilt.removeAll(here);
+                }
             }
             loadFoundedBeforeStart(data, season, dataIds, rng);
             loadFoundersFromFirstSeason(data, season, dataIds, rng);
