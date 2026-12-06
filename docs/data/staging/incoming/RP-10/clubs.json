@@ -1,0 +1,35 @@
+[
+  {
+    "id": "deportivo-espanol-buenos-aires",
+    "name": "Deportivo Español",
+    "fullName": "Club Deportivo Español",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ],
+    "notes": "RP-10: Primera B 1965 and 1966 participant, city Buenos Aires as printed. Nothing else read."
+  },
+  {
+    "id": "deportivo-italiano-buenos-aires",
+    "name": "Deportivo Italiano",
+    "fullName": "Club Deportivo Italiano",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ],
+    "notes": "RP-10: Primera B 1965 (printed 'Italiano') and 1966 ('Deportivo Italiano'), city Buenos Aires as printed; read as one club (same city, same league). Nothing else read."
+  },
+  {
+    "id": "villa-dalmine",
+    "name": "Villa Dálmine",
+    "fullName": "Club Villa Dálmine",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ],
+    "notes": "RP-10: Primera B 1965 and 1966 participant, city Campana as printed. Nothing else read."
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "argentine-primera-b",
+    "name": "Argentine Primera B",
+    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ],
+    "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv (pack_ready.py LATAM_LEAGUES has no mapping for this competition yet)."
+  }
+]
