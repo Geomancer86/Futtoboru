@@ -55,3 +55,8 @@ Scope: 246 men at English League/Alliance clubs had no position at the start; 75
 - charlie-shelton-1864: Notts County 1890-91 only part-time, 1891-92 gap
 - jimmy-oswald-1868: Notts County printed 1893
 - tom-pearson-1866: no matching article URL found
+
+## Fold (R-862, 2026-12-05)
+- `incoming/R-862/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_R-862.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
