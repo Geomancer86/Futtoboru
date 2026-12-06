@@ -123,6 +123,12 @@ public class Match implements Serializable {
     // D36-8a: the one place the committee changed on each side's sheet at kick-off (optional, null when none)
     private CommitteeChange homeCommitteeChange;
     private CommitteeChange awayCommitteeChange;
+    /** MGR-06: the favourite the committee put in per side at kick-off (optional in saves). */
+    private CommitteeChange homeCommitteeFavour;
+    private CommitteeChange awayCommitteeFavour;
+    /** MGR-06: the man the side's secretary stood firm on for this match (optional in saves). */
+    private Long homeStoodFirmId;
+    private Long awayStoodFirmId;
 
     // Basic attendance stats to avoid overselling a Match
     private Integer attendance = 0;
@@ -399,6 +405,42 @@ public class Match implements Serializable {
 
     public void setAwayCommitteeChange(CommitteeChange awayCommitteeChange) {
         this.awayCommitteeChange = awayCommitteeChange;
+    }
+
+    /** MGR-06: the favourite the committee put in on the home side's sheet at kick-off; null when none. */
+    public CommitteeChange getHomeCommitteeFavour() {
+        return homeCommitteeFavour;
+    }
+
+    public void setHomeCommitteeFavour(CommitteeChange homeCommitteeFavour) {
+        this.homeCommitteeFavour = homeCommitteeFavour;
+    }
+
+    /** MGR-06: the favourite the committee put in on the away side's sheet at kick-off; null when none. */
+    public CommitteeChange getAwayCommitteeFavour() {
+        return awayCommitteeFavour;
+    }
+
+    public void setAwayCommitteeFavour(CommitteeChange awayCommitteeFavour) {
+        this.awayCommitteeFavour = awayCommitteeFavour;
+    }
+
+    /** MGR-06: the man the home secretary stood firm on (the committee gave way on him); null when none. */
+    public Long getHomeStoodFirmId() {
+        return homeStoodFirmId;
+    }
+
+    public void setHomeStoodFirmId(Long homeStoodFirmId) {
+        this.homeStoodFirmId = homeStoodFirmId;
+    }
+
+    /** MGR-06: the man the away secretary stood firm on; null when none. */
+    public Long getAwayStoodFirmId() {
+        return awayStoodFirmId;
+    }
+
+    public void setAwayStoodFirmId(Long awayStoodFirmId) {
+        this.awayStoodFirmId = awayStoodFirmId;
     }
 
     /** MD-01d: the home secretary's word to his men before kick-off; null when none was said. */

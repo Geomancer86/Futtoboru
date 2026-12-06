@@ -124,6 +124,8 @@ public class MatchPreviewScreenTable extends VisTable {
     private boolean showingOpposition;
     /** MD-01b: the match whose opposition card was read (step 1 is done for it) */
     private Match oppositionRead;
+    /** MGR-06: the match whose committee changes the player accepted (the choice's buttons go) */
+    private Match committeeAccepted;
     
     // Dynamic Components
     VisTable mainTable = new VisTable(true);
@@ -393,8 +395,9 @@ public class MatchPreviewScreenTable extends VisTable {
         TeamSheet sheet = isHome ? homeSheet : awaySheet;
         // TRF-06: a man the transfer deadline bars from this match is named too
         TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine, save, match) : null;
-        boolean night = sheet != null
-                && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
+        com.rndmodgames.futtoboru.data.CommitteeChange[] nights = sheet != null
+                ? TeamSheets.committeeChangesFor(match, mine, isHome, save, game.random()) : null;
+        boolean night = nights != null && (nights[0] != null || nights[1] != null); // MGR-06: the favourite too
         Player captainMan = null;
         if (sheet != null && sheet.getCaptainId() != null && sheet.isSelected(sheet.getCaptainId())) {
             captainMan = TeamSheets.squadById(mine).get(sheet.getCaptainId());
@@ -1260,20 +1263,27 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         }
         // D36-8b: the place the committee will change at kick-off (the player's club only), named before the match
-        com.rndmodgames.futtoboru.data.CommitteeChange night = club == save.getCurrentClub() && sheet != null
-                ? TeamSheets.committeeChangeFor(match, club, club.getId().equals(match.getHomeClubId()), save,
+        // MGR-06: with its favourite too, each with a why line, and the eve-of-match choice: stand firm or accept
+        com.rndmodgames.futtoboru.data.CommitteeChange[] nights = club == save.getCurrentClub() && sheet != null
+                ? TeamSheets.committeeChangesFor(match, club, club.getId().equals(match.getHomeClubId()), save,
                         game.random())
-                : null;
-        if (night != null) {
-            VisLabel note = new WrapLabel(TeamSheets.committeeNightLine(night, club, sheet));
-            note.setColor(UiTheme.color("state.warning"));
-            note.setWrap(true);
-            column.add(note).left().colspan(4).width(UiTheme.size("col.xwide"));
-            column.row();
+                : new com.rndmodgames.futtoboru.data.CommitteeChange[2];
+        if (club == save.getCurrentClub() && sheet != null) {
+            VisTable choice = CommitteeSelectionPanel.card(save, match, club, game.random(),
+                    committeeAccepted == match, () -> {
+                        committeeAccepted = match;
+                        updateDynamicComponents();
+                    }, this::updateDynamicComponents);
+            if (choice != null) {
+                column.add(choice).left().colspan(4).width(UiTheme.size("col.xwide"));
+                column.row();
+            }
         }
         int place = 0;
         for (MatchPreviewData.Line line : eleven) {
-            boolean marked = night != null && place++ == night.getSlot();
+            int slot = place++;
+            boolean marked = nights[0] != null && slot == nights[0].getSlot()
+                    || nights[1] != null && slot == nights[1].getSlot();
             column.add(swatch(shirt)).size(UiTheme.size("preview.swatch")).left();
             String shown = line.player() != null ? name(line.player())
                     : LanguageModLoader.getValue("preview_empty_place");
