@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bonita-banana-ecuador",
+    "name": "Bonita Banana",
+    "fullName": "Bonita Banana",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ],
+    "notes": "R-924: printed 'Bonita Banana' in the 1978 Serie A Segunda etapa (promoted as winner of the Serie B first stage; 5th, 22 points); es Wikipedia lists its city as Machala (El Oro). Not merged with any other club on the name. Founding date, ground and colours not printed. Read through the fetch tool (a small model summarised each page), so facts are unverified."
+  },
+  {
+    "id": "ud-valdez-ecuador",
+    "name": "UD Valdez",
+    "fullName": "U.D. Valdez",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ],
+    "notes": "R-924: printed 'UD Valdez' / 'U.D. Valdez' in the 1978 Serie A Segunda etapa (promoted as winner of the Serie B first stage; last, 9 points, relegated); es Wikipedia lists its city as Milagro (Guayas). NOT merged with the existing valdez-sporting-club (founded 1991 per its record) on the name alone; the pages do not link them. Founding date, ground and colours not printed. Read through the fetch tool, so facts are unverified."
+  }
+]
