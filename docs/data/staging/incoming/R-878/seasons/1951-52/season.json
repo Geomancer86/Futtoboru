@@ -1,0 +1,37 @@
+{
+  "id": "1951-52",
+  "name": "1951-52 Season",
+  "description": "Staged pack for the 1951-52 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1951-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex52.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1951-52",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1951-52 Liga Mayor",
+      "participants": [
+        "club-leon",
+        "cd-guadalajara",
+        "atlas-guadalajara",
+        "cd-oro-guadalajara",
+        "atlante-mexico-city",
+        "tampico-mexico",
+        "necaxa-mexico-city",
+        "puebla-fc",
+        "club-atletico-zacatepec",
+        "marte-mexico-city",
+        "club-america-mexico-city",
+        "cd-veracruz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex52.html"
+      ],
+      "notes": "R-878: Liga Mayor 1951-52: 12 clubs, 22 rounds, 132 matches staged; table equals the rows. Leon champions (printed); Veracruz relegated. Veracruz 2-3 Necaxa (round 10) printed suspended at 85 minutes, result stood: staged with the printed score. Postponed matches (rounds 1, 6, 12, 13 pending blocks; round 6 America v Leon and round 14 Oro v Veracruz postponed by storm and replayed in the same round) staged once as the later played match with their printed dates. Second division pending matches, Copa Mexico and Campeon de Campeones not staged."
+    }
+  ]
+}

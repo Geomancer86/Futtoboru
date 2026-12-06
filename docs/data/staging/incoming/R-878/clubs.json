@@ -1,0 +1,24 @@
+[
+  {
+    "id": "association-chorrillos-lima",
+    "name": "Association Chorrillos",
+    "fullName": "Association Chorrillos",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952"
+    ],
+    "notes": "R-878: printed \"Association Chorrillos\" in the 1952 Peruvian Primera Division (last, relegated to the Segunda Division 1953; promoted from the Segunda 1951). Founding date and ground not printed. Not merged with alianza-chorrillos-lima or escuela-militar-de-chorrillos-lima on name alone."
+  },
+  {
+    "id": "carlos-concha-lima",
+    "name": "Carlos Concha",
+    "fullName": "Carlos Concha",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954"
+    ],
+    "notes": "R-878: printed \"Carlos Concha\" in the 1954 Peruvian Primera Division (last, relegated to the Segunda Division 1955). Founding date, city and ground not printed."
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "id": "1951",
+  "name": "1951 Season",
+  "description": "Staged pack for the 1951 season (calendar-year season): the Argentine and Uruguayan Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1951-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uru51.html",
+    "https://www.rsssf.org/tablesa/arg51.html",
+    "https://www.rsssf.org/tablesc/chile51.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
+  ],
+  "countries": [
+    "uruguay",
+    "argentina",
+    "brazil",
+    "chile",
+    "peru"
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-02",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesu/uru51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder, to be replaced by a dated source. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesu/uru51.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-15",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg51.html",
+          "notes": "First match printed 1951-04-15. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-05",
+          "weekday": "wednesday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg51.html",
+          "notes": "Last match printed within 1951: 1951-12-05 (includes the playoff where there is one). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg51.html"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-02",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1951.htm",
+          "notes": "First match printed 1951-06-02 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-30",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1951.htm",
+          "notes": "Last match printed 1951-12-30 within the year (latest of the editions; some matches fall in the next year). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1951.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile51.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile51.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-30",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951",
+          "notes": "Opened 30 June 1951 (es Wikipedia prose)."
+        },
+        "closes": {
+          "onOrBefore": "11-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951",
+          "notes": "Closed 18 November 1951 (es Wikipedia prose)."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
+        ],
+        "notes": "Rounds on a Saturday and Sunday pair; round 13 prints the year 1943."
+      },
+      "notes": "Calendar-year season: label 1951, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1951",
+      "competition": "uruguayan-primera-division",
+      "name": "1951 Uruguayan Primera Division",
+      "participants": [
+        "ca-river-plate-montevideo",
+        "central-football-club-montevideo",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "montevideo-wanderers-uruguay",
+        "nacional-uruguay",
+        "rampla-juniors-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uru51.html"
+      ],
+      "notes": "R-873: 10 clubs, 18 rounds, 90 matches, undated; Penarol champions; Montevideo Wanderers relegated. Table differs from the rows for Nacional and Danubio (exception filed). Primera B not staged."
+    },
+    {
+      "id": "argentine-primera-division-1951",
+      "competition": "argentine-primera-division",
+      "name": "1951 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "quilmes-cricket-club",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg51.html"
+      ],
+      "notes": "R-873: 17 clubs, 34 rounds, 272 rows + a two-leg championship playoff (Racing Club v Banfield, 1 and 5 Dec, Racing champions); Quilmes and Gimnasia y Esgrima relegated. Table (arghist) equals the rows for every club (Racing printed without a position)."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1951",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1951 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "bangu-athletic-club",
+        "botafogo-football-club",
+        "clube-de-regatas-do-flamengo",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "madureira-esporte-clube",
+        "canto-do-rio-niteroi"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1951.htm"
+      ],
+      "notes": "R-874: 11 clubs, 110 rows (5 dated Jan 1952); Fluminense and Bangu level on 31 points, Fluminense champions by two tie-break matches (13 and 20 Jan 1952) in results_1951_rio-lfrj_playoff.csv. Madureira 2-1 Botafogo (9 Dec): Botafogo claim for the points not upheld, match counted."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1951",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1951 Campeonato Paulista (LPF, professional)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "palestra-italia-sao-paulo",
+        "portuguesa-sao-paulo",
+        "sao-paulo-futebol-clube",
+        "santos-futebol-clube",
+        "guarani-campinas",
+        "ponte-preta-campinas",
+        "radium-fc",
+        "portuguesa-santista-santos",
+        "comercial-fc-sao-paulo",
+        "juventus-sao-paulo",
+        "xv-de-novembro-piracicaba",
+        "sao-paulo-railway-fc-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "jabaquara-atletico-clube-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+      ],
+      "notes": "R-874: 15 clubs, 210 rows (to 27 Jan 1952); Corinthians champions; XV de Jau v Jabaquara 3-match playoff (Feb 1952) in the playoff file. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1951",
+      "competition": "chilean-primera-division",
+      "name": "1951 Primera Division (Chile)",
+      "participants": [
+        "union-espanola",
+        "audax-italiano",
+        "colo-colo",
+        "everton-vina-del-mar",
+        "santiago-morning",
+        "universidad-de-chile",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "iberia-santiago",
+        "magallanes",
+        "green-cross-santiago",
+        "club-deportivo-ferrobadminton"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile51.html"
+      ],
+      "notes": "R-878: 12 clubs, 22 rounds first stage, then a 6-club championship group and a 6-club relegation group (5 rounds each); 162 rows, no dates; aggregate table staged. Union Espanola and Audax Italiano level on 36 points, Union Espanola champions by the final of 13 Dec 1951 (1-0, _playoff file). Ferrobadminton last but not relegated (printed rule note, unconfirmed). Table differs from the rows for Colo Colo GA and Santiago Wanderers GF (exception filed)."
+    },
+    {
+      "id": "peruvian-primera-division-1951",
+      "competition": "peruvian-primera-division",
+      "name": "1951 Peruvian Primera Division",
+      "participants": [
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "mariscal-sucre-fc",
+        "alianza-lima",
+        "ciclista-lima",
+        "centro-iqueno-lima",
+        "universitario-de-deportes",
+        "sporting-tabaco-lima",
+        "atletico-chalaco",
+        "club-union-callao"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
+      ],
+      "notes": "R-878: 10 clubs, 90 matches from the results grid (es Wikipedia; no round or date per match; opened 30 Jun, closed 18 Nov 1951). Points 2-1-0 fit the printed points. Sport Boys champions (no playoff needed). Table differs from the rows for Sport Boys GA, Mariscal Sucre GF and Union Callao GA (exception filed). Mariscal Sucre = mariscal-sucre-fc (the page's name; existing record says renamed from Sucre FC in 1951; not merged with sucre-fbc-lima on name alone)."
+    }
+  ]
+}

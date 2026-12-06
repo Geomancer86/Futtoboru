@@ -1,0 +1,43 @@
+[
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "colo-colo",
+      "santiago-wanderers"
+    ],
+    "reason": "The printed aggregate table gives Colo Colo goals against 42 and Santiago Wanderers goals for 42; the staged match rows give 41 and 41 (one match score may be misprinted or misread in the page's lists). Rows and table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile51.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1953",
+    "competition": "chilean-primera-division",
+    "clubs": [
+      "green-cross-santiago",
+      "union-espanola",
+      "magallanes"
+    ],
+    "reason": "Round 19 prints Magallanes twice (Magallanes 1-1 Rangers and Universidad de Chile 2-2 Magallanes) and no Union Espanola match, so Union Espanola has 25 rows and Magallanes 27 against 26 printed in the table; Green Cross rows give 10-7-9 against the printed 11-5-10 with equal goals. Rows kept as printed, table kept as printed.",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile53.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1951",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sport-boys",
+      "mariscal-sucre-fc",
+      "club-union-callao"
+    ],
+    "reason": "The printed table gives Sport Boys goals against 34, Mariscal Sucre goals for 45 and Union Callao goals against 52; the results grid sums to 32, 44 and 53. Grid read twice, rows and table kept as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951"
+    ]
+  }
+]
