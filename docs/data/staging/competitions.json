@@ -751,5 +751,29 @@
       "https://en.wikipedia.org/wiki/Scottish_League_Cup"
     ],
     "notes": "RP-06: the 1965-66 edition has nine group sections (eight of four clubs, home and away, plus one of five clubs with four matches each), a supplementary round (Ayr United v Third Lanark, two legs), two-legged quarter-finals, single-match semi-finals (one replay) and a final at Hampden Park (Celtic 2-1 Rangers, 23 October 1965). C2-12 group-stage design reads these sections."
+  },
+  {
+    "id": "football-league-cup",
+    "name": "Football League Cup",
+    "longName": "The Football League Cup",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+      "https://en.wikipedia.org/wiki/EFL_Cup"
+    ],
+    "notes": "RP-16a: knockout cup of the Football League clubs from 1960-61; the 1965-66 edition is single matches with replays, two-legged semi-finals and a two-legged final. Nine League clubs did not enter that year."
+  },
+  {
+    "id": "fa-charity-shield",
+    "name": "FA Charity Shield",
+    "longName": "The Football Association Charity Shield",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+      "https://en.wikipedia.org/wiki/FA_Community_Shield"
+    ],
+    "notes": "RP-16a: one-match season opener; the 1965 edition (Manchester United 2-2 Liverpool) was a shared shield."
   }
 ]

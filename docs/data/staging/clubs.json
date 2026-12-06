@@ -86548,5 +86548,23 @@
       "https://www.londonhearts.com/scores/a1960/montrose1966.htm"
     ],
     "notes": "RP-06: printed `Gala Fairydean` on Wikipedia and `Gala Fairydean Rovers` on londonhearts.com in the 1965-66 Scottish Cup preliminary rounds (Gala Fairydean 6-1 Selkirk; Gala Fairydean 4-5 Montrose). Not merged with the staged `gala-fairydean` (printed in 1919-20 and 1921-22 cup ties) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "folkestone-town-1965",
+    "name": "Folkestone Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "RP-16a: Folkestone Town, printed in the 1965-66 FA Cup third round (Folkestone Town 1-5 Crewe Alexandra). Not merged with any staged club on the name alone; no town or founding year read. confidence placeholder."
+  },
+  {
+    "id": "corby-town-1965",
+    "name": "Corby Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "RP-16a: Corby Town, printed in the 1965-66 FA Cup third round (Plymouth Argyle 6-0 Corby Town). Not merged with any staged club on the name alone; no town or founding year read. confidence placeholder."
   }
 ]

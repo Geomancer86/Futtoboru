@@ -36,3 +36,8 @@ No FA Cup rows were staged, so there were no differing scores to fix; the whole 
 - League Cup first-match dates for rounds 1, 3, 4, 5 (no source read prints them; Soccerbase, the page's own source, not read).
 - League Cup attendances and venues except the final.
 - Charity Shield and FA Cup goalscorers (no column).
+
+## Fold (RP-16a, 2026-12-06)
+- `incoming/RP-16a/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
