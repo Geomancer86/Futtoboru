@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SUB-04 (D73, SUBSTITUTES): interval and letters | WORKSTATION | `ws/SUB-04` | 2026-12-06 |
-| TRF-07 (D73, TRANSFERS_ABROAD): loans 1966-67 | WORKSTATION | `ws/TRF-07` | 2026-12-06 |
 | ECO-08 (D73, ECONOMY_1965): money figures carry baseYear/currency; Inflation.costFactor from price index | WORKSTATION | `ws/ECO-08` | 2026-12-06 |
 | C2-05b (D73, COMPETITIONS_V2): pyramid levels UI/tables half + stature/hearsay level fix | WORKSTATION | `ws/C2-05b` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
