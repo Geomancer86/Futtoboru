@@ -9,9 +9,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| MGR-09 (D73, MANAGER_CAREER): coaching staff posts | WORKSTATION | `ws/MGR-09` | 2026-12-06 |
 | C2-09 (D73, COMPETITIONS_V2): election + formation links | WORKSTATION | `ws/C2-09` | 2026-12-06 |
 | MGR-07 (D73, MANAGER_CAREER): the handover letter | WORKSTATION | `ws/MGR-07` | 2026-12-06 |
-| FIX-STARTPOST (D31): New Game post card can disagree with the game in rung-transition years (no stature at preview) | WORKSTATION | `ws/FIX-STARTPOST` | 2026-12-06 |
 | FIX-UXWALK (D31): UxWalkerTest 15 findings (Authorities name column, committee records card), Candidates star column spill, OfficialsHistoryLayoutTest empty pre-1893 seasons | WORKSTATION | `ws/FIX-UXWALK` | 2026-12-06 |
 | C2-11 (D73, COMPETITIONS_V2): cup structure (stages, exemptRound, draws, optIn) | WORKSTATION | `ws/C2-11s` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
