@@ -839,16 +839,23 @@ ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
               "qualification_source": QUALIFICATION_SOURCES, "qualification_constraint": QUALIFICATION_CONSTRAINTS,
               "qualification_fallback": QUALIFICATION_FALLBACKS, "structure_who": {"holder"},
-              "league_depth": LEAGUE_DEPTHS})
+              "formed_by": {"data", "vote", "replaces"}, "league_depth": LEAGUE_DEPTHS})
 _DATED = {"from": ("seasonkey", True), "until": ("seasonkey", False)}
 _GRADE = {"sources": ("strs", False), "confidence": ("enum:data_confidence", False), "notes": ("str", False)}
 SPECS.update({
     # §2.1: one pyramid per governing body (D73 Q1), the country a field
     "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
                 "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
-                "feeders": ("strs", False), "sources": ("strs", True), "confidence": ("enum:data_confidence", True),
-                "notes": ("str", False)},
-    "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True), "notes": ("str", False)},
+                "feeders": ("strs", False), "lapses": ("list:division_lapse", False),
+                "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
+    "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
+                      "formedBy": ("obj:division_formation", False), "notes": ("str", False)},
+    # C2-09: how a division comes to be (`vote`: the body's election fills it, `minimumClubs` or it waits a year)
+    "division_formation": {"kind": ("enum:formed_by", True), "minimumClubs": ("int", False),
+                           "replaces": ("str", False), **_GRADE},
+    # C2-09: a division or feeder that lapses with fewer than `minimumClubs` clubs left after the meetings
+    "division_lapse": {"division": ("str", True), "minimumClubs": ("int", True), "from": ("seasonkey", False),
+                       "until": ("seasonkey", False), **_GRADE},
     "pyramid_link": {**_DATED, "upper": ("int", False), "lower": ("int", True), "up": ("list:pyramid_move", False),
                      "down": ("list:pyramid_move", False), "exit": ("list:pyramid_move", False),
                      "eraKey": ("str", False), **_GRADE},
@@ -1359,10 +1366,10 @@ MOVE_NEEDS = {"auto": [("count", "perGroup")], "testMatches": [("pairs",)], "pla
 COMPETITIONS_V2_SPECS = {"pyramid", "pyramid_level", "pyramid_link", "pyramid_move", "competition_format",
                          "competition_entry", "table_block", "stage_block", "qualification", "qualification_edge",
                          "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
-                         "structure_opt_in", "depth_block"}
+                         "structure_opt_in", "division_formation", "division_lapse", "depth_block"}
 POSITIVE_FIELDS = ("count", "perGroup", "pairs", "groupSize", "qualify", "seasons", "minSeasons", "chairs",
                    "targetSize", "level", "lower", "upper", "groups", "perAssociation", "qualifyingRounds",
-                   "properClubs")
+                   "properClubs", "minimumClubs")
 
 
 def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):

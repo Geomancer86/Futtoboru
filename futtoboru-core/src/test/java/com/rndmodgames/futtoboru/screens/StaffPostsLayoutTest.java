@@ -29,8 +29,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * MGR-09 (D46 headless): the Training page's coaching staff at 1280x720 and 960x540. In 1888 one line says no post
  * exists yet; in 1960 the four posts are listed, a coach in his post in words, a physio's applicants with Engage.
- * The page is sound at 1280x720; at 960x540 the coaching staff section fits the panel by itself and nothing logs an
- * error (the older rows of the page, the week's plan and the regime, are wider than a 960 panel).
+ * The whole page is sound at both sizes (FIX-TRAIN960: the week's plan and the regime stack and narrow to a 960 panel).
  */
 @Tag("slow")
 class StaffPostsLayoutTest extends SaveScreenHarness {
@@ -94,12 +93,7 @@ class StaffPostsLayoutTest extends SaveScreenHarness {
             assertNotNull(page, where);
             float min = ((Layout) section).getMinWidth();
             assertTrue(min <= page.getWidth(), where + ": the section wants " + min + " of " + page.getWidth());
-            if (size[0] == 1280) {
-                assertSound(where);
-            } else {
-                assertButtonsListen(where);
-                noErrors(where);
-            }
+            assertSound(where); // FIX-TRAIN960: the whole page fits at both sizes, not the coaching section alone
         }
     }
 }

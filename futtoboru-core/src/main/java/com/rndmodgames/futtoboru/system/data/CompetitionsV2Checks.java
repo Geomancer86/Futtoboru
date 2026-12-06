@@ -30,11 +30,11 @@ final class CompetitionsV2Checks {
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
             "pyramid_move", "competition_format", "competition_entry", "table_block", "stage_block", "qualification",
             "qualification_edge", "entry_exempt", "tie_block", "cup_structure", "structure_stage", "structure_exempt",
-            "structure_opt_in", "depth_block"));
+            "structure_opt_in", "division_formation", "division_lapse", "depth_block"));
 
     private static final String[] POSITIVE = { "count", "perGroup", "pairs", "groupSize", "qualify", "seasons",
             "minSeasons", "chairs", "targetSize", "level", "lower", "upper", "groups", "perAssociation",
-            "qualifyingRounds", "properClubs" };
+            "qualifyingRounds", "properClubs", "minimumClubs" };
 
     /** Move kind -> the fields it needs (any one of each group). */
     private static final Map<String, String[][]> MOVE_NEEDS = new LinkedHashMap<>();
@@ -76,6 +76,7 @@ final class CompetitionsV2Checks {
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
         enums.put("structure_who", set("holder")); // C2-11
+        enums.put("formed_by", set("data", "vote", "replaces")); // C2-09
     }
 
     private static Set<String> set(String... values) {

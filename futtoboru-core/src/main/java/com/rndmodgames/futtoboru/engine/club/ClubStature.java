@@ -195,6 +195,17 @@ public final class ClubStature {
         }
     }
 
+    /**
+     * FIX-PACKROLL: sets the stature of one club that has none (a club entering a running career), leaving every other
+     * club as it is, so a later pack's club arriving never moves the clubs already in the world.
+     */
+    public static void ensure(SaveGame game, Club club, GameData data) {
+        if (game == null || club == null || club.getStature() != null) {
+            return;
+        }
+        club.setStature(initial(game, club, ceiling(data, seasonOf(game))));
+    }
+
     /** @return the first stature of a club, from today's signals, kept under {@code ceiling} */
     public static double initial(SaveGame game, Club club, double ceiling) {
         String standing = CommitteeManager.standingOf(game, club);

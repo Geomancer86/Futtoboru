@@ -1231,10 +1231,20 @@ public class ReElectionManager {
             return secondDivisionSize(EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
         }
         if (!Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
-            return null;
+            return expandFromPyramid(dataId, day.getYear());
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
         return era.has(TOP_DIVISION_CLUBS) ? era.getInt(TOP_DIVISION_CLUBS) : null;
+    }
+
+    /**
+     * C2-09: any other division's size for the season starting in {@code year}: its pyramid's {@code expand}
+     * ({@code targetSize}), or null (no rule: its size stays). The meeting's vote fills the new chairs (LG-14).
+     */
+    static Integer expandFromPyramid(String dataId, int year) {
+        String pyramid = Pyramids.ofDivision(dataId);
+        Integer level = Pyramids.levelOf(pyramid, dataId);
+        return level == null ? null : PyramidSeason.expandTarget(Pyramids.links(pyramid), level, year, null);
     }
 
     /**
