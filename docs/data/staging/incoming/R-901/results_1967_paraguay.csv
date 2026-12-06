@@ -1,0 +1,109 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1967-05-28,guarani-asuncion,olimpia-asuncion,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 1 (San Lorenzo rests; printed date May 28); at LPF
+1967-05-28,club-rubio-nu,cerro-porteno,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 1 (San Lorenzo rests; printed date May 28)
+1967-05-28,libertad-asuncion,sol-de-america-asuncion,3,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 1 (San Lorenzo rests; printed date May 28)
+1967-05-28,nacional-asuncion,river-plate-asuncion,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 1 (San Lorenzo rests; printed date May 28)
+,cerro-porteno,river-plate-asuncion,4,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 2 (Libertad rests; printed dates Jun 3 and Jun 4); printed date [Jun 3], at LPF"
+,club-rubio-nu,nacional-asuncion,0,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 2 (Libertad rests; printed dates Jun 3 and Jun 4); printed date [Jun 4], at LPF"
+,sol-de-america-asuncion,guarani-asuncion,0,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 2 (Libertad rests; printed dates Jun 3 and Jun 4); printed date [Jun 4]
+,olimpia-asuncion,san-lorenzo-paraguay,4,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 2 (Libertad rests; printed dates Jun 3 and Jun 4); printed date [Jun 4]
+,river-plate-asuncion,guarani-asuncion,0,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 3 (Sol de América rests; printed dates Jun 10, 11, 12); printed date [Jun 10]"
+,libertad-asuncion,cerro-porteno,1,6,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 3 (Sol de América rests; printed dates Jun 10, 11, 12); printed date [Jun 11], at LPF"
+,club-rubio-nu,san-lorenzo-paraguay,1,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 3 (Sol de América rests; printed dates Jun 10, 11, 12); printed date [Jun 11]"
+,nacional-asuncion,olimpia-asuncion,1,3,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 3 (Sol de América rests; printed dates Jun 10, 11, 12); printed date [Jun 12], at LPF"
+1967-06-18,cerro-porteno,sol-de-america-asuncion,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 4 (Rubio Ñu rests; printed date Jun 18); at LPF
+1967-06-18,libertad-asuncion,guarani-asuncion,1,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 4 (Rubio Ñu rests; printed date Jun 18)
+1967-06-18,river-plate-asuncion,olimpia-asuncion,1,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 4 (Rubio Ñu rests; printed date Jun 18)
+1967-06-18,san-lorenzo-paraguay,nacional-asuncion,0,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 4 (Rubio Ñu rests; printed date Jun 18)
+1967-06-25,cerro-porteno,guarani-asuncion,0,3,,SRC:https://www.rsssf.org/tablesp/para67.html;round 5 (Nacional rests; printed date Jun 25); at LPF
+1967-06-25,olimpia-asuncion,sol-de-america-asuncion,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 5 (Nacional rests; printed date Jun 25)
+1967-06-25,river-plate-asuncion,san-lorenzo-paraguay,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 5 (Nacional rests; printed date Jun 25)
+1967-06-25,club-rubio-nu,libertad-asuncion,3,4,,SRC:https://www.rsssf.org/tablesp/para67.html;round 5 (Nacional rests; printed date Jun 25)
+1967-07-02,guarani-asuncion,club-rubio-nu,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 6 (Olimpia rests; printed date Jul 2); at LPF
+1967-07-02,san-lorenzo-paraguay,cerro-porteno,1,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 6 (Olimpia rests; printed date Jul 2)
+1967-07-02,sol-de-america-asuncion,river-plate-asuncion,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 6 (Olimpia rests; printed date Jul 2)
+1967-07-02,libertad-asuncion,nacional-asuncion,3,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 6 (Olimpia rests; printed date Jul 2)
+1967-07-09,club-rubio-nu,olimpia-asuncion,3,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 7 (Guaraní rests; printed date Jul 9); at LPF
+1967-07-09,nacional-asuncion,cerro-porteno,1,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 7 (Guaraní rests; printed date Jul 9)
+1967-07-09,river-plate-asuncion,libertad-asuncion,1,3,,SRC:https://www.rsssf.org/tablesp/para67.html;round 7 (Guaraní rests; printed date Jul 9)
+1967-07-09,san-lorenzo-paraguay,sol-de-america-asuncion,1,3,,SRC:https://www.rsssf.org/tablesp/para67.html;round 7 (Guaraní rests; printed date Jul 9)
+,guarani-asuncion,nacional-asuncion,2,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 8 (River Plate rests; printed dates Jul 15 and Jul 16); printed date [Jul 15], at LPF"
+,cerro-porteno,olimpia-asuncion,1,3,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 8 (River Plate rests; printed dates Jul 15 and Jul 16); printed date [Jul 16], at LPF"
+,sol-de-america-asuncion,club-rubio-nu,3,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 8 (River Plate rests; printed dates Jul 15 and Jul 16); printed date [Jul 16]
+,libertad-asuncion,san-lorenzo-paraguay,3,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 8 (River Plate rests; printed dates Jul 15 and Jul 16); printed date [Jul 16]
+,san-lorenzo-paraguay,guarani-asuncion,0,5,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 9 (Cerro Porteño rests; printed dates Jul 22 and Jul 23); printed date [Jul 22], at LPF"
+,olimpia-asuncion,libertad-asuncion,1,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 9 (Cerro Porteño rests; printed dates Jul 22 and Jul 23); printed date [Jul 23], at LPF"
+,club-rubio-nu,river-plate-asuncion,0,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 9 (Cerro Porteño rests; printed dates Jul 22 and Jul 23); printed date [Jul 23]
+,nacional-asuncion,sol-de-america-asuncion,0,4,,SRC:https://www.rsssf.org/tablesp/para67.html;round 9 (Cerro Porteño rests; printed dates Jul 22 and Jul 23); printed date [Jul 23]
+,cerro-porteno,club-rubio-nu,3,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 10 (San Lorenzo rests; printed dates Aug 5 and Aug 6); printed date [Aug 5], at LPF"
+,olimpia-asuncion,guarani-asuncion,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 10 (San Lorenzo rests; printed dates Aug 5 and Aug 6); printed date [Aug 6]
+,sol-de-america-asuncion,libertad-asuncion,2,3,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 10 (San Lorenzo rests; printed dates Aug 5 and Aug 6); printed date [Aug 6], at LPF"
+,river-plate-asuncion,nacional-asuncion,2,4,,SRC:https://www.rsssf.org/tablesp/para67.html;round 10 (San Lorenzo rests; printed dates Aug 5 and Aug 6); printed date [Aug 6]
+1967-08-13,guarani-asuncion,sol-de-america-asuncion,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 11 (Libertad rests; printed date Aug 13)
+1967-08-13,san-lorenzo-paraguay,olimpia-asuncion,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 11 (Libertad rests; printed date Aug 13)
+1967-08-13,river-plate-asuncion,cerro-porteno,0,5,,SRC:https://www.rsssf.org/tablesp/para67.html;round 11 (Libertad rests; printed date Aug 13)
+1967-08-13,nacional-asuncion,club-rubio-nu,0,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 11 (Libertad rests; printed date Aug 13)
+,guarani-asuncion,river-plate-asuncion,3,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 12 (Sol de América rests; printed dates Aug 19 and Aug 20); printed date [Aug 19], at LPF"
+,cerro-porteno,libertad-asuncion,1,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 12 (Sol de América rests; printed dates Aug 19 and Aug 20); printed date [Aug 20], at LPF"
+,olimpia-asuncion,nacional-asuncion,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 12 (Sol de América rests; printed dates Aug 19 and Aug 20); printed date [Aug 20]
+,san-lorenzo-paraguay,club-rubio-nu,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 12 (Sol de América rests; printed dates Aug 19 and Aug 20); printed date [Aug 20]
+1967-08-27,guarani-asuncion,libertad-asuncion,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 13 (Rubio Ñu rests; printed date Aug 27); at LPF
+1967-08-27,sol-de-america-asuncion,cerro-porteno,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 13 (Rubio Ñu rests; printed date Aug 27)
+1967-08-27,olimpia-asuncion,river-plate-asuncion,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 13 (Rubio Ñu rests; printed date Aug 27)
+1967-08-27,nacional-asuncion,san-lorenzo-paraguay,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 13 (Rubio Ñu rests; printed date Aug 27)
+1967-09-03,sol-de-america-asuncion,olimpia-asuncion,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 14 (Nacional rests; printed date Sep 3)
+1967-09-03,guarani-asuncion,cerro-porteno,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 14 (Nacional rests; printed date Sep 3); at LPF
+1967-09-03,river-plate-asuncion,san-lorenzo-paraguay,3,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 14 (Nacional rests; printed date Sep 3)
+1967-09-03,libertad-asuncion,club-rubio-nu,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 14 (Nacional rests; printed date Sep 3)
+,river-plate-asuncion,sol-de-america-asuncion,2,2,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 15 (Olimpia rests; printed dates Sep 9 and Sep 10); printed date [Sep 9], at LPF"
+,club-rubio-nu,guarani-asuncion,0,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 15 (Olimpia rests; printed dates Sep 9 and Sep 10); printed date [Sep 10], at LPF"
+,cerro-porteno,san-lorenzo-paraguay,0,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 15 (Olimpia rests; printed dates Sep 9 and Sep 10); printed date [Sep 10]
+,nacional-asuncion,libertad-asuncion,1,3,,SRC:https://www.rsssf.org/tablesp/para67.html;round 15 (Olimpia rests; printed dates Sep 9 and Sep 10); printed date [Sep 10]
+,cerro-porteno,nacional-asuncion,1,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 16 (Guaraní rests; printed dates Sep 16 and Sep 17); printed date [Sep 16], at LPF"
+,olimpia-asuncion,club-rubio-nu,2,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 16 (Guaraní rests; printed dates Sep 16 and Sep 17); printed date [Sep 17], at LPF"
+,libertad-asuncion,river-plate-asuncion,4,3,,SRC:https://www.rsssf.org/tablesp/para67.html;round 16 (Guaraní rests; printed dates Sep 16 and Sep 17); printed date [Sep 17]
+,sol-de-america-asuncion,san-lorenzo-paraguay,6,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 16 (Guaraní rests; printed dates Sep 16 and Sep 17); printed date [Sep 17]
+1967-09-24,cerro-porteno,olimpia-asuncion,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 17 (River Plate rests; printed date Sep 24); at LPF
+1967-09-24,sol-de-america-asuncion,club-rubio-nu,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 17 (River Plate rests; printed date Sep 24)
+1967-09-24,libertad-asuncion,san-lorenzo-paraguay,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 17 (River Plate rests; printed date Sep 24)
+1967-09-24,guarani-asuncion,nacional-asuncion,4,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 17 (River Plate rests; printed date Sep 24)
+,guarani-asuncion,san-lorenzo-paraguay,2,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 18 (Cerro Porteño rests; printed dates Sep 30 and Oct 1); printed date [Sep 30], at LPF"
+,river-plate-asuncion,club-rubio-nu,3,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 18 (Cerro Porteño rests; printed dates Sep 30 and Oct 1); printed date [Sep 30]
+,sol-de-america-asuncion,nacional-asuncion,4,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 18 (Cerro Porteño rests; printed dates Sep 30 and Oct 1); printed date [Oct 1], at LPF"
+,libertad-asuncion,olimpia-asuncion,2,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 18 (Cerro Porteño rests; printed dates Sep 30 and Oct 1); printed date [Oct 1], at LPF"
+,libertad-asuncion,river-plate-asuncion,1,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 19 (Nacional rests; printed dates Oct 7 and Oct 8); printed date [Oct 7], at LPF"
+,sol-de-america-asuncion,cerro-porteno,1,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 19 (Nacional rests; printed dates Oct 7 and Oct 8); printed date [Oct 8], at LPF"
+,olimpia-asuncion,club-rubio-nu,1,1,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 19 (Nacional rests; printed dates Oct 7 and Oct 8); printed date [Oct 8], at Libertad"
+,guarani-asuncion,san-lorenzo-paraguay,0,0,,"SRC:https://www.rsssf.org/tablesp/para67.html;round 19 (Nacional rests; printed dates Oct 7 and Oct 8); printed date [Oct 8], at Nacional"
+,libertad-asuncion,nacional-asuncion,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 20 (San Lorenzo rests; all matches at Estadio de la LPF; printed dates Oct 14 and Oct 15); printed date [Oct 14]
+,olimpia-asuncion,sol-de-america-asuncion,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 20 (San Lorenzo rests; all matches at Estadio de la LPF; printed dates Oct 14 and Oct 15); printed date [Oct 14]
+,cerro-porteno,club-rubio-nu,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 20 (San Lorenzo rests; all matches at Estadio de la LPF; printed dates Oct 14 and Oct 15); printed date [Oct 15]
+,guarani-asuncion,river-plate-asuncion,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 20 (San Lorenzo rests; all matches at Estadio de la LPF; printed dates Oct 14 and Oct 15); printed date [Oct 15]
+,club-rubio-nu,san-lorenzo-paraguay,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 21 (Sol de América rests; all matches at Estadio de la LPF; printed dates Oct 20 and Oct 21); printed date [Oct 20]
+,libertad-asuncion,cerro-porteno,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 21 (Sol de América rests; all matches at Estadio de la LPF; printed dates Oct 20 and Oct 21); printed date [Oct 20]
+,olimpia-asuncion,river-plate-asuncion,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 21 (Sol de América rests; all matches at Estadio de la LPF; printed dates Oct 20 and Oct 21); printed date [Oct 21]
+,guarani-asuncion,nacional-asuncion,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 21 (Sol de América rests; all matches at Estadio de la LPF; printed dates Oct 20 and Oct 21); printed date [Oct 21]
+,olimpia-asuncion,san-lorenzo-paraguay,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 22 (River Plate rests; all matches at Estadio de la LPF; printed dates Oct 26 and Oct 29); printed date [Oct 26]
+,guarani-asuncion,club-rubio-nu,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 22 (River Plate rests; all matches at Estadio de la LPF; printed dates Oct 26 and Oct 29); printed date [Oct 26]
+,nacional-asuncion,cerro-porteno,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 22 (River Plate rests; all matches at Estadio de la LPF; printed dates Oct 26 and Oct 29); printed date [Oct 29]
+,libertad-asuncion,sol-de-america-asuncion,3,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 22 (River Plate rests; all matches at Estadio de la LPF; printed dates Oct 26 and Oct 29); printed date [Oct 29]
+,sol-de-america-asuncion,san-lorenzo-paraguay,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 23 (Guaraní rests; all matches at Estadio de la LPF; printed dates Nov 2 and Nov 4); printed date [Nov 2]
+,olimpia-asuncion,nacional-asuncion,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 23 (Guaraní rests; all matches at Estadio de la LPF; printed dates Nov 2 and Nov 4); printed date [Nov 2]
+,river-plate-asuncion,cerro-porteno,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 23 (Guaraní rests; all matches at Estadio de la LPF; printed dates Nov 2 and Nov 4); printed date [Nov 4]
+,libertad-asuncion,club-rubio-nu,2,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 23 (Guaraní rests; all matches at Estadio de la LPF; printed dates Nov 2 and Nov 4); printed date [Nov 4]
+,river-plate-asuncion,club-rubio-nu,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 24 (Libertad rests; all matches at Estadio de la LPF; printed dates Nov 10 and Nov 12); printed date [Nov 10]
+,olimpia-asuncion,cerro-porteno,4,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 24 (Libertad rests; all matches at Estadio de la LPF; printed dates Nov 10 and Nov 12); printed date [Nov 10]
+,nacional-asuncion,san-lorenzo-paraguay,4,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 24 (Libertad rests; all matches at Estadio de la LPF; printed dates Nov 10 and Nov 12); printed date [Nov 12]
+,guarani-asuncion,sol-de-america-asuncion,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 24 (Libertad rests; all matches at Estadio de la LPF; printed dates Nov 10 and Nov 12); printed date [Nov 12]
+,nacional-asuncion,sol-de-america-asuncion,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 25 (Rubio Ñu rests; all matches at Estadio de la LPF; printed dates Nov 17 and Nov 19); printed date [Nov 17]
+,guarani-asuncion,cerro-porteno,0,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 25 (Rubio Ñu rests; all matches at Estadio de la LPF; printed dates Nov 17 and Nov 19); printed date [Nov 17]
+,river-plate-asuncion,san-lorenzo-paraguay,4,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 25 (Rubio Ñu rests; all matches at Estadio de la LPF; printed dates Nov 17 and Nov 19); printed date [Nov 19]
+,olimpia-asuncion,libertad-asuncion,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 25 (Rubio Ñu rests; all matches at Estadio de la LPF; printed dates Nov 17 and Nov 19); printed date [Nov 19]
+,cerro-porteno,san-lorenzo-paraguay,1,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 26 (Olimpia rests; all matches at Estadio de la LPF; printed dates Nov 24 and Nov 26); printed date [Nov 24]
+,sol-de-america-asuncion,river-plate-asuncion,4,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 26 (Olimpia rests; all matches at Estadio de la LPF; printed dates Nov 24 and Nov 26); printed date [Nov 24]
+,nacional-asuncion,club-rubio-nu,2,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 26 (Olimpia rests; all matches at Estadio de la LPF; printed dates Nov 24 and Nov 26); printed date [Nov 26]
+,guarani-asuncion,libertad-asuncion,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 26 (Olimpia rests; all matches at Estadio de la LPF; printed dates Nov 24 and Nov 26); printed date [Nov 26]
+,club-rubio-nu,sol-de-america-asuncion,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 27 (Cerro Porteño rests; all matches at Estadio de la LPF; printed dates Dec 1 and Dec 3); printed date [Dec 1]
+,libertad-asuncion,san-lorenzo-paraguay,6,1,,SRC:https://www.rsssf.org/tablesp/para67.html;round 27 (Cerro Porteño rests; all matches at Estadio de la LPF; printed dates Dec 1 and Dec 3); printed date [Dec 1]
+,river-plate-asuncion,nacional-asuncion,2,2,,SRC:https://www.rsssf.org/tablesp/para67.html;round 27 (Cerro Porteño rests; all matches at Estadio de la LPF; printed dates Dec 1 and Dec 3); printed date [Dec 3]
+,olimpia-asuncion,guarani-asuncion,1,0,,SRC:https://www.rsssf.org/tablesp/para67.html;round 27 (Cerro Porteño rests; all matches at Estadio de la LPF; printed dates Dec 1 and Dec 3); printed date [Dec 3]

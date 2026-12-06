@@ -1,0 +1,220 @@
+{
+  "id": "1969",
+  "name": "1969 Season",
+  "description": "Staged pack for the 1969 season (calendar-year season): the Chilean Primera Division (rules and reference; start state stays 1888-89).",
+  "start": "1969-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile69.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969"
+  ],
+  "countries": [
+    "chile",
+    "brazil",
+    "peru",
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile69.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile69.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-08",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+          "notes": "First match printed 1969-03-08 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+          "notes": "Last match printed 1969-06-22 within the year (latest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1969.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-17",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969",
+          "notes": "Season start 17 May 1969 as printed in the page text (Saturday); ended 6 January 1970."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "tuesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1969, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1969",
+      "competition": "chilean-primera-division",
+      "name": "1969 Chilean Primera Division",
+      "participants": [
+        "colo-colo",
+        "union-espanola",
+        "rangers-talca",
+        "audax-italiano",
+        "everton-vina-del-mar",
+        "deportes-la-serena",
+        "cd-ohiggins",
+        "cd-antofagasta",
+        "magallanes",
+        "santiago-wanderers",
+        "universidad-de-chile",
+        "green-cross-temuco",
+        "huachipato-talcahuano",
+        "universidad-catolica",
+        "palestino",
+        "deportes-concepcion",
+        "union-la-calera",
+        "santiago-morning"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile69.html"
+      ],
+      "notes": "R-895. The Torneo Nacional (second phase, 18 clubs in Series A and B) is staged as the league; the first phase (Metropolitano, Provincial) is not. Printed points include first-phase bonus points (5 to 1 for the top five of each first-phase table). The six-club final stage is in the playoff file."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1969",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1969 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "fluminense-football-club",
+        "clube-de-regatas-do-flamengo",
+        "botafogo-football-club",
+        "vasco-da-gama",
+        "america-football-club-rio",
+        "bonsucesso-rio",
+        "bangu-athletic-club",
+        "portuguesa-rio",
+        "campo-grande-atletico-clube",
+        "olaria-rio",
+        "sao-cristovao-rio",
+        "madureira-esporte-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1969.htm",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1969"
+      ],
+      "notes": "R-896: 12 clubs, 94 rows (8 Mar to 22 Jun 1969). 1st turno for all 12, 2nd turno for the top 8; Fluminense champions (3-2 v Flamengo on 15 Jun, printed again as a title match: staged once). Aggregate table equals the rows for all 12; pt Wikipedia prints the same final table."
+    },
+    {
+      "id": "peruvian-primera-division-1969",
+      "competition": "peruvian-primera-division",
+      "name": "1969 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "deportivo-municipal-lima",
+        "universitario-de-deportes",
+        "defensor-arica-lima",
+        "alianza-lima",
+        "juan-aurich",
+        "club-atletico-grau",
+        "octavio-espinosa-peru",
+        "sport-boys",
+        "defensor-lima",
+        "carlos-a-mannucci",
+        "porvenir-miraflores-lima",
+        "sporting-cristal",
+        "centro-iqueno-lima",
+        "kdt-nacional-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1969"
+      ],
+      "notes": "R-898. Descentralizado 1969, 17 May 1969 to 6 January 1970, 14 clubs, 2-1-0 points. Stages on the page: an Apertura (14 clubs, single round, printed table and grid; its winner Atletico Grau entered the Liguilla Final; NOT staged, left over); the first stage (single round, 13 matches per club, 91 rows staged in results_1969_peru.csv with its printed table); then the Liguilla Final (top 6, single round) and the Liguilla Descenso (bottom 8, single round), both starting from the first-stage points. The liguilla results grids read back flattened (empty cells dropped, home/away and opponent of each score not recoverable), so the 15 + 28 liguilla matches are NOT staged. Printed final standings (first stage plus liguilla, played 18/20): Universitario champions 25 points, Defensor Arica 22, Deportivo Municipal 22, Alianza Lima 21, Juan Aurich 21, Atletico Grau 16; Defensor Lima 23, Sport Boys 22, Sporting Cristal 21, Carlos A. Mannucci 20, Octavio Espinosa 19, Porvenir Miraflores 17, Centro Iqueno 13 and KDT Nacional 6 (both relegated). Second place decided by a play-off, 6 Jan 1970, Estadio Nacional: Defensor Arica 2-1 Deportivo Municipal (staged in results_1969_peru_playoff.csv; the page prints no home side, printed order kept). No points deduction printed."
+    },
+    {
+      "id": "uruguayan-primera-division-1969",
+      "competition": "uruguayan-primera-division",
+      "name": "1969 Uruguayan Primera Division",
+      "participants": [
+        "bella-vista-montevideo",
+        "cerro-montevideo",
+        "curcc",
+        "danubio-montevideo",
+        "defensor-montevideo",
+        "liverpool-montevideo",
+        "nacional-uruguay",
+        "racing-club-montevideo",
+        "rampla-juniors-montevideo",
+        "river-plate-fc-montevideo",
+        "sud-america-montevideo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1969"
+      ],
+      "notes": "R-901: 11 clubs. Primera Fase 22 rounds of 5 matches (110 rows, one club rests each round) then a Fase de Campeonato of the top six (5 rounds of 3 matches, 15 rows); the printed championship table carries the Primera Fase, so Nacional, Penarol, River Plate, Bella Vista, Sud America and Cerro (positions 1-6) are 25 played and the other five (positions 7-11, in Primera Fase order) 20 played. Nacional champions, Penarol second (Copa Libertadores 1970). Bella Vista promoted (Segunda champion 1968). Danubio relegated on the aggregate table; the planned relegation round for the other five was not played. Rampla Juniors won the Torneo de Copa Alfredo Lois. Cerro GF printed 25 in the table (rows 15): exception filed. Undated (es Wikipedia)."
+    }
+  ]
+}
