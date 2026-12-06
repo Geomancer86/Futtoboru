@@ -35,3 +35,9 @@ Sources: es Wikipedia "Campeonato Descentralizado 1978" (second half, characters
 - `seasons/1978/season.json` (existing content kept; only the Peru edition notes and the Peru calendar open note updated) and `seasons/1979/season.json` (new: peru, uruguay with calendars and editions; R-923 may create the same file in parallel, the PM merges).
 - `table_exceptions_R-922.json`: 3 entries (all conflict), all Peru 1979.
 - `clubs.json`: 1 new club.
+
+## Fold (R-922, 2026-12-06)
+- `incoming/R-922/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1979/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -6355,33 +6355,6 @@
   },
   {
     "kind": "conflict",
-    "season": "1978",
-    "competition": "peruvian-primera-division",
-    "clubs": [
-      "alianza-lima",
-      "universitario-de-deportes",
-      "sporting-cristal",
-      "juan-aurich",
-      "sport-boys",
-      "foot-ball-club-melgar",
-      "leon-de-huanuco",
-      "atletico-chalaco",
-      "cni-peru",
-      "cd-coronel-bolognesi",
-      "union-huaral",
-      "atletico-torino",
-      "deportivo-municipal-lima",
-      "alfonso-ugarte-peru",
-      "deportivo-junin-peru",
-      "defensor-lima"
-    ],
-    "reason": "PM 2026-12-06 (R-919): the staged table is the sum of the printed Interzonal, Descentralizado and Liguilla tables; only the Interzonal and Liguilla grid matches are staged (the 240 Descentralizado matches were not reached), so the rows cover part of the season.",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1978"
-    ]
-  },
-  {
-    "kind": "conflict",
     "season": "1976",
     "competition": "colombian-primera-division",
     "clubs": [
@@ -6475,6 +6448,73 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977",
       "https://www.rsssf.org/tablese/ecua77.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "sporting-cristal",
+      "atletico-chalaco",
+      "juan-aurich",
+      "alianza-lima",
+      "alfonso-ugarte-peru",
+      "universitario-de-deportes",
+      "deportivo-junin-peru",
+      "union-huaral",
+      "sport-boys",
+      "cd-coronel-bolognesi",
+      "foot-ball-club-melgar",
+      "atletico-torino",
+      "deportivo-municipal-lima",
+      "cni-peru",
+      "juventud-la-palma",
+      "leon-de-huanuco"
+    ],
+    "reason": "R-922: the staged table is the sum of the printed first-stage, Liguilla and play-off tables; the page prints no first-stage match list (30 rounds, 240 matches), so the staged rows cover only the two Liguillas (112 grid rows) and the play-off (3 rows) and do not reproduce the table for any club.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "juan-aurich",
+      "sporting-cristal"
+    ],
+    "reason": "R-922: printed bonus points for the Liguilla final earned in the first stage (+3, +2, +1) are included in the printed Liguilla final points and kept in the staged points, which therefore exceed 2W+D of the rows by those amounts.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1979",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "cni-peru",
+      "leon-de-huanuco"
+    ],
+    "reason": "R-922: the play-off por la permanencia walkover (Leon de Huanuco 0-2 CNI, 6 February 1980, W.O.) is staged with no goals, as the rules say, but the printed play-off table counts it with 2 goals (CNI 4-1 and Leon de Huanuco 0-4), so the staged goals of both clubs are 2 higher (CNI) and 2 higher against (Leon de Huanuco) than the rows give.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1978",
+    "competition": "peruvian-primera-division",
+    "clubs": [
+      "universitario-de-deportes",
+      "cni-peru"
+    ],
+    "reason": "PM 2026-12-05: the printed table counts walkover/awarded results that have no score in the rows. PM 2026-12-05: clubs whose walkover/awarded rows (no goals) the computed table lacks: universitario-de-deportes, cni-peru.",
+    "sources": [
+      "http://www.rsssfbrasil.com/"
     ]
   }
 ]
