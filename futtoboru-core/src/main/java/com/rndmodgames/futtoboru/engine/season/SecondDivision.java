@@ -202,7 +202,7 @@ public final class SecondDivision {
         league.setLevel(level());
         // C2-06: its own dated `table` block, else the League's rules
         league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(
-                java.time.LocalDate.of(year, 9, 1), DATA_ID,
+                com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.leagueMonthsStart(year), DATA_ID,
                 fl.getRules() != null ? fl.getRules() : CompetitionRules.createHistoricalRules()));
         league.setLeagueClubs(new ArrayList<>());
         league.setCountry(fl.getCountry());
