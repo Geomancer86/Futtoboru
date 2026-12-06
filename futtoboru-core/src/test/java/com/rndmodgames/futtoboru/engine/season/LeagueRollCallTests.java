@@ -148,5 +148,8 @@ class LeagueRollCallTests extends BaseTest {
         List<String> withPlayer = new ArrayList<>(members);
         withPlayer.add(save.getCurrentClub().getDataId());
         assertTrue(LeagueRollCall.playersLeague(save, ireland, withPlayer), "the player's club is a member: skipped");
+        List<String> kept = new ArrayList<>(members);
+        kept.add(save.getCurrentClub().getDataId());
+        assertFalse(LeagueRollCall.playersLeague(save, own, kept), "the player's club is listed and kept: the roll call runs");
     }
 }

@@ -84,7 +84,7 @@ class Pack95FollowOnTests extends BaseTest {
         League two = Leagues.byDataId(g, "southern-league-second");
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
-        assertEquals(10, one.getLeagueClubs().size(), "Division One: the 1895-96 edition (New Brompton up)");
+        assertEquals(10, one.getLeagueClubs().size(), "Division One: the 1895-96 edition (New Brompton up; the career may manage a member)");
         assertEquals(9, two.getLeagueClubs().size(), "Division Two: the 1895-96 edition (three newcomers)");
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(16, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
