@@ -87690,5 +87690,705 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "C2-18R: Corinthian-Casuals, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as corinthians (founded 1882) is the amateur side, Casuals merged 1939; not merged, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "arsenal-de-llavallol-1965",
+    "name": "Arsenal de Llavallol",
+    "fullName": "Arsenal de Llavallol",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Llavallol (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "brown-de-adrogue-1965",
+    "name": "Brown de Adrogué",
+    "fullName": "Brown de Adrogué",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Adrogue (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "comunicaciones-buenos-aires-1965",
+    "name": "Comunicaciones",
+    "fullName": "Comunicaciones",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "defensores-de-cambaceres-1965",
+    "name": "Defensores de Cambaceres",
+    "fullName": "Defensores de Cambaceres",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Ensenada (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "fenix-buenos-aires-1965",
+    "name": "Fénix",
+    "fullName": "Fénix",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "flandria-1965",
+    "name": "Flandria",
+    "fullName": "Flandria",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Jauregui (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "jj-urquiza-1965",
+    "name": "J.J. Urquiza",
+    "fullName": "J.J. Urquiza",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Caseros (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "leandro-n-alem-1965",
+    "name": "Leandro N. Alem",
+    "fullName": "Leandro N. Alem",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city General Rodriguez (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "liniers-1965",
+    "name": "Liniers",
+    "fullName": "Liniers",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Ciudadela (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "lujan-1965",
+    "name": "Luján",
+    "fullName": "Luján",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Lujan (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "porteno-ac-1965",
+    "name": "Porteño AC",
+    "fullName": "Porteño AC",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city General Rodriguez (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "sacachispas-1965",
+    "name": "Sacachispas",
+    "fullName": "Sacachispas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "sportivo-palermo-villa-lynch-1965",
+    "name": "Sportivo Palermo",
+    "fullName": "Sportivo Palermo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Villa Lynch (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "general-mitre-sarandi-1965",
+    "name": "General Mitre",
+    "fullName": "General Mitre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965"
+    ],
+    "notes": "RP-11: Primera C 1966; Primera D (Primera Aficionados) 1965 participant, city Sarandi (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "9-de-julio-merlo-1965",
+    "name": "9 de Julio",
+    "fullName": "9 de Julio",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Merlo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "atlas-buenos-aires-1965",
+    "name": "Atlas",
+    "fullName": "Atlas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "central-argentino-san-martin-1965",
+    "name": "Central Argentino",
+    "fullName": "Central Argentino",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city San Martin (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "centro-espanol-villa-sarmiento-1965",
+    "name": "Centro Español",
+    "fullName": "Centro Español",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Villa Sarmiento (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "defensores-de-almagro-1965",
+    "name": "Defensores de Almagro",
+    "fullName": "Defensores de Almagro",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "defensores-de-corrientes-1965",
+    "name": "Defensores de Corrientes",
+    "fullName": "Defensores de Corrientes",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "deportivo-paraguayo-1965",
+    "name": "Deportivo Paraguayo",
+    "fullName": "Deportivo Paraguayo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "general-lamadrid-1965",
+    "name": "General Lamadrid",
+    "fullName": "General Lamadrid",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "general-san-martin-avellaneda-1965",
+    "name": "General San Martín",
+    "fullName": "General San Martín",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Avellaneda (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "ituzaingo-1965",
+    "name": "Ituzaingó",
+    "fullName": "Ituzaingó",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Ituzaingo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-de-bernal-1965",
+    "name": "Juventud de Bernal",
+    "fullName": "Juventud de Bernal",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Bernal (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-unida-san-miguel-1965",
+    "name": "Juventud Unida",
+    "fullName": "Juventud Unida",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city San Miguel (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "la-paternal-1965",
+    "name": "La Paternal",
+    "fullName": "La Paternal",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "luz-y-fuerza-villa-udaondo-1965",
+    "name": "Luz y Fuerza",
+    "fullName": "Luz y Fuerza",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Villa Udaondo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "macabi-buenos-aires-1965",
+    "name": "Macabi",
+    "fullName": "Macabi",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "pilar-1965",
+    "name": "Pilar",
+    "fullName": "Pilar",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1966 participant, city Pilar (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "pirana-buenos-aires-1965",
+    "name": "Piraña",
+    "fullName": "Piraña",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "victoriano-arenas-1965",
+    "name": "Victoriano Arenas",
+    "fullName": "Victoriano Arenas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Valentin Alsina (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "cuiseaux-1965",
+    "name": "CS Cuiseaux",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: CS Cuiseaux, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Cuiseaux (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-mutzig-1965",
+    "name": "AS Mutzig",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Mutzig, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Mutzig (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ssmc-miramas-1965",
+    "name": "SSMC Miramas",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: SSMC Miramas, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Miramas (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "chamois-niortais-1965",
+    "name": "Chamois niortais FC",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Chamois niortais FC, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Niort (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ac-cambrai-1965",
+    "name": "AC Cambrai",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AC Cambrai, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Cambrai (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-strasbourg-1965",
+    "name": "AS Strasbourg",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Strasbourg, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Strasbourg (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "stade-briochin-1965",
+    "name": "Stade briochin",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Stade briochin, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Saint-Brieuc (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "uck-vannes-1965",
+    "name": "UCK Vannes",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: UCK Vannes, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Vannes (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-decize-1965",
+    "name": "AS Decize",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Decize, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Decize (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ca-mantes-la-ville-1965",
+    "name": "CA Mantes-la-Ville",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: CA Mantes-la-Ville, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Mantes-la-Ville (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rc-vichy-1965",
+    "name": "RC Vichy",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: RC Vichy, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Vichy (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rc-agde-1965",
+    "name": "RC Agde",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: RC Agde, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Agde (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "olympique-avignonnais-1965",
+    "name": "Olympique avignonnais",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Olympique avignonnais, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Avignon (from the club name). Not merged with any staged club on the name alone; no founding year read. Possibly the same club as the staged `fc-avignon-1965` (Division 2); not merged without a stated continuity. confidence placeholder."
+  },
+  {
+    "id": "gfc-ajaccio-1965",
+    "name": "GFC Ajaccio",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: GFC Ajaccio, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Ajaccio (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "aaj-blois-1965",
+    "name": "AAJ Blois",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AAJ Blois, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Blois (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fc-gueugnon-1965",
+    "name": "FC Gueugnon",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: FC Gueugnon, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Gueugnon (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "entente-chaumont-1965",
+    "name": "Entente Chaumont AC",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Entente Chaumont AC, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Chaumont (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-cazeres-1965",
+    "name": "US Cazeres",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: US Cazeres, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Cazeres (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-aulnoye-1965",
+    "name": "AS Aulnoye",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Aulnoye, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Aulnoye (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rc-calais-1965",
+    "name": "RC Calais",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: RC Calais, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Calais (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "co-saint-dizier-1965",
+    "name": "CO Saint-Dizier",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: CO Saint-Dizier, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Saint-Dizier (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-beauvais-marissel-1965",
+    "name": "AS Beauvais-Marissel",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Beauvais-Marissel, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Beauvais (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "boldklubben-1909-1965",
+    "name": "Boldklubben 1909",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: Boldklubben 1909 of Odense, Dinamo București's preliminary-round opponent in the 1965-66 European Cup (Odense Stadion). Not merged with odense-boldklub on the name alone (B 1909 and Odense BK were separate clubs then); city Odense in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "stade-dudelange-1965",
+    "name": "Stade Dudelange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: Stade Dudelange, Luxembourg champions printed in the 1965-66 European Cup preliminary round against Benfica (home leg played at Stade de la Frontière, Esch-sur-Alzette). Not merged with f91-dudelange (founded 1991) on the name alone; city Dudelange in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sc-wiener-neustadt-1965",
+    "name": "SC Wiener Neustadt",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: SC Wiener Neustadt (Austria), 1965-66 Cup Winners' Cup first round v Știința Cluj. Not merged with sc-wiener-neustadt (founded 2008) on the name alone; city Wiener Neustadt in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "reipas-lahti-1965",
+    "name": "Reipas Lahti",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: Reipas Lahti (Finland), 1965-66 Cup Winners' Cup first round v Budapest Honvéd (home leg Lahden kisapuisto, Lahti). No staged club carries the name; city Lahti in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-luxembourg-1965",
+    "name": "US Luxembourg",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: US Luxembourg, 1965-66 Fairs Cup first round v 1. FC Köln (home leg Stade Municipal, Luxembourg City). Not merged with union-luxembourg on the name alone; city Luxembourg City in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "b1903-1965",
+    "name": "B 1903",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: B 1903 (Copenhagen), 1965-66 Fairs Cup second round v Dunfermline Athletic. Not merged with any staged club on the name alone; city Copenhagen in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "bsg-chemie-leipzig-1964",
+    "name": "Chemie Leipzig",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup",
+      "https://www.rsssf.org/ec/ec196465det.html"
+    ],
+    "notes": "RP-26b: BSG Chemie Leipzig (East German champions 1963-64), Győri ETO's preliminary-round opponent in the 1964-65 European Cup (Zentralstadion, Leipzig); city Leipzig in this note. Not merged with fc-sachsen-leipzig, 1-fc-lokomotive-leipzig, sc-wacker-leipzig or the other Leipzig records on the name alone. Country carried by the historical id east-germany; if staging validation rejects it, the id is kept all the same (producer rule 1965-era states). confidence placeholder. PM 2026-12-06 (D73): country set to the modern place `germany`; state in 1964-65 was east-germany (for a later sourced stateHistory row)."
+  },
+  {
+    "id": "b1913-1965",
+    "name": "Boldklubben 1913",
+    "country": "denmark",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196465det.html"
+    ],
+    "notes": "RP-26b: B1913 Odense, VfB Stuttgart's first-round opponent in the 1964-65 Fairs Cup (RSSSF prints \"B1913 Odense\"); city Odense in this note. Not merged with odense-boldklub, boldklubben-1909-1965 or any other Odense record on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "borussia-neunkirchen-1965",
+    "name": "Borussia Neunkirchen",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "RP-19d: printed 'Borussia Neunkirchen' in the 1965-66 Bundesliga table; not merged with any staged club on the name alone. Ground printed: Ellenfeld (capacity 32,000). No founding year read. confidence placeholder."
+  },
+  {
+    "id": "tasmania-berlin-1965",
+    "name": "Tasmania Berlin",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "RP-19d: printed 'Tasmania Berlin' in the 1965-66 Bundesliga table; printed 'Tasmania 1900 Berlin' in the ground table; not merged with staged bfc-tasmania-1890 (a different 1890 Berlin side) on the name alone. Ground printed: Olympiastadion (capacity 100,000). No founding year read. confidence placeholder."
   }
 ]

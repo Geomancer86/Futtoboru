@@ -19,5 +19,47 @@
       "buenos-aires-english-high-school",
       "buenos-aires-and-rosario-railway"
     ]
+  },
+  {
+    "id": "argentine-primera-b",
+    "name": "Argentine Primera B",
+    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ],
+    "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-primera-c",
+    "name": "Argentine Primera C",
+    "longName": "Primera C, the third division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 3,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: third tier of Argentine football in 1965-66 (Primera B is argentine-primera-b). Files league_table_<YYYY>_argentina-c.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-primera-d",
+    "name": "Argentine Primera D (Primera Aficionados)",
+    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 4,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: fourth tier in 1965-66 (a fifth tier only from 1986, per es Wikipedia 'Primera D (Argentina)'); amateur. Files league_table_<YYYY>_argentina-d.csv hold only the final-stage Torneo Octogonal table (no first-stage table is printed for 1965; the 1966 Zona Sur / Zona Norte tables are in RESEARCH_RP_11.md; pack_ready.py LATAM_LEAGUES has no mapping yet). C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
   }
 ]

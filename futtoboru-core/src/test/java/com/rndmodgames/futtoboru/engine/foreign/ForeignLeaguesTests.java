@@ -64,7 +64,9 @@ class ForeignLeaguesTests {
         Season real = ForeignLeagues.season(SEED, 1966);
         Season a = ForeignLeagues.season(SEED, 1967);
         assertTrue(a.generated());
-        assertEquals(real.clubs(), a.clubs());
+        // C2-18d: the 1966 link of argentina-afa takes the Primera B champions up (nobody goes down)
+        assertEquals(real.clubs(), a.clubs().subList(0, real.clubs().size()));
+        assertEquals(List.of("club-atletico-union-santa-fe"), a.clubs().subList(real.clubs().size(), a.clubs().size()));
         int n = a.clubs().size();
         assertEquals(n * (n - 1), a.results().size());
         Set<String> pairs = new HashSet<>();

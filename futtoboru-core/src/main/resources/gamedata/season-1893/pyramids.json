@@ -12,6 +12,30 @@
           "argentine-primera-division"
         ],
         "notes": "The AAFL's league from 1893 (the 1891 league of the earlier body is a single season, not in this pyramid)."
+      },
+      {
+        "from": "1965",
+        "level": 2,
+        "divisions": [
+          "argentine-primera-b"
+        ],
+        "notes": "C2-18c: Primera B, the second division of the AFA in 1965-66 (staged editions RP-10: 23 clubs in 1965, 22 in 1966)."
+      },
+      {
+        "from": "1965",
+        "level": 3,
+        "divisions": [
+          "argentine-primera-c"
+        ],
+        "notes": "C2-18c: Primera C (RP-11: 18 clubs in 1965 and 1966)."
+      },
+      {
+        "from": "1965",
+        "level": 4,
+        "divisions": [
+          "argentine-primera-d"
+        ],
+        "notes": "C2-18c: Primera D, in 1965-66 the amateur Division Superior (RP-11: 21 clubs in 1965, 22 in 1966)."
       }
     ],
     "links": [
@@ -31,7 +55,117 @@
         "sources": [
           "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
         ],
-        "confidence": "placeholder"
+        "confidence": "placeholder",
+        "until": "1964"
+      },
+      {
+        "from": "1965",
+        "until": "1965",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+          "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18c: after the 1965 season (calendar year) the Primera B champion (Colon) and runners-up (Quilmes) go up and nobody goes down (relegation suspended): 18 clubs become 20 in 1966 (rules_RP-18)."
+      },
+      {
+        "from": "1966",
+        "until": "1966",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-18c (D30): after 1966 the champion (Union de Santa Fe) goes up; the es Wikipedia text also names Deportivo Espanol through a reduced tournament, inconsistent with its own list, so the count is the game's word until the 1967 edition is staged. Nobody goes down."
+      },
+      {
+        "from": "1965",
+        "until": "1965",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18c: Primera C champion (Almirante Brown) goes up to Primera B for 1966; no relegation printed. The page's 'reducido' second promotion names no club (not inferred)."
+      },
+      {
+        "from": "1966",
+        "until": "1966",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18c: Primera C champion (Estudiantes de Buenos Aires) goes up to Primera B; no relegation printed."
+      },
+      {
+        "from": "1965",
+        "until": "1965",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18c: Primera D champion (General Mitre, after the Torneo Octogonal and the title play-off) goes up to Primera C; new affiliates and disaffiliations are entrants, not moves."
+      },
+      {
+        "from": "1966",
+        "until": "1966",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 1
+          }
+        ],
+        "down": [],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18c: Primera D champion (Luz y Fuerza, Torneo Octogonal) goes up to Primera C."
       }
     ],
     "sources": [
@@ -39,6 +173,6 @@
       "https://en.wikipedia.org/wiki/Argentine_Football_Association"
     ],
     "confidence": "medium",
-    "notes": "C2-17 (D73, COMPETITIONS_V2 §2.1, design id argentina-afa): the Argentine league as its own pyramid (body per Q1), so its table marks come from its links. Nothing moves clubs by these links yet."
+    "notes": "C2-17 (D73, COMPETITIONS_V2 §2.1, design id argentina-afa): the Argentine league as its own pyramid (body per Q1), so its table marks come from its links. C2-18c: levels 2-4 and the 1965/1966 links (promotion with no relegation, as printed) move clubs at the calendar-year rollover through PyramidRollover."
   }
 ]
