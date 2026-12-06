@@ -337,24 +337,6 @@
     ]
   },
   {
-    "id": "football-league-fourth",
-    "name": "Football League Fourth Division",
-    "longName": "The Football League, Fourth Division",
-    "type": "LEAGUE",
-    "country": "england",
-    "authority": "football-league",
-    "level": 4,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
-    ],
-    "reElectionPlaces": 4,
-    "reElectionFrom": 1958,
-    "annualMeetingAfterDays": 7,
-    "annualMeetingConfidence": "placeholder",
-    "notes": "PM 2026-12-05 for R-808: formed 1958-59 when the regional Third Divisions were merged into national Third and Fourth Divisions (24 clubs each); the bottom four applied for re-election, the top four were promoted (Wikipedia Football League Fourth Division)."
-  },
-  {
     "id": "uruguayan-primera-division",
     "name": "Uruguayan Primera Division",
     "longName": "The Uruguayan Association Football League championship",
@@ -712,77 +694,6 @@
     "notes": "R-856. 1936 only: 18 clubs, one round robin of 17 rounds (5 Apr to 26 Jul 1936), San Lorenzo de Almagro winners. RSSSF arg36 states the season was divided in three cups; the Copa Campeonato was the traditional championship trophy (argentine-primera-division); RSSSF arghist prints the Copa de Honor as a league table too. The Copa de Oro (River Plate 4-2 San Lorenzo, per arghist) is not staged: no match row is printed."
   },
   {
-    "id": "football-league-cup",
-    "name": "League Cup",
-    "longName": "The Football League Cup",
-    "type": "CUP",
-    "country": "england",
-    "authority": "football-league",
-    "sources": [
-      "https://en.wikipedia.org/wiki/EFL_Cup",
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
-    ],
-    "notes": "C2-11 (D73): staged for C2-18 (the 1965 data) with its tie rules only; no entry, stages or editions yet. Founded 1960-61; entry optional for League clubs (several First Division clubs stayed out until it was made compulsory, verify). RP-16a: the 1965-66 edition is single matches with replays, two-legged semi-finals and a two-legged final; nine League clubs did not enter that year.",
-    "ties": [
-      {
-        "from": "1960-61",
-        "tie": [
-          "REPLAY:SWAP",
-          "EXTRA_TIME",
-          "REPLAY:NEUTRAL*"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/EFL_Cup#History"
-        ],
-        "confidence": "placeholder",
-        "notes": "Rounds before the semi-finals: one match, a draw replayed at the other ground with extra time, then neutral replays."
-      },
-      {
-        "from": "1960-61",
-        "rounds": "SF",
-        "legs": 2,
-        "tie": [
-          "AGGREGATE",
-          "REPLAY:NEUTRAL*"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
-        ],
-        "confidence": "medium",
-        "notes": "Two-legged semi-finals decided on aggregate; level: a replay (venue placeholder: neutral)."
-      },
-      {
-        "from": "1960-61",
-        "until": "1965-66",
-        "rounds": "F",
-        "legs": 2,
-        "tie": [
-          "AGGREGATE",
-          "REPLAY:NEUTRAL"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/1966_Football_League_Cup_Final"
-        ],
-        "confidence": "medium",
-        "notes": "The final was two-legged, home and away, up to 1966 (West Bromwich Albion 5-3 West Ham United on aggregate in 1965-66). Level on aggregate: a replay (placeholder)."
-      },
-      {
-        "from": "1966-67",
-        "rounds": "F",
-        "tie": [
-          "EXTRA_TIME",
-          "REPLAY:NEUTRAL*"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final",
-          "https://en.wikipedia.org/wiki/1977_Football_League_Cup_Final"
-        ],
-        "confidence": "medium",
-        "notes": "One final at Wembley from 1967; a draw after extra time replayed on neutral grounds (1977: two replays)."
-      }
-    ]
-  },
-  {
     "id": "european-cup",
     "name": "European Cup",
     "longName": "The European Champion Clubs' Cup",
@@ -956,42 +867,6 @@
       "https://es.wikipedia.org/wiki/Copa_Sim%C3%B3n_Bol%C3%ADvar_(Bolivia)"
     ],
     "notes": "R-914. National championship of the departmental-association champions, played 1960-1976 (es Wikipedia \"Copa Simon Bolivar\": associations of the departmental capitals; mid-October to near year end; known as Copa Simon Bolivar in the 1970s; stopped when the Liga de Futbol Profesional Boliviano began in 1977). Staged 1966-1975 as champion and runner-up only (the page prints no tables or results)."
-  },
-  {
-    "id": "scottish-league-second",
-    "name": "Scottish League Second Division",
-    "longName": "The Scottish Football League, Second Division",
-    "type": "LEAGUE",
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
-      "https://www.rsssf.org/tabless/scot66.html"
-    ],
-    "notes": "RP-06: the Scottish League's second tier in 1965-66: 19 clubs, 36 games each (home and away), 2 points a win; Ayr United and Airdrieonians promoted as printed. The First Division stays `scottish-league`."
-  },
-  {
-    "id": "scottish-league-cup",
-    "name": "Scottish League Cup",
-    "longName": "The Scottish League Cup",
-    "type": "CUP",
-    "country": "scotland",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
-      "https://en.wikipedia.org/wiki/Scottish_League_Cup"
-    ],
-    "notes": "RP-06: the 1965-66 edition has nine group sections (eight of four clubs, home and away, plus one of five clubs with four matches each), a supplementary round (Ayr United v Third Lanark, two legs), two-legged quarter-finals, single-match semi-finals (one replay) and a final at Hampden Park (Celtic 2-1 Rangers, 23 October 1965). C2-12 group-stage design reads these sections."
-  },
-  {
-    "id": "fa-charity-shield",
-    "name": "FA Charity Shield",
-    "longName": "The Football Association Charity Shield",
-    "type": "CUP",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
-      "https://en.wikipedia.org/wiki/FA_Community_Shield"
-    ],
-    "notes": "RP-16a: one-match season opener; the 1965 edition (Manchester United 2-2 Liverpool) was a shared shield."
   },
   {
     "id": "southern-league",

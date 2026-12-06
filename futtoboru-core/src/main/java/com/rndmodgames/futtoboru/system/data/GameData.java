@@ -357,6 +357,8 @@ public class GameData {
                 "enum:confidence", "level", "int", "country", "ref:country", "authority", "str",
                 // SCO-CUP2: a cup not played in the seasons starting suspendedFrom..suspendedUntil (a war)
                 "suspendedFrom", "int", "suspendedUntil", "int", "suspendedSources", "strs",
+                // C2-18a: the first season the cup engine opens an edition; pyramidStage: never (the pyramid plays it)
+                "openFrom", "int", "pyramidStage", "bool",
                 // SCO-1890 (D58): a league founded during the game: its day, and the clubs that enter the world then
                 "founded", "datetime", "founders", "refs?:club",
                 // FOUND-DIV3: the competition a founded league takes over on its day (Third South of 1921)

@@ -11,7 +11,9 @@ import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.Test;
 
+import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
+import com.badlogic.gdx.utils.JsonWriter.OutputType;
 
 /**
  * C2-01 (D73, COMPETITIONS_V2 §2): {@code pyramids.json}, a competition's dated {@code format} / {@code table} /
@@ -49,6 +51,15 @@ class CompetitionsV2SchemaTests {
             @Override
             public String read(String path) {
                 if (path.equals("core/pyramids.json")) {
+                    // C2-18b: the shipped scotland-sl stays (the Scottish League Cup's entry and structure name it)
+                    JsonValue shippedPyramids = new JsonReader().parse(base.read(path));
+                    for (JsonValue p = shippedPyramids.child; p != null; p = p.next) {
+                        if ("scotland-sl".equals(p.getString("id", ""))) {
+                            String example = pyramids.trim();
+                            return example.substring(0, example.length() - 1) + ", " + p.toJson(OutputType.json)
+                                    + "]";
+                        }
+                    }
                     return pyramids;
                 }
                 if (path.equals("core/qualification.json")) {
@@ -91,8 +102,11 @@ class CompetitionsV2SchemaTests {
         assertEquals("", shipped.getReport().errorsText());
         assertEquals(3, shipped.all(GameData.PYRAMID).size(), "C2-17: england-fl, scotland-sl, argentina-afa");
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
-        assertEquals(4, fl.raw("levels").size);
-        assertEquals(2, shipped.records("qualification", null).size()); // C2-13: FA Cup 1888-1926 and from 1927-28
+        assertEquals(6, fl.raw("levels").size); // C2-18a: the national Third and the Fourth from 1958-59
+        // C2-13: FA Cup 1888-1926 and from 1927-28; C2-18a: League Cup and Charity Shield from 1965-66;
+        // C2-18b: the Scottish League Cup from 1965-66
+        assertEquals(5, shipped.records("qualification", null).size());
+        assertEquals(2, shipped.get(GameData.PYRAMID, "scotland-sl").raw("levels").size); // C2-18b: Second Division
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
         assertEquals("core", second.pack);
