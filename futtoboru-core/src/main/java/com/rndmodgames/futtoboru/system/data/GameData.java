@@ -212,6 +212,7 @@ public class GameData {
         ENUMS.put("amateur_status", new TreeSet<>(Arrays.asList("NONE", "STRICT", "STATE")));
         ENUMS.put("foreign_import", new TreeSet<>(Arrays.asList("OPEN", "RESIDENCY", "QUOTA", "CLOSED")));
         ENUMS.put("foreign_count", new TreeSet<>(Arrays.asList("citizen", "oriundo", "colonial", "home-nations")));
+        ENUMS.put("exit_allowed", new TreeSet<>(Arrays.asList("OPEN", "AGE", "NONE"))); // TRF-10
         ENUMS.put("link_end_reason", new TreeSet<>(Arrays.asList("lapsed", "quarrel", "unknown")));
         // REF-02 (same lists as tools/data/validate.py)
         ENUMS.put("official_role", new TreeSet<>(Arrays.asList("referee", "umpire", "linesman")));
@@ -254,6 +255,8 @@ public class GameData {
         ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
         // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
         CompetitionsV2Checks.enums(ENUMS);
+        // MGR-01 (D73): the role ladder's rungs, posts, powers and holders (same lists as tools/data/validate.py)
+        Ladder.enums(ENUMS);
     }
 
     /** H-05: the fan-love scale of a squad entry. */
@@ -358,6 +361,23 @@ public class GameData {
                 "leaguelessClubs", "refs?:club",
                 // C2-01 (D73 Q2, COMPETITIONS_V2 §2.2-2.4): dated format, table and stage blocks; nothing reads them yet
                 "format", "list:competition_format", "table", "list:table_block", "stages", "list:stage_block");
+        // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
+        spec("role_ladder", "id", "str!", "rungs", "list:ladder_rung", "posts", "list:ladder_post",
+                "countries", "list:ladder_country", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("ladder_rung", "id", "enum:ladder_rung!", "rank", "int!", "name", "str!", "powers", "list:ladder_power!",
+                "notes", "str");
+        spec("ladder_power", "power", "enum:ladder_power!", "holder", "enum:power_holder!", "or", "enum:power_holder",
+                "proposer", "enum:power_holder", "notes", "str");
+        spec("ladder_post", "id", "enum:ladder_post!", "name", "str!", "coveredBy", "enum:ladder_post", "notes", "str");
+        spec("ladder_country", "country", "ref:country!", "rungs", "list:ladder_step!", "posts", "list:ladder_step",
+                "labels", "list:ladder_label!", "clubs", "list:ladder_club", "bodies", "list:ladder_step", "notes", "str");
+        // MGR-02: a club's own sourced rung dates and, where sourced, who picks its side on the secretary-manager rung
+        spec("ladder_club", "club", "ref:club!", "rungs", "list:ladder_step!", "select", "enum:power_holder",
+                "notes", "str");
+        spec("ladder_step", "of", "str!", "from", "date!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        spec("ladder_label", "of", "str!", "label", "str!", "native", "str", "from", "date", "notes", "str");
         // C2-01 (D73, COMPETITIONS_V2 §2): same specs as tools/data/validate.py; rules in CompetitionsV2Checks
         spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
                 "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs", "sources", "strs!",
@@ -686,7 +706,9 @@ public class GameData {
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
                 "feeCapParam", "str", "wageCapParam", "str", "feeWeeks", "num!", "feeSpan", "num!", "deadline", "str",
                 "foreignImport", "enum:foreign_import!", "foreignYears", "int", "foreignQuota", "int", "contractYears", "int", "foreignCounts",
-                "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
+                "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person
         spec("institution", "id", "str!", "name", "str!", "type", "enum:institution_type!", "founded", "int",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
@@ -785,6 +807,8 @@ public class GameData {
         // C2-01 (D73): data only, nothing reads them yet
         PACK_FILES.put("pyramids.json", new String[] { "pyramid", PYRAMID });
         PACK_FILES.put("qualification.json", new String[] { "qualification", null });
+        // MGR-01 (D73): data only, nothing reads it yet (MGR-02 does, through Ladder.of)
+        PACK_FILES.put("roles/ladder.json", new String[] { "role_ladder", null });
         PACK_FILES.put("currencies.json", new String[] { "currency", CURRENCY });
         PACK_FILES.put("exchange_rates.json", new String[] { "exchange_rate", null });
         PACK_FILES.put("price_index.json", new String[] { "price_index", null });
@@ -2247,6 +2271,10 @@ public class GameData {
 
     /** P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in validate.py). */
     private void checkRules(JsonValue v, String specName, String where) {
+        if (Ladder.SPECS.contains(specName)) {
+            Ladder.check(specName, v, where, report);
+            return;
+        }
         if (CompetitionsV2Checks.SPECS.contains(specName)) {
             CompetitionsV2Checks.check(specName, v, where, report);
             return;
@@ -3227,6 +3255,9 @@ public class GameData {
         if (v.has("playerShare") && v.get("playerShare").isNumber()
                 && (v.getDouble("playerShare") < 0 || v.getDouble("playerShare") > 1)) {
             report.error(where + ".playerShare", "must be from 0 to 1");
+        }
+        if ("AGE".equals(v.getString("exitAllowed", "")) != v.has("exitAge")) {
+            report.error(where + ".exitAge", "is given with AGE, and only then"); // TRF-10
         }
         String deadline = v.getString("deadline", null);
         if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {

@@ -55,7 +55,7 @@ public final class BookMoney {
             "expensesHistory", Set.of("playerWages", "staffWages", "secretaryWage", "stadiumMaintenance",
                     "pitchMaintenance", "materialsEquipment", "travelExpenses", "matchdayExpenses",
                     "administrativeExpenses", "stadiumRent", "otherExpenses", "interestExpenses", "totalExpenses",
-                    "subscriptions", "otherIncome", "stadiumValue"),
+                    "subscriptions", "otherIncome", "stadiumValue", "menExpenses"), // SCOT-PLAY-2: menExpenses
             // relegationWageDrop and sellOnFeePercentage are percentages, not money
             CONTRACTS, Set.of("weeklyWage", "signingBonus", "loyaltyBonus", "agentFee", "appearanceFee",
                     "unusedSubstituteFee", "goalBonus", "assistBonus", "cleanSheetBonus", "manOfTheMatchBonus",
@@ -312,6 +312,19 @@ public final class BookMoney {
         if (rate == null) {
             return;
         }
+        rescale(club, rate);
+    }
+
+    /**
+     * Multiplies every book money field of the club (balance and totals, committee start balance, budget, weekly
+     * snapshots, match incomes, expense weeks, contract terms) by {@code factor}, exactly: {@link #open} with the day's
+     * rate, ECO-09's redenomination with {@code 1 / ratio}.
+     */
+    static void rescale(Club club, BigDecimal factor) {
+        if (club == null || factor == null) {
+            return;
+        }
+        BigDecimal rate = factor;
         scaleObject(club, CLUB_FIELDS, rate, false);
         if (club.getCommittee() != null) {
             scaleObject(club.getCommittee(), OBJECT_FIELDS.get("committee"), rate, false);

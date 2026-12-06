@@ -104,7 +104,7 @@ public class PersonDetailsScreenTable extends VisTable {
     private void buildManagerPage(ManagerDetailsData data, SaveGame save, Person person) {
         float gap = UiTheme.space("sm");
         add(identityCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
-        add(postCard(data)).top().left().growX().uniformX().padBottom(gap);
+        add(postCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
         add(recordCard(data)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(careerCard(data, save)).top().left().growX().uniformX().padBottom(gap);
@@ -188,7 +188,7 @@ public class PersonDetailsScreenTable extends VisTable {
     private VisTable roleCard(ManagerDetailsData d, SaveGame save) {
         Person p = d.person;
         VisTable card = Cards.card("pd_post");
-        pair(card, "current_job", PersonDisplay.postName(p, owner));
+        pair(card, "current_job", PersonDisplay.postName(p, owner, save));
         if (d.hasClub()) {
             clubPair(card, "current_club", d.club);
             leaguePair(card, d.league);
@@ -225,10 +225,10 @@ public class PersonDetailsScreenTable extends VisTable {
         return card;
     }
 
-    private VisTable postCard(ManagerDetailsData d) {
+    private VisTable postCard(ManagerDetailsData d, SaveGame save) {
         Person p = d.person;
         VisTable card = Cards.card("pd_post");
-        pair(card, "current_job", PersonDisplay.postName(p, owner));
+        pair(card, "current_job", PersonDisplay.postName(p, owner, save));
         if (!d.hasClub()) {
             pair(card, "current_club", LanguageModLoader.getValue("person_no_club"));
             Cards.paragraph(card, LanguageModLoader.getValue("pd_no_club_note"), paragraph()).colspan(2);

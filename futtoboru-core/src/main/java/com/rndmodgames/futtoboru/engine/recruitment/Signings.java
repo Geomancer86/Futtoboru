@@ -77,6 +77,8 @@ public final class Signings {
     public static final String OVER_CAP = "over_cap";
     /** TRF-08: more on signing than the club's market allows; nothing sent */
     public static final String SIGNING_ON_OVER_CAP = "signing_on_over_cap";
+    /** TRF-10: a man registered with a club abroad whose move the three gates refuse; nothing sent */
+    public static final String GATE = "gate";
 
     // refusal reasons (bundle keys signing_reason_<id>)
     public static final String REASON_WAGE = "wage";
@@ -369,6 +371,9 @@ public final class Signings {
         if (offer.isPaid() && TransferTerms.overCap(club, day, offer.getSigningOnPence())) {
             return SIGNING_ON_OVER_CAP; // TRF-08: the signing-on limit, before any vote; nothing is stored
         }
+        if (gateRefuses(game, club, p, day)) {
+            return GATE; // TRF-10: the three gates of a move abroad (a free man at home never asks them)
+        }
         Offer last = lastOffer(game, club.getId(), p.getId());
         offer.setClub(club.getId());
         offer.setId(game.getIdAllocator().nextId());
@@ -417,6 +422,13 @@ public final class Signings {
         offer.setStatus(Offer.SENT);
         game.getOffers().add(offer);
         return SENT;
+    }
+
+    /** TRF-10: true when the man is held by a club abroad and the three gates refuse his move to {@code club} */
+    static boolean gateRefuses(SaveGame game, Club club, Player p, LocalDate day) {
+        Long held = Registrations.registeredElsewhere(game, p, club, CandidatePools.poolSeason(game, day));
+        Club from = held != null ? game.getClubById(held) : null;
+        return from != null && !TransferGates.allowed(p, from, club, day);
     }
 
     // ------------------------------------------------------------------------------------------------ why not (WHYNOT)
@@ -634,6 +646,7 @@ public final class Signings {
         c.setIsActive(true);
         // TRF-04: the era's term for him (one season before the multi-season era), every club alike
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, club, p, day);
+        Residency.arrive(p, from != null ? game.getClubById(from) : null, club, day); // TRF-12: a move abroad
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);

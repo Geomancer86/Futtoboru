@@ -150,6 +150,21 @@ public class Club implements Serializable {
      */
     private String bookCurrency;
 
+    /**
+     * MGR-03b (D73, MANAGER_CAREER §5): the highest rung of the role ladder the club has reached ({@code secretary},
+     * {@code secretary-manager}, {@code manager}), latched by {@code TopPost.latch}; {@code ClubRoles.rungOf} never
+     * reads a lower one once it is set, so a club never steps back. Optional: null until the first latch.
+     */
+    private String rung;
+
+    public String getRung() {
+        return rung;
+    }
+
+    public void setRung(String rung) {
+        this.rung = rung;
+    }
+
     public String getBookCurrency() {
         return bookCurrency;
     }

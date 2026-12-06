@@ -113,7 +113,8 @@ public class MyApplicationsScreenTable extends VisTable {
             
             applicationsListTable.row();
             applicationsListTable.add(new WrapLabel(club.getName())).width(UiTheme.size("col.wide"));
-            applicationsListTable.add(new WrapLabel(profession.getName())).width(UiTheme.size("col.label"));
+            applicationsListTable.add(new WrapLabel(
+                    com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession))).width(UiTheme.size("col.label"));
             
             // Status with color
             // U-20 lane D: the state as a chip (offer green, refused red, waiting amber)

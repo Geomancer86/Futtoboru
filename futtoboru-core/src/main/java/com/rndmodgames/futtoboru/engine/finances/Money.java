@@ -100,6 +100,28 @@ public final class Money {
 
     /** The pound's Decimal Day: 100 new pence from this day (used when no currency data is loaded) */
     static final LocalDate DECIMAL_DAY = LocalDate.of(1971, 2, 15);
+    /** ECO-09: no pound display switch can fall before this (the data's is Decimal Day) */
+    private static final LocalDate DECIMAL_YEAR = LocalDate.of(1971, 1, 1);
+
+    /**
+     * ECO-09: true from the pound's Decimal Day ({@code currencies.json} gbp display switch, 15 Feb 1971 without data):
+     * from that day a £ career shows "£1,234.50" whatever style was chosen; before it (and without a day) the chosen
+     * style holds. Display only, no amount changes.
+     */
+    public static boolean decimalPounds(LocalDate day) {
+        if (day == null || day.isBefore(DECIMAL_YEAR)) {
+            return false; // every label asks: no data lookup (nor a database load) for the £sd centuries
+        }
+        Currencies.Table table = Currencies.table();
+        String display = table.get(Amount.GBP) != null ? table.display(Amount.GBP, day) : null;
+        return display != null ? Currencies.DECIMAL.equals(display) : !day.isBefore(DECIMAL_DAY);
+    }
+
+    /** ECO-09: the game's day for {@link #decimalPounds}: the career game's date, else the books' day */
+    public static LocalDate displayDay() {
+        LocalDate day = CareerCurrency.today();
+        return day != null ? day : BookMoney.day();
+    }
 
     /**
      * ECO-04: an {@link Amount} in its own money's display style on the game's date ({@link CareerCurrency#today()};

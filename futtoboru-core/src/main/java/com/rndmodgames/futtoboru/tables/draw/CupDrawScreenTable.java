@@ -181,7 +181,7 @@ public class CupDrawScreenTable extends VisTable {
                 continue;
             }
             if (m.getRound() != null && m.getHomeClubId() != null && m.getAwayClubId() != null
-                    && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))
+                    && !com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m)
                     && (maxRound == 0 || m.getRound() < maxRound)) {
                 maxRound = m.getRound();
             }
@@ -195,7 +195,7 @@ public class CupDrawScreenTable extends VisTable {
         // Collect the ties of that round (for the draw screen)
         for (Match m : editionMatches) {
             if (m.getRound() != null && m.getRound() == maxRound
-                    && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))) {
+                    && !com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m)) {
                 roundFixtures.add(m);
             }
         }

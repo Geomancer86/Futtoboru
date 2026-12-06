@@ -851,6 +851,7 @@ public final class NewCareerBuilder {
         }
         currentGame.setGameStartDate(startingSeason.getStartDate());
         currentGame.setGameDate(startingSeason.getStartDate());
+        currentGame.setTieRules(com.rndmodgames.futtoboru.engine.cup.TieRules.DATED); // C2-10: a new career reads dated tie rules
         com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(startingSeason.getStartDate().toLocalDate());
         WorldOptions.record(currentGame, startingSeason, WorldOptions.engineOf(choices.ecsEngine(),
                 com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId()));

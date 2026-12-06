@@ -222,7 +222,19 @@ public class CandidatesScreenTable extends VisTable {
         });
         top.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(top).left().row();
-        this.add(controls.filterBar(this::updateDynamicComponents)).left().row();
+        VisTable filters = controls.filterBar(this::updateDynamicComponents);
+        // TRF-11: the Abroad filter swaps the pool for the men of clubs in other countries we may approach
+        ListControls.check(filters, ABROAD_KEY, abroad, on -> abroad = on, this::updateDynamicComponents);
+        this.add(filters).left().row();
+        if (abroad) {
+            VisTable card = AbroadCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
+                    this::updateDynamicComponents);
+            VisScrollPane pane = UiScroll.vertical(card);
+            UiFit.open(pane);
+            this.add(pane).grow().left().top().row();
+            this.align(Align.top);
+            return;
+        }
         // TRF-06: the calendar strip names the league's transfer deadline (none before its event)
         String deadline = com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.stripLine(save, currentClub,
                 save.getGameDate() != null ? save.getGameDate().toLocalDate() : null);
@@ -309,6 +321,16 @@ public class CandidatesScreenTable extends VisTable {
         scroll.invalidateHierarchy(); // PT-E05: the content was refilled, the pane measures it again
         scroll.layout();
         this.align(Align.top);
+    }
+
+    /** TRF-11: the Abroad filter's key (its check box is named "filter-" + this) */
+    public static final String ABROAD_KEY = "trf11_filter_abroad";
+    /** TRF-11: the Abroad filter is on */
+    private boolean abroad;
+
+    /** TRF-11: turn the Abroad filter on or off (as its check box would) */
+    public void showAbroad(boolean on) {
+        this.abroad = on;
     }
 
     /** TRF-07: the Loans tab is open (only while the club's league allows loans) */

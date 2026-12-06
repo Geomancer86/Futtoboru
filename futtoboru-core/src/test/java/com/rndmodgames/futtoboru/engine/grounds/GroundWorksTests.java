@@ -94,6 +94,9 @@ class GroundWorksTests extends BaseTest {
     @Test
     void noWorkDuringTheSeason() {
         for (GroundWorks.Work w : GroundWorks.PRICES) {
+            if (GroundWorks.FLOODLIGHTS.equals(w.kind())) {
+                continue; // ECO-14: not offered in 1889 at all (FloodlightsTests)
+            }
             assertEquals("motion_ground_season",
                     Motions.whyNot(game, club, w.kind(), LocalDateTime.of(1888, 10, 8, 4, 0)), w.kind());
             assertNull(Motions.whyNot(game, club, w.kind(), MAY), w.kind());

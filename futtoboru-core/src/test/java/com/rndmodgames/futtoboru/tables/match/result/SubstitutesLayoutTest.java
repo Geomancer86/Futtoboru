@@ -126,6 +126,28 @@ class SubstitutesLayoutTest extends ScreenHarness {
         }
     }
 
+    /** FIX-UI65: a man whose substitute the foreigners-per-sheet limit refused gets his line in the report. */
+    @Test
+    void theManKeptOnByTheForeignersLimitIsNamedInTheReportAndFits() {
+        benches();
+        Player kept = away.getPlayers().get(3);
+        kept.getPerson().setId(world.game.getIdAllocator().nextId());
+        match.setSubsRefused(List.of(kept.getPerson().getId()));
+        for (float[] size : SUB_SIZES) {
+            Stage stage = stage();
+            try {
+                String where = where("result", size);
+                MatchResultScreenTable screen = result(stage, size);
+                String t = text(screen);
+                assertTrue(t.contains("SurnameD of Charlton Athletic had to stay on"), where + ": " + t);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void aMatchWithoutABenchShowsNoBlock() {
         match.setHomeSheet(sheet(home, false));

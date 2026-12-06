@@ -34,7 +34,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -736,7 +736,7 @@ public final class CandidateSources {
     }
 
     private static void secretaryWatches(SaveGame game, Club club, Player p, float minutes) {
-        Person secretary = StaffRoles.secretaryOf(game, club);
+        Person secretary = StaffRoles.topPostOf(game, club);
         if (secretary != null && secretary.getId() != null && p != null) {
             Perception.watch(game, Observers.personKey(secretary), p, minutes);
         }

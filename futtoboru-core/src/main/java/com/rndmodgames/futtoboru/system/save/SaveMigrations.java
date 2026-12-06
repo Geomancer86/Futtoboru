@@ -48,6 +48,9 @@ public final class SaveMigrations {
         // ECO-11: v9 -> v10 turns a club's committee wage band into its book money (its terms are in it now)
         STEPS.put(9, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrateTerms(root,
                 DatabaseLoader.getInstance().getGameData()));
+        // MGR-03b: v10 -> v11 adds the optional Club.rung and Person.contractTitle; the legacy manager's title, the
+        // latch and the titles are given after the load (TopPost.ensure, SaveCodec)
+        STEPS.put(10, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

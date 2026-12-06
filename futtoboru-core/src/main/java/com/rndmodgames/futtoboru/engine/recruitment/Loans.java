@@ -138,6 +138,9 @@ public final class Loans {
         if (!Objects.equals(ContractCalendar.countryOf(lender), ContractCalendar.countryOf(borrower))) {
             return "trf07_why_abroad";
         }
+        if (!TransferGates.allowed(p, lender, borrower, day)) {
+            return "trf10_loan_why_gate"; // TRF-10: the three gates (domestic loans pass without a read)
+        }
         if (ContractCalendar.isCloseSeason(borrower, day) || !day.isBefore(returnDay(lender, day))) {
             return "trf07_why_season";
         }
@@ -195,6 +198,7 @@ public final class Loans {
         lender.getPlayerContracts().remove(c);
         c.setClubId(borrower.getId());
         c.setLoanFrom(lender.getId());
+        Residency.arrive(p, lender, borrower, day); // TRF-12: a loan abroad starts his clock there
         borrower.getPlayers().add(p);
         borrower.addPlayerContract(c);
         if (p.getPerson() != null) {
@@ -227,6 +231,8 @@ public final class Loans {
             lender.addPlayerContract(c);
         }
         lender.getPlayers().add(p);
+        Residency.arrive(p, borrower, lender, game.getGameDate() != null ? game.getGameDate().toLocalDate()
+                : loan.getReturnOn() != null ? loan.getReturnOn().toLocalDate() : null); // TRF-12: home again
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(lender.getId());
         }

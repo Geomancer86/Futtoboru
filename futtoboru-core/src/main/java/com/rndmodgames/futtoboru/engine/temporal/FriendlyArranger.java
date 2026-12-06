@@ -184,7 +184,8 @@ public class FriendlyArranger {
         match.setHomeClubId(atHome ? own.getId() : opponent.getId());
         match.setAwayClubId(atHome ? opponent.getId() : own.getId());
         match.setProposeDateTime(game().getGameDate());
-        match.setMatchDateTime(date.atTime(KICK_OFF_HOUR, 0));
+        match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(atHome ? own : opponent,
+                date)); // ECO-14: a lit ground's weekday friendly is an evening match
         match.setIsProposed(true);
         match.setIsAccepted(false);
         // FC-01b: the manager's own offers carry terms too, from the visitors' figures (stream apart)
@@ -679,7 +680,8 @@ public class FriendlyArranger {
                 match.setHomeClubId(atHome ? own.getId() : opponent.getId());
                 match.setAwayClubId(atHome ? opponent.getId() : own.getId());
                 match.setProposeDateTime(g.getGameDate());
-                match.setMatchDateTime(day.atTime(KICK_OFF_HOUR, 0));
+                match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(
+                        atHome ? own : opponent, day)); // ECO-14
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
                 com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c

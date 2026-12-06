@@ -1049,6 +1049,12 @@ public class FuttoboruGameEngine {
         step("preseason", () -> com.rndmodgames.futtoboru.engine.preseason.Preseason.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
 
+        // ECO-09: a redenomination (new franc 1960, cruzeiro novo 1967, peso ley 1970) divides the books of every club
+        // in the old money, the player's and the AI's alike, and switches its money; Decimal Day's news line (1971)
+        step("money.redenominate", () -> com.rndmodgames.futtoboru.engine.finances.Redenominations.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
             step("jobs.openings", gameInstance.getJobManager()::updateJobOpenings);
@@ -1457,6 +1463,9 @@ public class FuttoboruGameEngine {
             if (budgetManager != null) {
                 budgetManager.afterBooking(club, expenses, currentDate);
             }
+            // SCOT-PLAY-2: the men paid expenses feel the club's policy
+            com.rndmodgames.futtoboru.engine.era.AmateurExpenses.afterBooking(gameInstance.getCurrentGame(), club,
+                    expenses.getMenExpenses());
             // BUG-09: one snapshot a week for every club
             com.rndmodgames.futtoboru.engine.finances.FinancialSnapshots.weekly(club, expenses, currentDate);
         }

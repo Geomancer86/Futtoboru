@@ -17,6 +17,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.finances.GateBook;
+import com.rndmodgames.futtoboru.engine.grounds.Floodlights;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionArranger;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
@@ -112,8 +113,8 @@ public class ArrangeFriendlyTable extends VisTable {
             public void changed(ChangeEvent event, Actor actor) {
                 int i = openSelectBox.getSelectedIndex();
                 if (!refreshing && i > 0 && i <= openDays.size()) {
-                    selectedDate = openDays.get(i - 1).atTime(FriendlyArranger.KICK_OFF_HOUR, 0);
-                    selectedDateLabel.setText(FriendlyArranger.formatDate(selectedDate));
+                    selectedDate = openDays.get(i - 1).atStartOfDay();
+                    selectedDateLabel.setText(describeDay(selectedDate.toLocalDate()));
                     updateSendButton();
                 }
             }
@@ -145,6 +146,9 @@ public class ArrangeFriendlyTable extends VisTable {
         ChangeListener validate = new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
+                if (!refreshing && selectedDate != null) {
+                    selectedDateLabel.setText(describeDay(selectedDate.toLocalDate())); // the home ground lights it
+                }
                 updateSendButton();
             }
         };
@@ -362,7 +366,7 @@ public class ArrangeFriendlyTable extends VisTable {
     }
 
     public void updateDynamicComponents() {
-        selectedDateLabel.setText(selectedDate != null ? FriendlyArranger.formatDate(selectedDate)
+        selectedDateLabel.setText(selectedDate != null ? describeDay(selectedDate.toLocalDate())
                 : text("select_a_date"));
 
         refreshing = true;
@@ -388,7 +392,7 @@ public class ArrangeFriendlyTable extends VisTable {
             }
             openDays.addAll(FriendlyChoices.openSaturdays(currentClub, game.getSession().getGame().getGameDate().toLocalDate()));
             for (LocalDate day : openDays) {
-                days.add(FriendlyArranger.formatDate(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0)));
+                days.add(describeDay(day));
             }
         }
         opponentSelectBox.setItems(names.toArray(new String[0]));
@@ -399,6 +403,19 @@ public class ArrangeFriendlyTable extends VisTable {
         openSelectBox.setSelectedIndex(Math.max(open, 0));
         refreshing = false;
         updateSendButton();
+    }
+
+    /**
+     * FIX-FLOODTIME: the day and the kick-off the friendly will get there, from the rule the match is made by
+     * ({@link Floodlights#kickOff}: 19:30 at a lit ground on a weekday, else the afternoon). The home ground is the
+     * picked one; away with no opponent picked yet, the afternoon.
+     */
+    public String describeDay(LocalDate day) {
+        Club home = groundSelectBox.getSelectedIndex() == 0 ? currentClub : selectedOpponent();
+        LocalDateTime when = home != null ? Floodlights.kickOff(home, day)
+                : day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0);
+        return FriendlyArranger.fill(text("friendly_date_kickoff"), FriendlyArranger.formatDate(when),
+                com.rndmodgames.localization.GameFormat.time(when));
     }
 
     /** "Bootle (First Division, Liverpool)": the club, its league and its region. */

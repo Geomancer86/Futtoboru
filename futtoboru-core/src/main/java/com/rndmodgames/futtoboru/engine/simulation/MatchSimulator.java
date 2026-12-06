@@ -338,7 +338,7 @@ public class MatchSimulator {
     static java.util.function.ToDoubleFunction<com.rndmodgames.futtoboru.data.Club> roomShift(
             com.rndmodgames.futtoboru.system.SaveGame game) {
         return club -> game == null ? 0 : com.rndmodgames.futtoboru.engine.career.DressingRoom.adherenceShift(
-                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.secretaryOf(game, club));
+                com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(game, club));
     }
 
     /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */
@@ -576,6 +576,8 @@ public class MatchSimulator {
                 match.addSubstitution(s);
             }
         }
+        // FIX-UI65: the men the foreigners-per-sheet limit kept on at the interval (FIX-QUOTA2), for the report
+        match.setSubsRefused(abandon > 0 && abandon <= 45 ? null : outcome.subsRefused());
         // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
         IntervalDecisions interval = outcome.interval();
         match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);

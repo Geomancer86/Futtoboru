@@ -240,8 +240,20 @@ public final class InstantMatchEngine implements MatchEngine {
                 new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
                 homeAfter != fixture.homeInjuries() ? homeAfter : null,
                 awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss, kicks,
-                subs(homeSubs, awaySubs));
+                subs(homeSubs, awaySubs), refused(homeSettled, awaySettled));
         return new Halves(state, outcome);
+    }
+
+    /** FIX-UI65: the men of both sides whose substitute the foreigners-per-sheet limit refused (home first). */
+    static List<Long> refused(InstantSubstitutes.Settled home, InstantSubstitutes.Settled away) {
+        List<Long> out = new ArrayList<>();
+        if (home.refused() != null) {
+            out.addAll(home.refused());
+        }
+        if (away.refused() != null) {
+            out.addAll(away.refused());
+        }
+        return out;
     }
 
     /**

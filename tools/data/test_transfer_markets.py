@@ -55,6 +55,11 @@ def test_shipped_file_is_listed_and_clean():
     assert rows["market-england-1901"]["signingOnMax"] == 10
     assert rows["market-england-1961"]["signingOnMax"] == 0
     assert rows["market-england-1963"]["playerShare"] == 0.05
+    # TRF-10: exits closed in state football, Yugoslavia's from 28; the DiMayor outside FIFA to the Pact of Lima
+    assert rows["market-soviet-union-1936"]["exitAllowed"] == "NONE"
+    assert (rows["market-yugoslavia-1946"]["exitAllowed"], rows["market-yugoslavia-1946"]["exitAge"]) == ("AGE", 28)
+    assert rows["market-colombia-1949"]["outsideFifa"] is True and "outsideFifa" not in rows["market-colombia-1955"]
+    assert "exitAllowed" not in england  # absent = OPEN
 
 
 def test_malformed_rows_are_rejected():
@@ -108,6 +113,14 @@ def test_malformed_rows_are_rejected():
     bad = copy.deepcopy(rows)
     by_id(bad)["market-england-1963"]["playerShare"] = 1.5  # TRF-08: a share, 0-1
     cases.append((bad, "must be from 0 to 1"))
+
+    bad = copy.deepcopy(rows)
+    del by_id(bad)["market-yugoslavia-1946"]["exitAge"]  # TRF-10: AGE needs its age
+    cases.append((bad, "is given with AGE"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-soviet-union-1936"]["exitAllowed"] = "SOMETIMES"
+    cases.append((bad, "exitAllowed"))
 
     bad = copy.deepcopy(rows)
     bad[0]["foreignImport"] = "SOMETIMES"

@@ -61,6 +61,12 @@ public class ClubExpenses implements Serializable {
     
     // Interest on the overdraft (G-12)
     private BigDecimal interestExpenses = BigDecimal.ZERO;
+
+    /**
+     * SCOT-PLAY-2: the week's "expenses" paid to the men of a strictly amateur Scottish club (broken time, travel;
+     * engine/era/AmateurExpenses). Part of {@link #calculateTotal()}; absent (zero) in older saves and other clubs.
+     */
+    private BigDecimal menExpenses = BigDecimal.ZERO;
     
     // Calculated Total
     private BigDecimal totalExpenses = BigDecimal.ZERO;
@@ -89,6 +95,17 @@ public class ClubExpenses implements Serializable {
 
     public void setTag(String tag) {
         this.tag = tag;
+    }
+
+    /** ECO-10: a line explaining a one-off record (a fee across moneys names both amounts and the rate); or null. */
+    private String memo;
+
+    public String getMemo() {
+        return memo;
+    }
+
+    public void setMemo(String memo) {
+        this.memo = memo;
     }
 
     private Integer rosterSize; // For scaling calculations
@@ -122,11 +139,21 @@ public class ClubExpenses implements Serializable {
             .add(getAdministrativeExpenses())
             .add(getStadiumRent())
             .add(getOtherExpenses())
-            .add(getInterestExpenses());
+            .add(getInterestExpenses())
+            .add(getMenExpenses());
         return totalExpenses;
     }
     
     // Getters and Setters
+    /** SCOT-PLAY-2: the men's expenses of the week (zero for a club that pays none) */
+    public BigDecimal getMenExpenses() {
+        return menExpenses != null ? menExpenses : BigDecimal.ZERO;
+    }
+
+    public void setMenExpenses(BigDecimal menExpenses) {
+        this.menExpenses = menExpenses != null ? menExpenses : BigDecimal.ZERO;
+    }
+
     public BigDecimal getInterestExpenses() {
         return interestExpenses != null ? interestExpenses : BigDecimal.ZERO;
     }

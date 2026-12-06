@@ -20,7 +20,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * <li>Line-ups ({@link #lineUp}): a used substitute reads "Peacock for Charlton 43'", a named man who did not come on
  * "Sub: Peacock (12)" (the number from the era's {@code kit.substituteNumber}, left out when it is 0).</li>
  * <li>The report ({@link #reportLines}): "Charlton could not continue after 43 minutes and Peacock came on in his
- * place"; the keeper's case and a change for any reason have their own sentence.</li>
+ * place"; the keeper's case and a change for any reason have their own sentence; a man whose substitute the
+ * foreigners-per-sheet limit refused has one too (FIX-UI65).</li>
  * </ul>
  * A match with no bench on either sheet (every match before 1965) has no lines at all, so nothing older changes.
  */
@@ -107,7 +108,35 @@ public final class SubstituteWords {
             lines.add(fill(text.apply(key), name(club, s.getOnId()), name(club, s.getOffId()), minute(s),
                     club != null ? String.valueOf(club.getName()) : "?"));
         }
+        // FIX-UI65: a man whose substitute the foreigners-per-sheet limit refused at the interval (FIX-QUOTA2) stayed on
+        for (Long personId : match.getSubsRefused()) {
+            Club club = null;
+            Player man = null;
+            for (Long clubId : new Long[] { match.getHomeClubId(), match.getAwayClubId() }) {
+                Club c = game != null && clubId != null ? game.getClubById(clubId) : null;
+                Player p = byPerson(c, personId);
+                if (p != null && man == null) {
+                    club = c;
+                    man = p;
+                }
+            }
+            String surname = man != null ? MatchVoices.surname(man) : null;
+            lines.add(fill(text.apply("match_sub_report_quota"), surname != null ? surname : "?",
+                    club != null ? String.valueOf(club.getName()) : "?"));
+        }
         return lines;
+    }
+
+    /** FIX-UI65: the club's man with this person id, null when he is not on its books. */
+    private static Player byPerson(Club club, Long personId) {
+        if (club != null && club.getPlayers() != null && personId != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && p.getPerson() != null && personId.equals(p.getPerson().getId())) {
+                    return p;
+                }
+            }
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------------ helpers
