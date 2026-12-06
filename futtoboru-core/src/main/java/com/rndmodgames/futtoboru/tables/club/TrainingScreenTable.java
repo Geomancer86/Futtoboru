@@ -44,6 +44,8 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.tables.player.Cards;
+import com.rndmodgames.futtoboru.ui.SideBySide;
+import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -139,9 +141,7 @@ public class TrainingScreenTable extends VisTable {
             value.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, trainer, name)).left()
                     .padRight(UiTheme.space("sm"));
             value.add(PerceptionCard.verdict(text(Training.trainerKey(skill)), trainerStars(skill), null, false)).left();
-            labelCol(body, text("training_trainer"));
-            body.add(value).colspan(1).left().expandX();
-            body.row();
+            pair(body, text("training_trainer"), value);
         } else {
             row(body, text("training_trainer"), text("training_trainer_none"));
         }
@@ -201,7 +201,6 @@ public class TrainingScreenTable extends VisTable {
                 continue;
             }
             any = true;
-            labelCol(body, Training.nameOf(p));
             VisTable cell = new VisTable(true);
             cell.top().left();
             cell.add(new WrapLabel(IndividualWorkPanel.standing(w))).left();
@@ -219,8 +218,7 @@ public class TrainingScreenTable extends VisTable {
             cell.row();
             cell.add(IndividualWorkPanel.forecast(current, club, p, rules)).colspan(2).left();
             cell.row();
-            body.add(cell).colspan(1).left();
-            body.row();
+            pair(body, Training.nameOf(p), cell);
         }
         if (!any) {
             wrap(body, text("training_ind_none"));
@@ -237,7 +235,6 @@ public class TrainingScreenTable extends VisTable {
         for (int i = 0; i < kindLabels.length; i++) {
             kindLabels[i] = IndividualWorkPanel.kindLabel(kinds.get(i).id());
         }
-        labelCol(body, text("training_ind_man"));
         VisTable pick = new VisTable(true);
         pick.top().left();
         VisSelectBox<String> man = new VisSelectBox<>();
@@ -289,8 +286,7 @@ public class TrainingScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        body.add(pick).colspan(1).left();
-        body.row();
+        pair(body, text("training_ind_man"), pick);
         if (indRefused[0] != null) {
             VisLabel no = new WrapLabel(indRefused[0]);
             no.setName("indRefused");
@@ -365,7 +361,6 @@ public class TrainingScreenTable extends VisTable {
         java.time.LocalDate monday = TrainingGrids.monday(today);
         for (int d = 0; d < ClubTraining.DAYS; d++) {
             final int weekday = d;
-            labelCol(body, text(DAY_KEYS[d]));
             VisTable cell = new VisTable(true);
             cell.top().left();
             TrainingGrids.DayForecast fc = TrainingGrids.forecast(club, grid, d, monday, rules);
@@ -424,14 +419,15 @@ public class TrainingScreenTable extends VisTable {
                         updateDynamicComponents();
                     }
                 });
-                VisTable verdicts = new VisTable(true);
-                verdicts.add(PerceptionCard.verdict(text(GRID_LEGS + fc.legsBand()),
-                        TrainingGrids.stars(fc.legsBand(), skill), null, false)).left();
-                verdicts.add(PerceptionCard.verdict(text(GRID_SHARP + fc.sharpBand()),
-                        TrainingGrids.stars(fc.sharpBand(), skill), null, false)).left();
-                verdicts.add(PerceptionCard.verdict(text(GRID_RISK + fc.riskBand()),
-                        TrainingGrids.stars(6 - fc.riskBand(), skill), null, false)).left();
-                cell.add(verdicts).colspan(3).left();
+                // FIX-TRAIN960: the three verdicts in a line where they fit, one under another where not
+                float gap = Math.max(cell.defaults().getSpaceLeft(), cell.defaults().getSpaceRight());
+                SideBySide legsSharp = new SideBySide(PerceptionCard.verdict(text(GRID_LEGS + fc.legsBand()),
+                        TrainingGrids.stars(fc.legsBand(), skill), null, false),
+                        PerceptionCard.verdict(text(GRID_SHARP + fc.sharpBand()),
+                                TrainingGrids.stars(fc.sharpBand(), skill), null, false), gap, 0f, false);
+                SideBySide verdicts = new SideBySide(legsSharp, PerceptionCard.verdict(text(GRID_RISK + fc.riskBand()),
+                        TrainingGrids.stars(6 - fc.riskBand(), skill), null, false), gap, 0f, false);
+                cell.add(verdicts).colspan(3).left().growX();
                 cell.row();
             }
             VisLabel why = Cards.dim(whyOf(training, grid, d, fc, rules));
@@ -439,12 +435,10 @@ public class TrainingScreenTable extends VisTable {
             why.setWrap(true);
             cell.add(why).colspan(3).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
             cell.row();
-            body.add(cell).colspan(1).left();
-            body.row();
+            // FIX-TRAIN960: a select box may narrow to its widest item, no further (it is drawn at its own size)
+            pair(body, text(DAY_KEYS[d]), UiFit.fit(cell));
         }
-        labelCol(body, text("training_day_sun"));
-        body.add(new WrapLabel(text("training_activity_rest"))).colspan(1).left();
-        body.row();
+        pair(body, text("training_day_sun"), new WrapLabel(text("training_activity_rest")));
 
         int chosen = 0;
         String now = grid.getIntensity() != null ? grid.getIntensity() : Training.intensityOf(club, year, rules);
@@ -455,7 +449,6 @@ public class TrainingScreenTable extends VisTable {
                 chosen = i;
             }
         }
-        labelCol(body, text("training_intensity"));
         VisSelectBox<String> intensity = new VisSelectBox<>();
         intensity.setName("gridWeekPace");
         intensity.setItems(levels);
@@ -467,8 +460,7 @@ public class TrainingScreenTable extends VisTable {
                 updateDynamicComponents();
             }
         });
-        body.add(intensity).colspan(1).left();
-        body.row();
+        pair(body, text("training_intensity"), intensity);
         if (draft != null) {
             wrap(body, text("training_grid_unsaved"));
         }
@@ -512,7 +504,6 @@ public class TrainingScreenTable extends VisTable {
         body.row();
 
         // TR-2t: a week in one press
-        labelCol(body, text("training_template_title"));
         VisTable templates = new VisTable(true);
         for (TrainingRules.Template tpl : rules.templates()) {
             VisTextButton button = new VisTextButton(text(TEMPLATE + keyOf(tpl.id())));
@@ -527,8 +518,7 @@ public class TrainingScreenTable extends VisTable {
             });
             templates.add(button).left();
         }
-        body.add(templates).colspan(1).left();
-        body.row();
+        pair(body, text("training_template_title"), templates);
     }
 
     // ------------------------------------------------------------------------------- the captain, the walks
@@ -545,8 +535,11 @@ public class TrainingScreenTable extends VisTable {
             row(body, text("training_lead_captain"), Training.nameOf(captain) + ": " + text(CAPTAIN_WORD + word),
                     PerceptionStars.onScale(lead, Training.TRAINER_STAR_CUTS));
         }
-        VisTable days = new VisTable(true);
+        // FIX-TRAIN960: Monday to Wednesday and Thursday to Saturday side by side where they fit, stacked where not
+        VisTable early = new VisTable(true);
+        VisTable late = new VisTable(true);
         for (int d = 0; d < ClubTraining.DAYS; d++) {
+            VisTable days = d < ClubTraining.DAYS / 2 ? early : late;
             final int weekday = d;
             VisCheckBox box = new VisCheckBox(text(DAY_KEYS[d]));
             box.setName("captainDay" + d);
@@ -561,9 +554,7 @@ public class TrainingScreenTable extends VisTable {
             });
             days.add(box).left();
         }
-        labelCol(body, text("training_lead_hand"));
-        body.add(days).colspan(1).left();
-        body.row();
+        pair(body, text("training_lead_hand"), new SideBySide(early, late, 0f, 0f, false));
 
         List<CommitteeMember> members = club.getCommittee() != null ? club.getCommittee().getMembers()
                 : new ArrayList<>();
@@ -606,9 +597,7 @@ public class TrainingScreenTable extends VisTable {
             asking.add(who).left();
             asking.add(ask).left();
             asking.add(withdraw).left();
-            labelCol(body, text("training_guest_title"));
-            body.add(asking).colspan(1).left();
-            body.row();
+            pair(body, text("training_guest_title"), asking);
             wrap(body, asked >= 0 ? LanguageModLoader.format("training_guest_asked", names[asked])
                     : text("training_guest_none"));
         }
@@ -642,7 +631,6 @@ public class TrainingScreenTable extends VisTable {
                     chosen = i;
                 }
             }
-            labelCol(body, text(METHOD_KIND + kind));
             VisSelectBox<String> box = new VisSelectBox<>();
             box.setItems(labels);
             box.setSelectedIndex(chosen);
@@ -653,8 +641,7 @@ public class TrainingScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            body.add(box).colspan(1).left();
-            body.row();
+            pair(body, text(METHOD_KIND + kind), box);
             String why = text(METHOD_WHY + keyOf(now.id()));
             if (!TrainingMethods.knows(current, club, now)) {
                 why = why + " " + text("training_method_unknown");
@@ -687,7 +674,6 @@ public class TrainingScreenTable extends VisTable {
         }
         if (TrainingMethods.trainer(current, club) != null) {
             int agree = TrainingMethods.agreeing(current, club, year);
-            labelCol(body, text("training_regime_advice"));
             VisTable advice = new VisTable(true);
             advice.add(PerceptionCard.verdict(text(TrainingMethods.fitKey(agree)),
                     PerceptionStars.onScale(agree, TrainingMethods.FIT_CUTS), null, false)).left()
@@ -708,8 +694,7 @@ public class TrainingScreenTable extends VisTable {
                 }
             });
             advice.add(take).left();
-            body.add(advice).left();
-            body.row();
+            pair(body, text("training_regime_advice"), advice);
         }
     }
 
@@ -1057,9 +1042,9 @@ public class TrainingScreenTable extends VisTable {
         VisTable grid = new VisTable(true);
         for (String key : new String[] { "training_col_week", "training_col_condition", "training_col_fatigue",
                 "training_col_effect", "training_col_injuries" }) {
-            VisLabel col = new WrapLabel(text(key));
+            VisLabel col = WrapLabel.wrapped(text(key));
             col.setColor(UiTheme.color("text.secondary"));
-            grid.add(col).left().minWidth(UiTheme.size("col.label"));
+            reportCell(grid, col);
         }
         grid.row();
         boolean first = training.getCurrent() != null;
@@ -1070,45 +1055,53 @@ public class TrainingScreenTable extends VisTable {
                     ? " " + LanguageModLoader.format("training_week_was_away",
                             text(WEEK_NAME + keyOf(r.getSpecial())))
                     : "";
-            grid.add(new WrapLabel(week + special)).left();
-            grid.add(new WrapLabel(r.getCondition() != null ? text(Training.conditionKey(r.getCondition()))
-                    : text("training_condition_pending"))).left();
-            grid.add(new WrapLabel(r.getFatigue() != null ? text(Fatigue.wordKey(r.getFatigue()))
-                    : text("training_condition_pending"))).left();
-            grid.add(new WrapLabel(text(Training.effectKey(r)))).left();
-            grid.add(new WrapLabel(r.getInjuries() == 0 ? text("training_injuries_none")
-                    : LanguageModLoader.format("training_injuries_some", r.getInjuries()))).left();
+            reportCell(grid, WrapLabel.wrapped(week + special));
+            reportCell(grid, WrapLabel.wrapped(r.getCondition() != null
+                    ? text(Training.conditionKey(r.getCondition())) : text("training_condition_pending")));
+            reportCell(grid, WrapLabel.wrapped(r.getFatigue() != null ? text(Fatigue.wordKey(r.getFatigue()))
+                    : text("training_condition_pending")));
+            reportCell(grid, WrapLabel.wrapped(text(Training.effectKey(r))));
+            reportCell(grid, WrapLabel.wrapped(r.getInjuries() == 0 ? text("training_injuries_none")
+                    : LanguageModLoader.format("training_injuries_some", r.getInjuries())));
             grid.row();
             first = false;
         }
+        // FIX-TRAIN960: five fixed columns that wrap their words and may narrow (UiFit) to fit a 960x540 panel
+        UiFit.fit(grid);
         body.add(grid).colspan(2).left();
         body.row();
     }
 
     // ------------------------------------------------------------------------------------------------ layout
 
+    /** a cell of the reports grid: a {@code col.label} column, its words wrapping inside */
+    private static void reportCell(VisTable grid, VisLabel label) {
+        grid.add(label).left().top().width(UiTheme.size("col.label"));
+    }
+
     private static void row(VisTable body, String label, String value) {
-        labelCol(body, label);
-        body.add(new WrapLabel(value)).colspan(1).left().expandX();
-        body.row();
+        pair(body, label, new WrapLabel(value));
     }
 
     /** STARS-02 (D46): a row whose value is a judgement: its words, then its stars */
     private static void row(VisTable body, String label, String value, PerceptionStars.Rating stars) {
-        labelCol(body, label);
-        body.add(PerceptionCard.verdict(value, stars, null, false)).colspan(1).left().expandX();
-        body.row();
+        pair(body, label, PerceptionCard.verdict(value, stars, null, false));
     }
 
     /**
-     * FIX-TRAINUI: the label column of a row, a fixed {@code col.wide}. A long label (e.g. "The captain takes the
-     * session on") wraps inside the column instead of widening the whole grid past the panel, which had pushed the
-     * right columns off-screen and the centred grid over the left nav.
+     * FIX-TRAINUI / FIX-TRAIN960 (D31): a row of the page, its label in a fixed {@code col.wide} column (a long label
+     * wraps inside it) and its value beside it where the panel is wide enough, under it where not: a 960x540 window
+     * gives a ~650 panel, and the week's plan and the regime's picks beside a 200 label wanted ~890.
      */
-    private static void labelCol(VisTable body, String label) {
+    private static void pair(VisTable body, String label, Actor value) {
         VisLabel text = Cards.dim(label);
         text.setWrap(true);
-        body.add(text).left().top().width(UiTheme.size("col.wide"));
+        VisTable holder = new VisTable();
+        holder.top().left();
+        holder.add(text).left().top().width(UiTheme.size("col.wide"));
+        float gap = Math.max(body.defaults().getSpaceLeft(), body.defaults().getSpaceRight());
+        body.add(new SideBySide(holder, value, gap, 0f, false)).colspan(2).left().growX();
+        body.row();
     }
 
     /** STARS-02: the trainer's skill as the committee knows it (they see him at work every week): exact stars */
