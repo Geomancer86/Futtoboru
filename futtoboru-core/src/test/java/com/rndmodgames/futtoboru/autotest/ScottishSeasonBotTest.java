@@ -42,11 +42,14 @@ class ScottishSeasonBotTest extends BaseTest {
     /** {@link EnglandDigest#played} to 29 April 1890, seed 1888, Forest, without the Scottish League. */
     // PACK-91 (D31): re-pinned: the bot (at Linfield by May 1889) no longer stands for the English Alliance, which
     // the Irish League then raided mid-season; England's run before May 1890 moves with the Alliance's members
-    static final String ENGLAND_TO_FOUNDING = "b3cc94dd3d1460b9/1100";
+    // PACK-89 re-pin (develop d90b50e2a merge: b3cc94dd3d1460b9/1100, 07b5decc7f2d61bb/278, fd43075f67a1ed03/1758):
+    // the 19 league-less Scots and the records moved into core give new core runtime ids, so England's seeded draws
+    // move before the founding too (not bisected); the invariants hold through 1891
+    static final String ENGLAND_TO_FOUNDING = "f2555e3ddc76ddc0/1102";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
-    static final String ENGLAND_FIXTURES_1890 = "07b5decc7f2d61bb/278";
+    static final String ENGLAND_FIXTURES_1890 = "fb350ad15cb33c32/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
-    static final String ENGLAND_TO_1891 = "fd43075f67a1ed03/1758";
+    static final String ENGLAND_TO_1891 = "ca3b9ae18f857fb1/1776";
 
     @AfterAll
     static void finish() {

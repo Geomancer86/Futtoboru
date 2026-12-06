@@ -42,6 +42,12 @@ def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list
     numbers = validate.record_numbers(s)
     taken = [tuple(reg["range"]) for reg, _w in s.registries.values()
              if isinstance(reg, dict) and isinstance(reg.get("range"), list)]
+    # PACK-89: a number core keeps for a record moved in from a season pack holds that pack's block taken, also when
+    # the pack itself is not loaded (a new pack never gets the block of a pack whose records core carries)
+    for _pack, _kind, _low, n, _from, _where in validate.moved_entries(s):
+        first = n // validate.BLOCK * validate.BLOCK
+        if (first, first + validate.BLOCK - 1) not in taken:
+            taken.append((first, first + validate.BLOCK - 1))
     changed: dict[str, dict] = {}
     added: list[str] = []
     for pack, kind, low, _where in s.records:

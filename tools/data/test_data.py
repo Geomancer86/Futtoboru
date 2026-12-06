@@ -202,8 +202,14 @@ def test_new_pack_gets_its_own_block_of_numbers(pack):
     (pack / "mod" / "clubs.json").write_text(json.dumps([{"id": "someone.new-club", "name": "New", "country": "england",
                                                          "sources": []}]), encoding="utf-8")
     assert "has no number in mod/ids.json" in errors(pack)
-    # ID-SPACE: a shipped pack gets a pack-band block (core alone loaded here: the first one, 800 000)
-    assert assign_ids.assign(pack) == ["mod club `someone.new-club` -> 800000"]
+    # ID-SPACE: a shipped pack gets a pack-band block (core alone loaded here: the first free one; PACK-89: not a
+    # block whose numbers core keeps for records moved in from a season pack, 800 000 is season-1889-90's)
+    (line,) = assign_ids.assign(pack)
+    assert line.startswith("mod club `someone.new-club` -> ")
+    number = int(line.rsplit(" ", 1)[1])
+    assert number % 10_000 == 0 and 200_000 <= number < 900_000, line
+    moved = json.loads((pack / "core" / "ids.json").read_text(encoding="utf-8")).get("moved", {})
+    assert all(e["number"] // 10_000 != number // 10_000 for t in moved.values() for e in t.values()), line
     assert errors(pack) == ""
     assert "ids.json" in json.loads((pack / "mod" / "pack.json").read_text(encoding="utf-8"))["files"]
 
