@@ -6513,20 +6513,6 @@
     "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Oldham Athletic. Clubs named in the cap sources: Oldham Athletic. Birth (1885-01-24) per https://en.wikipedia.org/wiki/Hugh_Moffat_(footballer): Burnley and Oldham Athletic (R-85). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
-    "id": "hugh-monteith-1865",
-    "firstName": "Hugh",
-    "lastName": "Monteith",
-    "born": "1874-08-14",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/Hugh_Monteith",
-      "https://www.londonhearts.com/scores/games/190511181.html"
-    ],
-    "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used. Merged duplicate hugh-monteith-1865-2. R-88: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth."
-  },
-  {
     "id": "hugh-morton-1865",
     "firstName": "Hugh",
     "lastName": "Morton",
@@ -6725,23 +6711,6 @@
       "https://www.wikidata.org/wiki/Q6111500"
     ],
     "notes": "R-534: Wikidata Q6111500 full P54 statement lists grimsby-town with start year <= 1905 and end year >= 1906 (season 1905-06); birth from Wikidata (a -01-01 date is read as year only); nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "jack-carr-1865",
-    "firstName": "Jack",
-    "lastName": "Carr",
-    "born": "1878-10-07",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190104301.html",
-      "https://en.wikipedia.org/wiki/Jack_Carr_(footballer,_born_1876)",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
-      "https://www.englandstats.com/matches.php?mid=89",
-      "http://nifootball.blogspot.com/2010/11/075-16-february-1907.html"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (newcastle-united, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). Birth from his Wikipedia page (1878-10-07); identification by club and years, not by name alone. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (1): 25 Feb 1905 v Ireland (Ayresome Park, Middlesbrough) for Newcastle United. | R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 16 Feb 1907 v Ireland (Goodison Park, Liverpool) for Newcastle United."
   },
   {
     "id": "jack-crelley-1865",
@@ -10074,23 +10043,6 @@
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (queens-park; 1905-06); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
-    "id": "matt-reilly-1865",
-    "firstName": "Matt",
-    "lastName": "Reilly",
-    "born": "1874-03-22",
-    "country": "ireland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
-      "https://www.englandstats.com/matches.php?mid=68",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
-      "http://nifootball.blogspot.com/2008/01/matt-gunner-reilly.html",
-      "https://www.lfchistory.net/games/4263",
-      "https://en.wikipedia.org/wiki/Matt_Reilly_(footballer)"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). R-61: capped for Ireland in the Home Championship 1892-93 to 1899-1900 (1): 17 Mar 1900 v England (Lansdowne Road). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (1): 22 Mar 1902 v England (Balmoral Showgrounds, Belfast). R-67: birth 1874-03-22 per http://nifootball.blogspot.com/2008/01/matt-gunner-reilly.html (Matthew Michael Reilly, born Donnybrook, Dublin). Merged duplicate matt-reilly-notts-county-1865. R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for notts-county in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
     "id": "matthew-hall-1865",
     "firstName": "Matthew",
     "lastName": "Hall",
@@ -11616,19 +11568,6 @@
       "https://en.wikipedia.org/wiki/Thomas_McKenzie_(footballer)"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "thomas-miller-1865",
-    "firstName": "Thomas",
-    "lastName": "Miller",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189508311.html",
-      "https://londonhearts.com/scores/games/189605021.html"
-    ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (rangers, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "thomas-miller-1865-3",

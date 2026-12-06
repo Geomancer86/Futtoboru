@@ -1,0 +1,78 @@
+[
+  {
+    "id": "first-scots-guards",
+    "name": "1st Scots Guards",
+    "fullName": "1st Battalion Scots Guards",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Army side in Division Two 1895-96 (third) and 1896-97 (eighth); left after 1896-97. The 2nd Scots Guards were to be founder members of 1894 but withdrew before the first season (replaced by Southampton St Mary's)."
+  },
+  {
+    "id": "guildford",
+    "name": "Guildford",
+    "fullName": "Guildford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Elected to Division Two for 1895-96 (sixth of ten); left after the season."
+  },
+  {
+    "id": "kettering",
+    "name": "Kettering",
+    "fullName": "Kettering Football Club",
+    "founded": 1872,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kettering_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Kettering_Town"
+    ],
+    "notes": "Founded 1872 as Kettering FC; first at North Park, then Green Lane (move date not given), Rockingham Road only from 1897. Joined the Midland League in 1892 per its own page (R-08 listed 1891-92); champions 1895-96. Nickname The Poppies. Won the Northamptonshire Senior Cup in 1883-84. Albert Peters and Harry Dixon played for Kettering in a Rest XI v Leicester Fosse (R-33). No capped man 1888-92 was found for Kettering; the club is staged as asked. | R-578: The 1925-26 FA Cup page prints Kettering Town (link Kettering_Town); the article prints the club as Kettering Football Club from 1872 and renamed Kettering Town in 1924 on becoming a limited company. The article has no 1925-26 FA Cup text.",
+    "nameHistory": [
+      {
+        "name": "Kettering",
+        "from": 1872,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kettering_Town"
+        ]
+      },
+      {
+        "name": "Kettering Town",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kettering_Town"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tottenham-hotspur",
+    "name": "Tottenham Hotspur",
+    "fullName": "Tottenham Hotspur Football Club",
+    "country": "england",
+    "founded": 1882,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/White_Hart_Lane"
+    ],
+    "notes": "R-63: formed 5 Sep 1882 as Hotspur F.C. by schoolboys led by Bobby Buckle, who also belonged to the Hotspur Cricket Club; renamed Tottenham Hotspur in April 1884. Played on Tottenham Marshes (Park Lane end), then rented a pitch in Northumberland Park from 1888 (17 pounds a year; first game 13 Oct 1888); turned professional 20 Dec 1895; elected to Southern League Division One in summer 1896; limited company 2 Mar 1898; moved to White Hart Lane in 1899 (opened 4 Sep 1899, friendly v Notts County 4-1). Southern League champions 1899-1900 (20-4-4, 44 points). FA Cup winners 1901 (2-2 and 3-1 v Sheffield United): the only non-League club to win the Cup since the Football League began in 1888. | R-80: White Hart Lane (white-hart-lane) from 1899; staged squad 1900-01 already links it."
+  },
+  {
+    "id": "wolverton-lnwr",
+    "name": "Wolverton L&NWR",
+    "fullName": "Wolverton London and North Western Railway F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Railway works side elected to Division Two for 1895-96, champions that year and promoted; bottom of Division One in 1896-97 and 1897-98; Division Two 1898-1900 (second in 1898-99)."
+  }
+]

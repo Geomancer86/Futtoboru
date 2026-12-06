@@ -71,36 +71,6 @@
     "notes": "R-439: Jarrow (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Jarrow_F.C. (read 2026-12-03): the page describes an original club of 1894 that disbanded in 1902 (earlier names Jarrow Croft, Jarrow Croft Villa, Palmers Jarrow in the page text, no years read); the current club continues Jarrow Croft Villa. It prints no 1893-97 FA Cup tie, so which Jarrow club played the 1895-97 ties is not stated: no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
   },
   {
-    "id": "kettering",
-    "name": "Kettering",
-    "fullName": "Kettering Football Club",
-    "founded": 1872,
-    "country": "england",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Kettering_Town_F.C.",
-      "https://en.wikipedia.org/wiki/Kettering_Town"
-    ],
-    "notes": "Founded 1872 as Kettering FC; first at North Park, then Green Lane (move date not given), Rockingham Road only from 1897. Joined the Midland League in 1892 per its own page (R-08 listed 1891-92); champions 1895-96. Nickname The Poppies. Won the Northamptonshire Senior Cup in 1883-84. Albert Peters and Harry Dixon played for Kettering in a Rest XI v Leicester Fosse (R-33). No capped man 1888-92 was found for Kettering; the club is staged as asked. | R-578: The 1925-26 FA Cup page prints Kettering Town (link Kettering_Town); the article prints the club as Kettering Football Club from 1872 and renamed Kettering Town in 1924 on becoming a limited company. The article has no 1925-26 FA Cup text.",
-    "nameHistory": [
-      {
-        "name": "Kettering",
-        "from": 1872,
-        "to": 1924,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Kettering_Town"
-        ]
-      },
-      {
-        "name": "Kettering Town",
-        "from": 1924,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Kettering_Town"
-        ]
-      }
-    ]
-  },
-  {
     "id": "new-brighton-tower",
     "name": "New Brighton Tower",
     "fullName": "New Brighton Tower Football Club",
@@ -112,20 +82,6 @@
       "https://en.wikipedia.org/wiki/Tower_Athletic_Ground"
     ],
     "notes": "R-65 minimal record: the works club of the New Brighton Tower company, formed 1896 (Wikipedia), Lancashire League champions 1897-98 in the first season there, elected to the Football League Second Division in 1898; played at the Tower Athletic Ground; resigned in September 1901 over finances (last match 27 April 1901, 1-0 Woolwich Arsenal). Finished fourth in 1900-01."
-  },
-  {
-    "id": "tottenham-hotspur",
-    "name": "Tottenham Hotspur",
-    "fullName": "Tottenham Hotspur Football Club",
-    "country": "england",
-    "founded": 1882,
-    "origin": "cricket",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/White_Hart_Lane"
-    ],
-    "notes": "R-63: formed 5 Sep 1882 as Hotspur F.C. by schoolboys led by Bobby Buckle, who also belonged to the Hotspur Cricket Club; renamed Tottenham Hotspur in April 1884. Played on Tottenham Marshes (Park Lane end), then rented a pitch in Northumberland Park from 1888 (17 pounds a year; first game 13 Oct 1888); turned professional 20 Dec 1895; elected to Southern League Division One in summer 1896; limited company 2 Mar 1898; moved to White Hart Lane in 1899 (opened 4 Sep 1899, friendly v Notts County 4-1). Southern League champions 1899-1900 (20-4-4, 44 points). FA Cup winners 1901 (2-2 and 3-1 v Sheffield United): the only non-League club to win the Cup since the Football League began in 1888. | R-80: White Hart Lane (white-hart-lane) from 1899; staged squad 1900-01 already links it."
   },
   {
     "id": "wigan-county",
