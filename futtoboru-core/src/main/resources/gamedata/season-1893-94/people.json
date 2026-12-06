@@ -3886,25 +3886,6 @@
     "notes": "R-424: Ardwick 1893-94 (7 apps in all competitions) in the squad table of the Wikipedia season page, full name as printed. No birth year found, 1865 is a placeholder (Burnley precedent). Nationality not printed: club country used. The Liverpool XIs print \"H Saddington\" (initial only, not matching William): Wikipedia name kept."
   },
   {
-    "id": "william-sawers-1865",
-    "firstName": "William",
-    "lastName": "Sawers",
-    "born": "1871-06-13",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110031.html",
-      "https://londonhearts.com/scores/games/189112051.html",
-      "https://londonhearts.com/scores/games/189204161.html",
-      "https://en.wikipedia.org/wiki/Bill_Sawers",
-      "https://londonhearts.com/scores/games/189412221.html",
-      "https://londonhearts.com/scores/games/189503301.html",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: clyde 1891-92. Merged duplicate william-sawers-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 23 Mar 1895 v Wales (Racecourse Ground) for Dundee. Merged duplicate bill-sawers-1865. R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865."
-  },
-  {
     "id": "william-simm-1865",
     "firstName": "William",
     "lastName": "Simm",

@@ -1263,7 +1263,6 @@
     "club": "accrington",
     "ground": "thorneyholme-road",
     "players": [
-      "john-lindsay-1862",
       "john-mcvicker-1868",
       "george-haworth-1863",
       "jimmy-whitehead-1870",
@@ -1290,64 +1289,60 @@
       }
     ],
     "positions": {
-      "john-lindsay-1862": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "john-mcvicker-1868": {
-        "position": "full-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "george-haworth-1863": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "jimmy-whitehead-1870": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "john-b-kirkham-1869": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "john-mclellan-1863": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "john-stevenson-1862": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "pat-gallocher-1865": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "james-tattersall-1864": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "tom-pendergast-1870": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "arthur-elliott-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "joe-barr-1868": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "joe-clegg-1869": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "joseph-irvine-1865": {
+      "tom-pendergast-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "arthur-elliott-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "joe-barr-1868": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "joe-clegg-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "joseph-irvine-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "william-shuttleworth-1865": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -2654,7 +2649,7 @@
       "joseph-lindsay-1865",
       "robert-glen-1865-3"
     ],
-    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html. R-453: Wikipedia Robert Glen: Renton 1891-1893 (infobox), born Renton 16 Jan 1875. Source: https://en.wikipedia.org/wiki/Robert_Glen",
+    "notes": "Renton readmitted to the League for 1891-92 (6th). Renton line-ups on the London Hearts pages (12 Sep 1891, the three Scottish Cup ties in Jan-Feb 1892, 9 Apr 1892). 1890-91 not staged: record expunged and no source line-up. Not the full squad. Sources: https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189201231.html, https://londonhearts.com/scores/games/189201301.html, https://londonhearts.com/scores/games/189202061.html, https://londonhearts.com/scores/games/189204091.html. R-453: Wikipedia Robert Glen: Renton 1891-1893 (infobox), born Renton 16 Jan 1875. Source: https://en.wikipedia.org/wiki/Robert_Glen PROMO-91 (D31): John Lindsay (b. 1862) also sat in Accrington's 1891-92 row (national-football-teams.com 1891 page, no dates) with no move; the dated Renton line-ups from 12 Sep 1891 to 9 Apr 1892 cover the whole season, so he stays here and left the Accrington row.",
     "moves": [
       {
         "person": "andrew-hannah-1864",
@@ -2726,6 +2721,89 @@
       },
       "robert-glen-1865-3": {
         "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "clyde",
+    "ground": "barrowfield-park",
+    "players": [
+      "john-fortune-1865",
+      "alex-sawers-1865",
+      "james-maxwell-1865",
+      "william-sawers-1865",
+      "claude-lambie-1868",
+      "john-harvey-1865",
+      "thomas-mcinnes-1865",
+      "john-mclachlan-1865",
+      "thomas-mcintosh-1865",
+      "john-mccorkindale-1865",
+      "william-bowie-1865",
+      "john-cherrie-1865",
+      "andrew-johnstone-1865"
+    ],
+    "notes": "Clyde 1891-92 (8th). Clyde line-ups on the London Hearts pages (3 Oct, 5 Dec 1891, 16 Apr 1892); Claude Lambie also on his Wikipedia page. Andrew Johnstone is the same name as the 3rd Lanark man of 1890-91 (unsure if one man). Not the full squad. Sources: https://londonhearts.com/scores/games/189110031.html, https://londonhearts.com/scores/games/189112051.html, https://londonhearts.com/scores/games/189204161.html. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111281.html",
+    "moves": [
+      {
+        "person": "claude-lambie-1868",
+        "from": "burnley",
+        "to": "clyde",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Claude_Lambie"
+      }
+    ],
+    "positions": {
+      "john-fortune-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alex-sawers-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-maxwell-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-sawers-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "claude-lambie-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-harvey-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-mcinnes-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-mclachlan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "thomas-mcintosh-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-mccorkindale-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-bowie-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-cherrie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-johnstone-1865": {
+        "position": "full-back",
         "source": "placeholder"
       }
     }
@@ -2822,7 +2900,7 @@
       "bob-hill-1865",
       "robert-milne-1870"
     ],
-    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795 R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
+    "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795 R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans. PROMO-91 (D31): William Dalton (b. 1864) also had a one-man Belfast YMCA row (R-11, the club the 1891-92 Home Championship cap line-ups name) with no move; YMCA resigned from the League on 19 Dec 1891 and he scored for Linfield in the Irish Cup final of 12 Mar 1892, so he stays here and the YMCA row was dropped.",
     "moves": [],
     "positions": {
       "samuel-torrans-1869": {
@@ -2985,20 +3063,6 @@
     "notes": "Partial: Seth Powell at Oswestry for Wales v England, 5 March 1892 (archive id 41); at West Bromwich Albion on 26 March 1892. | PREP-DEDUPE2: removed seth-powell-1862 (wrong listing for 1891-92: at West Bromwich Albion, \"remained with Albion for two years\"). Source: https://en.wikipedia.org/wiki/Seth_Powell",
     "positions": {},
     "ground": "oswestry-ground"
-  },
-  {
-    "club": "belfast-ymca",
-    "players": [
-      "william-dalton-1864"
-    ],
-    "notes": "R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source).",
-    "positions": {
-      "william-dalton-1864": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      }
-    },
-    "ground": "belfast-ymca-ground"
   },
   {
     "club": "bootle",

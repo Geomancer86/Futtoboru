@@ -58,5 +58,28 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
     ],
     "notes": "Reference only (D17). Day and place of the May 1892 meeting not found; Stoke's vote is 6 in three tables, 7 in one forum list (docs/data/history/SEASON_1892-93.md, LEAGUE_1892.md)."
+  },
+  {
+    "id": "history-irish-league-table-1891-92",
+    "kind": "other",
+    "date": "1892-05-04",
+    "clubs": [
+      "linfield",
+      "lancashire-fusiliers",
+      "ulster",
+      "glentoran",
+      "cliftonville",
+      "distillery",
+      "milltown",
+      "ligoniel",
+      "oldpark",
+      "belfast-ymca"
+    ],
+    "summary": "Final 1891-92 Irish League table (position, club, played, points): 1 linfield 17 31; 2 lancashire-fusiliers 16 24; 3 ulster 16 24; 4 glentoran 16 21; 5 cliftonville 16 14; 6 distillery 10 12; 7 milltown 16 8; 8 ligoniel 16 7; 9 oldpark 16 4; 10 belfast-ymca 9 1. Champions: Linfield. Belfast YMCA resigned on 19 December 1891 and Oldpark on 20 April 1892; Lancashire Fusiliers (who took Clarence's place on 1 September 1891) are labelled Withdrew.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "PROMO-91 (R-860), reference only (D17): full P/W/D/L/GF/GA in docs/data/irish_table_1891-92.csv; 65 scored results plus 25 dateless grid cells (awards, not played) in docs/data/irish_results_1891-92.csv. The game's AI Irish League plays its own season with these ten clubs (the engine cannot end a founded league on a printed table)."
   }
 ]
