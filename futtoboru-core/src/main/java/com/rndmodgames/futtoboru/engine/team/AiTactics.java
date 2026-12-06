@@ -467,7 +467,7 @@ public final class AiTactics {
         if (game == null || game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return true;
         }
-        for (League league : game.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getLeagueClubs() == null || !league.getLeagueClubs().contains(club)) {
                 continue;
             }

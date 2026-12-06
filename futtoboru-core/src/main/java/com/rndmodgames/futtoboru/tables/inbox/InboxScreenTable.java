@@ -665,7 +665,7 @@ public class InboxScreenTable extends VisTable {
 
                 if (currentGame != null && currentGame.getMainAuthority() != null &&
                     currentGame.getMainAuthority().getLeagues() != null) {
-                    for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                    for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                         if (l != null && l.getId() != null && l.getId().equals(leagueId)) {
                             league = l;
                             break;
@@ -683,7 +683,7 @@ public class InboxScreenTable extends VisTable {
 
                     if (currentGame != null && currentGame.getMainAuthority() != null && 
                         currentGame.getMainAuthority().getLeagues() != null) {
-                        for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                        for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                             if (l != null && l.getName() != null && l.getName().equals(leagueName)) {
                                 league = l;
                                 break;
@@ -692,7 +692,7 @@ public class InboxScreenTable extends VisTable {
                         
                         // If exact match failed, try partial match
                         if (league == null) {
-                            for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                            for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                                 if (l != null && l.getName() != null && l.getName().contains(leagueName)) {
                                     league = l;
                                     break;
@@ -715,7 +715,7 @@ public class InboxScreenTable extends VisTable {
 
                         if (currentGame != null && currentGame.getMainAuthority() != null && 
                             currentGame.getMainAuthority().getLeagues() != null) {
-                            for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
+                            for (com.rndmodgames.futtoboru.data.League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(currentGame)) {
                                 if (l != null && l.getName() != null && l.getName().equals(leagueName)) {
                                     league = l;
                                     break;

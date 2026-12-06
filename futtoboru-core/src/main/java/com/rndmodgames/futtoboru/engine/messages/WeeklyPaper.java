@@ -286,7 +286,7 @@ public final class WeeklyPaper {
         if (own.getId() == null || game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null) {
             return leagues;
         }
-        for (League l : game.getMainAuthority().getLeagues()) {
+        for (League l : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (l != null && l.getLeagueClubs() != null && l.getLeagueClubs().stream()
                     .anyMatch(c -> c != null && own.getId().equals(c.getId()))) {
                 leagues.add(l);

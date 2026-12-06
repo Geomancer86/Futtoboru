@@ -81,9 +81,10 @@ public final class SaveCodec {
      * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED;
      * 6: clubs have a tactic library ({@code tactics}, {@code activeTacticId}) and team sheets a {@code tactic}, TAC-01;
      * 7: persons have an optional {@code fameLog}, and an older career's secretary has his standing rebuilt from the
-     * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02).
+     * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02;
+     * 8: the game holds its governing bodies ({@code game.bodies}, the main authority first), C2-04).
      */
-    public static final int SAVE_VERSION = 7;
+    public static final int SAVE_VERSION = 8;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;

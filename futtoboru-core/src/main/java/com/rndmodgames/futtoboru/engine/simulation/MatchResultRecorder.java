@@ -366,7 +366,7 @@ public class MatchResultRecorder {
                 return named;
             }
         }
-        for (League league : game.getMainAuthority().getLeagues()) {
+        for (League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
             if (league == null || league.getLeagueClubs() == null) {
                 continue;
             }

@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.League;
@@ -29,17 +30,48 @@ public final class Leagues {
     private Leagues() {
     }
 
-    /** @return the main authority's leagues (never null; nulls dropped) */
+    /**
+     * C2-04: every league of every governing body of the game ({@link SaveGame#getBodies}, the main authority's first),
+     * in body order then each body's own order; never null, nulls dropped, a league listed by two bodies once.
+     */
     public static List<League> all(SaveGame game) {
         List<League> out = new ArrayList<>();
-        if (game != null && game.getMainAuthority() != null && game.getMainAuthority().getLeagues() != null) {
-            for (League l : game.getMainAuthority().getLeagues()) {
-                if (l != null) {
+        if (game == null) {
+            return out;
+        }
+        for (Authority body : game.getBodies()) {
+            if (body == null || body.getLeagues() == null) {
+                continue;
+            }
+            for (League l : body.getLeagues()) {
+                if (l != null && !containsSame(out, l)) {
                     out.add(l);
                 }
             }
         }
         return out;
+    }
+
+    /** C2-04: the governing body of the game whose leagues list this league, or null. */
+    public static Authority bodyOf(SaveGame game, League league) {
+        if (game == null || league == null) {
+            return null;
+        }
+        for (Authority body : game.getBodies()) {
+            if (body != null && body.getLeagues() != null && containsSame(body.getLeagues(), league)) {
+                return body;
+            }
+        }
+        return null;
+    }
+
+    private static boolean containsSame(List<League> list, League league) {
+        for (League l : list) {
+            if (l == league) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
