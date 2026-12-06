@@ -62,6 +62,10 @@ import com.rndmodgames.localization.LanguageModLoader;
  * not there, or a screen that does not move on (a step over its frame budget). Saves and manager files go to a
  * temporary folder; the match engine preference is put back as it was.
  *
+ * <p>ARG-PLAYTOUR: with {@code -Dfuttoboru.playthrough.startSeason=1893}, {@code .club=lomas-athletic} and/or
+ * {@code .until=1894-01-05} it plays one career day by day instead ({@link #buildSeasonTourSteps}), with shots and a
+ * {@code season-tour.txt} report in {@code .reportDir} (default {@code futtoboru-desktop/target/playthrough}).
+ *
  * <p>Run: {@code tools/ui/playthrough.sh} / {@code .bat}; on Jenkins through {@code PlaythroughIT} ({@code -Psmoke}).
  */
 public final class PlaythroughTour extends Futtoboru {
@@ -74,8 +78,8 @@ public final class PlaythroughTour extends Futtoboru {
     private static final int STEP_FRAMES = 600;
     /** frames after a click before the next look at the screen (dialog fades take 0.4 s) */
     private static final int SETTLE = 30;
-    /** the whole run (a watchdog halts a run that hangs outside the render loop) */
-    private static final long TIMEOUT_MILLIS = 25 * 60 * 1000L;
+    /** the whole run (a watchdog halts a run that hangs outside the render loop); a season tour sets it longer */
+    private static final long TIMEOUT_MILLIS = Long.getLong("futtoboru.playthrough.timeoutMinutes", 25L) * 60 * 1000L;
 
     private final List<Step> steps = new ArrayList<>();
     private final List<String> problems = new ArrayList<>();
@@ -238,6 +242,11 @@ public final class PlaythroughTour extends Futtoboru {
     private void buildSteps() {
         if (System.getProperty("futtoboru.playthrough.loadSave") != null) {
             buildLoadSaveSteps();
+            return;
+        }
+        SeasonTourPlan plan = SeasonTourPlan.from(System.getProperties());
+        if (plan != null) { // ARG-PLAYTOUR: a start season, a club, a season played day by day to a date
+            buildSeasonTourSteps(plan);
             return;
         }
         // 1. a retired player without a club finds a manager's job
@@ -426,6 +435,411 @@ public final class PlaythroughTour extends Futtoboru {
             openHomeCards();
         }
         act("done", this::abort);
+    }
+
+    // ------------------------------------------------------------------------------------------------ season tour
+
+    /** letters a season tour opens and answers at most this often each (a recruitment letter has a button per man) */
+    private static final int LETTER_ATTEMPTS = 6;
+    /** the screens shot at the start, at each month start and at the end */
+    private static final GameScreenId[] SHOT_SCREENS = { GameScreenId.HOME, GameScreenId.FINANCES,
+            GameScreenId.AUTHORITY, GameScreenId.CANDIDATES, GameScreenId.INBOX, GameScreenId.LEAGUE_DETAIL };
+
+    private SeasonTourPlan plan;
+    private java.time.LocalDateTime tourStart;
+    private java.time.LocalDate lastShots;
+    private boolean watchedOnce;
+    private int shotNumber;
+    private final List<String> shotLabels = new ArrayList<>();
+    private final java.util.Map<com.rndmodgames.futtoboru.data.Message, Integer> letterAttempts = new java.util.IdentityHashMap<>();
+    private final java.util.Map<String, Integer> lettersAnswered = new java.util.HashMap<>();
+    private final List<String> answerLines = new ArrayList<>();
+    /** 0: no letter in hand; 1: the Inbox opened, the letter to select; 2: the letter shown, its first answer to press */
+    private int letterPhase;
+    private com.rndmodgames.futtoboru.data.Message letterInHand;
+
+    /**
+     * ARG-PLAYTOUR (D71 Q6): New career on the season card {@code startSeason}, a manager created, Manager at
+     * {@code club}, then day by day with Continue to {@code until}: letters awaiting an answer (and the amateurismo
+     * marron warnings) answered with their first option in the Inbox, each match day through Match preview and Match
+     * result (the first match watched, skipped to the end). Shots of Home, Finances, Authorities, Candidates, Inbox and
+     * the league table at the start, at each month start and at the end, and a text report, into {@code reportDir}.
+     */
+    private void buildSeasonTourSteps(SeasonTourPlan plan) {
+        this.plan = plan;
+        act("route season tour", () -> route = "[season tour " + (plan.startSeason != null ? plan.startSeason : "default")
+                + (plan.club != null ? " " + plan.club : "") + "] ");
+        waitFor("main menu", () -> getScreen() instanceof MenuScreen);
+        settle();
+        click("menu_new_career");
+        waitFor("new career screen", () -> getScreen() instanceof NewCareerScreen);
+        if (plan.startSeason != null) {
+            pressNamed("season:" + plan.startSeason); // START-89: its world is built on the click
+            waitFor("season " + plan.startSeason, () -> getScreen() instanceof NewCareerScreen
+                    && stage().getRoot().findActor("step-0") != null, STEP_FRAMES * 6);
+            settle();
+        }
+        click("next"); // 1 Season -> 2 Manager
+        waitForStep(1);
+        pressNamed("new-manager");
+        act("type the manager", () -> {
+            List<VisTextField> fields = new ArrayList<>();
+            collect(stage().getRoot(), VisTextField.class, fields);
+            expect(fields.size() >= 3, "the manager form has " + fields.size() + " text fields, wanted 3");
+            type(fields.get(0), "Tom");
+            type(fields.get(1), "Tour");
+            type(fields.get(2), "01/06/1850");
+        });
+        click("create_manager");
+        click("next"); // 2 Manager -> 3 World
+        waitForStep(2);
+        click("next"); // 3 World -> 4 Your start
+        waitForStep(3);
+        selectProfession(plan.club != null ? Profession.MANAGER
+                : System.getProperty("futtoboru.playthrough.profession", Profession.MANAGER));
+        if (plan.club != null) {
+            pressNamed("club:" + plan.club);
+        }
+        click("newcareer_start");
+        waitFor("in game", () -> getScreen() instanceof MainGameScreen, STEP_FRAMES * 12); // START-AUG: a close season
+        settle();
+        act("the start", () -> {
+            if (plan.club != null) {
+                expect(game().getCurrentClub() != null && plan.club.equals(game().getCurrentClub().getDataId()),
+                        "the manager is not at " + plan.club + ": " + game().getCurrentClub());
+            }
+            tourStart = game().getGameDate();
+            lastShots = tourStart.toLocalDate();
+            System.out.println("[playthrough] " + route + "started " + tourStart.toLocalDate());
+        });
+        shots("start");
+        addPlayStep();
+    }
+
+    /** one stretch of days: it ends at a month start (the shots, then the next stretch) or on the until day */
+    private void addPlayStep() {
+        step("play until " + (plan.until != null ? plan.until : "the start"), () -> {
+            if (letterPhase != 0) {
+                handLetter();
+                return false;
+            }
+            if (watchView() != null) { // the one watched match: skip to the end, Continue at full time
+                idleFrames = 0;
+                TextButton skip = findButton("watch_skip");
+                TextButton cont = findButton("watch_continue");
+                if (cont != null && visible(cont)) {
+                    pressButton(cont);
+                    cooldown = SETTLE;
+                } else if (skip != null && !skip.isDisabled()) {
+                    pressButton(skip);
+                    cooldown = SETTLE;
+                }
+                return false;
+            }
+            java.time.LocalDate today = game().getGameDate().toLocalDate();
+            if (calm()) {
+                if (SeasonTourPlan.reached(today, plan.until)) {
+                    insertNext(() -> {
+                        shots("end");
+                        act("season tour report", this::writeSeasonReport);
+                        act("done", this::abort);
+                    });
+                    return true;
+                }
+                if (SeasonTourPlan.newMonth(lastShots, today)) {
+                    lastShots = today;
+                    String label = java.time.YearMonth.from(today).toString();
+                    insertNext(() -> {
+                        shots(label);
+                        addPlayStep();
+                    });
+                    return true;
+                }
+                com.rndmodgames.futtoboru.data.Message letter = letterToAnswer(today);
+                if (letter != null) {
+                    letterAttempts.merge(letter, 1, Integer::sum);
+                    letterInHand = letter;
+                    letterPhase = 1;
+                    idleFrames = 0;
+                    menu().openMenuEntry(GameScreenId.INBOX);
+                    cooldown = SETTLE;
+                    return false;
+                }
+            }
+            if (!watchedOnce && current() == GameScreenId.MATCH_PREVIEW && !UiDialogs.isOpen()) {
+                TextButton watch = findButton("watch_match");
+                if (watch != null && !watch.isDisabled()) {
+                    watchedOnce = true;
+                    pressButton(watch);
+                    cooldown = SETTLE;
+                    return false;
+                }
+                watchedOnce = true; // no viewer offered (Classic/instant engine): the result path from now on
+            }
+            playOneAction();
+            return false;
+        }, 45 * 600);
+    }
+
+    /** nothing open, nothing being processed, no draw or match screen: the tour may leave the screen */
+    private boolean calm() {
+        if (UiDialogs.isOpen() || topMenu().isBusy() || watchView() != null || visible(topButton("drawButton"))) {
+            return false;
+        }
+        GameScreenId screen = current();
+        return screen != GameScreenId.LEAGUE_DRAW && screen != GameScreenId.CUP_DRAW
+                && screen != GameScreenId.MATCH_PREVIEW;
+    }
+
+    /** a letter awaiting an answer (BUG-01 mark) or an unanswered amateurismo marron warning, not tried too often */
+    private com.rndmodgames.futtoboru.data.Message letterToAnswer(java.time.LocalDate today) {
+        List<com.rndmodgames.futtoboru.data.Message> all = game().getAllMessages();
+        if (all == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Message m : new ArrayList<>(all)) {
+            if (m == null || Boolean.TRUE.equals(m.getIsDeleted())) {
+                continue;
+            }
+            int tried = letterAttempts.getOrDefault(m, 0);
+            boolean marron = com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.MSG_NOTICE
+                    .equals(m.getMessageType()) && tried == 0;
+            if (tried < LETTER_ATTEMPTS && (marron
+                    || com.rndmodgames.futtoboru.engine.messages.ReplyMarks.awaiting(game(), m, today))) {
+                return m;
+            }
+        }
+        return null;
+    }
+
+    /** the letter in hand: selected in the Inbox, then its first answer pressed (Mark as read when it has none) */
+    private void handLetter() {
+        idleFrames = 0;
+        com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = (com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable)
+                findActor(stage().getRoot(), com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable.class);
+        String type = letterInHand.getMessageType();
+        if (inbox == null) {
+            answerLines.add(game().getGameDate().toLocalDate() + " " + type + ": the Inbox did not open (" + screenName() + ")");
+            letterPhase = 0;
+            return;
+        }
+        if (letterPhase == 1) {
+            inbox.selectMessage(letterInHand);
+            letterPhase = 2;
+            cooldown = SETTLE;
+            return;
+        }
+        TextButton answer = firstAnswer(inbox);
+        String line = game().getGameDate().toLocalDate() + " " + type + " \"" + letterInHand.getTitle() + "\": "
+                + (answer != null ? answer.getText() : "no answer button");
+        answerLines.add(line);
+        System.out.println("[playthrough] " + route + "letter " + line);
+        if (answer != null) {
+            SeasonTourPlan.count(lettersAnswered, type);
+            pressButton(answer);
+        }
+        letterPhase = 0;
+        letterInHand = null;
+        cooldown = SETTLE;
+    }
+
+    /** the first enabled answer button of the letter shown (not the delegation, file, read or related buttons) */
+    private TextButton firstAnswer(com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox) {
+        Group detail = (Group) field(inbox, "messageDetailTable");
+        Actor delegation = detail.findActor(com.rndmodgames.futtoboru.tables.inbox.InboxDelegationActions.TABLE_NAME);
+        List<TextButton> buttons = new ArrayList<>();
+        collect(detail, TextButton.class, buttons);
+        String read = LanguageModLoader.getValue("inbox_mark_read");
+        String unread = LanguageModLoader.getValue("inbox_mark_unread");
+        String back = LanguageModLoader.getValue("inbox_back_to_list");
+        TextButton markRead = null;
+        for (TextButton b : buttons) {
+            String text = b.getText().toString();
+            String name = b.getName() != null ? b.getName() : "";
+            if (read.equals(text)) {
+                markRead = b;
+            }
+            if (b.isDisabled() || (delegation != null && b.isDescendantOf(delegation)) || read.equals(text)
+                    || unread.equals(text) || back.equals(text) || name.equals("inbox-action")
+                    || name.equals("inbox-file-away") || name.equals("inbox-unfile")) {
+                continue;
+            }
+            return b;
+        }
+        return markRead;
+    }
+
+    /** opens each shot screen from its menu entry (the league table from Competitions) and writes a PNG of it */
+    private void shots(String label) {
+        act("shots " + label, () -> shotLabels.add(label + " (" + game().getGameDate().toLocalDate() + ")"));
+        for (GameScreenId screen : SHOT_SCREENS) {
+            act("open " + screen, () -> {
+                if (screen == GameScreenId.LEAGUE_DETAIL) {
+                    menu().openMenuEntry(GameScreenId.COMPETITIONS);
+                    com.rndmodgames.futtoboru.data.League league = playerLeague();
+                    if (league != null) {
+                        menu().setSelectedLeague(league);
+                        menu().setActiveMainScreen(GameScreenId.LEAGUE_DETAIL);
+                    }
+                } else {
+                    menu().openMenuEntry(screen);
+                }
+            });
+            settle();
+            act("shot " + screen, () -> capture(label, current().name()));
+        }
+        act("home", () -> menu().openMenuEntry(GameScreenId.HOME));
+        settle();
+    }
+
+    /** the league the player's club plays in (else the main authority's first) */
+    private com.rndmodgames.futtoboru.data.League playerLeague() {
+        com.rndmodgames.futtoboru.data.Club own = game().getCurrentClub();
+        List<com.rndmodgames.futtoboru.data.League> leagues = game().getMainAuthority() != null
+                ? game().getMainAuthority().getLeagues() : null;
+        if (leagues == null || leagues.isEmpty()) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.League l : leagues) {
+            if (own != null && l.getLeagueClubs() != null && l.getLeagueClubs().contains(own)) {
+                return l;
+            }
+        }
+        return leagues.get(0);
+    }
+
+    private void capture(String label, String screen) {
+        int w = Gdx.graphics.getBackBufferWidth();
+        int h = Gdx.graphics.getBackBufferHeight();
+        byte[] pixels = com.badlogic.gdx.utils.ScreenUtils.getFrameBufferPixels(0, 0, w, h, true);
+        for (int i = 3; i < pixels.length; i += 4) {
+            pixels[i] = (byte) 255;
+        }
+        com.badlogic.gdx.graphics.Pixmap pixmap = new com.badlogic.gdx.graphics.Pixmap(w, h,
+                com.badlogic.gdx.graphics.Pixmap.Format.RGBA8888);
+        com.badlogic.gdx.utils.BufferUtils.copy(pixels, 0, pixmap.getPixels(), pixels.length);
+        File file = new File(plan.reportDir, SeasonTourPlan.shotFile(++shotNumber, label, screen));
+        file.getParentFile().mkdirs();
+        com.badlogic.gdx.graphics.PixmapIO.writePNG(Gdx.files.absolute(file.getAbsolutePath()), pixmap,
+                java.util.zip.Deflater.BEST_COMPRESSION, false);
+        pixmap.dispose();
+        System.out.println("[playthrough] " + route + "shot " + file.getPath());
+    }
+
+    /** dates, matches and results, the tables, the balance, letters by type, problems: season-tour.txt */
+    private void writeSeasonReport() {
+        SaveGame g = game();
+        com.rndmodgames.futtoboru.data.Club own = g.getCurrentClub();
+        StringBuilder r = new StringBuilder();
+        String nl = System.lineSeparator();
+        r.append("Futtoboru season tour (ARG-PLAYTOUR)").append(nl);
+        r.append("season ").append(plan.startSeason != null ? plan.startSeason : "default").append(", club ")
+                .append(plan.club != null ? plan.club : "-").append(", until ").append(plan.until).append(", seed ")
+                .append(SEED).append(", engine ").append(MatchEngines.selectedId()).append(nl);
+        r.append("started ").append(tourStart != null ? tourStart.toLocalDate() : "-").append(", reached ")
+                .append(g.getGameDate().toLocalDate()).append(nl);
+        r.append("shots: ").append(String.join(", ", shotLabels)).append(" (").append(shotNumber).append(" files in ")
+                .append(new File(plan.reportDir).getAbsolutePath()).append(')').append(nl).append(nl);
+
+        List<com.rndmodgames.futtoboru.data.Match> played = new ArrayList<>();
+        if (own != null && own.getPlayedMatches() != null) {
+            for (com.rndmodgames.futtoboru.data.Match m : own.getPlayedMatches()) {
+                if (m.getMatchDateTime() != null && (tourStart == null || !m.getMatchDateTime().isBefore(tourStart))) {
+                    played.add(m);
+                }
+            }
+        }
+        played.sort(java.util.Comparator.comparing(com.rndmodgames.futtoboru.data.Match::getMatchDateTime));
+        r.append("matches played: ").append(played.size()).append(nl);
+        for (com.rndmodgames.futtoboru.data.Match m : played) {
+            Integer type = m.getMatchType();
+            String kind = type == null ? "?" : type == com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH ? "league"
+                    : type == com.rndmodgames.futtoboru.data.Match.CUP_MATCH ? "cup"
+                    : type == com.rndmodgames.futtoboru.data.Match.FRIENDLY_MATCH ? "friendly" : "type " + type;
+            r.append("  ").append(m.getMatchDateTime().toLocalDate()).append(' ').append(kind).append("  ")
+                    .append(clubName(m.getHomeClubId())).append(' ').append(m.getHomeGoals()).append('-')
+                    .append(m.getAwayGoals()).append(' ').append(clubName(m.getAwayClubId())).append(nl);
+        }
+        r.append(nl);
+
+        for (com.rndmodgames.futtoboru.data.Competition c : g.getAllLeagues()) {
+            if (c.getEditions() == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : c.getEditions()) {
+                if (e.getFinalStandings() == null || e.getFinalStandings().isEmpty() || e.getStartDate() == null
+                        || (tourStart != null && e.getStartDate().toLocalDate().isBefore(tourStart.toLocalDate().minusDays(1)))
+                        || own == null || e.getParticipantClubsIds() == null || !e.getParticipantClubsIds().contains(own.getId())) {
+                    continue;
+                }
+                r.append("final table ").append(e.getName()).append(nl);
+                for (com.rndmodgames.futtoboru.data.LeagueStandingRow row : e.getFinalStandings()) {
+                    r.append(String.format("  %2s %-36s P%-3s W%-3s D%-3s L%-3s %3s-%-3s %3s pts", row.getPosition(),
+                            clubName(row.getClubId()), row.getPlayed(), row.getWon(), row.getDrawn(), row.getLost(),
+                            row.getGoalsFor(), row.getGoalsAgainst(), row.getPoints())).append(nl);
+                }
+                if (e.getChampionsId() != null) {
+                    r.append("  champions: ").append(clubName(e.getChampionsId())).append(nl);
+                }
+            }
+        }
+        com.rndmodgames.futtoboru.data.League league = playerLeague();
+        if (league != null) {
+            r.append("table now ").append(league.getName()).append(nl);
+            for (com.rndmodgames.futtoboru.tables.competitions.LeagueTableData.Row row
+                    : com.rndmodgames.futtoboru.tables.competitions.LeagueTableData.rows(league, own)) {
+                r.append(String.format("  %2d %-36s P%-3d W%-3d D%-3d L%-3d %3d-%-3d %3d pts%s", row.position(),
+                        row.club().getName(), row.played(), row.won(), row.drawn(), row.lost(), row.goalsFor(),
+                        row.goalsAgainst(), row.points(), row.own() ? "  <" : "")).append(nl);
+            }
+        }
+        r.append(nl);
+        if (own != null) {
+            r.append("balance: ").append(own.getClubBalance() != null
+                    ? com.rndmodgames.localization.GameFormat.money(own.getClubBalance()) + " (" + own.getClubBalance() + ")"
+                    : "-").append(nl);
+        }
+
+        java.util.Map<String, Integer> seen = new java.util.HashMap<>();
+        if (g.getAllMessages() != null) {
+            for (com.rndmodgames.futtoboru.data.Message m : g.getAllMessages()) {
+                if (m != null && (tourStart == null || m.getMessageTime() == null || !m.getMessageTime().isBefore(tourStart))) {
+                    SeasonTourPlan.count(seen, m.getMessageType());
+                }
+            }
+        }
+        r.append("letters seen by type: ").append(SeasonTourPlan.counts(seen)).append(nl);
+        r.append("letters answered by type: ").append(SeasonTourPlan.counts(lettersAnswered)).append(nl);
+        for (String line : answerLines) {
+            r.append("  ").append(line).append(nl);
+        }
+        r.append(nl).append("problems (exceptions, Log.error): ").append(problems.size()).append(nl);
+        for (String p : problems) {
+            r.append("  ").append(p).append(nl);
+        }
+        File file = new File(plan.reportDir, "season-tour.txt");
+        file.getParentFile().mkdirs();
+        try {
+            Files.write(file.toPath(), r.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));
+        } catch (java.io.IOException e) {
+            problems.add(route + "could not write " + file + ": " + e);
+        }
+        System.out.println(r);
+        System.out.println("[playthrough] " + route + "report " + file.getAbsolutePath());
+    }
+
+    private String clubName(Long id) {
+        com.rndmodgames.futtoboru.data.Club c = id == null ? null : game().getClubById(id);
+        return c == null ? "#" + id : c.getName();
+    }
+
+    /** puts the steps {@code builder} adds right after the running step (a stretch of days decides what comes next) */
+    private void insertNext(Runnable builder) {
+        int from = steps.size();
+        builder.run();
+        List<Step> added = new ArrayList<>(steps.subList(from, steps.size()));
+        steps.subList(from, steps.size()).clear();
+        steps.addAll(stepIndex + 1, added);
     }
 
     /** clicks every left menu button of the job-seeker ({@code false}) or club ({@code true}) menu */
