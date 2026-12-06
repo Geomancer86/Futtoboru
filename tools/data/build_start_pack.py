@@ -369,7 +369,9 @@ def season_results(season: str, root: Path, editions: set, participants: dict | 
              (f"results_{season}_third_south.csv", f"football-league-third-south-{season}", False),
              (f"facup_{season}.csv", f"fa-cup-{season}", True),
              # PACK-AR93: the Argentine league of a calendar-year season
-             (f"results_{season}_argentina.csv", f"argentine-primera-division-{season}", False)]
+             (f"results_{season}_argentina.csv", f"argentine-primera-division-{season}", False),
+             # ARG-PLAY-6: the 1891 Argentine League (competition argentine-first-league)
+             (f"results_{season}_argentina-first.csv", f"argentine-first-league-{season}", False)]
     for name, edition, cup in files:
         path = rc.DOCS / name
         if edition not in editions or not path.exists():

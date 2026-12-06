@@ -46,7 +46,8 @@
     "players": [
       "frederick-archer-1865"
     ],
-    "notes": "Only the league's top scorer is named."
+    "notes": "Only the league's top scorer is named. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893 (RSSSF prints only 'Campana' as the club's venue).",
+    "ground": "buenos-aires-and-rosario-railway-ground"
   },
   {
     "club": "buenos-aires-football-club",

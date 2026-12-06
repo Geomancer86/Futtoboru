@@ -97,7 +97,7 @@ def adjustments(history: list, season: str, comp: str) -> dict[str, int]:
     return out
 
 
-LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-faf-primera-division": "_argentina-faf",
+LATAM_LEAGUES = {"argentine-primera-division": "_argentina", "argentine-first-league": "_argentina-first", "argentine-faf-primera-division": "_argentina-faf",
                  "argentine-aam-primera-division": "_argentina-aam",
                  "argentine-aaaf-primera-division-amateur": "_argentina-aaaf", "uruguayan-fuf-primera-division": "_uruguay-fuf",
 "uruguayan-primera-division": "_uruguay",
