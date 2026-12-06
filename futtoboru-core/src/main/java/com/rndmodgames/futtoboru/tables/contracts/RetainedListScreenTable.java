@@ -7,6 +7,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.ArrayList;
 import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
@@ -269,13 +270,45 @@ public class RetainedListScreenTable extends VisTable {
             rows.add(trainerWord(p, advice.get(c))).left(); // RET-02c: the trainer's word only
             rows.row();
         }
-        content.add(rows).left().top();
+        content.add(rows).left().top().row();
+        VisLabel runningOn = runningOnLine(season);
+        if (runningOn != null) {
+            content.add(runningOn).left().width(UiTheme.size("text.wrap")).row();
+        }
         UiFit.fit(content); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         UiFit.open(scroll);
         this.add(scroll).grow().row();
         this.align(Align.top);
+    }
+
+    /**
+     * TRF-04: the men engaged beyond this season, each with the seasons left ("Engaged beyond this season: Smith (3
+     * seasons left), ..."); null when there are none (always before the multi-season era).
+     */
+    private VisLabel runningOnLine(int season) {
+        List<String> men = new ArrayList<>();
+        List<PlayerContract> all = new ArrayList<>(currentClub.getPlayerContracts());
+        all.sort(java.util.Comparator.comparing(PlayerContract::getPlayerId,
+                java.util.Comparator.nullsLast(java.util.Comparator.naturalOrder())));
+        for (PlayerContract c : all) {
+            if (!com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.runsOn(c, season)) {
+                continue;
+            }
+            Player p = ContractManager.playerOf(currentClub, c);
+            if (p != null) {
+                men.add(LanguageModLoader.format("trf04_man_left", lastName(p),
+                        com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.leftLine(c, season)));
+            }
+        }
+        if (men.isEmpty()) {
+            return null;
+        }
+        VisLabel line = new WrapLabel(LanguageModLoader.format("trf04_running_on", String.join(", ", men)));
+        line.setWrap(true);
+        line.setName("books-running-on");
+        return line;
     }
 
     /**
@@ -612,6 +645,7 @@ public class RetainedListScreenTable extends VisTable {
             });
             stepper.add(summer).padLeft(UiTheme.space("sm"));
             panel.add(stepper).left().colspan(2).row();
+            termStepper(manager, panel, p, c, today);
         } else {
             VisLabel why = new WrapLabel(text(lockedKey(state, c)));
             why.setName("terms-why");
@@ -643,6 +677,32 @@ public class RetainedListScreenTable extends VisTable {
             panel.add(likely).left().colspan(2).row();
         }
         return panel;
+    }
+
+    /**
+     * TRF-04: in a multi-season era, the seasons offered (the era's term for him until changed), a stepper inside the
+     * era's longest term. Before the era there is one season only and nothing is drawn.
+     */
+    private void termStepper(ContractManager manager, VisTable panel, Player p, PlayerContract c, LocalDate today) {
+        int max = com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.maxSeasons(currentClub, today);
+        if (max <= 1 || c.isAmateur()) {
+            return;
+        }
+        VisTable term = new VisTable(true);
+        term.add(new WrapLabel(text("trf04_term"))).left();
+        VisTextButton shorter = new VisTextButton(text("contracts_less"));
+        shorter.setName("term-less");
+        shorter.addListener(termsChange(() -> manager.changeOfferedSeasons(currentClub, c, -1), p, c));
+        VisTextButton longer = new VisTextButton(text("contracts_more"));
+        longer.setName("term-more");
+        longer.addListener(termsChange(() -> manager.changeOfferedSeasons(currentClub, c, 1), p, c));
+        int offered = com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.offered(c, currentClub, p, today);
+        VisLabel value = new WrapLabel(com.rndmodgames.localization.GameFormat.plural("trf04_seasons", offered));
+        value.setName("term-offer");
+        term.add(shorter);
+        term.add(value).width(UiTheme.size("col.value"));
+        term.add(longer);
+        panel.add(term).left().colspan(2).row();
     }
 
     /** "3s a week more than he has now; the wage bill for 1889-90 stands at £14 2s a week." */

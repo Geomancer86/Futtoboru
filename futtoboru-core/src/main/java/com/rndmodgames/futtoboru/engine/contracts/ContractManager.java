@@ -307,7 +307,7 @@ public class ContractManager {
         }
         int running = runningSeason(g, club);
         for (PlayerContract c : club.getPlayerContracts()) {
-            if (c != null && Integer.valueOf(running).equals(c.getSeason())) {
+            if (c != null && Integer.valueOf(running).equals(c.getSeason()) && c.endsWith(running)) { // TRF-04
                 out.add(c);
             }
         }
@@ -365,6 +365,31 @@ public class ContractManager {
             c.setOfferedSummerWage(ContractTerms.summerFor(c.getOfferedWage(), bandOf(club, runningSeason(game(), club) + 1)));
         }
         c.setAnswer(null); // a changed offer is a draft again: sent again, it is a new offer
+        c.setOfferSentDate(null);
+    }
+
+    /**
+     * TRF-04: lengthens or shortens the engagement offered by whole seasons, inside the era's longest term (one season
+     * before the multi-season era: nothing changes). A changed offer is a draft again.
+     */
+    public void changeOfferedSeasons(Club club, PlayerContract c, int seasons) {
+        if (c == null || c.getRetain() != PlayerContract.Retain.RETAINED || c.isAmateur()
+                || c.getAnswer() == PlayerContract.Answer.ACCEPTED || isSentAndWaiting(c)) {
+            return;
+        }
+        SaveGame g = game();
+        LocalDate day = g != null && g.getGameDate() != null ? g.getGameDate().toLocalDate() : null;
+        int max = EngagementTerm.maxSeasons(club, day);
+        if (max <= 1) {
+            return;
+        }
+        int now = EngagementTerm.offered(c, club, playerOf(club, c), day);
+        int next = Math.max(1, Math.min(max, now + seasons));
+        if (next == now && c.getOfferedSeasons() != null) {
+            return;
+        }
+        c.setOfferedSeasons(next);
+        c.setAnswer(null);
         c.setOfferSentDate(null);
     }
 
@@ -705,6 +730,8 @@ public class ContractManager {
         for (Club club : clubs) {
             boolean managed = mine != null && mine.getId() != null && mine.getId().equals(club.getId());
             List<PlayerContract> ending = endingOf(club, season);
+            // TRF-04: a man with seasons left stays on his terms into the next season (every club alike, D31)
+            stayed += carryOn(club, season);
             if (ending.isEmpty()) {
                 continue;
             }
@@ -754,6 +781,8 @@ public class ContractManager {
                 if (c.getRetain() == PlayerContract.Retain.RETAINED
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next));
+                    // TRF-04: renewed for the seasons offered (the era's term for an AI club's man, D31)
+                    EngagementTerm.apply(renewed, EngagementTerm.offered(c, club, p, start.toLocalDate()));
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     if (managed) {
@@ -859,8 +888,31 @@ public class ContractManager {
     }
 
     /**
+     * TRF-04: the club's engagements of {@code season} with seasons left move on to the next season on their terms.
+     *
+     * @return how many
+     */
+    static int carryOn(Club club, int season) {
+        int n = 0;
+        LocalDateTime start = null;
+        LocalDateTime end = null;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (EngagementTerm.runsOn(c, season)) {
+                if (start == null) {
+                    start = ContractCalendar.nextSeasonStart(club, season);
+                    end = ContractCalendar.seasonEnd(club, season + 1);
+                }
+                EngagementTerm.carryOn(c, season + 1, start, end);
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /**
      * The club's engagements that end with {@code season} (those of that season, or undated ones ending before the
-     * next season starts), in player id order: the men the retained list and the 1 May rollover are about.
+     * next season starts), in player id order: the men the retained list and the 1 May rollover are about. TRF-04: a
+     * multi-season engagement with seasons left is not ending.
      */
     public static List<PlayerContract> endingOf(Club club, int season) {
         List<PlayerContract> ending = new ArrayList<>();
@@ -869,7 +921,7 @@ public class ContractManager {
         }
         LocalDateTime start = ContractCalendar.nextSeasonStart(club, season);
         for (PlayerContract c : club.getPlayerContracts()) {
-            if (c != null && (Integer.valueOf(season).equals(c.getSeason())
+            if (c != null && ((Integer.valueOf(season).equals(c.getSeason()) && c.endsWith(season)) // TRF-04
                     || (c.getSeason() == null && c.getEndDate() != null && c.getEndDate().isBefore(start)))) {
                 ending.add(c);
             }
@@ -1390,6 +1442,7 @@ public class ContractManager {
             c.setWeeklyExpenses(band.getAmateurExpenses());
         }
         c.setIsActive(true);
+        EngagementTerm.apply(c, club, p, c.getStartDate().toLocalDate()); // TRF-04: the era's term, every club
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());

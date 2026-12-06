@@ -130,6 +130,15 @@ public class PlayerContract implements Serializable {
     private String jobFound;
     /** R-07: the weekly wage of that job (paid by his employer, not the club) */
     private BigDecimal jobWage;
+    /**
+     * TRF-04: the last season of a multi-season engagement (1965 = 1965-66); null = {@link #season} (one season, every
+     * save made before TRF-04). {@code season} stays the season running: the rollover moves it on while seasons remain.
+     */
+    private Integer lastSeason;
+    /** TRF-04: the seasons the engagement was signed for (null = 1, older saves) */
+    private Integer termSeasons;
+    /** TRF-04: the seasons offered at the retained list (null = the era's term for him) */
+    private Integer offeredSeasons;
 
     /** The retained list: the club's decision for next season (null = not decided yet) */
     public enum Retain { RETAINED, NOT_RETAINED }
@@ -638,6 +647,44 @@ public class PlayerContract implements Serializable {
         this.season = season;
     }
 
+    /** @return TRF-04: the last season of the engagement (its {@link #getSeason()} for a one-season one) */
+    public Integer getLastSeason() {
+        return lastSeason != null ? lastSeason : season;
+    }
+
+    public void setLastSeason(Integer lastSeason) {
+        this.lastSeason = lastSeason;
+    }
+
+    /** @return TRF-04: the seasons he signed for (1 for a one-season engagement and for saves before TRF-04) */
+    public int getTermSeasons() {
+        return termSeasons != null && termSeasons > 0 ? termSeasons : 1;
+    }
+
+    public void setTermSeasons(Integer termSeasons) {
+        this.termSeasons = termSeasons;
+    }
+
+    public Integer getOfferedSeasons() {
+        return offeredSeasons;
+    }
+
+    public void setOfferedSeasons(Integer offeredSeasons) {
+        this.offeredSeasons = offeredSeasons;
+    }
+
+    /** @return TRF-04: the seasons left counting {@code running} (1 in the last; 1 without a season) */
+    public int seasonsLeft(int running) {
+        Integer last = getLastSeason();
+        return last == null ? 1 : Math.max(1, last - running + 1);
+    }
+
+    /** @return TRF-04: true when the engagement ends with {@code season} (its last season, or earlier) */
+    public boolean endsWith(int season) {
+        Integer last = getLastSeason();
+        return last == null || last <= season;
+    }
+
     public BigDecimal getSummerWage() {
         return summerWage != null ? summerWage : BigDecimal.ZERO;
     }
@@ -765,6 +812,7 @@ public class PlayerContract implements Serializable {
         refusalReason = null;
         refusalShillings = null;
         refusalClub = null;
+        offeredSeasons = null;
     }
 
     public boolean isOpenToOffers() {

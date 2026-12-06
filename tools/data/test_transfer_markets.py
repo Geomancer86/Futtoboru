@@ -93,6 +93,10 @@ def test_malformed_rows_are_rejected():
     cases.append((bad, "must be MM-DD"))
 
     bad = copy.deepcopy(rows)
+    by_id(bad)["market-england-1963"]["contractYears"] = 9  # TRF-04: 1 to 5 seasons
+    cases.append((bad, "must be from 1 to 5"))
+
+    bad = copy.deepcopy(rows)
     bad[0]["foreignImport"] = "SOMETIMES"
     cases.append((bad, "foreignImport"))
 

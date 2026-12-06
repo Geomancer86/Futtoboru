@@ -607,6 +607,8 @@ public final class Poaching {
                 : old != null ? old.getWeeklyWage() : BigDecimal.ZERO);
         c.setSummerWage(old != null ? old.getSummerWage() : BigDecimal.ZERO);
         c.setIsActive(true);
+        // TRF-04: the era's term for him at his new club (one season before the multi-season era)
+        com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, to, p, now.toLocalDate());
         to.getPlayers().add(p);
         to.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, to);

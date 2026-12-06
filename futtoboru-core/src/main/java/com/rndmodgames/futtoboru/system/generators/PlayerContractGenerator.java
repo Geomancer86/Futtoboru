@@ -75,6 +75,9 @@ public class PlayerContractGenerator {
             contract.setWeeklyExpenses(band.getAmateurExpenses());
         }
         contract.setIsActive(true);
+        // TRF-04: in a multi-season era a new game's engagements end over the next seasons, not all at once
+        com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.applyStaggered(contract, club, player,
+                startDate.toLocalDate());
 
         Log.debug(Log.DATA_GENERATION, "PlayerContractGenerator", "Contract " + contract.getId() + ": player "
                 + playerId + " at " + club.getName() + ", " + ContractType.getName(contract.getContractType()) + ", wage "

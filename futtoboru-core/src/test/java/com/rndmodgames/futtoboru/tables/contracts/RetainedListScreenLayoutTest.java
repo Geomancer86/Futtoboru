@@ -222,6 +222,77 @@ class RetainedListScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** TRF-04: the squad moved to 1964-65 (men born 1936-45), the Eastham era of engagements up to three seasons */
+    private void to1964() {
+        world.game.setContractsSeason(1964);
+        for (int i = 0; i < mine.getPlayers().size(); i++) {
+            mine.getPlayers().get(i).getPerson().setBirthDate(LocalDateTime.of(1936 + i % 10, 1 + i % 12, 1, 0, 0));
+        }
+        for (PlayerContract c : mine.getPlayerContracts()) {
+            c.setSeason(1964);
+            c.setStartDate(LocalDateTime.of(1964, 5, 1, 4, 0));
+            c.setEndDate(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(1964));
+        }
+    }
+
+    /** TRF-04: the open list of 1965 offers a term stepper on a retained man; a press changes the seasons; it fits */
+    @Test
+    void theOpenListOf1965OffersATermAndFits() {
+        to1964();
+        world.game.setGameDate(LocalDateTime.of(1965, 4, 20, 12, 0));
+        com.rndmodgames.futtoboru.engine.contracts.ContractManager m = world.engine.getContractManager();
+        PlayerContract first = null;
+        for (PlayerContract c : m.endingContracts(mine)) {
+            if (!c.isAmateur()) {
+                first = c;
+                break;
+            }
+        }
+        assertNotNull(first);
+        m.offerAsking(mine, first);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "1965 " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                assertNotNull(screen.findActor("term-offer"), where + ": the term stepper");
+                String before = labelText(screen, "term-offer");
+                ((Button) screen.findActor("term-less")).toggle();
+                settle(stage);
+                assertNotEquals(before, labelText(screen, "term-offer"), where + ": a shorter term is shown");
+                assertFits(stage, screen, where + " after the press");
+            } finally {
+                stage.dispose();
+            }
+            first.setOfferedSeasons(null);
+        }
+    }
+
+    /** TRF-04: the closed register of 1965 names the men engaged beyond the season with the seasons left; it fits */
+    @Test
+    void theClosedRegisterOf1965NamesTheMenEngagedBeyondTheSeason() {
+        to1964();
+        PlayerContract longer = mine.getPlayerContracts().get(0);
+        longer.setLastSeason(1966);
+        longer.setTermSeasons(3);
+        world.game.setGameDate(LocalDateTime.of(1965, 3, 1, 12, 0));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "closed 1965 " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                String line = labelText(screen, "books-running-on");
+                assertTrue(line.contains(LanguageModLoader.format("trf04_seasons_left", 3)), where + ": " + line);
+                assertEquals(23, named(screen, "trainer-word").size(), where + ": only the men whose term ends");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void theDisagreementIsMarked() {
         world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
