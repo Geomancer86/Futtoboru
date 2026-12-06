@@ -168,7 +168,9 @@ public final class LeagueFoundingDay {
         league.setDataId(f.competitionDataId());
         Integer dataLevel = Leagues.dataLevel(f.competitionDataId()); // FOUND-DIV3: the Third Division is level 3
         league.setLevel(dataLevel != null ? dataLevel : 1);
-        league.setRules(CompetitionRules.createHistoricalRules()); // 2-1-0; equal points by goal average (placeholder)
+        // C2-06: the competition's dated `table` block; 2-1-0 and goal average (placeholder) without one
+        league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(now.toLocalDate(),
+                f.competitionDataId(), CompetitionRules.createHistoricalRules()));
         league.setLeagueClubs(new ArrayList<>());
         league.setCountryDataId(f.countryDataId());
         league.setCountry(ctx.database().getCountryByDataId(f.countryDataId()));

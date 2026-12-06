@@ -430,6 +430,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // 6. Season rollover (P2-6): the final table is kept on the edition, the new season starts from zero
         resetLeagueTable(league);
+        // C2-06: the next season's table rules from the competition's dated `table` block (unchanged without one)
+        if (currentGame.getGameDate() != null) {
+            com.rndmodgames.futtoboru.engine.era.TableRules.refresh(league, java.time.LocalDate.of(
+                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate()) + 1, 9, 1));
+        }
         // E-01b: whoever joined a squad without a position gets the slot his squad is shortest of
         if (game.getCurrentGame() != null) {
             com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
