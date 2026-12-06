@@ -85860,5 +85860,29 @@
       "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
     ],
     "notes": "R-892: Venezuelan champion 1965, its first title, coach Gaetano Pinton (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed. Not merged with deportivo-lara (a club founded in 2009) on name similarity."
+  },
+  {
+    "id": "ciudad-madero-mexico",
+    "name": "Ciudad Madero",
+    "fullName": "Club de Futbol Ciudad Madero",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex64.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1963-64"
+    ],
+    "notes": "R-894: second-level club in the 1963-64 promotion tournament (3 points, lost the 7 Feb 1964 playoff for second place to Veracruz on penalties after 0-0); RSSSF mex65 prints it as promoted from the second level after 1964-65. es Wikipedia links it to Club de Futbol Ciudad Madero. Founding date and ground not printed. Not merged with madero-rangers or any other club on name alone."
+  },
+  {
+    "id": "poza-rica-mexico",
+    "name": "Poza Rica",
+    "fullName": "Club Deportivo Poza Rica",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex64.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1963-64"
+    ],
+    "notes": "R-894: second-level club in the 1963-64 promotion tournament (2 points, remained at the second level); es Wikipedia links it to Club Deportivo Poza Rica. Founding date and ground not printed."
   }
 ]

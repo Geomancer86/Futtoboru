@@ -19,3 +19,11 @@ Every page was read through the fetch tool's summary (a small model), which will
 
 ## Exceptions
 - `table_exceptions_R-894.json`: 1 conflict, 1962-63 Atletico Morelia GF (es Wikipedia 27, RSSSF and rows 29).
+
+## Fold (R-894, 2026-12-06)
+- `incoming/R-894/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1962-63/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1963-64/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1964-65/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
