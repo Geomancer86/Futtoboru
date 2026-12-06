@@ -1,0 +1,14 @@
+[
+  {
+    "id": "sao-bento-sao-caetano-do-sul",
+    "name": "Sao Bento (SCS)",
+    "fullName": "Sao Bento (Sao Caetano do Sul)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1954.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1954"
+    ],
+    "notes": "R-874: Paulista first division 1954 and 1955; the RSSSF tables print 'Sao Bento (SCS)' (1955 table 'Sao Bento (SC)'), the pt Wikipedia 1954 page lists it as from Sao Caetano do Sul. Not merged with associacao-atletica-sao-bento-sao-paulo on name alone (the pt 1955 page links 'Associacao Atletica Sao Bento')."
+  }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "kind": "conflict",
+  "season": "1953",
+  "competition": "campeonato-carioca-lfrj",
+  "clubs": [
+   "fluminense-football-club"
+  ],
+  "reason": "The printed final classification gives Fluminense 43 points in 27 games; its printed turn tables (35 in 22 games, 6 in 5 games) and its 27 rows give 41 (19 W, 3 D). Every other row of the classification equals the rows. pt Wikipedia prints the same 43. No cause stated; table and rows kept as printed.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablesr/rj1953.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1951",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "ponte-preta-campinas",
+   "portuguesa-santista-santos"
+  ],
+  "reason": "The printed table has Ponte Preta 52 GF and Portuguesa Santista 56 GA; the rows give 53 and 57. The two meetings (19 Aug Ponte Preta 3-0 Port. Santista, 9 Dec Port. Santista 4-2 Ponte Preta) were re-read as printed. The table would fit a 2-0 on 19 Aug, but no score is changed. en Wikipedia prints the same table.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1951.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1952",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "radium-fc",
+   "palestra-italia-sao-paulo"
+  ],
+  "reason": "The rows of Radium 3-3 Palmeiras (25 Jan 1953, re-read as printed) give Radium 5 W 8 D 17 L, GA 62, 18 points and Palmeiras 18 W 5 D 7 L, GF 72, 41 points; the printed table has Radium 6 W 7 D, GA 61, 19 points and Palmeiras 18 W 4 D 8 L, GF 71, 40 points. A 3-2 for Radium would fit; no score is changed. pt Wikipedia prints the same table.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1952",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "club-athletico-ypiranga-sao-paulo",
+   "sao-paulo-railway-fc-sao-paulo"
+  ],
+  "reason": "The rows of Ypiranga 3-3 Nacional (1 Feb 1953, re-read as printed) give Ypiranga 11 W 3 D 16 L, GA 56, 25 points and Nacional 9 W 5 D 16 L, GF 44, 23 points; the printed table has Ypiranga 12 W 2 D, GA 54, 26 points and Nacional 9 W 4 D 17 L, GF 42, 22 points. A 3-1 for Ypiranga would fit; no score is changed. pt Wikipedia prints the same table.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1952.htm"
+  ]
+ },
+ {
+  "kind": "conflict",
+  "season": "1953",
+  "competition": "campeonato-paulista-lpf-pro",
+  "clubs": [
+   "xv-de-novembro-jau"
+  ],
+  "reason": "XV de Jau is printed with 24 points for 10 W 5 D (25 by the 2-1 rule); the page notes it lost a point for the 1-1 draw with Juventus on 30 Aug 1953. The row is kept as played. pt Wikipedia prints the same 24 without a reason.",
+  "sources": [
+   "http://www.rsssfbrasil.com/tablessz/sp1953.htm"
+  ]
+ }
+]
