@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,deportivo-quito,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,barcelona-sc,emelec,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,barcelona-sc,politecnico-ecuador,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,deportivo-quito,barcelona-sc,0,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,deportivo-quito,emelec,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,deportivo-quito,politecnico-ecuador,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,emelec,barcelona-sc,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,emelec,deportivo-quito,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,emelec,politecnico-ecuador,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,politecnico-ecuador,barcelona-sc,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,politecnico-ecuador,deportivo-quito,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
+,politecnico-ecuador,emelec,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;final quadrangular; grid; no date printed
