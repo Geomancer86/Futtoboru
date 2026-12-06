@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | LD-06 (D73, LEAGUE_DETAIL): New Game league-detail rows (preset dial, per-country level rows) | WORKSTATION | `ws/LD-06` | 2026-12-06 |
 | LD-05 (D73, LEAGUE_DETAIL): playable gate (start clubs, applications, job offers) | WORKSTATION | `ws/LD-05` | 2026-12-06 |
 | C2-05a (D73, COMPETITIONS_V2): pyramid levels, engine half | WORKSTATION | `ws/C2-05a` | 2026-12-06 |
-| FIX-PARITY (D31): find the merge that moved CompetitionParityTests results (1919-20 runner-up), fix or re-pin | WORKSTATION | `ws/FIX-PARITY` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-LINDEBT (D31): AiSigningRateTest red on plain develop: Linfield slides into debt (found by SCOT-PLAY-1) | BOOK3PRO | `b3/FIX-LINDEBT` | 2026-12-06 |
@@ -27,6 +26,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
+| PARITY-IDS | seeded draws keyed by stable data ids, not runtime-id order (a new authority/early record reseeds every career and the parity baselines; FIX-PARITY finding) | Opus | FIX-PARITY note in log |
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
 **Fix first (red):**
