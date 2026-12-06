@@ -252,6 +252,13 @@ public final class SigningForm {
             return t;
         }
         t.row(); // NEG-UX: the buttons and the context under the line, so a long letter line cannot squash them
+        // TRF-18 (D46): can he go, and how keen he is (our own man: sure stars); the fee has its own line below
+        com.rndmodgames.futtoboru.engine.recruitment.MarketVerdict.Verdict verdict = save != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.MarketVerdict.approach(save, a, today.toLocalDate())
+                : null;
+        if (verdict != null) {
+            t.add(MarketWords.line(verdict, 0, null, null)).left().colspan(4).row();
+        }
         if (a.getFeePence() != null) {
             feeActions(save, t, a, today, refresh);
             return t;
@@ -309,9 +316,11 @@ public final class SigningForm {
         VisLabel offer = new WrapLabel(LanguageModLoader.format("fee_line", fee.apply(a.getFeePence())));
         offer.setName("fee-line");
         offer.setWrap(true);
-        com.rndmodgames.futtoboru.ui.UiTooltips.tip(offer, "fee_line_tip");
-        t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         String original = TransferMoney.whyLine(buyer, seller, a.getFeePence(), day);
+        // TRF-18: the fee in our money, the original in theirs on hover
+        com.rndmodgames.futtoboru.ui.UiTooltips.tipText(offer, original != null
+                ? text("fee_line_tip") + "\n" + original : text("fee_line_tip"));
+        t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         if (original != null) {
             VisLabel o = new WrapLabel(original);
             o.setName(FEE_ORIGINAL);

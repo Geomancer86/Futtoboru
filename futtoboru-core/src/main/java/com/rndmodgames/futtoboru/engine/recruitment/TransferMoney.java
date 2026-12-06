@@ -153,6 +153,28 @@ public final class TransferMoney {
         return Money.format(Amount.of(f.received(), f.seller()), day);
     }
 
+    /** TRF-18: {@code pence} offered by {@code buyer} as the buyer reads it: in its own money (the old pence text in one money) */
+    public static String buyerText(Club buyer, Club seller, int pence, LocalDate day) {
+        if (!crossed(buyer, seller)) {
+            return Signings.money(pence);
+        }
+        Fee f = of(buyer, seller, pence, day);
+        return Money.format(Amount.of(f.original(), f.buyer()), day);
+    }
+
+    /**
+     * TRF-18: "Their club reads it as $11,450.00 m$n, at £1 = $480.00 m$n on 1 Oct 1965." The fee in the seller's
+     * money and the rate, for the buyer's hover; null in one money.
+     */
+    public static String buyerTip(Club buyer, Club seller, int pence, LocalDate day) {
+        if (!crossed(buyer, seller)) {
+            return null;
+        }
+        Fee f = of(buyer, seller, pence, day);
+        return LanguageModLoader.format("trf18_fee_original", Money.format(Amount.of(f.received(), f.seller()), day),
+                seller.getName(), rateText(f), day != null ? GameFormat.mediumDate(day) : "");
+    }
+
     /**
      * "Offered as $11,450.00 m$n by Boca, at £1 = $480.00 m$n on 1 Oct 1965." The original fee and the rate, for a fee
      * across moneys; null for one money.

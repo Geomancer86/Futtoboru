@@ -12,7 +12,9 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.MarketVerdict;
 import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
+import com.rndmodgames.futtoboru.engine.recruitment.TransferMoney;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -100,7 +102,26 @@ public final class AbroadCard {
         t.add(go).left().row();
         VisLabel why = muted(m.answer().why());
         why.setName(WHY);
-        t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padBottom(UiTheme.space("xs")).row();
+        t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        // TRF-18 (D46): eligibility, willingness in words and stars (as sure as our knowledge of him), fee in our money
+        LocalDate day = today.toLocalDate();
+        MarketVerdict.Verdict v = m.verdict(club, day);
+        double spread = MarketVerdict.spread(MarketVerdict.seenMinutes(save, club, p, root));
+        Integer fee = Poaching.abroadFee(save, club, m.club(), p, day, root);
+        t.add(MarketWords.line(v, spread, feeText(club, m.club(), fee, day), fee != null && fee >= 0
+                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null)).left().colspan(4)
+                .padBottom(UiTheme.space("xs")).row();
+    }
+
+    /** TRF-18: the fee our approach would carry, in our money (none, or beyond our means) */
+    static String feeText(Club mine, Club seller, Integer fee, LocalDate day) {
+        if (fee == null) {
+            return text("trf18_fee_none");
+        }
+        if (fee < 0) {
+            return text("trf18_fee_beyond");
+        }
+        return LanguageModLoader.format("trf18_fee", TransferMoney.buyerText(mine, seller, fee, day));
     }
 
     private static VisLabel head(String key) {
