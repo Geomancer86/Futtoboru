@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1980,
+  "next": 1981,
   "ids": {
     "continent": {
       "africa": 38,
@@ -2037,7 +2037,9 @@
       "official-walter-sugg--1889-90--umpire": 1623,
       "official-widdoson-notts-forest--1890-91--referee": 1624
     },
-    "pyramid": {},
+    "pyramid": {
+      "england-fl": 1980
+    },
     "currency": {
       "gbp": 1959,
       "usd": 1960,
@@ -2365,6 +2367,12 @@
       "william-sellar-1864": {
         "number": 800362,
         "from": "season-1889-90"
+      }
+    },
+    "competition": {
+      "football-league-second": {
+        "number": 700026,
+        "from": "season-1892-93"
       }
     }
   }

@@ -145,3 +145,75 @@ def test_malformed_qualification_is_rejected(pack):
                                     ("88-89", False), ("1899-00", True)])
 def test_season_keys(key, ok):
     assert (validate.season_start(key) is not None) == ok
+
+
+# C2-03 (D73): the England data the code plays today (F6-F8, F11, F13), checked on the shipped core
+def _shipped():
+    core = ROOT / "core"
+    pyr = {p["id"]: p for p in json.loads((core / "pyramids.json").read_text(encoding="utf-8"))}
+    comps = {c["id"]: c for c in json.loads((core / "competitions.json").read_text(encoding="utf-8"))}
+    quals = json.loads((core / "qualification.json").read_text(encoding="utf-8"))
+    return pyr["england-fl"], comps, quals
+
+
+def _moves(p, kind):
+    return [ln for ln in p["links"] for side in ("up", "down", "exit") for m in ln.get(side) or [] if m["kind"] == kind]
+
+
+def test_england_pyramid_levels_are_dated():
+    p, _, _ = _shipped()
+    assert p["body"] == "football-league"
+    by = {(lv["level"], lv["from"]): lv for lv in p["levels"]}
+    assert by[(1, "1888-89")]["divisions"] == ["football-league"]
+    assert by[(2, "1892-93")]["divisions"] == ["football-league-second"]
+    assert by[(3, "1920-21")]["divisions"] == ["football-league-third"] and by[(3, "1920-21")]["until"] == "1920-21"
+    assert by[(3, "1921-22")]["divisions"] == ["football-league-third-north", "football-league-third-south"]
+    assert min(validate.season_start(lv["from"]) for lv in p["levels"] if lv["level"] == 2) == 1892
+
+
+def test_england_test_matches_only_1893_to_1898_then_automatic():
+    p, _, _ = _shipped()
+    tm = _moves(p, "testMatches")
+    assert len(tm) == 1
+    ln = tm[0]
+    # the seasons 1892-93..1897-98: ties played April 1893 to April 1898
+    assert (ln["from"], ln["until"], ln["upper"], ln["lower"]) == ("1892-93", "1897-98", 1, 2)
+    m = ln["up"][0]
+    assert m["pairs"] == 3 and m["pairing"] == "cross" and m["venue"] == "neutral" and m["tie"][-1] == "UPPER_STAYS"
+    auto = [ln for ln in p["links"] if ln.get("upper") == 1 and any(x["kind"] == "auto" for x in ln.get("up") or [])]
+    assert len(auto) == 1 and auto[0]["from"] == "1898-99" and auto[0]["up"][0]["count"] == 2
+    assert auto[0]["eraKey"] == "league.automaticPlaces"
+
+
+def test_england_third_division_moves_and_re_election():
+    p, comps, _ = _shipped()
+    ln = next(ln for ln in p["links"] if ln.get("upper") == 2 and ln["lower"] == 3)
+    assert ln["from"] == "1920-21" and ln["up"] == [{"kind": "auto", "perGroup": 1}]
+    assert {"kind": "assign", "by": "latitude"} in ln["down"]
+    assert comps["football-league-third-north"]["founded"].startswith("1921")
+    exits = {(x["from"], x["lower"]): x for x in p["links"] if x.get("exit")}
+    first = exits[("1888-89", 1)]
+    assert first["until"] == "1891-92" and first["exit"][0] == {**first["exit"][0], "kind": "reElection", "count": 4}
+    assert exits[("1892-93", 2)]["exit"][0]["eraKey"] == "league.secondDivisionReElection"
+    assert exits[("1892-93", 2)]["until"] == "1919-20"
+    assert exits[("1920-21", 3)]["exit"][0]["count"] == 2
+
+
+def test_fa_cup_1888_format_mirrors_cup_entry_and_bracket():
+    _, comps, quals = _shipped()
+    cup = comps["fa-cup"]
+    f = cup["format"][0]
+    assert f["from"] == "1888-89" and f["entry"]["qualifyingRounds"] == 4 and f["entry"]["properClubs"] == 32
+    prev = next(e for e in f["entry"]["exempt"] if e["who"] == "previous-run")
+    assert prev["count"] == 16 and prev["round"] == "2"
+    early, late = cup["stages"]
+    assert early["tie"] == ["REPLAY:SWAP", "COIN_TOSS"] and late["tie"] == ["REPLAY:SAME", "COIN_TOSS"]
+    assert late["venue"] == "neutral" and late["rounds"] == "SF-F"
+    q = next(q for q in quals if q["to"] == "fa-cup")
+    assert {e["source"] for e in q["edges"]} == {"HOLDER", "STAGE", "LEAGUE_PLACE"}
+
+
+def test_england_data_validates_in_a_core_only_tree(pack):
+    """the Second Division record moved into core (number kept through `moved`), so core alone resolves the pyramid"""
+    assert "football-league-second" in (pack / "core" / "competitions.json").read_text(encoding="utf-8")
+    assert errors(pack) == ""
