@@ -1,0 +1,257 @@
+{
+  "id": "1977",
+  "name": "1977 Season",
+  "description": "Staged pack for the 1977 season (calendar-year season): the Chilean, Peruvian and Uruguayan Primera Divisions and the Rio de Janeiro and Sao Paulo state leagues (rules and reference; start state stays 1888-89).",
+  "start": "1977-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile77.html",
+    "http://www.rsssfbrasil.com/tablesr/rj1977.htm",
+    "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+  ],
+  "countries": [
+    "chile",
+    "peru",
+    "uruguay",
+    "brazil"
+  ],
+  "countryCalendars": [
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile77.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile77.html",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile77.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-13",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977",
+          "notes": "Season start 13 February 1977 as printed on the page; ended 22 January 1978 (Liguilla Final last round)."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977",
+          "notes": "The season ends 22 January 1978, outside the calendar year; placeholder bound 12-31 (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1977",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1977",
+          "notes": "No close date printed within the year; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1977"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "02-05",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablessz/sp1977.htm",
+          "notes": "First match printed 1977-02-05 (Sao Paulo 1st stage first phase; the Rio 1st stage opens 1977-03-26). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1977.htm",
+          "notes": "Last match printed 1977-10-13 within the year (Sao Paulo Final, third match); the Rio 2nd stage decision is 1977-09-28. Weekday is the calendar day of 12-31, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1977.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1977, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "chilean-primera-division-1977",
+      "competition": "chilean-primera-division",
+      "name": "1977 Chilean Primera Division",
+      "participants": [
+        "union-espanola",
+        "everton-vina-del-mar",
+        "palestino",
+        "colo-colo",
+        "universidad-de-chile",
+        "club-de-deportes-lota-schwager",
+        "deportes-concepcion",
+        "aviacion-santiago",
+        "audax-italiano",
+        "cd-ohiggins",
+        "huachipato-talcahuano",
+        "green-cross-temuco",
+        "club-de-deportes-nublense",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "ovalle-chile",
+        "santiago-morning",
+        "cd-antofagasta"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile77.html"
+      ],
+      "notes": "R-916: 18 clubs, 34 rounds, 306 matches staged, 2-1-0 points, no dates printed (round in each row note). Union Espanola champions (51 points). The printed table equals the rows for 14 clubs; Aviacion (goals for 45 computed, 46 printed), Green Cross (W/D/L) and Ovalle with Santiago Morning (the printed W/D/L of the two are swapped between them) differ: exception filed, rows re-read once. Ovalle and Santiago Morning level on 27: relegation play-off Santiago Morning 1-0 Ovalle. Liguilla Pre-Libertadores (Everton, Palestino, Colo Colo, Universidad de Chile; Palestino winners) and the promotion/relegation Liguilla (Santiago Wanderers, Santiago Morning, Malleco Unido, Cobreloa; Cobreloa promoted, Santiago Wanderers relegated, Santiago Morning stay) are in the playoff file. Relegated as printed: Santiago Wanderers, Ovalle, Antofagasta; promoted as printed: Coquimbo Unido, Rangers, Cobreloa. The Second Division and Copa Chile are not staged."
+    },
+    {
+      "id": "peruvian-primera-division-1977",
+      "competition": "peruvian-primera-division",
+      "name": "1977 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "alianza-lima",
+        "sporting-cristal",
+        "foot-ball-club-melgar",
+        "cni-peru",
+        "cd-coronel-bolognesi",
+        "universitario-de-deportes",
+        "sport-boys",
+        "union-huaral",
+        "atletico-chalaco",
+        "juan-aurich",
+        "deportivo-junin-peru",
+        "leon-de-huanuco",
+        "alfonso-ugarte-peru",
+        "deportivo-municipal-lima",
+        "club-cienciano-cusco",
+        "defensor-lima"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1977"
+      ],
+      "notes": "R-917: 16 clubs, table only (no results grid; RSSSF peru77 is 404). Torneo Interzonal (two groups of 8), Torneo Descentralizado (16 clubs, 30 rounds) and the six-club Liguilla Final; the staged table is the sum of the printed stage tables (the printed Tabla Acumulada counts only Descentralizado plus Liguilla for six clubs). 2-1-0 points. Alianza Lima champions (16th title); Sporting Cristal second; Cienciano lost the relegation play-off to Deportivo Municipal (3 matches, playoff file). The printed Interzonal group A (GF 205, GA 204), Descentralizado (644 against 654) and Liguilla (91 against 81) tables do not balance: exception entry. 13 Feb 1977 to 22 Jan 1978."
+    },
+    {
+      "id": "uruguayan-primera-division-1977",
+      "competition": "uruguayan-primera-division",
+      "name": "1977 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "curcc",
+        "defensor-montevideo",
+        "danubio-montevideo",
+        "club-atletico-rentistas",
+        "bella-vista-montevideo",
+        "montevideo-wanderers-uruguay",
+        "liverpool-montevideo",
+        "sud-america-montevideo",
+        "cerro-montevideo",
+        "river-plate-fc-montevideo",
+        "club-huracan-buceo"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1977"
+      ],
+      "notes": "R-917: 12 clubs, 22 rounds, 2-1-0 points, table only (the page prints no round list or grid; every row consistent, 335 goals for and against). Nacional champions (32nd title). Liguilla Pre-Libertadores (6 clubs, table only): Penarol 9, Danubio 7, Wanderers 6, Nacional 4, Liverpool 2, Defensor 2; Penarol won it; the second Copa Libertadores place was decided by a desempate Danubio 1-0 Nacional (playoff file, no date printed). The page prints a relegation legend but names no relegated club."
+    },
+    {
+      "id": "campeonato-carioca-lfrj-1977",
+      "competition": "campeonato-carioca-lfrj",
+      "name": "1977 Campeonato Carioca (LFRJ)",
+      "participants": [
+        "vasco-da-gama",
+        "clube-de-regatas-do-flamengo",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "sao-cristovao-rio",
+        "bonsucesso-rio",
+        "portuguesa-rio",
+        "olaria-rio",
+        "volta-redonda-futebol-clube",
+        "americano-lfrj",
+        "madureira-esporte-clube",
+        "goytacaz-futebol-clube",
+        "campo-grande-atletico-clube"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1977.htm"
+      ],
+      "notes": "R-919: 15 clubs, 211 rows (26 Mar to 25 Sep 1977): 1st stage (Taca Guanabara, 105) and 2nd stage (Taca Manoel do Nascimento Vargas Netto, 106 printed: the 14 Aug Bangu v Vasco match was suspended and annulled, replayed 21 Sep; the annulled row has no goals and is not counted in the printed table). Both printed stage tables and the printed combined table equal the rows for all 15 clubs. 2nd stage tie-break match Flamengo 0-0 Vasco 28 Sep (penalties 4-5; playoff file). Vasco da Gama champions (won both stages)."
+    },
+    {
+      "id": "campeonato-paulista-lpf-pro-1977",
+      "competition": "campeonato-paulista-lpf-pro",
+      "name": "1977 Campeonato Paulista",
+      "participants": [
+        "palestra-italia-sao-paulo",
+        "sport-club-corinthians-paulista",
+        "ponte-preta-campinas",
+        "sao-paulo-futebol-clube",
+        "botafogo-futebol-clube-ribeirao-preto",
+        "guarani-campinas",
+        "portuguesa-sao-paulo",
+        "santos-futebol-clube",
+        "juventus-sao-paulo",
+        "xv-de-novembro-piracicaba",
+        "america-fc-sao-jose-do-rio-preto",
+        "associacao-ferroviaria-de-esportes",
+        "comercial-futebol-clube-ribeirao-preto",
+        "esporte-clube-sao-bento",
+        "paulista-futebol-clube",
+        "xv-de-novembro-jau",
+        "marilia-atletico-clube",
+        "esporte-clube-noroeste",
+        "portuguesa-santista-santos"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1977.htm"
+      ],
+      "notes": "R-919: 19 clubs, 369 rows (5 Feb to 2 Oct 1977): 1st and 2nd stage first phases (four groups, every club plays every other once, 171 each) and the 3rd stage (eight clubs, 27 matches played, Palmeiras v Botafogo n/p); the semifinals and finals of both stages and the Final (Corinthians v Ponte Preta 1-0, 1-2, 1-0) are in the playoff file. Printed wins by 3 or more goals count 3 points (bonus). The printed tables differ from the printed match lists for 5 clubs (exception). Corinthians champions; no relegation."
+    }
+  ]
+}
