@@ -86255,5 +86255,27 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1974"
     ],
     "notes": "R-910: printed \"Saad\" (14th and last of the 1974 Campeonato Paulista; 14 clubs in the main phase, 3rd of the preliminary phase on 32 points). Neither RSSSF nor pt Wikipedia prints a city, a founding date or a ground on these pages; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "ovalle-chile",
+    "name": "Ovalle",
+    "fullName": "Ovalle",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ],
+    "notes": "R-913: printed \"Ovalle\" with the city (Ovalle) in the 1976 First Division table (10th, 30 points). Not merged with any other club on the name; no founding date or ground printed."
+  },
+  {
+    "id": "trasandino-los-andes",
+    "name": "Trasandino",
+    "fullName": "Trasandino",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ],
+    "notes": "R-913: printed \"Trasandino\" with the city (Los Andes) in the 1976 Second Division and the promotion/relegation Liguilla against Huachipato, Audax Italiano and Rangers. Not merged with any other club on the name; no founding date or ground printed."
   }
 ]

@@ -30,3 +30,8 @@ Sources: RSSSF Brasil `tablesr/rj1975.htm`, `tablessz/sp1975.htm`, pt Wikipedia 
 - `seasons/1975/season.json` (existing Chile content kept; brazil added with a Brazil calendar, 2 new editions) and new `seasons/1976/season.json` (chile, one edition, Chile placeholder calendar).
 - `clubs.json`: 2 new. `table_exceptions_R-913.json`: 2 entries, kind conflict (9 + 4 clubs).
 - Left over: pt Wikipedia cross-checks (Rio 1975, Chile 1976); Chile Second Division and Copa Chile; SP preliminary-phase details if any.
+
+## Fold (R-913, 2026-12-06)
+- `incoming/R-913/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1,5 +1,5 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-1975-02-20,vasco-da-gama,bangu-athletic-club,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1975.htm;1st turno (Taca Guanabara); annulled: printed Obs says the Federacao Carioca technical department challenged the match report because Jair Pereira (Vasco) lacked the legal qualifications to play; not counted in the printed table (replayed 21/Apr)
+1975-02-20,vasco-da-gama,bangu-athletic-club,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1975.htm;printed score 3-1 (annulled, not counted in the printed table); 1st turno (Taca Guanabara); annulled: printed Obs says the Federacao Carioca technical department challenged the match report because Jair Pereira (Vasco) lacked the legal qualifications to play; not counted in the printed table (replayed 21/Apr)
 1975-02-26,vasco-da-gama,portuguesa-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1975.htm;1st turno (Taca Guanabara)
 1975-03-01,madureira-esporte-clube,fluminense-football-club,0,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1975.htm;1st turno (Taca Guanabara)
 1975-03-01,olaria-rio,botafogo-football-club,0,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1975.htm;1st turno (Taca Guanabara)
