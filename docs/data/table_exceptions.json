@@ -3584,7 +3584,7 @@
       "sport-club-corinthians-paulista",
       "santos-futebol-clube",
       "estudantes-sao-paulo",
-      "hespanha-sao-paulo",
+      "jabaquara-atletico-clube-santos",
       "paulista-sp",
       "lusitano-fc-sao-paulo"
     ],
@@ -3640,7 +3640,7 @@
     "competition": "campeonato-paulista-lpf-pro",
     "clubs": [
       "sao-paulo-futebol-clube",
-      "hespanha-sao-paulo",
+      "jabaquara-atletico-clube-santos",
       "club-athletico-ypiranga-sao-paulo"
     ],
     "reason": "R-855: the printed table differs from the 110 rows with no cause on the page: Sao Paulo GF 41 v rows 38; Hespanha GA 46 v rows 45; Ypiranga GF 27 v rows 29. A misreading of the list is possible (read through a summarising tool). Organiser not named. Rows run to 21 Jan 1940.",
@@ -4626,6 +4626,55 @@
     "reason": "Newell's Old Boys v Huracan of 14 Nov was abandoned at 1-1 in 66 minutes and awarded on 26 Nov to Huracan (printed lp 1-1 wp Huracan); the row has no goals. The printed table counts it with the printed 1-1: Newell's 30 played, 10 L, 35:36 goals (rows: 29, 9 L, 34:35), Huracan 30 played, 9 W, 46:57 goals, 30 points (rows: 29, 8 W, 45:56, 28). Every other club equals its rows.",
     "sources": [
       "https://www.rsssf.org/tablesa/arg59.html"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "portuguesa-sao-paulo",
+      "ec-taubate"
+    ],
+    "reason": "The Serie Azul section prints Taubate 2-2 Corinthians on 21 Nov 1956 although Taubate and Corinthians also meet on 14 Oct and 23 Dec, and prints only one Corinthians-Portuguesa match (4 Nov) where every other pair meets twice. The printed Serie Azul table (Portuguesa 18 played, 5 W 5 D 8 L, 23-29; Taubate 18 played, 3-5-10, 23-41) and the final classification (Portuguesa 35 played, 15-7-13, 60-55, 37 points; Taubate 35 played, 9-10-16, 45-63, 28 points) fit the rows only if that 21 Nov row is a 2-2 of Portuguesa with Corinthians. The row is staged as printed (Taubate); without it Portuguesa has 34 rows and Taubate 36. No score or side is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-paulo-futebol-clube"
+    ],
+    "reason": "The printed final classification has Sao Paulo 114 GF and 46 GA; the rows (Torneio de Classificacao 56-24, Serie Azul 56-21, play-off 2-4 against Santos, re-read as printed) give 114 GF and 49 GA. The 4-2 play-off of 3 Jan 1957 is counted in the printed 36 games. pt Wikipedia prints no table. No row is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "juventus-sao-paulo"
+    ],
+    "reason": "The printed final classification has Juventus 55 GF; the rows (Torneio 32-31, Serie Azul 24-38, both re-read as printed) give 56 GF. No row is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1956",
+    "competition": "campeonato-paulista-lpf-pro",
+    "clubs": [
+      "sao-bento-sao-caetano-do-sul"
+    ],
+    "reason": "The printed final classification has Sao Bento (SCS) 57 GF; the rows (Torneio 34-24, Serie Azul 25-41, re-read as printed) give 59 GF. No row is changed.",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1956.htm"
     ]
   }
 ]

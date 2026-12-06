@@ -34,3 +34,7 @@ Sao Paulo:
 - 1958 (20 clubs, 380 rows): rows equal the table for all 20; Santos champions; Ypiranga relegated. pt Wikipedia prints a few different goal figures (Portuguesa GA 71 v 69, Noroeste GF 67 v 66, Botafogo-SP GA 55 v 53, Nacional GF 66 v 65, XV de Jau 43-74 v 42-76, Jabaquara GA 85 v 84); RSSSF's table equals its rows, so those are not adopted. Existing ids used from the pt Wikipedia participants links: Comercial = `comercial-futebol-clube-ribeirao-preto` (not `comercial-fc-sao-paulo`, the 1939-40 club), America-SP = `america-fc-sao-jose-do-rio-preto`.
 
 No new clubs. Dates: RSSSF prints day and month; the year is the season year, or the next year for January-February rows (play-offs and series that end after New Year).
+
+## Fold (R-877, 2026-12-06)
+- `incoming/R-877/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
