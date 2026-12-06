@@ -59,6 +59,24 @@ public final class EraProfile {
 
     private static final List<String> ACTIVATIONS = List.of("Q", "V", "T", "E", "S");
 
+    /**
+     * ER65-02 (D73, ERA_RULES_1946_1966 2.1): the words the 1946-66 text parameters may hold, in the baseline and in a
+     * {@code set} effect ({@code tools/data/validate.py} ERA_WORDS checks the same, and the older words too).
+     */
+    public static final Map<String, List<String>> WORDS = Map.of(
+            "rules.substituteReason", List.of("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
+            "league.titleTie", List.of("TIEBREAK", "PLAYOFF"),
+            "league.relegation", List.of("PLACES", "AVERAGES", "NONE"));
+
+    /** ER65-02: the word problem of one value, or null (a parameter without a word list is checked by type only). */
+    static String wordProblem(String param, Object value) {
+        List<String> words = WORDS.get(param);
+        if (words == null || !(value instanceof String) || words.contains(value)) {
+            return null;
+        }
+        return "`" + param + "` `" + value + "` is not one of " + String.join(", ", words);
+    }
+
     /** The parameters on one date, and the ids of the events that produced them. */
     public static final class Resolved {
 
@@ -167,7 +185,13 @@ public final class EraProfile {
         Map<String, Object> values = new LinkedHashMap<>();
         for (JsonValue group = b.get("parameters").child; group != null; group = group.next) {
             for (JsonValue p = group.child; p != null; p = p.next) {
-                values.put(group.name + "." + p.name, scalar(p));
+                String param = group.name + "." + p.name;
+                Object value = scalar(p);
+                String problem = wordProblem(param, value);
+                if (problem != null) {
+                    throw new IllegalArgumentException("era baseline: " + problem);
+                }
+                values.put(param, value);
             }
         }
         List<Event> events = new ArrayList<>();
@@ -196,6 +220,10 @@ public final class EraProfile {
                     : base instanceof Double && value instanceof Double;
             if (!ok) {
                 throw new IllegalArgumentException("event `" + id + "`: value of `" + param + "` has the wrong type");
+            }
+            String problem = op == Op.SET ? wordProblem(param, value) : null;
+            if (problem != null) {
+                throw new IllegalArgumentException("event `" + id + "`: " + problem);
             }
             JsonValue ad = f.get("adoption");
             int seasons = ad == null ? 0 : ad.getInt("seasons");
