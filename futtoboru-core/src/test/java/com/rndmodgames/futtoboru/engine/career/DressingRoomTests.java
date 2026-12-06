@@ -54,7 +54,7 @@ class DressingRoomTests extends BaseTest {
         application.setSeed(1888L);
         game = NewGameFixture.newGame(application);
         club = game.getCurrentClub();
-        sec = StaffRoles.secretaryOf(game, club);
+        sec = StaffRoles.topPostOf(game, club);
         assertNotNull(sec);
         sec.setDressingRoom(null);
         sec.getDressingRoomWhy().clear();
@@ -272,7 +272,7 @@ class DressingRoomTests extends BaseTest {
         assertEquals(DressingRoom.RETAINED_REGULAR, DressingRoom.entries(ai).get(0).source());
         // and the club's other secretary, whoever holds the post, is read by the day loop's own lookup
         for (Club other : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
-            Person s = other == club ? null : StaffRoles.secretaryOf(game, other);
+            Person s = other == club ? null : StaffRoles.topPostOf(game, other);
             if (s != null) {
                 assertEquals(0, DressingRoom.of(s), 1e-12);
                 break;

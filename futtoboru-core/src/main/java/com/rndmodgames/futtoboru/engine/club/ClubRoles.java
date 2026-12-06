@@ -29,8 +29,8 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * {@code select} on the secretary-manager rung), the club's sourced choice, else a seeded per-club pick.</li>
  * </ul>
  * Draw-free apart from {@code fork("mgr:rung:<club>")} (sub-streams per rung and power), so the same seed gives the
- * same dates on every run; nothing in gameplay reads this yet (MGR-03/05 wire it). Stature is read as its band, which
- * moves slowly; MGR-03 latches the rung on the club.
+ * same dates on every run. Stature is read as its band, which moves slowly; MGR-03b latches the rung on the club
+ * ({@link Club#getRung}, {@link TopPost}): once set, {@link #rungOf} never reads lower, so a club never steps back.
  */
 public final class ClubRoles {
 
@@ -70,7 +70,10 @@ public final class ClubRoles {
                 game != null ? game.getWorld() : null, root);
     }
 
-    /** @return the club's rung on the date: {@code secretary}, {@code secretary-manager} or {@code manager} */
+    /**
+     * @return the club's rung on the date: {@code secretary}, {@code secretary-manager} or {@code manager}; never below
+     *         the club's latched rung (a Sandbox override aside)
+     */
     public String rungOf(Club club, LocalDate date) {
         if (mode == WorldMode.SANDBOX) {
             String set = world.get(SANDBOX_RUNG_KEY + key(club));
@@ -84,6 +87,11 @@ public final class ClubRoles {
             if (from != null && !from.isAfter(date)) {
                 best = rung;
             }
+        }
+        // MGR-03b: a club that has latched a rung (TopPost) never reads a lower one
+        String latched = club.getRung();
+        if (latched != null && Ladder.RUNGS.indexOf(latched) > Ladder.RUNGS.indexOf(best)) {
+            return latched;
         }
         return best;
     }

@@ -23,7 +23,7 @@ core data uses them. Every number here is a `placeholder` (D30). On screen: word
 | Piece | Where | What it does | Limit this page removes |
 |---|---|---|---|
 | Two staff posts | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/StaffRoles.java:23-37` | every club has a trainer and a secretary, AI clubs too (D31); the player **is** his club's secretary, so his post is never stored (`:89-97`) | no role above the secretary; the trainer is the only football staff |
-| Secretary-manager fallback | `StaffRoles.java:112-116`, `:157-166` (`secretaryOf`) | a `manager` the old job market appointed is treated as a secretary for old saves | "manager" is a legacy synonym, not a role with powers |
+| Secretary-manager fallback | `StaffRoles.ensure`, `StaffRoles.topPostOf` (was `secretaryOf`) | a `manager` the old job market appointed is treated as a secretary for old saves | "manager" is a legacy synonym, not a role with powers |
 | Legacy posts | `engine/jobs/ClubStaffManager.java:31-39` | `STAFF_POSITIONS` = MANAGER, DIRECTOR, SCOUT kept for old saves; `BOARD_POSITIONS` = SECRETARY only (D36-9b) | the job board cannot advertise a manager's post |
 | Profession ids | `data/Profession.java:41-50`; `gamedata/core/professions.json:12-16` | `manager` exists, with `playerSelectable: false`; only `secretary` can be picked | no dates and no per-country names |
 | New Game | `system/newgame/NewCareerBuilder.java:404`, `:921` | MANAGER or DIRECTOR count as the player's post; the builder falls back to MANAGER if the secretary profession is missing | the role is not chosen by start date |
@@ -195,7 +195,7 @@ Sonnet by default (lean lanes); none touch the match engine.
 |---|---|---|---|---|
 | **MGR-01** | ladder data: `gamedata/core/roles/ladder.json` (rungs, powers per rung, posts with `from` per country, labels per country) + loader + validator; England, Scotland, Argentina rows as `placeholder` dates until research lands; unit tests | M | — | no |
 | **MGR-02** | `ClubRoles.rungOf(club, date)` and `holderOf(club, power, date)`: sourced club date → country date + seeded delay; Historical/Living/Sandbox; draw-free apart from `fork("mgr:rung:<club>")`; unit tests | M | 01 | no |
-| **MGR-03** | top-post generalisation: `secretaryOf` → `topPostOf`; `SecretaryFame`, `Approaches`, `SecretaryMoves`, `Succession` read the top post; legacy `manager` loads as secretary-manager; SAVE_VERSION 8 (optional `rung` on Club, `title` on contract); old-save test | M | 02 | no |
+| **MGR-03** | top-post generalisation: `secretaryOf` → `topPostOf`; `SecretaryFame`, `Approaches`, `SecretaryMoves`, `Succession` read the top post; legacy `manager` loads as secretary-manager; SAVE_VERSION 11 (optional latched `rung` on Club, `contractTitle` on the top post's Person, `TopPost`); old-save test (MGR-03 labels + MGR-03b) | M | 02 | no |
 | **MGR-04** | `ClubCommittee.kind` (members-committee, board, comision-directiva) + chairman casting vote in `Committee` votes; labels and confidence words per kind; AI identical | S | 01 | no |
 | **MGR-05** | powers wired: `fee`, `staff`, `retained-list` holders read from MGR-02 (the existing votes are skipped when the top post holds the power); "Who decides" panel in words | M | 02, 04 | no |
 | **MGR-06** | committee selection (§3.1): eve-of-match changes from committee judgements, why lines, the same code for AI; headless screen test | M | 05 | **yes** ("Stand firm") |

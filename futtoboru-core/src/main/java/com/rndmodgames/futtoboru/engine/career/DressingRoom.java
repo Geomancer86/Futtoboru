@@ -20,13 +20,13 @@ import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
-import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * CAREER-08 (SECRETARY_CAREER.md 3.1): his men's view of the secretary, {@link Person#getDressingRoom()}, -100..+100
  * (neutral 0, the audience "his players"). Small placeholder numbers (D30), draw-free, the same functions for the
- * player's man and every AI secretary (D31) because they work on the club's secretary ({@link StaffRoles#secretaryOf}).
+ * player's man and every AI secretary (D31) because they work on the club's secretary ({@link StaffRoles#topPostOf}).
  *
  * <p><b>Sources</b>, each writing a why line ({@link #entries}): a promise kept or broken (per event, {@code Words});
  * fair dealing at the retained list (per event, the close-season rollover: fair terms, a low offer, a regular let go);
@@ -220,7 +220,7 @@ public final class DressingRoom {
 
     /** Mondays, once per club (called from {@code Spirits.weekly}): the week's selection, training and results. */
     public static void weekly(SaveGame game, Club club, LocalDateTime today) {
-        Person secretary = game == null || club == null || today == null ? null : StaffRoles.secretaryOf(game, club);
+        Person secretary = game == null || club == null || today == null ? null : StaffRoles.topPostOf(game, club);
         if (secretary == null) {
             return;
         }

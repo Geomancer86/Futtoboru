@@ -60,6 +60,9 @@ public final class Approaches {
                 || staff.isPlayersClub(club) || Committee.hasDismissed(club, owner.getId())) {
             return null;
         }
+        if (!com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(post)) {
+            return null; // MGR-03b: a club writes to the player for its top post only, whatever its rung calls it
+        }
         if (!jobs.playerMayHold(club)) {
             return null; // LD-05 (D73): a club of an AI-only level never writes to the player
         }

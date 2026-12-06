@@ -111,7 +111,7 @@ public final class CareerLanguages {
     }
 
     /** @return the secretary of a club (the player's man at his own club), or null */
-    public static Person secretaryOf(SaveGame game, Club club) {
+    public static Person topPostOf(SaveGame game, Club club) {
         if (game == null || club == null) {
             return null;
         }
@@ -122,7 +122,7 @@ public final class CareerLanguages {
 
     /** @return true when the secretary and the man have no tongue between them (both below the barrier level) */
     public static boolean barrier(SaveGame game, Club club, Person man) {
-        Person secretary = secretaryOf(game, club);
+        Person secretary = topPostOf(game, club);
         if (secretary == null || man == null) {
             return false;
         }
@@ -159,7 +159,7 @@ public final class CareerLanguages {
                 || man.getCurrentClubId().equals(club.getId())) {
             return false;
         }
-        return secretaryOf(game, game.getClubById(man.getCurrentClubId())) != null;
+        return topPostOf(game, game.getClubById(man.getCurrentClubId())) != null;
     }
 
     /**
@@ -219,7 +219,7 @@ public final class CareerLanguages {
         if (!abroad || lang.equals(languageOf(away))) {
             return 1;
         }
-        Person secretary = secretaryOf(game, away);
+        Person secretary = topPostOf(game, away);
         if (secretary == null || speak(secretary, lang) >= num("talk.barrier-level")) {
             return 1;
         }
@@ -271,7 +271,7 @@ public final class CareerLanguages {
             return;
         }
         for (Person p : game.getAllPersons()) {
-            if (p == null || p.getCurrentClubId() == null || secretaryOf(game, game.getClubById(p.getCurrentClubId())) != p) {
+            if (p == null || p.getCurrentClubId() == null || topPostOf(game, game.getClubById(p.getCurrentClubId())) != p) {
                 continue;
             }
             String lang = living(game, p);
