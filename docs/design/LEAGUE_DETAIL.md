@@ -245,6 +245,9 @@ data) and W65-11 (1965 world pack shell) write tiers that the LD-01 presets read
 
 ## 5. Open questions for the producer (recommended answer first)
 
+**Decided (D73, producer 2026-12-06):** all as recommended except **Q8: offers and the Abroad filter only show levels that are playable or at Squads detail or more**; no automatic upgrade.
+
+
 1. **Two dials or one ladder?** *Recommended: two* (playable yes/AI-only + detail), because today's Scotland is Full
    and AI-only (F2) and the producer's example pairs them. Alternative: one ladder where "playable" = Full, Quick =
    AI-only (simpler UI, but a Full AI-only league is lost).
