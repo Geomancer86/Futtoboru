@@ -109,7 +109,8 @@ class SeasonPackLoadTests extends BaseTest {
         assertTrue(shipped.contains("\nargentine-primera-division:\n"), "the Argentine record is listed, with no edition");
         // ARG-PLAY-7: and the season-1891 pack's 1891 league record
         assertTrue(shipped.contains("\nargentine-first-league:\n"), "the 1891 record is listed, with no edition");
-        assertEquals(shipped.replace("\nfootball-league-second:\n", "\n").replace("\nargentine-primera-division:\n", "\n")
+        // C2-03 moved football-league-second into core (D68), so both games list it now
+        assertEquals(shipped.replace("\nargentine-primera-division:\n", "\n")
                 .replace("\nargentine-first-league:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
