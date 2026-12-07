@@ -58,7 +58,51 @@ public enum Shape {
             new Slot(Position.FULL_BACK, 0.30, -0.25), new Slot(Position.FULL_BACK, 0.30, 0.25),
             new Slot(Position.HALF_BACK, 0.50, -0.35), new Slot(Position.HALF_BACK, 0.30, 0), new Slot(Position.HALF_BACK, 0.50, 0.35),
             new Slot(Position.RIGHT_WING, 1, -0.80), new Slot(Position.INSIDE_RIGHT, 0.75, -0.30), new Slot(Position.CENTRE_FORWARD, 1, 0),
-            new Slot(Position.INSIDE_LEFT, 0.75, 0.30), new Slot(Position.LEFT_WING, 1, 0.80)));
+            new Slot(Position.INSIDE_LEFT, 0.75, 0.30), new Slot(Position.LEFT_WING, 1, 0.80))),
+
+    /*
+     * TAC65-02 (START_1965.md §5, Shapes v2): the 1958-70 shapes, labels and slots matching data.TeamShape one to
+     * one. Spots D, placeholder (D30); no engine behaviour of their own yet. Appended after the old shapes so their
+     * ordinals (mixed into the state hash as "tac.shape") stay as they were. Not in-match orders ({@link #modern()}).
+     */
+
+    /** TAC65-02: 4-2-4. */
+    FOUR_TWO_FOUR("4-2-4", 8, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.FULL_BACK, 0.28, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
+            new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.28, 0.60),
+            new Slot(Position.WING_HALF, 0.55, -0.25), new Slot(Position.WING_HALF, 0.55, 0.25),
+            new Slot(Position.RIGHT_WING, 1, -0.80), new Slot(Position.STRIKER, 1, -0.15),
+            new Slot(Position.STRIKER, 1, 0.15), new Slot(Position.LEFT_WING, 1, 0.80))),
+
+    /** TAC65-02: 4-3-3. */
+    FOUR_THREE_THREE("4-3-3", 9, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.FULL_BACK, 0.28, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
+            new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.28, 0.60),
+            new Slot(Position.WING_HALF, 0.55, -0.40), new Slot(Position.WING_HALF, 0.50, 0),
+            new Slot(Position.WING_HALF, 0.55, 0.40),
+            new Slot(Position.RIGHT_WING, 1, -0.70), new Slot(Position.STRIKER, 1, 0),
+            new Slot(Position.LEFT_WING, 1, 0.70))),
+
+    /** TAC65-02: 4-4-2. */
+    FOUR_FOUR_TWO("4-4-2", 9, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.FULL_BACK, 0.28, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
+            new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.28, 0.60),
+            new Slot(Position.WING_HALF, 0.55, -0.65), new Slot(Position.WING_HALF, 0.52, -0.20),
+            new Slot(Position.WING_HALF, 0.52, 0.20), new Slot(Position.WING_HALF, 0.55, 0.65),
+            new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15))),
+
+    /** TAC65-02: catenaccio, labelled 1-4-3-2: the sweeper (libero) behind the back four. */
+    CATENACCIO("1-4-3-2", 9, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.SWEEPER, 0.12, 0),
+            new Slot(Position.FULL_BACK, 0.25, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
+            new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.25, 0.60),
+            new Slot(Position.WING_HALF, 0.50, -0.40), new Slot(Position.WING_HALF, 0.48, 0),
+            new Slot(Position.WING_HALF, 0.50, 0.40),
+            new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15)));
 
     /** One place in a shape. */
     public record Slot(Position position, double depth, double lateral) {
@@ -82,7 +126,12 @@ public enum Shape {
      * from its tactic, not a reshuffle the captain makes at a dead ball.
      */
     public boolean inMatchOrder() {
-        return this != W_M;
+        return this != W_M && !modern(); // TAC65-02: the modern shapes wait for their ECS anchors (TAC65-05)
+    }
+
+    /** TAC65-02: true for the Shapes v2 of the 1958-70 game (4-2-4 and after); see {@code TeamShape.modern()}. */
+    public boolean modern() {
+        return ordinal() >= FOUR_TWO_FOUR.ordinal();
     }
 
     /** "2-3-5". */

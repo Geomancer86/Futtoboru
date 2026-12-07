@@ -475,7 +475,8 @@ def apply_evidence(squads: list, season: str, staging: Path) -> dict:
     for f in sorted(prop.glob("positions_*.json")):
         for r in rfe._rows(rfe._load(f, [])):
             if isinstance(r, dict) and r.get("season") == season and r.get("person") and r.get("position") \
-                    and _is_url(r.get("source")) and r["position"] in validate.POSITIONS:
+                    and _is_url(r.get("source")) \
+                    and r["position"] in validate.POSITIONS - validate.POSITION_ALIASES:
                 pos.setdefault((r["person"], r.get("club")), r)
     rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
              if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}

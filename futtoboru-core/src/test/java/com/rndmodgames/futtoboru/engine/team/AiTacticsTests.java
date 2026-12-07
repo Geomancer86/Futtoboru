@@ -72,6 +72,10 @@ class AiTacticsTests extends BaseTest {
                 assertNull(v, "ERA-25: no W-M variant before 1926-27");
                 continue;
             }
+            if (shape.modern()) {
+                assertNull(v, "TAC65-03: no committee variant in a 1958-70 shape (TAC65-04/07)");
+                continue;
+            }
             assertNotNull(v, "a variant in " + shape);
             assertEquals("longShort", v.getStep(Tactic.PASSING));
         }
