@@ -321,6 +321,61 @@
     "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, Q6): the Fairs Cup's entry is by invitation to trade-fair cities, one club per city; in a game world the city's best-placed league club takes it, after the European Cup and Cup Winners' Cup entrants (last in the excludeIfIn order EC > CWC > Fairs). The city lists, their clubs and the three places per association are placeholders (D30): the printed 1965-66 British entrants are not staged yet (R-180 skipped the British ties) and may not follow the strict one-club-per-city reading; verify against CONT-R1. Clubs carry no town yet (places.json), so each city lists its clubs."
   },
   {
+    "to": "fairs-cup",
+    "from": "1967-68",
+    "closed": true,
+    "edges": [
+      {
+        "source": "CUP_WINNER",
+        "competition": "football-league-cup",
+        "league": "football-league",
+        "notes": "ER66-03 (Q-ER66-1): the League Cup winner of the feeding season (1966-67 into 1967-68). The place is for a Division 1 club: a winner from a lower division (QPR, Third Division, 1967) or already in the European Cup or Cup Winners' Cup passes it to the best-placed other free Division 1 club, and the entry letter says so. Placeholder: the Fairs Cup's rule for a lower-division winner is not sourced (verify)."
+      },
+      {
+        "source": "INVITATION",
+        "competition": "football-league",
+        "count": 3,
+        "cities": [
+          {"id": "london", "name": "London", "clubs": ["chelsea", "tottenham-hotspur", "west-ham-united", "royal-arsenal", "fulham"]},
+          {"id": "leeds", "name": "Leeds", "clubs": ["leeds-united"]},
+          {"id": "liverpool", "name": "Liverpool", "clubs": ["everton", "liverpool"]},
+          {"id": "manchester", "name": "Manchester", "clubs": ["newton-heath", "ardwick"]},
+          {"id": "birmingham", "name": "Birmingham", "clubs": ["small-heath", "aston-villa"]},
+          {"id": "sheffield", "name": "Sheffield", "clubs": ["sheffield-wednesday", "sheffield-united"]},
+          {"id": "newcastle", "name": "Newcastle", "clubs": ["newcastle-united"]}
+        ],
+        "notes": "England's Fairs cities, one club each: the best-placed First Division club of the feeding season (1964-65) not in the European Cup or the Cup Winners' Cup. From the staged 1964-65 table: Leeds United, Chelsea, Everton (Manchester United are in the European Cup, Liverpool in the Cup Winners' Cup)"
+      },
+      {
+        "source": "INVITATION",
+        "competition": "scottish-league",
+        "count": 3,
+        "cities": [
+          {"id": "edinburgh", "name": "Edinburgh", "clubs": ["heart-of-midlothian", "hibernian"]},
+          {"id": "glasgow", "name": "Glasgow", "clubs": ["rangers", "celtic", "partick-thistle", "clyde", "third-lanark"]},
+          {"id": "dundee", "name": "Dundee", "clubs": ["dundee", "dundee-united"]},
+          {"id": "aberdeen", "name": "Aberdeen", "clubs": ["aberdeen"]},
+          {"id": "dunfermline", "name": "Dunfermline", "clubs": ["dunfermline-athletic"]}
+        ],
+        "notes": "Scotland's Fairs cities, same rule. From the staged 1964-65 table: Hearts, Dunfermline Athletic, Rangers (Kilmarnock are in the European Cup, Celtic in the Cup Winners' Cup; Hibernian are Edinburgh's second club)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup",
+      "cup-winners-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+    ],
+    "confidence": "placeholder",
+    "notes": "ER66-03: the 1965-66 record plus the League Cup winner's place from the 1967-68 edition (the first winner, 1966-67, feeds it). The city lists and the three places per association stay the placeholders of the 1965-66 record (D30)."
+  },
+  {
     "to": "mitropa-cup",
     "from": "1955",
     "closed": true,

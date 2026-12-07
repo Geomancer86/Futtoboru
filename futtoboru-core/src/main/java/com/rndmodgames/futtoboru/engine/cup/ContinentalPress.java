@@ -107,6 +107,9 @@ public final class ContinentalPress {
             Competition cup = cupByDataId(game, edge.competition());
             String name = cup != null && cup.getName() != null ? cup.getName() : LanguageModLoader.getValue("cont15_the_cup");
             CompetitionEdition last = cup != null ? lastFinished(cup) : null;
+            if (Qualification.PASSED_ON.equals(edge.fallback())) { // ER66-03: the cup winner could not take the place
+                return LanguageModLoader.format("er66_why_cup_place_passed_on", name);
+            }
             boolean won = last == null || club.getId().equals(last.getChampionsId());
             return LanguageModLoader.format(won ? "cont15_why_cup_winners" : "cont15_why_cup_runners_up", name);
         }

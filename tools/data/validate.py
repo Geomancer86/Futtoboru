@@ -199,6 +199,7 @@ ERA_WORDS = {
     "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
     "league.titleTie": ("TIEBREAK", "PLAYOFF"),
     "league.relegation": ("PLACES", "AVERAGES", "NONE"),
+    "league.reelection": ("VOTE", "NONE"),  # ER66-02
     "league.tieBreak": ("GOAL_AVERAGE", "GOAL_DIFFERENCE"),
     "league.promotion": ("NONE", "TEST_MATCHES", "AUTOMATIC"),
 }
@@ -991,7 +992,8 @@ SPECS.update({
                            # CONT-05: the day a WITHDRAWAL row was announced (the news line)
                            "date": ("date", False),
                            # CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
-                           "country": ("ref:country", False), "cities": ("list:qualification_city", False)},
+                           "country": ("ref:country", False), "cities": ("list:qualification_city", False),
+                           "league": ("ref:competition", False)},
     "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
                            "notes": ("str", False)},
 })

@@ -66,7 +66,8 @@ public final class EraProfile {
     public static final Map<String, List<String>> WORDS = Map.of(
             "rules.substituteReason", List.of("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
             "league.titleTie", List.of("TIEBREAK", "PLAYOFF"),
-            "league.relegation", List.of("PLACES", "AVERAGES", "NONE"));
+            "league.relegation", List.of("PLACES", "AVERAGES", "NONE"),
+            "league.reelection", List.of("VOTE", "NONE"));
 
     /** ER65-02: the word problem of one value, or null (a parameter without a word list is checked by type only). */
     static String wordProblem(String param, Object value) {

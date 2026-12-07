@@ -3027,6 +3027,32 @@
     "notes": "ER65-03 placeholder (D30): from 1966-67 a League club may take in up to two men a season on loan, no fee (gap analysis; TRANSFERS_ABROAD 5, verify). TRF-07 builds loans."
   },
   {
+    "id": "league-1966-cup-fairs-place",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1966-08-20",
+    "effective": "1966-08-20",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league-cup",
+        "fairs-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1966-cup-fairs-place",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup"
+    ],
+    "notes": "ER66-03 (Q-ER66-1): the League Cup winner of 1966-67 gets a place in the next Fairs Cup. No era parameter: the reader is qualification.json (fairs-cup from 1967-68, a CUP_WINNER edge with `league` football-league). A winner outside Division 1 (QPR, Third Division, 1967) passes the place to the best other free Division 1 club and the entry letter says so. Wikipedia (EFL Cup): the Fairs place began in 1966-67; QPR did not play in Europe."
+  },
+  {
     "id": "fa-1966-cup-substitute",
     "kind": "rule",
     "authority": "fa",
@@ -3132,6 +3158,32 @@
       "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
     ],
     "notes": "ER65-04: the 1967 Metropolitano (from 3 March 1967, two zones) abandons the tabla de promedios: the bottom six of the zones and the top four of the Primera B play a Reclasificatorio (ended 23 December), whose places decide who stays up (Union and Deportivo Espanol down, Tigre and Los Andes up). PLACES = the table places decide; the Reclasificatorio's shape and the Nacional are COMPETITIONS_V2's."
+  },
+  {
+    "id": "league-1966-cup-single-final",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-03-04",
+    "effective": "1967-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1966-cup-single-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup",
+      "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final"
+    ],
+    "notes": "ER66-03: from the 1967 final (QPR v West Bromwich Albion, Wembley) the League Cup final is one match at Wembley, not two legs. No era parameter: the reader is the cup's `ties` rows in competitions.json (TieRules: `until` 1965-66 two legs, `from` 1966-67 one match). Wikipedia: since 1967 a single match at Wembley; the 4 March date is from the design page, not re-fetched."
   },
   {
     "id": "league-1966-substitute-any-reason",
@@ -3269,6 +3321,58 @@
       "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)"
     ],
     "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match, a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
+  },
+  {
+    "id": "league-1970-reelection-cambridge",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-06-01",
+    "effective": "1970-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1970-reelection-cambridge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C.",
+      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+    ],
+    "notes": "ER66-03: Bradford Park Avenue fail re-election to the Football League in 1970 and Cambridge United take their place (Wikipedia, Bradford Park Avenue). Year sourced, the vote day is not (June, the League's annual meeting): the 1st is a placeholder day. The vote itself is ER66-07."
+  },
+  {
+    "id": "league-1972-reelection-hereford",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-06-01",
+    "effective": "1972-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1972-reelection-hereford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C.",
+      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+    ],
+    "notes": "ER66-03: Hereford United are elected to the Football League in 1972 in place of Barrow (Wikipedia, Hereford United). Year sourced, the vote day is not: the 1st of June is a placeholder day. The vote itself is ER66-07."
   },
   {
     "id": "ifab-1993-technical-area",
