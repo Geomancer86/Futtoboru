@@ -178,3 +178,23 @@ def test_the_later_era_steps_are_gated():
         assert not step(data, setting, sid).get("needsEngine", False), sid
     assert step(data, "shape", "wm")["shape"] == "W_M"
     assert step(data, "rushKeeper", "always")["untilSeason"] == 1891
+
+
+def test_the_1958_70_shapes_are_gated_by_season_and_country():
+    """TAC65-03: Shapes v2 steps with placeholder dates; catenaccio comes to Italy first (countryFrom)."""
+    data = json.loads((ROOT / FILE).read_text(encoding="utf-8"))
+    gates = {"fourTwoFour": ("FOUR_TWO_FOUR", 1958), "fourThreeThree": ("FOUR_THREE_THREE", 1958),
+             "fourFourTwo": ("FOUR_FOUR_TWO", 1966), "catenaccio": ("CATENACCIO", 1967)}
+    for sid, (shape, season) in gates.items():
+        p = step(data, "shape", sid)
+        assert p["shape"] == shape and p["fromSeason"] == season and p["gateKey"].startswith("tac_why_"), sid
+    assert step(data, "shape", "catenaccio")["countryFrom"] == {"italy": 1960}
+
+
+def test_a_bad_country_from_is_an_error(pack):
+    errors = edit(pack, lambda d: step(d, "shape", "catenaccio").update(countryFrom={"atlantis": 1960}))
+    assert any("`countryFrom` `atlantis` is not a country id" in e for e in errors)
+    errors = edit(pack, lambda d: step(d, "shape", "catenaccio").update(countryFrom={"italy": 1700}))
+    assert any("`countryFrom.italy` must be a season start year" in e for e in errors)
+    errors = edit(pack, lambda d: step(d, "shape", "twoThreeFive").update(countryFrom={"italy": 1960}))
+    assert any("cannot be era-gated" in e for e in errors)

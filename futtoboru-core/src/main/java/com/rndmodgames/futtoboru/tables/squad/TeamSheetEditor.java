@@ -418,7 +418,7 @@ public class TeamSheetEditor extends VisTable {
             }
         }
         rest.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
-                : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
+                : p.getPosition().displayOrder()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         VisTable restRows = new VisTable(true);
         for (Player p : rest) {
             restRows.add(com.rndmodgames.futtoboru.ui.FillerMark.beside( // FILLER-MARK
@@ -795,6 +795,7 @@ public class TeamSheetEditor extends VisTable {
         box.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
                 shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay.atStartOfDay())
                         : 1888,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.countryOf(game, sheet.getClubId()),
                 com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game), sheet.getShape()));
         box.setSelected(sheet.getShape());
         UiTooltips.tip(box, sheet.getShape().tipKey());

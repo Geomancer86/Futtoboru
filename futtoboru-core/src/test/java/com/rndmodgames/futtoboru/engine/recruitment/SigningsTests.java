@@ -142,7 +142,7 @@ class SigningsTests extends BaseTest {
         person.setBirthDate(LocalDateTime.of(1864, 3, 1, 0, 0));
         person.setCurrentClubId(club.getId());
         p.setPerson(person);
-        p.setPosition(Position.values()[club.getPlayers().size() % Position.values().length]);
+        p.setPosition(Position.values()[club.getPlayers().size() % (Position.LEFT_WING.ordinal() + 1)]); // the 2-3-5 places
         club.getPlayers().add(p);
         PlayerContract c = new PlayerContract(p.getId(), club.getId(), ContractType.PROFESSIONAL);
         c.setId(g.getIdAllocator().nextId());
