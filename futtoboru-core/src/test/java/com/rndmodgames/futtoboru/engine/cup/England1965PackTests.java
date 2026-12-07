@@ -105,7 +105,9 @@ class England1965PackTests {
         assertNull(s.entryToken(null, null, false), "a non-League club starts in the qualifying rounds");
         assertEquals(4, s.qualifyingRounds());
         List<String> fa = participants("fa-cup-1965-66");
-        assertEquals(124, fa.size(), "44 + 48 League clubs and 32 non-League clubs of the rounds proper");
+        // FA-QUAL65: 124 -> 252, the 128 generated non-League clubs of the qualifying rounds joined the edition
+        assertEquals(252, fa.size(), "44 + 48 League clubs, 32 staged non-League clubs and 128 generated qualifiers");
+        assertEquals(128, fa.stream().filter(c -> c.startsWith("nl65-")).count());
         assertTrue(fa.contains("new-brompton"), "Gillingham is the League's new-brompton");
     }
 

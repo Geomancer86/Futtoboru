@@ -992,8 +992,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                 names_ |= {r.get("name") for r in _read(p_ / "clubs.json") or []
                            if isinstance(r, dict) and not str(r.get("id", "")).startswith("nl65-")}
         have_club = {r["id"] for r in added["club"]}
-        added["club"] += [c for c in fa_qualifying.apply(season_rec, league_clubs(season_rec, comps_), names_)
-                          if c["id"] not in have_club]
+        _EXTRA_CLUBS[:] = fa_qualifying.apply(season_rec, league_clubs(season_rec, comps_), names_)
+        added["club"] += [c for c in _EXTRA_CLUBS if c["id"] not in have_club]
 
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []
@@ -1407,6 +1407,7 @@ def _name_pool(country: str, season_year: int = 1888):
 
 
 _POOL = fill_squad.name_pool
+_EXTRA_CLUBS = []  # FA-QUAL65: the generated club records of the build in hand (fill_squad reads a club record)
 fill_squad.name_pool = _name_pool
 
 
@@ -1416,7 +1417,7 @@ def _fill(sq: dict, season: str, to: int, staging: Path, taken: set) -> dict:
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         _write(t / "seasons" / season / "squads.json", [sq])
-        _write(t / "clubs.json", _read(staging / "clubs.json") or [])
+        _write(t / "clubs.json", (_read(staging / "clubs.json") or []) + list(_EXTRA_CLUBS))  # FA-QUAL65: + generated
         _write(t / "people.json", [{"id": i} for i in sorted(taken)])
         return fill_squad.fill(sq["club"], season, to, FILL_SEED, staging=t)
 
