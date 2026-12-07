@@ -9,11 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-LOADING (producer 1965 sheet bug 2: splash progress, no UI-thread freeze at season pick) (WS lane) | WORKSTATION | `ws/FIX-LOADING` | 2026-12-07 |
 | ER66-06c / ECO65-PH2 / FIX-POOL-1865 + ARG-NAMEPOOL-91 / FIX-ARG65-POOLS / WAGE-NOCAP (research PM slots) | WORKSTATION | `ws/ER66-06c`, `ws/ECO65-PH2`, `ws/FIX-POOL-1865`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
 | FIX-ROLL-TABLE (D31: First Division 1966-67 final table not stored at the rollover, found by FIX-LONG1) (WS lane) | WORKSTATION | `ws/FIX-ROLL-TABLE` | 2026-12-07 |
 | FIX-HISTORY / FIX-TREAT65 / FIX-LANG-SELECT (WS) · FIX-ARG65-POOLS (research PM slot) · next: FIX-LOADING, WORLD-AIONLY (producer Argentina 1965 sheet, D31) | WORKSTATION | `ws/FIX-HISTORY`, `ws/FIX-TREAT65`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
 | FIX-START-LEAGUES (CRITICAL D31: Argentina 1965 has no leagues until 17 Apr) / FIX-ARG65-WORLD (Argentina 1965 + British countries ticked brings 1888 core clubs, empty FA Cup) (WS lanes) | WORKSTATION | `ws/FIX-START-LEAGUES`, `ws/FIX-ARG65-WORLD` | 2026-12-07 |
-| FIX-LONG1 (D31: Long #1 red - player clubless after 1966-67 in Season1965TwoSeasonBotTest; null-safe long reports; empty soak seeds) (WS lane) | WORKSTATION | `ws/FIX-LONG1` | 2026-12-07 |
 | ER66-07 (re-election vote, shown) / ER66-08 (Third Lanark folds 1967; AI folds, player rescues) / ER66-09 (penalty shoot-out 1970-71, instant + ECS) (WS lanes) | WORKSTATION | `ws/ER66-07`, `ws/ER66-08`, `ws/ER66-09` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
