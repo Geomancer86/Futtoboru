@@ -38,7 +38,13 @@ OCCUPATION_CATEGORIES = {"TEXTILE", "RAILWAY", "MINING", "CONSTRUCTION", "FACTOR
 COMPETITION_TYPES = {"LEAGUE", "CUP"}
 # E-01: the slots of the 1888 2-3-5 (DATA_MODEL.md "Positions and dribbling"); a squad entry's position this season
 POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right", "centre-forward", "inside-left",
-             "left-wing", "forward"}
+             "left-wing", "forward",
+             # TAC65-01 Positions v2 (data/Position): centre-half, sweeper, wing-half, striker
+             "centre-half", "libero", "wing-half", "striker"}
+# TAC65-01: staged words Position.fromDataId reads (aliases; same list as Position.aliasWords, GameData ENUMS)
+POSITION_ALIASES = {"defender", "fullback", "midfielder", "halfback", "inside-forward", "centre-back",
+                    "centre-half-back"}
+POSITIONS |= POSITION_ALIASES
 # POS-91: `forward` = the source names the line only (a forward, no slot); the game gives him a free forward slot of
 # his squad (GameData.squadPositions; same list there)
 # where a position comes from: the slot named in docs/data/history/PLAYERS_1888-89.md, only the line named there
@@ -3668,11 +3674,11 @@ BRAIN_PLANS = {"receive-turn-pass", "one-two", "channel-run-cross", "carry-cutba
 BRAIN_LINES = ["GOAL", "BACK", "HALF", "FORWARD"]
 BRAIN_STYLES = ["dribbling", "combination"]
 BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
-                   "INSIDE_LEFT", "LEFT_WING"]
+                   "INSIDE_LEFT", "LEFT_WING", "CENTRE_HALF", "SWEEPER", "WING_HALF", "STRIKER"]
 
 
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
-                    "INSIDE_LEFT", "LEFT_WING")
+                    "INSIDE_LEFT", "LEFT_WING", "CENTRE_HALF", "SWEEPER", "WING_HALF", "STRIKER")
 TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M")
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")

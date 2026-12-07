@@ -172,6 +172,8 @@ public class GameData {
         }
         // POS-91: the source names the line only ("a forward"): squadPositions gives him a free forward slot
         positions.add(GameData.LINE_FORWARD);
+        // TAC65-01: the staged words Position.fromDataId reads (same list as tools/data/validate.py)
+        positions.addAll(com.rndmodgames.futtoboru.data.Position.aliasWords());
         ENUMS.put("position", positions);
         // H-05: what kind of body a club grew out of (same list as tools/data/validate.py)
         ENUMS.put("club_origin", new TreeSet<>(Arrays.asList("church", "cricket", "works", "school", "old-boys",
