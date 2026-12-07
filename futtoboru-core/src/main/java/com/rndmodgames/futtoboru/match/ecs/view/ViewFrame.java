@@ -56,6 +56,7 @@ public final class ViewFrame implements FrameContext {
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
+    private boolean floodlit;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
     private String place;
@@ -266,6 +267,15 @@ public final class ViewFrame implements FrameContext {
         this.kickOff = kickOff;
         this.latitude = latitude;
         this.longitude = longitude;
+    }
+
+    /** VIEW-NIGHT: the ground has floodlight pylons (the flag); false keeps the plain daylight view. */
+    public boolean floodlit() {
+        return floodlit;
+    }
+
+    public void setFloodlit(boolean floodlit) {
+        this.floodlit = floodlit;
     }
 
     /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
