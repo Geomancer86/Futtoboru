@@ -36,6 +36,9 @@ public class HypeClaim implements Serializable {
     /** the voice's key (an observer key, {@code paper:<country>}, {@code talk:<club id>}) and its kind */
     private String by;
     private String byKind;
+    /** RG-9: who the voice is as said ("Mr Smith") and its role ("trainer"); null for a paper, the town, old saves */
+    private String byName;
+    private String byRole;
     /** the club of the voice (own/rival staff, the town's talk); null for a paper */
     private Long clubId;
     /** the day it was raised and the season (first year) */
@@ -49,6 +52,8 @@ public class HypeClaim implements Serializable {
     private Double confidence;
     /** the day the talk died away (null while it lives) */
     private LocalDate fadedOn;
+    /** RG-9: the day the talk first grew loud (the paper prints it once); null until then */
+    private LocalDate grownOn;
     /** settled at 24 or on his peak (REGENS.md §5): the day, and whether he reached the man he was compared to */
     private boolean settled;
     private LocalDate settledOn;
@@ -114,6 +119,30 @@ public class HypeClaim implements Serializable {
 
     public void setByKind(String byKind) {
         this.byKind = byKind;
+    }
+
+    public String getByName() {
+        return byName;
+    }
+
+    public void setByName(String byName) {
+        this.byName = byName;
+    }
+
+    public String getByRole() {
+        return byRole;
+    }
+
+    public void setByRole(String byRole) {
+        this.byRole = byRole;
+    }
+
+    public LocalDate getGrownOn() {
+        return grownOn;
+    }
+
+    public void setGrownOn(LocalDate grownOn) {
+        this.grownOn = grownOn;
     }
 
     public Long getClubId() {
