@@ -110,6 +110,7 @@ class ScottishStartLayoutTest extends BaseTest {
                 assertNull(card.findActor("carry-on"), where + ": no carry-on from an English season");
 
                 card.fire(new ChangeListener.ChangeEvent());
+                screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
                 assertEquals(SEASON, screen.choices().season().getDataId(), where);
                 assertEquals("scotland", screen.choices().startingCountry().getDataId(), where + ": starts in Scotland");
 

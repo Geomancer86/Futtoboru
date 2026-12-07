@@ -139,6 +139,7 @@ class NewGame1965ScreenFlowTest extends BaseTest {
 
             Group card = screen.stage().getRoot().findActor("season:" + SEASON);
             card.fire(new ChangeListener.ChangeEvent());
+            screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
             assertEquals(SEASON, screen.choices().season().getDataId());
             assertEquals(SEASON, DatabaseLoader.getInstance().getStartSeason(), "the 1965 world is built");
             assertEquals("england", screen.choices().startingCountry().getDataId(), "starts in England");
@@ -220,6 +221,7 @@ class NewGame1965ScreenFlowTest extends BaseTest {
 
             Group card = screen.stage().getRoot().findActor("season:1965");
             card.fire(new ChangeListener.ChangeEvent());
+            screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
             assertEquals("1965", screen.choices().season().getDataId());
             assertEquals("1965", DatabaseLoader.getInstance().getStartSeason(), "the Argentine 1965 world is built");
             assertEquals("argentina", screen.choices().startingCountry().getDataId(), "starts in Argentina");

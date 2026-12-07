@@ -63,6 +63,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.ui.LoadingOverlay;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -246,6 +247,29 @@ public class NewCareerScreen implements Screen {
     }
 
     // ------------------------------------------------------------------ choices
+
+    /** FIX-LOADING: the tests' frames: runs a loading overlay on the stage (a season card's rebuild) to its end */
+    void finishLoading() {
+        for (int guard = 0; guard < 10_000 && stage.getRoot().findActor(LoadingOverlay.NAME) != null; guard++) {
+            stage.act(1 / 60f);
+        }
+    }
+
+    /**
+     * FIX-LOADING: {@link #pickSeason} for a click: a season the database is not built for shows "Building the world..."
+     * first and rebuilds in steps (a freeze with no feedback before); {@code after} runs once the season is picked.
+     */
+    private void pickSeasonLoading(Season season, Runnable after) {
+        if (!builder.needsRebuild(season)) {
+            pickSeason(season);
+            after.run();
+            return;
+        }
+        LoadingOverlay.run(stage, skin, "load_building_world", builder.useSeasonSteps(season), () -> {
+            pickSeason(season);
+            after.run();
+        });
+    }
 
     /** a season: its countries with clubs are all selected (as the old countries screen ticked them) */
     private void pickSeason(Season season) {
@@ -437,9 +461,10 @@ public class NewCareerScreen implements Screen {
         for (SeasonOption option : seasons) {
             Button card = card(option.season(), () -> {
                 if (option.season() != choices.season()) {
-                    pickSeason(option.season()); // a new season: its countries again
+                    pickSeasonLoading(option.season(), this::refresh); // a new season: its countries again
+                } else {
+                    refresh();
                 }
-                refresh();
             });
             card.top().left();
             card.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its card
@@ -1353,7 +1378,7 @@ public class NewCareerScreen implements Screen {
     void pickSeasonAt(int index) {
         SeasonOption option = seasons.get(index);
         if (option.season() != choices.season()) {
-            pickSeason(option.season());
+            pickSeason(option.season()); // at once: the tests' hook (the cards show the loading overlay)
         }
     }
 
@@ -1402,9 +1427,16 @@ public class NewCareerScreen implements Screen {
 
     /** CARRY-89b: "Fresh start" on a season card: the season picked (its world built), then the next step */
     void freshStartAt(int index) {
-        pickSeasonAt(index);
-        refresh();
-        next();
+        SeasonOption option = seasons.get(index);
+        Runnable go = () -> {
+            refresh();
+            next();
+        };
+        if (option.season() != choices.season()) {
+            pickSeasonLoading(option.season(), go);
+        } else {
+            go.run();
+        }
     }
 
     /** CARRY-89b: "Carry on my career" on a season card: the save picker for the season before opens */
@@ -2009,6 +2041,7 @@ public class NewCareerScreen implements Screen {
 
     /** builds this step now with the new-manager form open (the headless layout test; no posted rebuild) */
     void buildStepNow(int index, boolean newManager) {
+        finishLoading();
         step = index;
         reached = Math.max(reached, index);
         creatingManager = newManager;

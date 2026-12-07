@@ -39,6 +39,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.system.CrashGuard;
 import com.rndmodgames.futtoboru.system.CrashReport;
+import com.rndmodgames.futtoboru.system.LoadProgress;
 import com.rndmodgames.futtoboru.system.Log;
 
 /**
@@ -314,16 +315,28 @@ public class Futtoboru extends Game {
          * Preload the Database
          */
         DatabaseLoader.setRandom(random.fork("database"));
-        DatabaseLoader.getInstance();
 
         // Script Manager, Person Generator, Authority Manager and Game Engine
-        createEngine();
-
         // U-20b: the splash (wordmark fade, skippable) then the main menu
-        // NOTE: this fails during unit tests because "com.badlogic.gdx.Gdx.gl" is null
+        // FIX-LOADING: with a window the splash comes first and builds the database in steps, a time budget per frame,
+        // with a progress bar; NOTE: without one ("com.badlogic.gdx.Gdx.gl" is null: unit tests) it loads at once
         if (com.badlogic.gdx.Gdx.gl != null) {
+            startupLoad = DatabaseLoader.loadSteps().add("load_step_engine", this::createEngine);
             changeScreen(SPLASH_SCREEN);
+        } else {
+            DatabaseLoader.getInstance();
+            createEngine();
         }
+    }
+
+    /** FIX-LOADING: what the splash still has to load (the database, the engine managers); null when nothing. */
+    private LoadProgress startupLoad;
+
+    /** FIX-LOADING: the splash's load steps, handed over once (null = already loaded or no window) */
+    public LoadProgress takeStartupLoad() {
+        LoadProgress steps = startupLoad;
+        startupLoad = null;
+        return steps;
     }
     
     /** The engine managers of a game: none of them keeps anything of a previous game. */
@@ -345,8 +358,35 @@ public class Futtoboru extends Game {
      * game gets a fresh seed unless one is forced ({@link #reseedForNewGame()}).
      */
     public void prepareNewGame() {
-        DatabaseLoader.chooseStartSeason(null); // START-89: New Game opens on the default start season
-        prepareNewGame(null);
+        newGameSteps(null, true, null).runAll();
+    }
+
+    /**
+     * FIX-LOADING: {@link #prepareNewGame} as steps (the new world, the database, the engine managers) that a loading
+     * overlay runs a time budget per frame. {@code chooseSeason}: also pick {@code startSeason} (null = the default).
+     */
+    public LoadProgress newGameSteps(Long worldSeed, boolean chooseSeason, String startSeason) {
+        LoadProgress steps = new LoadProgress();
+        steps.add("load_step_world", () -> {
+            if (chooseSeason) {
+                DatabaseLoader.chooseStartSeason(startSeason); // START-89: New Game opens on the default start season
+            }
+            Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game: rebuilding the database from game data");
+            awaitAutosave();
+            session.setGame(null);
+            com.rndmodgames.futtoboru.engine.era.EraRules.useGame(null);
+            if (worldSeed != null) {
+                setSeed(worldSeed);
+                Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game seed " + worldSeed + " (chosen)");
+            } else {
+                reseedForNewGame();
+            }
+            DatabaseLoader.setRandom(random.fork("database"));
+        });
+        // the loader's steps read the season and the random source when they run, not now
+        steps.addAll(DatabaseLoader.loadSteps());
+        steps.add("load_step_engine", this::createEngine);
+        return steps;
     }
 
     /**
@@ -354,8 +394,7 @@ public class Futtoboru extends Game {
      * {@code startSeasons} id; null = the default), as New Game's season step picks it.
      */
     public void prepareNewGame(Long worldSeed, String startSeason) {
-        DatabaseLoader.chooseStartSeason(startSeason);
-        prepareNewGame(worldSeed);
+        newGameSteps(worldSeed, true, startSeason).runAll();
     }
 
     /**
@@ -364,19 +403,7 @@ public class Futtoboru extends Game {
      * make the same world.
      */
     public void prepareNewGame(Long worldSeed) {
-        Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game: rebuilding the database from game data");
-        awaitAutosave();
-        session.setGame(null);
-        com.rndmodgames.futtoboru.engine.era.EraRules.useGame(null);
-        if (worldSeed != null) {
-            setSeed(worldSeed);
-            Log.info(Log.SYSTEM_INIT, "Futtoboru", "New game seed " + worldSeed + " (chosen)");
-        } else {
-            reseedForNewGame();
-        }
-        DatabaseLoader.setRandom(random.fork("database"));
-        DatabaseLoader.rebuild();
-        createEngine();
+        newGameSteps(worldSeed, false, null).runAll();
     }
 
     /**
