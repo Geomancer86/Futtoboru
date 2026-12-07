@@ -1157,7 +1157,9 @@ public final class NewCareerBuilder {
         }
         Map<String, String> world = new java.util.TreeMap<>(played.getWorld());
 
-        // the save's season is played out first, on the database it was built from
+        // the save's season is played out first, on the database it was built from (FIX-CARRYOVER: the men the
+        // committee engages on the way, a squad left short at the rollover, are told apart in the result)
+        java.util.Set<Person> savedMen = CareerCarryOver.menOf(club);
         if (CareerCarryOver.needsSeasonEnd(played, targetStart)) {
             try {
                 CareerCarryOver.finishSeason(app, played);
@@ -1224,6 +1226,7 @@ public final class NewCareerBuilder {
         } catch (IllegalArgumentException e) {
             throw new CarryOnException(CARRY_ERROR_CLUB_MISSING, clubName, e.getMessage());
         }
+        result = result.withSeasonEndSignings(CareerCarryOver.joinedSince(savedMen, result.club()));
         // the secretary's background and countries are this world's objects
         owner.setPrimaryProfession(profession);
         owner.setCurrentCountry(starting);
