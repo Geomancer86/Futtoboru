@@ -321,7 +321,7 @@ class GameDataTests {
         GameData.Source base = SeasonPackFixture.coreOnly(); // START-89: core only
         String squads = base.read("core/seasons/1888-89/squads.json")
                 .replace("\"fred-dewhurst-1863\": { \"position\": \"inside-right\"",
-                        "\"fred-dewhurst-1863\": { \"position\": \"striker\"")
+                        "\"fred-dewhurst-1863\": { \"position\": \"wizard\"")
                 .replace("\"jack-edwards-1867\": {", "\"someone-else-1860\": {")
                 .replaceAll("(?<k>\"archie-hunter-1859\": \\{\\s*\"value\": )18,", "${k}30,"); // the dribbling entry only, not footballIq values
         GameData data = GameData.load(new GameData.Source() {
