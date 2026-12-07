@@ -8,6 +8,9 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
+import com.rndmodgames.futtoboru.match.ecs.scene.SceneResult;
 
 /**
  * TS-01 (RECRUITMENT_AND_TRIALS.md §5.4b): the practice game of a trial day, small sides of our own men and the
@@ -44,6 +47,73 @@ final class PracticeGame {
         }
         squad.sort(Comparator.comparing(Player::getId));
         return squad.size() > OUR_MEN ? new ArrayList<>(squad.subList(0, OUR_MEN)) : squad;
+    }
+
+    /** FU-PRACTICEWATCH: the trialist's place in a watched game: side B (away), slot 0 (he stands first on his side). */
+    static final int WATCHED_REF = MatchEvent.ref(1, 0);
+
+    /**
+     * FU-PRACTICEWATCH: what a watched game (the {@code PRACTICE_GAME} scene) gave, counted the way {@link #play} counts
+     * the cheap one so both reports compare: he was in the play on each pass, shot or charge of his, read it when he
+     * won the ball or met a pass meant for the other side, passed (found a man or not), shot and scored, and went in
+     * for the ball (a charge by or on him, won when he charged fairly or took the ball). His side is side B.
+     * Pure on the events.
+     */
+    static Result read(SceneResult scene) {
+        int ref = WATCHED_REF;
+        int involved = 0;
+        int reads = 0;
+        int passes = 0;
+        int passesOk = 0;
+        int shots = 0;
+        int goals = 0;
+        int duels = 0;
+        int duelsWon = 0;
+        int ourGoals = 0;
+        int theirGoals = 0;
+        for (MatchEvent e : scene.events()) {
+            boolean mine = e.actor() == ref;
+            switch (e.type()) {
+                case PASS -> {
+                    if (mine) {
+                        involved++;
+                        passes++;
+                        passesOk += (e.data() & MatchEvent.PASS_FOUND) != 0 ? 1 : 0;
+                    } else if (e.other() == ref && e.side() == Team.HOME) {
+                        reads++; // a pass of the other side that came to him
+                    }
+                }
+                case SHOT -> {
+                    if (mine) {
+                        involved++;
+                        shots++;
+                    }
+                }
+                case GOAL -> {
+                    boolean ours = e.side() == Team.AWAY;
+                    if (ours) {
+                        ourGoals++;
+                    } else {
+                        theirGoals++;
+                    }
+                    if (mine && ours && !e.ownGoal()) {
+                        goals++;
+                    }
+                }
+                case CHARGE -> {
+                    if (mine || e.other() == ref) {
+                        involved++;
+                        duels++;
+                        duelsWon += mine && e.data() != MatchEvent.CHARGE_FORBIDDEN ? 1 : 0;
+                        reads += mine && e.data() == MatchEvent.BALL_WON ? 1 : 0;
+                    }
+                }
+                default -> {
+                }
+            }
+        }
+        return new Result(involved, Math.min(reads, involved), passes, passesOk, shots, goals, duels, duelsWon,
+                ourGoals, theirGoals);
     }
 
     static boolean attacker(Player man) {

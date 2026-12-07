@@ -166,6 +166,53 @@ class TrialDayLayoutTest extends ScreenHarness {
     }
 
     @Test
+    void thePracticeGameCanBeHeldAndWatchedAtEverySize() {
+        com.rndmodgames.futtoboru.data.Player man =
+                CandidatePools.inRegion(save, CandidatePools.regionOf(mine).dataId()).get(0).getPlayer();
+        for (float[] size : new float[][] { SIZES[0], SIZES[1] }) {
+            save.getTrialDays().clear();
+            launched.clear();
+            Stage stage = stage();
+            try {
+                String where = where("trialday game watch", size);
+                com.kotcrab.vis.ui.widget.VisTable[] cell = new com.kotcrab.vis.ui.widget.VisTable[1];
+                Runnable[] rebuild = new Runnable[1];
+                rebuild[0] = () -> {
+                    if (cell[0] != null) {
+                        cell[0].remove();
+                    }
+                    cell[0] = TrialDayControl.build(s -> launched.add(s), RandomSource.seeded(9L), save, mine, man,
+                            today, () -> rebuild[0].run());
+                    place(stage, size, cell[0]);
+                };
+                rebuild[0].run();
+                press(buttonLabelled(cell[0], LanguageModLoader.getValue("trialday_button")));
+                TextButton watch = buttonLabelled(stage.getRoot(), LanguageModLoader.getValue("trialday_game_watch"));
+                assertNotNull(watch, where + ": the game can be held and watched");
+                for (String key : new String[] { "trialday_watch", "trialday_read", "trialday_game", "cancel" }) {
+                    TextButton other = buttonLabelled(stage.getRoot(), LanguageModLoader.getValue(key));
+                    assertNotNull(other, where + ": " + key);
+                    assertTrue(other.localToStageCoordinates(new com.badlogic.gdx.math.Vector2()).x >= 0
+                            && other.localToStageCoordinates(new com.badlogic.gdx.math.Vector2()).x + other.getWidth()
+                                    <= stage.getWidth(), where + ": " + key + " is on screen");
+                }
+                com.badlogic.gdx.math.Vector2 at = watch.localToStageCoordinates(new com.badlogic.gdx.math.Vector2());
+                assertTrue(at.x >= 0 && at.x + watch.getWidth() <= stage.getWidth(), where + ": on screen");
+                press(watch);
+                settle(stage);
+                assertEquals(1, launched.size(), where + ": the viewer opens on the game");
+                assertTrue(launched.get(0).day().isGame(), where);
+                assertEquals(1, launched.get(0).scenes().size(), where + ": one scene, the practice game");
+                assertNotNull(buttonLabelled(cell[0], LanguageModLoader.getValue("trialday_watch_again")),
+                        where + ": watch it again the same day");
+            } finally {
+                UiDialogs.closeOpen();
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
     void thePracticeGameIsOfferedFitsAndHoldsAGameDay() {
         for (float[] size : SIZES) {
             save.getTrialDays().clear();
