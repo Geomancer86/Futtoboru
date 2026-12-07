@@ -182,7 +182,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition(),
                 com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home()));
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
-        com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
+        com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year)
+                .withTuning(EraScoring.ecsTuning(date, // CAL65-FIX: the post-war scoring level (none before 1946)
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())));
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,
                 com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
     }

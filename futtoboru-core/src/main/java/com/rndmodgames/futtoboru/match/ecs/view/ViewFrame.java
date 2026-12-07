@@ -56,6 +56,7 @@ public final class ViewFrame implements FrameContext {
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
+    private boolean floodlit;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
     private String place;
@@ -77,6 +78,7 @@ public final class ViewFrame implements FrameContext {
     private final double[] tossEra = { 1, 0, 0 };
     private AtmosphereContext atmosphere;
     private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    private EraLook eraLook = EraLook.VICTORIAN;
     /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
     private boolean nets;
     private final GoalMoment moment = new GoalMoment();
@@ -268,6 +270,15 @@ public final class ViewFrame implements FrameContext {
         this.longitude = longitude;
     }
 
+    /** VIEW-NIGHT: the ground has floodlight pylons (the flag); false keeps the plain daylight view. */
+    public boolean floodlit() {
+        return floodlit;
+    }
+
+    public void setFloodlit(boolean floodlit) {
+        this.floodlit = floodlit;
+    }
+
     /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
     public String place() {
         return place;
@@ -434,6 +445,15 @@ public final class ViewFrame implements FrameContext {
      */
     public AtmosphereContext atmosphere() {
         return atmosphere;
+    }
+
+    /** VIEW-65: the look of the match's day (white ball, numbers, kit cut, stands); the 1888 look until set. */
+    public EraLook eraLook() {
+        return eraLook;
+    }
+
+    public void setEraLook(EraLook look) {
+        this.eraLook = look == null ? EraLook.VICTORIAN : look;
     }
 
     public AtmosphereEra atmosphereEra() {

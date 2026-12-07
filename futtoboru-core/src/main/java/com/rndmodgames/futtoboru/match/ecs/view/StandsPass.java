@@ -140,6 +140,60 @@ public class StandsPass extends EntitySystem implements DrawPass {
         }
     }
 
+    // ---- VIEW-65: the build of the ground by era (EraLook.Stands) ---------------------------------------------------
+
+    private EraLook.Stands build() {
+        return view.eraLook().stands();
+    }
+
+    /** Earth bank, or the grey of concrete terracing. */
+    private int bank() {
+        return switch (build()) {
+            case TIMBER -> EARTH;
+            case CONCRETE -> ArtMath.STONE;
+            case MODERN -> ArtMath.STONE_HI;
+        };
+    }
+
+    /** Timber boards, or concrete and brick walls. */
+    private int boards() {
+        return switch (build()) {
+            case TIMBER -> BOARDS;
+            case CONCRETE -> ArtMath.BRICK;
+            case MODERN -> ArtMath.STONE;
+        };
+    }
+
+    /** Timber posts, or steel columns. */
+    private int posts() {
+        return build() == EraLook.Stands.TIMBER ? TIMBER : ArtMath.SLATE;
+    }
+
+    /** The eave board: timber boards, then a white cantilever fascia. */
+    private int fascia() {
+        return build() == EraLook.Stands.MODERN ? ArtMath.WHITE : boards();
+    }
+
+    /** A cantilever roof stands on no posts in front of the people. */
+    private boolean cantilever(GroundStands.Section s) {
+        return build() == EraLook.Stands.MODERN && (s.covered || s.kind == GroundStands.Kind.PAVILION);
+    }
+
+    /** Crush barriers across a concrete bank: three rails, a metre above the steps. */
+    private void barriers(double x0, double x1, double yFront, double yBack) {
+        if (build() == EraLook.Stands.TIMBER) {
+            return;
+        }
+        ViewColors.set(batch, ArtMath.SLATE_HI, 1f);
+        for (int i = 1; i <= 3; i++) {
+            double t = i / 4.0;
+            double y = yFront + (yBack - yFront) * t;
+            double l = cam.screenX(x0, y);
+            double r = cam.screenX(x1, y);
+            rect(l, cam.screenY(y, BANK_TOP_M * t + RAIL_M), r - l, 1);
+        }
+    }
+
     // ---- far touchline ---------------------------------------------------------------------------------------------
 
     private void far(GroundStands.Section s, PitchGeometry pitch) {
@@ -160,8 +214,9 @@ public class StandsPass extends EntitySystem implements DrawPass {
             return;
         }
         if (s.kind == GroundStands.Kind.BANK) {
-            ViewColors.set(batch, EARTH, 1f);
+            ViewColors.set(batch, bank(), 1f);
             slope(x0, x1, yFront, 0, yBack, BANK_TOP_M);
+            barriers(x0, x1, yFront, yBack);
             return;
         }
         boolean pavilion = s.kind == GroundStands.Kind.PAVILION;
@@ -176,9 +231,9 @@ public class StandsPass extends EntitySystem implements DrawPass {
                 slope(x0, x1, yBack, VERANDAH_M + 0.2, yFront, eave);
                 return;
             }
-            ViewColors.set(batch, s.covered ? SHADE : BOARDS, 1f);
+            ViewColors.set(batch, s.covered ? SHADE : boards(), 1f);
             wall(x0, x1, yBack, 0, top);
-            ViewColors.set(batch, BOARDS, 1f);
+            ViewColors.set(batch, boards(), 1f);
             side(x0, yFront, yBack, s.covered ? eave : RAIL_M, top);
             side(x1, yFront, yBack, s.covered ? eave : RAIL_M, top);
             if (s.covered) {
@@ -191,14 +246,14 @@ public class StandsPass extends EntitySystem implements DrawPass {
         }
         // front: posts (to the eave when covered, to the rail when open), the rail, the eave board
         double postTop = s.covered || pavilion ? eave : RAIL_M + 0.15;
-        ViewColors.set(batch, TIMBER, 1f);
+        ViewColors.set(batch, posts(), 1f);
         int posts = Math.max(1, (int) Math.round((x1 - x0) / POST_STEP_M));
-        for (int i = 0; i <= posts; i++) {
+        for (int i = 0; i <= posts && !cantilever(s); i++) {
             post(x0 + (x1 - x0) * i / posts, yFront, postTop);
         }
         wall(x0, x1, yFront, RAIL_M - 0.1, RAIL_M);
         if (s.covered || pavilion) {
-            ViewColors.set(batch, BOARDS, 1f);
+            ViewColors.set(batch, fascia(), 1f);
             wall(x0, x1, yFront, eave - 0.25, eave);
         }
     }
@@ -220,7 +275,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
             double r = cam.screenX(mid + w, y);
             rect(l, s0 + i, r - l, 1);
         }
-        ViewColors.set(batch, BOARDS, 1f);
+        ViewColors.set(batch, boards(), 1f);
         wall(x0, x1, y, PAVILION_WALL_M - 0.2, PAVILION_WALL_M);
         ViewColors.set(batch, DOOR, 1f);
         wall(mid - 0.6, mid + 0.6, y, 0, 2.2);
@@ -251,7 +306,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
             return;
         }
         if (s.kind == GroundStands.Kind.BANK) {
-            ViewColors.set(batch, EARTH, 1f);
+            ViewColors.set(batch, bank(), 1f);
             endSlices(front, back, y0, y1, BANK_TOP_M * 0.5);
             return;
         }
@@ -261,7 +316,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
         double top = pavilion ? PAVILION_WALL_M
                 : s.covered ? (grand ? GRAND_BACK_M : STAND_BACK_M) : (grand ? OPEN_GRAND_BACK_M : OPEN_STAND_BACK_M);
         if (slot == BACK) {
-            ViewColors.set(batch, pavilion ? WALL : s.covered ? SHADE : BOARDS, 1f);
+            ViewColors.set(batch, pavilion ? WALL : s.covered ? SHADE : boards(), 1f);
             endWall(back, y0, y1, 0, top);
             if (s.covered || pavilion) {
                 ViewColors.set(batch, pavilion ? TILES : ROOF, 1f);
@@ -270,9 +325,9 @@ public class StandsPass extends EntitySystem implements DrawPass {
             return;
         }
         double postTop = s.covered || pavilion ? eave : RAIL_M + 0.15;
-        ViewColors.set(batch, TIMBER, 1f);
+        ViewColors.set(batch, posts(), 1f);
         int posts = Math.max(1, (int) Math.round((y1 - y0) / POST_STEP_M));
-        for (int i = posts; i >= 0; i--) {
+        for (int i = posts; i >= 0 && !cantilever(s); i--) {
             post(front, y0 + (y1 - y0) * i / posts, postTop);
         }
         endWall(front, y0, y1, RAIL_M - 0.1, RAIL_M);
@@ -287,7 +342,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
         if (cam.screenX(x1, y) < 0 || cam.screenX(x0, y) > cam.orthoWidth()) {
             return;
         }
-        ViewColors.set(batch, TIMBER, 1f);
+        ViewColors.set(batch, posts(), 1f);
         int posts = Math.max(1, (int) Math.round((x1 - x0) / POST_STEP_M));
         for (int i = 0; i <= posts; i++) {
             post(x0 + (x1 - x0) * i / posts, y, RAIL_M + 0.3);

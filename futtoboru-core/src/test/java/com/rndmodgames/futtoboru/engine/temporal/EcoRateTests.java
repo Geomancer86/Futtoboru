@@ -119,10 +119,10 @@ class EcoRateTests extends BaseTest {
         LocalDate day = LocalDate.of(1965, 10, 2);
         match.setMatchDateTime(day.atTime(15, 0));
         BigDecimal sale = new MatchScheduler(application).ticketPrice(home, match);
-        assertEquals(0, new BigDecimal("0.15").compareTo(sale), "3s from the table");
+        assertEquals(0, new BigDecimal("0.2").compareTo(sale), "the club's own 4s, above the 3s minimum (FIX-GATE65)");
         ClubEconomy economy = ClubEconomies.of(world.game, home, day);
         BigDecimal standing = ClubEconomy.pounds(GatePrice.matchPence(home, economy, match));
-        assertNotEquals(0, standing.compareTo(sale), "the 1888 standing price is not the sale price");
+        assertEquals(0, standing.compareTo(sale), "FIX-GATE65: the club's own 4s is the sale price");
         assertEquals(0, sale.compareTo(GatePrice.salePounds(home, economy, match, day)));
 
         ExpectedGate gate = GateBook.forecast(world.game, match, day);

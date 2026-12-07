@@ -56,7 +56,7 @@ public class StaffScreenTable extends VisTable {
                 .row();
         if (club == null) {
             content.add(Cards.prose(LanguageModLoader.getValue("staff_overview_none"), "text.secondary")).padLeft(pad)
-                    .width(UiTheme.size("text.wrap")).row();
+                    .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             return;
         }
         content.add(Cards.prose(LanguageModLoader.format("staff_overview_intro", club.getName()), "text.secondary"))

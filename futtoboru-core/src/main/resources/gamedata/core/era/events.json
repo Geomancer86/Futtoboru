@@ -821,7 +821,7 @@
   },
   {
     "id": "ifab-1897-eleven-players",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "ifab",
     "announced": "1897-06-01",
     "effective": "1897-09-01",

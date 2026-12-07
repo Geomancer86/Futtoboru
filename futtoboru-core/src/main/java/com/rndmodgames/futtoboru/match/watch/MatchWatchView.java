@@ -402,6 +402,16 @@ public final class MatchWatchView {
         frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(),
                 groundPlace != null ? groundPlace.lat() : GroundPlaces.latitude(homeClub.getDataId()),
                 groundPlace != null ? groundPlace.lon() : GroundPlaces.longitude(homeClub.getDataId()));
+        // VIEW-NIGHT: the pylons stand on a ground with the floodlight works built (ECO-14) once the country allows
+        // lights; a neutral ground has none. An evening kick-off without lights is a schedule bug: report, never draw.
+        java.time.LocalDateTime when = fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime();
+        boolean lit = !com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)
+                && com.rndmodgames.futtoboru.match.ecs.view.NightLight.groundLit(homeClub, when);
+        frame.setFloodlit(lit);
+        if (com.rndmodgames.futtoboru.match.ecs.view.NightLight.unlitNightMatch(when, frame.latitude(), frame.longitude(), lit)) {
+            Log.warn(Log.UI_MATCH, "MatchWatchView", "VIEW-NIGHT: night kick-off " + when + " at " + homeClub.getName()
+                    + " with no floodlights: a schedule bug, drawn as plain dusk");
+        }
         frame.setPlace(homeClub.getDataId()); // C-11 / E-07: the town's smoke level (view only)
         // WEAR-01: the pitch's wear at kick-off, from the ground's turf state (view only: the sim's patches are unchanged)
         if (!com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match) && homeClub.getStadium() != null
@@ -1808,6 +1818,9 @@ public final class MatchWatchView {
         var ctx = com.rndmodgames.futtoboru.match.ecs.view.AtmosphereContext.of(match, homeClub.getDataId(), "england",
                 view.crowdCapacity(), lastRound);
         viewer.setAtmosphere(ctx, data.atmosphere());
+        // VIEW-65: white ball, numbers, kit cut and stands of the match's day
+        viewer.setEraLook(com.rndmodgames.futtoboru.match.ecs.view.EraLook.of(ctx.day(), data.era(),
+                match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH));
     }
 
     static int lastRoundOf(com.rndmodgames.futtoboru.system.SaveGame game, Match match) {

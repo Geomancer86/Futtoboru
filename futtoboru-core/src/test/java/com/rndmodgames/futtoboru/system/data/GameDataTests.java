@@ -43,8 +43,8 @@ class GameDataTests {
         assertEquals(10, data.continental().get("european-cup").editions().size());
         assertEquals("uefa", data.continentalOrganiser("european-cup").id());
         assertEquals("conmebol", data.continentalOrganiser("copa-libertadores").id());
-        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1896-97", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1965-66", "season-1893", "season-1891", "season-1965"),
-                data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19, C2-18a
+        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1896-97", "season-1897-98", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1965-66", "season-1893", "season-1891", "season-1965"),
+                data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19, C2-18a, PACK-96, PACK-97
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
         // + PACK-89: the 19 league-less Scottish clubs of 1890-91 (11 moved in from the season packs, numbers kept)
         assertEquals(65, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only

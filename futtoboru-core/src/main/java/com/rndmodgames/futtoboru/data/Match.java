@@ -623,6 +623,11 @@ public class Match implements Serializable {
                 : java.util.Collections.emptyList();
     }
 
+    /** SUB-INSTANT-STOP: forgets the substitutions (a match applied again from its stage, the interval or a stop). */
+    public void clearSubstitutions() {
+        substitutions = null;
+    }
+
     /** SUB-01: records a substitution (the list is created on the first, so a match with none saves nothing new). */
     public void addSubstitution(Substitution substitution) {
         if (substitution == null) {

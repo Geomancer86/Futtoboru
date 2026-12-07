@@ -26,6 +26,8 @@ public class TrialDay implements Serializable {
     private float minutes;
     /** the trainer's report, one line per scene */
     private List<String> report = new ArrayList<>();
+    /** TS-01: "DRILLS" or "GAME" (a practice game, resolved without scenes); null in older saves = drills */
+    private String kind;
 
     public TrialDay() {
     }
@@ -80,5 +82,17 @@ public class TrialDay implements Serializable {
             report = new ArrayList<>();
         }
         return report;
+    }
+
+    public boolean isGame() {
+        return "GAME".equals(kind);
+    }
+
+    public void setKind(String kind) {
+        this.kind = kind;
+    }
+
+    public String getKind() {
+        return kind == null ? "DRILLS" : kind;
     }
 }

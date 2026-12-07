@@ -93,6 +93,7 @@ public class PeriodWordsGuardTest {
             Map.entry("season_laws_subs_injury", "POL-06: laws page line only in a season with substitutes (1965 on)"),
             Map.entry("season_laws_subs_keeper", "POL-06: laws page line only in a season with keeper substitutes (Argentina 1959 on)"),
             Map.entry("chairman_letter_default_name", "MGR65-DESK: the chairman's letter goes only to a player on the manager rung"),
+            Map.entry("follow_ask_stops_tip", "SUB-INSTANT-STOP: the checkbox shows only on a day whose rule allows any substitute (1967-68 on)"),
             Map.entry("laws_subs_any", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),
             Map.entry("laws_subs_goalkeeper_injury", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),
             Map.entry("laws_subs_injury", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),

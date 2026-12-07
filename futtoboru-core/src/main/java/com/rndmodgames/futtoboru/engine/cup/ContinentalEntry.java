@@ -37,6 +37,12 @@ public final class ContinentalEntry {
     /** The UEFA cups in collision order (CONTINENTAL_CUPS 3.1): a club plays the first it qualifies for. */
     public static final List<String> UEFA = List.of("european-cup", "cup-winners-cup", "fairs-cup");
 
+    /** CONT-16a: the CONMEBOL cups a career plays (the Libertadores; its entry resolves apart from UEFA's). */
+    public static final List<String> CONMEBOL = List.of("copa-libertadores");
+
+    /** CONT-16a: each confederation's cups, entry resolved together within one list. */
+    public static final List<List<String>> FAMILIES = List.of(UEFA, CONMEBOL);
+
     /** What the graph reads, by data id and season key (a save's finished seasons, or history for a start season). */
     public interface History {
 

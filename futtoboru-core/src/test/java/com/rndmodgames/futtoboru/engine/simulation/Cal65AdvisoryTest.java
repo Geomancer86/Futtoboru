@@ -31,9 +31,6 @@ import com.rndmodgames.futtoboru.engine.injuries.MatchInjuries;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSelector;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
-import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
-import com.rndmodgames.futtoboru.match.ecs.EcsMatchResult;
-import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
@@ -51,7 +48,8 @@ class Cal65AdvisoryTest extends BaseTest {
 
     private static final long SEED = 1965L;
     private static final int INSTANT_REPEATS = 4;
-    private static final int ECS_CAP = 200;
+    /** ECS fixtures per league; {@code -Dcal65.ecsCap=0} skips the ECS side (an instant-only run). */
+    private static final int ECS_CAP = Integer.getInteger("cal65.ecsCap", 200);
     private static final String NL = System.lineSeparator();
 
     private static final Map<String, String> LEAGUES = new LinkedHashMap<>();
@@ -112,8 +110,9 @@ class Cal65AdvisoryTest extends BaseTest {
         out.append(String.format(Locale.ROOT, "%-16s %-8s %6s %7s %7s %7s %7s %8s | %7s %7s %7s %7s %8s%n", "league",
                 "source", "games", "g/game", "home%", "draw%", "away%", "homeGoal", "d g/g", "d home", "d draw",
                 "d away", "d hShare"));
-        TickProfiles ticks = TickProfiles.loadDefault();
-        EcsMatchEngine ecs = new EcsMatchEngine(ticks.apply(new PhysicsParams(), ticks.unwatched(null)));
+        // CAL65-FIX: the ECS side plays as the game plays an unwatched match (the adapter: the era's Laws, ball and
+        // kit of the fixture's day, the unwatched clock, the AI's talks and captains), not the 1888 engine
+        EcsMatchEngineAdapter ecs = new EcsMatchEngineAdapter();
         int threads = Math.max(1, Runtime.getRuntime().availableProcessors() / 2);
         ExecutorService pool = Executors.newFixedThreadPool(threads);
         try {
@@ -130,6 +129,9 @@ class Cal65AdvisoryTest extends BaseTest {
                 }
                 row(out, e.getKey(), "instant", inst.size(), stats(collect(inst)), r);
 
+                if (ECS_CAP <= 0) {
+                    continue;
+                }
                 List<Pairing> sample = new ArrayList<>();
                 int step = Math.max(1, pairs.size() / ECS_CAP);
                 for (int i = 0; i < pairs.size() && sample.size() < ECS_CAP; i += step) {
@@ -157,7 +159,7 @@ class Cal65AdvisoryTest extends BaseTest {
 
     /** One match on the instant result ({@code ecs == null}) or the ECS engine; the score, home first. */
     private static Callable<int[]> play(Pairing p, Map<String, Club> clubs, Map<String, TeamSheet> sheets,
-            RandomSource root, String tag, EcsMatchEngine ecs) {
+            RandomSource root, String tag, EcsMatchEngineAdapter ecs) {
         Club home = clubs.get(p.home());
         Club away = clubs.get(p.away());
         String key = "cal65:" + tag + ":" + p.date() + ":" + p.home() + "-" + p.away();
@@ -176,16 +178,9 @@ class Cal65AdvisoryTest extends BaseTest {
                 return new int[] { o.homeGoals(), o.awayGoals() };
             };
         }
-        EcsMatchEngineAdapter.Eleven h = EcsMatchEngineAdapter.Eleven.of(f.homeSheet(), home, f);
-        EcsMatchEngineAdapter.Eleven a = EcsMatchEngineAdapter.Eleven.of(f.awaySheet(), away, f);
         return () -> {
-            EcsMatchEngine.Live live = ecs.start(
-                    EcsMatchEngineAdapter.input(f, h, a, EcsMatchEngineAdapter.tossOf(f, rng)), rng);
-            while (!live.finished()) {
-                live.tick();
-            }
-            EcsMatchResult r = live.result();
-            return new int[] { r.homeGoals(), r.awayGoals() };
+            MatchOutcome o = ecs.play(f, rng);
+            return new int[] { o.homeGoals(), o.awayGoals() };
         };
     }
 

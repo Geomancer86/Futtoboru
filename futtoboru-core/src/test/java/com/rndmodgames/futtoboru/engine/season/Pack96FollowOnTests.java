@@ -82,9 +82,8 @@ class Pack96FollowOnTests extends BaseTest {
         League two = Leagues.byDataId(g, "southern-league-second");
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
-        // sizes of a career that carries the 1894 founders on; if FIX-LEAGUE-ENTRY lands, the 1896-97 edition (12 + 13) is taken instead: re-pin to 12 and 13
-        assertEquals(9, one.getLeagueClubs().size(), "the 1894 founders carry on (no entry rule yet)");
-        assertEquals(7, two.getLeagueClubs().size());
+        assertEquals(12, one.getLeagueClubs().size(), "Division One: the 1896-97 edition (FIX-SOUTHERN-ROLL: its 1895-96 season completes)");
+        assertEquals(13, two.getLeagueClubs().size());
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(16, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
         assertEquals(16, Leagues.byDataId(g, "football-league-second").getLeagueClubs().size());
