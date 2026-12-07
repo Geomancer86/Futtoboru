@@ -117,7 +117,9 @@ class SeasonPackLoadTests extends BaseTest {
                 .replace("\nfootball-league-test-matches:\n", "\n")
                 // C2-18c: the season-1893 pack's Argentine Primera B/C/D records (from 1965; no edition in 1888-89)
                 .replace("\nargentine-primera-b:\n", "\n").replace("\nargentine-primera-c:\n", "\n")
-                .replace("\nargentine-primera-d:\n", "\n"), withPack,
+                .replace("\nargentine-primera-d:\n", "\n")
+                // ER66-06: the season-1893 pack's Metropolitano + Nacional records (from 1967; no edition in 1888-89)
+                .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 
