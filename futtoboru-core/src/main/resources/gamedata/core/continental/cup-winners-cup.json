@@ -11,6 +11,11 @@
     "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup"
   ],
   "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-171/R-172/R-175/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-cup-winners-cup-final-*). The 1964-65 winner is the `HOLDER` edge of the 1965-66 entry (qualification.json). 1960-61 was run by the Mitropa Cup committee and recognised by UEFA later (organiser kept as uefa, verify). Two-legged 1961 final: aggregate score, second-leg date, no single venue. 1962 and 1964: the replay's date, score and ground. Club names as printed.",
+  "ties": [
+    {"from": "1960-61", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "placeholder", "sources": [], "notes": "CONT-09 (D30): as the European Cup before away goals; verify the 1960-65 regulation (CONT-R1)."},
+    {"from": "1965-66", "legs": 2, "awayGoalsFrom": "1965-66", "tie": ["AGGREGATE", "AWAY_GOALS", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Away_goals_rule"], "notes": "CONT-09 (CONTINENTAL_CUPS 2.2, D30): away goals count in the Cup Winners' Cup from 1965-66 (its first season); a play-off and the coin after level away goals (verify, CONT-R1)."},
+    {"from": "1960-61", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "placeholder", "sources": [], "notes": "CONT-09 (D30): one final; level after extra time, replayed (1962 and 1964 finals were replayed)."}
+  ],
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",
