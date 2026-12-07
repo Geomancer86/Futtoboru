@@ -315,6 +315,10 @@ public final class ContinentalGroups {
                 ContinentalCups.extraTime(m, random);
                 continue;
             }
+            if (d.kind == TieResolver.Kind.SHOOTOUT) { // ER66-09
+                PenaltyShootout.record(m, PenaltyShootout.playAfter(null, m, random));
+                continue;
+            }
             boolean aWins = d.kind == TieResolver.Kind.SHARED || d.kind == TieResolver.Kind.REPLAY || d.aWins;
             return aWins ? m.getHomeClubId() : m.getAwayClubId();
         }

@@ -378,6 +378,17 @@ public final class CupGroups {
                         gb + (aHome ? e[1] : e[0]), true));
                 d = TieResolver.resolve(rules, played, null, seasonYear, rng);
             }
+            if (d.kind == TieResolver.Kind.SHOOTOUT) {
+                // ER66-09: a background tie has no sheets: even sides at the spot, on the tie's own stream
+                TieResolver.Played last = played.remove(played.size() - 1);
+                PenaltyShootout.Result r = PenaltyShootout.play(PenaltyShootout.even(), PenaltyShootout.even(),
+                        rng.fork(PenaltyShootout.STREAM + last.matchId));
+                int sa = aHome ? r.home() : r.away();
+                int sb = aHome ? r.away() : r.home();
+                played.add(new TieResolver.Played(last.matchId, last.aHome, last.goalsA, last.goalsB, last.extraTime,
+                        sa, sb));
+                d = TieResolver.resolve(rules, played, null, seasonYear, rng);
+            }
             switch (d.kind) {
             case DECIDED:
                 return new Tie(token, a, b, d.aWins ? a : b, d.how, played.size());

@@ -54,6 +54,8 @@ public class TeamSheet implements Serializable {
     private StandingOrder standingOrder;
     /** MATCH-05: the man the secretary names to take penalty kicks (optional; null: the best by attributes) */
     private Long penaltyTakerId;
+    /** ER66-09: the secretary's shoot-out order (optional; null: the trainer's list) */
+    private List<Long> shootoutTakerIds;
     /** XI-ROTATE: the mode the eleven was last filled by (optional; null: Best XI, as an old save). */
     private SelectionMode selectionMode;
     /**
@@ -102,6 +104,7 @@ public class TeamSheet implements Serializable {
         c.ordersCaptainId = ordersCaptainId;
         c.standingOrder = standingOrder;
         c.penaltyTakerId = penaltyTakerId;
+        c.shootoutTakerIds = shootoutTakerIds != null ? new ArrayList<>(shootoutTakerIds) : null;
         c.selectionMode = selectionMode;
         c.tactic = tactic != null ? tactic.copy() : null;
         c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
@@ -461,6 +464,18 @@ public class TeamSheet implements Serializable {
 
     public void setPenaltyTakerId(Long penaltyTakerId) {
         this.penaltyTakerId = penaltyTakerId;
+    }
+
+    /**
+     * ER66-09: the order the secretary chose for a shoot-out's kicks (player ids; null or empty: the trainer's list,
+     * {@code engine.cup.PenaltyShootout#trainerList}). A man not on the sheet on the day is skipped.
+     */
+    public List<Long> getShootoutTakerIds() {
+        return shootoutTakerIds;
+    }
+
+    public void setShootoutTakerIds(List<Long> ids) {
+        this.shootoutTakerIds = ids == null || ids.isEmpty() ? null : new ArrayList<>(ids);
     }
 
     /** XI-ROTATE: the mode the eleven was last filled by, never null ({@link SelectionMode#BEST_XI} by default). */

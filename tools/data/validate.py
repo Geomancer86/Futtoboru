@@ -193,12 +193,13 @@ PAPER_SCALES = {"heading", "title", "display"}
 PAPER_ALIGNS = {"center", "left"}
 PAPER_HEADINGS = {"plain", "caps"}
 LINK_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?$")  # a year or a full date
-ERA_GROUPS = ("rules", "ball", "kit", "league")
+ERA_GROUPS = ("rules", "ball", "kit", "league", "tie")  # ER66-09: tie.decider
 # ER65-02 (D73, ERA_RULES_1946_1966 2.1): the words a text era parameter may hold (EraProfile.WORDS checks the new three)
 ERA_WORDS = {
     "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
     "league.titleTie": ("TIEBREAK", "PLAYOFF"),
     "league.relegation": ("PLACES", "AVERAGES", "NONE"),
+    "tie.decider": ("REPLAY", "SHOOTOUT"),  # ER66-09
     "league.tieBreak": ("GOAL_AVERAGE", "GOAL_DIFFERENCE"),
     "league.promotion": ("NONE", "TEST_MATCHES", "AUTOMATIC"),
 }

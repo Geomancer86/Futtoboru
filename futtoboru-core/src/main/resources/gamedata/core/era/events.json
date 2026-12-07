@@ -3294,5 +3294,36 @@
       "https://en.wikipedia.org/wiki/Technical_area"
     ],
     "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
+  },
+  {
+    "id": "uefa-1970-penalty-shootout",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1970-06-27",
+    "effective": "1970-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "european-cup",
+        "cup-winners-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "tie.decider",
+        "op": "set",
+        "value": "SHOOTOUT"
+      }
+    ],
+    "message": {
+      "key": "era.uefa-1970-penalty-shootout"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+    ],
+    "notes": "ER66-09: IFAB adopted kicks from the penalty mark at its meeting of 27 June 1970; the European Cup and the Cup Winners' Cup used them from 1970-71 (first: Honved beat Aberdeen 5-4 on 30 September 1970, Cup Winners' Cup first round). The coin toss after a level play-off becomes a shoot-out. The first English shoot-out was the Watney Cup semi-final, Hull City v Manchester United, 5 August 1970 (no Watney Cup in the data yet). The FA Cup and League Cup kept replays: no event. The Fairs Cup is not named by the source: left out until verified."
   }
 ]

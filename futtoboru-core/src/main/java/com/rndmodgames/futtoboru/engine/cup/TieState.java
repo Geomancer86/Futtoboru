@@ -56,6 +56,9 @@ public final class TieState {
     private final boolean shared;
     private final Long winnerId;
     private final boolean legacy;
+    /** ER66-09: a tie settled by a shoot-out: the winner's and the loser's kicks scored (null otherwise). */
+    private Integer shootoutWinner;
+    private Integer shootoutLoser;
 
     private TieState(Phase phase, boolean twoLegged, Long sideA, Long sideB, List<Leg> played, int[] totals,
             boolean awayGoalsRule, String how, boolean shared, Long winnerId, boolean legacy) {
@@ -209,8 +212,16 @@ public final class TieState {
         if (done) {
             boolean shared = d.kind == TieResolver.Kind.SHARED;
             Long winner = shared ? null : d.aWins ? a : b;
-            return new TieState(Phase.DECIDED, two, a, b, legs, t, awayRule, shared ? "SHARED" : d.how, shared, winner,
-                    rules.legacy());
+            TieState decided = new TieState(Phase.DECIDED, two, a, b, legs, t, awayRule, shared ? "SHARED" : d.how,
+                    shared, winner, rules.legacy());
+            Match tail = playedMatches.get(playedMatches.size() - 1);
+            if ("PENALTIES".equals(d.how) && tail.getShootoutHome() != null && tail.getShootoutAway() != null) {
+                int hi = Math.max(tail.getShootoutHome(), tail.getShootoutAway());
+                int lo = Math.min(tail.getShootoutHome(), tail.getShootoutAway());
+                decided.shootoutWinner = hi;
+                decided.shootoutLoser = lo;
+            }
+            return decided;
         }
         Phase phase = two && playedMatches.size() < 2 ? Phase.FIRST_LEG_PLAYED : Phase.OPEN;
         return new TieState(phase, two, a, b, legs, t, awayRule, null, false, null, rules.legacy());
@@ -220,6 +231,16 @@ public final class TieState {
 
     public Phase phase() {
         return phase;
+    }
+
+    /** ER66-09: the winner's kicks scored in the shoot-out that settled the tie (null: none). */
+    public Integer shootoutWinner() {
+        return shootoutWinner;
+    }
+
+    /** ER66-09: the loser's kicks scored in the shoot-out (null: none). */
+    public Integer shootoutLoser() {
+        return shootoutLoser;
     }
 
     /** True when the tie is two legs on aggregate (in the rules of its date). */

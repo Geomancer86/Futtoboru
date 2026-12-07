@@ -104,12 +104,32 @@ public final class TieRules {
     private final List<Rule> steps;
     private final int awayGoalsFrom;
     private final boolean legacy;
+    /** ER66-09: true when the era settles a lot, coin or penalties step by a real shoot-out ({@code tie.decider}). */
+    private final boolean shootout;
 
     public TieRules(int legs, List<Rule> steps, int awayGoalsFrom, boolean legacy) {
+        this(legs, steps, awayGoalsFrom, legacy, false);
+    }
+
+    private TieRules(int legs, List<Rule> steps, int awayGoalsFrom, boolean legacy, boolean shootout) {
         this.legs = legs == 2 ? 2 : 1;
         this.steps = Collections.unmodifiableList(new ArrayList<>(steps));
         this.awayGoalsFrom = awayGoalsFrom;
         this.legacy = legacy;
+        this.shootout = shootout;
+    }
+
+    /**
+     * ER66-09: these rules with a lot, coin or penalties step played as kicks from the penalty mark when
+     * {@code shootout} (the era's {@code tie.decider} is {@code SHOOTOUT}); this one when nothing changes.
+     */
+    public TieRules withShootout(boolean shootout) {
+        return shootout == this.shootout ? this : new TieRules(legs, steps, awayGoalsFrom, legacy, shootout);
+    }
+
+    /** ER66-09: true when a lot, coin or penalties step is a shoot-out. */
+    public boolean shootout() {
+        return shootout;
     }
 
     /** Rules from words ({@code "REPLAY:SWAP"}, {@code "EXTRA_TIME"}); unknown words are skipped. */
@@ -189,7 +209,9 @@ public final class TieRules {
             return null;
         }
         String country = EraRules.competitionScope(competition)[0];
-        return fromBlocks(blocks, date != null ? SeasonCalendar.startYearOf(date, country) : null, round);
+        TieRules t = fromBlocks(blocks, date != null ? SeasonCalendar.startYearOf(date, country) : null, round);
+        // ER66-09: the era's decider (a shoot-out from 1970-71 where the cup took it up)
+        return t != null ? t.withShootout(PenaltyShootout.inForce(date, competition)) : null;
     }
 
     /**
@@ -321,7 +343,7 @@ public final class TieRules {
 
     @Override
     public String toString() {
-        return (legacy ? "legacy " : "") + legs + " leg(s) " + steps;
+        return (legacy ? "legacy " : "") + legs + " leg(s) " + steps + (shootout ? " shoot-out" : "");
     }
 
     // ------------------------------------------------------------------------------------------------ data
