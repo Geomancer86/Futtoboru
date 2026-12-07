@@ -132,8 +132,11 @@ public final class ContinentalCups {
         if (game == null || date == null || data == null) {
             return made;
         }
+        // CONT-16a: each confederation's cups resolve their entry together (UEFA's collision order; CONMEBOL's own)
         Map<String, List<ContinentalCompetitions.Competition>> due = new LinkedHashMap<>();
-        for (String id : ContinentalEntry.UEFA) {
+        Map<String, List<String>> family = new HashMap<>();
+        for (List<String> fam : ContinentalEntry.FAMILIES) {
+        for (String id : fam) {
             ContinentalCompetitions.Competition c = data.get(id);
             if (!playable(c)) {
                 continue;
@@ -151,11 +154,13 @@ public final class ContinentalCups {
             if (date.isBefore(opens) || days.isEmpty() || !date.isBefore(days.get(0))) {
                 continue;
             }
-            due.computeIfAbsent(key, k -> new ArrayList<>()).add(c);
+            due.computeIfAbsent(fam.get(0) + "@" + key, k -> new ArrayList<>()).add(c);
+            family.put(fam.get(0) + "@" + key, fam);
+        }
         }
         for (Map.Entry<String, List<ContinentalCompetitions.Competition>> e : due.entrySet()) {
-            String key = e.getKey();
-            List<Qualification.Rule> rules = ContinentalEntry.rules(key, ContinentalEntry.UEFA);
+            String key = e.getKey().substring(e.getKey().indexOf('@') + 1);
+            List<Qualification.Rule> rules = ContinentalEntry.rules(key, family.get(e.getKey()));
             if (rules.isEmpty()) {
                 continue;
             }
@@ -331,6 +336,18 @@ public final class ContinentalCups {
         int rounds = c.calendar().rounds().size();
         int needed = clubs.size() < 2 ? 0 : 32 - Integer.numberOfLeadingZeros(clubs.size() - 1); // ceil(log2 n)
         Log.info(Log.ENGINE_CUP, "ContinentalCups", e.getName() + ": " + clubs.size() + " entrants");
+        if (needed > 0 && ContinentalGroups.opensWithGroups(c, start)) {
+            // CONT-16a: a groups format (the Libertadores): the holders wait for their stage, the rest are drawn in groups
+            java.util.Set<Long> holders = new java.util.HashSet<>();
+            for (Map.Entry<Long, Qualification.Edge> en : edges != null ? edges.entrySet()
+                    : java.util.Set.<Map.Entry<Long, Qualification.Edge>>of()) {
+                if (en.getValue() != null && Qualification.HOLDER.equals(en.getValue().source())) {
+                    holders.add(en.getKey());
+                }
+            }
+            ContinentalGroups.start(game, comp, e, c, clubs, holders, today, random, data);
+            return e;
+        }
         if (needed == 0) {
             return e; // one entrant or none: nothing to play
         }
@@ -432,7 +449,7 @@ public final class ContinentalCups {
         return t != null ? t : TieRules.LEGACY;
     }
 
-    private static Match match(SaveGame game, Competition comp, CompetitionEdition e, int round, int position,
+    static Match match(SaveGame game, Competition comp, CompetitionEdition e, int round, int position,
             Long home, Long away, LocalDate day, String path) {
         Match m = new Match();
         m.setId(game.getIdAllocator().nextId());
@@ -453,7 +470,7 @@ public final class ContinentalCups {
         return m;
     }
 
-    private static void schedule(SaveGame game, Match m) {
+    static void schedule(SaveGame game, Match m) {
         for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
             Club club = game.getClubById(id);
             if (club != null) {
@@ -501,12 +518,20 @@ public final class ContinentalCups {
         }
         int start = startYearOf(e.getStartDate().toLocalDate(), c.seasonKey());
         int rounds = c.calendar().rounds().size();
+        if (ContinentalGroups.isGroupMatch(match)) {
+            return ContinentalGroups.afterMatch(game, comp, e, c, match, random, data); // CONT-16a
+        }
         List<Match> chain = tieChain(game, match);
         Match root = chain.get(0);
         int round = root.getRound() != null ? root.getRound() : rounds;
         TieRules rules = tieRules(c, start, TieRules.roundToken(round, rounds));
         while (true) {
-            TieResolver.Decision d = TieResolver.resolve(rules, played(chain), null, start, random);
+            ContinentalGroups.Stage stage = ContinentalGroups.stage(c, start, round);
+            List<TieResolver.Played> legs = played(chain);
+            if (stage != null && !stage.groups() && stage.byPoints() && rules.legs() == 2) {
+                legs = ContinentalGroups.pointsView(legs); // CONT-16a: a final on points, not goals
+            }
+            TieResolver.Decision d = TieResolver.resolve(rules, legs, null, start, random);
             Log.info(Log.ENGINE_CUP, "ContinentalCups", "Tie " + root.getBracketPath() + " of " + e.getName() + " ("
                     + rules + "): " + d);
             Match last = chain.get(chain.size() - 1);
@@ -789,7 +814,7 @@ public final class ContinentalCups {
             }
             for (int i = league.getEditions().size() - 1; i >= 0; i--) {
                 CompetitionEdition e = league.getEditions().get(i);
-                if (e != null && !e.getFinalStandings().isEmpty() && inSeason(e, seasonKey)) {
+                if (e != null && !e.getFinalStandings().isEmpty() && inSeason(e, seasonKey, league.getCountryDataId())) {
                     List<LeagueStandingRow> rows = new ArrayList<>(e.getFinalStandings());
                     rows.sort(Comparator.comparing(r -> r.getPosition() == null ? Integer.MAX_VALUE : r.getPosition()));
                     for (LeagueStandingRow r : rows) {
@@ -829,6 +854,23 @@ public final class ContinentalCups {
             return out;
         }
 
+        /**
+         * CONT-16a: a league of a country whose season is the calendar year (Argentina, the Nordics) keys its seasons
+         * {@code 1965}; every other competition is split.
+         */
+        @Override
+        public ContinentalSeasonKeys.Kind kind(String competition) {
+            League league = Leagues.byDataId(game, competition);
+            return league != null && calendarYear(league.getCountryDataId()) ? ContinentalSeasonKeys.Kind.CALENDAR
+                    : ContinentalSeasonKeys.Kind.SPLIT;
+        }
+
+        /** True when the country's own calendar puts mid-February in the season of that year. */
+        static boolean calendarYear(String country) {
+            return country != null && com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(country)
+                    && SeasonCalendar.startYearOf(LocalDate.of(1965, 2, 15), country) == 1965;
+        }
+
         @Override
         public String town(String club) {
             Club c = clubOf(club);
@@ -837,9 +879,14 @@ public final class ContinentalCups {
 
         /** The edition belongs to the season starting in the key's start year (England's reckoning, 1 April). */
         private static boolean inSeason(CompetitionEdition e, String seasonKey) {
+            return inSeason(e, seasonKey, null);
+        }
+
+        /** CONT-16a: as {@link #inSeason(CompetitionEdition, String)} on the league country's own calendar. */
+        private static boolean inSeason(CompetitionEdition e, String seasonKey, String country) {
             LocalDateTime when = e.getStartDate() != null ? e.getStartDate() : e.getEndDate();
-            return when != null
-                    && SeasonCalendar.defaultStartYearOf(when.toLocalDate()) == ContinentalSeasonKeys.startYear(seasonKey);
+            return when != null && SeasonCalendar.startYearOf(when.toLocalDate(), country)
+                    == ContinentalSeasonKeys.startYear(seasonKey);
         }
 
         private Competition cup(String dataId) {

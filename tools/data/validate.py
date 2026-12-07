@@ -949,6 +949,7 @@ SPECS.update({
                     "draw": ("enum:draw_kind", False), "tie": ("enums:tie_rule", False),
                     "venue": ("enum:venue_kind", False), "groups": ("int", False), "groupSize": ("int", False),
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
+                    "holders": ("bool", False),  # CONT-16a: the holders join at this stage (the Libertadores)
                     **_GRADE},
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
     # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
@@ -3353,7 +3354,7 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties", "field", "rules", "gate"}
+                      "notes", "calendar", "ties", "field", "rules", "gate", "stages"}
 # CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries
 CONTINENTAL_FIELD_FIELDS = {"from", "confidence", "placeholderName", "rating", "slots", "notes", "sources"}
 CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
@@ -3429,6 +3430,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
     if "ties" in data:  # CONT-09: dated tie blocks, the competitions.json `ties` shape (TieRules)
         check_value(data["ties"], "list:tie_block", f"{where}.ties", rep, refs)
+    if "stages" in data:  # CONT-16a: a groups format, the competitions.json stage blocks (+ `holders`)
+        check_value(data["stages"], "list:stage_block", f"{where}.stages", rep, refs)
     if "field" in data:
         check_continental_field(data["field"], f"{where}.field", rep, refs)
     if "rules" in data:  # CONT-12: the competition's own dated match rules
