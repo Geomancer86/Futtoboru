@@ -166,7 +166,8 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         c_ = int(round(cap * rng.uniform(0.85, 1.15) / 500.0)) * 500
         gname = f"{cnames[club]} ground"
         floodlights = rng.random() < lights
-        grounds.append({"id": gid, "name": gname, "capacity": c_, "sources": [SOURCE],
+        lit = ({"floodlights": {"date": "1960-01-01", "confidence": "placeholder"}} if floodlights else {})  # FU-FLOODLIT
+        grounds.append({"id": gid, "name": gname, "capacity": c_, "sources": [SOURCE], **lit,
                         "notes": f"Generated ground for {club} {SEASON} (ARG65-03, D30): capacity {c_} by strength band {band}, "
                                  f"floodlights {'yes' if floodlights else 'no'}; no source names the 1965 ground. Replace "
                                  f"when RP-30 research finds it."})

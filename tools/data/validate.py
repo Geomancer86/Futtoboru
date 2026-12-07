@@ -435,13 +435,17 @@ SPECS = {
                "sources": ("strs", True), "notes": ("str", False),
                # GRD-01 (D61 F4): a ground through time (DATA_MODEL.md "Grounds through time"); all optional
                "capacityHistory": ("list:ground_capacity", False), "works": ("list:ground_work", False),
-               "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False)},
+               "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False),
+               # FU-FLOODLIT: the day the floodlights were switched on
+               "floodlights": ("obj:ground_floodlights", False)},
     "ground_capacity": {"from": ("int", True), "capacity": ("int", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", False), "notes": ("str", False)},
     "ground_work": {"date": ("date", True), "kind": ("str", False), "name": ("str", False), "places": ("int", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", False), "notes": ("str", False)},
     "ground_record": {"date": ("date", True), "attendance": ("int", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", False), "notes": ("str", False)},
+    "ground_floodlights": {"date": ("date", True), "confidence": ("enum:data_confidence", True),
+                           "sources": ("strs", False), "notes": ("str", False)},
     "ground_closed": {"date": ("date", True), "successor": ("ref:ground", False),
                       "confidence": ("enum:data_confidence", True), "sources": ("strs", False),
                       "notes": ("str", False)},
@@ -1357,7 +1361,7 @@ def check_link_sources(rec: dict, where: str, rep: Report):
 
 
 GROUND_FACTS = {"ground_capacity": "capacity", "ground_work": "places", "ground_record": "attendance",
-                "ground_closed": None}
+                "ground_closed": None, "ground_floodlights": None}
 
 
 def check_ground_fact(rec: dict, spec_name: str, where: str, rep: Report):

@@ -2250,6 +2250,36 @@
     "notes": "TRF-14 (D73, TRANSFERS_ABROAD 2.2 and 6.2) placeholder (D30, verify the day): the DiMayor league plays outside FIFA (El Dorado); the day follows the market row market-colombia-1949 (outsideFifa, transfers/markets.json). OutlawLeagues: a Colombian club signs a man from a FIFA body with no fee (no clearance), and the man is barred by FIFA as an outlaw (a person bar read by TransferGates' clearance gate); AI clubs alike (D31)."
   },
   {
+    "id": "afa-1950-floodlit-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.afa-1950-floodlit-matches"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "FU-FLOODLIT placeholder (D30): Argentine clubs play under lights well before 1965 (no source gives the first AFA night match; the year is a stand-in until research finds it), so a ground whose data says its lights are up (grounds.json floodlights) is lit for the viewer and evening matches there."
+  },
+  {
     "id": "league-1950-ninety-two-clubs",
     "kind": "authority",
     "authority": "football-league",

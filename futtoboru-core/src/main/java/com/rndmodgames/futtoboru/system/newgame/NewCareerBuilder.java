@@ -972,6 +972,9 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
         com.rndmodgames.futtoboru.engine.club.PackPosts.chairmen(currentGame);
+        // FU-FLOODLIT: a ground whose data says its lights were on by the start day has them built (AI and player)
+        com.rndmodgames.futtoboru.engine.grounds.Floodlights.fitAll(currentGame, database().getGameData(),
+                currentGame.getGameDate().toLocalDate());
         // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)
         com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(currentGame);
         // Step 12b1a (D60 P6): every club's stature, from its standing signals on day one
