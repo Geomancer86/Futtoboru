@@ -667014,5 +667014,53 @@
       "https://en.wikipedia.org/wiki/Eddie_Hunter_(footballer,_born_1943)"
     ],
     "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "joe-mears-1905",
+    "firstName": "Joe",
+    "lastName": "Mears",
+    "born": "1905-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Mears"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: short description \"English football chairman\"; born London, England (infobox)."
+  },
+  {
+    "id": "denis-hill-wood-1906",
+    "firstName": "Denis",
+    "lastName": "Hill-Wood",
+    "born": "1906-06-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denis_Hill-Wood"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: lead \"He was also an English cricketer\"; born Hoxne, Suffolk, England."
+  },
+  {
+    "id": "louis-edwards-1914",
+    "firstName": "Louis",
+    "lastName": "Edwards",
+    "born": "1914-06-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Edwards_(businessman)"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: lead \"was an English businessman from Salford, Lancashire\"."
+  },
+  {
+    "id": "robert-kelly-1902",
+    "firstName": "Robert",
+    "lastName": "Kelly",
+    "born": "1902-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Kelly_(football_chairman)"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: infobox/short description \"Scottish football chairman\"; born Blantyre, Scotland."
   }
 ]
