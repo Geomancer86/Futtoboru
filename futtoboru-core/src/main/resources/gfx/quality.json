@@ -2,6 +2,7 @@
     "schemaVersion": 1,
     "default": "high",
     "budgetMs": [0, 0.5, 1.5, 3],
+    "autoPick": { "placeholder": true, "warmupFrames": 120, "sampleFrames": 300, "workMs": { "ultra": 3, "high": 7, "medium": 12 }, "slowFrameMs": 25, "lowFrameMs": 50 },
     "modules": {
         "particles": { "on": [0, 1, 1, 1], "cap": [500, 1000, 2000, 4000], "reserve": [100, 200, 400, 800], "ambient": [0, 300, 600, 600], "haze": [0, 4, 8, 12], "embers": [0, 4, 10, 16], "flares": [0, 1, 3, 5], "fireworks": [0, 3, 6, 9], "density": [0.4, 0.6, 1, 1] },
         "crowd": { "on": 1, "ticks": [2, 1, 1, 1], "animated": [0.25, 0.5, 1, 1], "toss": [0, 1, 1, 1] },

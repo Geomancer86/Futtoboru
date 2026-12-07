@@ -18,6 +18,8 @@ public final class MatchViewer {
     private final ViewerClock clock;
     private final InterpolationPass interpolation;
     private final Runnable step;
+    /** VIEW-QPICK: times the first real frames on a machine never measured; null otherwise (headless, chosen, done). */
+    private com.rndmodgames.futtoboru.ui.gfx.QualityPick.Probe qualityProbe;
     private boolean paused;
     private final ReplayBuffer recorder = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
     private ReplayBuffer replayClip;
@@ -72,6 +74,7 @@ public final class MatchViewer {
         this.frame = frame;
         frame.setTickSeconds(world.tickSeconds());
         this.clock = clock;
+        this.qualityProbe = com.rndmodgames.futtoboru.ui.gfx.QualityPick.firstOpen(frame.quality());
         MatchSystems.installDrawPasses(world, frame, extraPoses);
         this.interpolation = world.engine().getSystem(InterpolationPass.class);
         if (interpolation == null) {
@@ -133,6 +136,21 @@ public final class MatchViewer {
      * @return ticks run
      */
     public int frame(double frameSeconds) {
+        if (qualityProbe == null) {
+            return frameBody(frameSeconds);
+        }
+        long began = System.nanoTime();
+        int steps = frameBody(frameSeconds);
+        if (!paused) { // a paused match draws less: not the machine's pace
+            qualityProbe.sample(frameSeconds, System.nanoTime() - began);
+        }
+        if (qualityProbe.done()) {
+            qualityProbe = null;
+        }
+        return steps;
+    }
+
+    private int frameBody(double frameSeconds) {
         boolean introOn = intro != null && intro.active();
         if (introOn) {
             this.intro.advance(frameSeconds);

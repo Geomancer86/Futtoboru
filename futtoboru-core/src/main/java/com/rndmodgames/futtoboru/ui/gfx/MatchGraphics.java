@@ -113,6 +113,12 @@ public final class MatchGraphics {
         String chosen = quality(read.apply(prefKey(QUALITY)));
         if (AUTO.equals(chosen)) {
             quality.adoptRenderer(renderer);
+            // VIEW-QPICK: Auto follows the first-open measurement; a CPU renderer stays Low, the command line wins
+            String suggested = read.apply(prefKey(QualityPick.SUGGESTED));
+            if (QualityPick.valid(suggested) && !GraphicsQuality.isSoftwareRenderer(renderer)
+                    && System.getProperty(GraphicsQuality.QUALITY_PROPERTY) == null) {
+                quality.select(suggested);
+            }
         } else if (System.getProperty(GraphicsQuality.QUALITY_PROPERTY) == null) {
             quality.select(chosen);
         }
