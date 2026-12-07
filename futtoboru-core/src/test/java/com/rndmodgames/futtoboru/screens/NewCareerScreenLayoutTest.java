@@ -250,7 +250,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
-                assertEquals(11, grid.getChildren().size, where + ": a card per start season"); // SCOT-PLAY-1 // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
+                assertEquals(11, grid.getChildren().size, where + ": a card per start season"); // ARG65-04: the hidden 1965 start has none // SCOT-PLAY-1 // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
                 // ARG-PLAY-5: the Argentine card reads as Buenos Aires in the 1890s (the AAFL, British clubs, amateur)
                 Group ar = screen.stage().getRoot().findActor("season:1893");
                 com.badlogic.gdx.scenes.scene2d.ui.Label about = ar.findActor("season-description");

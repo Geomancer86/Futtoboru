@@ -170,7 +170,7 @@ dependencies between them). A and B run in parallel; ARG65 starts once START65-0
 | Scotland: the 30 clubs without squads | RP-07c *(new)* | not run (RP-07b rejected: name matching) | START65-03 |
 | Births/positions sweep for T1 men | RP-35 | not run | START65-03, ARG65-02, TAC65-01 aliases |
 | Managers at the 1965-66 start (ENG, SCO, ARG) | RP-17a | running | START65-04, ARG65-03 |
-| Chairmen, comisión presidents, secretaries | RP-17b *(new)* | not run | START65-04, ARG65-03 |
+| Chairmen, comisión presidents, secretaries | RP-17c | folded 6 Dec (7 ARG presidents; no ENG/SCO chairmen found, generated stand) | START65-04, ARG65-03 |
 | T1 grounds: 1965 capacities, floodlights | RP-30 | not run | START65-05, ARG65-03 |
 | T1 money anchors: wages, prices, pools, balances | RP-31 | not run | START65-06, ARG65-03 |
 | 1965-66 calendar anchors England: opening day, Boxing Day, Easter, League Cup round weeks | RP-37 *(new)* | not run | START65-10, -11 |

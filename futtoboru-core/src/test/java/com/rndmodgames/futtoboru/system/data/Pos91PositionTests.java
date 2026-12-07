@@ -42,10 +42,10 @@ class Pos91PositionTests {
     void anUnknownSourceOrPositionIsStillAnError() {
         GameData.Source base = new GameData.ClasspathSource("gamedata");
         String squads = base.read(SQUADS)
-                .replace(DEWHURST, "\"fred-dewhurst-1863\": { \"position\": \"striker\", \"source\": \"players-1888-89-line\" }")
+                .replace(DEWHURST, "\"fred-dewhurst-1863\": { \"position\": \"wizard\", \"source\": \"players-1888-89-line\" }")
                 .replace(ROSS, "\"jimmy-ross-1866\": { \"position\": \"forward\", \"source\": \"en.wikipedia.org/wiki/Jimmy_Ross\" }");
         String errors = GameData.load(withSquads(base, squads)).getReport().errorsText();
-        assertTrue(errors.contains("striker"), errors);
+        assertTrue(errors.contains("wizard"), errors); // TAC65-01: striker is a v2 place now
         assertTrue(errors.contains("en.wikipedia.org/wiki/Jimmy_Ross"), errors);
     }
 

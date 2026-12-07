@@ -530,6 +530,8 @@ public class MatchPreviewScreenTable extends VisTable {
         java.time.LocalDateTime shapeDay = game.getSession().getGame().getGameDate();
         shapeBox.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
                 shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay) : 1888,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.countryOf(game.getSession().getGame(),
+                        sheet.getClubId()),
                 com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game.getSession().getGame()),
                 sheet.getShape()));
         shapeBox.setSelected(sheet.getShape());
