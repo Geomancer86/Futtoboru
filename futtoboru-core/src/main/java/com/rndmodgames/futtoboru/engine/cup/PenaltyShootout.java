@@ -194,7 +194,12 @@ public final class PenaltyShootout {
      * @param ids    player ids by sheet slot (null for an empty place), substitutes in their man's place
      * @param keeper the player id of the man in goal at the whistle (null: none known)
      */
-    public record OnPitch(List<Long> ids, Long keeper) {
+    public record OnPitch(List<Long> ids, Long keeper, boolean keeperSentOff, boolean standIn) {
+
+        /** The men and the man in goal, nobody sent off from goal. */
+        public OnPitch(List<Long> ids, Long keeper) {
+            this(ids, keeper, false, false);
+        }
 
         /** The men on the pitch, empty places left out, in slot order. */
         public List<Long> men() {
@@ -229,8 +234,8 @@ public final class PenaltyShootout {
 
     /**
      * FIX-ET-WATCH: as {@link #onPitch(TeamSheet, List, Long)}, and a man sent off ({@code sentOff}: player ids) has
-     * left the pitch for good: he neither kicks nor keeps goal. A keeper sent off is not replaced in goal (the ECS
-     * engine plays on without one, D7), so the other side kicks at nobody.
+     * left the pitch for good: he neither kicks nor keeps goal. A keeper sent off leaves {@code keeper} null with
+     * {@link OnPitch#keeperSentOff}; {@link #withKeeper} then puts one of the men on the pitch in goal.
      */
     public static OnPitch onPitch(TeamSheet sheet, List<Substitution> subs, Long clubId, Set<Long> sentOff) {
         List<Long> ids = new ArrayList<>();
@@ -260,6 +265,7 @@ public final class PenaltyShootout {
                 }
             }
         }
+        boolean keeperOff = false;
         if (sentOff != null && !sentOff.isEmpty()) {
             for (int s = 0; s < ids.size(); s++) {
                 if (ids.get(s) != null && sentOff.contains(ids.get(s))) {
@@ -268,9 +274,27 @@ public final class PenaltyShootout {
             }
             if (keeper != null && sentOff.contains(keeper)) {
                 keeper = null;
+                keeperOff = true;
             }
         }
-        return new OnPitch(Collections.unmodifiableList(ids), keeper);
+        return new OnPitch(Collections.unmodifiableList(ids), keeper, keeperOff, false);
+    }
+
+    /**
+     * FIX-ET-WATCH: a side whose man in goal was sent off does not face the kicks with an empty goal: one of the men on
+     * the pitch keeps goal, the man the trainer ranks lowest as a taker ({@link #trainerList}, his last), and he takes
+     * no kick ({@link OnPitch#standIn}). A man the match itself left in goal (a swap at a substitution, its
+     * {@code keeperId}) stays there: this changes nothing then, nor when the keeper was not sent off.
+     */
+    public static OnPitch withKeeper(OnPitch on, Map<Long, Player> squad) {
+        if (on == null || !on.keeperSentOff() || on.keeper() != null) {
+            return on;
+        }
+        List<Player> ranked = trainerList(on, squad);
+        if (ranked.isEmpty()) {
+            return on;
+        }
+        return new OnPitch(on.ids(), ranked.get(ranked.size() - 1).getId(), true, true);
     }
 
     /**
@@ -350,6 +374,9 @@ public final class PenaltyShootout {
         }
         for (Long id : on.men()) {
             Player p = squad.get(id);
+            if (on.standIn() && id.equals(on.keeper())) {
+                continue; // FIX-ET-WATCH: the man who went in goal for the man sent off takes no kick
+            }
             if (p != null && !out.contains(p)) {
                 out.add(p);
             }
@@ -506,10 +533,11 @@ public final class PenaltyShootout {
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
         // ER66-09b: the men on the pitch at the final whistle kick and keep goal (substitutes in, men taken off out)
-        // FIX-ET-WATCH: and a man sent off is gone (he neither kicks nor keeps goal)
-        OnPitch on = onPitch(match, sheet, club.getId());
+        // FIX-ET-WATCH: and a man sent off is gone (he neither kicks nor keeps goal; a man goes in goal for a keeper)
+        OnPitch on = withKeeper(onPitch(match, sheet, club.getId()), squad);
+        Map<Long, Player> otherSquad = other != null ? TeamSheets.squadById(other) : null;
         double keeper = otherSheet != null && other != null
-                ? keeperSkill(onPitch(match, otherSheet, other.getId()), TeamSheets.squadById(other))
+                ? keeperSkill(withKeeper(onPitch(match, otherSheet, other.getId()), otherSquad), otherSquad)
                 : EVEN_SKILL;
         return side(takers(sheet, on, squad), keeper);
     }

@@ -101,8 +101,10 @@ public final class ShootoutPlan {
         Side(Match match, Club club, TeamSheet sheet) {
             TeamSheet s = sheet != null ? sheet : club != null ? club.getTeamSheet() : null;
             this.sheet = s;
-            this.on = PenaltyShootout.onPitch(match, s, club != null ? club.getId() : null); // FIX-ET-WATCH
             this.squad = TeamSheets.squadById(club);
+            // FIX-ET-WATCH: men sent off are gone; for a keeper sent off a man on the pitch is shown in goal
+            this.on = PenaltyShootout.withKeeper(
+                    PenaltyShootout.onPitch(match, s, club != null ? club.getId() : null), squad);
         }
 
         /** The slot of the man the record names (a person id, else a player id), -1 when not on the pitch. */

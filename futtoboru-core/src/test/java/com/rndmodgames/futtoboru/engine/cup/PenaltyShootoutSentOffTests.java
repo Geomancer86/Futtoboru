@@ -120,7 +120,41 @@ class PenaltyShootoutSentOffTests {
         sendOff(log, 30, Team.HOME, slot);
         Match m = match(log, List.of());
 
-        assertNull(PenaltyShootout.onPitch(m, homeSheet, HOME).keeper(), "not replaced in goal (D7)");
+        PenaltyShootout.OnPitch on = PenaltyShootout.onPitch(m, homeSheet, HOME);
+        assertNull(on.keeper(), "he left the goal");
+        assertTrue(on.keeperSentOff());
+    }
+
+    @Test
+    void forAKeeperSentOffTheManRankedLowestKeepsGoalAndTakesNoKick() {
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            man(100L + s, 8 + s);
+        }
+        PenaltyShootout.OnPitch whole = PenaltyShootout.onPitch(homeSheet, List.of(), HOME);
+        int keeperSlot = whole.slotOf(whole.keeper());
+        MatchEventLog log = log();
+        sendOff(log, 30, Team.HOME, keeperSlot);
+        Match m = match(log, List.of());
+        PenaltyShootout.OnPitch bare = PenaltyShootout.onPitch(m, homeSheet, HOME);
+        List<Player> ranked = PenaltyShootout.trainerList(bare, squad);
+        Long lowest = ranked.get(ranked.size() - 1).getId();
+
+        PenaltyShootout.OnPitch on = PenaltyShootout.withKeeper(bare, squad);
+        assertEquals(lowest, on.keeper(), "the man the trainer ranks last goes in goal");
+        assertTrue(on.standIn());
+        assertTrue(on.men().contains(lowest), "he is still on the pitch (the viewer shows him in goal)");
+        assertTrue(PenaltyShootout.keeperSkill(on, squad) != com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.NO_KEEPER,
+                "never an empty goal");
+        List<Long> takers = new ArrayList<>();
+        PenaltyShootout.takers(homeSheet, on, squad).forEach(p -> takers.add(p.getId()));
+        assertFalse(takers.contains(lowest), "the man in goal takes no kick");
+        assertEquals(9, takers.size(), "eleven less the keeper sent off and the man in goal");
+
+        // a man the match itself put in goal (a swap at a substitution) stays there
+        PenaltyShootout.OnPitch swapped = PenaltyShootout.onPitch(homeSheet, List.of(new Substitution(HOME, 50,
+                whole.keeper(), 199L, Substitution.Reason.INJURY, 105L)), HOME, Set.of());
+        assertEquals(swapped, PenaltyShootout.withKeeper(swapped, squad));
+        assertEquals(105L, swapped.keeper());
     }
 
     @Test
