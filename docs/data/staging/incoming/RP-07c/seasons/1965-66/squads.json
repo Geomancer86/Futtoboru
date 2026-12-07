@@ -60,5 +60,56 @@
       "ian-rae-1933"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "hamilton-academical",
+    "players": [
+      "andy-bowman-1934"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "st-johnstone",
+    "players": [
+      "willie-coburn-1941",
+      "ron-mckinven-1936"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_St_Johnstone_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "jim-whyte-1944",
+      "jimmy-wilson-1942",
+      "jens-petersen-1941",
+      "tommy-mcmillan-1944",
+      "billy-little-1940",
+      "dave-bennett-1938",
+      "dave-smith-1943",
+      "ernie-winchester-1944"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "dumbarton",
+    "players": [
+      "andy-jardine-1935",
+      "hugh-harra-1936",
+      "ronnie-curran-1940"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "queens-park",
+    "players": [
+      "niall-hopper-1935",
+      "charlie-gilmour-1942",
+      "peter-buchanan-1938",
+      "billy-neil-1939",
+      "malky-mackay-1942",
+      "millar-hay-1946",
+      "eddie-hunter-1943"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
   }
 ]

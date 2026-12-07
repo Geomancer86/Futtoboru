@@ -202,5 +202,173 @@
       "https://en.wikipedia.org/wiki/John_Markie"
     ],
     "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ron-mckinven-1936",
+    "firstName": "Ron",
+    "lastName": "McKinven",
+    "born": "1936-01-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ron_McKinven"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "billy-little-1940",
+    "firstName": "Billy",
+    "lastName": "Little",
+    "born": "1940-02-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Little"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "dave-bennett-1938",
+    "firstName": "Dave",
+    "lastName": "Bennett",
+    "born": "1938-11-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Bennett_(Scottish_footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ernie-winchester-1944",
+    "firstName": "Ernie",
+    "lastName": "Winchester",
+    "born": "1944-05-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Winchester"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "andy-jardine-1935",
+    "firstName": "Andy",
+    "lastName": "Jardine",
+    "born": "1935-11-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Jardine"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "hugh-harra-1936",
+    "firstName": "Hugh",
+    "lastName": "Harra",
+    "born": "1936-03-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Harra"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ronnie-curran-1940",
+    "firstName": "Ronnie",
+    "lastName": "Curran",
+    "born": "1940-12-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronnie_Curran_(footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "niall-hopper-1935",
+    "firstName": "Niall",
+    "lastName": "Hopper",
+    "born": "1935-09-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niall_Hopper"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "charlie-gilmour-1942",
+    "firstName": "Charlie",
+    "lastName": "Gilmour",
+    "born": "1942-02-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Gilmour_(footballer,_born_1942)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "peter-buchanan-1938",
+    "firstName": "Peter",
+    "lastName": "Buchanan",
+    "born": "1938-02-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Buchanan_(footballer,_born_1938)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "billy-neil-1939",
+    "firstName": "Billy",
+    "lastName": "Neil",
+    "born": "1939-05-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Neil_(footballer,_born_1939)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "malky-mackay-1942",
+    "firstName": "Malky",
+    "lastName": "Mackay",
+    "born": "1942-01-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malky_Mackay_(footballer,_born_1942)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "millar-hay-1946",
+    "firstName": "Millar",
+    "lastName": "Hay",
+    "born": "1946-05-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millar_Hay"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "eddie-hunter-1943",
+    "firstName": "Eddie",
+    "lastName": "Hunter",
+    "born": "1943-06-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Hunter_(footballer,_born_1943)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
   }
 ]

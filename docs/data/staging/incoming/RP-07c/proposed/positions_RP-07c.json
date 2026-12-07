@@ -66,6 +66,61 @@
       "confidence": "medium",
       "idMatch": "exact",
       "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "jimmy-wilson-1942",
+      "nameAsPrinted": "Jimmy Wilson",
+      "club": "aberdeen",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "billy-little-1940",
+      "nameAsPrinted": "Billy Little",
+      "club": "aberdeen",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "ernie-winchester-1944",
+      "nameAsPrinted": "Ernie Winchester",
+      "club": "aberdeen",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "charlie-gilmour-1942",
+      "nameAsPrinted": "Charlie Gilmour",
+      "club": "queens-park",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "malky-mackay-1942",
+      "nameAsPrinted": "Malky Mackay",
+      "club": "queens-park",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
     }
   ]
 }
