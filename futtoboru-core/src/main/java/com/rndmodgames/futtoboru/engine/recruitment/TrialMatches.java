@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.engine.recruitment;
 
+import java.math.BigDecimal;
+import java.math.RoundingMode;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -21,6 +23,9 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.data.recruitment.Candidate;
+import com.rndmodgames.futtoboru.engine.club.ClubStature;
+import com.rndmodgames.futtoboru.engine.finances.BookMoney;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.data.recruitment.TrialDay;
 import com.rndmodgames.futtoboru.data.recruitment.TrialMatch;
@@ -79,6 +84,14 @@ public final class TrialMatches {
     public static final float MINUTES = 90f;
     /** tenths added to the mark per goal he scored (placeholder, D30) */
     static final int GOAL_TENTHS = 5;
+    /** TS-02b: the first season the trial match draws a gate (1888 played it behind no turnstile) */
+    public static final int GATE_FROM = 1889;
+    /** TS-02b: the gate at a typical club, in engine pounds, scaled by its stature (placeholder, D30) */
+    static final BigDecimal GATE_POUNDS = new BigDecimal("19.00");
+    /** TS-02b: the price of a place, sixpence, for the crowd the gate stands for (placeholder, D30) */
+    static final BigDecimal TICKET = new BigDecimal("0.025");
+    /** TS-02b: the ledger tag of the gate */
+    public static final String TAG = "TRIAL_GATE";
     /** fit men of our own the club needs to make two sides with its trialists */
     static final int MIN_MEN = 11;
     /** a 2-3-5 squad's men per line, for the thinnest line first (placeholder, D30) */
@@ -259,6 +272,7 @@ public final class TrialMatches {
             if (t.isOffered() && !today.isBefore(day)) {
                 t.setState(TrialMatch.DECLINED); // never answered: the day passed
                 t.setReason("trialmatch_reason_unanswered");
+                release(game.getClubById(t.getClub()), day);
             } else if (t.isArranged() && today.equals(day)) {
                 Club club = game.getClubById(t.getClub());
                 if (club != null) {
@@ -266,11 +280,49 @@ public final class TrialMatches {
                 }
             }
         }
+        bookAi(game, today, start, season);
         if (today.getDayOfWeek() == DayOfWeek.WEDNESDAY) {
             for (Club club : ContractManager.uniqueClubs(game)) {
                 if (club != null && club.getId() != null && !Shortlists.isHuman(game, club)
                         && of(game, club.getId(), season) == null && today.equals(matchDay(club, start))) {
                     aiHold(game, club, today, root);
+                }
+            }
+        }
+    }
+
+    /** TS-02b: the club's trial evening is taken for any friendly (the arranger reads {@link Club#hasTrialMatchOn}). */
+    static void book(Club club, LocalDateTime at) {
+        if (club != null) {
+            club.setTrialMatchAt(at);
+        }
+    }
+
+    /** TS-02b: the evening is free again (declined, lapsed, called off or played). */
+    static void release(Club club, LocalDate day) {
+        if (club != null && (day == null || club.hasTrialMatchOn(day))) {
+            club.setTrialMatchAt(null);
+        }
+    }
+
+    /**
+     * TS-02b (D31): the AI clubs book their evening ahead like the player's, so no friendly of theirs lands on it: from
+     * the offer day each club with men on its list holds its first free Wednesday; a stale booking is dropped.
+     */
+    private static void bookAi(SaveGame game, LocalDate today, LocalDate start, int season) {
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club == null || club.getId() == null || Shortlists.isHuman(game, club)) {
+                continue;
+            }
+            LocalDateTime at = club.getTrialMatchAt();
+            if (at != null && at.toLocalDate().isBefore(today)) {
+                club.setTrialMatchAt(null);
+                at = null;
+            }
+            if (at == null && of(game, club.getId(), season) == null) {
+                LocalDate day = matchDay(club, start);
+                if (day != null && !day.isBefore(today) && !suggest(game, club).isEmpty()) {
+                    club.setTrialMatchAt(day.atTime(KICK_OFF_HOUR, 0));
                 }
             }
         }
@@ -304,6 +356,7 @@ public final class TrialMatches {
         m.setIsDeleted(false);
         ReplyMarks.mark(m, day.minusDays(NOTICE_DAYS + 1L));
         t.setLetter(m.getId());
+        book(club, t.getDate());
         game.getTrialMatches().add(t);
         game.getAllMessages().add(m);
         return t;
@@ -348,6 +401,7 @@ public final class TrialMatches {
             return false;
         }
         t.setState(TrialMatch.DECLINED);
+        release(game.getClubById(t.getClub()), t.getDate().toLocalDate());
         return true;
     }
 
@@ -452,6 +506,8 @@ public final class TrialMatches {
                 }
             }
             e.setGoals(goals);
+            e.setPaperFacts(TrialDays.fullName(man), homeOf(game, man),
+                    man.getPosition() != null ? man.getPosition().name() : null);
             e.setMark(Math.min(100, Trials.markOn(man, key + ":" + man.getId(), root) + GOAL_TENTHS * goals));
             for (String o : t.getObservers()) {
                 Perception.watch(game, o, man, MINUTES);
@@ -471,9 +527,53 @@ public final class TrialMatches {
             game.getTrialDays().add(d);
         }
         t.setState(TrialMatch.PLAYED);
+        release(club, day);
+        takeGate(club, t);
         if (Shortlists.isHuman(game, club)) {
             letter(game, club, t);
         }
+    }
+
+    /** @return where the man plays now as the lists show it ("Fleetwood"), or null */
+    private static String homeOf(SaveGame game, Player man) {
+        for (Candidate c : game.getCandidates()) {
+            if (c != null && c.getPlayer() != null && man.getId() != null && man.getId().equals(c.getPlayer().getId())) {
+                return c.getPlaysFor();
+            }
+        }
+        return null;
+    }
+
+    /** @return true when the season's trial match draws a gate (from {@link #GATE_FROM}) */
+    public static boolean hasGate(int season) {
+        return season >= GATE_FROM;
+    }
+
+    /**
+     * TS-02b: from the 1889 season the evening draws a gate, about {@link #GATE_POUNDS} at a typical club, scaled by
+     * the club's stature (the factor of its usual crowd); booked as the club's one-off income in its own money under
+     * {@link #TAG}, the crowd being the pounds over sixpence a place. 1888: no gate.
+     */
+    static void takeGate(Club club, TrialMatch t) {
+        t.setCrowd(0);
+        t.setGatePounds(BigDecimal.ZERO);
+        if (!hasGate(t.getSeason()) || club == null || club.getClubBalance() == null) {
+            return;
+        }
+        BigDecimal pounds = GATE_POUNDS.multiply(BigDecimal.valueOf(ClubStature.gateFactor(club))).setScale(2,
+                RoundingMode.HALF_UP);
+        t.setGatePounds(pounds);
+        t.setCrowd(pounds.divide(TICKET, 0, RoundingMode.HALF_UP).intValue());
+        Shortlists.receive(club, pounds, t.getDate(), TAG);
+    }
+
+    /** "A crowd of 760 paid ... at the gate." in the club's own money, or null when there was no gate. */
+    public static String gateText(Club club, TrialMatch t) {
+        if (t == null || t.getGatePounds().signum() <= 0) {
+            return null;
+        }
+        return LanguageModLoader.format("trialmatch_letter_gate", GameFormat.integer(t.getCrowd()),
+                BookMoney.text(club, BookMoney.toBooks(club, t.getGatePounds())));
     }
 
     /**
@@ -567,6 +667,7 @@ public final class TrialMatches {
     }
 
     private static void callOff(SaveGame game, Club club, TrialMatch t, String reason) {
+        release(club, t.getDate().toLocalDate());
         t.setState(TrialMatch.CALLED_OFF);
         t.setReason(reason);
         if (Shortlists.isHuman(game, club)) {
@@ -608,10 +709,15 @@ public final class TrialMatches {
     private static void letter(SaveGame game, Club club, TrialMatch t) {
         Message m = base(game, LanguageModLoader.format("trialmatch_letter_title", t.getFirstGoals(),
                 t.getReserveGoals()), LanguageModLoader.format("trialmatch_letter_body", String.join(" ",
-                        t.getReport())), t.getDate());
+                        t.getReport()) + gateSentence(club, t)), t.getDate());
         m.setActionScreen(GameScreenId.SHORTLIST);
         m.setActionData(club.getId());
         game.getAllMessages().add(m);
+    }
+
+    private static String gateSentence(Club club, TrialMatch t) {
+        String g = gateText(club, t);
+        return g == null ? "" : " " + g;
     }
 
     private static Message base(SaveGame game, String title, String body, LocalDateTime when) {
