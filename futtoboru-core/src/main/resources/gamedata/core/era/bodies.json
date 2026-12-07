@@ -1501,6 +1501,32 @@
         "https://en.wikipedia.org/wiki/Mexican_Football_Federation"
       ],
       "notes": "W65-04 (D73, WORLD_1965 4.2): The FMF as a T3 association: identity and parents only (no powers, no player seat). Founding day to verify (research batch); the edges follow countries.json `memberships` (the FIFA spells of these countries are not stored yet, so only the confederation edge)."
+    },
+    {
+      "id": "fairs-cup-committee",
+      "name": "Fairs Cup Committee",
+      "from": "1955-04-18",
+      "kind": "committee",
+      "parents": [],
+      "memberClubs": "fairs-cup",
+      "seats": 1,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"],
+      "notes": "CONT-SRC (GAFFER-26): the organiser of the Inter-Cities Fairs Cup, replacing the UEFA stand-in. Wikipedia prints: \"The competition was organised by the Fairs Cup Committee which was led by some FIFA executives until 1971.\" `from` is the competition's printed founding date (18 April 1955, a UEFA.com reference quoted on that page); the committee's own founding date and members are not printed, so the body has no stored members (memberClubs is a stand-in for the entrants, majority and seats are D30 placeholders) and no powers or meetings yet."
+    },
+    {
+      "id": "mitropa-cup-committee",
+      "name": "Mitropa Cup committee",
+      "from": "1927-08-14",
+      "kind": "committee",
+      "parents": [],
+      "memberClubs": "mitropa-cup",
+      "seats": 1,
+      "majority": 0.667,
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/Mitropa_Cup"],
+      "notes": "CONT-SRC (GAFFER-26): the organiser of the Mitropa Cup, replacing the FIFA stand-in. Wikipedia prints the infobox organisers as four national associations (Austria, Czechoslovakia, Hungary, Yugoslavia) and \"the introduction of the Mitropa Cup was decided at a meeting in Venice on 17 July\" at the initiative of Hugo Meisl (ÖFB); the page prints no year for the meeting, so `from` is the first matches' printed date (14 August 1927). The committee's name follows R-122; those four associations are not stored as bodies yet, so members, majority and seats are D30 placeholders and there are no powers or meetings."
     }
   ]
 }
