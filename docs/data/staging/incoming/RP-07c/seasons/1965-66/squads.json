@@ -1,0 +1,64 @@
+[
+  {
+    "club": "rangers",
+    "players": [
+      "eric-caldow-1934",
+      "willie-mathieson-1943",
+      "jim-forrest-1944",
+      "george-mclean-1943",
+      "jimmy-millar-1934",
+      "colin-jackson-1946",
+      "willie-johnston-1946",
+      "kai-johansen-1940",
+      "ronnie-mckinnon-1940",
+      "john-greig-1942",
+      "willie-henderson-1944",
+      "billy-ritchie-1936",
+      "norrie-martin-1939"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "charlie-aitken-1932",
+      "willie-hunter-1940",
+      "john-martis-1940",
+      "willie-mccallum-1942",
+      "george-murray-1942",
+      "davie-whiteford-1944",
+      "bobby-campbell-1941",
+      "dixie-deans-1946",
+      "benny-cairney-1945",
+      "gus-moffat-1948"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "dundee-united",
+    "players": [
+      "jimmy-briggs-1937",
+      "sandy-davie-1945",
+      "finn-dssing-1941",
+      "stewart-fraser-1936",
+      "dennis-gillespie-1936",
+      "don-mackay-1940",
+      "tommy-millar-1938",
+      "ian-mitchell-1946",
+      "tommy-neilson-1935",
+      "orjan-persson-1942"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dundee_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "falkirk",
+    "players": [
+      "doug-baillie-1937",
+      "johnny-graham-1945",
+      "john-markie-1944",
+      "doug-moran-1934",
+      "ian-rae-1933"
+    ],
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  }
+]

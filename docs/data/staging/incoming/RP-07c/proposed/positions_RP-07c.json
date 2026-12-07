@@ -1,0 +1,71 @@
+{
+  "_comment": "RP-07c: positions from the Wikipedia club list pages (GK/FW/FB/HB only).",
+  "rows": [
+    {
+      "person": "jim-forrest-1944",
+      "nameAsPrinted": "Jim Forrest",
+      "club": "rangers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "george-mclean-1943",
+      "nameAsPrinted": "George McLean",
+      "club": "rangers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "jimmy-millar-1934",
+      "nameAsPrinted": "Jimmy Millar",
+      "club": "rangers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "billy-ritchie-1936",
+      "nameAsPrinted": "Billy Ritchie",
+      "club": "rangers",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "norrie-martin-1939",
+      "nameAsPrinted": "Norrie Martin",
+      "club": "rangers",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "doug-moran-1934",
+      "nameAsPrinted": "Doug Moran",
+      "club": "falkirk",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    }
+  ]
+}
