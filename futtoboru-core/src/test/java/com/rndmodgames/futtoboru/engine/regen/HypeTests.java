@@ -33,6 +33,8 @@ import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
 /**
@@ -386,5 +388,50 @@ class HypeTests extends BaseTest {
             }
         }
         assertTrue(g.getHypeClaims().isEmpty());
+    }
+
+    // ------------------------------------------------------------------------------------------- RG-7b
+
+    @Test
+    void hypeOffRaisesNothingAndOnIsUnchanged() {
+        SaveGame on = world(false);
+        mondays(on, 60, 21L);
+        assertFalse(on.getHypeClaims().isEmpty(), "the default is On");
+        SaveGame off = world(false);
+        WorldOptions.recordHype(off, false);
+        assertFalse(Hype.enabled(off));
+        mondays(off, 60, 21L);
+        assertTrue(off.getHypeClaims().isEmpty(), "Off: no claim raised");
+        SaveGame same = world(false);
+        WorldOptions.recordHype(same, true);
+        mondays(same, 60, 21L);
+        assertEquals(on.getHypeClaims(), same.getHypeClaims(), "On, recorded, is the unmarked default");
+    }
+
+    @Test
+    void turningHypeOffFadesTheTalkAlreadyThere() {
+        SaveGame g = world(false);
+        RandomSource root = RandomSource.seeded(21L);
+        int w = 0;
+        while (w < 60 && g.getHypeClaims().stream().noneMatch(HypeClaim::live)) {
+            Hype.weekly(g, MONDAY.plusWeeks(w++).atStartOfDay(), root);
+        }
+        assertTrue(g.getHypeClaims().stream().anyMatch(HypeClaim::live), "a claim is up");
+        WorldOptions.recordHype(g, false);
+        for (int k = 0; k < 20; k++) {
+            Hype.weekly(g, MONDAY.plusWeeks(w + k).atStartOfDay(), root);
+        }
+        assertTrue(g.getHypeClaims().stream().noneMatch(HypeClaim::live), "every live claim has faded");
+    }
+
+    @Test
+    void squadsLevelsSayNothingFullAndQuickDo() {
+        // REGENS.md section 7: Full/Quick = everything; Squads = no hype; Scores/Names/Off simulate no men
+        assertTrue(Hype.levelAllows(Detail.FULL));
+        assertTrue(Hype.levelAllows(Detail.QUICK));
+        assertFalse(Hype.levelAllows(Detail.SQUADS));
+        assertFalse(Hype.levelAllows(Detail.SCORES));
+        assertFalse(Hype.levelAllows(Detail.NAMES));
+        assertFalse(Hype.levelAllows(Detail.OFF));
     }
 }
