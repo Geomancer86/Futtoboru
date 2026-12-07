@@ -3294,5 +3294,125 @@
       "https://en.wikipedia.org/wiki/Technical_area"
     ],
     "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
+  },
+  {
+    "id": "figc-1966-foreign-ban",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-07-01",
+    "effective": "1966-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.figc-1966-foreign-ban"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified: the Wikipedia fetch did not confirm it): the FIGC registered no new foreign players from summer 1966, after the World Cup, to 1980. Men already registered stay; oriundi are local by registered nationality (Q-ER66-4). The market row market-italy-1966 closes the same day."
+  },
+  {
+    "id": "figc-1980-reopen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-07-01",
+    "effective": "1980-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.figc-1980-reopen"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): Italy reopens in 1980-81 with one foreigner a club (market-italy-1980 QUOTA 1)."
+  },
+  {
+    "id": "rfef-1962-foreign-ban",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-01",
+    "effective": "1962-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.rfef-1962-foreign-ban"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): the RFEF registered no new foreign players from 1962 to 1973. The market row market-spain-1962 closes the same day."
+  },
+  {
+    "id": "rfef-1973-reopen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-07-01",
+    "effective": "1973-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.rfef-1973-reopen"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): Spain reopens in 1973-74 (market-spain-1973)."
   }
 ]
