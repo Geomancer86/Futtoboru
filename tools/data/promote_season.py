@@ -23,6 +23,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import fill_grounds  # noqa: E402
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
 import season_rules  # noqa: E402
@@ -302,6 +303,7 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
         _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res, squad_target,
                   shipped=shipped_fillers(root, season), strength=strength)
         _generate_capacity(core, staging, season, res)
+    keep_capacity_steps65(out, staging)
     res.numbered = len(assign_ids.assign(out, write=True, strict=False))
     before = season_rules.STRICT_SQUAD_DUPLICATES
     season_rules.STRICT_SQUAD_DUPLICATES = before or strict  # --strict: the PACK-89 flip, tried on the copy only
@@ -478,6 +480,16 @@ def _generate_capacity(core: Path, staging: Path, season: str, res: Result) -> N
         changed = True
     if changed:
         _write(core / "grounds.json", grounds)
+
+
+def keep_capacity_steps65(out: Path, staging: Path) -> int:
+    """FIX-CAP65b (D31): the copy rewrites shared ground records from a gamedata root that may predate the START65-05 /
+    RP-30 1965 `capacityHistory` steps (PACK-97 merged an old copy over them). Re-apply the steps on the copy, never on
+    staging (a non-placeholder step stays; a placeholder one is refreshed). Returns the steps written."""
+    rows = _read(staging / "proposed" / fill_grounds.SETUP65) if (staging / "proposed" / fill_grounds.SETUP65).exists() else []
+    if not rows:
+        return 0
+    return len(fill_grounds.apply_capacities_1965(rows, out / "_no_staging", out, write=True))
 
 
 def render(season: str, res: Result, out: Path) -> list[str]:
