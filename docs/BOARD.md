@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| SND-05 (match sound wiring in MatchWatchView, on SND-09/10/06/04b) | WORKSTATION | `ws/SND-05` | 2026-12-07 |
 | LC65-SF (League Cup semi-final legs on separate days) / CONT-SRC (UEFA 1965 subs rule + Fairs/Mitropa organisers, sourced) (research PM slots) | WORKSTATION | `ws/LC65-SF`, `ws/CONT-SRC` | 2026-12-07 |
 | SND-11 (instant-result ticker sounds, on SND-08/06/10) | WORKSTATION | `ws/SND-11` | 2026-12-07 |
 | SND-04b (whistle/event cues + replay ring, Opus, on SND-04a) | WORKSTATION | `ws/SND-04b` | 2026-12-07 |
