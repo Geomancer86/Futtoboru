@@ -1,0 +1,155 @@
+[
+  {
+    "file": "sfx/bounce_dry.ogg",
+    "sha256": "a293060fe718a85fc42a493541e7feb0ae5ee78da635e578fa93b06944a3da08",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; bounce_dry built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/bounce_wet.ogg",
+    "sha256": "e7c31275822e891ed078ce2247cc00a886d6ffb9f593686efd57148ee55d5c20",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; bounce_wet built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/charge.ogg",
+    "sha256": "68206dfb1a5c3a5f3a147ee9d77051d2d60e46747b85aade8c57fa95b29ad3e3",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; charge built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/header.ogg",
+    "sha256": "73b105aa31aa7cb94e062e54581c470e20f2495effebc3aeecacc0752c8bcd0d",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; header built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/keeper_catch.ogg",
+    "sha256": "1f9e9b4ef6f35122f7af6e40179058bd3be2a7c0fa6ab4adfef201b7b20edb16",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; keeper_catch built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/keeper_parry.ogg",
+    "sha256": "01233339c83da3d0bd601999cbabfb51038a737aadf32b6438918d7a4f6c7863",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; keeper_parry built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/keeper_punch.ogg",
+    "sha256": "956b5faef5645e1d03378bdfe4bf7c6f6d8a2901a3aa3fc81a6dbd0d7615767c",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; keeper_punch built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/kick_firm.ogg",
+    "sha256": "b6f23dd9bc176cd6f8cec9670edf3c04a53f6c3a0e53618831074a0bc1f62f89",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; kick_firm built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/kick_hard.ogg",
+    "sha256": "5516b1cef0cbd56fd408864837ab573594056e7f8f470e90394c12dd5b2d10e6",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; kick_hard built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/kick_soft.ogg",
+    "sha256": "915aaa0d23f219ff1b24aca9a4f1b4c3883c90046c1cc270d146123f6c699cc0",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; kick_soft built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/net.ogg",
+    "sha256": "559212914417bbdacedcfbe9ab60ee622cd94f850b27d99f855e463f7178f17d",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; net built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/whistle_full.ogg",
+    "sha256": "9646a9ba9af590f0badff13b8b93a956d80cfdf6aa6e55c1ad9b47164c5390a6",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'full': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_goal.ogg",
+    "sha256": "203a07c7f36d5afbbf39b8c0011ef9b7721de396172ea7f3a209b5e3b8ceed80",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'goal': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_long.ogg",
+    "sha256": "cc711866392b03497efde304abe06443fe427c1aae7dd9d1854c46a583d6d7ea",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'long': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_short.ogg",
+    "sha256": "bf2d2762a68c63b65360189bfba610bdf612e9637a50b3fc5c1b468fdbbf6790",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'short': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_touchline.ogg",
+    "sha256": "592653798a9198ec2152af2f0a6fc194355259bbb6eb0f638a0e67d12cc89359",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'touchline': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/woodwork.ogg",
+    "sha256": "a7e26c5e1e0eaa91a17e79982800ceaa1968dad88b2bf476ed184b236efca06f",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; woodwork built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  }
+]
