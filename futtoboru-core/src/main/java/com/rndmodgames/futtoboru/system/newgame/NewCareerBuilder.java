@@ -1035,6 +1035,9 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
                 packDb::getPersonByDataId);
 
+        // RG-4 (D75): the regen profile pool starts with the record, one profile of every sourced man (source A)
+        com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(currentGame, packDb.getGameData());
+
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
     }

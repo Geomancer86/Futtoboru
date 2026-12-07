@@ -88,9 +88,11 @@ public final class SaveCodec {
      * 10: a club's committee wage band is in its book money, ECO-11;
      * 11: clubs have an optional latched {@code rung} and a top post's person a {@code contractTitle}; an older save's
      * {@code manager} loads as a secretary-manager and every club latches its rung on load
-     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b).
+     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b;
+     * 12: the game holds its regen profile pool ({@code game.regenProfiles}); an older save gets it built from the
+     * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4).
      */
-    public static final int SAVE_VERSION = 11;
+    public static final int SAVE_VERSION = 12;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
@@ -602,6 +604,10 @@ public final class SaveCodec {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),
                             RandomSource.seeded(loaded.getSeed()));
                 }
+                // RG-4 (last, once the world is complete): a save from before the regen pool (v11 or older) gets its source A profiles from the world it
+                // holds; a current save has its pool (even an empty one), so the load stays idempotent
+                com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
+                        DatabaseLoader.getInstance().getGameData());
             }
             return result;
         } catch (RuntimeException e) {

@@ -352,6 +352,12 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
     /** LD-11: league detail changes asked for in a running game, pending then applied at the rollover (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DetailChange> detailLedger = new ArrayList<>();
+    /**
+     * RG-4 (D75): the regen profile pool, source A (the record, read when the career started) and source B (men who
+     * retired in this career), see {@code engine.regen.RegenProfiles}. Null in a save from before v12: the load builds
+     * it from source A.
+     */
+    private List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles;
 
     /**
      * Proposed Matches
@@ -683,6 +689,15 @@ public class SaveGame implements Serializable {
             detailUpgrades = new ArrayList<>();
         }
         return detailUpgrades;
+    }
+
+    /** RG-4: the regen profile pool; null until {@code RegenProfiles.ensure} builds it */
+    public List<com.rndmodgames.futtoboru.data.RegenProfile> getRegenProfiles() {
+        return regenProfiles;
+    }
+
+    public void setRegenProfiles(List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles) {
+        this.regenProfiles = regenProfiles;
     }
 
     /** LD-09: the dormant pool (never null; empty in older saves) */
