@@ -1,0 +1,50 @@
+[
+  {
+    "id": "joe-mears-1905",
+    "firstName": "Joe",
+    "lastName": "Mears",
+    "born": "1905-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Mears"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality inferred from club."
+  },
+  {
+    "id": "denis-hill-wood-1906",
+    "firstName": "Denis",
+    "lastName": "Hill-Wood",
+    "born": "1906-06-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denis_Hill-Wood"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality inferred from club."
+  },
+  {
+    "id": "louis-edwards-1914",
+    "firstName": "Louis",
+    "lastName": "Edwards",
+    "born": "1914-06-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Edwards_(businessman)"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality inferred from club."
+  },
+  {
+    "id": "robert-kelly-1902",
+    "firstName": "Robert",
+    "lastName": "Kelly",
+    "born": "1902-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Kelly_(football_chairman)"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality inferred from club."
+  }
+]
