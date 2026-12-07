@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| CONT-16a (Copa Libertadores 1966 for the Argentine career: groups, semi groups, final; Boca/River enter Feb 1966; AI too) (WS lane) | WORKSTATION | `ws/CONT-16a` | 2026-12-07 |
 | ECO65-WALK (1965 club money walk: opening balance, wage bill, gate day; no 1888 constants reach 1965, D31) (WS lane) | WORKSTATION | `ws/ECO65-WALK` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
 | RG-14 (P5 youth: Boy record + save list + Door 14-16, on Q-P5 defaults) (research PM slot) | WORKSTATION | `ws/RG-14` | 2026-12-07 |
