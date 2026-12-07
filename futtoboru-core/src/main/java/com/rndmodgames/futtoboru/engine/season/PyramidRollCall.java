@@ -24,8 +24,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * 1965: Colon and Quilmes up from B, Almirante Brown from C, General Mitre from D; the Primera grows from 18 to 20).
  * Every level's final table of the season that ended goes through {@link PyramidRollover}; the leagues of the game
  * then take their new members as each rolls over (the result does not depend on the order of the levels). A pyramid
- * with an exchange link (England, Scotland) is never governed here: it keeps its votes. The player's club stays in
- * its level. Membership only: the fixtures are generated from it as always (D17, real 1966 results are never read).
+ * with an exchange link (England, Scotland) is never governed here: it keeps its votes (Argentina's are, from 1967:
+ * {@link #EXCHANGES_HERE}). The player's club moves as the AI's do (ER66-06c, D31). Membership only: the fixtures are generated from it as always (D17, real 1966 results are never read).
  */
 public final class PyramidRollCall {
 
@@ -166,8 +166,9 @@ public final class PyramidRollCall {
     }
 
     /**
-     * Sets the league's members to the pyramid's moves after the season that ended. The player's club stays where it
-     * is; clubs that leave stay in the world, those that arrive join (they were built with their league).
+     * Sets the league's members to the pyramid's moves after the season that ended. Clubs that leave stay in the
+     * world, those that arrive join (they were built with their league). ER66-06c (D31): the player's club moves as
+     * the AI's do (it stayed put while the links only promoted; from 1967 the Primera relegates).
      *
      * @return the clubs that joined
      */
@@ -186,17 +187,16 @@ public final class PyramidRollCall {
                 target.add(club.getId());
             }
         }
-        Club own = save.getCurrentClub();
         for (Club club : new ArrayList<>(league.getLeagueClubs() != null ? league.getLeagueClubs() : List.<Club>of())) {
-            if (club != null && club != own && !target.contains(club.getId())) {
+            if (club != null && !target.contains(club.getId())) {
                 Leagues.leave(league, club);
                 Log.info(Log.ENGINE_AUTHORITY, "PyramidRollCall", club.getName() + " leaves the " + league.getName());
             }
         }
         for (Long id : target) {
             Club club = save.getClubById(id);
-            if (club == null || club == own || Leagues.lists(league, club)) {
-                continue; // the player's club stays in its level
+            if (club == null || Leagues.lists(league, club)) {
+                continue;
             }
             Leagues.join(save, league, club);
             joined.add(club);

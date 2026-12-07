@@ -950,6 +950,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
         need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
+    # ER66-06c (FIX-POOL-1865, D31): a staged competition the pack already held stays in it (season-1893's Argentine
+    # levels 2-4 and the 1967 Metropolitano and Nacional are no 1893 edition's competition; a rebuild dropped them)
+    staged_comps = {r.get("id") for r in _read(staging / "competitions.json") or [] if isinstance(r, dict)}
+    need["competition"] |= {c for c in prev.get("competition", {}) if c in staged_comps}
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
