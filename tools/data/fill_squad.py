@@ -100,7 +100,7 @@ def fill(club: str, season: str, to: int, seed: int, staging: Path = STAGING, co
     crec = next((c for c in clubs if c["id"] == club), None)
     if crec is None:
         raise SystemExit(f"unknown club `{club}`")
-    country = crec.get("country", "england")
+    country = crec.get("namePool") or crec.get("country", "england")   # ARG-PLAY-8b: a British club abroad draws its founders' pool
     pool = names.load(country)
     year = int(season[:4])
     rng = random.Random(f"fill_squad|{club}|{season}|{seed}")

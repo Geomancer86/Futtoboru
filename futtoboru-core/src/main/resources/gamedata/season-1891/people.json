@@ -327,11 +327,11 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1891 line-ups (30 Aug 1891 league decider 3-3 and 13 Sep 1891 playoff). St. Andrew's half-back (30 Aug); 'Wyke' taken as the first name as printed."
   },
   {
-    "id": "andrew-edwards-1862",
-    "firstName": "Andrew",
-    "lastName": "Edwards",
-    "born": "1862",
-    "country": "argentina",
+    "id": "william-keay-1871",
+    "firstName": "William",
+    "lastName": "Keay",
+    "born": "1871",
+    "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
@@ -340,11 +340,11 @@
     "notes": "Generated man for st-andrews-athletic-ar 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "amos-king-1867",
-    "firstName": "Amos",
-    "lastName": "King",
-    "born": "1867",
-    "country": "argentina",
+    "id": "robert-wark-1865",
+    "firstName": "Robert",
+    "lastName": "Wark",
+    "born": "1865",
+    "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
@@ -353,11 +353,11 @@
     "notes": "Generated man for st-andrews-athletic-ar 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "anthony-brown-1867",
-    "firstName": "Anthony",
-    "lastName": "Brown",
-    "born": "1867",
-    "country": "argentina",
+    "id": "billy-sharp-1866",
+    "firstName": "Billy",
+    "lastName": "Sharp",
+    "born": "1866",
+    "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
@@ -366,11 +366,11 @@
     "notes": "Generated man for old-caledonians 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "isaiah-brown-1865",
-    "firstName": "Isaiah",
-    "lastName": "Brown",
-    "born": "1865",
-    "country": "argentina",
+    "id": "tommy-andrews-1870",
+    "firstName": "Tommy",
+    "lastName": "Andrews",
+    "born": "1870",
+    "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
     "sources": [

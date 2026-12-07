@@ -64,7 +64,7 @@ def league_clubs(season_rec: dict, competitions: dict) -> set:
                 str((competitions.get(comp) or {}).get("type", "")).upper() == "LEAGUE"):
             out |= set(ed.get("participants") or [])
     return out
-STRIP = ("amateurDual",)  # validate.py knows it, the Java loader's schema does not (promote_season.JAVA_UNKNOWN)
+STRIP = ("amateurDual", "namePool")  # validate.py knows it, the Java loader's schema does not (promote_season.JAVA_UNKNOWN)
 
 
 def _read(path: Path):
@@ -187,10 +187,11 @@ def minimum_squad(contracts: list, club: str, league: bool) -> int:
 
 
 def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
-                    here: set, staged_ids: set) -> dict:
+                    here: set, staged_ids: set, name_pool: str | None = None) -> dict:
     """FIX-BUILD-CHURN: up to `need` men the pack's last build generated for `club` (generated, in its squad, in squad
     order, not named by this staging squad or staged people), with their position and rating, to keep instead of a new
-    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him)."""
+    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him). ARG-PLAY-8b: a club with a
+    staged `namePool` keeps only men of that pool's country (a pool changed by design redraws, the old men retire)."""
     old = next((r for r in prev_squads if r.get("club") == club), None) or {}
     now = {p.lower() for p in sq.get("players") or []}
     out = {"people": [], "players": [], "positions": {}, "ratings": {}}
@@ -199,6 +200,8 @@ def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_peop
         if len(out["people"]) >= need:
             break
         if low not in prev_generated or low in now or low in staged_ids or low in here or low not in prev_people:
+            continue
+        if name_pool and prev_people[low].get("country") != name_pool:
             continue
         out["people"].append(prev_people[low])
         out["players"].append(pid)
@@ -361,10 +364,17 @@ def history_seasons(season: str, root: Path, pack: str, staging: Path) -> list:
         if isinstance(m, dict):
             declared |= {s for s in m.get("seasons") or [] if shape.match(s)}
     last = max((s for s in declared if s < season), default=None)
+    # ARG-PLAY-8b: a season another pack (listed after this one: calendar-year start packs are not in time order)
+    # already holds is not history to copy again (the 1891 pack would duplicate season-1890's `1890`)
+    held = set()
+    for p in root.iterdir():
+        m = _read(p / "pack.json") if p.is_dir() and p.name != pack else None
+        if isinstance(m, dict):
+            held |= {s for s in m.get("seasons") or [] if shape.match(s)}
     countries = set((_read(staging / "seasons" / season / "season.json") or {}).get("countries") or [])
     out = []
     for d in sorted((staging / "seasons").iterdir()):
-        if not (d.is_dir() and shape.match(d.name) and (last is None or d.name > last) and d.name < season
+        if not (d.is_dir() and shape.match(d.name) and (last is None or d.name > last) and d.name < season and d.name not in held
                 and (d / "season.json").exists()):
             continue
         if is_calendar(season) and not countries & set((_read(d / "season.json") or {}).get("countries") or []):
@@ -773,6 +783,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
     kept_ids = _read(out / "ids.json")
+    old_manifest = _read(out / "pack.json") or {}  # ARG-PLAY-8b: its hand-written D61 fields survive the rebuild
     prev_generated = {r["id"].lower() for r in _read(out / "people.json") or []  # REBUILD65: the pack's own fillers
                       if isinstance(r, dict) and r.get("id") and r.get("generated")}
     # PROMO-91 (D31): a rebuilt follow-on pack keeps the records it already held (moved in from a later pack on its first
@@ -987,7 +998,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                "positions": {k: v for k, v in (sq.get("positions") or {}).items() if k in here}}
         # FIX-BUILD-CHURN (D31): the men this builder generated for the club last build keep their slot (same ids, so the
         # name pools can be rebuilt without retiring and redrawing them); only slots beyond them are drawn
-        kept = reuse_generated(club, need, sq, prev_squads, prev_people, prev_generated, here, staged_ids)
+        kept = reuse_generated(club, need, sq, prev_squads, prev_people, prev_generated, here, staged_ids,
+                                (_read(staging / "clubs.json") and next((c.get("namePool") for c in _read(staging / "clubs.json") if c.get("id") == club), None)))
         if kept["people"]:
             taken |= {r["id"] for r in kept["people"]}
             generated += kept["people"]
@@ -1190,6 +1202,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if follow_on:
         manifest["name"] = f"Season {season} (follow-on season)"
         manifest["startSeasons"] = []
+    old = old_manifest
+    keep = {k: old[k] for k in ("level", "squadTarget", "sources", "notes") if k in old and k not in manifest}
+    if keep:
+        merged = {**manifest, **keep}  # the old manifest's key order, new keys after, `files` last
+        manifest = {k: merged[k] for k in [*old, *merged] if k in merged and k != "files"} | {"files": manifest["files"]}
     _write(out / "pack.json", manifest)
     yielded = {}
     if follow_on:

@@ -100,7 +100,7 @@ def _needs(season_dir: Path) -> dict[str, set]:
 # Fields validate.py allows but the Java loader's schema (GameData.spec) rejects today: left in the copy, GameData
 # reports an error. PACK-89 must add them to the Java spec or drop them; the dry run drops them AFTER validating
 # (the validator needs them for squad rule 9) so a Java test can still load the copy. Re-applied each chained season.
-JAVA_UNKNOWN = {"clubs.json": ("amateurDual",)}
+JAVA_UNKNOWN = {"clubs.json": ("amateurDual", "namePool")}
 
 
 def _strip_unknown_to_java(core: Path) -> None:
