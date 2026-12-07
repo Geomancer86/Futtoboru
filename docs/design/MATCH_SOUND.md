@@ -191,6 +191,8 @@ Order: SND-02, SND-03 and SND-10 in parallel; SND-04a, 04b, 05; SND-06, 07; SND-
 answered (they can source while code lands); SND-11 last. Nothing blocks a gameplay lane.
 
 ## 7. Questions for the producer (pick a letter; recommended marked *)
+
+**Answered by the producer, 7 Dec 2026 (D77):** Q1 A, Q2 A, **Q3 B** (no listen gate: assets ship to develop, heard at the playtest), Q4 A, Q5 A, Q6 A (on, master 70: SND-02 default), Q7 A, Q8 A. Section 4 step "before it merges (Q3)" is void: no listen page blocks a merge.
 - **Q1. Licences allowed in the public repo.** A* CC0 / public domain / own recordings / in-repo generated only.
   B also CC-BY with a credits screen. C also a royalty-free commercial pack kept in the private repo (the public build
   stays complete without it).
