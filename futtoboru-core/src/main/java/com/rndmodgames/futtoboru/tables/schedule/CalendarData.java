@@ -35,7 +35,9 @@ public final class CalendarData {
         /** QOL-05: deadlines: the retained list opens / closes, a draw, a letter's reply-by day */
         RETAINED_OPENS, RETAINED_CLOSES, DRAW, REPLY_DUE,
         /** POL-05: the league's transfer deadline (registrations close); the entry's opponent holds the why line */
-        TRANSFER_DEADLINE
+        TRANSFER_DEADLINE,
+        /** TS-02a: the club's August trial match, First XI v Reserves (own: First XI goals, other: Reserves goals) */
+        TRIAL_MATCH
     }
 
     /** QOL-05: the mandatory draw letters (their day is a draw day on the calendar). */
@@ -80,6 +82,7 @@ public final class CalendarData {
         deadlines = new ArrayList<>(deadlines);
         deadlines.addAll(transferDeadlines(com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.markers(game,
                 game.getCurrentClub(), today)));
+        deadlines.addAll(trialMatches(game.getTrialMatches(), game.getCurrentClub()));
         return cells(month, today, game.getCurrentClub(), competitionsOf(game), clubNames(game),
                 game.getScheduledMessages(), deadlines);
     }
@@ -131,6 +134,22 @@ public final class CalendarData {
         return out;
     }
 
+    /** TS-02a: the club's trial matches held or played, on their days. */
+    public static List<Dated> trialMatches(List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> all, Club club) {
+        List<Dated> out = new ArrayList<>();
+        if (all == null || club == null || club.getId() == null) {
+            return out;
+        }
+        for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch t : all) {
+            if (t != null && club.getId().equals(t.getClub()) && t.getDate() != null
+                    && (t.isArranged() || t.isPlayed())) {
+                out.add(new Dated(t.getDate().toLocalDate(), new Entry(Kind.TRIAL_MATCH, null, true, null,
+                        t.isPlayed(), null, t.getFirstGoals(), t.getReserveGoals())));
+            }
+        }
+        return out;
+    }
+
     private static Entry deadline(Kind kind, String subject) {
         return new Entry(kind, null, false, subject, false, null, 0, 0);
     }
@@ -155,7 +174,7 @@ public final class CalendarData {
             return false;
         }
         for (Entry e : cell.entries()) {
-            if (e.match() != null) {
+            if (e.match() != null || e.kind() == Kind.TRIAL_MATCH) {
                 return false;
             }
         }
@@ -262,6 +281,8 @@ public final class CalendarData {
             return "category.recruitment";
         case TEST_MATCH:
             return "category.authority";
+        case TRIAL_MATCH:
+            return "category.recruitment";
         case TRAINING:
             return "state.warning";
         case MESSAGE:

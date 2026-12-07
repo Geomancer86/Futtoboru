@@ -72,8 +72,8 @@ public final class LawsPage {
 
     /** The 30 June that ends the season {@code date} falls in (a season runs 1 July to 30 June). */
     public static LocalDate seasonEnd(LocalDate date) {
-        int year = date.getMonthValue() >= 7 ? date.getYear() + 1 : date.getYear();
-        return LocalDate.of(year, 6, 30);
+        int year = date.getMonthValue() >= 7 ? date.getYear() + 1 : date.getYear(); // SEASON-WINDOW-OK the laws' year (1 July), not a club season
+        return LocalDate.of(year, 6, 30); // SEASON-WINDOW-OK the laws' year ends 30 June everywhere
     }
 
     /**
