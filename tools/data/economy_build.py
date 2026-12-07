@@ -434,6 +434,112 @@ CHESTER_D4_MEAN = CHESTER_D4_TOTAL / CHESTER_D4_SEASONS / CHESTER_D4_CLUBS
 BOTTOM_ANCHOR65 = {"England Division 1": "England Division 4"}
 
 
+# ECO65-PH2 (producer D79): members' money (season tickets and members' subscriptions, the ledger's `subscriptions`) per
+# club, a squad field (pounds a year). Two anchors, like the wage bill: Division 1 on Everton's printed season-ticket sales
+# 1964-65 (RP-31c, 78,572 against players' wages 76,687: members' money = 1.02 x the wage bill), Division 4 on Port Vale's
+# printed 1964-65 accounts (RP-31d: gate receipts 24,117, players' wages 41,092; no season-ticket line, so its members'
+# money is Everton's season tickets : League gates share, 0.585, of its gates, an estimate). Port Vale's own bill is its
+# printed 1964-65 players' wages (the accounts year before the start, as Everton's); its 1965-66 line (54,552, the year's
+# outcome, a 29,696 loss) is noted, not used: it sits above every band-1 club's generated bill. The other Division 4 bills
+# take the one share that keeps the division's mean on Chester's bill (ANCHOR2). A club's members' money is
+# its wage bill times its league's ratio; Divisions 2-3 (and Scotland, an English anchor borrowed) sit between the two
+# ratios at their league's log position between the Div 1 and Div 4 mean bills (as ANCHOR2), clamped to the two.
+# Everton's own figure is the printed one; every other figure `placeholder` with the anchor named (D30).
+RP31D = "economy_1965_RP-31d.json"
+SUBS_ANCHOR_TOP = ("England Division 1", "everton", "club annual accounts 1964-65: season ticket sales",
+                   "club annual accounts 1964-65: League gate receipts")
+SUBS_ANCHOR_BOTTOM = ("England Division 4", "burslem-port-vale", "1964-65")
+# Exeter City (Div 3): its printed 1964-65 Red and White Club (gaming-act lottery) revenue and Supporters Club profit,
+# both money members and supporters put in, are added to its generated members' money (RP-31d)
+SUBS_ADDS = {"exeter-city": ("Red and White Club (gaming-act lottery) revenue", "Supporters Club annual profit (year to 30 June 1965)")}
+# prices printed for a club, no holders' count, so no money: named in the note only (RP-31c, RP-31d)
+SUBS_PRICES = {"leicester-fosse": "season tickets 7 to 10 guineas, terrace 4s, centre seat 11s, 1964-65 (club handbook, RP-31d)",
+               "newton-heath": "season tickets 8.50 / 12.50 pounds, 1965-66 (RP-31c)"}
+
+
+def _anchors(prop: Path, name: str) -> list:
+    raw = _json(prop / name, {})
+    return [a for a in (raw.get("anchors", []) if isinstance(raw, dict) else []) if isinstance(a, dict)]
+
+
+def _members65(out: list, strength: list, prop: Path) -> None:
+    """ECO65-PH2: write `subscriptions` + `subscriptionsSource` on every row; Port Vale's printed 1965-66 wage bill."""
+    c_anchors, d_anchors = _anchors(prop, RP31C), _anchors(prop, RP31D)
+    lg_of = {s["club"]: s.get("league") for s in strength}
+    top_lg, top_club, st_fact, gate_fact = SUBS_ANCHOR_TOP
+    bot_lg, bot_club, bot_season = SUBS_ANCHOR_BOTTOM
+
+    def one(anchors, club, fact, season=None):
+        return next((a for a in anchors if a.get("club") == club and str(a.get("fact", "")).startswith(fact)
+                     and (season is None or a.get("season") == season)), None)
+    st, gate = one(c_anchors, top_club, st_fact), one(c_anchors, top_club, gate_fact)
+    wages = one(c_anchors, top_club, ANCHOR_WAGES)
+    pv_w, pv_g = one(d_anchors, bot_club, "players' wages", bot_season), one(d_anchors, bot_club, "gate receipts", bot_season)
+    if not (st and gate and wages and pv_w and pv_g):
+        return
+    rows = {r["club"]: r for r in out}
+    # Port Vale's printed players' wages 1964-65 (sourced) replaces its generated bill; the rest of its division takes the
+    # one share that keeps the Division 4 mean on Chester's bill (ANCHOR2)
+    if bot_club in rows:
+        r = rows[bot_club]
+        r["wageBill"] = int(round(float(pv_w["decimalPounds"])))
+        pv_next = one(d_anchors, bot_club, "players' wages", "1965-66")
+        r["wageBillSource"] = {"kind": "sourced", "confidence": "unverified",
+                               "sources": sorted({pv_w["source"]} | ({pv_next["source"]} if pv_next else set())),
+                               "note": (f"Port Vale accounts 1964-65 (Division 3): players' wages {r['wageBill']:,} pounds, "
+                                        f"gate receipts {int(pv_g['decimalPounds']):,}; 1965-66 (Division 4): players' wages "
+                                        f"54,552, gates 30,994, loss 29,696")}
+        rest = [x for x in out if lg_of.get(x["club"]) == bot_lg and x["club"] != bot_club]
+        if rest:
+            k = (CHESTER_D4_MEAN * (len(rest) + 1) - r["wageBill"]) / sum(x["wageBill"] for x in rest)
+            for x in rest:
+                x["wageBill"] = int(round(x["wageBill"] * k / 100.0)) * 100
+                if x.get("wageBillSource", {}).get("note"):
+                    x["wageBillSource"] = {**x["wageBillSource"], "note": x["wageBillSource"]["note"] + (
+                        f"; x{k:.3f} so the division's mean stays on Chester's bill with Port Vale's printed 1964-65 "
+                        f"wages ({r['wageBill']:,}) in it (ECO65-PH2)")}
+    m = {}
+    for r in out:
+        m.setdefault(lg_of.get(r["club"]), []).append(r["wageBill"])
+    mean = {k: sum(v) / len(v) for k, v in m.items()}
+    st_gate = float(st["decimalPounds"]) / float(gate["decimalPounds"])
+    rho1 = float(st["decimalPounds"]) / float(wages["decimalPounds"])
+    pv_members = st_gate * float(pv_g["decimalPounds"])
+    rho4 = pv_members / float(pv_w["decimalPounds"])
+    m1, m4 = mean[top_lg], mean[bot_lg]
+    srcs = sorted({st["source"], gate["source"], wages["source"], pv_w["source"]})
+    for r in out:
+        lg = lg_of.get(r["club"])
+        f = min(1.0, max(0.0, math.log(m1 / mean[lg]) / math.log(m1 / m4)))
+        rho = rho1 * (rho4 / rho1) ** f
+        subs = int(round(rho * r["wageBill"] / 100.0)) * 100
+        note = (f"estimate: wage bill x {rho:.3f}, the {lg} ratio between the two anchors (Everton 1964-65 season "
+                f"tickets {int(st['decimalPounds']):,} / players' wages {int(wages['decimalPounds']):,} = {rho1:.3f} for "
+                f"Division 1; Port Vale 1964-65 gates {int(pv_g['decimalPounds']):,} x Everton's season tickets : League "
+                f"gates {st_gate:.3f} / its wages {int(pv_w['decimalPounds']):,} = {rho4:.3f} for Division 4)")
+        src = {"kind": "estimate", "confidence": "placeholder", "sources": [SRC65] + srcs, "note": note + " (placeholder, D30)"}
+        if r["club"] == top_club:
+            subs = int(round(float(st["decimalPounds"])))
+            src = {"kind": "sourced", "confidence": "unverified", "sources": [st["source"]],
+                   "note": f"Everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): season ticket sales {subs:,} pounds"}
+        elif r["club"] == bot_club:
+            subs = int(round(pv_members / 100.0)) * 100
+            src = {**src, "note": (f"estimate: Port Vale 1964-65 gate receipts {int(pv_g['decimalPounds']):,} x Everton's "
+                                   f"season tickets : League gates {st_gate:.3f}; its accounts print no season-ticket line "
+                                   f"(placeholder, D30)")}
+        if r["club"] in SUBS_ADDS:
+            adds = [one(d_anchors, r["club"], fact) for fact in SUBS_ADDS[r["club"]]]
+            adds = [a for a in adds if a and a.get("decimalPounds") is not None]
+            extra = int(round(sum(float(a["decimalPounds"]) for a in adds)))
+            subs += extra
+            src = {**src, "sources": src["sources"] + sorted({a["source"] for a in adds}),
+                   "note": src["note"] + "; plus " + " and ".join(f"{a['fact']} {float(a['decimalPounds']):,.0f}" for a in adds)
+                   + f" (printed 1964-65, unverified) = {extra:,} pounds"}
+        if r["club"] in SUBS_PRICES:
+            src = {**src, "note": src["note"] + "; prices printed: " + SUBS_PRICES[r["club"]] + ", no holders' count"}
+        r["subscriptions"], r["subscriptionsSource"] = subs, src
+
+
 def _accounts65(prop: Path) -> dict:
     """{club: {"wages": pounds, "income": pounds, "sources": [...], "note": str}} of the clubs with a 1964-65 accounts anchor."""
     raw = _json(prop / RP31C, {})
@@ -558,6 +664,7 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
                     "contractBand": {"standing": standing, "currency": "gbp", "minWeeklyPence": wb["minWeeklyPence"],
                                      "maxWeeklyPence": wb["maxWeeklyPence"], "bandId": wb["id"],
                                      "confidence": wb.get("confidence", "placeholder")}})
+    _members65(out, strength, prop)  # ECO65-PH2
     if write:
         (prop / SETUP65_06).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     return out

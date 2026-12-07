@@ -1891,6 +1891,9 @@ public class DatabaseLoader {
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
 
+            if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
+                club.setSubscriptions(sq.decimal("subscriptions"));
+            }
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
             if (sq.ref("manager") != null || sq.ref("president") != null) {
                 squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
