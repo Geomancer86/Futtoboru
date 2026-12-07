@@ -135,7 +135,7 @@ public final class YouthIntake {
 
     /** @return true on 1 May, the only day the intake runs */
     public static boolean intakeDay(LocalDate day) {
-        return day != null && day.getMonth() == Month.MAY && day.getDayOfMonth() == 1;
+        return day != null && day.getMonth() == Month.MAY && day.getDayOfMonth() == 1; // SEASON-WINDOW-OK: the world's one fixed intake day, 1 May like Ageing (REGENS.md section 12), not a club's season date
     }
 
     /** The day step: on 1 May only, the intake of the game's regions and clubs. @return the boys noted */
