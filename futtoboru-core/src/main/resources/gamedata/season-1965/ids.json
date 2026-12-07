@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212013,
+  "next": 212021,
   "ids": {
     "continent": {},
     "country": {},
@@ -2017,7 +2017,15 @@
       "ruben-pachame-1944": 212004,
       "ruben-vazquez-1940": 212005,
       "victor-longo-1940": 212006,
-      "victor-toledo-1944": 212007
+      "victor-toledo-1944": 212007,
+      "agustin-balbuena-1945": 212013,
+      "alejo-medina-1941": 212014,
+      "alfredo-obberti-1945": 212015,
+      "anibal-tarabini-1941": 212016,
+      "luis-medina-1940": 212017,
+      "luis-tremonti-1938": 212018,
+      "nestor-cardoso-1935": 212019,
+      "reynaldo-aimonetti-1943": 212020
     },
     "region": {},
     "season": {
@@ -2074,6 +2082,8 @@
       "armando-jose-rossi-1941",
       "armando-roldan-1942",
       "atilio-zubiria-1938",
+      "bernardo-palumbo-1943",
+      "bruno-echeverria-1943",
       "carlos-alberto-campos-1939",
       "carlos-juarez-1945",
       "carlos-pizarro-1937",
@@ -2091,15 +2101,21 @@
       "miguel-reynoso-1941",
       "nestor-navarro-1939",
       "nicolas-funes-1938",
+      "orlando-olmos-1944",
       "osvaldo-ariel-suarez-1942",
       "ovidio-alvarez-1945",
       "pascual-benitez-1941",
+      "pedro-pablo-lombardi-1942",
       "pedro-pablo-roldan-1938",
+      "ramiro-leiva-1945",
+      "ricardo-daniel-arias-1941",
       "ricardo-daniel-vidal-1939",
       "rodolfo-godoy-1941",
       "rodolfo-romano-1941",
+      "roque-antonio-gimenez-1943",
       "ruben-dario-rios-1939",
       "tomas-nunez-1940",
+      "vicente-arias-1942",
       "victor-nunez-1943",
       "victor-prieto-1939"
     ]

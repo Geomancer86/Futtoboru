@@ -3437,7 +3437,6 @@
       "elias-orellana-1941",
       "dante-ernesto-lucero-1941",
       "angel-antonio-nunez-1944",
-      "orlando-olmos-1944",
       "luis-medina-1940"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (All Boys 1964-1965). Partial.",
@@ -3516,10 +3515,6 @@
       },
       "angel-antonio-nunez-1944": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "orlando-olmos-1944": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -3616,11 +3611,6 @@
       },
       "angel-antonio-nunez-1944": {
         "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "orlando-olmos-1944": {
-        "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -4489,11 +4479,6 @@
       "ismael-martinez-1937",
       "angel-antonio-perez-1943",
       "fabian-cano-1941",
-      "pedro-pablo-lombardi-1942",
-      "bernardo-palumbo-1943",
-      "ramiro-leiva-1945",
-      "bruno-echeverria-1943",
-      "ricardo-daniel-arias-1941",
       "luis-tremonti-1938",
       "alfredo-obberti-1945",
       "agustin-balbuena-1945",
@@ -4560,26 +4545,6 @@
       },
       "fabian-cano-1941": {
         "position": "right-wing",
-        "source": "placeholder"
-      },
-      "pedro-pablo-lombardi-1942": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "bernardo-palumbo-1943": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ramiro-leiva-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bruno-echeverria-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ricardo-daniel-arias-1941": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -4655,31 +4620,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fabian-cano-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-pablo-lombardi-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bernardo-palumbo-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ramiro-leiva-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bruno-echeverria-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-daniel-arias-1941": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -7452,7 +7392,6 @@
       "miguel-franco-1942",
       "raul-benitez-1943",
       "gabriel-gatti-1941",
-      "roque-antonio-gimenez-1943",
       "anibal-tarabini-1941"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (Temperley 1962-1965). Partial.",
@@ -7531,10 +7470,6 @@
       },
       "gabriel-gatti-1941": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "roque-antonio-gimenez-1943": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -7631,11 +7566,6 @@
       },
       "gabriel-gatti-1941": {
         "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roque-antonio-gimenez-1943": {
-        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -8086,7 +8016,6 @@
       "ricardo-daniel-vazquez-1942",
       "walter-duarte-1944",
       "ramiro-cabrera-1937",
-      "vicente-arias-1942",
       "reynaldo-aimonetti-1943"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (Villa Dalmine 1965). Partial.",
@@ -8165,10 +8094,6 @@
       },
       "ramiro-cabrera-1937": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "vicente-arias-1942": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -8264,11 +8189,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramiro-cabrera-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "vicente-arias-1942": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
