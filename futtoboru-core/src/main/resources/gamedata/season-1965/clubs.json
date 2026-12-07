@@ -199,6 +199,19 @@
     "notes": "Founded 1 May 1906 by friends of the San Bernardo parish in the premises of the 17th section of the Socialist Party (Dorrego and Giribone, now Córdoba), Buenos Aires. One of the eighteen clubs of the 1931 Liga Argentina de Football; its first professional match was a draw away at Boca Juniors on 31 May 1931; 1931 final position 7th (42 points). Ground not staged: the page's stadium dates from 2011 (earlier ground in San Martín 1945-2005); the 1930s ground was not read."
   },
   {
+    "id": "chaco-for-ever",
+    "name": "Chaco For Ever",
+    "fullName": "Club Atlético Chaco For Ever",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "R-357: es Wikipedia: Resistencia, Chaco; founded 27 July 1913 by Alfredo López Lotero, Humberto Brignole and Justino Soto as main promoters, splitting from Club Atlético Sarmiento (the name For Ever was chosen over San Fernando); black and white; Albinegro, Negro. Ground Estadio Juan Alberto García, Avenida 9 de Julio 2222, capacity 25,000, opened 18 October 1986 (infobox; the history section says 1960, inconsistent). Primera División 1989-90 and 1990-91; Nacional B 1988-89; Argentino A 1995-96; promotion to the Primera B Nacional December 2021 (final v Gimnasia y Tiro, 1-0). First 100,000 of 149,843 characters read. ER66-06c: an interior club of the Campeonato Nacional 1967 (es Wikipedia).",
+    "founded": 1913
+  },
+  {
     "id": "club-almagro",
     "name": "Almagro",
     "fullName": "Club Almagro",
@@ -281,6 +294,34 @@
       "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
     ],
     "notes": "Founded 12 Oct 1904 in Villa Crespo, Buenos Aires (nickname Los Bohemios); played Independiente's first match, a 2-2 on 19 Aug 1904 in Flores (en Wikipedia, Independiente page; that predates the founding date and is unreconciled). Joined the AFA's third division in 1906, the Segunda in 1907, promoted to the Primera in 1912 (es Wikipedia). Atlanta was one of the clubs of the 1912 FAF table. Colours and ground not given in the cited text."
+  },
+  {
+    "id": "club-atletico-belgrano",
+    "name": "Belgrano",
+    "fullName": "Club Atlético Belgrano",
+    "founded": 1905,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "R-325: es Wikipedia (Córdoba; not the Belgrano of Buenos Aires staged as belgrano-football-club / belgrano-athletic-club): officially founded 19 March 1905 in a vacant lot of the Pueblo de La Toma (today barrio Alberdi) by a group of children (the five Lascano brothers Esteban, Balbino, Nicolás, José and Ricardo, Telmo Baigorria, Ernesto Barabraham, Nicolás Flores, Ramón Quiroga, Arturo Orgaz and others) and one adult woman, Rosario Soria de Lascano. Sky blue with white details; La B, El Pirata, El Celeste. Ground Julio César Villagra (Gigante de Alberdi), Arturo Orgaz 510, Córdoba, capacity 38,500, opened 17 March 1929. First Liga Cordobesa champion 1933; Torneo Regional 1985-86; promotions to Primera 1991, 1998, 2006, 2011; Copa Sudamericana 2013 and 2015; Apertura champion May 2026 (3-2 v River Plate in the final as printed). The page is inconsistent on the Apertura 2011 finish (third or fourth). Rival Talleres (Clásico cordobés). First 100,000 of 367,069 characters read. 6 seasons in the 2011-25 Argentine tables. ER66-06c: an interior club of the Campeonato Nacional 1968, 1971, 1972 (es Wikipedia)."
+  },
+  {
+    "id": "club-atletico-central-cordoba-santiago-del-estero",
+    "name": "Central Córdoba (SdE)",
+    "fullName": "Club Atlético Central Córdoba",
+    "founded": 1919,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "R-325: es Wikipedia (Santiago del Estero; not `central-cordoba-rosario`): founded 3 June 1919 at the corner of Av. Belgrano and Sarmiento (where the Biblioteca 9 de Julio had stood) by Alfredo Terrera, Cruciano Figueroa, Miguel Pulvet, José Cruellas, Luis Méndez, Eleodoro Morales Sánchez, Lázaro Peria, Telmo Luna, Enrique Rizo Patrón, José Pereyra and Ricabel Santillán. Black and white; El Ferroviario. Ground Estadio Alfredo Terrera, capacity 20,000 (infobox; about 12,000 in the text), opened 21 October 1946; most home games now at the Estadio Único Madre de Ciudades (30,000 seated, opened 4 March 2021). Torneo Federal A 2018; Copa Argentina 2024 (1-0 v Vélez, its first title); Nacional debut 1967, Primera 1971, promoted to the Superliga 2019; Copa Libertadores and Sudamericana 2025. Rivals Güemes (clásico del oeste), Mitre (Clásico santiagueño). First 100,000 of 198,440 characters read. 12 seasons in the 2011-25 Argentine tables. ER66-06c: an interior club of the Campeonato Nacional 1967 (es Wikipedia)."
   },
   {
     "id": "club-atletico-colegiales-argentina",
@@ -416,6 +457,35 @@
     "founded": 1917
   },
   {
+    "id": "club-atletico-san-martin-mendoza",
+    "name": "San Martin (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: interior club of the Campeonato Nacional 1967, 1969, 1972 (es Wikipedia, printed 'San Martin', city printed \"San Martin\" (the page links San Martin (Mendoza))). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
+  },
+  {
+    "id": "club-atletico-san-martin-tucuman",
+    "name": "San Martín de Tucumán",
+    "fullName": "Club Atlético San Martín",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "R-357: es Wikipedia: San Miguel de Tucumán; founding act signed 2 November 1909 by 14 young men of the south of the city (Romelio Castro, Ezequiel Riquelme, Secundino Torossi, Medardo Figueroa, Ramón Méndez, Zacarías Robles, Segundo Medina, Manuel Reynoso, Justo González, Alberto Muruaga, Segundo Rivero, Amado Pereyra, Ángel Suárez, Ramón Romano); red and white; El Santo, El Ciruja. Ground La Ciudadela, Bolívar 1960, capacity 30,250, opened 24 March 1932. Copa de la República 1944 (AFA recognition 2013 or 2014, both printed); Torneo Argentino B 2004-05; Primera B Nacional 2007-08; four Primera División spells (1988-89, 1992-93, 2008-09, 2018-19 printed). The tables call it San Martín (T). First 100,000 of 307,065 characters read. ER66-06c: an interior club of the Campeonato Nacional 1968, 1969, 1970, 1971, 1972 (es Wikipedia).",
+    "founded": 1909
+  },
+  {
     "id": "club-atletico-san-telmo",
     "name": "San Telmo",
     "fullName": "Club Atlético San Telmo",
@@ -547,6 +617,66 @@
       }
     ],
     "notes": "R-391: Gerli, Lanus Partido, Greater Buenos Aires; founded 15 Sep 1915 in Villa Porvenir (Avellaneda) as a Greco-Roman wrestling club; football in official tournaments from 1918; Primera from 1920 (after the 1919 intermediate title), returned after winning the 1927 Primera B, best finish 5th of 23 in 1934. Nickname Porve. Ground Estadio Gildo Francisco Ghersinich, capacity 14,000, current stadium opened 24 Apr 1971 (earlier in Lanus to 1939 and Gerli 1942-68). Honours: Intermedia 1920, Primera B 1927 and 1997-98, Primera C 1943 and 1954, Primera D 2016; Primera C in 2024. Colours not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "club-huracan-ingeniero-white",
+    "name": "Huracan (Ingeniero White)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "ER66-06c: interior club of the Campeonato Nacional 1968 (es Wikipedia, printed 'Huracan', city printed \"Ingeniero White\"). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
+  },
+  {
+    "id": "club-sportivo-desamparados",
+    "name": "Desamparados",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: interior club of the Campeonato Nacional 1969, 1972 (es Wikipedia, printed 'Desamparados', city printed \"San Juan\"). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
+  },
+  {
+    "id": "club-sportivo-independiente-rivadavia",
+    "name": "Independiente Rivadavia",
+    "fullName": "Club Sportivo Independiente Rivadavia",
+    "founded": 1913,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "R-328: es Wikipedia: founded 24 January 1913 (officially; refounded by the merger with Club Sportivo Rivadavia on 4 January 1919) in Mendoza (founders not printed); names Club Belgrano (1902), Club Atlético Belgrano (1908), Club Atlético Independiente (1913); blue; La Lepra, Azul del Parque. 25 Liga Mendocina titles; Torneo Regional 1980; promoted to the Primera División 2023 (Primera B Nacional Zona B and final); Copa Argentina 2025 (5-3 on penalties v Argentinos Juniors after 2-2). Page read to 100,000 of 300,270 characters. ER66-06c: an interior club of the Campeonato Nacional 1968 (es Wikipedia).",
+    "nameHistory": [
+      {
+        "name": "Club Belgrano",
+        "from": 1902,
+        "to": 1908,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+        ]
+      },
+      {
+        "name": "Club Atlético Belgrano",
+        "from": 1908,
+        "to": 1913,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+        ]
+      },
+      {
+        "name": "Club Atlético Independiente",
+        "from": 1913,
+        "to": 1919,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+        ]
+      }
+    ]
   },
   {
     "id": "club-tristan-suarez",
@@ -823,6 +953,21 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Avellaneda (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "gimnasia-y-esgrima-de-mendoza",
+    "name": "Gimnasia y Esgrima de Mendoza",
+    "fullName": "Club Atlético Gimnasia y Esgrima",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "R-357: es Wikipedia: football club founded 30 August 1908 in the city of Mendoza by members of the Club de Pelota (founders printed: Pedro and Vicente Elorza, Máximo Sartori, Facundo and Salvador Civit, Facundo and Roberto Levalle, Fernando Menéndez, Juan A. Moyano, César and Jorge Ortiz, R. Cass, Reinaldo Young, W. Hooden, F. G. Wood, Luciano Chabrié); white and black; Lobo del Parque, Mensana, Los 33. Predecessors printed: Club de Esgrima (1890), Club de Pelota (1893), Club Social de Gimnasia y Esgrima (renaming decided 1902) (no nameHistory: not names of this club id). Ground Estadio Víctor Antonio Legrotaglie, capacity 14,000, opened 25 March 1934. Liga Mendocina 20 titles (1922 to 2001 printed); Campeonato Nacional/Primera División 1967-85 (nine appearances); Torneo Argentino B 2005-06 and 2013-14; Federal A promotion 2014. The 2025 Primera Nacional title is staged as an event but not printed in the first 100,000 of 312,923 characters read. Earlier staged Argentine tables call it Gimnasia y Esgrima (M). ER66-06c: an interior club of the Campeonato Nacional 1970, 1971, 1972 (es Wikipedia).",
+    "founded": 1908
+  },
+  {
     "id": "gimnasia-y-esgrima-la-plata",
     "name": "Gimnasia y Esgrima La Plata",
     "fullName": "Club de Gimnasia y Esgrima La Plata",
@@ -882,6 +1027,17 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
     ],
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city San Miguel (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "kimberley-mar-del-plata",
+    "name": "Kimberley (Mar del Plata)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "ER66-06c: interior club of the Campeonato Nacional 1970, 1971 (es Wikipedia, printed 'Kimberley', city printed \"Mar del Plata\" (not the Buenos Aires Kimberley of 1906-15, kimberley-athletic-club)). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
   },
   {
     "id": "la-paternal-1965",
@@ -1133,6 +1289,19 @@
     "notes": "R-99: founded 1 Apr 1908 in Almagro, Buenos Aires, by local boys with the help of the Salesian priest Lorenzo Massa; blue and red (azulgrana). Activity stopped in late 1911; nine players regrouped, entered the AFA second division for 1914 and won promotion (promotion final won 1 Jan 1915). First Primera season 1915 (13th of 25); 1916 7th; 1917 12th; 1918 13th; 1919 and 1920 in the AAmF (6th and 3rd). First stadium on Avenida La Plata, rented land, used 1916-79. The 1919 Primera pages list it among the disaffiliated clubs of the AAmF."
   },
   {
+    "id": "san-lorenzo-mar-del-plata-1965",
+    "name": "San Lorenzo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "RP-12: champion of Liga Marplatense 1965 and 1966 (printed 'San Lorenzo'); city Mar del Plata (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ER66-06c: an interior club of the Campeonato Nacional 1967, 1969, 1972 (es Wikipedia)."
+  },
+  {
     "id": "sportivo-dock-sud",
     "name": "Sportivo Dock Sud",
     "fullName": "Club Sportivo Dock Sud",
@@ -1172,6 +1341,20 @@
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
     ],
     "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Villa Lynch (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "talleres-cordoba",
+    "name": "Talleres (Córdoba)",
+    "fullName": "Club Atlético Talleres",
+    "founded": 1913,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "R-103: founded 12 Oct 1913 (first meeting 4 Oct) in Córdoba by workers of the Ferrocarril Central Córdoba workshops: Tomás Lawson (first president), Ángel Savatelli, the writer Juan Filloy and José María Sánchez; first Atlético Talleres Central Córdoba, merged with Olimpo Infantil in 1913, Talleres from 1918. Blue-and-white stripes copied from Blackburn Rovers. Liga Cordobesa champion 1915, 1916 (as Central Córdoba) and 1918. Barrio Jardín stadium opened in 1931. Manuel Dellavalle appears with the club in the Argentina XIs of 1921-22. ER66-06c: an interior club of the Campeonato Nacional 1969, 1970 (es Wikipedia)."
   },
   {
     "id": "talleres-remedios-de-escalada",

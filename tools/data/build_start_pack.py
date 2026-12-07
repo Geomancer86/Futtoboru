@@ -670,10 +670,14 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
 
 # ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
 # bill, socios) by season, from staging/proposed
-SETUP_FILES = {"1965": ["club_setup_ARG65-03.json"],
+SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json"],
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
+# ER66-06c: proposed files whose clubs join a start season's world in no league, with a squad (generated men) and a
+# ground: the Argentine Nacional's interior clubs of 1967-72 (ArgentineSplitYear.INTERIOR), money from the same rows
+WORLD_FILES = {"1965": ["club_setup_ER66-06c.json"]}
+WORLD_SQUAD = 20  # the season-1965 pack's squadTarget (every Argentine squad 20+ men)
 
 
 def setup_money_note(row: dict) -> str:
@@ -856,6 +860,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     squads = _read(sdir / "squads.json") or []
     history = _read(sdir / "history.json")
     setup = {}
+    world_squad = {}  # ER66-06c: club -> the squad a world club is filled to
     next_rec = None
     if only_country:
         ccomps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
@@ -868,6 +873,15 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             entrants = {c for ed in next_rec["editions"] for c in ed.get("participants") or []}
             have_rows = {sq["club"] for sq in squads}
             squads += [sq for sq in all_squads if sq["club"] in entrants and sq["club"] not in have_rows]
+        for fname in WORLD_FILES.get(season, []):  # ER66-06c: clubs in the world, in no league (the Nacional's interior)
+            have_rows = {sq["club"] for sq in squads}
+            for r in _read(staging / "proposed" / fname) or []:
+                world_squad[r["club"]] = WORLD_SQUAD
+                if r["club"] not in have_rows:
+                    row_ = next((sq for sq in all_squads if sq["club"] == r["club"]), None)
+                    squads.append(row_ or {"club": r["club"], "players": [],
+                                           "notes": "ER66-06c: no sourced squad; generated men (D65)."})
+                    have_rows.add(r["club"])
         for fname in SETUP_FILES.get(season, []):  # one row per club, the files' fields merged
             if (staging / "proposed" / fname).exists():
                 for r in _read(staging / "proposed" / fname):
@@ -1037,7 +1051,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for f in STRIP:
             sq.pop(f, None)
         club = sq["club"]
-        target = max(XI, minimum_squad(contracts, club, club in league))
+        target = max(XI, minimum_squad(contracts, club, club in league), world_squad.get(club, 0))
         # sourced moves out in the close season (and the men a club signs back) are history: top up so the squad
         # holds `target` at its thinnest day between the start and the first League Saturday
         need = target - low[club]

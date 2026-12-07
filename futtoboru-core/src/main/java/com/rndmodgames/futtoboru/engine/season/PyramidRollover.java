@@ -14,7 +14,8 @@ import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
  * <p>
  * A link may promote without relegating (the Argentine seasons of 1965 and 1966: the Primera Division grew from 18 to
  * 20 clubs and nobody went down): its {@code up} count goes up and its {@code down} list is empty, which
- * {@link PyramidSeason#autoMoves} (an exchange) does not do. A link with both counts exchanges as it always did. Pure
+ * {@link PyramidSeason#autoMoves} (an exchange) does not do. A link with both counts moves each count (equal counts: the
+ * exchange it always was; ER66-06c: Argentina 1969 sends one down and nobody up, 1970 three down and one up). Pure
  * functions over the tables; the caller applies the result (AI digest and the player's world alike, D31).
  */
 public final class PyramidRollover {
@@ -49,22 +50,22 @@ public final class PyramidRollover {
         }
         for (PyramidSeason.Link l : links) {
             if (l.upper() == null || l.lower() == null || !l.holdsIn(year) || l.closed()
-                    || l.up("auto") == null || !tables.containsKey(l.upper()) || !tables.containsKey(l.lower())) {
+                    || (l.up("auto") == null && l.down("auto") == null) || !tables.containsKey(l.upper())
+                    || !tables.containsKey(l.lower())) {
                 continue;
             }
             List<T> upper = tables.get(l.upper());
             List<T> lower = tables.get(l.lower());
             int ups = Math.min(PyramidSeason.count(l.up("auto"), 1), lower.size());
             int downs = Math.min(PyramidSeason.count(l.down("auto"), 1), upper.size() / 2);
-            if (l.down("auto") != null) {
-                ups = Math.min(ups, downs); // an exchange: as many up as down
-            }
+            // ER66-06c: the counts move apart when the data says so (Argentina 1969: one down, nobody up; 1970: three
+            // down, one up); every older link has equal counts, an exchange as before
             for (int i = 0; i < ups; i++) {
                 leaving.get(l.lower()).add(lower.get(i));
                 arrivals.get(l.upper()).add(lower.get(i));
             }
             if (l.down("auto") != null) {
-                for (int i = 0; i < ups; i++) {
+                for (int i = 0; i < downs; i++) {
                     T row = upper.get(upper.size() - 1 - i);
                     leaving.get(l.upper()).add(row);
                     arrivals.get(l.lower()).add(row);

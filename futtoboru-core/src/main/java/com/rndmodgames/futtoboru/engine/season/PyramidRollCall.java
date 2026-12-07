@@ -32,6 +32,12 @@ public final class PyramidRollCall {
     private PyramidRollCall() {
     }
 
+    /**
+     * ER66-06c: the pyramids whose relegation links are moved here too (no votes: Argentina's Primera sends its bottom
+     * clubs down from 1967, the printed counts, 1969 one down and nobody up).
+     */
+    static final Set<String> EXCHANGES_HERE = Set.of("argentina-afa");
+
     /** @return the pyramid's links that move clubs in the season starting in {@code year}; null when it is not governed here */
     static List<PyramidSeason.Link> governing(String pyramidId, int year) {
         if (pyramidId == null) {
@@ -39,10 +45,11 @@ public final class PyramidRollCall {
         }
         List<PyramidSeason.Link> out = new ArrayList<>();
         for (PyramidSeason.Link l : Pyramids.links(pyramidId)) {
-            if (l.upper() == null || l.lower() == null || !l.holdsIn(year) || l.closed() || l.up("auto") == null) {
+            if (l.upper() == null || l.lower() == null || !l.holdsIn(year) || l.closed()
+                    || (l.up("auto") == null && l.down("auto") == null)) {
                 continue;
             }
-            if (l.down("auto") != null) {
+            if (l.down("auto") != null && !EXCHANGES_HERE.contains(pyramidId)) {
                 return null; // an exchange: the game's own votes
             }
             out.add(l);

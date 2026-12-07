@@ -72,9 +72,15 @@
     "level": 1,
     "founded": "1967-03-03T00:00:00",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg67.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1972_(Argentina)"
     ],
-    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7: two competition ids a year from 1967): the first of the Primera's two tournaments each year. 1967: 22 clubs in two zones of 11, home and away inside the zone plus one interzonal match a round; the top two of each zone to semi-finals (first of one zone v second of the other) and a one-match final on a neutral ground (Estudiantes 3-0 Racing, El Gasometro, 6 August 1967); 3 March to 6 August. Relegation by the Reclasificatorio (afa-1967-reclasificatorio). The AI-only league (ForeignLeagues.editions) plays it as one table of the year's clubs, twice a week (zones and final placeholder, D30); the playable Argentine career (ER66-06b, ArgentineSplitYear) plays the zones (seeded snake from the year before's table: placeholder), the semi-finals and the neutral final (El Gasometro), dates of 1967 reused later (placeholder).",
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7: two competition ids a year from 1967): the first of the Primera's two tournaments each year. 1967: 22 clubs in two zones of 11, home and away inside the zone plus one interzonal match a round; the top two of each zone to semi-finals (first of one zone v second of the other) and a one-match final on a neutral ground (Estudiantes 3-0 Racing, El Gasometro, 6 August 1967); 3 March to 6 August. Relegation by the Reclasificatorio (afa-1967-reclasificatorio). The AI-only league (ForeignLeagues.editions) plays it as one table of the year's clubs, twice a week (zones and final placeholder, D30); the playable Argentine career (ER66-06b, ArgentineSplitYear) plays the zones (seeded snake from the year before's table: placeholder), the semi-finals and the neutral final (El Gasometro), dates of 1967 reused later (placeholder). ER66-06c: the interzonal match is played (RSSSF arg67 'Intergroup': one a round, each club home and away against one club of the other zone, counted in each club's zone table: 22 matches a club); its pairs follow the schedule (the two clubs resting), the real derby pairs are not modelled (placeholder). Openings per year as printed (1 March 1968, 21 February 1969, 20 March 1970, 5 March 1971, 25 February 1972). Relegation from 1967: the printed counts per year in the argentina-afa pyramid links (Reclasificatorio not played). 1970-72 were one table (es Wikipedia): the game keeps the zones (placeholder).",
     "table": [
       {
         "from": "1967",
@@ -144,9 +150,14 @@
     "level": 1,
     "founded": "1967-09-08T00:00:00",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
-    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): the second Primera tournament of the year from 1967. 1967: 16 clubs, 12 directly affiliated clubs qualified through the 1967 Metropolitano and 4 from the interior through the Torneo Regional (the first interior clubs the AFA let in); one round, all against all; 8 September to 17 December 1967; champions Independiente (26 points, Estudiantes 24). The AI-only league plays it with the Metropolitano's top 16; the playable career (ER66-06b) with the first six of each zone plus the next four (the interior clubs are not in the game yet: placeholder, D30).",
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): the second Primera tournament of the year from 1967. 1967: 16 clubs, 12 directly affiliated clubs qualified through the 1967 Metropolitano and 4 from the interior through the Torneo Regional (the first interior clubs the AFA let in); one round, all against all; 8 September to 17 December 1967; champions Independiente (26 points, Estudiantes 24). The AI-only league plays it with the Metropolitano's top 16; the playable career (ER66-06b) with the first six of each zone plus the next four (the interior clubs are not in the game yet: placeholder, D30). ER66-06c: the playable career's Nacional takes the interior clubs each year's page prints (ArgentineSplitYear.INTERIOR: 1967 Central Cordoba (SdE), Chaco For Ever, San Lorenzo (MdP), San Martin (Mendoza); 1968 Belgrano, Huracan (Ingeniero White), Independiente Rivadavia, San Martin (Tucuman); 1969 13 + 5; 1970-72 the four plazas fijas), in the season-1965 world with generated squads and grounds. Openings per year as printed (6 Sep 1968, 5 Sep 1969, 4 Sep 1970, 8 Oct 1971, 13 Oct 1972). The 1970-72 zones, knock-out and larger fields are not modelled (placeholder).",
     "table": [
       {
         "from": "1967",

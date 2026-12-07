@@ -1,0 +1,428 @@
+[
+  {
+    "club": "club-atletico-central-cordoba-santiago-del-estero",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1967
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "julio-pizzuti-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    },
+    "president": "leon-batagliero-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "chaco-for-ever",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1967
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "alberto-aguirre-1907",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    },
+    "president": "mario-orlandini-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1967,
+      1969,
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "alfredo-anton-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    },
+    "president": "bartolome-lopez-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "club-atletico-san-martin-mendoza",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1967,
+      1969,
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "antonio-moreno-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    },
+    "president": "angel-strembel-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1968,
+      1971,
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "vicente-pedernera-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    },
+    "president": "enrique-rial-1920",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "club-huracan-ingeniero-white",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1968
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "antonio-zozaya-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    },
+    "president": "juan-spadaro-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "club-sportivo-independiente-rivadavia",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1968
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "roberto-libonatti-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    },
+    "president": "jose-diano-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1968,
+      1969,
+      1970,
+      1971,
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "juan-zubeldia-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    },
+    "president": "eliseo-anton-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "club-sportivo-desamparados",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1969,
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "juan-iraneta-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      ]
+    },
+    "president": "diego-perducca-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "talleres-cordoba",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1969,
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "oscar-loustau-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      ]
+    },
+    "president": "nicolas-frumento-1907",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1970,
+      1971,
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "julio-sastre-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      ]
+    },
+    "president": "arturo-laferrara-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      ]
+    }
+  },
+  {
+    "club": "kimberley-mar-del-plata",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "nacional": [
+      1970,
+      1971
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "notes": "ER66-06c: an interior club of the Nacional (years in `nacional`, sourced); in the 1965 world in no league so the Nacional can take it (ArgentineSplitYear.INTERIOR). Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "hector-cucchiaroni-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      ]
+    },
+    "president": "jose-arregui-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      ]
+    }
+  }
+]
