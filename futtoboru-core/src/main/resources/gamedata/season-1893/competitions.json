@@ -61,5 +61,131 @@
     ],
     "notes": "RP-11: fourth tier in 1965-66 (a fifth tier only from 1986, per es Wikipedia 'Primera D (Argentina)'); amateur. Files league_table_<YYYY>_argentina-d.csv hold only the final-stage Torneo Octogonal table (no first-stage table is printed for 1965; the 1966 Zona Sur / Zona Norte tables are in RESEARCH_RP_11.md; pack_ready.py LATAM_LEAGUES has no mapping yet). C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
     "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-metropolitano",
+    "name": "Metropolitano",
+    "longName": "Campeonato Metropolitano of the Primera Division (Asociacion del Futbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-03-03T00:00:00",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+    ],
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7: two competition ids a year from 1967): the first of the Primera's two tournaments each year. 1967: 22 clubs in two zones of 11, home and away inside the zone plus one interzonal match a round; the top two of each zone to semi-finals (first of one zone v second of the other) and a one-match final on a neutral ground (Estudiantes 3-0 Racing, El Gasometro, 6 August 1967); 3 March to 6 August. Relegation by the Reclasificatorio (afa-1967-reclasificatorio). The AI-only league (ForeignLeagues.editions) plays it as one table of the year's clubs, twice a week (zones and final placeholder, D30); the Argentine career's own split is ER66-06 part 2.",
+    "table": [
+      {
+        "from": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win, 1 a draw (era); the zone tables' tie-break is not printed (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "kind": "groups",
+        "rounds": "G",
+        "groups": 2,
+        "groupSize": 11,
+        "legs": 2,
+        "qualify": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "draw": "fixed",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Two zones of 11, home and away, plus one interzonal match each round; the top two of each zone go on."
+      },
+      {
+        "from": "1967",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 1,
+        "draw": "fixed",
+        "venue": "neutral",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Semi-finals first v second of the other zone; one-match final on a neutral ground (El Gasometro, 6 August 1967). Tie rule not printed."
+      }
+    ]
+  },
+  {
+    "id": "argentine-nacional",
+    "name": "Nacional",
+    "longName": "Campeonato Nacional of the Primera Division (Asociacion del Futbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-09-08T00:00:00",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): the second Primera tournament of the year from 1967. 1967: 16 clubs, 12 directly affiliated clubs qualified through the 1967 Metropolitano and 4 from the interior through the Torneo Regional (the first interior clubs the AFA let in); one round, all against all; 8 September to 17 December 1967; champions Independiente (26 points, Estudiantes 24). The AI-only league plays it with the Metropolitano's top 16 (the interior clubs are not in the game yet: placeholder, D30).",
+    "table": [
+      {
+        "from": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win (Independiente 26, Estudiantes 24 in 15 matches); the tie-break is not printed (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "kind": "table",
+        "legs": 1,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "One round robin of 16: 12 from the Metropolitano, 4 from the Torneo Regional."
+      }
+    ]
   }
 ]

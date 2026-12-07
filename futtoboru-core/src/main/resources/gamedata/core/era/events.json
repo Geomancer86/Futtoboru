@@ -3301,6 +3301,42 @@
     "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match, a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
   },
   {
+    "id": "sfl-1971-goal-difference",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1974-08-10",
+    "effective": "1974-08-10",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league",
+        "scottish-league-second"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.tieBreak",
+        "op": "set",
+        "value": "GOAL_DIFFERENCE"
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1971-goal-difference"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://londonhearts.com/scores/ltab/1972.html",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_One"
+    ],
+    "notes": "ER66-06, corrected by RP-SCO72 (docs/data/staging/RESEARCH_RP_SCO72.md): the Scottish League parts clubs level on points by goal average through 1973-74 and by goal difference from a PLACEHOLDER date, the start of 1974-75 (D30). Evidence: the printed 1973-74 Division Two table (en Wikipedia) has Berwick Rangers (53-35, GD +18) above Raith Rovers (69-48, GD +21) on 45 points, which only goal average explains; the 1970-71 Division One table likewise has Airdrieonians (average 0.923, GD -5) above Motherwell (0.915, GD -4). The first goal-difference season is pending RP-SCO72b (1974-77 check); londonhearts 'introduced in 1972' is unconfirmed. The event id keeps its old 1971 name (ids are stable, DATA_MODEL). Both divisions take it (Division Two follows the First)."
+  },
+  {
     "id": "ifab-1993-technical-area",
     "kind": "rule",
     "authority": "ifab",
