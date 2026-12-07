@@ -96,6 +96,8 @@ public final class SaveCodec {
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
+    /** RG-4: a save older than this has no regen profile pool; the load builds it (source A) */
+    public static final int REGEN_POOL_BEFORE = 12;
 
     /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
     public static final int ENGINE_SWITCH_BEFORE = 5;
@@ -605,9 +607,12 @@ public final class SaveCodec {
                             RandomSource.seeded(loaded.getSeed()));
                 }
                 // RG-4 (last, once the world is complete): a save from before the regen pool (v11 or older) gets its source A profiles from the world it
-                // holds; a current save has its pool (even an empty one), so the load stays idempotent
-                com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
-                        DatabaseLoader.getInstance().getGameData());
+                // holds; a current save has its pool (even an empty one), so the load stays idempotent. RG-6 (D31): a
+                // current save without one (a hand-built game) is left as saved, so save-load-save is stable
+                if (parsed.fileVersion < REGEN_POOL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
+                            DatabaseLoader.getInstance().getGameData());
+                }
             }
             return result;
         } catch (RuntimeException e) {

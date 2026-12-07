@@ -150,6 +150,13 @@ Tests: each lane its own unit tests + headless screen test where it touches a sc
 (same seed, same regens) and one distribution check (share of "next X" claims that reach the template's peak sits in
 a band, advisory, not a gate: no-early-calibration).
 
+RG-6 as built: `ContractManager`'s local man (rollover fill, the player's proposal, founding/joining clubs, keep-eleven)
+and `AiSquads`' generated men roll through the same `Regens.Door`; the local man's band is 18-29, so a regen there is
+18-19 (§4.3's 17 is the pools' youngest). "Same position need" (§4.2) weights templates of the line a club lacks or the
+AI slot's position ×3 (placeholder); an AI squad's regen keeps his slot, stores `regenOf` + ceiling on the squad man, and
+takes the template's shape only when his club is raised to live records. `CareerCarryOver`'s local men stay plain (a
+fresh career has no B pool yet; their position is the lost man's).
+
 ## 9. Decided (producer, 2026-12-06, D75)
 
 Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 waits with the rest).
