@@ -48,7 +48,9 @@ public enum SoundCue {
     /** A foul, or a forbidden charge, against a home man (boo). */
     CROWD_FOUL_HOME("crowd_foul_home", Thin.NEVER, Bus.CROWD),
     /** A keeper's save ({@link SoundCues#HOME}: the home keeper; strength 1 for a big save). */
-    CROWD_SAVE("crowd_save", Thin.NEVER, Bus.CROWD);
+    CROWD_SAVE("crowd_save", Thin.NEVER, Bus.CROWD),
+    /** SND-07: a man hurt ({@link SoundCues#HOME}: a home man; strength 1 when he is carried off): the crowd hushes. */
+    CROWD_INJURY("crowd_injury", Thin.NEVER, Bus.CROWD);
 
     /** Which mixer bus a cue belongs to (MATCH_SOUND §3). */
     public enum Bus {

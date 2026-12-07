@@ -82,6 +82,8 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
     static final double TOUCHLINE_OFFSET_M = 3.0;
     /** SND-04b: crowd strength of an ordinary save (a big save is 1). placeholder (D30) */
     static final double SAVE_STRENGTH = 0.6;
+    /** SND-07: crowd strength of a knock or a passenger (carried off is 1). */
+    static final double INJURY_STRENGTH = 0.5;
     private static final long SALT = 0x5D0C_0E5A_D04AL;
     private static final SoundCue[] KICK_BY_INTENT = new SoundCue[ActionIntent.values().length];
 
@@ -124,6 +126,9 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
 
     @Override
     public void draw(FrameContext frame) {
+        if (getEngine() != null) { // SND-07: which way the home side attacks, for the crowd's danger
+            view.setHomeAttackSign(-ViewKeepers.ownHalfSign(getEngine(), Team.HOME));
+        }
         boolean live = !view.replaying() && (view.intro() == null || !view.intro().active());
         if (live) {
             capture(view.tick());
@@ -344,6 +349,9 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
                 break;
             case SAVE:
                 crowd(SoundCue.CROWD_SAVE, e.bigSave() ? 1 : SAVE_STRENGTH, e, home);
+                break;
+            case INJURY: // SND-07: the crowd hushes; a man carried off is applauded
+                crowd(SoundCue.CROWD_INJURY, e.severity() == MatchEvent.CARRIED_OFF ? 1 : INJURY_STRENGTH, e, home);
                 break;
             default:
                 break;
