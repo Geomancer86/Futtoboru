@@ -150,7 +150,7 @@
       "year": "1965-66",
       "source": "https://www.red11.org/mufc/stats/prices.htm",
       "confidence": "unverified",
-      "note": "Table row 1965-66, 'Season Ticket' Lower, printed '£8.50'; same for 1966-67. Source converted old money to decimal. LMTB (league match ticket book) printed '£8.92.5' lower and '£13.12.5' upper (garbled, kept as read).",
+      "note": "Table row 1965-66, 'Season Ticket' Lower, printed 'Â£8.50'; same for 1966-67. Source converted old money to decimal. LMTB (league match ticket book) printed 'Â£8.92.5' lower and 'Â£13.12.5' upper (garbled, kept as read).",
       "club": "manchester-united",
       "division": "Division 1",
       "decimalPounds": 8.5
@@ -164,7 +164,7 @@
       "year": "1965-66",
       "source": "https://www.red11.org/mufc/stats/prices.htm",
       "confidence": "unverified",
-      "note": "Table row 1965-66, 'Season Ticket' Upper, printed '£12.50'.",
+      "note": "Table row 1965-66, 'Season Ticket' Upper, printed 'Â£12.50'.",
       "club": "manchester-united",
       "division": "Division 1",
       "decimalPounds": 12.5
@@ -233,7 +233,7 @@
       "year": "1965",
       "source": "https://sportsjoe.ie/football/manchester-united-contract-pat-dunne-98510",
       "confidence": "unverified",
-      "note": "Printed '£35-a-week' (Reddit letter reported by SportsJoe). One reserve-grade goalkeeper; division not named on the page (United were in Division 1).",
+      "note": "Printed 'Â£35-a-week' (Reddit letter reported by SportsJoe). One reserve-grade goalkeeper; division not named on the page (United were in Division 1).",
       "club": "manchester-united",
       "division": "Division 1",
       "decimalPounds": 35
@@ -247,7 +247,7 @@
       "year": "1961",
       "source": "https://the1888letter.com/?p=3992",
       "confidence": "unverified",
-      "note": "Page: wage raised to 'a milestone £100 a week' after the 1961 abolition (the page also prints Liverpool's whole weekly wage bill in 1960 as 517 12s 2d). https://spartacus-educational.com/Fwages.htm says he 'became the first £100 per-week player' and that Manchester United 'paid a maximum wage of £50 a week' (undated, after 1961). Re-adds the anchor RP-31 dropped.",
+      "note": "Page: wage raised to 'a milestone Â£100 a week' after the 1961 abolition (the page also prints Liverpool's whole weekly wage bill in 1960 as 517 12s 2d). https://spartacus-educational.com/Fwages.htm says he 'became the first Â£100 per-week player' and that Manchester United 'paid a maximum wage of Â£50 a week' (undated, after 1961). Re-adds the anchor RP-31 dropped.",
       "club": "fulham",
       "division": "Division 1",
       "decimalPounds": 100
@@ -261,7 +261,7 @@
       "year": "1960",
       "source": "https://the1888letter.com/?p=3992",
       "confidence": "unverified",
-      "note": "Printed: weekly wage bill '£517, 12 Shillings and 2 pence'. Context for 1960 only.",
+      "note": "Printed: weekly wage bill 'Â£517, 12 Shillings and 2 pence'. Context for 1960 only.",
       "club": "liverpool",
       "division": "Division 2",
       "decimalPounds": 517.608
@@ -275,7 +275,7 @@
       "year": "1960",
       "source": "https://spartacus-educational.com/Fwages.htm",
       "confidence": "unverified",
-      "note": "Printed: 'by 1960 ... £20 and £15 respectively'. https://www.newstatesman.com/archive/2020/09/ns-archive-great-football-racket also prints 'a maximum wage of £20 a week'. Re-adds the anchor RP-31 dropped.",
+      "note": "Printed: 'by 1960 ... Â£20 and Â£15 respectively'. https://www.newstatesman.com/archive/2020/09/ns-archive-great-football-racket also prints 'a maximum wage of Â£20 a week'. Re-adds the anchor RP-31 dropped.",
       "decimalPounds": 20
     },
     {
@@ -287,7 +287,7 @@
       "year": "1967",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report paras 222(vii) and 230: 'The Football League prescribe a minimum weekly wage of £5'; apprentice maxima 7 (15-16), 8 (16-17), 10 (17-18). Report written 1967-68; not a typical first-team wage.",
+      "note": "Chester Report paras 222(vii) and 230: 'The Football League prescribe a minimum weekly wage of Â£5'; apprentice maxima 7 (15-16), 8 (16-17), 10 (17-18). Report written 1967-68; not a typical first-team wage.",
       "division": "all divisions",
       "decimalPounds": 5
     },
@@ -300,7 +300,7 @@
       "year": "1967",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 255: 'usually paid £20 a week'; annual premium about 150,000.",
+      "note": "Chester Report para 255: 'usually paid Â£20 a week'; annual premium about 150,000.",
       "division": "all divisions",
       "decimalPounds": 20
     },
@@ -313,7 +313,7 @@
       "year": "1963-66",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 164: 'The Fourth Division's total wage bill in the 3 years 1963-66 was £2.4 million'. No other division's wage total is printed in the parts read.",
+      "note": "Chester Report para 164: 'The Fourth Division's total wage bill in the 3 years 1963-66 was Â£2.4 million'. No other division's wage total is printed in the parts read.",
       "division": "Division 4",
       "decimalPounds": 2400000
     },
@@ -422,7 +422,7 @@
       "year": "1966-01",
       "source": "https://bluecorrespondent.co.uk/1965-66/january1966.html",
       "confidence": "unverified",
-      "note": "Liverpool Echo, 7 Jan 1966: grade 1 seating 8 16 0, grade 2 seating 4 14 0, grade 3 standing 2 12 6, grade 4 standing 1 10 0 (first four Goodison matches). Earlier 'World Cup grade two stand seating season ticket rate was £4 15s' (Echo 2 July 1965): the two disagree by 1s. World Cup, not a club season ticket.",
+      "note": "Liverpool Echo, 7 Jan 1966: grade 1 seating 8 16 0, grade 2 seating 4 14 0, grade 3 standing 2 12 6, grade 4 standing 1 10 0 (first four Goodison matches). Earlier 'World Cup grade two stand seating season ticket rate was Â£4 15s' (Echo 2 July 1965): the two disagree by 1s. World Cup, not a club season ticket.",
       "club": "everton"
     },
     {
