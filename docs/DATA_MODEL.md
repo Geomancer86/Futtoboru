@@ -474,6 +474,17 @@ Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids),
 `placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
 (D17). Saves: `Player.callUpDate`, `callUpMatch`, `callUpActive` are optional fields (no saveVersion bump).
 
+NAT-01 (NATIONAL_SIDES §6, no runtime ids; data only, `NationalData.of(data)` loads them, NAT-02/03 read them): the
+`international_match` spec gains optional `kickOff`, `stage`, `group`, `assemble`/`release` (days), `neutral`, `score`
+(history only, D17); a record without them is the one-day call-up of today. Three new files, all `placeholder` (D30)
+with the design and a Wikipedia page as sources until B-NAT-1 sources them: `internationals/competitions.json`
+(`international_competition`: `kind` round-robin/tournament/knockout, `from`/`until` years, `sides`, `groups`,
+`pointsForWin`, `tieBreaks`), `internationals/selection.json` (`national_selection`: `country`, dated `from`/`until`
+with no overlap per country, `mode` committee/committee-manager/manager/technical-commission, optional `person`,
+`clubMustRelease`, `leagueStops`, `picksAbroad`) and `internationals/sides.json` (`national_side`: one per `country`,
+`tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
+`check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
+
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
 `activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,

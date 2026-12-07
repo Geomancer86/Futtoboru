@@ -129,6 +129,11 @@ public class GameData {
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
+    /** NAT-01: validate.py COMPETITION_KINDS. */
+    static final List<String> INTERNATIONAL_KINDS = Arrays.asList("round-robin", "tournament", "knockout");
+    /** NAT-01: validate.py SELECTION_MODES. */
+    static final List<String> SELECTION_MODES = Arrays.asList("committee", "committee-manager", "manager",
+            "technical-commission");
     /** R-02: the value fields a rule of each kind needs. */
     static final Map<String, String[]> RULE_VALUES = new HashMap<>();
     static {
@@ -735,8 +740,21 @@ public class GameData {
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CALL-UP (D44): an international match day; a capped man is called away from his club that day
         spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
-                "venue", "str!", "competition", "str!", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "venue", "str!", "competition", "str!",
+                // NAT-01 (NATIONAL_SIDES 6): optional; a record without them is today's one-day call-up
+                "kickOff", "str", "stage", "str", "group", "str", "assemble", "int", "release", "int",
+                "neutral", "bool", "score", "str",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // NAT-01: the tournaments, who selects, and the sides; same specs as tools/data/validate.py, nothing reads them yet
+        spec("international_competition", "id", "str!", "name", "str!", "kind", "str!", "from", "int!", "until", "int",
+                "sides", "int!", "groups", "int!", "pointsForWin", "int", "tieBreaks", "strs",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_selection", "id", "str!", "country", "ref:country!", "from", "date!", "until", "date",
+                "mode", "str!", "person", "str", "clubMustRelease", "bool!", "leagueStops", "bool!",
+                "picksAbroad", "bool!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_side", "id", "str!", "country", "ref:country!", "tier", "int!", "strength", "num!",
+                "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)
         spec("bank_rate", "id", "str!", "country", "ref:country", "date", "date!", "rate", "num!", "reason", "str",
@@ -864,6 +882,10 @@ public class GameData {
         PACK_FILES.put("training/tuning.json", new String[] { "training_tuning", null });
         PACK_FILES.put("travel/tuning.json", new String[] { "travel_tuning", null });
         PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
+        // NAT-01: data only, nothing reads them yet (NAT-02/NAT-03 do)
+        PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
+        PACK_FILES.put("internationals/selection.json", new String[] { "national_selection", null });
+        PACK_FILES.put("internationals/sides.json", new String[] { "national_side", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("places.json", new String[] { "place", PLACE });
@@ -2945,6 +2967,39 @@ public class GameData {
             checkSourced(v, where);
             if (v.getString("home", "").equals(v.getString("away", null))) {
                 report.error(where, "a side cannot play itself");
+            }
+            return;
+        case "international_competition":
+            checkSourced(v, where);
+            if (!INTERNATIONAL_KINDS.contains(v.getString("kind", ""))) {
+                report.error(where + ".kind", "must be one of " + String.join(", ", INTERNATIONAL_KINDS));
+            }
+            if (v.has("sides") && v.getInt("sides", 0) < 2) {
+                report.error(where + ".sides", "a competition has two sides or more");
+            }
+            if (v.has("groups") && v.getInt("groups", 0) < 1) {
+                report.error(where + ".groups", "a competition has one group or more");
+            }
+            if (v.has("until") && v.getInt("until", 0) < v.getInt("from", 0)) {
+                report.error(where, "`until` is before `from`");
+            }
+            return;
+        case "national_selection":
+            checkSourced(v, where);
+            if (!SELECTION_MODES.contains(v.getString("mode", ""))) {
+                report.error(where + ".mode", "must be one of " + String.join(", ", SELECTION_MODES));
+            }
+            if (v.has("until") && v.getString("until", "").compareTo(v.getString("from", "")) <= 0) {
+                report.error(where, "`until` is not after `from`");
+            }
+            return;
+        case "national_side":
+            checkSourced(v, where);
+            if (v.has("tier") && (v.getInt("tier", 0) < 1 || v.getInt("tier", 0) > 4)) {
+                report.error(where + ".tier", "must be 1 to 4");
+            }
+            if (v.has("strength") && (v.getDouble("strength", 0) < 0 || v.getDouble("strength", 0) > 1)) {
+                report.error(where + ".strength", "must be from 0 to 1");
             }
             return;
         case "bank_rate":
