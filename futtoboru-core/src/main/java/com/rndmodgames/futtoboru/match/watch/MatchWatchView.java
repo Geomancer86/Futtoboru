@@ -120,6 +120,8 @@ public final class MatchWatchView {
     /** CRAM-MATCH-UI: the camera shake switch is on and Reduce motion is off */
     private final boolean shakeAllowed;
     private final MatchViewer viewer;
+    /** SND-05: the match's sound (cues to the game mixer); stopped in {@link #dispose()}. */
+    private final MatchSounds sounds;
 
     private final VisLabel scoreLabel = new WrapLabel();
     private final VisLabel minuteLabel = new WrapLabel();
@@ -410,6 +412,7 @@ public final class MatchWatchView {
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
         viewer.setEventLog(live.events()); // SND-04b: whistles and crowd triggers for the cue tap
+        sounds = MatchSounds.forMatch(orderSeason, frame.vfxSeed(), match.getRound() != null); // SND-05
         feedAtmosphere(frame, homeClub, lastRoundOf(game.getCurrentGame(), match));
         // SET-QOL: the match starts at the speed the player left the last one at
         speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED
@@ -1435,6 +1438,7 @@ public final class MatchWatchView {
         skipHalfTime();
         halfTimePanelPending = false;
         skipping = true;
+        sounds.skipToEnd(); // SND-05: what sounds stops, one full-time whistle
         stopReplay();
         // MD-02d: no more clips; the pitch stays frozen while the rest is played
         playback.setLevel(MatchEventLevel.FULL);
@@ -1718,6 +1722,7 @@ public final class MatchWatchView {
                 playback.afterLive(feed);
             }
         }
+        sounds.update(frame, viewer.paused()); // SND-05: this frame's cues to the speakers
         syncTicker();
         nextButton.setDisabled(!canJumpNow()); // WATCH-QOL
         if (halfTimePanelPending && !halfTimeActive()) {
@@ -2498,6 +2503,7 @@ public final class MatchWatchView {
             return;
         }
         disposed = true;
+        sounds.dispose(); // SND-05: every voice stops
         viewer.dispose();
         batch.dispose();
         stage.dispose();
