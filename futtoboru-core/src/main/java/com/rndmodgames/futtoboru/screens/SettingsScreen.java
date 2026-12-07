@@ -65,6 +65,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.LightMap;
 import com.rndmodgames.futtoboru.ui.gfx.GfxFallback;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
+import com.rndmodgames.futtoboru.ui.gfx.QualityPick;
 import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.DisplayOptions;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
@@ -185,6 +186,7 @@ public class SettingsScreen implements Screen {
     private final Map<String, Tooltip> reducedTips = new HashMap<>();
     private static final String LIGHT_ROW = "gfx_light";
     private Label unsavedLabel;
+    private Label suggestedLine;
     private TextButton applyButton;
     private TextButton restoreButton;
     private VisSelectBox<String> resolutionBox;
@@ -993,6 +995,7 @@ public class SettingsScreen implements Screen {
                 Math.max(0, MatchGraphics.QUALITY_CHOICES.indexOf(model.get(MatchGraphics.QUALITY))),
                 i -> change(MatchGraphics.QUALITY, MatchGraphics.QUALITY_CHOICES.get(i)));
         row(pane, MatchGraphics.QUALITY, text("settings_match_quality"), quality, text("settings_match_quality_help"));
+        buildSuggestion(pane);
 
         matchSwitch(pane, MatchGraphics.CROWD, "settings_match_gfx_crowd");
         matchSwitch(pane, MatchGraphics.WEATHER, "settings_match_gfx_weather");
@@ -1023,6 +1026,77 @@ public class SettingsScreen implements Screen {
         pane.add(soundTest).colspan(2).left().padTop(UiTheme.space("md")).row();
     }
 
+    /**
+     * VIEW-QPICK: what the first-open benchmark measured ("Suggested: High (measured on this machine)", or that it has
+     * not run yet) and a button to measure again at the next match. Auto uses it; a level the player picked wins.
+     */
+    private void buildSuggestion(Table pane) {
+        Label line = new WrapLabel("", skin.textStyle);
+        line.setName("match-suggested");
+        line.setWrap(true);
+        suggestedLine = line;
+        VisTextButton again = new VisTextButton(text("settings_match_measure_again"));
+        again.setName("match-remeasure");
+        again.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                forgetSuggestion();
+            }
+        });
+        Table control = new Table();
+        control.add(line).left().width(UiTheme.size("settings.help.w")).row();
+        control.add(again).left().padTop(UiTheme.space("xs"));
+        row(pane, null, text("settings_match_suggested_label"), control, text("settings_match_suggested_help"));
+        refreshSuggestion();
+    }
+
+    /** the stored suggestion, or "" for none */
+    private String suggestion() {
+        String stored = savedMatch(QualityPick.SUGGESTED);
+        return QualityPick.valid(stored) ? stored : "";
+    }
+
+    private void refreshSuggestion() {
+        if (suggestedLine == null) {
+            return;
+        }
+        String level = suggestion();
+        suggestedLine.setText(level.isEmpty() ? text("settings_match_suggested_none")
+                : LanguageModLoader.format("settings_match_suggested", text(levelKey(level))));
+    }
+
+    private static String levelKey(String level) {
+        switch (level) {
+        case GraphicsQuality.LOW:
+            return "settings_match_low";
+        case GraphicsQuality.MEDIUM:
+            return "settings_match_medium";
+        case GraphicsQuality.ULTRA:
+            return "settings_match_ultra";
+        default:
+            return "settings_match_high";
+        }
+    }
+
+    /** "Measure again": drops the stored suggestion at once (it is not a pending setting); the next watched match measures */
+    private void forgetSuggestion() {
+        if (game.preferences != null && game.preferences.prefs != null) {
+            game.preferences.updateMatchSetting(QualityPick.SUGGESTED, "");
+        }
+        refreshSuggestion();
+        refreshReduced();
+    }
+
+    /** VIEW-QPICK test seam: the text of the suggestion line */
+    String suggestedText() {
+        return suggestedLine == null ? null : suggestedLine.getText().toString();
+    }
+
+    /** VIEW-QPICK test seam: presses "Measure again" */
+    void measureAgain() {
+        forgetSuggestion();
+    }
+
     /** a Match switch row: the label key, and its help line under the key plus {@code _help} */
     private void matchSwitch(Table pane, String id, String labelKey) {
         Table control = new Table();
@@ -1050,7 +1124,8 @@ public class SettingsScreen implements Screen {
         GraphicsQuality quality = GraphicsQuality.load();
         String renderer = GfxFallback.glRenderer();
         String prefix = MatchGraphics.prefKey("");
-        MatchGraphics.apply(quality, key -> model.get(key.substring(prefix.length())), renderer);
+        MatchGraphics.apply(quality, key -> QualityPick.SUGGESTED.equals(key.substring(prefix.length()))
+                ? savedMatch(QualityPick.SUGGESTED) : model.get(key.substring(prefix.length())), renderer);
         boolean auto = MatchGraphics.AUTO.equals(model.get(MatchGraphics.QUALITY));
         // Settings offers up to High; -Dfuttoboru.gfx.quality=ultra reads as High in the tooltip
         String level = text(GraphicsQuality.LOW.equals(quality.quality()) ? "settings_match_low"
