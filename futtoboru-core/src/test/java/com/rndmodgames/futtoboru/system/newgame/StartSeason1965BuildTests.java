@@ -265,7 +265,7 @@ class StartSeason1965BuildTests extends BaseTest {
 
     @Test
     void everyClubHasAManagerTitledTopPost() {
-        assertEquals(169, packSquads, "the pack's squads: 129 League clubs and 40 cup entrants");
+        assertEquals(297, packSquads, "the pack's squads: 129 League clubs, 40 cup entrants and 128 generated non-League qualifiers (FA-QUAL65)");
         assertEquals(packSquads, setups.size(), "every squad's club is in the game");
         setups.forEach((club, s) -> {
             assertEquals("manager", s.rung(), club + ": a 1965 English or Scottish club's rung");
