@@ -3234,7 +3234,7 @@ BODY_FIELDS = {"id", "name", "from", "meets", "majority", "members", "memberClub
                "notes", "charter", "kind", "country", "authority", "parents", "powers", "offices", "dissolved",
                "founding", "nameHistory"}
 # W65-04 (D73, WORLD_1965 4.2): `world` (FIFA) and `confederation` (GOVERNING_BODIES 2.1)
-BODY_KINDS = {"international", "national", "league", "county", "regional", "federation", "world", "confederation"}
+BODY_KINDS = {"international", "national", "league", "county", "regional", "federation", "world", "confederation", "committee"}
 
 
 def _body_date(v):
@@ -3373,7 +3373,7 @@ CONTINENTAL_SCOPES = {"continents", "countries", "holdersOf"}
 CONTINENTAL_EDITION_FIELDS = {"season", "start", "end", "entries", "final", "confidence", "sources", "notes"}
 CONTINENTAL_FINAL_FIELDS = {"date", "winner", "runnerUp", "score", "extraTime", "venue", "city"}
 # CONT-03: the body kinds that may organise one (GOVERNING_BODIES 2.1; the Fairs/Mitropa committees come later)
-CONTINENTAL_ORGANISER_KINDS = {"confederation", "world", "national"}
+CONTINENTAL_ORGANISER_KINDS = {"confederation", "world", "national", "committee"}
 SCORE_RE = re.compile(r"^\d{1,2}-\d{1,2}$")
 
 

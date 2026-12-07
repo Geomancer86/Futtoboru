@@ -230,3 +230,11 @@ def test_gate_rule_cont14():
     assert any(".gate.confidence" in e for e in errs)
     rec["gate"] = {"levy": 0, "neutral": "organiser", "confidence": "placeholder"}
     assert not [e for e in errors(rec)[0] if ".gate" in e]
+
+
+def test_fairs_and_mitropa_are_organised_by_their_own_committees():
+    """CONT-SRC: the Fairs and Mitropa cups point at committee bodies, not UEFA/FIFA stand-ins."""
+    by_id = {b["id"]: b for b in BODIES["bodies"]}
+    for cid, body in (("fairs-cup", "fairs-cup-committee"), ("mitropa-cup", "mitropa-cup-committee")):
+        assert shipped(f"continental/{cid}.json")["organiser"] == body
+        assert by_id[body]["kind"] == "committee"
