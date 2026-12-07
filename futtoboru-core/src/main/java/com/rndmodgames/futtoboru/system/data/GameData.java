@@ -22,6 +22,7 @@ import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
 import com.badlogic.gdx.utils.SerializationException;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
+import com.rndmodgames.futtoboru.engine.temporal.GalaKinds;
 import com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra;
 
 /**
@@ -988,6 +989,10 @@ public class GameData {
     private final List<String> exhibitionFiles = new ArrayList<>();
     private final List<String> exhibitionWhere = new ArrayList<>();
     private ExhibitionKinds exhibitions = ExhibitionKinds.EMPTY;
+    /** GALA-01: era/occasions.json of every pack in load order, parsed after them. */
+    private final List<String> galaFiles = new ArrayList<>();
+    private final List<String> galaWhere = new ArrayList<>();
+    private GalaKinds galas = GalaKinds.EMPTY;
     /** W-05: era/bodies.json of every pack and the last era/livinghistory.json, parsed after them. */
     private final List<String> bodyFiles = new ArrayList<>();
     private final List<String> bodyWhere = new ArrayList<>();
@@ -1943,6 +1948,9 @@ public class GameData {
         } else if (f.equals("era/street_lamps.json")) {
             streetLampFiles.add(text);
             streetLampWhere.add(where);
+        } else if (f.equals("era/occasions.json")) {
+            galaFiles.add(text);
+            galaWhere.add(where);
         } else if (f.equals("era/bodies.json")) {
             bodyFiles.add(text);
             bodyWhere.add(where);
@@ -1951,7 +1959,7 @@ public class GameData {
             livingHistoryWhere = where;
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
-                    + "era/exhibitions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json)");
+                    + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json)");
         }
     }
 
@@ -2014,6 +2022,13 @@ public class GameData {
                 exhibitions = ExhibitionKinds.parse(exhibitionFiles);
             } catch (RuntimeException e) {
                 report.error(String.join(", ", exhibitionWhere), "exhibitions: " + e.getMessage());
+            }
+        }
+        if (!galaFiles.isEmpty()) {
+            try {
+                galas = GalaKinds.parse(galaFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", galaWhere), "occasions: " + e.getMessage());
             }
         }
         if (!atmosphereFiles.isEmpty()) {
@@ -2085,6 +2100,16 @@ public class GameData {
     /** E-05: the exhibition lamp kinds and rules; empty (no exhibition is ever offered) when absent or failed to load. */
     public ExhibitionKinds exhibitions() {
         return exhibitions;
+    }
+
+    /** GALA-01: the daytime gala kinds and rules (era/occasions.json); {@link GalaKinds#EMPTY} without the file. */
+    public GalaKinds galas() {
+        return galas;
+    }
+
+    /** GALA-01: swaps the gala data (a test's lever, e.g. the AI chance at 0); production never calls it. */
+    public void setGalas(GalaKinds galas) {
+        this.galas = galas != null ? galas : GalaKinds.EMPTY;
     }
 
     /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */

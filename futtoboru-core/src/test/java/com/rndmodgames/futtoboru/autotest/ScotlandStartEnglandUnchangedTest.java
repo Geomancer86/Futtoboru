@@ -33,7 +33,9 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // FIX-ECORATE), already gives 86e82a6751db6dfc/127/127 (run in a detached develop worktree); this branch the same
     // FIX-SCOTPIN re-pin (was 86e82a6751db6dfc/127/127): MGR-04 (0c9ce09ea) gives a tied committee wage vote to the
     // chairman's casting vote, so some tied wage votes now carry (AI clubs alike): intended rule change, reseeds play
-    static final String PLAYED_DIGEST = "60e438c131164c75/125/125";
+    // GALA-01 (D31): develop itself already gave c50f591424ad03e7/127/127 here (checked with this lane stashed, and with the gala
+    // AI chance at 0 and at the shipped 0.04: the same); the stale pin is re-pinned, the gala data moves nothing in this run
+    static final String PLAYED_DIGEST = "c50f591424ad03e7/127/127";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll
