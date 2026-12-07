@@ -525,3 +525,45 @@ def test_a_normal_atomic_build_swaps_the_changed_pack_in(tmp_path, monkeypatch):
     assert json.loads((root / "season-x" / "ids.json").read_text(encoding="utf-8"))["ids"]["person"]["c"] == 3
     assert (root / "index.txt").read_text(encoding="utf-8") == "season-x\n"
     assert not (tmp_path / ".gd.building").exists() and not (tmp_path / ".gd.old").exists()
+
+
+def test_a_split_season_has_no_next_calendar_year(tmp_path):
+    """REBUILD65: the England + Scotland rebuild (`--country england,scotland` on 1965-66) no longer parses '1965-66'."""
+    assert bsp.next_calendar_season("1965-66", tmp_path, ["england", "scotland"], {}) is None
+
+
+def _retire_setup(tmp_path, monkeypatch, staged_people):
+    import types
+    root, staging = tmp_path / "gd", tmp_path / "staging"
+    (root / "season-x").mkdir(parents=True)
+    staging.mkdir()
+    reg = {"range": [1, 9], "next": 5, "ids": {"person": {"kept": 1, "filler": 2, "old-gen": 3, "real": 4}},
+           "retired": {"person": ["gone"]}}
+    (root / "season-x" / "ids.json").write_text(json.dumps(reg), encoding="utf-8")
+    (staging / "people.json").write_text(json.dumps(staged_people), encoding="utf-8")
+    ids = {k: set() for k in bsp.validate.KINDS}
+    ids["person"] = {"kept"}
+    scan = types.SimpleNamespace(ids=ids, aliases={k: {} for k in bsp.validate.KINDS},
+                                 registries={"season-x": (reg, "season-x/ids.json")})
+    monkeypatch.setattr(bsp.validate, "scan", lambda r, *a: scan)
+    return root, staging
+
+
+def test_fillers_that_left_the_squads_are_retired_with_their_numbers(tmp_path, monkeypatch):
+    """REBUILD65: staged fillers and the pack's own last-build fillers keep their numbers and go to `retired`."""
+    root, staging = _retire_setup(tmp_path, monkeypatch, [{"id": "filler", "generated": True},
+                                                          {"id": "real", "generated": True}])
+    out = bsp.retire_left_fillers(root, "season-x", staging, {"old-gen"})
+    assert sorted(r for _k, r in out) == ["filler", "old-gen", "real"]
+    reg = json.loads((root / "season-x" / "ids.json").read_text(encoding="utf-8"))
+    assert reg["ids"]["person"] == {"kept": 1, "filler": 2, "old-gen": 3, "real": 4}  # numbers never move
+    assert reg["retired"]["person"] == ["filler", "gone", "old-gen", "real"]
+
+
+def test_a_sourced_man_who_left_the_pack_fails_the_build(tmp_path, monkeypatch):
+    root, staging = _retire_setup(tmp_path, monkeypatch, [{"id": "filler", "generated": True}, {"id": "real"}])
+    try:
+        bsp.retire_left_fillers(root, "season-x", staging, {"old-gen"})
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "`real`" in str(e) and "filler" not in str(e)

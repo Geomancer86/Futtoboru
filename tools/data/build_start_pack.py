@@ -662,8 +662,10 @@ def next_calendar_season(season: str, staging: Path, countries: list, comps: dic
     that rolls into it: its `countryCalendars` (the second season's opening day: Argentina 6 March 1966) and its editions
     (the roll call's reference: Primera D 1966 takes two new affiliates). Rules and reference only: no squads, no results
     (a later season's start state and real results are never read, D17). None when the year has no staged season."""
+    if not is_calendar(season):  # REBUILD65: a split season (1965-66) has no next calendar year to parse
+        return None
     path = staging / "seasons" / str(int(season) + 1) / "season.json"
-    if not is_calendar(season) or not path.exists():
+    if not path.exists():
         return None
     rec = _read(path)
     rec["countries"] = list(countries)
@@ -689,6 +691,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
     kept_ids = _read(out / "ids.json")
+    prev_generated = {r["id"].lower() for r in _read(out / "people.json") or []  # REBUILD65: the pack's own fillers
+                      if isinstance(r, dict) and r.get("id") and r.get("generated")}
     # PROMO-91 (D31): a rebuilt follow-on pack keeps the records it already held (moved in from a later pack on its first
     # build, PACK-90): they are no longer in the later pack, so without this a rebuild lost them (Burton Swifts, Bury)
     prev, prev_text = {}, {}
@@ -866,6 +870,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     on_start = registered(squads, start)
     taken = other_packs_people(root, pack) | {r["id"] for r in added["person"]}
     taken |= {r.get("id") for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
+    # REBUILD65: a retired id (this pack's kept registry or any other pack's) is never drawn again for a generated man
+    for reg_ in [kept_ids] + [_read(p_ / "ids.json") for p_ in root.iterdir() if p_.is_dir() and p_.name != pack]:
+        if isinstance(reg_, dict):
+            taken |= set(((reg_.get("retired") or {}).get("person")) or [])
     # START-89b: a club's squad minimum is its contract band's `minimumSquad` (never below an eleven)
     contracts = _read(sdir / "contracts.json")
     if contracts is None:
@@ -1094,9 +1102,45 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if pack not in [l.strip() for l in lines]:
         index.write_text("\n".join(lines + [pack]) + "\n", encoding="utf-8", newline="\n")
     numbered = assign_ids.assign(root, write=True, strict=False)
-    return {"clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
+    retired = retire_left_fillers(root, pack, staging, prev_generated)
+    return {"retired": len(retired), "clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
             "generated": len(generated), "numbered": len(numbered), "history seasons": len(hist_recs),
             "results": sum(len(r) for r in results.values()), "era events": len(era), "dedupe keeps": len(keep)}
+
+
+def retire_left_fillers(root: Path, pack: str, staging: Path, prev_generated=frozenset()) -> list:
+    """REBUILD65 (D31): a generated filler (staged, or one the pack's last build made) the pack numbered that no squad needs any more (research put a real man in
+    his place) keeps his number and goes to the pack's `retired` list (ids.json is append-only, never deleted). A
+    sourced record that lost its place is not retired: the build fails and names it."""
+    s = validate.scan(root)
+    reg_path = root / pack / "ids.json"
+    reg = _read(reg_path)
+    if not isinstance(reg, dict):
+        return []
+    retired = validate.retired_entries(s)
+    gen = {r["id"].lower() for r in _read(staging / "people.json") or []
+           if isinstance(r, dict) and r.get("id") and r.get("generated")} | set(prev_generated)
+    out, sourced = [], []
+    for kind, table in (reg.get("ids") or {}).items():
+        for rid in table or {}:
+            low = rid.lower()
+            if kind not in validate.KINDS or low in s.ids[kind] or (kind, low) in retired:
+                continue
+            if validate.resolve(kind, rid, s.aliases, s.ids) is not None:
+                continue
+            (out if kind == "person" and low in gen else sourced).append((kind, rid))
+    if sourced:
+        raise SystemExit(f"build failed, nothing changed: {len(sourced)} numbered sourced records left the pack, first: "
+                         + ", ".join(f"{k} `{r}`" for k, r in sourced[:MISSING_SHOWN]))
+    if out:
+        for kind, rid in out:
+            lst = reg.setdefault("retired", {}).setdefault(kind, [])
+            if rid not in lst:
+                lst.append(rid)
+        for kind in reg["retired"]:
+            reg["retired"][kind] = sorted(reg["retired"][kind])
+        _write(reg_path, reg)
+    return out
 
 
 MISSING_SHOWN = 20
