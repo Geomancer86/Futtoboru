@@ -147,8 +147,7 @@ public final class ContinentalCups {
                 continue;
             }
             List<LocalDate> days = ContinentalCalendar.tieDays(c, start);
-            LocalDate opens = c.seasonKey() == ContinentalSeasonKeys.Kind.CALENDAR ? LocalDate.of(start, 1, 1)
-                    : LocalDate.of(start, Month.JULY, 1);
+            LocalDate opens = seasonOpens(c.seasonKey(), start);
             if (date.isBefore(opens) || days.isEmpty() || !date.isBefore(days.get(0))) {
                 continue;
             }
@@ -322,8 +321,7 @@ public final class ContinentalCups {
         e.setId(game.getIdAllocator().nextId());
         e.setDataId(editionDataId(c.id(), key));
         e.setName(c.name() + " " + key);
-        e.setStartDate((c.seasonKey() == ContinentalSeasonKeys.Kind.CALENDAR ? LocalDate.of(start, 1, 1)
-                : LocalDate.of(start, Month.JULY, 1)).atStartOfDay());
+        e.setStartDate(seasonOpens(c.seasonKey(), start).atStartOfDay());
         e.setEndDate(days.get(days.size() - 1).atTime(23, 59));
         e.setParticipantClubsIds(new ArrayList<>(clubs));
         e.setParticipantClubs(clubs.size());
@@ -912,5 +910,16 @@ public final class ContinentalCups {
             }
             return foreignClub(game, dataId, name, today, random);
         }
+    }
+
+    /**
+     * The first day of a continental competition's season {@code start}: 1 January for a calendar-year key, else
+     * 1 July (the governing body's own season, the same in every member country; not the career's window)
+     */
+    static LocalDate seasonOpens(ContinentalSeasonKeys.Kind key, int start) {
+        if (key == ContinentalSeasonKeys.Kind.CALENDAR) {
+            return LocalDate.of(start, 1, 1); // SEASON-WINDOW-OK: the competition's calendar-year key
+        }
+        return LocalDate.of(start, Month.JULY, 1); // SEASON-WINDOW-OK: the competition's own split-year key
     }
 }
