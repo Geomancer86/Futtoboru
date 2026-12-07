@@ -169,6 +169,11 @@ public final class HypeEffects {
     private static Map<Long, Player> men(SaveGame game) {
         Map<Long, Player> out = new HashMap<>();
         out.putAll(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.men(game)); // candidates, free agents
+        for (com.rndmodgames.futtoboru.data.Boy b : game.getBoys()) { // RG-18: a hyped boy's name moves too
+            if (b != null && b.getPlayer() != null && b.getPlayer().getId() != null) {
+                out.putIfAbsent(b.getPlayer().getId(), b.getPlayer());
+            }
+        }
         if (game.getAllClubs() == null) {
             return out;
         }

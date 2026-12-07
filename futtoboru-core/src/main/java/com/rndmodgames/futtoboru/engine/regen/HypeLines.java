@@ -6,11 +6,13 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.function.Function;
 
+import com.rndmodgames.futtoboru.data.Boy;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.HypeClaim;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.messages.Press;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
@@ -71,6 +73,12 @@ public final class HypeLines {
                 }
             }
         }
+        for (Event e : Event.values()) { // RG-18: the paper's lines of a lad in no club (a boy at school)
+            for (int v = 1; v <= variants(e); v++) {
+                keys.add(boyKey(e, v));
+            }
+        }
+        keys.add("hype_boy_place_none");
         return keys;
     }
 
@@ -80,6 +88,11 @@ public final class HypeLines {
 
     private static String lineKey(Event e, String kind, int variant) {
         return "hype_paper_" + e.key() + "_" + (HypeClaim.BY_PRESS.equals(kind) ? "press" : "talk") + "_" + variant;
+    }
+
+    /** RG-18: the paper's line of a man in no club: a boy of the youth list, or a lad of the pools */
+    private static String boyKey(Event e, int variant) {
+        return "hype_paper_" + e.key() + "_boy_" + variant;
     }
 
     // ------------------------------------------------------------------------------------------------ the paper
@@ -155,11 +168,14 @@ public final class HypeLines {
             boolean showStars) {
         boolean press = HypeClaim.BY_PRESS.equals(c.getByKind());
         int variant = 1 + Math.floorMod(stable(c), variants(e));
-        String template = text.apply(lineKey(e, c.getByKind(), variant));
-        String size = e.judges() ? sizePhrase(c, text, showStars) : "";
         Club club = clubOf(game, p);
-        return fill(template, press ? paperName : text.apply("hype_voice_talk"), nameOf(p),
-                club == null ? "" : club.getName(), c.getComparedLabel(), size);
+        // RG-18: the paper's claim about a man in no club reads as the word of a boy at school, from the stored claim
+        boolean lad = club == null && press;
+        String template = text.apply(lad ? boyKey(e, variant) : lineKey(e, c.getByKind(), variant));
+        String size = e.judges() ? sizePhrase(c, text, showStars) : "";
+        String place = lad ? placeOf(game, p, text) : club == null ? "" : club.getName();
+        return fill(template, press ? paperName : text.apply("hype_voice_talk"), nameOf(p), place,
+                c.getComparedLabel(), size);
     }
 
     /** a hash of the claim that is the same on every run (no identity hash, no randomness) */
@@ -286,7 +302,31 @@ public final class HypeLines {
                 }
             }
         }
-        return null;
+        for (Boy b : game.getBoys()) { // RG-18: a boy of the youth list
+            if (b != null && b.getPlayer() != null && b.getPlayer().getId() != null && b.getPlayer().getId().equals(id)) {
+                return b.getPlayer();
+            }
+        }
+        return id == null ? null : Shortlists.men(game).get(id); // a boy turned candidate, or a free man
+    }
+
+    /** RG-18: where the lad lives as words ("Lancashire"), from his youth record; a general word once he is in the pools */
+    private static String placeOf(SaveGame game, Player p, Function<String, String> text) {
+        for (Boy b : game.getBoys()) {
+            if (b != null && b.getPlayer() == p) {
+                return area(b.getHomeArea());
+            }
+        }
+        return text.apply("hype_boy_place_none");
+    }
+
+    /** "england-other" as "England other": an area id as words */
+    static String area(String id) {
+        if (id == null || id.isBlank()) {
+            return "";
+        }
+        String s = id.replace('-', ' ').replace('_', ' ');
+        return Character.toUpperCase(s.charAt(0)) + s.substring(1);
     }
 
     private static Club clubOf(SaveGame game, Player man) {
