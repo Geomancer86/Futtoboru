@@ -65,6 +65,10 @@ public class StandsPass extends EntitySystem implements DrawPass {
     private final int slot;
     private int pieces;
     private int draws;
+    /** GALA-02: bunting pennants and flags drawn (or, headless, that would be) in the last frame. */
+    private int galaPieces;
+    private GalaDressing.Plan gala = GalaDressing.Plan.NONE;
+    private int[] galaColours;
     private Batch batch;
     private TextureRegion white;
     private ViewCamera cam;
@@ -98,8 +102,14 @@ public class StandsPass extends EntitySystem implements DrawPass {
     public void draw(FrameContext frame) {
         pieces = 0;
         draws = 0;
+        galaPieces = 0;
         GroundStands.Layout layout = view.stands();
-        if (layout == null || !view.quality().on(MODULE)) {
+        if (!view.quality().on(MODULE)) {
+            return;
+        }
+        gala = GalaDressing.plan(view);
+        galaColours = gala.any() ? GalaDressing.palette(view.sideColour(0)) : null;
+        if (layout == null && !(gala.bunting() && slot == FRONT)) {
             return;
         }
         PitchGeometry pitch = view.pitch();
@@ -110,6 +120,16 @@ public class StandsPass extends EntitySystem implements DrawPass {
             batch.begin();
         } else {
             batch = null;
+        }
+        if (layout == null) {
+            // a ground with no stands of its own: the gala bunting runs along the rope between two poles
+            galaRope(pitch);
+            if (batch != null) {
+                ViewColors.white(batch);
+                batch.end();
+                batch = null;
+            }
+            return;
         }
         // banks (open parts) first, under the structures that stand on them
         for (int pass = 0; pass < 2; pass++) {
@@ -229,6 +249,9 @@ public class StandsPass extends EntitySystem implements DrawPass {
                 pavilionBody(x0, x1, yBack);
                 ViewColors.set(batch, ROOF, 1f);
                 slope(x0, x1, yBack, VERANDAH_M + 0.2, yFront, eave);
+                double mid = (x0 + x1) / 2;
+                double half = (x1 - x0) / 2;
+                galaFlags(mid - half * 0.5, mid + half * 0.5, yBack, PAVILION_PEAK_M - 0.3);
                 return;
             }
             ViewColors.set(batch, s.covered ? SHADE : boards(), 1f);
@@ -241,6 +264,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
                 slope(x0, x1, yBack, top + 0.2, yFront, eave);
                 ViewColors.set(batch, ROOF_EDGE, 1f);
                 wall(x0, x1, yBack, top + 0.1, top + 0.3);
+                galaFlags(x0 + 1, x1 - 1, yBack, top + 0.3);
             }
             return;
         }
@@ -256,6 +280,8 @@ public class StandsPass extends EntitySystem implements DrawPass {
             ViewColors.set(batch, fascia(), 1f);
             wall(x0, x1, yFront, eave - 0.25, eave);
         }
+        // GALA-02: bunting along the stand front, under the eave
+        galaBunting(s.index, x0, x1, yFront, s.covered || pavilion ? eave - 0.6 : RAIL_M + 0.9);
     }
 
     /** A pavilion's front wall at ground line {@code y}: cream walls, a tiled gable, a door and two windows. */
@@ -348,6 +374,48 @@ public class StandsPass extends EntitySystem implements DrawPass {
             post(x0 + (x1 - x0) * i / posts, y, RAIL_M + 0.3);
         }
         wall(x0, x1, y, RAIL_M - 0.1, RAIL_M);
+        galaBunting(s.index + 20, x0, x1, y, RAIL_M + 0.8);
+    }
+
+    // ---- GALA-02: the dressing of a gala day (GalaDressing) --------------------------------------------------------
+
+    /** Bunting along {@code x0..x1} at ground line {@code y}, hung from height {@code z}. */
+    private void galaBunting(int strand, double x0, double x1, double y, double z) {
+        if (!gala.bunting() || x1 <= x0) {
+            return;
+        }
+        if (batch == null) {
+            galaPieces += GalaDressing.pennants(x0, x1);
+        } else {
+            galaPieces += GalaDressing.bunting(batch, white, cam, galaColours, view.vfxSeed(), strand, x0, x1, y, z);
+        }
+    }
+
+    /** Flags along a roof {@code x0..x1} standing at ground line {@code y}, poles rising from height {@code z}. */
+    private void galaFlags(double x0, double x1, double y, double z) {
+        if (!gala.flags() || x1 <= x0) {
+            return;
+        }
+        if (batch == null) {
+            galaPieces += GalaDressing.flagXs(view.vfxSeed(), x0, x1).length;
+        } else {
+            galaPieces += GalaDressing.flags(batch, white, cam, galaColours, view.vfxSeed(), view.viewSeconds(), x0, x1,
+                    y, z, view.windX() < 0 ? -1 : 1);
+        }
+    }
+
+    /** No stands: one strand along the rope of the far touchline, on a pole at each end. */
+    private void galaRope(PitchGeometry pitch) {
+        double hl = pitch.halfLength();
+        double y = pitch.halfWidth() + TouchlinePass.ROPE_M;
+        double x0 = -0.85 * hl;
+        double x1 = 0.85 * hl;
+        galaBunting(0, x0, x1, y, 2.3);
+        if (batch != null) {
+            ViewColors.set(batch, ArtMath.WOOD_DK, 1f);
+            post(x0, y, 2.5);
+            post(x1, y, 2.5);
+        }
     }
 
     // ---- flat blocks ------------------------------------------------------------------------------------------------
@@ -437,6 +505,11 @@ public class StandsPass extends EntitySystem implements DrawPass {
     /** Structures (and banks, behind the crowd) this pass drew, or would draw headless, in the last frame. */
     public int pieces() {
         return pieces;
+    }
+
+    /** GALA-02: bunting pennants and flags drawn (or, headless, that would be) in the last frame. */
+    public int galaPieces() {
+        return galaPieces;
     }
 
     /** Flat blocks drawn in the last frame (0 headless). */

@@ -148,6 +148,11 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
             boolean west = constableWest(t, -0.3 * hl, 0.3 * hl);
             person(batch, sprites, art.white(), CONSTABLE, cx, hw + BANK_PATH_M, true, west ? 6 : 2, t);
             rope(batch, -hl - 8, hl + 8, hw + ROPE_M);
+            // GALA-02: hurdles and lane pegs by the track edge on a sports or cycling day
+            GalaDressing.Plan gala = GalaDressing.plan(view);
+            if (gala.hurdles() || gala.lanes()) {
+                pieces += GalaDressing.track(batch, art.white(), view.viewCamera(), gala, hl, hw + PEOPLE_M + 0.35);
+            }
             person(batch, sprites, art.white(), PRESS, tableX, hw + PEOPLE_M + 0.5, false, -1, t);
             prop(batch, CHAIR, tableX - 1.6, hw + PEOPLE_M + 0.4, t);
             prop(batch, CHAIR, tableX + 1.6, hw + PEOPLE_M + 0.4, t);
@@ -311,11 +316,16 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         // ERA-1891-VIEW: a match world has its own referee and umpires/linesmen (placed by the season's Laws and drawn
         // as actors), so the stand-in officials of the touchline are drawn only for a world without them
         boolean standIns = !hasOfficialActors();
+        // GALA-02: on a gala the band plays on the touchline before kick-off and at half-time, near the centre
+        boolean gala = GalaDressing.isGala(view);
+        boolean band = AtmosphereEmitters.allowed(view, "band") && GalaDressing.bandPlays(gala,
+                view.intro() != null && view.intro().active(), view.halfTime() != null && view.halfTime().active());
         return new TouchlineLife.Plan(standIns && AtmosphereEmitters.allowed(view, "umpires-with-flags"),
                 standIns && AtmosphereEmitters.allowed(view, "referee-linesmen"),
                 AtmosphereEmitters.allowed(view, "reporter-pigeon"),
-                AtmosphereEmitters.allowed(view, "wall-watchers"), AtmosphereEmitters.allowed(view, "band"), cap,
-                Math.round(q.knob(MODULE, "watchers")), Math.round(q.knob(MODULE, "band")));
+                AtmosphereEmitters.allowed(view, "wall-watchers"), band, cap,
+                Math.round(q.knob(MODULE, "watchers")), Math.round(q.knob(MODULE, "band")),
+                gala ? GalaDressing.BAND_AT : TouchlineLife.BAND_AT);
     }
 
     /** ERA-1891-VIEW: true when the world spawned its own officials (every ECS match does). */

@@ -14,9 +14,16 @@ import com.rndmodgames.futtoboru.data.Match;
  *
  * @param region the ground's country id, "england" today
  * @param occasion null, or a gala / ground-opening occasion (the same string as its event kind)
+ * @param galaKind GALA-02: the gala kind id (occasions.json: athletic-sports, band-and-display, cycling-meeting), or null
  */
 public record AtmosphereContext(LocalDate day, LocalTime kickOff, String region, Set<String> eventKinds,
-        String groundId, ExhibitionPlan exhibition, String occasion) {
+        String groundId, ExhibitionPlan exhibition, String occasion, String galaKind) {
+
+    /** A context with no gala kind. */
+    public AtmosphereContext(LocalDate day, LocalTime kickOff, String region, Set<String> eventKinds, String groundId,
+            ExhibitionPlan exhibition, String occasion) {
+        this(day, kickOff, region, eventKinds, groundId, exhibition, occasion, null);
+    }
 
     /** The attendance share of the ground's capacity above which a tie counts as `cup-tie-big` (placeholder). */
     public static final double BIG_TIE_FILL = 0.8;
@@ -28,6 +35,11 @@ public record AtmosphereContext(LocalDate day, LocalTime kickOff, String region,
     /** A plain context with no exhibition or occasion. */
     public static AtmosphereContext plain(LocalDate day, LocalTime kickOff, String region, String... kinds) {
         return new AtmosphereContext(day, kickOff, region, Set.of(kinds), null, null, null);
+    }
+
+    /** GALA-02: a plain context of a gala of this kind (a home friendly on a gala day). */
+    public static AtmosphereContext gala(LocalDate day, LocalTime kickOff, String region, String galaKind) {
+        return new AtmosphereContext(day, kickOff, region, Set.of("friendly", "gala"), null, null, "gala", galaKind);
     }
 
     /**
@@ -61,7 +73,7 @@ public record AtmosphereContext(LocalDate day, LocalTime kickOff, String region,
                 : m.getMatchDateTime() != null ? m.getMatchDateTime().getHour() : 15;
         int minute = m.getKickOffHour() == null && m.getMatchDateTime() != null ? m.getMatchDateTime().getMinute() : 0;
         return new AtmosphereContext(day, LocalTime.of(hour, minute), region, kinds, groundId, m.getExhibition(),
-                m.getOccasion());
+                m.getOccasion(), m.getGalaKind());
     }
 
     /** May {@code effect} show in this match? The one question every pass asks (no day = deny). */
