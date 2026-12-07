@@ -60,6 +60,8 @@ final class Career1965 {
     private final Set<Long> countedMatches = new HashSet<>();
     private final Map<Long, String> competitionDataIds = new HashMap<>();
     int days;
+    /** FIX-LONG1: "no club since <date>: <why>" once the player's club is gone (null while he has one) */
+    String noClub;
 
     private Career1965(Futtoboru app, SaveGame game) {
         this.app = app;
@@ -158,6 +160,12 @@ final class Career1965 {
     }
 
     private void check(LocalDate played) {
+        if (noClub == null && game.getCurrentClub() == null) {
+            noClub = "no club since " + played + ": " + whyNoClub(played);
+            System.out.println("LONG65 " + noClub);
+            problems.add(noClub); // the bots assert the player keeps his club; this stops the run with the reason
+            return;
+        }
         String where = "seed " + SEED + ", " + today();
         GameInvariants.matchesPlayedOnce(where, game, today());
         for (Club c : game.getAllClubs()) {
@@ -301,9 +309,25 @@ final class Career1965 {
         return out;
     }
 
-    /** the player's club in its league table now: "club Nth of M with P pts" */
+    /** FIX-LONG1: the letters of the day the player lost his club (type and title), and his post's state */
+    private String whyNoClub(LocalDate day) {
+        List<String> letters = new ArrayList<>();
+        for (Message m : game.getAllMessages()) {
+            if (m != null && m.getMessageTime() != null && !m.getMessageTime().toLocalDate().isBefore(day.minusDays(1))) {
+                letters.add(m.getMessageType() + " \"" + m.getTitle() + "\"");
+            }
+        }
+        Person me = game.getOwner();
+        return "club id " + (me == null ? "?" : me.getCurrentClubId()) + ", committee in charge "
+                + game.isCommitteeInCharge() + ", letters " + letters;
+    }
+
+    /** the player's club in its league table now: "club Nth of M with P pts" ({@link #noClub} when he has none) */
     String ownPosition() {
         Club own = game.getCurrentClub();
+        if (own == null) {
+            return noClub != null ? noClub : "no club on " + today();
+        }
         for (com.rndmodgames.futtoboru.data.League league : Leagues.all(game)) {
             if (league.getLeagueClubs() != null && league.getLeagueClubs().contains(own)) {
                 List<Club> sorted = new ArrayList<>(league.getLeagueClubs());

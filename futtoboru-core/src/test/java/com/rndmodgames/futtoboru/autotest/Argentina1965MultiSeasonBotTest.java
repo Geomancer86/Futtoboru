@@ -87,6 +87,9 @@ class Argentina1965MultiSeasonBotTest extends BaseTest {
             primera1966 = size;
         }
         Club own = run.game.getCurrentClub();
+        if (own == null) {
+            return; // FIX-LONG1: a comision that voted him out (MGR-12) is already a problem ("no club since ...")
+        }
         ComisionElection e = own.getCommittee() == null ? null : own.getCommittee().getElection();
         if (e != null && e.getDay() != null) {
             electionYears.add(e.getDay().getYear());

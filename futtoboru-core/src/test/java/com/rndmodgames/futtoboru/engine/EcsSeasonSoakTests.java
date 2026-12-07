@@ -51,7 +51,8 @@ class EcsSeasonSoakTests extends BaseTest {
     @Test
     void aSeasonOnTheEcsEngineKeepsTheInvariants() {
         List<String> failures = new ArrayList<>();
-        for (String s : System.getProperty("futtoboru.soak.seeds", String.valueOf(FullSeasonTests.SEED)).split(",")) {
+        String seeds = System.getProperty("futtoboru.soak.seeds", "").trim(); // Jenkins passes "" when ECS_SOAK_SEEDS is unset
+        for (String s : (seeds.isEmpty() ? String.valueOf(FullSeasonTests.SEED) : seeds).split(",")) {
             long seed = Long.parseLong(s.trim());
             MatchEngines.select(MatchEngine.ECS);
             FullSeasonTests.SeasonRun run;
