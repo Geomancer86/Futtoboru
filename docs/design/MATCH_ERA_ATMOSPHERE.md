@@ -95,7 +95,8 @@ several kinds (an exhibition that is also a `friendly`): the resolver tries the 
 `goal-toss-hats`, `goal-toss-sticks`, `goal-toss-handkerchiefs`, `crowd-favours`, `crowd-rattles`, `crowd-bugles`,
 `pipe-haze`, `cigarette-embers`, `cigars-stand`, `match-flares`, `breath-vapour`, `chimney-smoke`, `train-steam`, `fog`,
 `town-lamps`, `pitch-lamps`, `lamp-moths`, `whitewashed-ball`, `fireworks-display`, `fireworks-squibs`, `umpires-with-flags`,
-`referee-linesmen`, `reporter-pigeon`, `wall-watchers`, `women-in-crowd`, `band`, `goal-handshake`, `darkness-cue`.
+`referee-linesmen`, `reporter-pigeon`, `wall-watchers`, `women-in-crowd`, `band`, `goal-handshake`, `darkness-cue`, and (VIEW-CROWD65) `crowd-hats`, `crowd-scarves`, `crowd-rosettes`: placeholder share curves for the props on the crowd
+(hats thin out, scarves and rosettes grow; the `crowd-rattles` rarity sets how many of an end wave one at a goal).
 `goal-toss-paper`, `flares-smoke-bombs`, `glowing-insects` are **named in the catalogue with no active row**, so a later
 decade or region can add one deliberately and a test can assert "no England row for these" (4.7).
 
