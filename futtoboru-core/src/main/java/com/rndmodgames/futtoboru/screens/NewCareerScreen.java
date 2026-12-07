@@ -1228,13 +1228,29 @@ public class NewCareerScreen implements Screen {
         return option.description();
     }
 
+    /** ARG65-08: a start whose books are kept in its own money says so on its card (the second line, when the language has it) */
+    private static String books(String seasonId) {
+        String key = SEASON_BOOKS_KEY + seasonId;
+        String line = LanguageModLoader.getValue(key);
+        return line == null || line.isEmpty() || line.equals(key) ? "" : "\n" + line;
+    }
+
+    /** the bundle key of a start season's books line ({@code newcareer_season_books_1965}) */
+    static final String SEASON_BOOKS_KEY = "newcareer_season_books_";
+
     /** START65-13: the "laws of the day" line of a season card, or null when the era lists none. */
     Label lawsLine(SeasonOption option) {
         if (option.startDate() == null) {
             return null;
         }
+        // ARG65-09: the laws of the card's own country (Argentina 1965 plays the AFA's rules, not England's)
+        String country = "england";
+        if (option.season() != null && option.season().getCountries() != null
+                && !option.season().getCountries().isEmpty() && option.season().getCountries().get(0) != null) {
+            country = option.season().getCountries().get(0).getDataId();
+        }
         java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
-                option.startDate().toLocalDate());
+                option.startDate().toLocalDate(), country);
         if (rules.isEmpty()) {
             return null;
         }

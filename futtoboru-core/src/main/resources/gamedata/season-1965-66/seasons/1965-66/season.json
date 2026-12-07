@@ -696,6 +696,40 @@
           "docs/data/staging/proposed/calendar_anchors_RP-37.json"
         ],
         "notes": "START65-11 (RP-37): midweek rounds on the printed main dates: R2 22 Sep, R3 13 Oct, R4 3 Nov, R5 17 Nov (medium), semi-final first legs 1 Dec, second legs 15 Dec, final legs 9 and 23 Mar 1966 (high). R1 PLACEHOLDER: the page prints 1 Sep, the staged CSV 6-8 Sep (sources disagree, low); the earlier, Wed 1 Sep, is used (the second semi-final's real 20 Dec / 2 Feb legs are not modelled: both semi-finals play on the one pair of days). `legPairs` = first leg, second leg of each two-legged round. A replay goes to the next free midweek; the League keeps every one of these days free (D17: the dates are the rule, never the real fixture list)."
+      },
+      {
+        "competition": "fa-charity-shield",
+        "opens": {
+          "onOrAfter": "08-02",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "PLAY65-01: no entry or arrangement day printed; a placeholder Monday before the match (the shield had no calendar, so it opened with the FA Cup on 6 November, after its own day, and was never played)."
+        },
+        "firstDraw": {
+          "onOrAfter": "08-09",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "notes": "PLAY65-01: two clubs and one match, nothing to draw; a placeholder Monday before the match day."
+        },
+        "laterDraws": "open-draw",
+        "drawDaysAfterRound": 2,
+        "properFrom": "08-14",
+        "daysBetweenRounds": 14,
+        "maxEarlyRounds": 0,
+        "roundDays": [
+          "08-14"
+        ],
+        "final": {
+          "onOrBefore": "08-14",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+          "notes": "Manchester United 2-2 Liverpool, Old Trafford, Saturday 14 August 1965 (48,502), as printed."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "notes": "PLAY65-01: the season opener on its printed Saturday, 14 August 1965, a week before the League opens (D17: the date is the rule, never the real result)."
       }
     ],
     "rollover": "06-01",

@@ -40,7 +40,7 @@ class England1965StartPackLoadTests {
         assertFalse(data.getReport().hasErrors(), data.getReport().errorsText());
         assertTrue(data.getStartSeasons().contains(SEASON), "declared as a start season");
         assertTrue(data.startableSeasons().contains(SEASON), "START65-UNHIDE: New Game lists 1965-66");
-        assertFalse(data.startableSeasons().contains("1965"), "Argentina 1965 stays hidden until ARG65-09");
+        assertTrue(data.startableSeasons().contains("1965"), "Argentina 1965 is listed since ARG65-09");
         assertEquals("1888-89", data.startSeason());
         JsonValue tiers = data.get("season", SEASON).raw("countryTiers");
         assertEquals("T1", tiers.getString("england"));

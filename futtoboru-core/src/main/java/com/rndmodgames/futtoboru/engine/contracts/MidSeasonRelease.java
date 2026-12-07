@@ -50,10 +50,22 @@ public final class MidSeasonRelease {
      *         amateur
      */
     public static int payUpPence(PlayerContract c, LocalDate today) {
+        return payUpPence(null, c, today);
+    }
+
+    /**
+     * PLAY65-01: the same at a club: its close season on its own country's calendar, and a club paid the year round
+     * ({@link ContractTerms#yearRoundPay}, a pack's stated wage bill) pays the playing wage in every month
+     *
+     * @param club his club (null = the career's calendar, summer pay in the close season)
+     */
+    public static int payUpPence(Club club, PlayerContract c, LocalDate today) {
         if (c == null || today == null || c.isAmateur()) {
             return 0;
         }
-        BigDecimal wage = ContractCalendar.isCloseSeason(today) && c.hasSummerPay() ? c.getSummerWage() : c.getWeeklyWage();
+        boolean close = club != null ? ContractCalendar.isCloseSeason(club, today) : ContractCalendar.isCloseSeason(today);
+        boolean summer = close && c.hasSummerPay() && !ContractTerms.yearRoundPay(club);
+        BigDecimal wage = summer ? c.getSummerWage() : c.getWeeklyWage();
         int daysLeft = today.lengthOfMonth() - today.getDayOfMonth() + 1;
         int weeks = Math.max(1, (daysLeft + DAYS_A_WEEK - 1) / DAYS_A_WEEK);
         return wage.multiply(BigDecimal.valueOf(weeks)).multiply(PENCE_A_POUND).setScale(0, RoundingMode.HALF_UP).intValue();
@@ -88,7 +100,7 @@ public final class MidSeasonRelease {
             return false;
         }
         PlayerContract c = club.getContractForPlayer(ContractManager.idOf(p));
-        int pence = payUpPence(c, now.toLocalDate());
+        int pence = payUpPence(club, c, now.toLocalDate());
         // ECO-11: the pay-up is in the club's own money; the means check reads engine pence
         BigDecimal booked = Shortlists.pounds(pence);
         if (checkMeans && !CandidateSources.canAfford(club,

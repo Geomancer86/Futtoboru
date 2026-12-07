@@ -762,7 +762,10 @@ public class ScriptsManager {
         }
         // FIX-CUPBOT: League clubs left out of the data list (out in the real qualifying rounds) play one qualifying
         // round instead of copying that real result into this season (D17); the player's club hears how it is in
+        // PLAY65-01: only a cup the League's clubs cannot decline, of their own country (never the Scottish cups)
         com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry startEntry = fromData && edition.getExemptClubsIds().isEmpty()
+                && com.rndmodgames.futtoboru.engine.cup.CupEntry.leagueClubsPlayIn(currentGame, cup,
+                        com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, gameDate.toLocalDate()))
                 ? com.rndmodgames.futtoboru.engine.cup.CupEntry.startSeason(currentGame,
                         edition.getParticipantClubsIds(),
                         Futtoboru.randomOf(gameInstance).fork("cup-entry:" + edition.getId()))
