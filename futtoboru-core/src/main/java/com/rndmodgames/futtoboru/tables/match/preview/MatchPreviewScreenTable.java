@@ -286,6 +286,15 @@ public class MatchPreviewScreenTable extends VisTable {
             info.add(l).left();
             info.row();
         }
+        String tie = com.rndmodgames.futtoboru.engine.cup.TieText.lineOf(save, match, null,
+                com.rndmodgames.futtoboru.game.Futtoboru.randomOf(game)); // POL-11: the legs so far and the aggregate
+        if (tie != null) {
+            VisLabel tieLabel = new WrapLabel(tie);
+            tieLabel.setName(TIE_LINE_NAME);
+            tieLabel.setColor(UiTheme.color("state.warning"));
+            info.add(tieLabel).left().growX();
+            info.row();
+        }
         if (com.rndmodgames.futtoboru.engine.schedule.FixtureTags.isContinental(match)) {
             // CONT-07: a continental tie carries its badge, so it never reads as a domestic cup tie
             VisTable badge = com.rndmodgames.futtoboru.ui.FixtureTagBadge.badge(
@@ -377,6 +386,8 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     /** Prefix of the names of the hub's step buttons (the step's enum name follows), for the headless flow test. */
+    /** POL-11: the tie line of a cup match (first leg, aggregate, tiebreak in force; tests). */
+    public static final String TIE_LINE_NAME = "preview-tie-line";
     /** CONT-12: the line saying the competition's own rules allow no substitute (tests). */
     public static final String BENCH_RULE_NAME = "preview-bench-rule";
     public static final String HUB_STEP_NAME = "hub-step-";
