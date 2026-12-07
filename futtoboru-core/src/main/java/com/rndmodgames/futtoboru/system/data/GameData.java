@@ -784,7 +784,7 @@ public class GameData {
                 "str");
         // ECO-12: a country's League gate rule from a day: the visitors' share and the league's levy (AdmissionTables)
         spec("gate_share", "id", "str!", "country", "ref:country!", "date", "date!", "visitorsShare", "num!", "levy",
-                "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "num!", "cupVisitorsShare", "num", "cupLevy", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate against a pivot (FxRates); one of perPivot/inPivot
         spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
                 "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
@@ -3094,7 +3094,7 @@ public class GameData {
             return;
         case "gate_share":
             checkSourced(v, where);
-            for (String k : new String[] { "visitorsShare", "levy" }) {
+            for (String k : new String[] { "visitorsShare", "levy", "cupVisitorsShare", "cupLevy" }) {
                 if (v.has(k) && (v.getDouble(k, 0) < 0 || v.getDouble(k, 0) > 0.5)) {
                     report.error(where, "`" + k + "` is a share from 0 to 0.5");
                 }
