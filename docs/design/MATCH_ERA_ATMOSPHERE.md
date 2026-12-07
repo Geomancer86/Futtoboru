@@ -403,9 +403,11 @@ mood lift for the host (placeholder +1 for a fortnight), a newspaper line, and a
 produce the same letters and the same press line but are not watched.
 
 ### 4.6 Supporters' squibs (later row)
-`fireworks-squibs`, `from 1893`, `event away-excursion`, `status: later`, `rarity: rare`: a crack and a puff in the away
-corner, never aerial. Not built until the producer flips the row; the table already holds it, so flipping `status` is one
-edit. It needs an away-excursion concept (a visiting crowd flag on a big away trip); out of scope here.
+`fireworks-squibs`, `from 1893`, `event away-excursion`, `status: active` (placeholder, VIEW-SQUIBS), `rarity: rare`: a
+crack and a puff in the away pocket (behind the +x goal), never aerial, at kick-off and after each away goal (`Squibs`).
+`AwayExcursion` stamps the `away-excursion` kind from match facts, pure and unseeded: from 1893, a league or cup match
+(not neutral, not a friendly) that is a derby, or a cup tie 40 km or more apart, or a league trip 120 km or more
+(`GroundPlaces.km`); thresholds placeholder (D30). Positions and delays are hashes of the vfx seed. No sound.
 
 ### 4.7 Anachronism tests
 A unit test iterates the catalogue and asserts: no active England row for `goal-toss-paper`, `flares-smoke-bombs`,

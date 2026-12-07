@@ -54,11 +54,15 @@ public final class VfxCatalog {
         /** E-06: a burst of gold, red or blue stars; optional. */
         FIREWORK_BURST_GOLD, FIREWORK_BURST_RED, FIREWORK_BURST_BLUE,
         /** E-06: sparks falling from a burst; optional. */
-        FIREWORK_SPARKS;
+        FIREWORK_SPARKS,
+        /** VIEW-SQUIBS: the crack of a supporters' squib in the away end; optional. */
+        SQUIB_CRACK,
+        /** VIEW-SQUIBS: the puff of smoke it leaves; optional. */
+        SQUIB_SMOKE;
 
         /** The atmosphere events may be missing from a catalogue (nothing is drawn for them). */
         boolean optional() {
-            return this == HAZE || this == EMBER || this == FLARE || name().startsWith("FIREWORK");
+            return this == HAZE || this == EMBER || this == FLARE || name().startsWith("FIREWORK") || name().startsWith("SQUIB");
         }
     }
 

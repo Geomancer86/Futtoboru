@@ -413,12 +413,12 @@
       "event": "away-excursion",
       "share": null,
       "rarity": "rare",
-      "status": "later",
-      "confidence": "low",
+      "status": "active",
+      "confidence": "placeholder",
       "sources": [
         "claimed 1893, firm 1904-08"
       ],
-      "note": "later row"
+      "note": "away-end squibs on an excursion day (VIEW-SQUIBS). Placeholder (D30)"
     },
     {
       "id": "umpires-with-flags",
