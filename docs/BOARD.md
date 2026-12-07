@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| SND-11 (instant-result ticker sounds, on SND-08/06/10) | WORKSTATION | `ws/SND-11` | 2026-12-07 |
 | SND-04b (whistle/event cues + replay ring, Opus, on SND-04a) | WORKSTATION | `ws/SND-04b` | 2026-12-07 |
 | SND-09 (crowd SFX, research PM slot, on SND-08) / SND-06 (crowd sound model, WS lane, on SND-03) | WORKSTATION | `ws/SND-09`, `ws/SND-06` | 2026-12-07 |
 | GATE65-01 (1965 gate income: receipts, away share, levy, m$n; AI too) (research PM slot) | WORKSTATION | `ws/GATE65-01` | 2026-12-07 |
