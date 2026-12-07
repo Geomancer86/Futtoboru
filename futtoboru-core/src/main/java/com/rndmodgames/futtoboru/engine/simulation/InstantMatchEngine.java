@@ -99,6 +99,31 @@ public final class InstantMatchEngine implements MatchEngine {
     /** MATCH-01: the instant result whose second half follows the decisions {@code interval} gives at half time. */
     public InstantMatchEngine(IntervalHook interval) {
         this.interval = interval != null ? interval : IntervalHook.NONE;
+        this.staged = false;
+        this.stopsHome = false;
+        this.stopOrders = Map.of();
+    }
+
+    private InstantMatchEngine(IntervalHook interval, boolean stopsHome, Map<Integer, InstantSubstitutes.Order> orders) {
+        this.interval = interval;
+        this.staged = true;
+        this.stopsHome = stopsHome;
+        this.stopOrders = orders != null ? Map.copyOf(orders) : Map.of();
+    }
+
+    /** SUB-INSTANT-STOP: true when the second half is played in stages (60', 75') for the secretary's stops. */
+    private final boolean staged;
+    private final boolean stopsHome;
+    private final Map<Integer, InstantSubstitutes.Order> stopOrders;
+
+    /**
+     * SUB-INSTANT-STOP: this engine with the second half drawn in three stages (to 60', to 75', to 90', each on its own
+     * stream), so the score at a stop never depends on the order given at it. {@code orders} are the secretary's
+     * tactical orders at 60 and 75 for his side ({@code home}); an order replaces the trainer's change of the day, a
+     * {@link InstantSubstitutes.Order#KEEP} cancels it. The other side keeps its own §6.4 plan.
+     */
+    public InstantMatchEngine withStops(boolean home, Map<Integer, InstantSubstitutes.Order> orders) {
+        return new InstantMatchEngine(interval, home, orders);
     }
 
     @Override
@@ -211,6 +236,32 @@ public final class InstantMatchEngine implements MatchEngine {
                 decisions.homeSub(), random);
         awaySubs = InstantSubstitutes.tactical(fixture, false, awaySubs, first.awayGoals - first.homeGoals,
                 decisions.awaySub(), random);
+        // SUB-INSTANT-STOP: the secretary's orders at 60' and 75' (his side only; the AI's plan already falls in the
+        // second half), each replacing the trainer's change still to come and checked by the referee as at the interval
+        if (staged) {
+            for (int minute : InstantSubstitutes.STOPS) {
+                InstantSubstitutes.Order order = stopOrders.get(minute);
+                if (order == null) {
+                    continue;
+                }
+                boolean mine = stopsHome;
+                List<Substitution> side = mine ? homeSubs : awaySubs;
+                List<Substitution> kept = new ArrayList<>();
+                for (Substitution sub : side) {
+                    // the trainer's change from this stop on is replaced by the order (earlier ones stand)
+                    if (!(sub.getReason() == Substitution.Reason.TACTICAL && sub.getMinute() >= minute)) {
+                        kept.add(sub);
+                    }
+                }
+                int lead = mine ? first.homeGoals - first.awayGoals : first.awayGoals - first.homeGoals;
+                kept = InstantSubstitutes.tactical(fixture, mine, kept, lead, order, random, minute);
+                if (mine) {
+                    homeSubs = kept;
+                } else {
+                    awaySubs = kept;
+                }
+            }
+        }
         // MATCH-03: each side's hurt men as the interval left them (kept on, on the wing, off; an injury that gets
         // worse is drawn on the side's own stream); with nobody decided the sides are the same objects
         List<MatchInjury> homeAfter = HurtMen.secondHalf(fixture.homeInjuries(), homeSettled.calls(),
@@ -235,10 +286,41 @@ public final class InstantMatchEngine implements MatchEngine {
         }
         // MATCH-02: each side's word at the interval moves the second half's goal expectations (no new draw; with
         // nothing said both factors are exactly 1 and the half is MATCH-01's bit for bit)
-        Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
-                decisions.homeGoalFactor() * ground * wind(toss, 2, true),
-                decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
-                random.fork("half:2"));
+        Half second;
+        if (staged) {
+            // SUB-INSTANT-STOP: three stages, each its own stream and its own minutes' share of the half
+            int[] edges = {HALF, 60, 75, FULL_TIME};
+            int homeSoFar = first.homeGoals;
+            int awaySoFar = first.awayGoals;
+            List<Long> homeSecond = new ArrayList<>();
+            List<Long> awaySecond = new ArrayList<>();
+            int[] at = new int[4];
+            for (int k = 0; k < 3; k++) {
+                Half part = half(fixture, home2, away2, edges[k], edges[k + 1],
+                        (1 - firstShare) * (edges[k + 1] - edges[k]) / (double) (FULL_TIME - HALF), homeSoFar,
+                        awaySoFar, decisions.homeGoalFactor() * ground * wind(toss, 2, true),
+                        decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
+                        random.fork("half:2:" + edges[k]));
+                homeSoFar += part.homeGoals;
+                awaySoFar += part.awayGoals;
+                homeSecond.addAll(part.homeScorers);
+                awaySecond.addAll(part.awayScorers);
+                if (k == 0) {
+                    at[0] = homeSoFar;
+                    at[1] = awaySoFar;
+                } else if (k == 1) {
+                    at[2] = homeSoFar;
+                    at[3] = awaySoFar;
+                }
+            }
+            second = new Half(homeSoFar - first.homeGoals, awaySoFar - first.awayGoals, homeSecond, awaySecond);
+            decisions = decisions.withCuts(new IntervalDecisions.Cuts(at[0], at[1], at[2], at[3]));
+        } else {
+            second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
+                    decisions.homeGoalFactor() * ground * wind(toss, 2, true),
+                    decisions.awayGoalFactor() * ground * wind(toss, 2, false), homeTactic[2], awayTactic[2],
+                    random.fork("half:2"));
+        }
         if (penalties != null) {
             second = penalties(second, home2, away2, HALF, FULL_TIME, first.homeGoals, first.awayGoals,
                     first.homeScorers.size(), first.awayScorers.size(), kicks, penalties, award);

@@ -52,7 +52,7 @@ class PreviewFollowLayoutTest extends SaveScreenHarness {
                 for (FollowMode mode : FollowMode.values()) {
                     assertNotNull(find(MatchPreviewScreenTable.FOLLOW_NAME + mode.name()), where + ": the hub offers " + mode);
                 }
-                for (String name : new String[] { MatchPreviewScreenTable.FOLLOW_BLOCK_NAME,
+                for (String name : new String[] { MatchPreviewScreenTable.FOLLOW_BLOCK_NAME, MatchPreviewScreenTable.ASK_STOPS_NAME, // SUB-INSTANT-STOP
                         MatchPreviewScreenTable.FOLLOW_NAME + FollowMode.RESULT.name(),
                         MatchPreviewScreenTable.FOLLOW_NAME + FollowMode.TICKER.name(),
                         MatchPreviewScreenTable.FOLLOW_NAME + FollowMode.WATCH.name() }) {

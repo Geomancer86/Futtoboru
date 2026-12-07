@@ -1174,6 +1174,8 @@ public class MatchPreviewScreenTable extends VisTable {
     public static final String FOLLOW_NAME = "hub-follow-";
     /** QOL-PREVIEW: name of the follow block (choices + note) beside the venue card, for the layout test. */
     public static final String FOLLOW_BLOCK_NAME = "preview-follow-block";
+    /** SUB-INSTANT-STOP: name of the "Ask me at 60' and 75'" checkbox in the follow block. */
+    public static final String ASK_STOPS_NAME = "preview-ask-stops";
 
     /**
      * MD-01e: the main button offers how to follow the match: the remembered way first (the primary button), then
@@ -1216,7 +1218,24 @@ public class MatchPreviewScreenTable extends VisTable {
         VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue(watchable ? "watch_match_beta_note"
                 : "follow_note"));
         note.setWrap(true);
-        block.add(note).width(column).left().padTop(UiTheme.space("xxs"));
+        block.add(note).width(column).left().padTop(UiTheme.space("xxs")).row();
+        // SUB-INSTANT-STOP: the clock may stop at 60 and 75 minutes for a substitution (default off, remembered)
+        com.kotcrab.vis.ui.widget.VisCheckBox ask = new com.kotcrab.vis.ui.widget.VisCheckBox(
+                LanguageModLoader.getValue("follow_ask_stops"));
+        ask.setName(ASK_STOPS_NAME);
+        ask.setChecked(GameOptions.askAtStops());
+        UiTooltips.tip(ask, "follow_ask_stops_tip");
+        ask.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (game.preferences != null) {
+                    game.preferences.updateAskAtStops(ask.isChecked());
+                } else {
+                    GameOptions.setAskAtStops(ask.isChecked());
+                }
+            }
+        });
+        block.add(ask).left().padTop(UiTheme.space("xxs"));
         return block;
     }
 
