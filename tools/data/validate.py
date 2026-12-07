@@ -3222,7 +3222,7 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar"}
+                      "notes", "calendar", "ties"}
 # CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
 CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
@@ -3286,6 +3286,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         rep.error(f"{where}.seasonKey", f"`{sk}` does not match `from` `{first}`")
     if "calendar" in data:
         check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
+    if "ties" in data:  # CONT-09: dated tie blocks, the competitions.json `ties` shape (TieRules)
+        check_value(data["ties"], "list:tie_block", f"{where}.ties", rep, refs)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")

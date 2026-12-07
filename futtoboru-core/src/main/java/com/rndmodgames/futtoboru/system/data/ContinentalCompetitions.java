@@ -17,7 +17,8 @@ import com.badlogic.gdx.utils.JsonValue;
  * competition in every pack (a later pack's file of the same id replaces it). History only: each edition may hold its
  * final (winner, runner-up, score, venue); no entries, no fixtures yet. CONT-03: {@link #organiser} resolves the
  * organising body (a confederation such as UEFA or CONMEBOL) through the era bodies. Schema checked by
- * {@code tools/data/validate.py}; nothing in gameplay reads it yet.
+ * {@code tools/data/validate.py}. CONT-09: a playable competition's calendar and tie blocks build its editions
+ * ({@code engine/cup/ContinentalCups}).
  */
 public final class ContinentalCompetitions {
 
@@ -45,11 +46,13 @@ public final class ContinentalCompetitions {
     /**
      * One competition. Scope is one of {@code continents}, {@code countries} (ids) or {@code holdersOf} (competition
      * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
-     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}.
+     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}. CONT-09:
+     * {@code ties} the dated tie blocks ({@code TieRules} shape: legs, aggregate, away goals, play-off, coin), or null.
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
-            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar) {
+            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
+            JsonValue ties) {
 
         /** The edition of {@code season}, or null. */
         public Edition edition(String season) {
@@ -118,7 +121,8 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("countries")),
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
-                Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")));
+                Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
+                v.get("ties"));
     }
 
     /** CONT-08: the {@code calendar} block, or null when the file has none. */

@@ -39,6 +39,7 @@ injuries.influenza
 internationals.callups
 scripts
 authority.schedule
+continental.cups
 matches.postpone
 alliance.founding
 leagues.founding

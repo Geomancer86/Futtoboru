@@ -63,6 +63,13 @@ public class CupBracketManager {
             return null;
         }
         
+        // CONT-09: a continental tie is settled by its competition's own rules and draw (ContinentalCups)
+        if (ContinentalCups.isContinentalTie(currentGame, completedMatch)) {
+            ContinentalCups.afterMatch(currentGame, completedMatch,
+                    com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+            return null;
+        }
+
         // Determine winner
         Club winner = determineWinner(completedMatch);
         
