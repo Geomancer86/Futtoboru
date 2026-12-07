@@ -16,6 +16,9 @@
     {"from": "1965-66", "legs": 2, "awayGoalsFrom": "1965-66", "tie": ["AGGREGATE", "AWAY_GOALS", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Away_goals_rule"], "notes": "CONT-09 (CONTINENTAL_CUPS 2.2, D30): away goals count in the Cup Winners' Cup from 1965-66 (its first season); a play-off and the coin after level away goals (verify, CONT-R1)."},
     {"from": "1960-61", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "placeholder", "sources": [], "notes": "CONT-09 (D30): one final; level after extra time, replayed (1962 and 1964 finals were replayed)."}
   ],
+  "rules": [
+    {"from": "1960-61", "set": {"rules.maxSubstitutes": 0, "rules.substitutesNamed": 0, "rules.substituteReason": "NONE"}, "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Substitute_(association_football)"], "notes": "CONT-12 (D76 Q5, D30): no substitute in UEFA club ties through 1965-66, whatever the clubs' own leagues allow (the Football League's injury substitute of 1965-66 does not reach a European tie). The season UEFA first allowed one is not sourced here: a later block when it is (CONT-R)."}
+  ],
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",

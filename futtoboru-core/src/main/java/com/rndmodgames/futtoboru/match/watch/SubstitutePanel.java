@@ -149,6 +149,7 @@ public final class SubstitutePanel extends VisTable {
         boolean open = state.open() && waitingKey == null;
         button.setDisabled(!open && !picking);
         String line = waitingKey != null ? LanguageModLoader.getValue(waitingKey)
+                : state.line() != null ? state.line() // CONT-12: the competition's own why
                 : state.why() != null ? LanguageModLoader.getValue(SubstituteMenu.whyKey(state.why())) : "";
         if (!line.equals(String.valueOf(why.getText()))) {
             why.setText(line);

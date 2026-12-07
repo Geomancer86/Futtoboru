@@ -15,6 +15,9 @@
     {"from": "1955-56", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"], "notes": "CONT-09, from the staged competitions.json european-cup (C2-11): two legs on aggregate; level, a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, 1964-65). Away goals from 1967-68 (later block, a later card)."},
     {"from": "1955-56", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1974_European_Cup_final"], "notes": "CONT-09: one final on a neutral ground; level after extra time, replayed."}
   ],
+  "rules": [
+    {"from": "1955-56", "set": {"rules.maxSubstitutes": 0, "rules.substitutesNamed": 0, "rules.substituteReason": "NONE"}, "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Substitute_(association_football)"], "notes": "CONT-12 (D76 Q5, D30): no substitute in UEFA club ties through 1965-66, whatever the clubs' own leagues allow (the Football League's injury substitute of 1965-66 does not reach a European tie). The season UEFA first allowed one is not sourced here: a later block when it is (CONT-R)."}
+  ],
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",

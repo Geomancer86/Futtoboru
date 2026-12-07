@@ -86,6 +86,9 @@ public class TeamSheetEditor extends VisTable {
         return com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(lawsDate, null);
     }
 
+    /** CONT-12: the line saying the next match's competition allows no substitute (tests). */
+    public static final String BENCH_RULE_NAME = "team-sheet-bench-rule";
+
     /** SUB-02: the match whose era read sizes the bench (the club's next match); null: the game day's read */
     private com.rndmodgames.futtoboru.data.Match benchMatch;
 
@@ -259,6 +262,17 @@ public class TeamSheetEditor extends VisTable {
         if (bench != null) {
             head.add(bench).left().colspan(2);
             head.row();
+        } else {
+            // CONT-12: the next match's competition allows no substitute by its own rules: say so where the bench is
+            String why = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(benchMatch, game);
+            if (why != null && benchMatch != null) {
+                VisLabel line = new WrapLabel(why);
+                line.setName(BENCH_RULE_NAME);
+                line.setWrap(true);
+                line.setColor(UiTheme.color("text.secondary"));
+                head.add(line).left().growX().colspan(2);
+                head.row();
+            }
         }
         // XI-ROTATE: how the committee fills the eleven (the man he moves in afterwards stays); editable club only
         if (editable) {

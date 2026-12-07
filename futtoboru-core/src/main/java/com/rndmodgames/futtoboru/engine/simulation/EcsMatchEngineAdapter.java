@@ -134,7 +134,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
             String competition) {
         String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
-        return era().scoped(date, scope[0], competition, scope[1]);
+        // CONT-12: the competition's own rule block (no substitutes in UEFA cups 1965-66) holds over the events
+        return com.rndmodgames.futtoboru.engine.era.CompetitionRules.apply(
+                era().scoped(date, scope[0], competition, scope[1]), competition, date);
     }
 
     /** Season (starting year) of a kick-off: seasons start in July. */

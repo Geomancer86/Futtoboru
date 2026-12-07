@@ -33,7 +33,11 @@ public final class SubstituteMenu {
      * What the button shows: hidden when no bench is named; {@code why} null when open; the men who may go off and the
      * bench men who may go on, and the rule that checks a pair.
      */
-    public record State(boolean shown, Refusal why, List<Man> off, List<Man> bench, Rule rule) {
+    public record State(boolean shown, Refusal why, List<Man> off, List<Man> bench, Rule rule, String line) {
+
+        public State(boolean shown, Refusal why, List<Man> off, List<Man> bench, Rule rule) {
+            this(shown, why, off, bench, rule, null);
+        }
 
         /** the button can be pressed */
         public boolean open() {
@@ -48,6 +52,18 @@ public final class SubstituteMenu {
 
     /** No bench named (every match before 1965): no button. */
     public static final State HIDDEN = new State(false, null, List.of(), List.of(), null);
+
+    /**
+     * CONT-12: the button greyed with the competition's own why line ({@code Bench.competitionWhy}, e.g. no substitutes
+     * in a UEFA cup tie of 1965-66) in the place of {@code state} when it is hidden (no bench named); {@code state}
+     * itself when it is shown or there is no such line.
+     */
+    public static State competition(State state, String line) {
+        if (line == null || line.isEmpty() || (state != null && state.shown())) {
+            return state != null ? state : HIDDEN;
+        }
+        return new State(true, Refusal.NO_SUBSTITUTES, List.of(), List.of(), null, line);
+    }
 
     /** The refusals from the most telling to the least, for the one why of a man or of the button. */
     private static final Refusal[] TELLING = { Refusal.NO_SUBSTITUTES, Refusal.LIMIT, Refusal.NOT_INJURED,
