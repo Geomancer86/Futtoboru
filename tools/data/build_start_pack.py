@@ -1287,6 +1287,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     lines = index.read_text(encoding="utf-8").splitlines()
     if pack not in [l.strip() for l in lines]:
         index.write_text("\n".join(lines + [pack]) + "\n", encoding="utf-8", newline="\n")
+    promote_season.keep_capacity_steps65(root, staging)  # FIX-CAP65b: the 1965 capacity steps survive a rebuild
     numbered = assign_ids.assign(root, write=True, strict=False)
     retired = retire_left_fillers(root, pack, staging, prev_generated)
     return {"retired": len(retired), "clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
