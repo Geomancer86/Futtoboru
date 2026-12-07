@@ -3248,7 +3248,9 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes"}
+                      "notes", "calendar"}
+# CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
+CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
 CONTINENTAL_SEASON_KEYS = {"split", "calendar"}
 CONTINENTAL_KINDS = {"playable", "ai", "news"}
@@ -3308,6 +3310,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         rep.error(f"{where}.seasonKey", f"expected one of {sorted(CONTINENTAL_SEASON_KEYS)}")
     elif first_start is not None and split != (sk == "split"):
         rep.error(f"{where}.seasonKey", f"`{sk}` does not match `from` `{first}`")
+    if "calendar" in data:
+        check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3367,6 +3371,48 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+def check_continental_calendar(cal, where: str, rep: Report):
+    """CONT-08: a continental competition's round windows: a tie weekday, a confidence, and rounds each with a unique
+    id and at least one `MM-DD` week anchor."""
+    if not isinstance(cal, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in cal:
+        if k not in CONTINENTAL_CALENDAR_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    if cal.get("weekday") not in WEEKDAYS:
+        rep.error(f"{where}.weekday", f"expected one of {sorted(WEEKDAYS)}")
+    if cal.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+    rounds = cal.get("rounds")
+    if not isinstance(rounds, list) or not rounds:
+        rep.error(f"{where}.rounds", "expected a non-empty list")
+        return
+    seen = set()
+    for i, r in enumerate(rounds):
+        w = f"{where}.rounds[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in r:
+            if k not in ("round", "weeks"):
+                rep.error(f"{w}.{k}", "unknown field")
+        rid = r.get("round")
+        if not isinstance(rid, str) or not ID_RE.match(rid):
+            rep.error(f"{w}.round", "expected a lower-case id")
+        elif rid in seen:
+            rep.error(f"{w}.round", f"`{rid}` listed twice")
+        else:
+            seen.add(rid)
+        weeks = r.get("weeks")
+        if not isinstance(weeks, list) or not weeks:
+            rep.error(f"{w}.weeks", "expected a non-empty list of MM-DD")
+            continue
+        for j, x in enumerate(weeks):
+            if not isinstance(x, str) or not ERA_MONTH_DAY_RE.fullmatch(x):
+                rep.error(f"{w}.weeks[{j}]", "expected MM-DD")
 
 
 def check_continental_organisers(files, era_bodies, rep: Report):

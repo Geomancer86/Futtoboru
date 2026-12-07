@@ -11,5 +11,15 @@
     "https://en.wikipedia.org/wiki/Copa_Libertadores"
   ],
   "notes": "CONT-03 (CONTINENTAL_CUPS 2.1, D75): the organiser link only (CONMEBOL, era/bodies.json); a calendar-year competition (`1966` follows the 1965 domestic season, CONTINENTAL_CUPS 3.2). No editions yet: the 1960-65 winners wait for CONT-R3 (no staged rows); no entries, no fixtures.",
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30): placeholder round windows for a calendar-year edition (every month in the edition's year): group match days February to April, the semi-final groups with the holders in April-May, the final in May-June. An Argentine league opening in March reads them as reserved midweeks for its entrants. Replace with the edition's record (CONT-R3).",
+    "rounds": [
+      {"round": "group", "weeks": ["02-09", "02-23", "03-09", "03-23", "04-06", "04-20"]},
+      {"round": "semi-final-group", "weeks": ["04-27", "05-04", "05-11", "05-18"]},
+      {"round": "final", "weeks": ["05-25", "06-01"]}
+    ]
+  },
   "editions": []
 }
