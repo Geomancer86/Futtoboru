@@ -70,7 +70,7 @@ class NationalDataTests {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
         assertEquals(24, fixtures.size());
-        assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).id());
+        assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 
     @Test

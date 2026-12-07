@@ -45,7 +45,7 @@ public final class NationalData {
     public static NationalData of(GameData data) {
         NationalData out = new NationalData();
         for (DataRecord r : data.records("international_competition", null)) {
-            out.competitions.put(r.id(), new Competition(r.id(), r.str("name", r.id()), r.str("kind", ""),
+            out.competitions.put(r.str("id"), new Competition(r.str("id"), r.str("name", r.str("id")), r.str("kind", ""),
                     r.integer("from") == null ? 0 : r.integer("from"),
                     r.integer("until") == null ? 0 : r.integer("until"),
                     r.integer("sides") == null ? 0 : r.integer("sides"),
@@ -54,13 +54,13 @@ public final class NationalData {
         }
         for (DataRecord r : data.records("national_selection", null)) {
             String until = r.str("until");
-            out.selections.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Selection(r.id(),
+            out.selections.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Selection(r.str("id"),
                     r.str("country"), day(r.str("from")), until == null ? null : day(until), r.str("mode", ""),
                     r.str("person"), r.bool("clubMustRelease", false), r.bool("leagueStops", false),
                     r.bool("picksAbroad", true)));
         }
         for (DataRecord r : data.records("national_side", null)) {
-            out.sides.put(r.str("country"), new Side(r.id(), r.str("country"),
+            out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
                     r.strs("homeGrounds"), r.strs("standingSquad")));
