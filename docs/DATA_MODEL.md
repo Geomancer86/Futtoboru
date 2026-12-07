@@ -663,6 +663,8 @@ and the chosen archives' profiles join the career's pool once at start (saved wi
   the world holds his own profile). A bad profile is skipped with a warning; the rest load.
 - RG-12: Settings → World "Export this world's archive" writes this schema from a career's retired men
   (`engine/regen/RegenArchiveExport`, folder `world-<club>-<season>-<seed>`).
+- RG-13: `python tools/data/export_archive.py packs|csv ... --id <archive id>` writes this schema from data packs (a
+  folder or an older release jar) or from another database's CSV table.
 
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |

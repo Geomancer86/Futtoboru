@@ -183,6 +183,14 @@ to `mods/data/world-<club>-<season>-<seed>/archive.json` in the RG-11 schema; a 
 out; a profile the loader would refuse is left out, a peak age outside 15-45 dropped, traits/fame clamped. Exporting
 the same world again replaces the file. Off (with the reason) while nobody has retired.
 
+RG-13 as built (`tools/data/export_archive.py`, no game code, no save change): `packs [SOURCE]` reads a data tree (this
+repo's gamedata, an older release's jar/zip, a pack or a mod folder of packs) and writes one profile per rated sourced man
+at his best season (highest R, earliest on a tie; generated men never; the tree's person aliases followed; `dataId` kept),
+shape = his rating's attributes without the dice (RatingProfile), fame = PlayerFame with the League band base; `csv FILE`
+reads another database's table (name, era/season, country, peakR/tier/ability, optional attribute columns rescaled from
+`--attr-range`). Profiles go through the loader's checks (refused ones listed on stderr) into
+`mods/data/<id>/archive.json`; same input, byte-identical file. `ExportArchiveToolTests` loads the tool's committed sample.
+
 ## 9. Decided (producer, 2026-12-06, D75)
 
 Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 waits with the rest).
