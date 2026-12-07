@@ -526,7 +526,9 @@ SPECS = {
               # RAT-01: a sourced rating tier (1-5) and role notes per man; no entry = the generated attributes
               "ratings": ("map:squad_rating", False),
               # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
-              "footballIq": ("map:squad_footballIq", False)},
+              "footballIq": ("map:squad_footballIq", False),
+              # START65-15 (RG-2): sourced caps and honours of a man who has no rating entry (reputation only)
+              "fame": ("map:squad_fame", False)},
     # RAT-E4 (D62): a hand `tier` or a continuous `R` (0-1, RATINGS_FROM_EVIDENCE.md) with its `confidence` (0-1)
     "squad_rating": {"tier": ("int", False), "R": ("num", False), "confidence": ("num", False),
                      "roles": ("enums:rating_role", True), "source": ("str", True),
@@ -534,6 +536,7 @@ SPECS = {
     # RAT-E8: the counted facts behind an R (the page's "why" line)
     "squad_evidence": {"leagueApps": ("int", False), "leagueGoals": ("int", False), "cupApps": ("int", False),
                        "caps": ("int", False), "captain": ("bool", False), "honours": ("strs", False)},
+    "squad_fame": {"caps": ("int", False), "honours": ("strs", False), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
     "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),

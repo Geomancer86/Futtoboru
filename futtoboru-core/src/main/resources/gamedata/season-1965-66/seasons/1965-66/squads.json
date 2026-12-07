@@ -36,6 +36,52 @@
     "wageBill": 57400,
     "manager": "harry-catterick-1909",
     "president": "paul-thomas-1913",
+    "ratings": {
+      "ray-wilson-1934": {
+        "R": 0.5202,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ray-wilson-1934:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)",
+        "evidence": {
+          "leagueApps": 35,
+          "leagueGoals": 0,
+          "cupApps": 8,
+          "caps": 29
+        }
+      },
+      "alex-young-1937": {
+        "R": 0.7229,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-young-1937:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Alex_Young_(footballer,_born_1937)",
+        "evidence": {
+          "leagueApps": 26,
+          "leagueGoals": 7,
+          "cupApps": 8,
+          "honours": [
+            "champion",
+            "champion",
+            "cup-winner",
+            "cup-winner",
+            "champion"
+          ]
+        }
+      },
+      "alex-scott-1936": {
+        "R": 0.7887,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-scott-1936:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Alex_Scott_(footballer,_born_1936)",
+        "evidence": {
+          "leagueApps": 35,
+          "leagueGoals": 5,
+          "cupApps": 8,
+          "honours": [
+            "champion"
+          ]
+        }
+      }
+    },
     "positions": {
       "gordon-west-1943": {
         "position": "goalkeeper",
@@ -179,6 +225,12 @@
     "wageBill": 53400,
     "manager": "alan-brown-1929",
     "president": "josiah-cook-1904",
+    "fame": {
+      "ron-springett-1935": {
+        "caps": 30,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Ron_Springett"
+      }
+    },
     "positions": {
       "ron-springett-1935": {
         "position": "goalkeeper",
@@ -403,6 +455,89 @@
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "gerry-byrne-1938": {
+        "R": 0.7354,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gerry-byrne-1938:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Gerry_Byrne_(footballer,_born_1938)",
+        "evidence": {
+          "leagueApps": 42,
+          "leagueGoals": 1,
+          "cupApps": 1,
+          "caps": 1,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
+      },
+      "ian-callaghan-1942": {
+        "R": 0.856,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ian-callaghan-1942:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ian_Callaghan",
+        "evidence": {
+          "leagueApps": 42,
+          "leagueGoals": 5,
+          "cupApps": 1,
+          "caps": 0,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
+      },
+      "roger-hunt-1938": {
+        "R": 0.8963,
+        "confidence": 0.8,
+        "roles": [
+          "prolific-scorer"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:roger-hunt-1938:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Roger_Hunt",
+        "evidence": {
+          "leagueApps": 37,
+          "leagueGoals": 29,
+          "cupApps": 1,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
+      },
+      "ian-st-john-1938": {
+        "R": 0.6577,
+        "confidence": 0.8,
+        "roles": [
+          "tireless-runner"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ian-st-john-1938:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ian_St_John",
+        "evidence": {
+          "leagueApps": 41,
+          "leagueGoals": 10,
+          "cupApps": 1,
+          "caps": 20,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
+      },
+      "ron-yeats-1937": {
+        "R": 0.7683,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ron-yeats-1937:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ron_Yeats",
+        "evidence": {
+          "leagueApps": 42,
+          "leagueGoals": 2,
+          "cupApps": 1,
+          "caps": 1,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
       }
     },
     "balance": 85700,
@@ -799,6 +934,76 @@
     "wageBill": 69300,
     "manager": "matt-busby-1925",
     "president": "anthony-hughes-1904",
+    "ratings": {
+      "nobby-stiles-1942": {
+        "R": 0.9256,
+        "confidence": 0.8,
+        "roles": [
+          "tireless-runner"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:nobby-stiles-1942:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Nobby_Stiles",
+        "evidence": {
+          "leagueApps": 39,
+          "leagueGoals": 2,
+          "cupApps": 7,
+          "caps": 0,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
+      },
+      "bobby-charlton-1937": {
+        "R": 0.8375,
+        "confidence": 0.8,
+        "roles": [
+          "tireless-runner"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bobby-charlton-1937:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Bobby_Charlton",
+        "evidence": {
+          "leagueApps": 38,
+          "leagueGoals": 16,
+          "cupApps": 7,
+          "caps": 56,
+          "honours": [
+            "champion",
+            "champion",
+            "cup-winner"
+          ]
+        }
+      },
+      "john-connelly-1938": {
+        "R": 0.4165,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-connelly-1938:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/John_Connelly_(footballer,_born_1938)",
+        "evidence": {
+          "leagueApps": 32,
+          "leagueGoals": 5,
+          "cupApps": 6,
+          "honours": [
+            "champion",
+            "champion"
+          ]
+        }
+      },
+      "denis-law-1940": {
+        "R": 0.8235,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:denis-law-1940:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Denis_Law",
+        "evidence": {
+          "leagueApps": 33,
+          "leagueGoals": 15,
+          "cupApps": 7,
+          "caps": 28,
+          "honours": [
+            "champion",
+            "cup-winner"
+          ]
+        }
+      }
+    },
     "positions": {
       "pat-dunne-1865": {
         "position": "goalkeeper",
@@ -1207,6 +1412,31 @@
     "wageBill": 60600,
     "manager": "ron-greenwood-1922",
     "president": "oliver-clarke-1903",
+    "fame": {
+      "bobby-moore-1941": {
+        "caps": 26,
+        "honours": [
+          "cup-winner",
+          "international-trophy"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Bobby_Moore"
+      },
+      "geoff-hurst-1941": {
+        "caps": 0,
+        "honours": [
+          "cup-winner",
+          "international-trophy"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Geoff_Hurst"
+      },
+      "martin-peters-1943": {
+        "caps": 0,
+        "honours": [
+          "international-trophy"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Martin_Peters"
+      }
+    },
     "positions": {
       "jim-standen-1935": {
         "position": "goalkeeper",
@@ -1338,6 +1568,12 @@
     "wageBill": 43000,
     "manager": "billy-wright-1926",
     "president": "herbert-thompson-1905",
+    "fame": {
+      "george-eastham-1936": {
+        "caps": 12,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/George_Eastham"
+      }
+    },
     "positions": {
       "bob-wilson-1941": {
         "position": "goalkeeper",
@@ -1579,6 +1815,26 @@
     "wageBill": 72800,
     "manager": "don-revie-1911",
     "president": "jabez-hall-1909",
+    "fame": {
+      "jack-charlton-1935": {
+        "caps": 0,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jack_Charlton"
+      },
+      "norman-hunter-1943": {
+        "caps": 0,
+        "honours": [
+          "cup-finalist"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Norman_Hunter_(footballer)"
+      },
+      "billy-bremner-1942": {
+        "caps": 0,
+        "honours": [
+          "cup-finalist"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Billy_Bremner"
+      }
+    },
     "positions": {
       "jim-storrie-1940": {
         "position": "goalkeeper",
@@ -1815,6 +2071,15 @@
     "wageBill": 69000,
     "manager": "tommy-docherty-1917",
     "president": "amos-clarke-1897",
+    "fame": {
+      "peter-bonetti-1941": {
+        "caps": 0,
+        "honours": [
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Peter_Bonetti"
+      }
+    },
     "positions": {
       "george-graham-1944": {
         "position": "goalkeeper",
@@ -2056,6 +2321,15 @@
     "wageBill": 61600,
     "manager": "matt-gillies-1911",
     "president": "paul-morgan-1901",
+    "fame": {
+      "gordon-banks-1937": {
+        "caps": 14,
+        "honours": [
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Gordon_Banks"
+      }
+    },
     "positions": {
       "jackie-sinclair-1943": {
         "position": "goalkeeper",
@@ -2181,6 +2455,22 @@
     "wageBill": 62200,
     "manager": "bill-nicholson-1910",
     "president": "elijah-harrison-1895",
+    "fame": {
+      "jimmy-greaves-1940": {
+        "caps": 42,
+        "honours": [
+          "cup-winner",
+          "international-trophy"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jimmy_Greaves"
+      },
+      "alan-gilzean-1938": {
+        "honours": [
+          "champion"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Alan_Gilzean"
+      }
+    },
     "positions": {
       "jimmy-greaves-1940": {
         "position": "goalkeeper",
@@ -2435,6 +2725,15 @@
     "wageBill": 50100,
     "manager": "ron-suart-1920",
     "president": "jonas-king-1919",
+    "fame": {
+      "alan-ball-1945": {
+        "caps": 0,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Alan_Ball_Jr."
+      },
+      "jimmy-armfield-1935": {
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jimmy_Armfield"
+      }
+    },
     "positions": {
       "alan-ball-1945": {
         "position": "goalkeeper",
@@ -2813,6 +3112,24 @@
     "wageBill": 49300,
     "manager": "ian-mccoll-1915",
     "president": "sidney-lee-1900",
+    "fame": {
+      "jim-baxter-1939": {
+        "caps": 24,
+        "honours": [
+          "champion",
+          "champion",
+          "champion",
+          "cup-winner",
+          "cup-winner",
+          "cup-winner",
+          "cup-winner",
+          "cup-winner",
+          "cup-winner",
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jim_Baxter"
+      }
+    },
     "positions": {
       "neil-martin-1940": {
         "position": "goalkeeper",
@@ -2933,6 +3250,11 @@
     "wageBill": 50200,
     "manager": "vic-buckingham-1928",
     "president": "jonas-cook-1912",
+    "fame": {
+      "george-cohen-1939": {
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/George_Cohen"
+      }
+    },
     "positions": {
       "graham-leggat-1934": {
         "position": "goalkeeper",
@@ -3289,7 +3611,12 @@
     "balance": 98600,
     "wageBill": 57700,
     "manager": "ted-bates-1924",
-    "president": "sydney-wright-1908"
+    "president": "sydney-wright-1908",
+    "fame": {
+      "terry-paine-1939": {
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Terry_Paine"
+      }
+    }
   },
   {
     "club": "coventry-city",
@@ -3764,7 +4091,18 @@
     "balance": 105900,
     "wageBill": 44900,
     "manager": "andy-beattie-1909",
-    "president": "isaiah-davies-1904"
+    "president": "isaiah-davies-1904",
+    "fame": {
+      "ron-flowers-1934": {
+        "honours": [
+          "champion",
+          "champion",
+          "champion",
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Ron_Flowers"
+      }
+    }
   },
   {
     "club": "rotherham-united",
@@ -5899,7 +6237,27 @@
     "balance": 87100,
     "wageBill": 67100,
     "manager": "jock-stein-1911",
-    "president": "edwin-prince-1913"
+    "president": "edwin-prince-1913",
+    "fame": {
+      "billy-mcneill-1940": {
+        "caps": 13,
+        "honours": [
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Billy_McNeill"
+      },
+      "jimmy-johnstone-1944": {
+        "caps": 2,
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Jimmy_Johnstone"
+      },
+      "bobby-murdoch-1944": {
+        "caps": 0,
+        "honours": [
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Bobby_Murdoch"
+      }
+    }
   },
   {
     "club": "heart-of-midlothian",

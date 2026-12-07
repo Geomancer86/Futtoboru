@@ -570,12 +570,14 @@ public class GameData {
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
                 "manager", "ref:person", "president", "ref:person", "wageBill", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
-                "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
+                "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq", "fame", "map:squad_fame");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
                 "str!", "evidence", "obj:squad_evidence");
         // RAT-E8: the counted facts behind an R, shown on the man's page as its "why" line
         spec("squad_evidence", "leagueApps", "int", "leagueGoals", "int", "cupApps", "int", "caps", "int", "captain", "bool",
                 "honours", "strs");
+        // START65-15 (RG-2): caps and honours of a man with no rating entry; reputation only
+        spec("squad_fame", "caps", "int", "honours", "strs", "source", "str!");
         spec("squad_position", "position", "enum:position!", "source", "enum:position_source!");
         spec("squad_dribbling", "value", "int!", "source", "str!");
         // FUT-03 IQ-03: a sourced football sense value (most are placeholders per D30 until research gives evidence)
@@ -1225,6 +1227,22 @@ public class GameData {
             return handTier != null ? handTier
                     : com.rndmodgames.futtoboru.system.generators.RatingProfile.tierOf(r == null ? 0 : r);
         }
+    }
+
+    /**
+     * START65-15 (RG-2): a squad's sourced caps and honours of men who have no rating entry, by canonical person id;
+     * they set reputation only (never attributes).
+     */
+    public Map<String, Evidence> squadFame(DataRecord squad) {
+        Map<String, Evidence> out = new LinkedHashMap<>();
+        for (Map.Entry<String, JsonValue> e : squadTable(squad, "fame").entrySet()) {
+            String person = resolve(PERSON, e.getKey());
+            if (person != null) {
+                out.put(person, new Evidence(null, null, null, intOf(e.getValue(), "caps"), false,
+                        honoursOf(e.getValue().get("honours"))));
+            }
+        }
+        return out;
     }
 
     /** RAT-E8: the counted facts behind an R (null = not recorded; the page omits zeros) */
@@ -2798,7 +2816,7 @@ public class GameData {
                 players.add(x.asString());
             }
         }
-        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings", "footballIq" }) {
+        for (String field : new String[] { "positions", "dribbling", "fanTiers", "ratings", "footballIq", "fame" }) {
             JsonValue table = sq.get(field);
             if (table == null || !table.isObject()) {
                 continue;
