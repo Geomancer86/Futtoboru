@@ -52,6 +52,9 @@ public final class PerceptionComponent implements Component, HashedComponent {
     private final long[] heardUntil;
     private final double[] heardK;
     private int heardCount;
+    /** ENG-SIGHT-a: the day's sight limits (null: none, the match as before) and the minute of the snapshot. */
+    private com.rndmodgames.futtoboru.match.ecs.Sight sight;
+    private double sightMinute;
 
     public PerceptionComponent(int players) {
         n = players;
@@ -89,6 +92,15 @@ public final class PerceptionComponent implements Component, HashedComponent {
     /** B-15: the noise factor a voice capped for player j at this refresh, or {@code k} when nobody told him. */
     private double heardCap(int j, double k) {
         return heardCount > 0 && heardUntil[j] >= seenTick && heardK[j] < k ? heardK[j] : k;
+    }
+
+    /**
+     * ENG-SIGHT-a: the day's sight limits for the next refresh and the match minute of its snapshot (null: nothing
+     * limits sight). Set by {@link PerceptionSystem} before each refresh; an input, not hashed.
+     */
+    void sight(com.rndmodgames.futtoboru.match.ecs.Sight s, double minute) {
+        sight = s;
+        sightMinute = minute;
     }
 
     /** Players this component holds beliefs about. */
@@ -224,7 +236,9 @@ public final class PerceptionComponent implements Component, HashedComponent {
 
     /**
      * The noise factor for a target at (x, y) as the observer stood at the refresh (1 in front, behindFactor behind,
-     * by E-19b-6's branch-free {@link PerceptionSystem#side}); its distance goes to {@link #lookD}.
+     * by E-19b-6's branch-free {@link PerceptionSystem#side}); its distance goes to {@link #lookD}. ENG-SIGHT-a: divided
+     * by the day's {@link com.rndmodgames.futtoboru.match.ecs.Sight#sightFactor} (exactly 1 while its weight is 0, and a
+     * division by 1 is exact, so the noise is bit for bit as without it).
      */
     private double look(double x, double y) {
         double dx = x - meX;
@@ -232,7 +246,8 @@ public final class PerceptionComponent implements Component, HashedComponent {
         double dd = dx * dx + dy * dy;
         double d = Math.sqrt(dd);
         lookD = d;
-        return kSide[PerceptionSystem.side(dx * meFx + dy * meFy, dd, d, lim, lim2)];
+        double k = kSide[PerceptionSystem.side(dx * meFx + dy * meFy, dd, d, lim, lim2)];
+        return sight == null ? k : k / sight.sightFactor(meX, meY, x, y, sightMinute);
     }
 
     /** The beliefs are a pure function of what a refresh stored: hash those inputs (no belief is forced). */

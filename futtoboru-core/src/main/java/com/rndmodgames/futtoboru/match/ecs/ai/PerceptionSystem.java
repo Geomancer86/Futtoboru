@@ -69,6 +69,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private long recorded;
     /** A-07: the ring slot of this tick's lagged snapshot (what a refresh this tick reads), -1 before the first. */
     private int lagged = -1;
+    /** ENG-SIGHT-a: the day's sight limits, null when nothing limits sight (every refresh as before). */
+    private com.rndmodgames.futtoboru.match.ecs.Sight sight;
 
     public PerceptionSystem(MatchWorld world) {
         super(SystemPriority.PERCEPTION);
@@ -80,6 +82,19 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         this.maxExtra = p.sense ? world.params().ticks(p.senseMaxExtraTicks) : 0;
         this.history = reaction + maxExtra + 1; // IQ-08: the ring grows to reaction + maxExtra + 1
         this.pastBall = new double[history][6];
+    }
+
+    /**
+     * ENG-SIGHT-a: the day's fog and unlit patches ({@link com.rndmodgames.futtoboru.match.ecs.Sight}); null or clear:
+     * nothing limits sight. Read only through its {@code sightFactor}; no random draw.
+     */
+    public void setSight(com.rndmodgames.futtoboru.match.ecs.Sight s) {
+        sight = s == null || s.clear() ? null : s;
+    }
+
+    /** ENG-SIGHT-a: the sight limits in force (null: none). */
+    public com.rndmodgames.futtoboru.match.ecs.Sight sight() {
+        return sight;
     }
 
     /** Players that perceive: a body and a perception component. */
@@ -154,6 +169,9 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
                         sk.concentration, p.senseMaxExtraTicks));
                 back2 = Math.min(reaction + Math.min(extra, maxExtra), recorded - 1);
                 at2 = (int) ((tick - back2) % history);
+            }
+            if (sight != null) {
+                perception[i].sight(sight, (tick - back2) * world.tickSeconds() / 60.0); // ENG-SIGHT-a
             }
             perception[i].refresh(p, i, past[at2], me.x, me.y, me.vx, me.vy, me.fx, me.fy, seed[i], tick - back2,
                     pastBall[at2], scale, p.behindScale(sk.perception));
