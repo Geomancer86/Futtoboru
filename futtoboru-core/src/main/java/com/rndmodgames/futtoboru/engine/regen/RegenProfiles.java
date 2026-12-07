@@ -52,7 +52,7 @@ public final class RegenProfiles {
     public static final String ARC_LATE = "late";
 
     /** the attributes a shape is read on (every rated attribute of a man; the hidden traits are kept apart) */
-    static final String[] SHAPE_ATTRIBUTES = { "acceleration", "speed", "stamina", "strength", "endurance", "jumping",
+    public static final String[] SHAPE_ATTRIBUTES = { "acceleration", "speed", "stamina", "strength", "endurance", "jumping",
             "dexterity", "concentration", "courage", "determination", "leadership", "perception", "positioning",
             "teamwork", "footballIq", "dribbling", "passing", "kicking", "longShots", "trickShots", "heading",
             "oneTwos", "freeKicks", "cornerKicks", "penaltyKicks", "throwIns", "marking", "tackling", "shotStopping",

@@ -120,6 +120,11 @@ public final class YouthIntake {
         return false;
     }
 
+    /** RG-16: true when the region's boys are noted in {@code year} in this game (the era gate, as the intake reads it) */
+    public static boolean openIn(SaveGame game, PoolRegion region, int year) {
+        return region != null && open(entries(), region.dataId(), year, sourcedOnly(game));
+    }
+
     // ------------------------------------------------------------------------------------------------ the day
 
     /** @return true on 1 May, the only day the intake runs */

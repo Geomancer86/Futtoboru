@@ -30,6 +30,11 @@ public class Boy implements Serializable {
     /** the clubs (ids) that follow him; the player's club is among them when {@link #status} is not {@link #NONE} */
     private List<Long> followedBy = new ArrayList<>();
     private String status = NONE;
+    /**
+     * RG-16: the small chance (0 = none) added to his picking our club at 17 after we wrote to his schoolmaster; set
+     * once, seeded, for RG-17 to read. It costs no money (Q-P5-3).
+     */
+    private double schoolmasterBonus;
 
     /** the save codec (libGDX Json) builds it empty */
     public Boy() {
@@ -98,5 +103,13 @@ public class Boy implements Serializable {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    public double getSchoolmasterBonus() {
+        return schoolmasterBonus;
+    }
+
+    public void setSchoolmasterBonus(double schoolmasterBonus) {
+        this.schoolmasterBonus = schoolmasterBonus;
     }
 }
