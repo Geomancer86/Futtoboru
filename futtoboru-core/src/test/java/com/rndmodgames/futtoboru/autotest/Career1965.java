@@ -80,6 +80,12 @@ final class Career1965 {
     /** LONG-65: any 1965 start: season data id, the manager's country and club, the countries played, the engine */
     static Career1965 start(String seasonDataId, String startCountry, String clubDataId, List<String> countries,
             boolean ecs) {
+        return start(seasonDataId, startCountry, clubDataId, countries, ecs, LocalDateTime.of(1925, 7, 14, 0, 0));
+    }
+
+    /** LONG-65: as above, with the manager's birth date (an 1890s start needs an older man) */
+    static Career1965 start(String seasonDataId, String startCountry, String clubDataId, List<String> countries,
+            boolean ecs, LocalDateTime birth) {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         Futtoboru app = new Futtoboru(SEED);
@@ -90,7 +96,7 @@ final class Career1965 {
         Person owner = new Person();
         owner.setName("Bot");
         owner.setLastname("Manager");
-        owner.setBirthDate(LocalDateTime.of(1925, 7, 14, 0, 0));
+        owner.setBirthDate(birth);
         owner.setCountry(home);
         List<Country> selected = new ArrayList<>();
         for (String c : countries) {

@@ -23,7 +23,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-PITCH65 (B3 next v2 #14; ECS): ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | BOOK3PRO | `b3/ENG-PITCH65` | 2026-12-07 |
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
-| FU-LEVYTAG (B3 next #3): ECO-12's levy share gets its own ledger tag; the POL-09 pools/TV forecast excludes it | BOOK3PRO | `b3/FU-LEVYTAG` | 2026-12-07 |
+| FU-PRACTICEWATCH (B3 next #4): the TS-01 practice game can be watched via TrialScenes PRACTICE_GAME on the TS-03 ground | BOOK3PRO | `b3/FU-PRACTICEWATCH` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -34,7 +34,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 4 | FU-PRACTICEWATCH | the TS-01 practice game can be watched: resolve it through TrialScenes PRACTICE_GAME (both sides built in scenes()) on the TS-03 ground | Sonnet | TS-01/TS-03 logs |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**

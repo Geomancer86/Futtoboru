@@ -41,6 +41,11 @@ public final class LeagueDistributions {
 
     /** The tag of the income record, so the books can name it */
     public static final String TAG = "LEAGUE_DISTRIBUTION";
+    /**
+     * FU-LEVYTAG: the tag of the levy share, its own line in the books. Saves from before it hold the levy under
+     * {@link #TAG}, mixed with pools and TV; the forecast cannot split those records.
+     */
+    public static final String LEVY_TAG = "LEAGUE_LEVY_SHARE";
     /** The message type of the letter to the player's club */
     public static final String MESSAGE_TYPE = "FINANCE_LEAGUE_DISTRIBUTION";
     public static final String POOLS = "pools";
@@ -204,11 +209,24 @@ public final class LeagueDistributions {
                     continue;
                 }
                 BigDecimal books = BookMoney.toBooks(c, pounds);
-                Shortlists.receive(c, pounds, now, TAG);
+                Shortlists.receive(c, pounds, now, tagOf(d));
                 paid.add(new Payment(c, d, pounds, books));
             }
         }
         return paid;
+    }
+
+    /** @return the ledger tag a payment of {@code d} is booked under: the levy share has its own */
+    public static String tagOf(Distribution d) {
+        return d != null && LEVY.equals(d.kind()) ? LEVY_TAG : TAG;
+    }
+
+    /**
+     * @return true when {@code tag} is money the League shared out (pools, TV or the levy share), for readers of total
+     *         league income; the pools/TV forecast reads {@link #TAG} alone
+     */
+    public static boolean isLeagueIncome(String tag) {
+        return TAG.equals(tag) || LEVY_TAG.equals(tag);
     }
 
     /** {@link #pay} with the loaded game data's records and the season's levy pool (since {@code from}). */
