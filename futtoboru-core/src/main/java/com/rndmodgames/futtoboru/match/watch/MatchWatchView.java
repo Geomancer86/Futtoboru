@@ -1818,6 +1818,9 @@ public final class MatchWatchView {
         var ctx = com.rndmodgames.futtoboru.match.ecs.view.AtmosphereContext.of(match, homeClub.getDataId(), "england",
                 view.crowdCapacity(), lastRound);
         viewer.setAtmosphere(ctx, data.atmosphere());
+        // VIEW-65: white ball, numbers, kit cut and stands of the match's day
+        viewer.setEraLook(com.rndmodgames.futtoboru.match.ecs.view.EraLook.of(ctx.day(), data.era(),
+                match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH));
     }
 
     static int lastRoundOf(com.rndmodgames.futtoboru.system.SaveGame game, Match match) {
