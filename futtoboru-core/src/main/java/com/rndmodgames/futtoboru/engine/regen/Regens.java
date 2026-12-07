@@ -6,6 +6,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.function.Predicate;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
@@ -19,6 +20,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.season.Ceiling;
 import com.rndmodgames.futtoboru.engine.training.TrainingDrift;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
@@ -64,6 +66,8 @@ public final class Regens {
     static final double OTHER_COUNTRY_WEIGHT = 0.25; // placeholder (D30), Sandbox only
     static final double ERA_SCALE = 10.0; // placeholder (D30)
     static final double FAME_SCALE = 50.0; // placeholder (D30)
+    /** placeholder (D30): RG-6, REGENS.md §4.2 "same position need": a template that fits the door's need weighs more */
+    static final double NEED_WEIGHT = 3.0; // placeholder (D30)
     /** placeholder (D30): the blend weight w (REGENS.md §4.3: about 0.6) and the noise on each attribute */
     static final double W_MEAN = 0.6; // placeholder (D30)
     static final double W_SD = 0.1; // placeholder (D30)
@@ -128,6 +132,16 @@ public final class Regens {
          * @return the template and age, or null (not a regen: the man is drawn as before)
          */
         public Pick roll(String country, String area, int season, int bandMin, int bandMax, RandomSource own) {
+            return roll(country, area, null, season, bandMin, bandMax, own);
+        }
+
+        /**
+         * RG-6: the regen roll of a squad-fill door that knows the place it needs (an AI squad's slot, the line a club
+         * lacks): a template whose position fits {@code need} weighs {@link #NEED_WEIGHT} times more (§4.2). A null
+         * need weighs every template alike (the pools, RG-5). The draws are the same either way.
+         */
+        public Pick roll(String country, String area, Predicate<String> need, int season, int bandMin, int bandMax,
+                RandomSource own) {
             int lo = Math.max(YOUNGEST, bandMin);
             int hi = Math.min(OLDEST, bandMax);
             if (lo > hi) {
@@ -137,7 +151,7 @@ public final class Regens {
             if (fork.fork("share").nextDouble() >= SHARE) {
                 return null;
             }
-            RegenProfile t = pick(country, area, season, fork.fork("pick"));
+            RegenProfile t = pick(country, area, need, season, fork.fork("pick"));
             if (t == null) {
                 return null;
             }
@@ -147,6 +161,11 @@ public final class Regens {
 
         /** @return a template for a man of {@code country}/{@code area} in {@code season}, or null when none fits */
         public RegenProfile pick(String country, String area, int season, RandomSource rng) {
+            return pick(country, area, null, season, rng);
+        }
+
+        /** As {@link #pick(String, String, int, RandomSource)}, a template fitting {@code need} weighing more (RG-6). */
+        public RegenProfile pick(String country, String area, Predicate<String> need, int season, RandomSource rng) {
             List<RegenProfile> fit = eligible(country, season);
             if (fit.isEmpty()) {
                 return null;
@@ -155,6 +174,9 @@ public final class Regens {
             double total = 0;
             for (int i = 0; i < fit.size(); i++) {
                 w[i] = weight(fit.get(i), country, area, season);
+                if (need != null && need.test(fit.get(i).getPosition())) {
+                    w[i] *= NEED_WEIGHT;
+                }
                 total += w[i];
             }
             double u = rng.nextDouble() * total;
@@ -329,6 +351,58 @@ public final class Regens {
         }
     }
 
+    /**
+     * RG-6 (REGENS.md §4): makes a freshly generated man of a squad-fill door ({@code ContractManager}'s local man) a
+     * regen, the steps of the pools (RG-5) in one place: the template's shape and position, the derived attributes
+     * again, traits, ceiling, often the template's birth area, and the label. Every draw is on the regen fork.
+     */
+    public static void become(Player p, Pick regen, int season, int year) {
+        RegenProfile t = regen.template();
+        body(p, t, regen.fork().fork("body"));
+        rederive(p);
+        traits(p, t, regen.fork());
+        p.setCeiling(ceiling(p, t, year, regen.fork()));
+        if (p.getPerson() != null) {
+            if (takesArea(t, regen.fork())) {
+                p.getPerson().setBirthArea(t.getBirthArea());
+            }
+            label(p.getPerson(), t, season);
+        }
+    }
+
+    /** the derived attributes again after a body (dribbling, football sense) */
+    public static void rederive(Player p) {
+        p.setDribbling(PlayerAttributeGenerator.deriveDribbling(p.getDexterity(), p.getAcceleration(),
+                p.getTrickShots(), p.getSpeed()));
+        p.setFootballIq(PlayerAttributeGenerator.deriveFootballIq(p.getPerception(), p.getPositioning(),
+                p.getTeamwork(), p.getConcentration()));
+    }
+
+    /** @return true when a template position (an enum name) is on {@code line}; false for none or an unknown one */
+    public static boolean onLine(String position, Position.Line line) {
+        if (position == null || line == null) {
+            return false;
+        }
+        try {
+            return Position.valueOf(position).getLine() == line;
+        } catch (IllegalArgumentException unknown) {
+            return false;
+        }
+    }
+
+    /** @return the pool's profile of {@code id}, or null */
+    public static RegenProfile profile(SaveGame g, String id) {
+        if (g == null || id == null || g.getRegenProfiles() == null) {
+            return null;
+        }
+        for (RegenProfile r : g.getRegenProfiles()) {
+            if (id.equals(r.getId())) {
+                return r;
+            }
+        }
+        return null;
+    }
+
     /** Hidden traits lean toward the template's (temperament, constitution), from the man's id values. */
     public static void traits(Player p, RegenProfile t, RandomSource fork) {
         long id = p.getId() != null ? p.getId() : 0L;
@@ -349,9 +423,13 @@ public final class Regens {
      *         his present R nor over 1, three decimals
      */
     public static double ceiling(Player p, RegenProfile t, int year, RandomSource fork) {
+        return ceiling(Ceiling.currentR(p), t, year, fork);
+    }
+
+    /** RG-6: the ceiling of a man known by his R alone (an AI squad's man, {@code AiSquads}). */
+    public static double ceiling(double now, RegenProfile t, int year, RandomSource fork) {
         double peak = t.getPeakR() != null ? t.getPeakR() : ERA_MEAN_R;
         double c = ERA_MEAN_R + CEILING_K * (peak - ERA_MEAN_R) + gauss(fork.fork("ceiling")) * Ceiling.sigma(year);
-        double now = Ceiling.currentR(p);
         double v = Math.max(now, Math.min(1, c));
         return Math.round(v * 1000) / 1000.0;
     }
