@@ -199,6 +199,9 @@ public final class ReserveFriendlies {
         if (!playableDay(day)) {
             return Reason.WRONG_DAY;
         }
+        if (club.hasTrialMatchOn(day)) {
+            return Reason.BUSY; // TS-02b: the trial match is booked that evening
+        }
         if (firstTeamBusy(club, day)) {
             return Reason.FIRST_TEAM;
         }

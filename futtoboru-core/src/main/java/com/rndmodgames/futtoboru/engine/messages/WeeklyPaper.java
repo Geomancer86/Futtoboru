@@ -179,7 +179,19 @@ public final class WeeklyPaper {
 
     private static boolean due(SaveGame game, LocalDate monday) {
         return game != null && monday != null && monday.getDayOfWeek() == DayOfWeek.MONDAY
-                && !ContractCalendar.isCloseSeason(monday) && game.getCurrentClub() != null;
+                && game.getCurrentClub() != null
+                && (!ContractCalendar.isCloseSeason(monday) || trialPlayedIn(game, monday.minusDays(7), monday));
+    }
+
+    /** TS-02b: true when a trial match was played in [from, monday): the August paper then prints its lines. */
+    private static boolean trialPlayedIn(SaveGame game, LocalDate from, LocalDate monday) {
+        for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch t : game.getTrialMatches()) {
+            if (t != null && t.isPlayed() && t.getDate() != null && !t.getDate().toLocalDate().isBefore(from)
+                    && t.getDate().toLocalDate().isBefore(monday) && !t.getTrialists().isEmpty()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
@@ -215,7 +227,10 @@ public final class WeeklyPaper {
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
                 "scotpro2_paper_signed", "scotpro2_paper_kept", "marron_paper_hint", "marron_paper_verdict_fine",
-                "marron_paper_verdict_points", "marron_paper_verdict_ban"));
+                "marron_paper_verdict_points", "marron_paper_verdict_ban", "trialmatch_paper_head",
+                "trialmatch_paper_line", "trialmatch_paper_line_nohome", "trialmatch_paper_side_first",
+                "trialmatch_paper_side_reserves", "trialmatch_paper_goals", "trialmatch_paper_good",
+                "trialmatch_paper_fair", "trialmatch_paper_poor"));
         keys.addAll(HypeLines.keys());
         for (String key : TONED) {
             for (String tone : TONES) {
@@ -235,16 +250,25 @@ public final class WeeklyPaper {
 
     private Message write() {
         Club own = game.getCurrentClub();
+        LocalDate from = monday.minusDays(7);
+        List<String> trial = trialLines(from);
+        if (ContractCalendar.isCloseSeason(monday)) { // TS-02b: the August trials are the whole of a summer number
+            if (trial.isEmpty()) {
+                return null;
+            }
+            StringBuilder summer = new StringBuilder();
+            trialSection(summer, trial);
+            return issue(summer.toString());
+        }
         List<League> leagues = leaguesOf(own);
         if (leagues.isEmpty()) {
             return null;
         }
-        LocalDate from = monday.minusDays(7);
         List<Match> week = weekMatches(own, leagues, from);
         StringBuilder news = new StringBuilder(); // LG-1892g: the meeting and the test matches, two sections
         meetings(news, from);
         testMatches(news, from);
-        if (week.isEmpty() && news.length() == 0) {
+        if (week.isEmpty() && news.length() == 0 && trial.isEmpty()) {
             return null;
         }
         League league = leagues.get(0);
@@ -267,25 +291,105 @@ public final class WeeklyPaper {
         systems(out, league);
         otherLeagues(out, league, from);
         out.append(news);
+        trialSection(out, trial);
         talkingPoints(out, week, facts);
         gates(out, week);
         committee(out, own);
         elsewhere(out, own, week, facts, from);
         authority(out, from);
         abroad(out, from);
+        return issue(out.toString());
+    }
 
+    private Message issue(String body) {
         Message m = new Message();
         m.setCategory(MessageCategory.LEAGUE);
         m.setMessageType(MSG_TYPE);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(t("paper_title", paper.name(), dateLine(monday)));
         m.setActionData(paper.id()); // NP-04: the paper this number belongs to (NewspaperView draws it from its tokens)
-        m.setPlainTextMessage(out.toString().trim());
+        m.setPlainTextMessage(body.trim());
         m.setMessageTime(monday.atStartOfDay());
         m.setIsRead(false);
         m.setIsDeleted(false);
         m.setIsMandatory(false);
         return m;
+    }
+
+    /** TS-02b: the player's club's trial match tells every trialist, the AI clubs' one line each, at most this many */
+    public static final int TRIAL_AI_LINES = 2;
+
+    private void trialSection(StringBuilder out, List<String> lines) {
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "trialmatch_paper_head");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /**
+     * TS-02b: the trial matches played in the week: a line per trialist of the player's club (the paper names him, his
+     * club, the side and how he looked), and for the AI clubs the one man who caught the eye at the first
+     * {@link #TRIAL_AI_LINES} clubs (earliest, then lowest club id); never a number, only the paper's words.
+     */
+    public static List<String> trialLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).trialLines(monday.minusDays(7));
+    }
+
+    List<String> trialLines(LocalDate from) {
+        List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> week = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch t : game.getTrialMatches()) {
+            if (t != null && t.isPlayed() && t.getDate() != null && !t.getTrialists().isEmpty()
+                    && !t.getDate().toLocalDate().isBefore(from) && t.getDate().toLocalDate().isBefore(monday)
+                    && game.getClubById(t.getClub()) != null) {
+                week.add(t);
+            }
+        }
+        week.sort(Comparator.comparing(com.rndmodgames.futtoboru.data.recruitment.TrialMatch::getDate)
+                .thenComparing(com.rndmodgames.futtoboru.data.recruitment.TrialMatch::getClub));
+        List<String> out = new ArrayList<>();
+        int ai = 0;
+        for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch t : week) {
+            Club club = game.getClubById(t.getClub());
+            if (isOwn(t.getClub())) {
+                for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch.Trialist e : t.getTrialists()) {
+                    out.add(trialLine(t, club, e));
+                }
+            } else if (ai < TRIAL_AI_LINES) {
+                com.rndmodgames.futtoboru.data.recruitment.TrialMatch.Trialist best = null;
+                for (com.rndmodgames.futtoboru.data.recruitment.TrialMatch.Trialist e : t.getTrialists()) {
+                    if (best == null || e.getMark() > best.getMark()) {
+                        best = e;
+                    }
+                }
+                out.add(trialLine(t, club, best));
+                ai++;
+            }
+        }
+        return out;
+    }
+
+    private String trialLine(com.rndmodgames.futtoboru.data.recruitment.TrialMatch t, Club club,
+            com.rndmodgames.futtoboru.data.recruitment.TrialMatch.Trialist e) {
+        LocalDate day = t.getDate().toLocalDate();
+        String ground = club.getStadium() != null && club.getStadium().getName() != null
+                ? club.getStadium().getName() : club.getName();
+        com.rndmodgames.futtoboru.data.Position pos = e.getPosition() != null
+                ? com.rndmodgames.futtoboru.data.Position.valueOf(e.getPosition())
+                : com.rndmodgames.futtoboru.data.Position.CENTRE_FORWARD;
+        String side = t(e.isFirst() ? "trialmatch_paper_side_first" : "trialmatch_paper_side_reserves");
+        String how = e.getGoals() > 0 ? t("trialmatch_paper_goals", e.getGoals())
+                : t(e.getMark() >= 70 ? "trialmatch_paper_good" : e.getMark() >= 45 ? "trialmatch_paper_fair"
+                        : "trialmatch_paper_poor");
+        String name = e.getName() != null ? e.getName() : "?";
+        return e.getHome() != null
+                ? t("trialmatch_paper_line", ground, t("report_weekday_" + day.getDayOfWeek().getValue()), side,
+                        t(pos.labelKey(day)), name, e.getHome(), how)
+                : t("trialmatch_paper_line_nohome", ground, t("report_weekday_" + day.getDayOfWeek().getValue()),
+                        side, t(pos.labelKey(day)), name, how);
     }
 
     private List<League> leaguesOf(Club own) {

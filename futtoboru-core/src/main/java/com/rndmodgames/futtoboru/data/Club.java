@@ -559,6 +559,23 @@ public class Club implements Serializable {
         return tours;
     }
 
+    /** TS-02b: the evening of the club's booked trial match (offered or held), null when none; optional in saves */
+    private java.time.LocalDateTime trialMatchAt;
+
+    /** TS-02b: the club's booked trial match evening, or null. */
+    public java.time.LocalDateTime getTrialMatchAt() {
+        return trialMatchAt;
+    }
+
+    public void setTrialMatchAt(java.time.LocalDateTime trialMatchAt) {
+        this.trialMatchAt = trialMatchAt;
+    }
+
+    /** TS-02b: true when the club has its trial match booked on {@code day}: no friendly may take the day. */
+    public boolean hasTrialMatchOn(java.time.LocalDate day) {
+        return trialMatchAt != null && day != null && trialMatchAt.toLocalDate().equals(day);
+    }
+
     /** XI2-FR: second-eleven friendlies arranged (and the last few called off or played); optional in saves */
     private List<ReserveFriendly> reserveFriendlies = new ArrayList<>();
 

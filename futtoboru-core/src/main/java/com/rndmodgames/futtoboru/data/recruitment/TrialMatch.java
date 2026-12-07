@@ -37,6 +37,29 @@ public class TrialMatch implements Serializable {
         /** the trainer's mark in tenths (0 until played) */
         private int mark;
 
+        /** TS-02b: what the paper prints, kept at the match: his name, where he plays now, his position (enum name) */
+        private String name;
+        private String home;
+        private String position;
+
+        public String getName() {
+            return name;
+        }
+
+        public String getHome() {
+            return home;
+        }
+
+        public String getPosition() {
+            return position;
+        }
+
+        public void setPaperFacts(String name, String home, String position) {
+            this.name = name;
+            this.home = home;
+            this.position = position;
+        }
+
         public Trialist() {
         }
 
