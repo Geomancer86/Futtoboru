@@ -11,6 +11,33 @@
     "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
   ],
   "notes": "CONT-06 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-*fairs-cup-final-*). CONT-SRC: the organiser is the Fairs Cup Committee (era/bodies.json), not UEFA; Wikipedia prints \"The competition was organised by the Fairs Cup Committee which was led by some FIFA executives until 1971.\" An edition is keyed by the season its final was played in: the first edition ran 1955-58 (city XIs, keyed 1957-58), the second 1958-60 (keyed 1959-60). 1960-61: the final was played in the autumn of 1961, at the start of the next season (date kept). 1961-62 (Valencia beat Barcelona, final September 1962) is not staged yet (R-172 stops at the semi-finals) and is left out. Entry is by city, one club per city, from the leagues (qualification.json, INVITATION with `cities`). Club names as printed.",
+  "names": [
+    {
+      "from": "1971-72",
+      "name": "UEFA Cup",
+      "organiser": "uefa",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup",
+        "https://en.wikipedia.org/wiki/1971%E2%80%9372_UEFA_Cup"
+      ],
+      "notes": "ER66-04: the same competition under a new name and organiser (one id, no second record). Wikipedia (Inter-Cities Fairs Cup): \"In the 1971-72 season the competition was abolished and replaced by the UEFA Cup\"; (1971-72 UEFA Cup): the third club competition organised by UEFA, where the Fairs Cup had been run by a committee of mostly FIFA executives. Entry is by league place (qualification.json, from 1971-72), not city invitation. The id stays `fairs-cup`, so history and the qualification graph keep one competition."
+    }
+  ],
+  "trophyPlayoffs": [
+    {
+      "date": "1971-09-22",
+      "home": "Barcelona",
+      "away": "Leeds United",
+      "score": "2-1",
+      "winner": "Barcelona",
+      "venue": "Camp Nou",
+      "city": "Barcelona",
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"],
+      "notes": "ER66-04: a one-off match, outside any edition, between the first (Barcelona) and the last (Leeds United) winners of the Fairs Cup: the winner kept the original trophy for good. Wikipedia: \"The one-off match was played on 22 September 1971\"; \"Barcelona won this play-off 2-1\". History only: not played in a career, no engine use. Barcelona as home side is the Camp Nou venue; the page's table gives 45,000 as attendance."
+    }
+  ],
   "editions": [
     {
       "season": "1957-58",

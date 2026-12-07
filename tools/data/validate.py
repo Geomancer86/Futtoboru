@@ -3438,7 +3438,10 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties", "field", "rules", "gate", "stages"}
+                      "notes", "calendar", "ties", "field", "rules", "gate", "stages", "names", "trophyPlayoffs"}
+# ER66-04: a competition's dated name/organiser blocks (the Fairs Cup becomes the UEFA Cup) and its one-off trophy matches
+CONTINENTAL_NAME_FIELDS = {"from", "name", "organiser", "confidence", "sources", "notes"}
+CONTINENTAL_PLAYOFF_FIELDS = {"date", "home", "away", "score", "winner", "venue", "city", "confidence", "sources", "notes"}
 # CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries
 CONTINENTAL_FIELD_FIELDS = {"from", "confidence", "placeholderName", "rating", "slots", "notes", "sources"}
 CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
@@ -3522,6 +3525,10 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_rules(data["rules"], first_start, f"{where}.rules", rep)
     if "gate" in data:
         check_continental_gate(data["gate"], f"{where}.gate", rep)
+    if "names" in data:
+        check_continental_names(data["names"], first_start, f"{where}.names", rep)
+    if "trophyPlayoffs" in data:
+        check_continental_playoffs(data["trophyPlayoffs"], f"{where}.trophyPlayoffs", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3752,6 +3759,68 @@ def check_continental_calendar(cal, where: str, rep: Report):
                 rep.error(f"{w}.weeks[{j}]", "expected MM-DD")
 
 
+def check_continental_names(blocks, first_start, where: str, rep: Report):
+    """ER66-04: dated name blocks: `from` a season key after the competition's first and ascending, a `name`, an
+    optional `organiser` body id (checked with the record's own organiser), a confidence and a source."""
+    if not isinstance(blocks, list):
+        rep.error(where, "expected a list of name blocks")
+        return
+    last = first_start
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in CONTINENTAL_NAME_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        start = season_start(b.get("from"))
+        if start is None:
+            rep.error(f"{w}.from", "expected a season key")
+        else:
+            if last is not None and start <= last:
+                rep.error(f"{w}.from", "name blocks must start after the first season and ascend")
+            last = start
+        if not isinstance(b.get("name"), str) or not b["name"].strip():
+            rep.error(f"{w}.name", "required")
+        if "organiser" in b and (not isinstance(b["organiser"], str) or not b["organiser"]):
+            rep.error(f"{w}.organiser", "expected a body id")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+
+
+def check_continental_playoffs(blocks, where: str, rep: Report):
+    """ER66-04: one-off trophy matches outside any edition: a date, two sides, a winner-first score, a source."""
+    if not isinstance(blocks, list):
+        rep.error(where, "expected a list")
+        return
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in CONTINENTAL_PLAYOFF_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        try:
+            date.fromisoformat(str(b.get("date")))
+        except ValueError:
+            rep.error(f"{w}.date", "expected an ISO date")
+        for k in ("home", "away", "winner"):
+            if not isinstance(b.get(k), str) or not b[k]:
+                rep.error(f"{w}.{k}", "required")
+        if b.get("winner") not in (b.get("home"), b.get("away")):
+            rep.error(f"{w}.winner", "must be the home or the away side")
+        if not isinstance(b.get("score"), str) or not re.fullmatch(r"\d+-\d+", b["score"]):
+            rep.error(f"{w}.score", "expected a score such as 2-1")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+
+
 def check_continental_organisers(files, era_bodies, rep: Report):
     """CONT-03: every organiser is an era body of an organising kind (a confederation, FIFA, or a national
     association for a two-country cup), founded by the first edition's start year."""
@@ -3761,6 +3830,11 @@ def check_continental_organisers(files, era_bodies, rep: Report):
             if isinstance(b, dict) and isinstance(b.get("id"), str):
                 bodies[b["id"]] = b
     for data, where in files:
+        for j, nb in enumerate(data.get("names", []) if isinstance(data.get("names"), list) else []):
+            o = nb.get("organiser") if isinstance(nb, dict) else None  # ER66-04: a dated organiser is a body too
+            ob = bodies.get(o) if isinstance(o, str) else None
+            if isinstance(o, str) and (ob is None or ob.get("kind") not in CONTINENTAL_ORGANISER_KINDS):
+                rep.error(f"{where}.names[{j}].organiser", f"`{o}` is not an organising body in era/bodies.json")
         org = data.get("organiser")
         if not isinstance(org, str) or not org:
             continue

@@ -76,13 +76,18 @@ public final class ContinentalPress {
         if (club == null || e == null || c == null || !e.getParticipantClubsIds().contains(club.getId())) {
             return null;
         }
+        String key = e.getDataId().substring(c.id().length() + 1);
+        String renamed = c.renamedFrom(key); // ER66-04: the first edition under a new name
+        c = c.at(key);
         String data = e.getId() + "|" + why(game, club, edge, c);
         if (sent(game, MSG_ENTRY, data)) {
             return null;
         }
-        String key = e.getDataId().substring(c.id().length() + 1);
         String body = LanguageModLoader.format("cont15_entry_body", organiser(c), club.getName(), c.name(), key,
                 why(game, club, edge, c), GameFormat.integer(e.getParticipantClubsIds().size()));
+        if (renamed != null) {
+            body += " " + LanguageModLoader.format("er66_04_renamed", c.name(), renamed, organiser(c));
+        }
         return post(game, MSG_ENTRY, LanguageModLoader.format("cont15_entry_title", c.name(), key), body, data, today,
                 MessagePriority.NORMAL);
     }
@@ -184,8 +189,9 @@ public final class ContinentalPress {
         if (club == null || c == null || e == null) {
             return null;
         }
-        String roundName = roundName(c, round);
         String key = e.getDataId().substring(c.id().length() + 1);
+        c = c.at(key); // ER66-04
+        String roundName = roundName(c, round);
         if (byes != null && byes.contains(club.getId())) {
             String data = "bye:" + e.getId() + ":" + round;
             if (sent(game, MSG_DRAW, data)) {
@@ -240,6 +246,7 @@ public final class ContinentalPress {
             return null;
         }
         String key = e.getDataId().substring(c.id().length() + 1);
+        c = c.at(key); // ER66-04
         StringBuilder mates = new StringBuilder();
         for (Long id : section.getClubIds()) {
             Club o = game.getClubById(id);
@@ -393,6 +400,7 @@ public final class ContinentalPress {
         if (c == null || e == null || c.calendar() == null || m.getRound() == null) {
             return null;
         }
+        c = c.at(e.getDataId().substring(c.id().length() + 1)); // ER66-04
         String path = m.getBracketPath() != null ? m.getBracketPath() : "";
         String leg = path.endsWith("R") ? "cont15_leg_playoff" : path.endsWith("L2") ? "cont15_leg_second"
                 : secondLeg(game, e, m) != null ? "cont15_leg_first" : "cont15_leg_single";

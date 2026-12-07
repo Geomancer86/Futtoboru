@@ -107,21 +107,21 @@ class StartSeasonPickerLayoutTest extends BaseTest {
                 String where = size[0] + "x" + size[1];
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where);
-                Group old = card(screen, "1888-89", where);
-                Group later = card(screen, StartSeasonFixture.SEASON, where);
+                Group old = card(screen, "1888-89", where).getParent(); // FIX-SEASON-YEARS: the year card holds the row
+                Group later = card(screen, StartSeasonFixture.SEASON, where).getParent();
                 assertTrue(old.findActor("selected-mark").isVisible(), where);
                 assertFalse(later.findActor("selected-mark").isVisible(), where);
-                Label line = later.findActor("season-league");
+                Label line = later.findActor("season-row-line");
                 assertNotNull(line, where + ": the 1892-93 League line");
                 assertTrue(line.getText().toString().contains("2"), where + ": " + line.getText());
-                assertNotNull(old.findActor("season-league"), where + ": the 1888-89 League line");
+                assertNotNull(old.findActor("season-row-line"), where + ": the 1888-89 League line");
 
                 later.fire(new ChangeListener.ChangeEvent());
                 assertEquals(StartSeasonFixture.SEASON, screen.choices().season().getDataId(), where);
                 assertEquals(LocalDate.of(1892, 4, 1), screen.choices().season().getStartDate().toLocalDate());
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where + " 1892-93 picked");
-                assertTrue(card(screen, StartSeasonFixture.SEASON, where).findActor("selected-mark").isVisible());
+                assertTrue(card(screen, StartSeasonFixture.SEASON, where).getParent().findActor("selected-mark").isVisible());
 
                 screen.buildStepNow(NewCareerScreen.START, false);
                 fits(screen.stage(), size, where + " club step");

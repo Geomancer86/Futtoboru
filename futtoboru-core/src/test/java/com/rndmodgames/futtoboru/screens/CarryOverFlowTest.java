@@ -181,13 +181,16 @@ class CarryOverFlowTest {
             }
         }
         assertTrue(index > 0, "1889-90 is offered after 1888-89");
+        screen.pickSeasonAt(index);
         screen.buildStepNow(NewCareerScreen.SEASON, false);
-        Group grid = screen.stage().getRoot().findActor("card-grid");
-        Group card1889 = (Group) grid.getChildren().get(index);
+        Group card1889 = screen.stage().getRoot().findActor("season-details"); // FIX-SEASON-YEARS
         assertNotNull(card1889.findActor("carry-on"), "Carry on my 1888-89 career");
         assertNotNull(card1889.findActor("carry-fresh"), "Fresh start");
         assertNotNull(card1889.findActor("carry-why"), "the why line");
-        assertNull(((Group) grid.getChildren().get(0)).findActor("carry-on"), "1888-89 has nothing to carry on");
+        screen.pickSeasonAt(0);
+        screen.buildStepNow(NewCareerScreen.SEASON, false);
+        assertNull(((Group) screen.stage().getRoot().findActor("season-details")).findActor("carry-on"),
+                "1888-89 has nothing to carry on");
 
         // Carry on > the picker lists the 1888-89 save > pick it > Carry on
         CarryOverSavePicker picker = screen.carryOnPicker(index, stage());
