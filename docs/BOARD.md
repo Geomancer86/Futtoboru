@@ -9,14 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| LONG-65 (D79 gate: 1965 long tier bots + Jenkinsfile.long on TOSHIBA H 1; windows-soak manual) (WS lane) | WORKSTATION | `ws/LONG-65` | 2026-12-07 |
+| PACK-CHAIN (FIX-SOUTHERN-ROLL → PACK-96 → PACK-97) / FA-QUAL65 / ARG-PLAY-8b2 / FIX-REUSE-POOL (research PM slots); ER66-02.. next (WS) | WORKSTATION | `ws/FIX-SOUTHERN-ROLL`, `ws/PACK-96`, `ws/PACK-97`, `ws/FA-QUAL65`, `ws/ARG-PLAY-8b2`, `ws/FIX-REUSE-POOL` | 2026-12-07 |
 | ARG-PLAY-8b part A (milestone digest letter, season-1890 manifest + pack_gate L2) (research PM slot); ER66-01 (FA Cup any-reason sub date aligned with the League, D31) (WS lane) | WORKSTATION | `ws/ARG-PLAY-8b`, `ws/ER66-01` | 2026-12-07 |
-| FIX-BUILD-CHURN (builder redraws its own generated men each build) → ECO65-ANCHOR (D79: RP-31c money into the 1965 economy) → FA-QUAL65 (research PM slot, sequential) | WORKSTATION | `ws/FIX-BUILD-CHURN`, `ws/ECO65-ANCHOR`, `ws/FA-QUAL65` | 2026-12-07 |
-| RG-15 / FIX-PACK96-BLOCK (research PM slots); FIX-GATE65 (1965 gate under the League minimum, D31, WS lane) | WORKSTATION | `ws/RG-15`, `ws/FIX-PACK96-BLOCK`, `ws/FIX-GATE65` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
-| ARG-PLAY-8 (ARG-PRE: Argentina pre-league beginnings start, D71) (research PM slot) | WORKSTATION | `ws/ARG-PLAY-8` | 2026-12-07 |
-| FOLD65 (research fold RP-17d/e, 07c, 13/13b, 40, DATES-c2/c3 + REBUILD65b chairmen) (research PM slot) | WORKSTATION | `ws/FOLD65` | 2026-12-07 |
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
