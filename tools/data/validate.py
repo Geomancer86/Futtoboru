@@ -3349,7 +3349,7 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties", "field", "rules"}
+                      "notes", "calendar", "ties", "field", "rules", "gate"}
 # CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries
 CONTINENTAL_FIELD_FIELDS = {"from", "confidence", "placeholderName", "rating", "slots", "notes", "sources"}
 CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
@@ -3357,6 +3357,9 @@ CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
 CONTINENTAL_RULE_FIELDS = {"from", "set", "confidence", "sources", "notes"}
 CONTINENTAL_RULE_PARAMS = {"rules.maxSubstitutes": "count", "rules.substitutesNamed": "count",
                            "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY")}
+# CONT-14 (CONTINENTAL_CUPS 6.2): the gate rule, the organiser's levy (a fraction) and how a neutral gate is split
+CONTINENTAL_GATE_FIELDS = {"levy", "neutral", "confidence", "notes", "sources"}
+CONTINENTAL_GATE_NEUTRAL = {"shared", "organiser", "home"}
 # CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
 CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
@@ -3426,6 +3429,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_field(data["field"], f"{where}.field", rep, refs)
     if "rules" in data:  # CONT-12: the competition's own dated match rules
         check_continental_rules(data["rules"], first_start, f"{where}.rules", rep)
+    if "gate" in data:
+        check_continental_gate(data["gate"], f"{where}.gate", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3595,6 +3600,23 @@ def check_continental_rules(blocks, first_start, where: str, rep: Report):
             rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
         if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
             rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+
+
+def check_continental_gate(gate, where: str, rep: Report):
+    """CONT-14: a continental competition's gate rule: a levy fraction in [0, 1), a neutral split, a confidence."""
+    if not isinstance(gate, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in gate:
+        if k not in CONTINENTAL_GATE_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    levy = gate.get("levy", 0)
+    if isinstance(levy, bool) or not isinstance(levy, (int, float)) or not 0 <= levy < 1:
+        rep.error(f"{where}.levy", "expected a fraction of the gate, 0 to under 1")
+    if "neutral" in gate and gate["neutral"] not in CONTINENTAL_GATE_NEUTRAL:
+        rep.error(f"{where}.neutral", f"expected one of {sorted(CONTINENTAL_GATE_NEUTRAL)}")
+    if gate.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
 
 
 def check_continental_calendar(cal, where: str, rep: Report):

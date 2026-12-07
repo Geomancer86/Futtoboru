@@ -73,11 +73,13 @@ public final class ContinentalCompetitions {
      * CONT-12: {@code rules} the dated match-rule blocks ({@code from} a season key, {@code set} era parameter values
      * that hold in this competition whatever the clubs' countries allow, e.g. no substitutes in UEFA cups 1965-66);
      * empty when none ({@code engine/era/CompetitionRules}).
+     * CONT-14: {@code gate} the gate rule (organiser's {@code levy}, {@code neutral} split), or null
+     * ({@code engine/cup/ContinentalGate}).
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
             ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
-            JsonValue ties, List<Field> fields, List<RuleBlock> rules) {
+            JsonValue ties, List<Field> fields, List<RuleBlock> rules, JsonValue gate) {
 
         /** CONT-11: the field block of the edition starting in {@code startYear} (the latest one from before), or null. */
         public Field field(int startYear) {
@@ -165,7 +167,7 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
                 Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
-                v.get("ties"), fields(v.get("field")), rules(v.get("rules")));
+                v.get("ties"), fields(v.get("field")), rules(v.get("rules")), v.get("gate"));
     }
 
     /** CONT-11: an edition's staged entrants: each a club name (string) or {@code {club, country, rating}}. */

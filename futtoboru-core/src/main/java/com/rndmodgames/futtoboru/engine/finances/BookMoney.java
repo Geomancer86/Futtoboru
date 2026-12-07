@@ -51,7 +51,8 @@ public final class BookMoney {
             "financialHistory", Set.of("balance", "income", "expenditure", "matchDayIncome", "ticketSales",
                     "otherIncome", "playerWages", "staffWages", "facilityCosts", "otherExpenditure"),
             "matchIncomes", Set.of("ticketRevenue", "hospitalityRevenue", "merchandiseRevenue", "guarantee",
-                    "leagueLevy", "visitorsShare"),
+                    "leagueLevy", "visitorsShare", "organiserLevy"), // CONT-14: organiserLevy (gateAmount is
+                    // in the ground's money, not the club's: never converted)
             "expensesHistory", Set.of("playerWages", "staffWages", "secretaryWage", "stadiumMaintenance",
                     "pitchMaintenance", "materialsEquipment", "travelExpenses", "matchdayExpenses",
                     "administrativeExpenses", "stadiumRent", "otherExpenses", "interestExpenses", "totalExpenses",
