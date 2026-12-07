@@ -5,6 +5,7 @@ Merges by key: other lanes' entries (crowd, SND-09) are kept; this lane's files 
 Seasons are start years ("until": 1890 = the 1890-91 season is the last one).
 """
 import json
+import subprocess
 from pathlib import Path
 
 from synth_common import sha256_file
@@ -79,6 +80,17 @@ CUES = {
 }
 
 
+# SND-03 cues with no ball file of their own: borrow from the ball/body set (placeholder, D30).
+CUES["fall"] = [cue(["charge"], "effects", 0.7, [0.8, 0.9], 2, 150, 4)]
+CUES["block"] = [cue(["kick_firm"], "effects", 0.6, [1.1, 1.25], 2, 60, 4)]
+
+
+def duration_ms(rel):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                          str(ROOT / rel)], capture_output=True, text=True, check=True).stdout.strip()
+    return round(float(out) * 1000)
+
+
 def load(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
@@ -98,7 +110,14 @@ def main():
                         "url": "", "licence": "generated", "fetched": FETCHED, "edits": f"{note}; script {script}"})
     sources.sort(key=lambda s: s["file"])
     sounds = load(snd_p, {})
-    sounds.update(CUES)
+    for cid, entries in CUES.items():  # merge fields onto SND-03's entry (keeps duck, loop...), never drop a cue
+        base = (sounds.get(cid) or [{}])[0]
+        merged = []
+        for e in entries:
+            m = {**base, **e}
+            m["durationMs"] = {f: duration_ms(f) for f in m["files"] + m.get("wetFiles", [])}
+            merged.append(m)
+        sounds[cid] = merged
     src_p.write_text(json.dumps(sources, indent=2) + "\n", encoding="utf-8")
     snd_p.write_text(json.dumps(dict(sorted(sounds.items())), indent=2) + "\n", encoding="utf-8")
     print(len(sources), "sources,", len(sounds), "cues")
