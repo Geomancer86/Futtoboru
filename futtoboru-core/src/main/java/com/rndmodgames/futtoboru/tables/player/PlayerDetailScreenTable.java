@@ -295,6 +295,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(spirits),
                 com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor.spiritsStars(spirits), null, false)).left();
         infoTable.row();
+        addRegenRows(infoTable);
         addMakeupRows(infoTable);
         addWordRows(infoTable);
         addIndividualWorkRow(infoTable);
@@ -568,6 +569,44 @@ public class PlayerDetailScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.discipline.Temperament.wordKey(currentPlayer)))
                 : Cards.dim(LanguageModLoader.getValue("makeup_unknown"))).left();
         infoTable.row();
+    }
+
+    /**
+     * RG-7 (REGENS section 5): a regen's provenance in period words ("Said to be cut from the same cloth as W. Goodall")
+     * and how alike the two are, a word and stars by the observer (never a number). Nothing for a man who is no regen
+     * or whose template is not in the pool.
+     */
+    private void addRegenRows(VisTable infoTable) {
+        String id = currentPlayer.getPerson().getRegenOf();
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        if (id == null || save == null || save.getRegenProfiles() == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.data.RegenProfile template = null;
+        for (com.rndmodgames.futtoboru.data.RegenProfile r : save.getRegenProfiles()) {
+            if (id.equals(r.getId())) {
+                template = r;
+                break;
+            }
+        }
+        if (template == null || template.getLabel() == null || template.getLabel().isBlank()) {
+            return;
+        }
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("regen_page_label"))).left().width(UiTheme.size("col.label"));
+        WrapLabel line = new WrapLabel(LanguageModLoader.format("regen_page_cloth", template.getLabel()));
+        line.setName("regen-provenance");
+        infoTable.add(line).left().growX();
+        infoTable.row();
+        Double like = com.rndmodgames.futtoboru.engine.regen.Regens.likeness(currentPlayer, template);
+        if (like != null) {
+            boolean own = com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer);
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("regen_page_alike"))).left()
+                    .width(UiTheme.size("col.label"));
+            infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                    LanguageModLoader.getValue("regen_alike_" + com.rndmodgames.futtoboru.engine.regen.Regens.likenessBand(like)),
+                    com.rndmodgames.futtoboru.engine.regen.Regens.likenessStars(like, own), null, false)).left();
+            infoTable.row();
+        }
     }
 
     /** RAT-E8 (D46): where his rating comes from, and how sure the club is (another club's man: only the public facts). */

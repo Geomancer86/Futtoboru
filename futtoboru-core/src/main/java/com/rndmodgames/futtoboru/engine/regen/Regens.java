@@ -97,19 +97,30 @@ public final class Regens {
         private final List<RegenProfile> pool;
         private final Set<String> playing;
         private final WorldMode mode;
+        private final double share;
 
         Door(List<RegenProfile> pool, Set<String> playing, WorldMode mode) {
+            this(pool, playing, mode, SHARE);
+        }
+
+        Door(List<RegenProfile> pool, Set<String> playing, WorldMode mode, double share) {
             this.pool = pool;
             this.playing = playing;
             this.mode = mode == null ? WorldMode.DEFAULT : mode;
+            this.share = share;
         }
 
-        /** @return the game's door, or null when it has no profiles (a game from before RG-4 still loading, a test) */
+        /**
+         * @return the game's door, or null when it has no profiles (a game from before RG-4 still loading, a test) or
+         *         the world was made with regens off (RG-7)
+         */
         public static Door of(SaveGame g) {
-            if (g == null || g.getRegenProfiles() == null || g.getRegenProfiles().isEmpty()) {
+            if (g == null || g.getRegenProfiles() == null || g.getRegenProfiles().isEmpty()
+                    || !WorldOptions.regens(g)) {
                 return null;
             }
-            return new Door(g.getRegenProfiles(), Regens.playing(g), WorldOptions.worldMode(g));
+            return new Door(g.getRegenProfiles(), Regens.playing(g), WorldOptions.worldMode(g),
+                    WorldOptions.regenShare(g).share());
         }
 
         /** A man who joins the world in this build (a real man of the pools) plays: his profile waits. */
@@ -134,7 +145,7 @@ public final class Regens {
                 return null;
             }
             RandomSource fork = own.fork("regen");
-            if (fork.fork("share").nextDouble() >= SHARE) {
+            if (fork.fork("share").nextDouble() >= share) {
                 return null;
             }
             RegenProfile t = pick(country, area, season, fork.fork("pick"));
@@ -233,6 +244,60 @@ public final class Regens {
             w *= 1.0 + fame / FAME_SCALE;
             return w;
         }
+    }
+
+    /** RG-7: how many years back templates reach in a world setting (0 = any era: Sandbox), for the New Game words */
+    public static int windowYears(WorldMode mode) {
+        return mode == WorldMode.SANDBOX ? 0 : mode == WorldMode.LIVING_HISTORY ? LIVING_WINDOW : HISTORICAL_WINDOW;
+    }
+
+    /**
+     * RG-7: how alike a man is to his template, -1..1 (the correlation of the two shapes). Null when either has no
+     * usable shape. Shown only as a word and stars (D46), never as this number.
+     */
+    public static Double likeness(Player man, RegenProfile t) {
+        if (man == null || t == null || t.getShape() == null || t.getShape().isEmpty()) {
+            return null;
+        }
+        Map<String, Double> mine = RegenProfiles.shape(man);
+        List<double[]> pairs = new ArrayList<>();
+        for (Map.Entry<String, Double> e : t.getShape().entrySet()) {
+            Double a = mine.get(e.getKey());
+            if (a != null && e.getValue() != null) {
+                pairs.add(new double[] { a, e.getValue() });
+            }
+        }
+        if (pairs.size() < 3) {
+            return null;
+        }
+        double mx = pairs.stream().mapToDouble(p -> p[0]).average().orElse(0);
+        double my = pairs.stream().mapToDouble(p -> p[1]).average().orElse(0);
+        double sxy = 0;
+        double sxx = 0;
+        double syy = 0;
+        for (double[] p : pairs) {
+            sxy += (p[0] - mx) * (p[1] - my);
+            sxx += (p[0] - mx) * (p[0] - mx);
+            syy += (p[1] - my) * (p[1] - my);
+        }
+        return sxx <= 0 || syy <= 0 ? null : sxy / Math.sqrt(sxx * syy);
+    }
+
+    /** the four cuts between the five likeness words, on the -1..1 scale of {@link #likeness} */
+    public static final double[] LIKE_CUTS = { 0.2, 0.4, 0.6, 0.8 }; // placeholder (D30)
+    /** the doubt (attribute points) of an observer who does not know the man well; his own club's judges: none */
+    static final double LIKE_SPREAD_OTHER = 2.0; // placeholder (D30)
+
+    /** RG-7: the likeness word's band, 1 (hardly alike) to 5 (his very image) */
+    public static int likenessBand(double likeness) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(likeness, LIKE_CUTS);
+    }
+
+    /** RG-7 (D46): the stars of the likeness, as sure as the observer: exact for the man's own club, doubtful abroad */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating likenessStars(double likeness,
+            boolean own) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.around(likeness, LIKE_CUTS,
+                own ? 0 : LIKE_SPREAD_OTHER);
     }
 
     /** A regen's template, his age at the door and his regen stream. */

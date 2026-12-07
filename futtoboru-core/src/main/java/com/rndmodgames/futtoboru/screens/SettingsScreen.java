@@ -644,6 +644,12 @@ public class SettingsScreen implements Screen {
             worldRow(pane, text("newcareer_anachronism"), text("newcareer_anachronism_on"), help);
         }
         buildDifficulty(pane, current, help);
+        // RG-7: the regen options, shown only when they differ from the default (on, Some)
+        if (!WorldOptions.regens(current)) {
+            worldRow(pane, text("regen_title"), text("regen_off"), help);
+        } else if (WorldOptions.regenShare(current).nonDefault()) {
+            worldRow(pane, text("regen_share"), text(WorldOptions.regenShare(current).labelKey()), help);
+        }
         // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
     }
 
