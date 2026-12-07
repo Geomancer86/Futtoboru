@@ -28,7 +28,18 @@
     ],
     "notes": "R-760 (unverified): Doncaster Rovers (1922-2006) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1922,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "bologna-fc-1909-ground",
@@ -67,7 +78,18 @@
       "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
     ],
     "notes": "R-76: football from 1897 to 1994 (last match 12 Oct 1994); capacity 6,500 on the page (a later figure); stands and record crowd not given. Coordinates 52.2481, -0.8711.",
-    "opened": 1897
+    "opened": 1897,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "county-ground-swindon",
@@ -78,7 +100,18 @@
     ],
     "notes": "R-760 (unverified): \"home to Swindon Town Football Club since 1896\" Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1892,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "dean-court-bournemouth",
@@ -88,7 +121,18 @@
       "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
     ],
     "notes": "R-329: capacity 12,357 (infobox); no opening year printed. Dorchester Town's ground used early in 2001-02 during redevelopment; no coordinates read.",
-    "capacity": 12357
+    "capacity": 12357,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 15000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "eastville-stadium-bristol",
@@ -100,7 +144,18 @@
     ],
     "notes": "R-63: the page lists the 1897 first appearance as its only date before 1901; the later record is 39,462 (1960). Coordinates 51.4725, -2.5635. Earlier grounds: Purdown, Three Acres, Schoolmasters Cricket Ground, Durdham Down, Ridgeway. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1897,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "elm-park-reading",
@@ -111,7 +166,18 @@
     ],
     "notes": "R-63: built after the club went professional in 1895; earlier grounds Reading Recreation Ground (to 1878), Reading Cricket Ground (1878-82), Coley Park (1882-89), Caversham Cricket Ground (1889-96). No capacity given; the Elm Park page was not reachable (404). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1896,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fc-bern-ground",
@@ -133,7 +199,18 @@
     "notes": "Capacity not given. R-23: football from 1883; Darlington Cricket Club owned the ground and the football club was its tenant (1883-2003); cricket began 1886. Infobox capacity 8,500 is modern; rent not given. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1883,
     "ownedByClub": false,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "ferencvarosi-tc-ground",
@@ -164,7 +241,18 @@
     "notes": "R-63: December 1898 tenders for a 100-foot south stand (seven rows of seats) and a 240-foot north terrace; first match a friendly v Southampton 6 Sep 1899 (2-0, 4,141, gate 141 pounds 14s 9d); finished early 1900; a 1901 gale blew the roof off the south stand. Named after Fratton station, a mile west. No 1899 capacity given. Coordinates 50.7964, -1.0639. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1899,
     "ownedByClub": true,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "goldstone-ground",
@@ -176,7 +264,18 @@
     ],
     "notes": "R-76: club used the Hove County Ground first (history page). No capacity or stands before 1910 on the page (18,203 at closure in 1997; record 36,747 on 27 Dec 1958). Lease or rent not stated. Coordinates 50.8381, -0.1741 (50 50 17 N, 0 10 27 W). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1902,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "grasshopper-club-zurich-ground",
@@ -196,7 +295,18 @@
     ],
     "notes": "R-760 (unverified): Crewe Alexandra F.C. (1906-present) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1906,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "griffin-park",
@@ -209,7 +319,18 @@
       "https://en.wikipedia.org/wiki/Griffin_Park",
       "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
     ],
-    "notes": "R-150: first match 1 September 1904. Capacity 12,300 is the infobox figure (12,573 in 2016 in the text), not 1948. Coordinates 51.4881833, -0.3026389. Staged the 1948 Olympic first-round match Italy 9-0 United States (2 August 1948, 20,000)."
+    "notes": "R-150: first match 1 September 1904. Capacity 12,300 is the infobox figure (12,573 in 2016 in the text), not 1948. Coordinates 51.4881833, -0.3026389. Staged the 1948 Olympic first-round match Italy 9-0 United States (2 August 1948, 20,000).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "haig-avenue",
@@ -220,7 +341,18 @@
       "https://en.wikipedia.org/wiki/Southport_F.C."
     ],
     "notes": "R-104: the page gives no opening date or historical capacity (current 6,008). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "hertha-bsc-ground",
@@ -250,7 +382,18 @@
       "https://en.wikipedia.org/wiki/Barrow_A.F.C."
     ],
     "notes": "R-104: opening match a 5-2 win over Eccles Borough; no capacity on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "home-park-plymouth",
@@ -263,7 +406,18 @@
     "notes": "R-76: first competitive football v Northampton Town 5 Sep 1903 (2-0, 4,438). Total capacity for the period not given; freehold bought only in Dec 2006. Coordinates 50.3881, -4.1508. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1901,
     "ownedByClub": false,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "juventus-ground",
@@ -284,7 +438,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Kenilworth_Road"
     ],
-    "notes": "R-216: opened 1905, the year Luton Town moved in. Capacity 12,056 is the present infobox figure (not 1987-90). Coordinates 51.88417, -0.43167. Owned by Luton Borough Council, which bought the freehold from the club in February 1989 for 3.25 million pounds (so the club owned it before that date; ownedByClub is the present state). Record attendance 30,069, Luton Town v Blackpool, FA Cup sixth-round replay, 4 March 1959. 1987-90 facts as the page prints: chairman David Evans banned away supporters from the start of 1986-87 after a 1985 riot, the ban lasting four seasons with exceptions for cup matches and being repealed before 1990-91; a replacement artificial pitch was installed in summer 1989 at 60,000 pounds after a Football League Commission found excessive wear."
+    "notes": "R-216: opened 1905, the year Luton Town moved in. Capacity 12,056 is the present infobox figure (not 1987-90). Coordinates 51.88417, -0.43167. Owned by Luton Borough Council, which bought the freehold from the club in February 1989 for 3.25 million pounds (so the club owned it before that date; ownedByClub is the present state). Record attendance 30,069, Luton Town v Blackpool, FA Cup sixth-round replay, 4 March 1959. 1987-90 facts as the page prints: chairman David Evans banned away supporters from the start of 1986-87 after a 1985 riot, the ban lasting four seasons with exceptions for cup matches and being repealed before 1990-91; a replacement artificial pitch was installed in summer 1989 at 60,000 pounds after a Football League Commission found excessive wear.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "loftus-road",
@@ -295,7 +460,18 @@
     ],
     "notes": "R-760 (unverified): Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1904,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "longa-ground",
@@ -315,7 +491,18 @@
       "https://en.wikipedia.org/wiki/Maine_Road"
     ],
     "notes": "R-106: replaced Hyde Road (no room to expand, main stand badly damaged by fire in 1920). Record 84,569 (FA Cup v Stoke City, 3 March 1934, the highest for an English club at its own ground); all-seated capacity 35,150 at closure in 2003. The 1923 capacity, rent and ownership are not on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "olympique-de-marseille-ground",
@@ -368,7 +555,18 @@
       "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
     ],
     "notes": "R-104: the club's earlier fields were Steeles Field and Ravenshaws Field (bought 1887, renamed Prenton Park 1895); the 1912 opening is the present ground. Surrounded by open terraces and a paddock. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 14500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "priestfield-new-brompton",
@@ -381,7 +579,18 @@
     "notes": "R-63: first called the Athletic Ground, Priestfield Road until 1947; a 500-seat stand contract and in 1899 a second stand on the Gordon Road side. Coordinates 51.3842, 0.5608. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1893,
     "ownedByClub": true,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 30000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "sandheys-park",
@@ -418,7 +627,18 @@
       "https://en.wikipedia.org/wiki/Selhurst_Park",
       "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
     ],
-    "notes": "R-150: opened 30 August 1924. Capacity 25,194 is the present infobox figure (not 1948). Coordinates 51.39833, -0.08556 (51 23 54 N, 0 5 8 W). Hosted two matches of the 1948 Olympic football tournament (Denmark 3-1 Egypt a.e.t., 31 July, 12,000; Sweden 12-0 South Korea, 5 August, 7,110)."
+    "notes": "R-150: opened 30 August 1924. Capacity 25,194 is the present infobox figure (not 1948). Coordinates 51.39833, -0.08556 (51 23 54 N, 0 5 8 W). Hosted two matches of the 1948 Olympic football tournament (Denmark 3-1 Egypt a.e.t., 31 July, 12,000; Sweden 12-0 South Korea, 5 August, 7,110).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "somerton-park",
@@ -430,7 +650,18 @@
       "https://en.wikipedia.org/wiki/Somerton_Park"
     ],
     "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated. R-105: the page's opening date is only '1912' and the first match is not stated. Coordinates 51.5836 N 2.9651 W from the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "sparta-prague-ground",
@@ -450,7 +681,18 @@
       "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
     ],
     "notes": "R-104: the page says Spotland Stadium officially opened in 1920 and has been the home ground since; no capacity. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "springfield-park-wigan",
@@ -470,7 +712,18 @@
       "https://en.wikipedia.org/wiki/Exeter_City_F.C."
     ],
     "notes": "R-76: opening year, capacity and ownership not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-dell-southampton",
@@ -482,7 +735,18 @@
     "notes": "R-63: Thomas spent 7,500 to 9,000 pounds on the site and stands. Original layout (Southampton Observer): standing area on the north side for about 5,500, covered east and west stands seating about 4,000, bank on the south side for about 15,000, total about 24,500 (capacity field uses that). Hosted England 3-0 Ireland in 1900-01. Coordinates 50.9147, -1.4131.",
     "opened": 1898,
     "capacity": 24500,
-    "ownedByClub": false
+    "ownedByClub": false,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 41000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-den-1910",
@@ -494,7 +758,18 @@
       "https://en.wikipedia.org/wiki/Millwall_F.C."
     ],
     "notes": "R-80: opened 1910 (day, first match, builder, landlord and capacity not on the page); last game 8 May 1993. Earlier Millwall grounds per the page: Glengall Road 1885-86, Lord Nelson Ground 1886-90, Athletic Grounds 1890-1901, North Greenwich 1901-10. Coordinates not read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-kursaal-southend",
@@ -526,7 +801,18 @@
       "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
     ],
     "notes": "R-104: the page says the club moved to The Shay in 1921; it does not give the opening date or earlier use. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-valley-charlton",
@@ -537,7 +823,18 @@
       "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
     ],
     "notes": "R-104: work began after the First World War; the first match there was played in September 1919 and it has been home since, except the 1923-24 season at The Mount, Catford. No capacity on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "vetch-field",
@@ -550,7 +847,18 @@
       "https://en.wikipedia.org/wiki/Vetch_Field"
     ],
     "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated. R-105: capacity at opening not on the page (about 12,000 at closure, upwards of 30,000 at its peak; record 32,796, v Arsenal 17 Feb 1968). Coordinates 51.6164 N 3.9500 W from the page: not staged as a field. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "vicarage-road",
@@ -561,7 +869,18 @@
     ],
     "notes": "R-760 (unverified): Watford (1922-present) infobox Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1921,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "victoria-ground-hartlepool",
@@ -572,6 +891,17 @@
       "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
     ],
     "notes": "R-104: land bought by the rugby club in 1886 (the page says named for the Diamond Jubilee, which is 1897: not resolved); first Hartlepools United fixture 2 Sep 1908, a 6-0 win over a Newcastle United side. Capacity not on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   }
 ]
