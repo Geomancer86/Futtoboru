@@ -73,7 +73,7 @@ class England1965PackTests {
     void thePackLoadsCleanAsAFollowOnSeason() {
         assertEquals("", data.getReport().errorsText(), "the shipped data with the 1965-66 pack is valid");
         assertNotNull(data.get(GameData.SEASON, "1965-66"), "1965-66 is loaded");
-        assertFalse(data.isStartSeason("1965-66"), "not offered at New Game yet (a later card)");
+        assertFalse(data.startableSeasons().contains("1965-66"), "not offered at New Game yet (Q4 A: a hidden start)");
         for (String c : List.of("football-league-fourth", "football-league-cup", "fa-charity-shield")) {
             assertNotNull(data.get(GameData.COMPETITION, c), c);
         }

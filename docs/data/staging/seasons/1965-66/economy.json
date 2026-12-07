@@ -1,0 +1,81 @@
+[
+  {
+    "standing": "league",
+    "startingBalance": 20000,
+    "leagueAdmissionPence": 48,
+    "cupAdmissionPence": 48,
+    "friendlyAdmissionPence": 36,
+    "friendlyCrowd": 0.3,
+    "friendlyCrowdMax": 20000,
+    "subscriptions": 500,
+    "overheads": 1.0,
+    "friendlyChance": 0.7,
+    "friendlyGuarantee": 500,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      36,
+      42,
+      48,
+      60
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/history/GROUNDS_1888-89.md: Burnley 4d admission in 1888-89; Bolton 3d and 6d, stand extra; Everton v Accrington 8 Sep 1888, 8,000-12,000 and receipts 'considerably over £100' (about 3d a head)",
+      "docs/data/history/GROUNDS_1888-89.md: the steps 2d (a small ground once fenced), 3d and 6d (Bolton), 4d (Burnley) are the prices found; no club of the season is known to have charged between them",
+      "docs/data/history/RECRUITMENT_1888-1900.md 4.4: by 1894 over 70% of gross receipts went on wages, outfits and travel"
+    ],
+    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Pence. A League ground's terrace at 4s (48d) for League and Cup, friendlies 3s; the steps a club may choose 3s, 3s 6d, 4s and 5s. Season-ticket and members' money 500 pounds, a friendly's guarantee 500 pounds. A squad's own balance (squads.json) stands; startingBalance only for a squad without one. Replaces the 1888-89 values carried over by START-89."
+  },
+  {
+    "standing": "other",
+    "startingBalance": 2000,
+    "leagueAdmissionPence": 24,
+    "cupAdmissionPence": 24,
+    "friendlyAdmissionPence": 18,
+    "friendlyCrowd": 0.6,
+    "friendlyCrowdMax": 5000,
+    "subscriptions": 200,
+    "overheads": 0.25,
+    "friendlyChance": 0.85,
+    "friendlyGuarantee": 100,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      18,
+      24,
+      30,
+      36
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/history/GROUNDS_1888-89.md: 2d-4d admission at the smaller grounds found (2d once fenced; Burnley 4d)",
+      "docs/data/history/clubs/south-shore.md: South Shore paid players half-a-crown a match"
+    ],
+    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Pence. A non-League ground at 2s, friendlies 1s 6d, steps 1s 6d to 3s; members 200 pounds, a friendly's guarantee 100 pounds; a start balance of 2,000 pounds. Replaces the 1888-89 values carried over by START-89."
+  },
+  {
+    "standing": "amateur",
+    "startingBalance": 500,
+    "leagueAdmissionPence": 12,
+    "cupAdmissionPence": 12,
+    "friendlyAdmissionPence": 12,
+    "friendlyCrowd": 0.2,
+    "friendlyCrowdMax": 2000,
+    "subscriptions": 300,
+    "overheads": 0.1,
+    "friendlyChance": 0.7,
+    "friendlyGuarantee": 30,
+    "friendlyGateShare": 0.5,
+    "admissionSteps": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
+      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
+    ],
+    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Pence. An amateur ground at 1s, steps 6d to 2s; members 300 pounds; a start balance of 500 pounds. Replaces the 1888-89 values carried over by START-89."
+  }
+]
