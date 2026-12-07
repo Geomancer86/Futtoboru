@@ -35,4 +35,29 @@ class EraScoringTests {
         // the tuning paths are real PhysicsParams paths (an unknown path throws)
         new com.rndmodgames.futtoboru.match.ecs.PhysicsParams().withTuning(EraScoring.ecsTuning(d, "scotland"));
     }
+
+    @Test
+    void theAdapterLaysThePostWarTuningOverTheClocksCalibration() {
+        // CAL65-FIXb: engine/ticks.json sets its own keeper reach and away noise; after 1946 the era's values win,
+        // before it the clock's stay
+        EcsMatchEngineAdapter adapter = new EcsMatchEngineAdapter();
+        MatchFixture f = MatchEngineContractTests.fixture(new MatchWeather(
+                com.rndmodgames.futtoboru.match.ecs.Surface.DRY, 0.0));
+        TickProfiles ticks = TickProfiles.loadDefault();
+        com.rndmodgames.futtoboru.match.ecs.TickProfile unwatched = ticks.unwatched(null); // the clock a match nobody watches runs
+        java.util.Map<String, Double> clock = ticks.tuning(unwatched);
+        com.rndmodgames.futtoboru.match.ecs.PhysicsParams prewar = adapter.engineFor(at(f, 1938), unwatched).params();
+        assertEquals(clock.get("action.diveReachMinM"), prewar.action.diveReachMinM, 1e-12);
+        assertEquals(clock.get("action.awayNoiseGain"), prewar.action.awayNoiseGain, 1e-12);
+        com.rndmodgames.futtoboru.match.ecs.PhysicsParams postwar = adapter.engineFor(at(f, 1965), unwatched).params();
+        assertEquals(EraScoring.POSTWAR_ECS_DIVE_REACH_MIN_M, postwar.action.diveReachMinM, 1e-12);
+        assertEquals(EraScoring.POSTWAR_ECS_DIVE_REACH_MAX_M, postwar.action.diveReachMaxM, 1e-12);
+        assertEquals(EraScoring.POSTWAR_ECS_AWAY_NOISE, postwar.action.awayNoiseGain, 1e-12);
+        assertEquals(EraScoring.POSTWAR_ECS_COVER_M, postwar.ai.coverBehindMinM, 1e-12);
+    }
+
+    private static MatchFixture at(MatchFixture f, int year) {
+        return new MatchFixture(f.matchKey(), f.home(), f.away(), java.time.LocalDateTime.of(year, 10, 1, 15, 0),
+                f.weather(), false, f.homeSheet(), f.awaySheet());
+    }
 }
