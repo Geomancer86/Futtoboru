@@ -118,7 +118,7 @@ public class AuthorityScreenTable extends VisTable {
         // FIX-ARG-WORLD: the bodies of the player's own country (the AAFL for an Argentine club)
         com.rndmodgames.futtoboru.system.data.LivingHistoryData bodies = com.rndmodgames.futtoboru.engine.era.Meetings.data();
         String country = clubCountry(currentGame);
-        for (String body : AuthorityOverview.bodiesFor(bodies, country)) {
+        for (String body : AuthorityOverview.bodiesFor(bodies, country, today)) {
             content.add(bodyRow(body, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
                 .padLeft(pad()).padBottom(UiTheme.space("xs")).row();
         }
@@ -136,7 +136,7 @@ public class AuthorityScreenTable extends VisTable {
 
         // GB-2: the offices he holds; FIX-ARG-WORLD: only in the country of the League committee and the FA council
         if (!com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)
-                && AuthorityOverview.officesInCountry(bodies, country, Council.BODY)) {
+                && AuthorityOverview.officesInCountry(bodies, country, Council.BODY, today)) {
             section(text("gb_offices"));
             VisTable offices = officesCard(today);
             offices.setName(OFFICES_CARD_NAME);
