@@ -143,6 +143,8 @@ class SigningsTests extends BaseTest {
         person.setCurrentClubId(club.getId());
         p.setPerson(person);
         p.setPosition(Position.values()[club.getPlayers().size() % (Position.LEFT_WING.ordinal() + 1)]); // the 2-3-5 places
+        // RG-3a: a current game's man has his hidden ceiling (without one the load derives it: FIX-REDDEV)
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, g.getGameDate().toLocalDate());
         club.getPlayers().add(p);
         PlayerContract c = new PlayerContract(p.getId(), club.getId(), ContractType.PROFESSIONAL);
         c.setId(g.getIdAllocator().nextId());
@@ -165,6 +167,7 @@ class SigningsTests extends BaseTest {
         person.setBirthDate(LocalDateTime.of(1866, 1, 1, 0, 0));
         p.setPerson(person);
         p.setPosition(Position.values()[0]);
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, g.getGameDate().toLocalDate()); // RG-3a
         g.getFreeAgents().add(p);
         return p;
     }

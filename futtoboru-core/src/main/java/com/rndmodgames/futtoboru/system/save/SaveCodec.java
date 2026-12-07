@@ -584,11 +584,6 @@ public final class SaveCodec {
                 // FIX-ECORATE: the pound rate is read on the loaded game's day
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(
                         loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
-                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
-                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
-                // top post gets his title (a current save has them already: the load stays idempotent)
-                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
                 // (a save the day loop kept up to date has none: the load stays idempotent)
                 if (loaded.getSeed() != null && loaded.getGameDate() != null) {
@@ -597,6 +592,14 @@ public final class SaveCodec {
                                     DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()),
                                     com.rndmodgames.futtoboru.engine.season.ClubArrivals.intoGame(loaded)));
                 }
+                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's.
+                // FIX-REDDEV: after the arrivals, so a club the catch-up just took in opens its books on the loaded
+                // day as the save would (before, it kept pounds until the next save opened them on that day)
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
+                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
+                // top post gets his title (a current save has them already: the load stays idempotent); FIX-REDDEV:
+                // after the arrivals too, as the save does
+                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),
