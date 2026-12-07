@@ -143,6 +143,237 @@
       "confidence": "medium",
       "idMatch": "new",
       "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "peter-leigh-1939",
+      "nameAsPrinted": "Peter Leigh",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "barrie-wheatley-1938",
+      "nameAsPrinted": "Barrie Wheatley",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "willie-mailey-1943",
+      "nameAsPrinted": "Willie Mailey",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "mick-gannon-1943",
+      "nameAsPrinted": "Mick Gannon",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "keith-stott-1944",
+      "nameAsPrinted": "Keith Stott",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "dave-whelan-1936",
+      "nameAsPrinted": "Dave Whelan",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "geoff-hickson-1939",
+      "nameAsPrinted": "Geoff Hickson",
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "bill-atkins-1939",
+      "nameAsPrinted": "Bill Atkins",
+      "club": "halifax-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Halifax_Town_A.F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "terry-miles-1937",
+      "nameAsPrinted": "Terry Miles",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "selwyn-whalley-1934",
+      "nameAsPrinted": "Selwyn Whalley",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "mick-cullerton-1948",
+      "nameAsPrinted": "Mick Cullerton",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "tony-richards-1934",
+      "nameAsPrinted": "Tony Richards",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "jackie-mudie-1930",
+      "nameAsPrinted": "Jackie Mudie",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "brian-taylor-1937",
+      "nameAsPrinted": "Brian Taylor",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "jimmy-hill-1935",
+      "nameAsPrinted": "Jimmy Hill",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "jimmy-o-neill-1931",
+      "nameAsPrinted": "Jimmy O'Neill",
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "george-morton-1943",
+      "nameAsPrinted": "George Morton",
+      "club": "rochdale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "reg-jenkins-1938",
+      "nameAsPrinted": "Reg Jenkins",
+      "club": "rochdale",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "roy-chapman-1934",
+      "nameAsPrinted": "Roy Chapman",
+      "club": "lincoln-city",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "john-milner-1942",
+      "nameAsPrinted": "John Milner",
+      "club": "lincoln-city",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "sammy-mcmillan-1941",
+      "nameAsPrinted": "Sammy McMillan",
+      "club": "wrexham",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
     }
   ]
 }
