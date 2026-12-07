@@ -734,7 +734,7 @@ public class CandidatesScreenTable extends VisTable {
         ContractBand band = ContractManager.bandOf(save, currentClub, season);
         int bandMax = band != null && band.getSeasonWageMax() != null ? ContractBand.shillings(band.getSeasonWageMax())
                 : 0;
-        PoolRegion own = CandidatePools.regionOf(currentClub);
+        PoolRegion own = CandidatePools.regionOf(save, currentClub);
         List<Row> out = new ArrayList<>();
         for (Candidate c : men) {
             Player p = c.getPlayer();

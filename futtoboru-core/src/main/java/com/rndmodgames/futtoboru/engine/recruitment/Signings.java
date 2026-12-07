@@ -163,12 +163,12 @@ public final class Signings {
 
     /** 1.0 for a man of the club's region; more for one who must move (and a Scot coming south) */
     static double distance(SaveGame game, Club club, Player p, Wants w) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         Candidate c = Perception.candidateOf(game, p);
         String region = c != null ? c.getRegion() : null;
         if (region == null && p.getPerson() != null && p.getPerson().getPreviousClubId() != null) {
             Club late = game.getClubById(p.getPerson().getPreviousClubId());
-            PoolRegion r = late != null ? CandidatePools.regionOf(late) : null;
+            PoolRegion r = late != null ? CandidatePools.regionOf(game, late) : null;
             region = r != null ? r.dataId() : null;
         }
         if (own != null && own.dataId().equals(region)) {

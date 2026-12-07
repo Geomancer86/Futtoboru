@@ -21,6 +21,8 @@
     "clubs.json",
     "grounds.json",
     "people.json",
+    "recruitment/newspapers.json",
+    "recruitment/pools.json",
     "seasons/1965-66/contracts.json",
     "seasons/1965-66/economy.json",
     "seasons/1965-66/history.json",

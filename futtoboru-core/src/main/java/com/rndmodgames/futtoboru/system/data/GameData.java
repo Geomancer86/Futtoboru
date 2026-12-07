@@ -654,7 +654,8 @@ public class GameData {
                 "strs!", "clubs", "refs:club!", "size", "int!", "monthly", "int!", "sourceKinds", "enums:source_kind!",
                 "originClubs", "refs:origin-club", "localClubs", "strs!", "foreignBorn", "shares:country",
                 "upbringing", "obj:upbringing!", "people", "list:pool_person", "community", "ref:country",
-                "careerCountries", "refs:country", "from", "int", "until", "int", "confidence", "enum:data_confidence!",
+                "careerCountries", "refs:country", "from", "int", "until", "int", "communities", "shares:country",
+                "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper to advertise in, an agent who sells names
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
@@ -3617,6 +3618,9 @@ public class GameData {
             }
             if (v.has("foreignBorn") && sum(v.get("foreignBorn")) >= 1) {
                 report.error(where + ".foreignBorn", "the shares must add up to less than 1");
+            }
+            if (v.has("communities") && sum(v.get("communities")) >= 1) { // ENG65-POOLS
+                report.error(where + ".communities", "the shares must add up to less than 1");
             }
         } else if ("upbringing".equals(specName)) {
             JsonValue c = v.get("chance");

@@ -1,0 +1,258 @@
+[
+  {
+    "id": "manchester-evening-news",
+    "name": "Manchester Evening News",
+    "place": "Manchester",
+    "region": "lancashire-65",
+    "founded": 1868,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Evening_News"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "liverpool-echo",
+    "name": "Liverpool Echo",
+    "place": "Liverpool",
+    "region": "merseyside-65",
+    "founded": 1879,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_Echo"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "yorkshire-evening-post",
+    "name": "Yorkshire Evening Post",
+    "place": "Leeds",
+    "region": "yorkshire-65",
+    "founded": 1890,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yorkshire_Evening_Post"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "birmingham-evening-mail",
+    "name": "Birmingham Evening Mail",
+    "place": "Birmingham",
+    "region": "west-midlands-65",
+    "founded": 1870,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_Mail"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "nottingham-evening-post-65",
+    "name": "Nottingham Evening Post",
+    "place": "Nottingham",
+    "region": "east-midlands-65",
+    "founded": 1878,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Post"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "the-journal-newcastle",
+    "name": "The Journal",
+    "place": "Newcastle",
+    "region": "north-east-65",
+    "founded": 1832,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Journal_(Newcastle_upon_Tyne)"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "evening-standard",
+    "name": "Evening Standard",
+    "place": "London",
+    "region": "london-65",
+    "founded": 1827,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evening_Standard"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "southern-evening-echo",
+    "name": "Southern Evening Echo",
+    "place": "Southampton",
+    "region": "south-east-65",
+    "founded": 1888,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Daily_Echo"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "bristol-evening-post",
+    "name": "Bristol Evening Post",
+    "place": "Bristol",
+    "region": "south-west-65",
+    "founded": 1932,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol_Post"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "eastern-daily-press",
+    "name": "Eastern Daily Press",
+    "place": "Norwich",
+    "region": "east-anglia-65",
+    "founded": 1870,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eastern_Daily_Press"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "south-wales-echo",
+    "name": "South Wales Echo",
+    "place": "Cardiff",
+    "region": "south-wales-65",
+    "founded": 1884,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Wales_Echo"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "daily-post-wales",
+    "name": "Daily Post",
+    "place": "Wrexham",
+    "region": "north-wales-65",
+    "founded": 1855,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daily_Post_(North_Wales)"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "daily-record",
+    "name": "Daily Record",
+    "place": "Glasgow",
+    "region": "west-scotland-65",
+    "founded": 1895,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daily_Record_(Scotland)"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "edinburgh-evening-news",
+    "name": "Edinburgh Evening News",
+    "place": "Edinburgh",
+    "region": "east-scotland-65",
+    "founded": 1873,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh_Evening_News"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "press-and-journal",
+    "name": "The Press and Journal",
+    "place": "Aberdeen",
+    "region": "north-scotland-65",
+    "founded": 1747,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Press_and_Journal"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  },
+  {
+    "id": "belfast-telegraph",
+    "name": "Belfast Telegraph",
+    "place": "Belfast",
+    "region": "northern-ireland-65",
+    "founded": 1870,
+    "costPence": 960,
+    "replies": 4,
+    "replyMinDays": 2,
+    "replyMaxDays": 6,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belfast_Telegraph"
+    ],
+    "notes": "ENG65-POOLS: a paper of the 1960s pool region (its 1888 papers' regions end 1939). Founding year from the source; cost (pence, 1965 money), replies and reply days are placeholders (D30)."
+  }
+]
