@@ -7,3 +7,8 @@ Result: no page read says who founded any of the three, their community, or a fo
 - Belgrano F.C.: en 1891 page "Predecessor of current Belgrano Athletic Club"; en league page hedges "probably a predecessor". No founders/date.
 
 Checked: en/es Wikipedia 1891, en/es Belgrano Athletic, en B&AR railway (no club mention; es railway page 404), en league article, RSSSF arg1891.
+
+## Fold (RP-ARG91F, 2026-12-07)
+- `incoming/RP-ARG91F/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/clubs_founders_RP-ARG91F.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
