@@ -853,7 +853,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             else:
                 missing.append(f"{kind} `{rid}`")
     if missing:
-        raise SystemExit("needed by the season but in neither a pack nor staging: " + ", ".join(missing))
+        raise SystemExit(f"{len(missing)} records needed by the season but in neither a pack nor staging "
+                         f"(first {min(len(missing), MISSING_SHOWN)}): " + ", ".join(missing[:MISSING_SHOWN]))
 
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []
@@ -1098,6 +1099,88 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             "results": sum(len(r) for r in results.values()), "era events": len(era), "dedupe keeps": len(keep)}
 
 
+MISSING_SHOWN = 20
+
+
+def _ids_dropped(old_root: Path, new_root: Path) -> list:
+    """FIX-BUILD-ATOMIC: ids.json is append-only: every number a pack held (ids and retired) must still be there."""
+    lost = []
+    for p in sorted(old_root.iterdir()):
+        old = _read(p / "ids.json") if p.is_dir() else None
+        if not isinstance(old, dict):
+            continue
+        new = _read(new_root / p.name / "ids.json")
+        if not isinstance(new, dict):
+            lost.append(f"{p.name}/ids.json is gone")
+            continue
+        have_ids = new.get("ids") or {}
+        for kind, table in (old.get("ids") or {}).items():
+            for rid, n in (table or {}).items():
+                if (have_ids.get(kind) or {}).get(rid) != n:
+                    lost.append(f"{p.name} {kind} `{rid}` {n}")
+        for kind, lst in (old.get("retired") or {}).items():
+            for rid in (lst or []):
+                if rid not in ((new.get("retired") or {}).get(kind) or []):
+                    lost.append(f"{p.name} retired {kind} `{rid}`")
+    return lost
+
+
+def _same_tree(a: Path, b: Path) -> bool:
+    if a.is_file() or b.is_file():
+        return a.is_file() and b.is_file() and a.read_bytes() == b.read_bytes()
+    fa = {q.relative_to(a).as_posix() for q in a.rglob("*") if q.is_file()}
+    fb = {q.relative_to(b).as_posix() for q in b.rglob("*") if q.is_file()}
+    return fa == fb and all((a / f).read_bytes() == (b / f).read_bytes() for f in fa)
+
+
+def build_atomic(season: str, pack: str, root: Path, staging: Path, **kw) -> dict:
+    """FIX-BUILD-ATOMIC (D31): the whole build runs on a copy of the data root next to it (same drive); the real root is
+    touched only when the build, validate and the append-only ids check all pass, then each changed pack folder (and
+    index.txt) is swapped in by rename, the old one kept until its swap succeeded. Any failure leaves the root as it
+    was, removes the copy and raises SystemExit with the reason."""
+    work = root.parent / f".{root.name}.building"
+    old_dir = root.parent / f".{root.name}.old"
+    for d in (work, old_dir):
+        shutil.rmtree(d, ignore_errors=True)
+    shutil.copytree(root, work)
+    try:
+        try:
+            res = build(season, pack, work, staging, **kw)
+        except KeyError as e:
+            raise SystemExit(f"build failed, nothing changed: missing key {e}")
+        rep = validate.validate(work)
+        if rep.errors:
+            raise SystemExit(f"build failed, nothing changed: {len(rep.errors)} validate errors, first: "
+                             + "; ".join(rep.errors[:5]))
+        lost = _ids_dropped(root, work)
+        if lost:
+            raise SystemExit(f"build failed, nothing changed: ids.json would drop {len(lost)} numbers (append-only), "
+                             f"first: " + "; ".join(lost[:10]))
+        changed = [n for n in sorted({q.name for q in work.iterdir()} | {q.name for q in root.iterdir()})
+                   if not (work / n).exists() or not (root / n).exists()
+                   or not _same_tree(work / n, root / n)]
+        old_dir.mkdir()
+        done = []
+        try:
+            for name in changed:
+                if (root / name).exists():
+                    (root / name).rename(old_dir / name)
+                done.append(name)
+                if (work / name).exists():
+                    (work / name).rename(root / name)
+        except OSError:
+            for name in reversed(done):  # put every swapped entry back as it was
+                if (root / name).exists():
+                    shutil.rmtree(root / name) if (root / name).is_dir() else (root / name).unlink()
+                if (old_dir / name).exists():
+                    (old_dir / name).rename(root / name)
+            raise
+        return res
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+        shutil.rmtree(old_dir, ignore_errors=True)
+
+
 def number_block(taken: list, pack: str | None = None) -> tuple:
     """(first number, size) of a new start pack's ids.json range (ID-SPACE, validate.free_block): its reserved block,
     else the next free block of 10 000 of the pack band (800 000 slab first). Never overlaps `taken` ([a, b] pairs)."""
@@ -1170,7 +1253,7 @@ def main(argv=None) -> int:
         for e in rep.errors[:40]:
             print("ERROR", e)
         return 1 if rep.errors else 0
-    res = build(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
+    res = build_atomic(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
                 evidence=True if a.evidence else None, only_country=a.country, history=not a.no_history)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
     rep = validate.validate(a.root)
