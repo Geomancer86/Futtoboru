@@ -59,9 +59,22 @@ class ContinentalCupsTests {
         Qualification.testRules(null);
     }
 
+    /** The two UEFA cups as CONT-09 plays them: the graph's three entrants only (CONT-11's placeholder field left out). */
     static ContinentalCompetitions data() throws Exception {
+        return ContinentalCompetitions.parse(List.of(withoutField(resource("/gamedata/core/continental/european-cup.json")),
+                withoutField(resource("/gamedata/core/continental/cup-winners-cup.json"))));
+    }
+
+    /** CONT-11: the two UEFA cups as shipped, the placeholder field included. */
+    static ContinentalCompetitions fullData() throws Exception {
         return ContinentalCompetitions.parse(List.of(resource("/gamedata/core/continental/european-cup.json"),
                 resource("/gamedata/core/continental/cup-winners-cup.json")));
+    }
+
+    private static String withoutField(String json) {
+        com.badlogic.gdx.utils.JsonValue v = new com.badlogic.gdx.utils.JsonReader().parse(json);
+        v.remove("field");
+        return v.toJson(com.badlogic.gdx.utils.JsonWriter.OutputType.json);
     }
 
     static String resource(String path) throws Exception {
@@ -84,7 +97,10 @@ class ContinentalCupsTests {
         Club inter = club(game, "internazionale");
         assertNotNull(inter, "the holders, not in the world, join as a foreign entrant named from the history row");
         assertEquals("Internazionale", inter.getName());
-        assertEquals(ContinentalCups.SQUAD.length, inter.getPlayers().size(), "a squad the instant result can play");
+        boolean drawn = ContinentalCups.matches(game, ec).stream()
+                .anyMatch(m -> inter.getId().equals(m.getHomeClubId()) || inter.getId().equals(m.getAwayClubId()));
+        assertEquals(drawn ? ContinentalCups.SQUAD.length : 0, inter.getPlayers().size(),
+                "CONT-11: a squad the instant result can play once drawn against a club of the world, none on a bye");
         assertEquals(List.of(inter.getId(), id(game, "newton-heath"), id(game, "kilmarnock")),
                 ec.getParticipantClubsIds(), "holders, then the English and Scottish champions of 1964-65");
         CompetitionEdition cwc = ContinentalCups.edition(game, "cup-winners-cup", "1965-66");

@@ -172,3 +172,22 @@ def test_tie_blocks_cont09():
     assert any("ties[0].tie" in e and "BOGUS" in e for e in errs)
     assert any("ties[1].tie" in e and "AGGREGATE" in e for e in errs)
     assert any("ties[2].rounds" in e for e in errs)
+
+
+def test_field_and_entries_cont11():
+    """CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries."""
+    field = EC["field"][0]
+    countries = [s["country"] for s in field["slots"]]
+    assert field["from"] == "1965-66" and field["confidence"] == "placeholder" and "{0}" in field["placeholderName"]
+    assert len(countries) == len(set(countries)) and "england" not in countries and "scotland" not in countries
+    assert len(countries) + 3 <= 32  # the graph's three (holders, England, Scotland) and the slots fit five rounds
+    rec = copy.deepcopy(EC)
+    rec["field"] = [{"from": "x", "confidence": "bogus", "placeholderName": "no country", "rating": "high",
+                     "slots": [{"country": "spain"}, {"country": "spain", "seed": 1}], "extra": 1}]
+    rec["editions"][0]["entries"] = ["Real Madrid", {"club": "Reims", "country": "france", "rating": 1600},
+                                     {"country": "italy"}, {"club": "Milan", "pot": 1}]
+    errs, refs = errors(rec)
+    for part in (".field[0].from", ".field[0].confidence", ".field[0].placeholderName", ".field[0].rating",
+                 ".field[0].extra", "slots[1].country", "slots[1].seed", "entries[2]", "entries[3].pot"):
+        assert any(part in e for e in errs), part
+    assert ("country", "france", "core/continental/x.json.editions[0].entries[1].country") in refs
