@@ -105,6 +105,9 @@ public final class CharityCups {
             CharityRecord rec = find(game, def.id(), season);
             LocalDate first = firstRound(year, def.startMonth());
             if (rec == null) {
+                if (beforeCountryJoins(game, def, today)) {
+                    continue; // FIX-COMPANION-SEASON: England's 1964-65 cups are not played in an Argentina 1965 start
+                }
                 if (!today.isBefore(first.minusDays(rules.inviteDays())) && today.plusDays(4).isBefore(first)) {
                     invite(game, rules, def, season, first, today, messages);
                 }
@@ -112,6 +115,33 @@ public final class CharityCups {
                 draw(game, rules, def, rec, root, messages);
             }
         }
+    }
+
+    /** FIX-COMPANION-SEASON: DatabaseLoader reads companion seasons for starts from this year on */
+    private static final int COMPANION_FROM_YEAR = 1946;
+
+    /**
+     * FIX-COMPANION-SEASON: true while the country of the cup's clubs has not yet joined the career (a ticked country
+     * on another calendar joins on its own season's start: England and Scotland on 1 April 1965 in an Argentina 1965
+     * start). Every other career: false.
+     */
+    static boolean beforeCountryJoins(SaveGame game, Def def, LocalDate today) {
+        if (game.getGameStartDate() == null || game.getGameStartDate().getYear() < COMPANION_FROM_YEAR
+                || !today.isBefore(game.getGameStartDate().toLocalDate().plusYears(1))) {
+            return false; // companion seasons are read from 1946 and start within a year of the career
+        }
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        if (db == null) {
+            return false;
+        }
+        for (String dataId : def.clubs()) {
+            Club club = clubByDataId(game, dataId);
+            if (club != null && club.getCountry() != null) {
+                LocalDateTime joins = db.getCompanionJoin(club.getCountry().getDataId());
+                return joins != null && joins.isAfter(game.getGameStartDate()) && today.isBefore(joins.toLocalDate());
+            }
+        }
+        return false;
     }
 
     /** The record of the cup {@code cupDataId} of the season starting {@code season}, or null. */
