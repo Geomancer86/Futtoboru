@@ -1038,6 +1038,19 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
                 packDb::getPersonByDataId);
 
+        // MGR65-DESK (D78): a manager's first week opens with the chairman's letter on the wage budget and the squad
+        try {
+            if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
+                Message chairman = com.rndmodgames.futtoboru.engine.club.ChairmanLetter.letter(currentGame,
+                        currentGame.getCurrentClub(), startRung);
+                if (chairman != null) {
+                    app.getGameEngine().getMessageManager().deliverMessage(chairman);
+                }
+            }
+        } catch (Exception e) {
+            Log.error(Log.UI_MENU, TAG, "ERROR creating the chairman's letter:", e);
+        }
+
         // RG-4 (D75): the regen profile pool starts with the record, one profile of every sourced man (source A)
         com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(currentGame, packDb.getGameData());
         // RG-11: then the archives the career opted into (source C), read from the mod folder once, saved with the pool

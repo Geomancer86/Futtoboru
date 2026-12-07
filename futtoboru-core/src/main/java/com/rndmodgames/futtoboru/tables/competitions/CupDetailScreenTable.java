@@ -199,6 +199,7 @@ public class CupDetailScreenTable extends VisTable {
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_schedule"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<Match> matches = getEditionMatches();
         if (!matches.isEmpty()) {
+            TieRows ties = new TieRows(currentGame, matches, Futtoboru.randomOf(game)); // POL-11
             // Group matches by round
             java.util.Map<Integer, List<Match>> matchesByRound = new java.util.HashMap<>();
             int maxRound = 0;
@@ -259,10 +260,19 @@ public class CupDetailScreenTable extends VisTable {
                     } else {
                         middle = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
                     }
-                    CompetitionUi.fixtureRow(row, teamLabel(match, true, played, Align.right), middle,
-                        teamLabel(match, false, played, Align.left), UiTheme.size("col.wide"), 0f);
+                    Long went = played ? ties.winner(match) : null;
+                    CompetitionUi.fixtureRow(row, teamLabel(match, true, went, Align.right), middle,
+                        teamLabel(match, false, went, Align.left), UiTheme.size("col.wide"), 0f);
 
                     contentTable.add(row).padLeft(pad).padTop(tight).fill(false, false).row();
+                    // POL-11: the tie's aggregate, and how a level tie was settled, under its latest match
+                    String tieLine = ties.line(match);
+                    if (tieLine != null) {
+                        VisLabel tieLabel = CompetitionUi.dim(tieLine);
+                        tieLabel.setName(TIE_LINE_NAME);
+                        tieLabel.setWrap(true);
+                        contentTable.add(tieLabel).width(UiTheme.size("col.wide") * 2f).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+                    }
                 }
             }
         } else {
@@ -299,6 +309,9 @@ public class CupDetailScreenTable extends VisTable {
         contentTable.add().height(UiTheme.space("lg")).row();
 
     }
+
+    /** POL-11: the actor name of a tie's aggregate line under its latest match (tests) */
+    public static final String TIE_LINE_NAME = "cupTieLine";
 
     /** C2-12: the actor name of the sections block (layout tests) */
     public static final String SECTIONS_NAME = "cupSections";
@@ -369,12 +382,12 @@ public class CupDetailScreenTable extends VisTable {
     }
 
     /** a side of a tie: the winner of a played tie in the winner colour, the player's club in the accent */
-    private VisLabel teamLabel(Match match, boolean home, boolean played, int align) {
+    private VisLabel teamLabel(Match match, boolean home, Long went, int align) {
         VisLabel label = new WrapLabel(getTeamNameOrWinner(match, home), align);
         label.setEllipsis(true);
         Long id = home ? match.getHomeClubId() : match.getAwayClubId();
         Club own = currentGame.getCurrentClub();
-        if (played && id != null && id.equals(winnerId(match))) {
+        if (id != null && id.equals(went)) {
             label.setColor(UiTheme.color("state.winner"));
         } else if (id != null && own != null && id.equals(own.getId())) {
             label.setColor(UiTheme.color("accent"));

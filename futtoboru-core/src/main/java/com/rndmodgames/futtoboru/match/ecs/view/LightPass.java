@@ -105,6 +105,15 @@ public final class LightPass extends EntitySystem implements DrawPass {
                 }
             }
         }
+        if (pitch != null && view.floodlit()) { // VIEW-NIGHT: a pool of light on the pitch under each pylon
+            double fade = NightLight.at(view.kickOff(), view.tick() * view.tickSeconds(), view.latitude(),
+                    view.longitude(), true).lampFade();
+            for (int i = 0; i < 4; i++) {
+                lights.add(NightLight.pylonX(i, pitch.halfLength()) * 0.55,
+                        NightLight.pylonY(i, pitch.halfWidth()) * 0.55, NightLight.POOL_REACH_M, NightLight.LAMP_RGB,
+                        NightLight.POOL_INTENSITY * fade, 0.03);
+            }
+        }
         if (particles != null) {
             particles.addLights(lights);
         }

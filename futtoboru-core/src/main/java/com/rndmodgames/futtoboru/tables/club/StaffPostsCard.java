@@ -74,6 +74,7 @@ final class StaffPostsCard {
             }
             body.add(new WrapLabel(text("staff_posts_vacant"))).left().expandX();
             body.row();
+            wrap(body, text(whyKey(post))); // MGR65-DESK: what the empty post costs the club
             TrainerSearch search = TrainerHiring.searchOf(game, club, post);
             if (search == null || search.getAdvertised() == null) {
                 advertise(body, game, club, post, label, owner, refresh, today);
@@ -147,6 +148,11 @@ final class StaffPostsCard {
         });
         body.add(advertise).colspan(2).left();
         body.row();
+    }
+
+    /** MGR65-DESK: the language key of the line saying what an empty post costs ({@code staff_posts_why_chief_scout}) */
+    static String whyKey(String post) {
+        return "staff_posts_why_" + post.replace('-', '_');
     }
 
     private static Person byId(SaveGame game, Long id) {

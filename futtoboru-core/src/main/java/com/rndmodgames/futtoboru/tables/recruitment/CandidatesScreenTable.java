@@ -227,10 +227,14 @@ public class CandidatesScreenTable extends VisTable {
         VisTable filters = controls.filterBar(this::updateDynamicComponents);
         // TRF-11: the Abroad filter swaps the pool for the men of clubs in other countries we may approach
         ListControls.check(filters, ABROAD_KEY, abroad, on -> abroad = on, this::updateDynamicComponents);
+        if (abroad) { // POL-08: off by default, kept with the other filters
+            ListControls.check(filters, WILLING_ONLY_KEY, willingOnly, on -> willingOnly = on,
+                    this::updateDynamicComponents);
+        }
         this.add(filters).left().row();
         if (abroad) {
             VisTable card = AbroadCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
-                    this::updateDynamicComponents);
+                    willingOnly, this::updateDynamicComponents);
             VisScrollPane pane = UiScroll.vertical(card);
             UiFit.open(pane);
             this.add(pane).grow().left().top().row();
@@ -333,6 +337,11 @@ public class CandidatesScreenTable extends VisTable {
     public static final String ABROAD_KEY = "trf11_filter_abroad";
     /** TRF-11: the Abroad filter is on */
     private boolean abroad;
+
+    /** POL-08: the "willing only" filter's key (its check box is named "filter-" + this) */
+    public static final String WILLING_ONLY_KEY = "pol08_filter_willing_only";
+    /** POL-08: the Abroad list leaves out the men whose club would not sell */
+    private boolean willingOnly;
 
     /** TRF-11: turn the Abroad filter on or off (as its check box would) */
     public void showAbroad(boolean on) {
