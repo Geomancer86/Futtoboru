@@ -163,13 +163,24 @@ public class PlayerDetailScreenTable extends VisTable {
         }
 
         // the attributes: two groups a row (technical, physical / mental, goalkeeping)
-        VisTable attributes = new VisTable(true);
-        target = attributes;
+        // FIX-PLAYERPAGE-960: each pair is a SideBySide, so at 960x540 (a ~738 px pane) the second card of a pair
+        // drops under the first instead of the page asking for 858 px
+        VisTable technical = new VisTable(true);
+        VisTable physical = new VisTable(true);
+        VisTable mental = new VisTable(true);
+        VisTable goalkeeping = new VisTable(true);
+        target = technical;
         buildTechnicalAttributesSection();
+        target = physical;
         buildPhysicalAttributesSection();
-        attributes.row();
+        target = mental;
         buildMentalAttributesSection();
+        target = goalkeeping;
         buildGoalkeeperAttributesSection();
+        VisTable attributes = new VisTable(true);
+        attributes.add(new com.rndmodgames.futtoboru.ui.SideBySide(technical, physical, 0f, 0f, false)).left().top().growX();
+        attributes.row();
+        attributes.add(new com.rndmodgames.futtoboru.ui.SideBySide(mental, goalkeeping, 0f, 0f, false)).left().top().growX();
         target = contentTable;
         contentTable.add(attributes).left().top();
     }
@@ -1475,7 +1486,10 @@ public class PlayerDetailScreenTable extends VisTable {
             log.row();
             log.add(new WrapLabel(row.date.format(dateFormatter))).left().width(UiTheme.size("col.number"));
             log.add(matchLink(row.opponent, row.match)).left().width(UiTheme.size("col.club"));
-            log.add(new WrapLabel(row.competition == null ? "" : row.competition)).left().width(UiTheme.size("col.wide"));
+            // FIX-PLAYERPAGE-960: the competition column is the one that gives (it wraps), so the log is 80 px narrower
+            WrapLabel competition = new WrapLabel(row.competition == null ? "" : row.competition);
+            competition.setWrap(true);
+            log.add(competition).left().width(UiTheme.size("col.long"));
             VisLabel result = new WrapLabel(row.result);
             result.setColor(UiTheme.color(row.outcome > 0 ? "state.positive" : row.outcome < 0 ? "state.negative" : "text.secondary"));
             log.add(result).left().width(UiTheme.size("col.score"));
