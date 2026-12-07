@@ -277,6 +277,10 @@ public final class Travel {
         if (!awayTrip(match, neutral) || home == null || away == null || match.getAwayTravelPence() != null) {
             return null;
         }
+        if (AirTravel.applies(rules, match)) { // CONT-13: a continental away leg in the air era is flown (null back)
+            AirTravel.atKickOff(rules, match, home, away, men, now, costMul);
+            return null;
+        }
         String from = away.getStadium() != null ? away.getStadium().getDataId() : null;
         String to = home.getStadium() != null ? home.getStadium().getDataId() : null;
         int season = now != null ? SeasonWindow.yearOf(now, java.time.Month.JULY) : 1888; // ARG-PLAY-2

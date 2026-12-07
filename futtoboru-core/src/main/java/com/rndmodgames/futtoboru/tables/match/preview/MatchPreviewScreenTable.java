@@ -465,6 +465,9 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
         TravelRules rules = TravelRules.of(db != null ? db.getGameData() : null);
+        if (com.rndmodgames.futtoboru.engine.travel.AirTravel.applies(rules, match)) {
+            return; // CONT-13: a flown continental leg is chosen in its travel letter, not by rail plans
+        }
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         int season = day == null ? 1888 : SeasonWindow.yearOf(day, java.time.Month.JULY);
         Travel.Journey journey = Travel.journey(rules, away.getStadium() != null ? away.getStadium().getDataId() : null,

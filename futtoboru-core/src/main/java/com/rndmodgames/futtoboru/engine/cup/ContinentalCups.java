@@ -438,6 +438,7 @@ public final class ContinentalCups {
                 club.getScheduledMatches().add(m);
             }
         }
+        com.rndmodgames.futtoboru.engine.travel.AirTravel.dated(game, m); // CONT-13: the player's travel-choice letter
     }
 
     // ------------------------------------------------------------------------------------------ ties

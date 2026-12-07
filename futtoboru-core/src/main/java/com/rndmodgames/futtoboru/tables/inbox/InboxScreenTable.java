@@ -936,6 +936,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(optIn).left().pad(UiTheme.space("xs")).row();
         }
 
+        // CONT-13: the travel choice before a continental away leg (fly the day before / two days before)
+        VisTable airTravel = AirTravelLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (airTravel != null) {
+            messageDetailTable.add(airTravel).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {
