@@ -8,6 +8,9 @@ import java.time.LocalDateTime;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubExpenses;
+import com.rndmodgames.futtoboru.data.GroundBuilt;
+import com.rndmodgames.futtoboru.data.GroundWork;
+import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules;
@@ -15,6 +18,8 @@ import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.temporal.Climate;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
  * ECO-14 (D73, docs/design/ECONOMY_1965.md section 4 "Floodlit income"): floodlights as a ground work
@@ -120,6 +125,42 @@ public final class Floodlights {
             }
         }
         return sum;
+    }
+
+    /**
+     * FU-FLOODLIT: the club's ground has its lights by the data. A ground record whose {@code floodlights.date} is on
+     * or before {@code day} gets {@link GroundWorks#FLOODLIGHTS} built (committee record and ground record, as a work
+     * the club built on that date), only when the country allows lights on {@code day} (never before the era rule)
+     * and the club has none yet. The same for every club, AI or player (D31).
+     *
+     * @return true when the lights were fitted now
+     */
+    public static boolean fitFromData(Club club, GameData data, LocalDate day) {
+        Stadium ground = club != null ? club.getStadium() : null;
+        if (ground == null || ground.getDataId() == null || data == null || day == null || lit(club)) {
+            return false;
+        }
+        LocalDate from = GroundHistory.floodlitFrom(data.get(GameData.GROUND, ground.getDataId()));
+        if (from == null || from.isAfter(day) || !allowed(club, day) || club.getCommittee() == null) {
+            return false;
+        }
+        LocalDateTime on = from.atStartOfDay();
+        club.getCommittee().getGroundBuilt().add(new GroundWork(GroundWorks.FLOODLIGHTS, on, on, 0, 0));
+        ground.getBuilt().add(new GroundBuilt(GroundWorks.FLOODLIGHTS, null, from.getYear(), 0));
+        return true;
+    }
+
+    /** FU-FLOODLIT: {@link #fitFromData} for every club in the game on {@code day}: the start, or a pack loading. */
+    public static int fitAll(SaveGame game, GameData data, LocalDate day) {
+        int fitted = 0;
+        if (game != null && game.getAllClubs() != null) {
+            for (Club club : game.getAllClubs()) {
+                if (fitFromData(club, data, day)) {
+                    fitted++;
+                }
+            }
+        }
+        return fitted;
     }
 
     /** The band (1..5) of what lights are worth to the club's ground (its capacity): the word and stars of the proposal. */
