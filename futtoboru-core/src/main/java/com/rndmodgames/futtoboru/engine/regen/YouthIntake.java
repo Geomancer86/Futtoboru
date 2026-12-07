@@ -115,9 +115,15 @@ public final class YouthIntake {
         return e != null && year >= e.from() && (!sourcedOnly || e.sourced());
     }
 
-    /** RG-19 will read the New Game switch here; until then placeholder dates are on (Q-P5-5). */
-    static boolean sourcedOnly(SaveGame game) {
-        return false;
+    /** RG-19: the New Game switch (WorldOptions.YOUTH_DATES); placeholder dates are on by default (Q-P5-5). */
+    public static boolean sourcedOnly(SaveGame game) {
+        return WorldOptions.youthSourcedOnly(game);
+    }
+
+    /** RG-19: true when the date that opens this region's intake is a placeholder, not sourced */
+    public static boolean placeholderDate(List<Entry> entries, String regionId) {
+        Entry e = entryFor(entries, regionId);
+        return e != null && !e.sourced();
     }
 
     /** RG-16: true when the region's boys are noted in {@code year} in this game (the era gate, as the intake reads it) */
@@ -172,6 +178,7 @@ public final class YouthIntake {
                 }
                 Boy boy = door.boy(game, region.country(), region.area(), season, now, rng.fork("boy"));
                 if (boy != null) {
+                    boy.setPlaceholderDate(placeholderDate(entries, region.dataId()));
                     game.getBoys().add(boy);
                     noted++;
                 }
@@ -190,6 +197,7 @@ public final class YouthIntake {
                 Boy boy = door.boy(game, region.country(), region.area(), season, now,
                         root.fork("boys:" + year + ":club:" + club.getId() + ":" + n));
                 if (boy != null) {
+                    boy.setPlaceholderDate(placeholderDate(entries, region.dataId()));
                     boy.getFollowedBy().add(club.getId());
                     game.getBoys().add(boy);
                     noted++;

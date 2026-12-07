@@ -877,6 +877,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
         WorldOptions.recordRegens(currentGame, choices.regens(), choices.regenShare()); // RG-7
+        WorldOptions.recordYouthDates(currentGame, choices.regens() && choices.youthSourcedOnly()); // RG-19
         WorldOptions.recordRegenArchives(currentGame, choices.regens() ? choices.regenArchives() : null); // RG-11
         WorldOptions.recordHype(currentGame, choices.hype()); // RG-7b
         WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),

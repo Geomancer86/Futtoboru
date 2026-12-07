@@ -44,7 +44,7 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
                 screen.buildStepNow(NewCareerScreen.WORLD, false);
                 layout(screen, size[0], size[1]);
                 for (String name : new String[] { "regens-choice", "regen-share-dial", "regen-why", "hype-choice",
-                        "hype-why" }) {
+                        "hype-why", "youth-dates-choice", "youth-dates-why" }) {
                     Actor row = screen.stage().getRoot().findActor(name);
                     assertNotNull(row, size[0] + ": " + name);
                     assertTrue(right(row) <= size[0] + 0.5f, size[0] + ": " + name + " ends at " + right(row));
@@ -52,7 +52,8 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
             }
             for (String key : new String[] { "regen_title", "regen_on", "regen_off", "regen_share", "regen_share_few",
                     "regen_share_some", "regen_share_most", "regen_why", "regen_why_off", "regen_window_historical",
-                    "regen_window_living", "regen_window_sandbox", "regen_window_years", "hype_title", "hype_why", "hype_why_off" }) {
+                    "regen_window_living", "regen_window_sandbox", "regen_window_years", "hype_title", "hype_why", "hype_why_off", "rg19_youth_title",
+                    "rg19_youth_placeholder", "rg19_youth_sourced", "rg19_youth_why", "rg19_date_not_sourced" }) {
                 assertFalse(LanguageModLoader.getValue(key).isBlank(), key);
                 assertFalse(LanguageModLoader.getValue(key).equals(key), "key exists: " + key);
             }
@@ -78,7 +79,16 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
             assertEquals(1, hype.selected());
             Label hypeWhy = screen.stage().getRoot().findActor("hype-why");
             assertEquals(LanguageModLoader.getValue("hype_why_off"), hypeWhy.getText().toString());
+            // RG-19: placeholder dates by default, sourced only on pick, greyed while regens are off
+            ShellChoice youth = screen.stage().getRoot().findActor("youth-dates-choice");
+            assertFalse(screen.choices().youthSourcedOnly());
+            assertEquals(0, youth.selected());
+            assertFalse(youth.button(0).isDisabled());
+            screen.pickYouthDates(true);
+            assertTrue(screen.choices().youthSourcedOnly());
+            assertEquals(1, youth.selected());
             screen.pickRegens(false);
+            assertTrue(youth.button(0).isDisabled() && youth.button(1).isDisabled(), "greyed with regens off");
             assertFalse(screen.choices().regens());
             assertEquals(LanguageModLoader.getValue("regen_why_off"), why.getText().toString());
         } finally {

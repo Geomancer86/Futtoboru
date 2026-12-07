@@ -181,6 +181,31 @@ class BoysTabTest extends ScreenHarness {
 
     // ------------------------------------------------------------------------------------------------ the tab
 
+    /** RG-19: a boy whose region's date is a placeholder carries the small note; a sourced one does not; it fits */
+    @Test
+    void aPlaceholderDateBoyShowsTheNoteAndFits() {
+        addBoys(3);
+        save.getBoys().get(0).setPlaceholderDate(true);
+        save.getBoys().get(1).setPlaceholderDate(true);
+        for (float[] size : WINDOWS) {
+            Stage stage = stage();
+            try {
+                CandidatesScreenTable screen = new CandidatesScreenTable(application);
+                screen.setCurrentClub(mine);
+                screen.showBoys(true);
+                screen.updateDynamicComponents();
+                place(stage, size, screen);
+                String where = where("boys tab note", size);
+                List<Actor> notes = named(screen, BoysCard.DATE_NOTE);
+                assertEquals(2, notes.size(), where + ": a note for each placeholder-date boy");
+                assertEquals("(date not sourced)", ((Label) notes.get(0)).getText().toString());
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void theTabFitsFullListAndActionsFollow() {
         addBoys(8);
