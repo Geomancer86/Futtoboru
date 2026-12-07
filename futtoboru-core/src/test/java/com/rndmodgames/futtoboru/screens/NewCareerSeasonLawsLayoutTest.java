@@ -28,7 +28,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 
 /**
  * START65-13, headless: the "laws of the day" line of a 1965-66 season card fits its card width inside the stage at
- * 1280x720 and 960x540 and is not clipped; a 1888 card has none (the 1965 card itself stays hidden from New Game).
+ * 1280x720 and 960x540 and is not clipped; a 1888 card has none (New Game lists the 1965-66 card since START65-UNHIDE).
  */
 class NewCareerSeasonLawsLayoutTest extends BaseTest {
 

@@ -38,8 +38,8 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
- * START65-14 (= RP-36, START_1965): the dry run of the 1965-66 start. A career started by id from the hidden pack (New
- * Game does not list it, Q4 A) as Liverpool's manager advances day by day, every match day played, to the club's first
+ * START65-14 (= RP-36, START_1965): the dry run of the 1965-66 start. A career started by id from the pack (New Game
+ * lists it since START65-UNHIDE) as Liverpool's manager advances day by day, every match day played, to the club's first
  * League match on or after Saturday 21 August 1965, and plays it: once on the instant result, once (same seed) on the
  * ECS engine, the default since D53. Each gives a valid score and a League table that counts it; the world has its 129
  * League clubs and fixtures in all six divisions, and the laws letter (START65-13) and the League Cup opt-in letter
@@ -219,7 +219,7 @@ class NewGame1965HeadlessTest extends BaseTest {
     }
 
     private static void assertWorld(Run r) {
-        assertTrue(r.hidden(), "New Game does not list 1965-66 yet (Q4 A)");
+        assertFalse(r.hidden(), "New Game lists 1965-66 (START65-UNHIDE)");
         assertEquals(129, r.leagueClubs(), "129 League clubs");
         for (String d : DIVISIONS) {
             assertTrue(r.fixturesByDivision().getOrDefault(d, 0) > 0, d + " has fixtures: " + r.fixturesByDivision());

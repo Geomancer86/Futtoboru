@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.system.newgame;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -39,7 +40,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
- * START65-08 (START_1965): a career started from the hidden season-1965-66 pack (by id, New Game does not list it)
+ * START65-08 (START_1965): a career started from the season-1965-66 pack by id (New Game lists it since START65-UNHIDE)
  * builds England's four divisions (22/22/24/24) and Scotland's two (18/19) with the pack's 129 clubs, each in its
  * division, both countries Full (Q1: no digest), the Football League, FA, Scottish League and Scottish FA live with
  * their 1965-66 rules, and the four cups' editions registered.
@@ -214,9 +215,9 @@ class StartSeason1965BuildTests extends BaseTest {
     }
 
     @Test
-    void builtFromTheHiddenPackById() {
+    void builtFromThePackById() {
         assertEquals(SEASON, startSeason);
-        assertTrue(hidden, "New Game does not list 1965-66 yet (Q4 A)");
+        assertFalse(hidden, "New Game lists 1965-66 (START65-UNHIDE)");
     }
 
     @Test

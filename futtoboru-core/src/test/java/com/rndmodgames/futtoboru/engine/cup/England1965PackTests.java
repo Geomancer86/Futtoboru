@@ -73,7 +73,7 @@ class England1965PackTests {
     void thePackLoadsCleanAsAFollowOnSeason() {
         assertEquals("", data.getReport().errorsText(), "the shipped data with the 1965-66 pack is valid");
         assertNotNull(data.get(GameData.SEASON, "1965-66"), "1965-66 is loaded");
-        assertFalse(data.startableSeasons().contains("1965-66"), "not offered at New Game yet (Q4 A: a hidden start)");
+        assertTrue(data.startableSeasons().contains("1965-66"), "offered at New Game (START65-UNHIDE, Q4 A gate met)");
         for (String c : List.of("football-league-fourth", "football-league-cup", "fa-charity-shield")) {
             assertNotNull(data.get(GameData.COMPETITION, c), c);
         }
@@ -146,17 +146,27 @@ class England1965PackTests {
         assertEquals(45, entry.exempt().size());
         assertEquals(0, entry.qualifyingRounds());
 
+        // START65-12: 1965-66 is sourced, the nine real decliners stay out (never the player's club: Liverpool here)
+        List<String> division = participants("football-league-1965-66");
         List<Club> firsts = new ArrayList<>();
         for (long id = 1; id <= 22; id++) {
             Club c = new Club();
             c.setId(id);
+            c.setDataId(division.get((int) id - 1));
             c.setStature(100.0 - id);
             firsts.add(c);
         }
+        assertEquals("liverpool", firsts.get(0).getDataId());
         List<Long> out = s.decliners(firsts, 1L, c -> 1);
-        assertEquals(9, out.size(), "nine First Division clubs stay out (placeholder by stature)");
+        assertEquals(7, out.size(), "the sourced First Division decliners but the player's club: " + out);
         assertFalse(out.contains(1L), "never the player's club");
-        assertTrue(s.decliners(firsts, null, c -> 2).isEmpty(), "only First Division clubs decline");
+        assertEquals(8, s.decliners(firsts, null, c -> 1).size(), "eight sourced decliners in the First Division (Wolves, the ninth, were in the Second)");
+        // later seasons: the placeholder rule, the nine First Division clubs of highest stature
+        CupStructure later = CupStructure.at(1966, "football-league-cup");
+        List<Long> placeholder = later.decliners(firsts, 1L, c -> 1);
+        assertEquals(9, placeholder.size(), "nine First Division clubs stay out (placeholder by stature)");
+        assertFalse(placeholder.contains(1L), "never the player's club");
+        assertTrue(later.decliners(firsts, null, c -> 2).isEmpty(), "only First Division clubs decline");
     }
 
     @Test
