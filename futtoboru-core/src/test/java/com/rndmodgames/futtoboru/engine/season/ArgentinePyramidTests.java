@@ -132,4 +132,13 @@ class ArgentinePyramidTests {
             com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(before, beforeCountries);
         }
     }
+
+    /** ARG65-07: the year-end moves are the game's own only where the links promote without relegating */
+    @Test
+    void onlyThePromotionOnlyPyramidIsGovernedByTheRollCall() {
+        assertEquals(3, PyramidRollCall.governing("argentina-afa", 1965).size()); // A-B, B-C, C-D
+        assertNull(PyramidRollCall.governing("argentina-afa", 1964));
+        assertNull(PyramidRollCall.governing("england-fl", 1965), "England keeps its votes");
+        assertNull(PyramidRollCall.governing(null, 1965));
+    }
 }

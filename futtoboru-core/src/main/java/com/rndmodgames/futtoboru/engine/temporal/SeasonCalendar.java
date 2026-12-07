@@ -252,6 +252,13 @@ public final class SeasonCalendar {
     /** The proper-round Saturdays, earliest first: two weeks apart, from the final back to the first one in February */
     public List<LocalDate> cupSaturdays() {
         List<LocalDate> dates = new ArrayList<>();
+        if (!cup.roundDays.isEmpty()) { // START65-10: the season names its rounds' days
+            for (MonthDay day : cup.roundDays) {
+                dates.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
+            }
+            Collections.sort(dates);
+            return dates;
+        }
         MonthDay from = cup.properFrom;
         LocalDate first = from.atYear(rules.yearIn(from.getMonth(), startYear));
         for (LocalDate d = cupFinal(); !d.isBefore(first); d = d.minusDays(cup.daysBetweenRounds)) {
@@ -374,6 +381,13 @@ public final class SeasonCalendar {
         for (MonthDay day : rules.noLeagueOn) {
             blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
         }
+        if (rules.breakFrom != null) { // ARG65-06: the winter break
+            LocalDate from = rules.breakFrom.atYear(rules.yearIn(rules.breakFrom.getMonth(), startYear));
+            LocalDate to = rules.breakTo.atYear(rules.yearIn(rules.breakTo.getMonth(), startYear));
+            for (LocalDate d = from; !d.isAfter(to); d = d.plusDays(1)) {
+                blocked.add(d);
+            }
+        }
         return blocked;
     }
 
@@ -414,12 +428,41 @@ public final class SeasonCalendar {
             }
         }
 
-        // spread evenly, first and last candidate included
+        // START65-10: the days the season names (holiday and Easter fixtures, a midweek opening) are played whatever
+        // the rhythm; the other match days are spread evenly over the remaining candidates
+        List<LocalDate> fixed = new ArrayList<>();
+        for (MonthDay day : rules.leagueExtraDays) {
+            LocalDate d = day.atYear(rules.yearIn(day.getMonth(), startYear));
+            if (!blocked.contains(d) && !d.isAfter(to) && (notBefore == null || !d.isBefore(notBefore))
+                    && fixed.size() < count) {
+                fixed.add(d);
+            }
+        }
+        if (!fixed.isEmpty()) {
+            candidates.removeAll(fixed);
+            List<LocalDate> chosen = new ArrayList<>(fixed);
+            chosen.addAll(spread(candidates, count - fixed.size()));
+            Collections.sort(chosen);
+            List<LocalDateTime> out = new ArrayList<>();
+            for (LocalDate d : chosen) {
+                out.add(d.atTime(KICK_OFF));
+            }
+            return out;
+        }
         List<LocalDateTime> days = new ArrayList<>();
+        for (LocalDate d : spread(candidates, count)) {
+            days.add(d.atTime(KICK_OFF));
+        }
+        return days;
+    }
+
+    /** {@code count} of the (sorted) candidates, spread evenly, first and last included */
+    private static List<LocalDate> spread(List<LocalDate> candidates, int count) {
+        List<LocalDate> days = new ArrayList<>();
         int n = candidates.size();
         for (int i = 0; i < count; i++) {
             int index = count == 1 ? 0 : (int) Math.round((double) i * (n - 1) / (count - 1));
-            days.add(candidates.get(index).atTime(KICK_OFF));
+            days.add(candidates.get(index));
         }
         return days;
     }

@@ -1,16 +1,12 @@
 {
   "id": "1965-66",
   "name": "1965-66 Season",
-  "description": "The 1965-66 season in England, a follow-on season (C2-18a, D61 L1): the Football League's four divisions (22, 22, 24, 24), the FA Cup, the League Cup (optional entry) and the Charity Shield; Scotland (C2-18b): the Scottish League's two divisions (18, 19), the Scottish Cup and the Scottish League Cup with its sections. Not a New Game start yet; its editions and real results are reference (D17).",
+  "description": "The 1965-66 season: a career may start here (START-89). Its League members, squads and money are the start state; the seasons before it are history.",
   "start": "1965-04-01T04:00:00",
   "sources": [
     "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
     "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
-    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
-    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
-    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
-    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
-    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
   ],
   "countries": [
     "england",
@@ -47,8 +43,7 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
-      ],
-      "notes": "C2-18a: members as the final table prints them (docs/data/league_table_1965-66_*.csv); results in docs/data/results_1965-66_*.csv are undated, so they stay out of results.json (a result needs a day); the tables are in history.json."
+      ]
     },
     {
       "id": "football-league-second-1965-66",
@@ -80,8 +75,7 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
-      ],
-      "notes": "C2-18a: members as the final table prints them (docs/data/league_table_1965-66_*.csv); results in docs/data/results_1965-66_*.csv are undated, so they stay out of results.json (a result needs a day); the tables are in history.json."
+      ]
     },
     {
       "id": "football-league-third-1965-66",
@@ -115,8 +109,7 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
-      ],
-      "notes": "C2-18a: members as the final table prints them (docs/data/league_table_1965-66_*.csv); results in docs/data/results_1965-66_*.csv are undated, so they stay out of results.json (a result needs a day); the tables are in history.json."
+      ]
     },
     {
       "id": "football-league-fourth-1965-66",
@@ -150,8 +143,7 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
-      ],
-      "notes": "C2-18a: members as the final table prints them (docs/data/league_table_1965-66_*.csv); results in docs/data/results_1965-66_*.csv are undated, so they stay out of results.json (a result needs a day); the tables are in history.json."
+      ]
     },
     {
       "id": "fa-cup-1965-66",
@@ -286,7 +278,189 @@
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
       ],
-      "notes": "C2-18a: participants are the 124 clubs of the rounds proper as printed: the 44 First and Second Division clubs (exempt to round 3), the 48 Third and Fourth Division clubs (round 1) and 32 non-League clubs (30 fourth qualifying winners plus Hendon and Barnet, byes to round 1). Exemptions by level are the FA Cup's structure (competitions.json, from 1927-28). Round 1 proper Sat 13 November 1965, round 2 4 December, round 3 22 January 1966; semi-finals Sat 23 April (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park); final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000). Gillingham is `new-brompton`. Rounds and replays in docs/data/facup_1965-66.csv (reference, D17)."
+      "notes": "Participants are the clubs of round 3 proper as printed (Sat 22 January 1966, 32 ties), except the non-league clubs without a club id (Folkestone Town, Altrincham, Corby Town, Bedford Town, Hereford United), listed in RESEARCH.md. Round 1 proper Sat 13 November 1965 (80 clubs). Semi-finals Sat 23 April 1966 (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park). Final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000).",
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 44,
+          "confidence": "placeholder",
+          "notes": "The 64 clubs of round 3 proper were 20 winners of round 2 and 44 entering there (the 22 First and 22 Second Division clubs; the Third and Fourth Division clubs entered at round 1). Derived from the counts in this edition's notes (80 clubs in round 1 proper, 40 ties; 40 in round 2, 20 ties), not stated on a page. Placeholder (D30), START65-03."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+          "docs/data/staging/proposed/formats_C2-18R.json"
+        ],
+        "notes": "Format sourced by C2-18R (docs/data/staging/proposed/formats_C2-18R.json): qualifying rounds Q1-Q4 on 4 Sep, 18 Sep, 2 Oct and 16 Oct 1965; the 44 Division 1 and 2 clubs enter at round 3, the 48 Division 3 and 4 clubs at round 1 (START65-07)."
+      }
+    },
+    {
+      "id": "scottish-league-1965-66",
+      "competition": "scottish-league",
+      "name": "1965-66 Scottish Division One",
+      "participants": [
+        "aberdeen",
+        "celtic",
+        "clyde",
+        "dundee",
+        "dundee-united",
+        "dunfermline-athletic",
+        "falkirk",
+        "hamilton-academical",
+        "heart-of-midlothian",
+        "hibernian",
+        "kilmarnock",
+        "greenock-morton",
+        "motherwell",
+        "partick-thistle",
+        "rangers",
+        "st-johnstone",
+        "st-mirren",
+        "stirling-albion-fc"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
+        "https://www.rsssf.org/tabless/scot66.html"
+      ],
+      "notes": "RP-06: 18 clubs, 34 games each; Celtic champions, Greenock Morton and Hamilton Academical relegated as printed. All 306 staged rows equal the printed results grid and the printed table for every club."
+    },
+    {
+      "id": "scottish-league-second-1965-66",
+      "competition": "scottish-league-second",
+      "name": "1965-66 Scottish Division Two",
+      "participants": [
+        "ayr-united",
+        "airdrieonians",
+        "queen-of-the-south",
+        "east-fife",
+        "raith-rovers",
+        "arbroath",
+        "albion-rovers",
+        "alloa-athletic",
+        "montrose",
+        "cowdenbeath",
+        "berwick-rangers",
+        "dumbarton",
+        "queens-park",
+        "third-lanark",
+        "stranraer-fc",
+        "brechin-city",
+        "east-stirlingshire",
+        "stenhousemuir",
+        "forfar-athletic"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
+        "https://www.rsssf.org/tabless/scot66.html"
+      ],
+      "notes": "RP-06: 19 clubs, 36 games each; Ayr United champions, Ayr United and Airdrieonians promoted. 342 rows from the londonhearts.com club pages; every club equals the RSSSF table. Queen of the South goals differ on Wikipedia (see table_exceptions_RP-06.json)."
+    },
+    {
+      "id": "scottish-cup-1965-66",
+      "competition": "scottish-cup",
+      "name": "1965-66 Scottish Cup",
+      "participants": [
+        "berwick-rangers",
+        "stenhousemuir",
+        "dumbarton",
+        "peebles-rovers-1965",
+        "forfar-athletic",
+        "brechin-city",
+        "gala-fairydean-rovers",
+        "selkirk-1965",
+        "raith-rovers",
+        "inverness-caledonian",
+        "arbroath",
+        "cowdenbeath",
+        "ayr-united",
+        "fraserburgh-1965",
+        "albion-rovers",
+        "east-fife",
+        "elgin-city-fc",
+        "montrose",
+        "glasgow-university-1965",
+        "alloa-athletic",
+        "ross-county",
+        "dundee-united",
+        "falkirk",
+        "st-mirren",
+        "dundee",
+        "east-stirlingshire",
+        "motherwell",
+        "heart-of-midlothian",
+        "clyde",
+        "st-johnstone",
+        "celtic",
+        "stranraer-fc",
+        "dunfermline-athletic",
+        "partick-thistle",
+        "hamilton-academical",
+        "aberdeen",
+        "hibernian",
+        "third-lanark",
+        "greenock-morton",
+        "kilmarnock",
+        "queen-of-the-south",
+        "rangers",
+        "airdrieonians",
+        "stirling-albion-fc",
+        "queens-park"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+      ],
+      "notes": "RP-06: 58 ties incl. replays staged in scottishcup_1965-66.csv; final Rangers 0-0 Celtic (23 April 1966, 126,552), replay Rangers 1-0 Celtic (27 April, 98,202)."
+    },
+    {
+      "id": "scottish-league-cup-1965-66",
+      "competition": "scottish-league-cup",
+      "name": "1965-66 Scottish League Cup",
+      "participants": [
+        "aberdeen",
+        "celtic",
+        "clyde",
+        "dundee",
+        "dundee-united",
+        "dunfermline-athletic",
+        "falkirk",
+        "hamilton-academical",
+        "heart-of-midlothian",
+        "hibernian",
+        "kilmarnock",
+        "greenock-morton",
+        "motherwell",
+        "partick-thistle",
+        "rangers",
+        "st-johnstone",
+        "st-mirren",
+        "stirling-albion-fc",
+        "ayr-united",
+        "airdrieonians",
+        "queen-of-the-south",
+        "east-fife",
+        "raith-rovers",
+        "arbroath",
+        "albion-rovers",
+        "alloa-athletic",
+        "montrose",
+        "cowdenbeath",
+        "berwick-rangers",
+        "dumbarton",
+        "queens-park",
+        "third-lanark",
+        "stranraer-fc",
+        "brechin-city",
+        "east-stirlingshire",
+        "stenhousemuir",
+        "forfar-athletic"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+      ],
+      "notes": "RP-06: nine group sections (Group 9 has five clubs), supplementary round, quarter-finals, semi-finals and final in leaguecup_1965-66.csv (120 matches); every group table equals the printed table."
     },
     {
       "id": "football-league-cup-1965-66",
@@ -395,171 +569,6 @@
         "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
       ],
       "notes": "RP-16a: Manchester United 2-2 Liverpool, Old Trafford, 14 August 1965, 48,502; shield shared as printed. One match in charityshield_1965.csv."
-    },
-    {
-      "id": "scottish-league-1965-66",
-      "competition": "scottish-league",
-      "name": "1965-66 Scottish Division One",
-      "participants": [
-        "aberdeen",
-        "celtic",
-        "clyde",
-        "dundee",
-        "dundee-united",
-        "dunfermline-athletic",
-        "falkirk",
-        "hamilton-academical",
-        "heart-of-midlothian",
-        "hibernian",
-        "kilmarnock",
-        "greenock-morton",
-        "motherwell",
-        "partick-thistle",
-        "rangers",
-        "st-johnstone",
-        "st-mirren",
-        "stirling-albion-fc"
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
-        "https://www.rsssf.org/tabless/scot66.html"
-      ],
-      "notes": "RP-06: 18 clubs, 34 games each; Celtic champions, Greenock Morton and Hamilton Academical relegated as printed. All 306 staged rows equal the printed results grid and the printed table for every club. C2-18b: all 306 results are dated and in results.json; the table in history.json."
-    },
-    {
-      "id": "scottish-league-second-1965-66",
-      "competition": "scottish-league-second",
-      "name": "1965-66 Scottish Division Two",
-      "participants": [
-        "ayr-united",
-        "airdrieonians",
-        "queen-of-the-south",
-        "east-fife",
-        "raith-rovers",
-        "arbroath",
-        "albion-rovers",
-        "alloa-athletic",
-        "montrose",
-        "cowdenbeath",
-        "berwick-rangers",
-        "dumbarton",
-        "queens-park",
-        "third-lanark",
-        "stranraer-fc",
-        "brechin-city",
-        "east-stirlingshire",
-        "stenhousemuir",
-        "forfar-athletic"
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
-        "https://www.rsssf.org/tabless/scot66.html"
-      ],
-      "notes": "RP-06: 19 clubs, 36 games each; Ayr United champions, Ayr United and Airdrieonians promoted. 342 rows from the londonhearts.com club pages; every club equals the RSSSF table. Queen of the South goals differ on Wikipedia (see table_exceptions_RP-06.json). C2-18b: all 342 results are dated and in results.json; the table in history.json."
-    },
-    {
-      "id": "scottish-cup-1965-66",
-      "competition": "scottish-cup",
-      "name": "1965-66 Scottish Cup",
-      "participants": [
-        "berwick-rangers",
-        "stenhousemuir",
-        "dumbarton",
-        "peebles-rovers-1965",
-        "forfar-athletic",
-        "brechin-city",
-        "gala-fairydean-rovers",
-        "selkirk-1965",
-        "raith-rovers",
-        "inverness-caledonian",
-        "arbroath",
-        "cowdenbeath",
-        "ayr-united",
-        "fraserburgh-1965",
-        "albion-rovers",
-        "east-fife",
-        "elgin-city-fc",
-        "montrose",
-        "glasgow-university-1965",
-        "alloa-athletic",
-        "ross-county",
-        "dundee-united",
-        "falkirk",
-        "st-mirren",
-        "dundee",
-        "east-stirlingshire",
-        "motherwell",
-        "heart-of-midlothian",
-        "clyde",
-        "st-johnstone",
-        "celtic",
-        "stranraer-fc",
-        "dunfermline-athletic",
-        "partick-thistle",
-        "hamilton-academical",
-        "aberdeen",
-        "hibernian",
-        "third-lanark",
-        "greenock-morton",
-        "kilmarnock",
-        "queen-of-the-south",
-        "rangers",
-        "airdrieonians",
-        "stirling-albion-fc",
-        "queens-park"
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
-      ],
-      "notes": "RP-06: 58 ties incl. replays staged in scottishcup_1965-66.csv; final Rangers 0-0 Celtic (23 April 1966, 126,552), replay Rangers 1-0 Celtic (27 April, 98,202). C2-18b: participants are the 45 clubs the staged ties print; which clubs entered at which round is not printed (formats_C2-18R gap). 57 of the 58 rows are dated and in results.json; the first preliminary round tie Gala Fairydean Rovers 6-1 Selkirk has no printed date and stays out (a result needs a day)."
-    },
-    {
-      "id": "scottish-league-cup-1965-66",
-      "competition": "scottish-league-cup",
-      "name": "1965-66 Scottish League Cup",
-      "participants": [
-        "aberdeen",
-        "celtic",
-        "clyde",
-        "dundee",
-        "dundee-united",
-        "dunfermline-athletic",
-        "falkirk",
-        "hamilton-academical",
-        "heart-of-midlothian",
-        "hibernian",
-        "kilmarnock",
-        "greenock-morton",
-        "motherwell",
-        "partick-thistle",
-        "rangers",
-        "st-johnstone",
-        "st-mirren",
-        "stirling-albion-fc",
-        "ayr-united",
-        "airdrieonians",
-        "queen-of-the-south",
-        "east-fife",
-        "raith-rovers",
-        "arbroath",
-        "albion-rovers",
-        "alloa-athletic",
-        "montrose",
-        "cowdenbeath",
-        "berwick-rangers",
-        "dumbarton",
-        "queens-park",
-        "third-lanark",
-        "stranraer-fc",
-        "brechin-city",
-        "east-stirlingshire",
-        "stenhousemuir",
-        "forfar-athletic"
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
-      ],
-      "notes": "RP-06: nine group sections (Group 9 has five clubs), supplementary round, quarter-finals, semi-finals and final in leaguecup_1965-66.csv (120 matches); every group table equals the printed table. C2-18b: all 37 League clubs; sections 1-4 the sixteen First Division clubs, Hamilton Academical (5) and Stirling Albion (6) with Second Division clubs, section 9 of five. All 120 matches are dated and in results.json (rounds as printed: Group n, supplementary round, QF, SF, F)."
     }
   ],
   "calendar": {
@@ -569,7 +578,7 @@
         "weekday": "saturday",
         "confidence": "unverified",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
-        "notes": "Not printed on the Wikipedia League page; the opening Saturday (21 August 1965) is from general knowledge and needs a club season page: left unverified."
+        "notes": "START65-10 (RP-37 anchor league_opening_day_div1_div2, medium): Sat 21 August 1965 is the earliest date printed in the staged Division One and Two results; an earlier day cannot be excluded. Used as the opening rule only; the staged results are never read to schedule (D17)."
       },
       "closes": {
         "onOrBefore": "05-07",
@@ -579,11 +588,24 @@
         "notes": "Not printed on the Wikipedia League page; unverified placeholder. Two Manchester City dates are printed on its club season page: 13 November 1965 and 8 January 1966."
       },
       "midweek": "wednesday",
-      "noMatchOn": [],
-      "sources": [
-        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+      "noMatchOn": [
+        "12-25",
+        "12-26"
       ],
-      "notes": "R-808: four divisions on one calendar; dates not printed on the League page."
+      "extraDays": [
+        "12-27",
+        "12-28",
+        "01-01",
+        "04-08",
+        "04-09",
+        "04-11",
+        "04-12"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+        "docs/data/staging/proposed/calendar_anchors_RP-37.json"
+      ],
+      "notes": "R-808: four divisions on one calendar. START65-10 (RP-37 anchors, dates as printed): no League match on 25-26 December (a Saturday and a Sunday); matches on Mon 27, Tue 28 December, Sat 1 January, Good Friday 8 April, Easter Saturday 9, Monday 11 and Tuesday 12 April 1966 (`extraDays`, each played by every division, high confidence). `midweek` stays the Wednesday: Tuesday and Wednesday were the modal midweek days (medium), no printed rule (placeholder, D30). The generated dates are placeholders; the closing Saturday (7 May) is not printed (the last printed dates are 18-19 May, low). Division sizes 22/22/24/24 give 42/42/46/46 games per club."
     },
     "cups": [
       {
@@ -604,6 +626,16 @@
         "drawDaysAfterRound": 2,
         "properFrom": "11-13",
         "daysBetweenRounds": 14,
+        "roundDays": [
+          "11-13",
+          "12-04",
+          "01-22",
+          "02-12",
+          "03-05",
+          "03-26",
+          "04-23",
+          "05-14"
+        ],
         "final": {
           "onOrBefore": "05-14",
           "weekday": "saturday",
@@ -614,39 +646,47 @@
         "sources": [
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
         ],
-        "notes": "Round 1 proper Sat 13 November 1965, round 3 proper Sat 22 January 1966 (replays 24-26 January), semi-finals Sat 23 April 1966."
+        "notes": "Round 1 proper Sat 13 November 1965, round 3 proper Sat 22 January 1966 (replays 24-26 January), semi-finals Sat 23 April 1966. START65-10 (RP-37, high): `roundDays` are the round Saturdays as printed: 13 Nov, 4 Dec, 22 Jan, 12 Feb, 5 Mar, 26 Mar, semi-finals 23 Apr, final 14 May; the League keeps them and the four days after them free for every club (the generator's cup rule)."
       }
     ],
-    "notes": "R-808: four divisions on one calendar. C2-18a: the League Cup and Charity Shield dates are not in the calendar yet (later card); the League Cup's rounds were played on Wednesdays 1 September 1965 to 23 March 1966 (formats_C2-18R)."
+    "rollover": "06-01",
+    "notes": "League Cup not staged: no participants or dates fetched in R-808. START65-10: the season rolls over on 1 June (the League runs to early May, the FA Cup final is 14 May)."
   },
   "countryCalendars": [
     {
       "country": "scotland",
-      "seasonTurns": "06-01",
       "rollover": "06-01",
       "league": {
         "opens": {
-          "onOrAfter": "08-25",
-          "weekday": "wednesday",
-          "confidence": "unverified",
-          "source": "https://www.rsssf.org/tabless/scot66.html",
-          "notes": "The first 1965-66 League round was Wednesday 25 August 1965 (both divisions; docs/data/scottish_results_1965-66*.csv); League Saturdays from 11 September, after the League Cup sections."
+          "onOrAfter": "08-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "docs/data/staging/proposed/calendar_anchors_RP-37.json",
+          "notes": "START65-10: the first printed League day is Wednesday 25 August 1965 (RP-37, medium; in `extraDays`); the Saturday rhythm starts on the 28th (placeholder)."
         },
         "closes": {
           "onOrBefore": "05-07",
           "weekday": "saturday",
           "confidence": "unverified",
-          "source": "https://www.rsssf.org/tabless/scot66.html",
-          "notes": "The last First Division match was Saturday 7 May 1966 (the Second Division ended 30 April)."
+          "source": "docs/data/staging/proposed/calendar_anchors_RP-37.json",
+          "notes": "RP-37 (high): the last printed Division One day is Sat 7 May 1966 (one match); the last full Saturday 30 April."
         },
         "midweek": "wednesday",
-        "sources": [
-          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
-          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
-          "https://www.rsssf.org/tabless/scot66.html"
+        "noMatchOn": [],
+        "extraDays": [
+          "08-25",
+          "12-25",
+          "01-01",
+          "01-03",
+          "04-11",
+          "04-13"
         ],
-        "notes": "C2-18b: Scotland's 1965-66 calendar read off the dated results; turns and rolls over on 1 June as the earlier Scottish seasons (placeholder, D30)."
+        "sources": [
+          "docs/data/staging/proposed/calendar_anchors_RP-37.json"
+        ],
+        "notes": "START65-10: Christmas Day (a Saturday) and 1 January are played (RP-37, high), so no day is barred; extra days: Wed 25 August (opening), Sat 25 December, Sat 1 January, Mon 3 January, Easter Monday 11 April, Wed 13 April 1966. 18 clubs play 34, 19 clubs 36 (one free each round). Generated dates are placeholders (D30)."
       },
+      "notes": "C2-18b: the Scottish League Cup's dates (sections 14 August to 4 September, final 23 October 1965) are not in the calendar yet (later card), as England's League Cup. START65-10 added the League calendar; the season turns on 1 April as England's (the game starts 1 April 1965), rolls over on 1 June.",
       "cups": [
         {
           "competition": "scottish-cup",
@@ -666,6 +706,15 @@
           "drawDaysAfterRound": 2,
           "properFrom": "01-08",
           "daysBetweenRounds": 14,
+          "roundDays": [
+            "01-08",
+            "01-22",
+            "02-05",
+            "02-19",
+            "03-05",
+            "03-26",
+            "04-23"
+          ],
           "final": {
             "onOrBefore": "04-23",
             "weekday": "saturday",
@@ -678,8 +727,111 @@
           ],
           "notes": "C2-18b: real 1965-66 rounds: P1 8 Jan, P2 22 Jan, R1 5 Feb, R2 19-23 Feb, QF 5 Mar, SF 26 Mar, final 23 Apr (dates from the staged ties). The game's dates come from these rules, never from the real fixture list (D17)."
         }
-      ],
-      "notes": "C2-18b: the Scottish League Cup's dates (sections 14 August to 4 September, final 23 October 1965) are not in the calendar yet (later card), as England's League Cup."
+      ]
     }
+  ],
+  "countryTiers": {
+    "england": "T1",
+    "scotland": "T1"
+  },
+  "freeAgents": [
+    "rodney-phillips-1945",
+    "rod-suggett-1945",
+    "dave-hinton-1943",
+    "terry-armstrong-1938",
+    "geoff-gould-1943",
+    "denis-parmenter-1939",
+    "les-jenkins-1942",
+    "terry-newton-1937",
+    "brian-ferguson-1942",
+    "mike-graydon-1944",
+    "alec-hector-1942",
+    "ronald-addison-1934",
+    "jeff-sheppard-1940",
+    "david-cutbush-1937",
+    "brian-storey-1935",
+    "tony-harrison-1938",
+    "mike-parkes-1945",
+    "roger-tambling-1942",
+    "reginald-moore-1945",
+    "frank-saxton-1938",
+    "mike-taylor-1937",
+    "gordon-payne-1937",
+    "peter-lampard-1939",
+    "nobby-evans-1945",
+    "allan-talbut-1937",
+    "roger-tainton-1945",
+    "john-suddick-1938",
+    "larry-clarke-1942",
+    "peter-clements-1941",
+    "tony-jackson-1938",
+    "barry-woodward-1938",
+    "brian-guthrie-1941",
+    "john-bullock-1943",
+    "brian-turnbull-1941",
+    "thomas-knowles-1942",
+    "gary-pratt-1939",
+    "tommy-robson-1938",
+    "keith-radford-1940",
+    "vic-hannigan-1943",
+    "terry-rimmer-1945",
+    "tony-clark-1938",
+    "phil-ross-1938",
+    "gordon-buxton-1939",
+    "brian-keetch-1937",
+    "john-tueart-1943",
+    "terry-branfoot-1946",
+    "alan-smith-1939",
+    "tony-hinton-1939",
+    "fred-mulvaney-1938",
+    "john-hoy-1937",
+    "ronnie-needham-1933",
+    "mike-phillips-1941",
+    "allan-pratt-1939",
+    "joe-hateley-1942",
+    "howard-bruck-1937",
+    "gerry-owen-1938",
+    "john-reaney-1935",
+    "paul-parkin-1938",
+    "john-stainwright-1936",
+    "roly-smith-1938",
+    "denis-noble-1942",
+    "rodney-bannister-1939",
+    "john-hall-1939",
+    "emlyn-drake-1940",
+    "frank-guthrie-1943",
+    "neil-turnbull-1940",
+    "bob-gilliver-1942",
+    "geoff-heath-1942",
+    "frank-boersma-1937",
+    "doug-woodfield-1943",
+    "graham-smith-1939",
+    "roger-blyth-1944",
+    "billy-kinsella-1942",
+    "geoff-blyth-1935",
+    "phil-hindley-1939",
+    "john-lawler-1937",
+    "bobby-evans-1944",
+    "arthur-parkes-1942",
+    "george-mcmahon-1941",
+    "malcolm-krzywicki-1942",
+    "robert-beard-1937",
+    "brian-lynn-1940",
+    "neil-bickle-1940",
+    "keith-callaghan-1940",
+    "emlyn-mcfarland-1937",
+    "billy-sadler-1942",
+    "barry-rioch-1938",
+    "terry-kidd-1940",
+    "jimmy-lloyd-1947",
+    "george-hughes-1943",
+    "mike-pring-1938",
+    "peter-clarke-1939",
+    "roger-dear-1940",
+    "denis-mcneil-1947",
+    "peter-pugh-1945",
+    "fred-greenhoff-1937",
+    "phil-doyle-1940",
+    "ken-evans-1938"
   ]
 }

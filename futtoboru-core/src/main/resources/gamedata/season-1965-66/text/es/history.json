@@ -1,5 +1,45 @@
 {
   "club": {
+    "albion-rovers": {
+      "hook": "El club de Coatbridge formado en 1882 por Albion y Rovers, en la Segunda División de la Liga desde 1903.",
+      "history": [
+        "El Albion Rovers se formó en octubre de 1882 al fusionarse dos equipos de Coatbridge, Albion y Rovers, y jugaba en Meadow Park. Tras perder seis finales de copas locales en sus primeros nueve años ganó las copas benéfica de Larkhall y de Airdrie con ocho dias de diferencia.",
+        "Entró en la Segunda División de la Liga escocesa en 1903 y ganó la Scottish Qualifying Cup de 1913-14 al batir 3-0 al Dundee Hibernian en Tynecastle. Cliftonhill, su hogar posterior, se estrenó con el club el 25 de diciembre de 1919."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ]
+    },
+    "cowdenbeath": {
+      "hook": "Un club minero de Fife que esperó hasta 1905 para entrar en la Liga.",
+      "history": [
+        "El Cowdenbeath fija su origen en 1881, aunque un historiador del club propone 1882. Jugó en North End Park desde 1888 y se pasó a Central Park en 1917.",
+        "Entró en la Segunda División de la Liga escocesa en 1905 y la ganó en 1913-14 y 1914-15 sin ascender."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+      ]
+    },
+    "dunfermline-athletic": {
+      "hook": "Un club de Fife nacido de una disputa en el club de cricket de la ciudad: los Pars.",
+      "history": [
+        "El Dunfermline Athletic se fundó el 2 de junio de 1885 tras una disputa de socios que separó a un grupo del Dunfermline Cricket Club. Juega en East End Park desde el principio, en un campo algo más al oeste del actual.",
+        "Se hizo profesional en 1899 y entró en la Segunda División de la Liga en 1912-13. Sus camisetas fueron granates hasta 1901, azules hasta 1909 y de rayas blancas y negras después."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+      ]
+    },
+    "elgin-city-fc": {
+      "hook": "Un club de Moray formado en 1893 que llegó a los cuartos de la Copa de Escocia en 1968 desde la Highland League.",
+      "history": [
+        "El Elgin City actual se formó el 10 de agosto de 1893 por la fusión del Rovers (1887) y el Vale of Lossie (1888); la página recoge además dos equipos Elgin City anteriores, de corta vida, de 1879 y de 1884-87. Juega en el Borough Briggs, con capacidad para 4.520 personas, desde 1921.",
+        "El Elgin City ganó catorce veces la Highland League, de 1931-32 a 1989-90, y en 1968 llegó a los cuartos de final de la Copa de Escocia, lo más lejos que ha llegado un club de la Highland League. La página dice que obtuvo el estatus de liga en 2000. En 2016 fue segundo en la League Two pero perdió por 5-1 en el global la eliminatoria de ascenso ante el Clyde."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+      ]
+    },
     "hereford-united": {
       "hook": "Los Bulls de Edgar Street, club de la Liga de 1972 a 2012, liquidado en 2014.",
       "history": [
@@ -8,6 +48,16 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+      ]
+    },
+    "inverness-caledonian": {
+      "hook": "Los grandes de la Highland League en Telford Street, una mitad del actual Caledonian Thistle.",
+      "history": [
+        "El Inverness Caledonian se fundó en 1885 y jugó en Telford Street Park, junto al canal Caledonian. Fue socio fundador de la Highland League en 1893 y ganó su primer título en 1895-96.",
+        "Ganó 18 títulos en total, el último en 1987-88, y se fusionó con el Inverness Thistle en 1994."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
       ]
     },
     "ipswich-town": {
@@ -28,6 +78,36 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+      ]
+    },
+    "st-johnstone": {
+      "hook": "Los Saints de Perth, que jugaban en South Inch y entraron en la Liga en 1911.",
+      "history": [
+        "El St Johnstone nació de un club de críquet cuyos socios daban patadas a un balón en South Inch en el otoño de 1884; una reunión dirigida por John Colborn a comienzos de 1885 lo convirtió en club de fútbol y el primer partido fue ese febrero. Jugo en los Recreation Grounds junto a South Inch hasta mudarse a Muirton Park en 1924.",
+        "Fue elegido para la Segunda División de 1911-12 en lugar del Port Glasgow Athletic y acabó quinto en su primera temporada. La Scottish Consolation Cup de 1910-11 y 1913-14 fueron sus únicos títulos antes de los años veinte."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+      ]
+    },
+    "stirling-albion-fc": {
+      "hook": "Un club de Stirling formado en 1945 que ganó cuatro veces la segunda categoría escocesa.",
+      "history": [
+        "El Stirling Albion se fundó en 1945 después de que el King's Park, el club anterior de la ciudad, no sobreviviera a la guerra; el nombre Albion se eligió en una reunión de aficionados. Jugó en el Annfield Stadium hasta 1992 y desde 1993 está en el Forthbank Stadium, con capacidad para 3.808 personas.",
+        "El club ganó la segunda categoría escocesa en 1952-53, 1957-58, 1960-61 y 1964-65, estableció un récord de la Copa de Escocia con un 20-0 al Selkirk en 1984 y en 1966 fue el primer equipo británico en jugar en Japón. Es propiedad de un fideicomiso de aficionados desde 2010 y ganó la final de ascenso de la League One en 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
+      ]
+    },
+    "stranraer-fc": {
+      "hook": "Los Blues de Stair Park, ganadores de la Challenge Cup en 1996.",
+      "history": [
+        "El Stranraer se fundó en 1870 y juega en Stair Park, inaugurado en 1907. Se le apoda The Blues.",
+        "El club ganó la Segunda División escocesa en 1993-94 y 1997-98, la Tercera en 2003-04 y la Challenge Cup en 1996. Fue 5.º de 10 en la League Two en 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stranraer_F.C."
       ]
     },
     "york-city": {
