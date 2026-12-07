@@ -33,6 +33,7 @@ era.penaltyVote
 era.expansion
 era.minutes
 era.announce
+era.clubFolds
 era.levy
 injuries.recover
 injuries.influenza

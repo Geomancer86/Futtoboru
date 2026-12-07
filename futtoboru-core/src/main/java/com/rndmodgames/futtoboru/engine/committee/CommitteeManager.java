@@ -806,6 +806,28 @@ public final class CommitteeManager {
     }
 
     /**
+     * ER66-08: the player's club is gone (or he would not save it): his tenure ends exactly as a dismissal does (posts
+     * vacated, a job seeker, the sacking on his record); no committee letter, the caller sends its own.
+     */
+    public static void endTenure(SaveGame game, Club club, LocalDateTime today, ClubStaffManager staff) {
+        ClubCommittee c = club.getCommittee();
+        Person me = game.getOwner();
+        if (me != null && c != null && me.getId() != null && me.getId().equals(c.getSecretaryId())) {
+            dismiss(game, club, c, today, true, staff, me, null);
+            return;
+        }
+        if (me == null || !club.getId().equals(me.getCurrentClubId())) {
+            return;
+        }
+        // no committee book names him (an early save): the same exit, by his own post
+        com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club);
+        if (staff != null) {
+            staff.vacatePostsOf(club, me);
+        }
+        me.setCurrentClubId(null);
+    }
+
+    /**
      * The secretary leaves the club: every post he holds there is vacant and he is out of work, a candidate for other
      * clubs (the player a job seeker). An AI club's secretary post is filled again the next day ({@code StaffRoles}); a
      * vacant job-market post (an old save's manager) goes to the job market.
@@ -827,6 +849,9 @@ public final class CommitteeManager {
                 }
             }
         }
+        if (ours) {
+            com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02 (before he leaves: the record asks whose club it is)
+        }
         if (secretary != null && club.getId().equals(secretary.getCurrentClubId())) {
             secretary.setCurrentClubId(null);
         }
@@ -834,9 +859,6 @@ public final class CommitteeManager {
             c.getDismissedIds().add(c.getSecretaryId());
         }
         SecretaryFame.dismissed(secretary, seasonOf(game, today)); // CAREER-01/02
-        if (ours) {
-            com.rndmodgames.futtoboru.engine.records.Career.dismissed(game, club); // AN-02
-        }
         Log.info(Log.ENGINE_JOBS, "CommitteeManager", "The committee of " + club.getName() + " dismissed "
                 + (secretary != null ? fullName(secretary) : c.getSecretaryId()) + " (confidence "
                 + c.getConfidence() + ")");

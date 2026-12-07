@@ -924,6 +924,13 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(handover).left().growX().pad(UiTheme.space("xs")).row();
         }
 
+        // ER66-08: the creditors' letter when the player's club faces the winding-up (Pay the price / Let it go)
+        VisTable rescue = ClubRescueActions.of(currentGame, ((Futtoboru) game).getGameEngine().era(), message,
+                ((Futtoboru) game).getClubStaffManager(), () -> displayMessageDetail(message));
+        if (rescue != null) {
+            messageDetailTable.add(rescue).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // MGR-12: a comision directiva's election (the opposition's strength; the margin, confidence, why, paper)
         VisTable election = ComisionElectionCard.of(currentGame, message);
         if (election != null) {

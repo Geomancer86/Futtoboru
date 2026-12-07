@@ -151,6 +151,7 @@ ERA_PRESSURES = {"injuries", "scoring", "crowd-safety", "solvency", "wages", "le
 ERA_CONFIDENCE = {"verified", "unverified", "disputed", "placeholder"}  # placeholder: a gameplay step (D30)
 ERA_CERTAINTY = {"day", "month", "year", "season"}
 ERA_OPS = {"set", "scale", "add"}
+ERA_CLUB_OPS = {"club.dissolved"}  # ER66-08
 ERA_CATEGORIES = {"AUTHORITY", "LEAGUE", "SYSTEM"}
 ERA_PRIORITIES = {"LOW", "NORMAL", "HIGH"}
 # E-02 atmosphere era gate table (docs/design/MATCH_ERA_ATMOSPHERE.md 1.2-1.4): gamedata/<pack>/era/atmosphere.json
@@ -239,7 +240,7 @@ def detail_word(value):
 COUNTRY_CALENDARS = {"AM", "SJ", "CY"}
 ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
          "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
-         "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_category": ERA_CATEGORIES,
+         "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_club_op": ERA_CLUB_OPS, "era_category": ERA_CATEGORIES,
          "era_priority": ERA_PRIORITIES, "confidence": CONFIDENCE, "occupation_category": OCCUPATION_CATEGORIES, "competition_type": COMPETITION_TYPES,
          "position": POSITIONS, "position_source": POSITION_SOURCES, "data_confidence": DATA_CONFIDENCE,
          "rule_kind": RULE_KINDS, "rule_body": RULE_BODIES, "applies_to": APPLIES_TO, "wage_type": WAGE_TYPES,
@@ -290,7 +291,9 @@ SPECS = {
                   "sources": ("strs", True), "notes": ("str", False),
                   "activation": ("enum:era_activation", False), "earliest": ("any", False),
                   "pressure": ("any", False), "coded": ("bool", False), "affordability": ("str", False),
-                  "power": ("str", False)},
+                  "power": ("str", False), "clubOps": ("list:era_club_op", False)},
+    "era_club_op": {"op": ("enum:era_club_op", True), "club": ("ref:club", True), "rescue": ("obj:era_rescue", False)},
+    "era_rescue": {"letter": ("str", True), "cost": ("num", True)},
     "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
@@ -4010,6 +4013,13 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
                 rep.error(ew, "a coded votable (V) event needs a `pressure`")
             for r in ev.get("requires") or []:
                 pending_requires.append((ew, eid, r))
+            # ER66-08: club ops (club.dissolved): the rescue letter is a date before the event's effective day
+            for j, co in enumerate(ev.get("clubOps") or []):
+                r = co.get("rescue") if isinstance(co, dict) else None
+                if isinstance(r, dict) and isinstance(ev.get("effective"), str):
+                    ld, ed = parse_date(r.get("letter")), parse_date(ev["effective"])
+                    if ld is None or ed is None or not ld < ed:
+                        rep.error(f"{ew}.clubOps[{j}].rescue.letter", "must be a date before the event's effective day")
             # effects
             for j, ef in enumerate(ev.get("effects") or []):
                 fw = f"{ew}.effects[{j}]"

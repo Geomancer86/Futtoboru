@@ -41,8 +41,8 @@ public final class EraEventScheduler {
         List<Message> out = new ArrayList<>();
         LocalDate start = game.getGameStartDate() == null ? null : game.getGameStartDate().toLocalDate();
         for (EraProfile.Event e : era.announcedBetween(previousDay, today)) {
-            if (game.getAnnouncedEraEvents().contains(e.id())) {
-                continue;
+            if (game.getAnnouncedEraEvents().contains(e.id()) || !e.clubOps().isEmpty()) {
+                continue; // ER66-08: a club op tells its own news ({@link ClubDissolution})
             }
             game.getAnnouncedEraEvents().add(e.id());
             if (start != null && e.announced().isBefore(start)) {
