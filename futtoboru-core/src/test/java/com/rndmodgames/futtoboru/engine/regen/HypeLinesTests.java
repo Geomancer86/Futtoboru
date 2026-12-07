@@ -202,6 +202,7 @@ class HypeLinesTests extends BaseTest {
         for (long man = 100; man < 140; man++) {
             HypeClaim c = claim(g, man, HypeClaim.BY_PRESS, 0.65, 0.75, 0.85);
             Player p = man(man, "Lad" + man);
+            g.getAllClubs().get(0).getPlayers().add(p); // RG-18: a man in no club is read as a boy at school
             String a = HypeLines.line(g, c, HypeLines.Event.RAISED, p, TEXT, "The Athletic News", true);
             String b = HypeLines.line(g, c, HypeLines.Event.RAISED, p, TEXT, "The Athletic News", true);
             assertEquals(a, b, "the same claim, the same words");

@@ -95,6 +95,13 @@ public final class BoysCard {
         status.setColor(UiTheme.color(Boy.NONE.equals(b.getStatus()) ? "text.muted" : "text.secondary"));
         row.add(status).left().colspan(2).row();
 
+        // RG-18: the talk about him that our club can hear, as on a man's page (the stored claims only)
+        VisTable talk = new VisTable(true);
+        com.rndmodgames.futtoboru.tables.player.HypeCard.add(talk, save, b.getPlayer());
+        if (talk.hasChildren()) {
+            row.add(talk).left().growX().colspan(2).row();
+        }
+
         VisTextButton eye = button(EYE_BUTTON, "rg16_eye", !Boy.NONE.equals(b.getStatus()),
                 () -> BoyWatch.keepAnEye(club, b), refresh);
         VisTextButton letter = button(LETTER_BUTTON, "rg16_letter", Boy.WRITTEN.equals(b.getStatus()),

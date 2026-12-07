@@ -224,6 +224,45 @@ class BoysTabTest extends ScreenHarness {
         assertNull(screen.findActor(BoysCard.ROOT), "the candidates tab shows the pools");
     }
 
+    /** RG-18: a stored claim about a boy shows on his card as the man page shows it (the voice, the likeness, word + stars) */
+    @Test
+    void aHypedBoysCardShowsHisClaimAndFits() {
+        addBoys(3);
+        Boy hyped = save.getBoys().get(0);
+        com.rndmodgames.futtoboru.data.HypeClaim c = new com.rndmodgames.futtoboru.data.HypeClaim();
+        c.setSubject(hyped.getId());
+        c.setKind(com.rndmodgames.futtoboru.data.HypeClaim.NEXT);
+        c.setComparedTo("A:1");
+        c.setComparedLabel("Goodall");
+        c.setBy("paper:england");
+        c.setByKind(com.rndmodgames.futtoboru.data.HypeClaim.BY_PRESS);
+        c.setDate(MAY_1905.toLocalDate());
+        c.setSeason(1904);
+        c.setLo(0.65);
+        c.setSize(0.75);
+        c.setHi(0.85);
+        c.setConfidence(0.5);
+        save.getHypeClaims().add(c);
+        for (float[] size : WINDOWS) {
+            Stage stage = stage();
+            try {
+                CandidatesScreenTable screen = new CandidatesScreenTable(application);
+                screen.setCurrentClub(mine);
+                screen.showBoys(true);
+                screen.updateDynamicComponents();
+                place(stage, size, screen);
+                String where = where("boys tab with a claim", size);
+                List<Actor> lines = named(screen, com.rndmodgames.futtoboru.tables.player.HypeCard.LINE);
+                assertEquals(1, lines.size(), where + ": one claim line, for the hyped boy only");
+                assertTrue(((Label) lines.get(0)).getText().toString().contains("Goodall"), where);
+                assertFalse(((Label) lines.get(0)).getText().toString().contains("hype_"), where + ": a bundle key");
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     @Test
     void theEmptyStatesFit() {
         for (float[] size : WINDOWS) {

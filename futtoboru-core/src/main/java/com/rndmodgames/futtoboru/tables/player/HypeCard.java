@@ -22,14 +22,14 @@ import com.rndmodgames.localization.LanguageModLoader;
  * said it (the voice named), "the next {label}", and the size as a word with its stars by that voice (D46, never a
  * number). Claims of other clubs' staff are not heard; nothing when the World's press hype is off or nobody talks.
  */
-final class HypeCard {
+public final class HypeCard {
 
-    static final String LINE = "hype-claim";
+    public static final String LINE = "hype-claim";
 
     private HypeCard() {
     }
 
-    static void add(VisTable infoTable, SaveGame save, Player man) {
+    public static void add(VisTable infoTable, SaveGame save, Player man) {
         if (save == null || man == null || man.getId() == null || !Hype.enabled(save)) {
             return;
         }
