@@ -90,3 +90,87 @@ def test_output_shape_and_determinism():
     assert a["params"]["K"] in cs.K_GRID
     div1 = max((c for c in clubs if c["league"] == "England Division 1"), key=lambda c: c["rating"])
     assert div1["percentile_league"] == 100.0
+
+
+# ---- ARG65-01: Argentina 1965 ----
+
+def _write(tmp, stem, header, rows):
+    (tmp / f"{stem}.csv").write_text("\n".join([header] + rows) + "\n", encoding="utf-8")
+
+
+def _arg_fixture(tmp_path, monkeypatch):
+    monkeypatch.setattr(cs, "DATA", tmp_path)
+    monkeypatch.setattr(cs, "tune", lambda rows: (20, 50, 0.2))  # no English data in the fixture
+    rh = "date,home_id,away_id,home_goals,away_goals"
+    th = "season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source"
+    _write(tmp_path, "results_1965_argentina", rh,
+           ["1965-04-01,a1,a2,3,0", "1965-04-08,a2,a1,0,1", "1965-04-15,a1,a2,,",  # third: suspended, no score
+            "1965-04-22,a2,a1,1,1"])
+    _write(tmp_path, "results_1965_argentina-b", rh, ["1965-04-01,b1,b2,1,0", ",b2,b1,0,0"])
+    for stem, rows in {
+        "league_table_1965_argentina": [("a1", 9, 1), ("a2", 1, 9)],
+        "league_table_1965_argentina-b": [("b1", 4, 1), ("b2", 1, 4)],
+        "league_table_1965_argentina-c": [("c1", 6, 2), ("c2", 2, 6), ("c3", 4, 4)],
+        "league_table_1965_argentina-d": [("d1", 5, 1), ("d2", 1, 5)]}.items():
+        _write(tmp_path, stem, th, [f"1965,{i + 1},{c},10,0,0,0,{gf},{ga},0,," for i, (c, gf, ga) in enumerate(rows)])
+    _write(tmp_path, "copalibertadores_1965", "round,home_id,away_id,home_goals,away_goals",
+           ["G1,a1,x,2,0", "G1,x,a1,0,1"])
+
+
+def test_argentina_levels_methods_and_table_only_path(tmp_path, monkeypatch):
+    _arg_fixture(tmp_path, monkeypatch)
+    d = cs.build_argentina("1965")
+    by = {c["club"]: c for c in d["clubs"]}
+    assert {c: by[c]["method"] for c in by} == {"a1": "results", "a2": "results", "b1": "results", "b2": "results",
+                                                "c1": "table", "c2": "table", "c3": "table",
+                                                "d1": "table", "d2": "table"}
+    assert by["a1"]["games"] == 3 and by["a1"]["rating"] > by["a2"]["rating"]  # the unscored match is skipped
+    assert by["c1"]["rating"] > by["c3"]["rating"] > by["c2"]["rating"]
+    assert by["c1"]["sources"] == ["docs/data/league_table_1965_argentina-c.csv"]
+    assert [g["kind"] for g in d["params"]["division_gaps"]] == ["placeholder"] * 3  # too few movers
+    levels = [by[k]["rating"] for k in ("a1", "b1", "c1", "d1")]
+    assert levels == sorted(levels, reverse=True)
+    assert d["params"]["country_offset"]["kind"] == "placeholder"  # 2 ties < MIN_ANCHOR_TIES
+
+
+def test_argentina_placeholder_rows_for_unlisted_d_clubs(tmp_path, monkeypatch):
+    _arg_fixture(tmp_path, monkeypatch)
+    d = cs.build_argentina("1965", ["d9", "d1"])  # d1 already has a table row
+    by = {c["club"]: c for c in d["clubs"]}
+    assert by["d9"]["method"] == "placeholder" and by["d1"]["method"] == "table"
+    assert by["d9"]["rating"] == d["params"]["d_placeholder_rating"] < min(
+        c["rating"] for c in d["clubs"] if c["league"] == "argentine-primera-d" and c["method"] == "table")
+    assert by["d9"]["league"] == "argentine-primera-d" and by["d9"]["games"] == 0
+    assert d == cs.build_argentina("1965", ["d9", "d1"])
+
+
+def test_argentina_real_1965_shape_and_england_unchanged():
+    d = cs.build_argentina("1965")
+    n = {}
+    for c in d["clubs"]:
+        n[(c["league"], c["method"])] = n.get((c["league"], c["method"]), 0) + 1
+    assert n == {("argentine-primera-division", "results"): 18, ("argentine-primera-b", "results"): 23,
+                 ("argentine-primera-c", "table"): 18, ("argentine-primera-d", "table"): 8,
+                 ("argentine-primera-d", "placeholder"): 13}
+    assert d == cs.build_argentina("1965")
+    eng = cs.build("1965-66")  # START65-01 output pinned: the Argentina mode must not move it
+    assert (len(eng["clubs"]), eng["clubs"][0]["club"], eng["clubs"][0]["rating"],
+            eng["clubs"][-1]["club"], eng["clubs"][-1]["rating"]) == (129, "liverpool", 1705.8, "lincoln-city", 1273.2)
+    assert eng["params"]["country_offset"]["england"]["offset"] == 90.0
+    assert eng["params"]["country_offset"]["scotland"]["offset"] == -10.0
+
+
+def test_every_1965_edition_participant_has_a_row():
+    parts = cs.edition_participants("1965")
+    assert {k: len(v) for k, v in parts.items()} == {"argentine-primera-division": 18, "argentine-primera-b": 23,
+                                                     "argentine-primera-c": 18, "argentine-primera-d": 21}
+    d = cs.build_argentina("1965")
+    by = {(c["league"], c["club"]): c for c in d["clubs"]}
+    for league, plist in parts.items():
+        for club in plist:
+            assert (league, club) in by, (league, club)
+    assert len(d["clubs"]) == 80 == len(by)
+    floor = d["params"]["d_placeholder_rating"]
+    ph = [c for c in d["clubs"] if c["method"] == "placeholder"]
+    assert len(ph) == 13 and all(c["rating"] == floor and c["games"] == 0 for c in ph)
+    assert floor < min(c["rating"] for c in d["clubs"] if c["league"] == "argentine-primera-d" and c["method"] == "table")

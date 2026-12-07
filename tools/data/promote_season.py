@@ -395,7 +395,7 @@ def _generate(core: Path, season: str, added: set, res: Result, squad_target: in
         crec = clubs.get(sq.get("club")) or {}
         country = crec.get("country", "england")
         try:
-            firsts, lasts = fill_squad.name_pool(country) if need else ([], [])
+            firsts, lasts = fill_squad.name_pool(country, int(season[:4])) if need else ([], [])
         except SystemExit:
             need = 0
         reuse = [p for p in shipped.get(sq.get("club"), []) if p["id"] not in (sq.get("players") or [])][:need]

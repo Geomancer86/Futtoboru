@@ -1,0 +1,156 @@
+[
+  {
+    "country": "slovakia",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 4,
+        "firstNames": {
+          "Kamil": 1,
+          "Martin": 1,
+          "Stanislav": 1,
+          "Zdeno": 1
+        },
+        "lastNames": {
+          "Petráš": 1,
+          "Varga": 1,
+          "Čontofalský": 1,
+          "Štrba": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 21,
+        "firstNames": {
+          "Ján": 3,
+          "Marek": 3,
+          "Martin": 3,
+          "Dušan": 2,
+          "Erik": 1,
+          "Filip": 1,
+          "Juraj": 1,
+          "Kamil": 1,
+          "Kornel": 1,
+          "Miroslav": 1,
+          "Peter": 1,
+          "Radoslav": 1,
+          "Róbert": 1,
+          "Stanislav": 1
+        },
+        "lastNames": {
+          "Dúbravka": 1,
+          "Hamšík": 1,
+          "Hološko": 1,
+          "Jakubko": 1,
+          "Jendrišek": 1,
+          "Kopúnek": 1,
+          "Kozák": 1,
+          "Kuciak": 1,
+          "Kucka": 1,
+          "Mucha": 1,
+          "Pekarík": 1,
+          "Perniš": 1,
+          "Saláta": 1,
+          "Sapara": 1,
+          "Stoch": 1,
+          "Vittek": 1,
+          "Zabavník": 1,
+          "Čech": 1,
+          "Ďurica": 1,
+          "Šesták": 1,
+          "Škrtel": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 9,
+        "firstNames": {
+          "Albert": 1,
+          "Denis": 1,
+          "Dominik": 1,
+          "Dávid": 1,
+          "Erik": 1,
+          "Filip": 1,
+          "Ivan": 1,
+          "Milan": 1,
+          "Stanislav": 1
+        },
+        "lastNames": {
+          "Greif": 1,
+          "Hancko": 1,
+          "Kiss": 1,
+          "Lobotka": 1,
+          "Prekop": 1,
+          "Rusnák": 1,
+          "Schranz": 1,
+          "Vavro": 1,
+          "Škriniar": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 5,
+        "firstNames": {
+          "Adam": 1,
+          "Dominik": 1,
+          "Leo": 1,
+          "Mário": 1,
+          "Tomáš": 1
+        },
+        "lastNames": {
+          "Sauer": 2,
+          "Javorček": 1,
+          "Obert": 1,
+          "Suslov": 1
+        }
+      }
+    ],
+    "barred": [
+      "Adam Obert",
+      "Albert Rusnák",
+      "Denis Vavro",
+      "Dominik Greif",
+      "Dominik Javorček",
+      "Dušan Kuciak",
+      "Dušan Perniš",
+      "Dávid Hancko",
+      "Erik Jendrišek",
+      "Erik Prekop",
+      "Filip Hološko",
+      "Filip Kiss",
+      "Ivan Schranz",
+      "Juraj Kucka",
+      "Ján Kozák",
+      "Ján Mucha",
+      "Ján Ďurica",
+      "Kamil Kopúnek",
+      "Kamil Čontofalský",
+      "Kornel Saláta",
+      "Leo Sauer",
+      "Marek Hamšík",
+      "Marek Sapara",
+      "Marek Čech",
+      "Martin Dúbravka",
+      "Martin Jakubko",
+      "Martin Petráš",
+      "Martin Škrtel",
+      "Milan Škriniar",
+      "Miroslav Stoch",
+      "Mário Sauer",
+      "Peter Pekarík",
+      "Radoslav Zabavník",
+      "Róbert Vittek",
+      "Stanislav Lobotka",
+      "Stanislav Varga",
+      "Stanislav Šesták",
+      "Tomáš Suslov",
+      "Zdeno Štrba"
+    ]
+  }
+]

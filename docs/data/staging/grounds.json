@@ -27935,5 +27935,725 @@
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
     "notes": "Generated ground for forfar-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "argentinos-juniors-ground",
+    "name": "Argentinos Juniors ground",
+    "capacity": 31500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for argentinos-juniors 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "banfield-athletic-club-ground",
+    "name": "Banfield ground",
+    "capacity": 53000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for banfield-athletic-club 1965 (ARG65-03, D30): capacity 53000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "boca-juniors-ground",
+    "name": "Boca Juniors ground",
+    "capacity": 61500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "chacarita-juniors-ground",
+    "name": "Chacarita Juniors ground",
+    "capacity": 28000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for chacarita-juniors 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-atlanta-ground",
+    "name": "Atlanta ground",
+    "capacity": 32000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-atlanta 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-huracan-ground",
+    "name": "Huracan ground",
+    "capacity": 52000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-huracan 1965 (ARG65-03, D30): capacity 52000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-independiente-ground",
+    "name": "Independiente ground",
+    "capacity": 63000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-independiente 1965 (ARG65-03, D30): capacity 63000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-lanus-ground",
+    "name": "Lanús ground",
+    "capacity": 29500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-lanus 1965 (ARG65-03, D30): capacity 29500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "estudiantes-la-plata-ground",
+    "name": "Estudiantes (La Plata) ground",
+    "capacity": 61500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for estudiantes-la-plata 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "ferro-carril-oeste-ground",
+    "name": "Ferro Carril Oeste ground",
+    "capacity": 57000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for ferro-carril-oeste 1965 (ARG65-03, D30): capacity 57000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "gimnasia-y-esgrima-la-plata-ground",
+    "name": "Gimnasia y Esgrima La Plata ground",
+    "capacity": 35000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "newells-old-boys-ground",
+    "name": "Newell's Old Boys ground",
+    "capacity": 48000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for newells-old-boys 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "platense-ground",
+    "name": "Platense ground",
+    "capacity": 49000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for platense 1965 (ARG65-03, D30): capacity 49000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "racing-club-avellaneda-ground",
+    "name": "Racing Club ground",
+    "capacity": 48000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for racing-club-avellaneda 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "river-plate-buenos-aires-ground",
+    "name": "River Plate ground",
+    "capacity": 60500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for river-plate-buenos-aires 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "rosario-central-ground",
+    "name": "Rosario Central ground",
+    "capacity": 60500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for rosario-central 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "san-lorenzo-de-almagro-ground",
+    "name": "San Lorenzo ground",
+    "capacity": 59000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for san-lorenzo-de-almagro 1965 (ARG65-03, D30): capacity 59000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "velez-sarsfield-ground",
+    "name": "Vélez Sarsfield ground",
+    "capacity": 55000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for velez-sarsfield 1965 (ARG65-03, D30): capacity 55000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "all-boys-ground",
+    "name": "All Boys ground",
+    "capacity": 61000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for all-boys 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-almagro-ground",
+    "name": "Almagro ground",
+    "capacity": 36500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-almagro 1965 (ARG65-03, D30): capacity 36500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "argentino-de-quilmes-ground",
+    "name": "Argentino de Quilmes ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for argentino-de-quilmes 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "arsenal-de-sarandi-ground",
+    "name": "Arsenal ground",
+    "capacity": 35500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for arsenal-de-sarandi 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "central-cordoba-rosario-ground",
+    "name": "Central Córdoba (Rosario) ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for central-cordoba-rosario 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "colon-santa-fe-ground",
+    "name": "Colón (Santa Fe) ground",
+    "capacity": 61000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for colon-santa-fe 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-defensores-de-belgrano-ground",
+    "name": "Defensores de Belgrano ground",
+    "capacity": 36500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-defensores-de-belgrano 1965 (ARG65-03, D30): capacity 36500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-espanol-buenos-aires-ground",
+    "name": "Deportivo Español ground",
+    "capacity": 34000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-espanol-buenos-aires 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-deportivo-moron-ground",
+    "name": "Deportivo Morón ground",
+    "capacity": 50500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-deportivo-moron 1965 (ARG65-03, D30): capacity 50500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "sportivo-dock-sud-ground",
+    "name": "Sportivo Dock Sud ground",
+    "capacity": 16000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for sportivo-dock-sud 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-el-porvenir-ground",
+    "name": "El Porvenir ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-el-porvenir 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "excursionistas-buenos-aires-ground",
+    "name": "Excursionistas ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for excursionistas-buenos-aires 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-italiano-buenos-aires-ground",
+    "name": "Deportivo Italiano ground",
+    "capacity": 16500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-italiano-buenos-aires 1965 (ARG65-03, D30): capacity 16500 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-los-andes-ground",
+    "name": "Los Andes ground",
+    "capacity": 59500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-los-andes 1965 (ARG65-03, D30): capacity 59500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "nueva-chicago-ground",
+    "name": "Nueva Chicago ground",
+    "capacity": 34000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for nueva-chicago 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "quilmes-cricket-club-ground",
+    "name": "Quilmes Cricket Club ground",
+    "capacity": 51500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for quilmes-cricket-club 1965 (ARG65-03, D30): capacity 51500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-san-telmo-ground",
+    "name": "San Telmo ground",
+    "capacity": 35500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-san-telmo 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-sarmiento-junin-ground",
+    "name": "Sarmiento (Junín) ground",
+    "capacity": 28000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-sarmiento-junin 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "talleres-remedios-de-escalada-ground",
+    "name": "Talleres (RdE) ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for talleres-remedios-de-escalada 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-temperley-ground",
+    "name": "Temperley ground",
+    "capacity": 34500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-temperley 1965 (ARG65-03, D30): capacity 34500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-tigre-ground",
+    "name": "Tigre ground",
+    "capacity": 13500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-tigre 1965 (ARG65-03, D30): capacity 13500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-union-santa-fe-ground",
+    "name": "Unión de Santa Fe ground",
+    "capacity": 29000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-union-santa-fe 1965 (ARG65-03, D30): capacity 29000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "villa-dalmine-ground",
+    "name": "Villa Dálmine ground",
+    "capacity": 35000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for villa-dalmine 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-almirante-brown-ground",
+    "name": "Almirante Brown ground",
+    "capacity": 33500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-almirante-brown 1965 (ARG65-03, D30): capacity 33500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "estudiantes-buenos-aires-ground",
+    "name": "Estudiantes (Buenos Aires) ground",
+    "capacity": 48500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for estudiantes-buenos-aires 1965 (ARG65-03, D30): capacity 48500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-colegiales-argentina-ground",
+    "name": "Colegiales ground",
+    "capacity": 30500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-colegiales-argentina 1965 (ARG65-03, D30): capacity 30500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "fenix-buenos-aires-1965-ground",
+    "name": "Fénix ground",
+    "capacity": 32000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for fenix-buenos-aires-1965 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "lujan-1965-ground",
+    "name": "Luján ground",
+    "capacity": 34000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for lujan-1965 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "liniers-1965-ground",
+    "name": "Liniers ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for liniers-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "leandro-n-alem-1965-ground",
+    "name": "Leandro N. Alem ground",
+    "capacity": 31500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for leandro-n-alem-1965 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "defensores-de-cambaceres-1965-ground",
+    "name": "Defensores de Cambaceres ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for defensores-de-cambaceres-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "arsenal-de-llavallol-1965-ground",
+    "name": "Arsenal de Llavallol ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for arsenal-de-llavallol-1965 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "flandria-1965-ground",
+    "name": "Flandria ground",
+    "capacity": 15000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for flandria-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-riestra-ground",
+    "name": "Deportivo Riestra ground",
+    "capacity": 16000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-riestra 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "comunicaciones-buenos-aires-1965-ground",
+    "name": "Comunicaciones ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for comunicaciones-buenos-aires-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "sacachispas-1965-ground",
+    "name": "Sacachispas ground",
+    "capacity": 15500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for sacachispas-1965 1965 (ARG65-03, D30): capacity 15500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "barracas-central-ground",
+    "name": "Barracas Central ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for barracas-central 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "jj-urquiza-1965-ground",
+    "name": "J.J. Urquiza ground",
+    "capacity": 15000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for jj-urquiza-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "brown-de-adrogue-1965-ground",
+    "name": "Brown de Adrogué ground",
+    "capacity": 13500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for brown-de-adrogue-1965 1965 (ARG65-03, D30): capacity 13500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "porteno-ac-1965-ground",
+    "name": "Porteño AC ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for porteno-ac-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "sportivo-palermo-villa-lynch-1965-ground",
+    "name": "Sportivo Palermo ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for sportivo-palermo-villa-lynch-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "9-de-julio-merlo-1965-ground",
+    "name": "9 de Julio ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for 9-de-julio-merlo-1965 1965 (ARG65-03, D30): capacity 7000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-acassuso-ground",
+    "name": "Acassuso ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-acassuso 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "atlas-buenos-aires-1965-ground",
+    "name": "Atlas ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for atlas-buenos-aires-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "central-argentino-san-martin-1965-ground",
+    "name": "Central Argentino ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for central-argentino-san-martin-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "centro-espanol-villa-sarmiento-1965-ground",
+    "name": "Centro Español ground",
+    "capacity": 17000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for centro-espanol-villa-sarmiento-1965 1965 (ARG65-03, D30): capacity 17000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "defensores-de-almagro-1965-ground",
+    "name": "Defensores de Almagro ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for defensores-de-almagro-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "defensores-de-corrientes-1965-ground",
+    "name": "Defensores de Corrientes ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for defensores-de-corrientes-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-paraguayo-1965-ground",
+    "name": "Deportivo Paraguayo ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-paraguayo-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-ferrocarril-midland-ground",
+    "name": "Ferrocarril Midland ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-ferrocarril-midland 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "general-lamadrid-1965-ground",
+    "name": "General Lamadrid ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for general-lamadrid-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "general-mitre-sarandi-1965-ground",
+    "name": "General Mitre ground",
+    "capacity": 54500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for general-mitre-sarandi-1965 1965 (ARG65-03, D30): capacity 54500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "general-san-martin-avellaneda-1965-ground",
+    "name": "General San Martín ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "ituzaingo-1965-ground",
+    "name": "Ituzaingó ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for ituzaingo-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-de-bernal-1965-ground",
+    "name": "Juventud de Bernal ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for juventud-de-bernal-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-unida-san-miguel-1965-ground",
+    "name": "Juventud Unida ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): capacity 7000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "la-paternal-1965-ground",
+    "name": "La Paternal ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for la-paternal-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "luz-y-fuerza-villa-udaondo-1965-ground",
+    "name": "Luz y Fuerza ground",
+    "capacity": 16500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-03, D30): capacity 16500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "macabi-buenos-aires-1965-ground",
+    "name": "Macabi ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for macabi-buenos-aires-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "pirana-buenos-aires-1965-ground",
+    "name": "Piraña ground",
+    "capacity": 16000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for pirana-buenos-aires-1965 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-tristan-suarez-ground",
+    "name": "Tristán Suárez ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-tristan-suarez 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "victoriano-arenas-1965-ground",
+    "name": "Victoriano Arenas ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for victoriano-arenas-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   }
 ]

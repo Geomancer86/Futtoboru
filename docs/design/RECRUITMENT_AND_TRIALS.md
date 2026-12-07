@@ -154,6 +154,25 @@ event list.
   beat Brown by two yards; Jones shot well but wants pace") from the same events.
 - The human can still **see** a moment (replay from seed, D24) from the report.
 
+### 5.4b Built so far and the next cards (BOOK3PRO, 2026-12-06)
+Built (R-06, R-06b, ENG-NVN): drills (sprint, shooting, dribbling duel, heading, keeper trial) on a trial day for one man,
+booked from Candidates/Shortlist, trainer's letter, watch or replay in `SceneWatchView`, knowledge through
+`ObservationAccumulator`, AI clubs hold a trial day before an offer (`TrialDays.aiDay`). Not built: a trial day never
+uses `PRACTICE_GAME` or `TRIAL_MATCH` (`TrialDays.drillsFor` lists drills only, and `scenes()` gives those two types
+the trialist alone), every scene plays on `UniformPitch` DRY, and the sourced August public trial (R§2.1, R§2.3) has no
+path. Cards (each <= 45 min; `match/ecs/**` and the viewer stay WORKSTATION's):
+- **TS-01 practice game:** the trial day offers "drills" or "a practice game" (our men and the trialist, small sides,
+  evening, `Lineup.small`); `scenes()` builds both sides for `PRACTICE_GAME`; AI `aiDay` picks by the man's position
+  (forwards and halves a game, keepers drills). Knowledge and letter as today. Sonnet.
+- **TS-02a August trial match:** in August (the club's practice-match weeks) the secretary can call a First XI v
+  Reserves `TRIAL_MATCH` at our ground with up to four trialists in the Reserves; the day is booked like a friendly;
+  every trialist gains exposure. AI clubs hold one in August too (D31). Opus.
+- **TS-02b gate and press:** from 1889 a seeded paying crowd (calibrated to 3,000-5,000 and about £19, placeholder D30)
+  into the gate book; before 1889 a free crowd; the weekly paper judges each trialist in a line (words, D46). Sonnet.
+- **TS-03 the ground:** scenes play on the trial ground's own pitch (`engine/grounds/GroundPitches`, the day's
+  weather, `Turf`), a hired field on a plain pitch with no gate. Sonnet.
+- Viewer side for WORKSTATION (R-06c): trialist labels and the camera for an 11 v 11 trial match.
+
 ### 5.5 Interface contract for WORKSTATION (no BOOK3PRO edits to `match/ecs/**`)
 What gameplay needs from the engine and viewer lanes. Names are proposals; WORKSTATION owns the shape.
 1. **Scene entry point** in `match.ecs`: `SceneInput` → `SceneResult`, headless and seeded like `EcsMatchEngine`:
