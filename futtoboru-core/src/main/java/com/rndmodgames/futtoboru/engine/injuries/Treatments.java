@@ -53,8 +53,37 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class Treatments {
 
-    /** The three treatments. */
-    public enum Option { REST, DOCTOR, PLAY }
+    /**
+     * The treatments. The first three are the 1888 ones and keep their names in saves; the later two are the 1946-on
+     * additions (FIX-TREAT65). Which of them a club is offered on a day, and in which words, is the data of
+     * {@code health/treatments.json} ({@link TreatmentOptions}).
+     */
+    public enum Option {
+        REST, DOCTOR, PLAY,
+        /** A cortisone injection: plays on like {@link #PLAY}, with the risk of it giving way. */
+        CORTISONE,
+        /** A cartilage operation: works like {@link #DOCTOR} (a fee, other days out, a chance it goes wrong). */
+        OPERATION;
+
+        /** @return the way this option works: REST, DOCTOR (a fee and other days) or PLAY (no days off, may give way) */
+        public Option behaviour() {
+            return switch (this) {
+                case CORTISONE -> PLAY;
+                case OPERATION -> DOCTOR;
+                default -> this;
+            };
+        }
+
+        /** @return the option saved under that name, or REST when the name is not one (an old or damaged save) */
+        public static Option ofSaved(String name) {
+            for (Option o : values()) {
+                if (o.name().equals(name)) {
+                    return o;
+                }
+            }
+            return REST;
+        }
+    }
 
     /** The choice of a man no longer at his club when the treatment is settled. */
     public static final String VOID = "VOID";
@@ -142,15 +171,77 @@ public final class Treatments {
         return VicesTuning.num("treatments", key, fallback);
     }
 
+    /** @return the day the treatment's era follows: the day he was hurt */
+    static LocalDate dayOf(Treatment t) {
+        return t != null && t.getHurtOn() != null ? t.getHurtOn().toLocalDate() : null;
+    }
+
+    /** @return the options a man hurt like this may be given, in letter order (the era's set, the injury's filter) */
+    public static List<Option> options(Treatment t) {
+        InjuryKind kind = t.getKindEnum();
+        int base = t.getBaseDays() != null ? t.getBaseDays() : 0;
+        boolean knee = isKnee(t);
+        List<Option> out = new ArrayList<>();
+        for (TreatmentOptions.Spec s : TreatmentOptions.on(dayOf(t))) {
+            if (s.offeredFor(kind, knee, base) && !out.contains(s.option())) {
+                out.add(s.option());
+            }
+        }
+        if (out.isEmpty()) {
+            out.add(Option.REST);
+        }
+        return out;
+    }
+
+    /** @return the options of that day, whatever the injury (the era's set) */
+    public static List<Option> options(LocalDate day) {
+        List<Option> out = new ArrayList<>();
+        for (TreatmentOptions.Spec s : TreatmentOptions.on(day)) {
+            if (!out.contains(s.option())) {
+                out.add(s.option());
+            }
+        }
+        return out;
+    }
+
+    /**
+     * @return true when his injury is a knee: a quarter of the men who are out at all, by the digits of the draw taken
+     *         when he was hurt (placeholder, D30: no injury site is kept); a knock never is
+     */
+    public static boolean isKnee(Treatment t) {
+        if (t == null || t.getLuck() == null || t.getKindEnum() == InjuryKind.KNOCK) {
+            return false;
+        }
+        return (int) (t.getLuck() * 10000) % 4 == 0;
+    }
+
+    /** @return the era's words and numbers of {@code option} for this man */
+    static TreatmentOptions.Spec spec(Treatment t, Option option) {
+        return TreatmentOptions.specFor(option, dayOf(t));
+    }
+
     public static Effect effect(Treatment t, Option option) {
         int base = t.getBaseDays() != null ? t.getBaseDays() : 0;
         InjuryKind kind = t.getKindEnum();
-        return switch (option) {
-            case DOCTOR -> new Effect(option, Math.max(1, (int) Math.round(base * tunedNum("doctor-days-share", DOCTOR_DAYS_SHARE))),
-                    Shortlists.pounds(doctorFeePence(kind)), tunedNum("doctor-wrong-chance", DOCTOR_WRONG_CHANCE),
-                    Math.max(base + 1, (int) Math.round(base * tunedNum("doctor-wrong-share", DOCTOR_WRONG_SHARE))));
-            case PLAY -> new Effect(option, 0, BigDecimal.ZERO, playRisk(kind),
-                    Math.max(base + 1, (int) Math.round(base * tunedNum("play-worse-share", PLAY_WORSE_SHARE))));
+        TreatmentOptions.Spec spec = spec(t, option);
+        return switch (option.behaviour()) {
+            case DOCTOR -> {
+                double share = spec.daysShare() != null ? spec.daysShare() : tunedNum("doctor-days-share", DOCTOR_DAYS_SHARE);
+                double wrongShare = spec.wrongShare() != null ? spec.wrongShare()
+                        : tunedNum("doctor-wrong-share", DOCTOR_WRONG_SHARE);
+                Integer fee = spec.feePence().get(kind);
+                yield new Effect(option, Math.max(1, (int) Math.round(base * share)),
+                        Shortlists.pounds(fee != null ? fee : doctorFeePence(kind)),
+                        spec.wrongChance() != null ? spec.wrongChance() : tunedNum("doctor-wrong-chance", DOCTOR_WRONG_CHANCE),
+                        Math.max(base + 1, (int) Math.round(base * wrongShare)));
+            }
+            case PLAY -> {
+                Double risk = spec.risk().get(kind);
+                double wrongShare = spec.wrongShare() != null ? spec.wrongShare()
+                        : tunedNum("play-worse-share", PLAY_WORSE_SHARE);
+                yield new Effect(option, 0, BigDecimal.ZERO, risk != null ? risk : playRisk(kind),
+                        Math.max(base + 1, (int) Math.round(base * wrongShare)));
+            }
             default -> new Effect(option, base, BigDecimal.ZERO, 0, base);
         };
     }
@@ -200,20 +291,25 @@ public final class Treatments {
         return LanguageModLoader.format("treat_weeks", (int) Math.round(days / 7.0));
     }
 
-    /** @return the bundle key of the option's name */
+    /** @return the bundle key of the option's 1888 name (see {@link #nameKey(Treatment, Option)} for the era's) */
     public static String nameKey(Option o) {
-        return "treat_option_" + o.name().toLowerCase(java.util.Locale.ROOT);
+        return TreatmentOptions.specFor(o, LocalDate.of(1888, 10, 1)).nameKey();
+    }
+
+    /** @return the bundle key of the option's name in the era this man was hurt in */
+    public static String nameKey(Treatment t, Option o) {
+        return spec(t, o).nameKey();
     }
 
     /** @return the option's "why" line for this man: what it gains and what it risks, with his numbers */
     public static String whyLine(Treatment t, Option o) {
         Effect e = effect(t, o);
-        return switch (o) {
-            case DOCTOR -> LanguageModLoader.format("treat_why_line_doctor", daysText(e.days()),
+        String key = spec(t, o).whyKey();
+        return switch (o.behaviour()) {
+            case DOCTOR -> LanguageModLoader.format(key, daysText(e.days()), daysText(e.wrongDays()));
+            case PLAY -> LanguageModLoader.format(key, tuned("play-breaks-after-days", PLAY_BREAKS_AFTER_DAYS),
                     daysText(e.wrongDays()));
-            case PLAY -> LanguageModLoader.format("treat_why_line_play", tuned("play-breaks-after-days", PLAY_BREAKS_AFTER_DAYS),
-                    daysText(e.wrongDays()));
-            default -> LanguageModLoader.format("treat_why_line_rest", daysText(e.days()));
+            default -> LanguageModLoader.format(key, daysText(e.days()));
         };
     }
 
@@ -251,17 +347,32 @@ public final class Treatments {
         if (!oneOfTheEleven(club, p)) {
             return new Advice(Option.REST, "treat_why_not_eleven");
         }
-        if (left >= tuned("doctor-min-days", DOCTOR_MIN_DAYS)) {
+        List<Option> offered = options(t);
+        Option surgeon = firstOf(offered, Option.OPERATION, Option.DOCTOR);
+        if (left >= tuned("doctor-min-days", DOCTOR_MIN_DAYS) && surgeon != null) {
             BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
-            BigDecimal fee = effect(t, Option.DOCTOR).cost();
+            BigDecimal fee = effect(t, surgeon).cost();
             return balance.compareTo(fee.multiply(BigDecimal.valueOf(tuned("afford-times", AFFORD_TIMES)))) >= 0
-                    ? new Advice(Option.DOCTOR, "treat_why_doctor_eleven")
+                    ? new Advice(surgeon, "treat_why_doctor_eleven")
                     : new Advice(Option.REST, "treat_why_cannot_afford");
         }
-        if (left <= tuned("play-max-days", PLAY_MAX_DAYS) && effect(t, Option.PLAY).risk() <= tunedNum("play-max-risk", PLAY_MAX_RISK)) {
-            return new Advice(Option.PLAY, "treat_why_play_short");
+        Option playOn = firstOf(offered, Option.CORTISONE, Option.PLAY);
+        if (playOn != null && left <= tuned("play-max-days", PLAY_MAX_DAYS)
+                && effect(t, playOn).risk() <= tunedNum("play-max-risk", PLAY_MAX_RISK)) {
+            return new Advice(playOn, "treat_why_play_short");
         }
-        return new Advice(Option.REST, "treat_why_rest");
+        String rest = spec(t, Option.REST).whyRestKey();
+        return new Advice(Option.REST, rest != null ? rest : "treat_why_rest");
+    }
+
+    /** @return the first of {@code wanted} that is offered, or null */
+    private static Option firstOf(List<Option> offered, Option... wanted) {
+        for (Option o : wanted) {
+            if (offered.contains(o)) {
+                return o;
+            }
+        }
+        return null;
     }
 
     // ------------------------------------------------------------------------------------------------ opening
@@ -332,7 +443,7 @@ public final class Treatments {
         boolean wrong = luck < e.risk();
         t.setWentWrong(wrong);
         LocalDate hurt = t.getHurtOn().toLocalDate();
-        switch (option) {
+        switch (option.behaviour()) {
             case DOCTOR -> {
                 book(club, e.cost(), today);
                 t.setCost(e.cost());
@@ -368,7 +479,7 @@ public final class Treatments {
             messages.deliverMessage(letter(InjuryManager.MSG_TREATMENT,
                     LanguageModLoader.format("treat_committee_title", InjuryManager.nameOf(p)),
                     LanguageModLoader.format("treat_committee_text", InjuryManager.nameOf(p),
-                            LanguageModLoader.getValue(nameKey(option)),
+                            LanguageModLoader.getValue(nameKey(t, option)),
                             LanguageModLoader.getValue(committeeWhy)),
                     today));
         }
@@ -377,7 +488,7 @@ public final class Treatments {
 
     /** @return the days out the match record should say for an AI club's man settled at once (0 when played through) */
     static int recordDays(Treatment t) {
-        return Option.PLAY.name().equals(t.getChoice()) ? 0 : t.getFinalDays() != null ? t.getFinalDays() : 0;
+        return Option.ofSaved(t.getChoice()).behaviour() == Option.PLAY ? 0 : t.getFinalDays() != null ? t.getFinalDays() : 0;
     }
 
     private static void setRecordDays(Club club, Treatment t, int days) {
@@ -467,7 +578,7 @@ public final class Treatments {
         if (club == null || p == null || kind == null) {
             return;
         }
-        int days = effect(t, Option.PLAY).wrongDays();
+        int days = effect(t, Option.ofSaved(t.getChoice())).wrongDays();
         t.setFinalDays(days);
         PlayerInjury now = p.getInjury();
         if (now == null || now.getUntil() == null || now.getUntil().toLocalDate().isBefore(day.plusDays(days))) {
@@ -528,17 +639,19 @@ public final class Treatments {
         if (VOID.equals(t.getChoice())) {
             return LanguageModLoader.format("treat_done_void", name);
         }
-        Option o = Option.valueOf(t.getChoice());
+        Option o = Option.ofSaved(t.getChoice());
+        TreatmentOptions.Spec spec = spec(t, o);
         String who = LanguageModLoader.getValue(t.isByCommittee() ? "treat_done_by_committee" : "treat_done_by_you");
         LocalDate hurt = t.getHurtOn() != null ? t.getHurtOn().toLocalDate() : null;
         int days = t.getFinalDays() != null ? t.getFinalDays() : 0;
         String back = hurt != null ? GameFormat.mediumDate(hurt.plusDays(days)) : "";
-        return switch (o) {
-            case DOCTOR -> LanguageModLoader.format(t.isWentWrong() ? "treat_done_doctor_wrong" : "treat_done_doctor",
+        return switch (o.behaviour()) {
+            case DOCTOR -> LanguageModLoader.format(t.isWentWrong() && spec.doneWrongKey() != null
+                    ? spec.doneWrongKey() : spec.doneKey(),
                     name, Money.format(t.getCost() != null ? t.getCost() : BigDecimal.ZERO), back, who);
             case PLAY -> LanguageModLoader.format(t.isWentWrong() && t.getBreaksDownOn() == null
-                    ? "treat_done_play_broke" : "treat_done_play", name, who);
-            default -> LanguageModLoader.format("treat_done_rest", name, back, who);
+                    && spec.doneWrongKey() != null ? spec.doneWrongKey() : spec.doneKey(), name, who);
+            default -> LanguageModLoader.format(spec.doneKey(), name, back, who);
         };
     }
 

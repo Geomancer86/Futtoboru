@@ -804,6 +804,16 @@ SPECS = {
                        "maxDays": ("int", True), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},
     "influenza_arrival": {"region": ("str", True), "date": ("date", True)},
+    # FIX-TREAT65: a treatment option offered in a date range, with its words, numbers and injury filter
+    "treatment_option": {"id": ("str", True), "option": ("str", True), "from": ("date", True), "to": ("date", False),
+                         "nameKey": ("str", True), "whyKey": ("str", True), "doneKey": ("str", True),
+                         "doneWrongKey": ("str", False), "whyRestKey": ("str", False), "daysShare": ("num", False),
+                         "wrongChance": ("num", False), "wrongShare": ("num", False), "feeKnock": ("int", False),
+                         "feePassenger": ("int", False), "feeCarriedOff": ("int", False), "riskKnock": ("num", False),
+                         "riskPassenger": ("num", False), "riskCarriedOff": ("num", False), "kinds": ("strs", False),
+                         "kneeOnly": ("bool", False), "minBaseDays": ("int", False),
+                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                         "notes": ("str", False)},
     # VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years `from`..`to`)
     "vice_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
@@ -1198,6 +1208,7 @@ PACK_FILES = {
     "contracts/advice.json": ("advice_rule", "advice-rule"),
     "health/influenza.json": ("influenza_wave", None),
     "health/tuning.json": ("vice_tuning", None),
+    "health/treatments.json": ("treatment_option", None),
     "career/difficulty.json": ("difficulty_mod", None),
     "career/backgrounds.json": ("career_background", None),
     "career/language_use.json": ("language_use", None),
@@ -2358,6 +2369,33 @@ def check_travel_tuning(data, where: str, rep: Report):
     check_vice_tuning(data, where, rep, TRAVEL_TUNING_GROUPS)
 
 
+TREATMENT_OPTIONS = {"REST", "DOCTOR", "PLAY", "CORTISONE", "OPERATION"}
+
+
+def check_treatment_options(data, where: str, rep: Report):
+    """FIX-TREAT65: ids once; a known option; `to` not before `from`; kinds are injury kinds; fees and minBaseDays not
+    negative; risks and the wrong chance from 0 to 1; a source or `placeholder`."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"treatment `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("option") not in TREATMENT_OPTIONS:
+            rep.error(f"{w}.option", f"must be one of {', '.join(sorted(TREATMENT_OPTIONS))}")
+        if isinstance(r.get("to"), str) and date_key(r["to"]) < date_key(r.get("from")):
+            rep.error(w, f"`to` {r['to']} is before `from` {r.get('from')}")
+        for k in r.get("kinds") or []:
+            if k not in INJURY_KINDS:
+                rep.error(f"{w}.kinds", f"`{k}` is not an injury kind")
+        for f in ("riskKnock", "riskPassenger", "riskCarriedOff", "wrongChance"):
+            if is_num(r.get(f)) and not 0 <= r[f] <= 1:
+                rep.error(f"{w}.{f}", "must be from 0 to 1")
+        for f in ("feeKnock", "feePassenger", "feeCarriedOff", "minBaseDays"):
+            if is_num(r.get(f)) and r[f] < 0:
+                rep.error(f"{w}.{f}", "must not be negative")
+
+
 def check_vice_tuning(data, where: str, rep: Report, groups=TUNING_GROUPS):
     """VH-2a: a known group; the id is `<group>-<key>-<from>` and stable; every number a `placeholder` (D30, gameplay
     tuning); from <= to; the eras of one group+key do not overlap and cover the 1.0 seasons without a gap."""
@@ -3006,7 +3044,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "recruitment/origins.json": check_origins, "recruitment/origin_clubs.json": check_sources_listed,
                "languages.json": check_sources_listed, "areas.json": check_areas, "language_rates.json": check_rates,
                "injuries.json": check_injuries, "fans.json": check_fans,
-               "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning,
+               "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning, "health/treatments.json": check_treatment_options,
                "training/tuning.json": check_training_tuning,
                "club/stature.json": check_stature_tuning,
                "detail/presets.json": check_detail_presets,

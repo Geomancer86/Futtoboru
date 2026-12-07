@@ -129,7 +129,8 @@ class TreatmentLetterLayoutTest {
                 stage.addActor(actions);
                 stage.act(0f);
                 actions.validate();
-                for (Treatments.Option o : Treatments.Option.values()) {
+                for (Treatments.Option o : java.util.List.of(Treatments.Option.REST, Treatments.Option.DOCTOR,
+                        Treatments.Option.PLAY)) {
                     assertNotNull(actions.findActor(TreatmentLetterActions.BUTTON_NAME + t.getId() + ":" + o.name()),
                             o + " is offered");
                 }
@@ -159,6 +160,60 @@ class TreatmentLetterLayoutTest {
         Message other = new Message();
         other.setMessageType("LEAGUE_COMPLETE");
         assertNull(TreatmentLetterActions.of(game, other, null, null));
+    }
+
+    /** FIX-TREAT65: on a 1965 day the letter offers the club doctor and cortisone, never the bone-setter. */
+    @Test
+    void a1965LetterOffersTheModernTreatmentsAtSmallSizes() {
+        java.time.LocalDateTime before = game.getGameDate();
+        game.setGameDate(java.time.LocalDateTime.of(1965, 10, 2, 15, 0));
+        try {
+            int man = 5;
+            for (int[] size : new int[][] { { 960, 540 }, { 1280, 720 } }) {
+                Club mine = game.getCurrentClub();
+                Player p = mine.getPlayers().get(man++);
+                Message letter = letterFor(mine, p);
+                Treatment t = Treatments.ofLetter(game, letter).get(0);
+                Stage stage = stageOf(size);
+                try {
+                    VisTable actions = TreatmentLetterActions.of(game, letter, null, () -> {
+                    });
+                    stage.addActor(actions);
+                    stage.act(0f);
+                    actions.validate();
+                    java.util.List<Treatments.Option> offered = Treatments.options(t);
+                    assertTrue(offered.contains(Treatments.Option.CORTISONE) && !offered.contains(Treatments.Option.PLAY));
+                    for (Treatments.Option o : Treatments.Option.values()) {
+                        Actor button = actions.findActor(TreatmentLetterActions.BUTTON_NAME + t.getId() + ":" + o.name());
+                        assertEquals(offered.contains(o), button != null, o + " offered or not by the era");
+                    }
+                    assertEquals(offered.size(), count(actions, StarRating.class), "stars for each option's risk");
+                    assertTrue(actions.getPrefWidth() <= stage.getWidth() * 0.68f,
+                            "the options fit " + size[0] + ": " + actions.getPrefWidth() + " > " + stage.getWidth());
+                    assertNoRawKeys(actions);
+                    assertNoWord(actions, "bone-setter");
+                    assertNoWord(actions, "sponge");
+                } finally {
+                    stage.dispose();
+                }
+            }
+        } finally {
+            game.setGameDate(before);
+        }
+    }
+
+    private static void assertNoWord(Actor a, String word) {
+        if (a instanceof Label l) {
+            assertFalse(l.getText().toString().toLowerCase().contains(word), "1888 word in 1965: " + l.getText());
+        }
+        if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.TextButton b) {
+            assertFalse(b.getText().toString().toLowerCase().contains(word), "1888 word in 1965: " + b.getText());
+        }
+        if (a instanceof Group g) {
+            for (Actor c : g.getChildren()) {
+                assertNoWord(c, word);
+            }
+        }
     }
 
     /** A man hurt for three weeks, his open treatment and the injury letter that asks about it. */
