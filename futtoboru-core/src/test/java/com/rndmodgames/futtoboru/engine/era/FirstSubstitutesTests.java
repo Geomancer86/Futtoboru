@@ -92,6 +92,12 @@ class FirstSubstitutesTests {
         SaveGame g = world(bolton, charlton, LocalDateTime.of(1966, 7, 1, 9, 0), charlton);
         Match m = SubstituteWordsTests.peacockMatch(bolton, charlton);
         m.setMatchDateTime(LocalDateTime.of(1966, 8, 20, 15, 0));
+        // POL-01: a League match (a friendly takes the era default, which allows none before the game began)
+        com.rndmodgames.futtoboru.data.Competition league = new com.rndmodgames.futtoboru.data.Competition();
+        league.setId(77L);
+        league.setDataId("football-league");
+        g.setAllLeagues(new java.util.ArrayList<>(List.of(league)));
+        m.setCompetitionId(77L);
         assertTrue(FirstSubstitutes.afterMatch(g, m, null).isEmpty());
         assertTrue(g.getAnnouncedEraEvents().contains("sub06-first:england"), "counted all the same");
     }
