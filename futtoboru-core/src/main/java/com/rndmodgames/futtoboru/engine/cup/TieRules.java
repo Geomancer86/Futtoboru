@@ -330,7 +330,7 @@ public final class TieRules {
     static volatile Map<String, JsonValue> testBlocks;
 
     /** Test hook: sets the {@code ties} blocks of one competition from JSON text (null clears every hook). */
-    static void testBlocks(String competition, String json) {
+    public static void testBlocks(String competition, String json) {
         if (json == null) {
             testBlocks = null;
             return;

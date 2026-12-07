@@ -1,0 +1,35 @@
+[
+  {
+    "to": "copa-libertadores",
+    "from": "1966",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1965: Independiente), into the semi-final groups (the stages block)"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "argentine-primera-division",
+        "fallback": "NONE",
+        "notes": "the Argentine champions of the feeding calendar year (1965: Boca Juniors)"
+      },
+      {
+        "source": "RUNNER_UP",
+        "competition": "argentine-primera-division",
+        "fallback": "NEXT_PLACE",
+        "notes": "the Argentine runners-up (1965: River Plate), the first year runners-up entered; a place taken passes down the table"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-16a (CONTINENTAL_CUPS 3.1): the holders and Argentina's two places, read in the feeding season (ContinentalSeasonKeys: Argentina 1965 into the Libertadores 1966). The other countries' entrants are the edition's staged `entries` until their leagues are competitions of the game (WORLD_1965)."
+  }
+]

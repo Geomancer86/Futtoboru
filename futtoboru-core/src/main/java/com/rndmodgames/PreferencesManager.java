@@ -82,6 +82,8 @@ public class PreferencesManager {
 	public static final String GAME_FEED_LEVEL_PREF = "game.feed_level";
 	public static final String GAME_LABEL_MODE_PREF = "game.label_mode";
 	public static final String GAME_FOLLOW_MODE_PREF = "game.follow_mode";
+	/** SUB-INSTANT-STOP: "Ask me at 60' and 75'" (default off) */
+	public static final String GAME_ASK_AT_STOPS_PREF = "game.ask_at_stops";
 	/** MD-01i: the minute ticker's mode (key events / all voices) and speed */
 	public static final String GAME_TICKER_MODE_PREF = "game.ticker_mode";
 	public static final String GAME_TICKER_SPEED_PREF = "game.ticker_speed";
@@ -491,6 +493,19 @@ public class PreferencesManager {
 	public com.rndmodgames.futtoboru.system.GameOptions.FollowMode getFollowMode() {
 
 		return com.rndmodgames.futtoboru.system.GameOptions.FollowMode.parse(prefs.getString(GAME_FOLLOW_MODE_PREF, null));
+	}
+
+	/** SUB-INSTANT-STOP: the saved "Ask me at 60' and 75'" option; off when none */
+	public boolean getAskAtStops() {
+
+		return Boolean.parseBoolean(prefs.getString(GAME_ASK_AT_STOPS_PREF, "false"));
+	}
+
+	/** SUB-INSTANT-STOP: saves the option and applies it at once */
+	public void updateAskAtStops(boolean ask) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setAskAtStops(ask);
+		updateUserPreference(GAME_ASK_AT_STOPS_PREF, Boolean.toString(ask));
 	}
 
 	/** MD-01e: saves the way to follow a match and applies it at once */

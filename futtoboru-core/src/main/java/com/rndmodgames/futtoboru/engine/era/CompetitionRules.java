@@ -29,7 +29,7 @@ public final class CompetitionRules {
     private static final Map<String, ContinentalCompetitions.Competition> SHIPPED = new ConcurrentHashMap<>();
     private static final ContinentalCompetitions.Competition NONE = new ContinentalCompetitions.Competition("", "", "",
             List.of(), List.of(), List.of(), "news", "1888-89", ContinentalSeasonKeys.Kind.SPLIT, List.of(), null, null,
-            null, List.of(), List.of(), null);
+            null, List.of(), List.of(), null, null);
 
     private CompetitionRules() {
     }

@@ -219,6 +219,52 @@ public final class ContinentalPress {
         return null;
     }
 
+    /**
+     * CONT-16a: the group-draw letter when the player's club is in {@code section} of a groups stage: its group mates
+     * (with their country) and the day of its first group match. Once per edition and round.
+     *
+     * @param matches the stage's matches made so far (the section's among them)
+     * @return the letter, or null
+     */
+    public static Message groupDrawn(SaveGame game, ContinentalCompetitions.Competition c, CompetitionEdition e,
+            int round, com.rndmodgames.futtoboru.data.CupSection section, List<Match> matches, LocalDate today) {
+        Club club = game != null ? game.getCurrentClub() : null;
+        if (club == null || c == null || e == null || section == null || !section.getClubIds().contains(club.getId())) {
+            return null;
+        }
+        String data = "group:" + e.getId() + ":" + round;
+        if (sent(game, MSG_DRAW, data)) {
+            return null;
+        }
+        String key = e.getDataId().substring(c.id().length() + 1);
+        StringBuilder mates = new StringBuilder();
+        for (Long id : section.getClubIds()) {
+            Club o = game.getClubById(id);
+            if (o == null || id.equals(club.getId())) {
+                continue;
+            }
+            String country = countryId(c, key, o);
+            if (mates.length() > 0) {
+                mates.append(", ");
+            }
+            mates.append(o.getName()).append(country != null ? " (" + ContinentalCups.countryName(gameData(), country)
+                    + ")" : "");
+        }
+        Match first = null;
+        for (Match m : matches != null ? matches : List.<Match>of()) {
+            if ((club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId()))
+                    && (first == null || m.getMatchDateTime().isBefore(first.getMatchDateTime()))) {
+                first = m;
+            }
+        }
+        String roundName = roundName(c, round);
+        String body = LanguageModLoader.format("cont16_group_body", club.getName(), section.getNumber(), c.name(), key,
+                roundName, mates.toString(), first != null ? GameFormat.mediumDate(first.getMatchDateTime().toLocalDate())
+                        : "-");
+        return post(game, MSG_DRAW, LanguageModLoader.format("cont16_group_title", c.name(), roundName), body, data,
+                today, MessagePriority.NORMAL);
+    }
+
     /** The first match of a draw letter's tie, or null (not a draw letter, or a bye). */
     public static Match tieOf(SaveGame game, Message m) {
         if (game == null || m == null || !MSG_DRAW.equals(m.getMessageType()) || !(m.getActionData() instanceof Number)) {

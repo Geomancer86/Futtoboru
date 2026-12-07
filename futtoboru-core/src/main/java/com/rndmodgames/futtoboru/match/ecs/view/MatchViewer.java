@@ -103,6 +103,11 @@ public final class MatchViewer {
         frame.setAtmosphere(atmosphere, era);
     }
 
+    /** VIEW-65: the era look of the match's day, set once by the match screen. */
+    public void setEraLook(EraLook look) {
+        frame.setEraLook(look);
+    }
+
     public AtmosphereContext atmosphere() {
         return atmosphere;
     }

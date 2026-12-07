@@ -164,4 +164,31 @@ class TrialDayLayoutTest extends ScreenHarness {
         assertEquals(held.results().get(held.results().size() - 1).finalStateHash(),
                 list.live().result().finalStateHash(), "the last drill as it was judged");
     }
+
+    @Test
+    void thePracticeGameIsOfferedFitsAndHoldsAGameDay() {
+        for (float[] size : SIZES) {
+            save.getTrialDays().clear();
+            Stage stage = stage();
+            try {
+                CandidatesScreenTable screen = candidates();
+                place(stage, size, screen);
+                String where = where("trialday game", size);
+                press(buttonLabelled(screen, LanguageModLoader.getValue("trialday_button")));
+                TextButton game = buttonLabelled(stage.getRoot(), LanguageModLoader.getValue("trialday_game"));
+                assertNotNull(game, where + ": the practice game is a choice");
+                assertNotNull(buttonLabelled(stage.getRoot(), LanguageModLoader.getValue("trialday_read")), where);
+                com.badlogic.gdx.math.Vector2 at = game.localToStageCoordinates(new com.badlogic.gdx.math.Vector2());
+                assertTrue(at.x >= 0 && at.x + game.getWidth() <= stage.getWidth(), where + ": the choice is on screen");
+                press(game);
+                settle(stage);
+                assertEquals(1, save.getTrialDays().size(), where);
+                assertTrue(save.getTrialDays().get(0).isGame(), where + ": a game day");
+                assertTrue(text(stage.getRoot()).contains(save.getTrialDays().get(0).getReport().get(0)), where);
+            } finally {
+                UiDialogs.closeOpen();
+                stage.dispose();
+            }
+        }
+    }
 }

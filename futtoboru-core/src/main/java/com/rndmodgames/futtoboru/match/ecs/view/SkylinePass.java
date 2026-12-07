@@ -34,6 +34,9 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
     public static final double PARALLAX = 0.8;
     /** Puffs per chimney at full density. */
     public static final int PUFFS = 7;
+    /** Stars in the night sky, and the darkness (0..1) from which they show. placeholder */
+    public static final int STARS = 90;
+    public static final double STAR_DARKNESS = 0.6;
     /** Seconds between wind changes, on average. */
     public static final double GUST_SECONDS = 5;
 
@@ -45,6 +48,7 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
     private double nextGust;
     private int puffsDrawn;
     private int lampsLit;
+    private int starsDrawn;
 
     public SkylinePass(ViewFrame view) {
         super(SystemPriority.DRAW_SKYLINE);
@@ -71,7 +75,10 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         Batch batch = view.batch();
         batch.begin();
         TextureRegion white = art.white();
-        ViewColors.set(batch, SkylineArt.SKY_TOP, 1f);
+        double darkness = view.kickOff() == null ? 0
+                : LightGrade.darkness(LightGrade.elevationAt(view.kickOff(), view.tick() * view.tickSeconds(),
+                        view.latitude(), view.longitude()));
+        ViewColors.set(batch, NightLight.skyColour(SkylineArt.SKY_TOP, darkness), 1f);
         if (!skyline) {
             batch.draw(white, 0, base, width, Math.max(0, top - base));
             ViewColors.white(batch);
@@ -84,6 +91,7 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
             batch.draw(white, 0, stripTop, width, top - stripTop);
         }
         ViewColors.white(batch);
+        stars(batch, white, darkness, base + sky.height, width, top);
         int offset = Math.floorMod((int) Math.round(cam.x() * PARALLAX), sky.width);
         strip(batch, art.skyline(), sky, offset, base, width);
         if (smoke) {
@@ -92,6 +100,30 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         lamps(batch, white, sky, offset, base, width);
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /** VIEW-NIGHT: stars in the night sky above the skyline: fixed spots (a hash of the index), they do not scroll. */
+    private void stars(Batch batch, TextureRegion white, double darkness, float from, float width, float top) {
+        starsDrawn = 0;
+        double night = (darkness - STAR_DARKNESS) / (1 - STAR_DARKNESS);
+        if (night <= 0 || top - from < 4) {
+            return;
+        }
+        for (int i = 0; i < STARS; i++) {
+            long h = VfxEvents.mix(0x57A25L + i);
+            float x = (int) ((h >>> 11 & 0xFFFF) / 65536.0 * width);
+            float y = from + 1 + (int) ((VfxEvents.mix(h) >>> 11 & 0xFFFF) / 65536.0 * (top - from - 2));
+            double twinkle = 0.6 + 0.4 * ((h >>> 40 & 1) == 0 ? 1 : 0.7);
+            ViewColors.set(batch, 0xFFFFFF, (float) Math.min(1, night * twinkle));
+            batch.draw(white, x, y, 1, 1);
+            starsDrawn++;
+        }
+        ViewColors.white(batch);
+    }
+
+    /** Stars drawn in the last frame (0 by day, headless, or with the skyline module off). */
+    public int starsDrawn() {
+        return starsDrawn;
     }
 
     /** The strip from column {@code offset}, wrapping once. */

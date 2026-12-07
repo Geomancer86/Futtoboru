@@ -42,6 +42,7 @@ public final class ViewArt implements Disposable {
     private TextureRegion vignette;
     private final TextureRegion[] looks = new TextureRegion[VfxCatalog.Look.values().length];
     private final TextureRegion[] balls = new TextureRegion[BALL_MAX - BALL_MIN + 1];
+    private final TextureRegion[] whiteBalls = new TextureRegion[BALL_MAX - BALL_MIN + 1];
 
     public ViewArt(PitchGeometry pitch, PitchArt.Style style, long groundSeed, ActorSprites sprites) {
         if (pitch == null || style == null || sprites == null) {
@@ -93,6 +94,7 @@ public final class ViewArt implements Disposable {
         vignette = upload(vignettePixels(VIGNETTE_W, VIGNETTE_H), VIGNETTE_W, VIGNETTE_H, true);
         for (int d = BALL_MIN; d <= BALL_MAX; d++) {
             balls[d - BALL_MIN] = upload(ballPixels(d), d, d, true);
+            whiteBalls[d - BALL_MIN] = upload(whiteBallPixels(d), d, d, true); // VIEW-65
         }
         int[] size = new int[2];
         for (VfxCatalog.Look look : VfxCatalog.Look.values()) {
@@ -283,6 +285,34 @@ public final class ViewArt implements Disposable {
         int d = (int) Math.round(diameter);
         d = d < BALL_MIN ? BALL_MIN : (d > BALL_MAX ? BALL_MAX : d);
         return balls[d - BALL_MIN];
+    }
+
+    /** VIEW-65: the white ball of the era rule {@code ball.white}, nearest to a diameter in art pixels. */
+    public TextureRegion whiteBall(double diameter) {
+        int d = (int) Math.round(diameter);
+        d = d < BALL_MIN ? BALL_MIN : (d > BALL_MAX ? BALL_MAX : d);
+        return whiteBalls[d - BALL_MIN];
+    }
+
+    /** VIEW-65: the ball painted white (shaded like the leather one, with its dark panel dot). */
+    static int[] whiteBallPixels(int d) {
+        int[] px = ballPixels(d);
+        int dark = ArtMath.mix(ArtMath.WHITE, 0x262A50, 0.35);
+        int light = 0xF8F6EE;
+        for (int y = 0; y < d; y++) {
+            for (int x = 0; x < d; x++) {
+                int c = px[y * d + x];
+                if (c == 0) {
+                    continue;
+                }
+                int rgb = c & 0xFFFFFF;
+                int out = rgb == ArtMath.CREAM ? ArtMath.INK
+                        : rgb == ArtMath.LEATHER ? ArtMath.WHITE
+                        : rgb == (ArtMath.mix(ArtMath.LEATHER, 0xFFF6DE, 0.24)) ? light : dark;
+                px[y * d + x] = 0xFF000000 | out;
+            }
+        }
+        return px;
     }
 
     public ActorSprites sprites() {
