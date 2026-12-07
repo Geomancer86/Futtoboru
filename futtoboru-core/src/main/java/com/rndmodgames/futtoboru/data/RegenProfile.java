@@ -22,8 +22,10 @@ public class RegenProfile implements Serializable {
     /** source letters (REGENS.md §3) */
     public static final String RECORD = "A";
     public static final String CAREER = "B";
+    /** RG-11: a profile from an archive file of the mod folder ({@code engine.regen.RegenArchives}) */
+    public static final String ARCHIVE = "C";
 
-    /** {@code A:<person data id>} or {@code B:<person data id | p + runtime id>} */
+    /** {@code A:<person data id>}, {@code B:<person data id | p + runtime id>} or {@code C:<archive>:<profile id>} */
     private String id;
     /** the display name used only in comparisons ("the next {label}") */
     private String label;
