@@ -118,3 +118,24 @@ def test_season_key_kind_is_required_and_matches_from():
     assert any("does not match `from`" in e for e in errors(rec)[0])
     rec["seasonKey"] = "academic"
     assert any(".seasonKey" in e and "expected one of" in e for e in errors(rec)[0])
+
+
+def test_round_windows_calendar():
+    """CONT-08 (CONTINENTAL_CUPS 4): each shipped cup carries placeholder round windows; the block is checked."""
+    for name in ("european-cup", "cup-winners-cup", "copa-libertadores"):
+        cal = shipped(f"continental/{name}.json")["calendar"]
+        assert cal["confidence"] == "placeholder" and cal["weekday"] == "wednesday"
+        assert cal["rounds"] and all(r["weeks"] for r in cal["rounds"])
+    rec = copy.deepcopy(EC)
+    rec["calendar"].update(weekday="midweek", extra=1)
+    rec["calendar"]["rounds"][1]["round"] = "preliminary"
+    rec["calendar"]["rounds"][2]["weeks"] = ["13-01"]
+    rec["calendar"]["rounds"][3]["weeks"] = []
+    errs, _ = errors(rec)
+    assert any(".calendar.weekday" in e for e in errs)
+    assert any(".calendar.extra" in e and "unknown field" in e for e in errs)
+    assert any("listed twice" in e for e in errs)
+    assert any("rounds[2].weeks[0]" in e for e in errs)
+    assert any("rounds[3].weeks" in e and "non-empty" in e for e in errs)
+    rec["calendar"] = {"weekday": "wednesday", "confidence": "placeholder", "rounds": []}
+    assert any(".calendar.rounds" in e for e in errors(rec)[0])

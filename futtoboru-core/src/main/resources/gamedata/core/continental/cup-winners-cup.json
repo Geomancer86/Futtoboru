@@ -11,6 +11,18 @@
     "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup"
   ],
   "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-171/R-172/R-175/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-cup-winners-cup-final-*). The 1964-65 winner is the `HOLDER` edge of the 1965-66 entry (qualification.json). 1960-61 was run by the Mitropa Cup committee and recognised by UEFA later (organiser kept as uefa, verify). Two-legged 1961 final: aggregate score, second-leg date, no single venue. 1962 and 1964: the replay's date, score and ground. Club names as printed.",
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30): placeholder round windows, as european-cup.json, a week off the European Cup's. Replace with the edition's record (CONT-R).",
+    "rounds": [
+      {"round": "first", "weeks": ["09-15", "09-29"]},
+      {"round": "second", "weeks": ["11-10", "11-24"]},
+      {"round": "quarter-final", "weeks": ["02-16", "03-09"]},
+      {"round": "semi-final", "weeks": ["04-06", "04-20"]},
+      {"round": "final", "weeks": ["05-04"]}
+    ]
+  },
   "editions": [
     {
       "season": "1960-61",

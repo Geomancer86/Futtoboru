@@ -86,9 +86,20 @@ public final class FixtureTags {
         return Derbies.isDerby(match);
     }
 
+    /**
+     * CONT-08: true for a continental tie, the match's own kind first, else the kind of its competition in the save
+     * (a tie made before its kind was stamped).
+     */
+    public static boolean isContinental(SaveGame game, Match match) {
+        return isContinental(match) || (match != null && game != null
+                && com.rndmodgames.futtoboru.engine.temporal.ContinentalCalendar.competitionOf(game,
+                        match.getCompetitionId()) != null);
+    }
+
     /** The fixture's tags (DERBY, then CUP or CONTINENTAL), reading the clubs from the save. Never null. */
     public static List<Tag> of(SaveGame game, Match match) {
-        return build(isDerby(game, match), isCup(match), isContinental(match));
+        boolean continental = isContinental(game, match);
+        return build(isDerby(game, match), isCup(match) && !continental, continental);
     }
 
     /** The fixture's tags, looking the clubs up in the database (screens without a save). Never null. */
