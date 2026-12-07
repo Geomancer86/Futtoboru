@@ -3273,6 +3273,14 @@
       "bobby-clark-1945",
       "ally-shewan-1940",
       "harry-melrose-1935",
+      "jim-whyte-1944",
+      "jimmy-wilson-1942",
+      "jens-petersen-1941",
+      "tommy-mcmillan-1944",
+      "billy-little-1940",
+      "dave-bennett-1938",
+      "dave-smith-1943",
+      "ernie-winchester-1944",
       "maurice-higgins-1940",
       "jim-murray-1943",
       "archie-harvey-1942",
@@ -3291,7 +3299,7 @@
       "denis-foggo-1947",
       "willie-scott-1945"
     ],
-    "notes": "RP-07: the men of the club season page squad table https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season whose own Wikipedia article prints a full birth date matching; other men of the table have no checked birth and are not staged (see RESEARCH.md). generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07: the men of the club season page squad table https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season whose own Wikipedia article prints a full birth date matching; other men of the table have no checked birth and are not staged (see RESEARCH.md). generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground) RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article.",
     "positions": {
       "maurice-higgins-1940": {
         "position": "full-back",
@@ -12315,6 +12323,16 @@
   {
     "club": "dundee-united",
     "players": [
+      "jimmy-briggs-1937",
+      "sandy-davie-1945",
+      "finn-dssing-1941",
+      "stewart-fraser-1936",
+      "dennis-gillespie-1936",
+      "don-mackay-1940",
+      "tommy-millar-1938",
+      "ian-mitchell-1946",
+      "tommy-neilson-1935",
+      "orjan-persson-1942",
       "ken-donnelly-1939",
       "dave-mcinally-1937",
       "kai-lennox-1942",
@@ -12336,7 +12354,7 @@
       "harry-macdonald-1940",
       "tommy-hay-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1990-91 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dundee_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1990-91 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
       "ken-donnelly-1939": {
         "position": "full-back",
@@ -12526,6 +12544,11 @@
   {
     "club": "falkirk",
     "players": [
+      "doug-baillie-1937",
+      "johnny-graham-1945",
+      "john-markie-1944",
+      "doug-moran-1934",
+      "ian-rae-1933",
       "jackie-irvine-1944",
       "bobby-herriot-1935",
       "george-shewan-1940",
@@ -12547,7 +12570,7 @@
       "willie-granville-1938",
       "gerry-wright-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
       "jackie-irvine-1944": {
         "position": "full-back",
@@ -12737,6 +12760,7 @@
   {
     "club": "hamilton-academical",
     "players": [
+      "andy-bowman-1934",
       "bobby-cormack-1943",
       "jackie-kerr-1937",
       "bobby-miller-1939",
@@ -12758,7 +12782,7 @@
       "john-mcderment-1945",
       "hughie-mcnab-1947"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
     "positions": {
       "bobby-cormack-1943": {
         "position": "full-back",
@@ -13159,6 +13183,16 @@
   {
     "club": "motherwell",
     "players": [
+      "charlie-aitken-1932",
+      "willie-hunter-1940",
+      "john-martis-1940",
+      "willie-mccallum-1942",
+      "george-murray-1942",
+      "davie-whiteford-1944",
+      "bobby-campbell-1941",
+      "dixie-deans-1946",
+      "benny-cairney-1945",
+      "gus-moffat-1948",
       "ron-hilley-1935",
       "billy-kerrigan-1947",
       "bertie-little-1939",
@@ -13180,7 +13214,7 @@
       "john-hood-1943",
       "jim-harper-1941"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1990-91 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1990-91 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
       "ron-hilley-1935": {
         "position": "full-back",
@@ -13581,6 +13615,19 @@
   {
     "club": "rangers",
     "players": [
+      "eric-caldow-1934",
+      "willie-mathieson-1943",
+      "jim-forrest-1944",
+      "george-mclean-1943",
+      "jimmy-millar-1934",
+      "colin-jackson-1946",
+      "willie-johnston-1946",
+      "kai-johansen-1940",
+      "ronnie-mckinnon-1940",
+      "john-greig-1942",
+      "willie-henderson-1944",
+      "billy-ritchie-1936",
+      "norrie-martin-1939",
       "bobby-martin-1935",
       "jim-robb-1940",
       "jimmy-black-1937",
@@ -13602,7 +13649,7 @@
       "jackie-thomson-1946",
       "lou-lorimer-1942"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
       "bobby-martin-1935": {
         "position": "full-back",
@@ -13792,6 +13839,8 @@
   {
     "club": "st-johnstone",
     "players": [
+      "willie-coburn-1941",
+      "ron-mckinven-1936",
       "tommy-campbell-1945",
       "jocky-henderson-1945",
       "ian-mcclelland-1934",
@@ -13813,7 +13862,7 @@
       "harry-sharkey-1942",
       "quinton-elliott-1947"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_St_Johnstone_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
     "positions": {
       "tommy-campbell-1945": {
         "position": "full-back",
@@ -16746,6 +16795,9 @@
   {
     "club": "dumbarton",
     "players": [
+      "andy-jardine-1935",
+      "hugh-harra-1936",
+      "ronnie-curran-1940",
       "walter-whiteford-1942",
       "drew-mcnab-1946",
       "jim-bremner-1941",
@@ -16767,7 +16819,7 @@
       "eddie-leggat-1937",
       "willie-darling-1941"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
       "walter-whiteford-1942": {
         "position": "full-back",
@@ -16957,6 +17009,13 @@
   {
     "club": "queens-park",
     "players": [
+      "niall-hopper-1935",
+      "charlie-gilmour-1942",
+      "peter-buchanan-1938",
+      "billy-neil-1939",
+      "malky-mackay-1942",
+      "millar-hay-1946",
+      "eddie-hunter-1943",
       "jim-allan-1946",
       "alex-sneddon-1945",
       "ian-haffey-1936",
@@ -16978,7 +17037,7 @@
       "neil-masson-1944",
       "tom-mathieson-1946"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
       "jim-allan-1946": {
         "position": "full-back",

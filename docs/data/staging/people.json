@@ -700083,5 +700083,521 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
+    "id": "charlie-aitken-1932",
+    "firstName": "Charlie",
+    "lastName": "Aitken",
+    "born": "1932-07-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Aitken_(footballer,_born_1932)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "willie-hunter-1940",
+    "firstName": "Willie",
+    "lastName": "Hunter",
+    "born": "1940-02-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Hunter_(footballer,_born_1940)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "willie-mccallum-1942",
+    "firstName": "Willie",
+    "lastName": "McCallum",
+    "born": "1942-03-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_McCallum_(footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "davie-whiteford-1944",
+    "firstName": "Davie",
+    "lastName": "Whiteford",
+    "born": "1944-08-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Whiteford"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "dixie-deans-1946",
+    "firstName": "Dixie",
+    "lastName": "Deans",
+    "born": "1946-07-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dixie_Deans"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "benny-cairney-1945",
+    "firstName": "Benny",
+    "lastName": "Cairney",
+    "born": "1945-10-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benny_Cairney"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "gus-moffat-1948",
+    "firstName": "Gus",
+    "lastName": "Moffat",
+    "born": "1948-05-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gus_Moffat"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "jimmy-briggs-1937",
+    "firstName": "Jimmy",
+    "lastName": "Briggs",
+    "born": "1937-04-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Briggs_(footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "finn-dssing-1941",
+    "firstName": "Finn",
+    "lastName": "Døssing",
+    "born": "1941-04-27",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finn_D%C3%B8ssing"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "stewart-fraser-1936",
+    "firstName": "Stewart",
+    "lastName": "Fraser",
+    "born": "1936-09-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stewart_Fraser_(footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "dennis-gillespie-1936",
+    "firstName": "Dennis",
+    "lastName": "Gillespie",
+    "born": "1936-01-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Gillespie"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "don-mackay-1940",
+    "firstName": "Don",
+    "lastName": "Mackay",
+    "born": "1940-03-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Mackay"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "tommy-millar-1938",
+    "firstName": "Tommy",
+    "lastName": "Millar",
+    "born": "1938-12-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Millar"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ian-mitchell-1946",
+    "firstName": "Ian",
+    "lastName": "Mitchell",
+    "born": "1946-05-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ian_Mitchell_(footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "tommy-neilson-1935",
+    "firstName": "Tommy",
+    "lastName": "Neilson",
+    "born": "1935-03-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Neilson"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "johnny-graham-1945",
+    "firstName": "Johnny",
+    "lastName": "Graham",
+    "born": "1945-01-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Graham_(footballer,_born_1945)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "john-markie-1944",
+    "firstName": "John",
+    "lastName": "Markie",
+    "born": "1944-12-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Markie"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ron-mckinven-1936",
+    "firstName": "Ron",
+    "lastName": "McKinven",
+    "born": "1936-01-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ron_McKinven"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "billy-little-1940",
+    "firstName": "Billy",
+    "lastName": "Little",
+    "born": "1940-02-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Little"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "dave-bennett-1938",
+    "firstName": "Dave",
+    "lastName": "Bennett",
+    "born": "1938-11-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Bennett_(Scottish_footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ernie-winchester-1944",
+    "firstName": "Ernie",
+    "lastName": "Winchester",
+    "born": "1944-05-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernie_Winchester"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "andy-jardine-1935",
+    "firstName": "Andy",
+    "lastName": "Jardine",
+    "born": "1935-11-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Jardine"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "hugh-harra-1936",
+    "firstName": "Hugh",
+    "lastName": "Harra",
+    "born": "1936-03-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Harra"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "ronnie-curran-1940",
+    "firstName": "Ronnie",
+    "lastName": "Curran",
+    "born": "1940-12-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronnie_Curran_(footballer)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "niall-hopper-1935",
+    "firstName": "Niall",
+    "lastName": "Hopper",
+    "born": "1935-09-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niall_Hopper"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "charlie-gilmour-1942",
+    "firstName": "Charlie",
+    "lastName": "Gilmour",
+    "born": "1942-02-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Gilmour_(footballer,_born_1942)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "peter-buchanan-1938",
+    "firstName": "Peter",
+    "lastName": "Buchanan",
+    "born": "1938-02-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Buchanan_(footballer,_born_1938)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "billy-neil-1939",
+    "firstName": "Billy",
+    "lastName": "Neil",
+    "born": "1939-05-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Neil_(footballer,_born_1939)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "malky-mackay-1942",
+    "firstName": "Malky",
+    "lastName": "Mackay",
+    "born": "1942-01-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malky_Mackay_(footballer,_born_1942)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "millar-hay-1946",
+    "firstName": "Millar",
+    "lastName": "Hay",
+    "born": "1946-05-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millar_Hay"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "eddie-hunter-1943",
+    "firstName": "Eddie",
+    "lastName": "Hunter",
+    "born": "1943-06-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Hunter_(footballer,_born_1943)"
+    ],
+    "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "joe-mears-1905",
+    "firstName": "Joe",
+    "lastName": "Mears",
+    "born": "1905-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Mears"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: short description \"English football chairman\"; born London, England (infobox)."
+  },
+  {
+    "id": "denis-hill-wood-1906",
+    "firstName": "Denis",
+    "lastName": "Hill-Wood",
+    "born": "1906-06-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denis_Hill-Wood"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: lead \"He was also an English cricketer\"; born Hoxne, Suffolk, England."
+  },
+  {
+    "id": "louis-edwards-1914",
+    "firstName": "Louis",
+    "lastName": "Edwards",
+    "born": "1914-06-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Edwards_(businessman)"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: lead \"was an English businessman from Salford, Lancashire\"."
+  },
+  {
+    "id": "robert-kelly-1902",
+    "firstName": "Robert",
+    "lastName": "Kelly",
+    "born": "1902-10-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Kelly_(football_chairman)"
+    ],
+    "notes": "RP-17d: club chairman in 1965-66; full birth date printed on the cited page; nationality as printed on the cited page: infobox/short description \"Scottish football chairman\"; born Blantyre, Scotland."
+  },
+  {
+    "id": "robert-lord-1908",
+    "firstName": "Robert",
+    "lastName": "Lord",
+    "born": "1908-06-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Lord_(football_chairman)"
+    ],
+    "notes": "RP-17e: Burnley chairman 1955-1981; full birth date in lead (Robert William Lord, 19 June 1908 - 8 December 1981); nationality printed: 'was an English businessman', short description 'English businessperson', born Burnley, Lancashire, England."
+  },
+  {
+    "id": "reg-pratt-1905",
+    "firstName": "Reg",
+    "lastName": "Pratt",
+    "born": "1905-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reg_Pratt"
+    ],
+    "notes": "RP-17e: West Ham chairman 1950-1979; birth date 20 June 1905 in infobox, born West Ham, England; nationality: short description 'English football club chairman'."
+  },
+  {
+    "id": "andrew-stephen-1906",
+    "firstName": "Andrew",
+    "lastName": "Stephen",
+    "born": "1906-05-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Stephen"
+    ],
+    "notes": "RP-17e: Sheffield Wednesday chairman 1956-1973; birth date in lead (20 May 1906 - 25 February 1980); nationality printed: 'a Scottish physician', born near Aberdeen."
+  },
+  {
+    "id": "tommy-trinder-1909",
+    "firstName": "Tommy",
+    "lastName": "Trinder",
+    "born": "1909-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Trinder"
+    ],
+    "notes": "RP-17e: Fulham chairman 1959-1976; birth date 24 March 1909, born Streatham, London, England; nationality printed: short description/lead 'English stage, screen and radio comedian'."
+  },
+  {
+    "id": "luis-tremonti-1938",
+    "firstName": "Luis",
+    "lastName": "Tremonti",
+    "born": "1938-06-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Tremonti"
+    ],
+    "notes": "RP-13: birth date as printed on his es.wikipedia article (born Olivos); nationality printed Argentine; clubs table lists Colon 1965 (40 matches)."
+  },
+  {
+    "id": "alfredo-obberti-1945",
+    "firstName": "Alfredo",
+    "lastName": "Obberti",
+    "born": "1945-08-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Obberti"
+    ],
+    "notes": "RP-13: birth date as printed on his es.wikipedia article (born Buenos Aires); clubs table lists Colon 1965-1966 (text says one season at Colon in 1965; the Huracan 1962-65 span also overlaps); also in the Colon 1965 champion squad table."
+  },
+  {
+    "id": "alejo-medina-1941",
+    "firstName": "Alejo",
+    "lastName": "Medina",
+    "born": "1941-02-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alejo_Medina"
+    ],
+    "notes": "RP-13b: birth date as printed on his es.wikipedia article; nationality printed Argentine; clubs table lists Colon 1965 (also in the Primera B 1965 scorer table, 21 goals, and the Colon champion squad table)."
+  },
+  {
+    "id": "luis-medina-1940",
+    "firstName": "Luis",
+    "lastName": "Medina",
+    "born": "1940-11-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Medina"
+    ],
+    "notes": "RP-13b: birth date as printed on his es.wikipedia article (born Machagai, Chaco); nationality printed Argentina; clubs table lists All Boys 1964-1965 and 1971; also in the Primera B 1965 scorer table (21 goals)."
   }
 ]
