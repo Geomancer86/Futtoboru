@@ -48,8 +48,9 @@ public class ScriptsLoader {
      * Load the Scripts bundled with a Season
      * 
      * MC-03 (D58 rail 4): each edition takes the country of its own competition. A league is founded on its
-     * authority's founding day when that falls in the season's start year (the Football League, 17 April 1888), else
-     * on the country calendar's `founding` day (17 April by default); a cup opens on its season calendar's opening
+     * authority's founding day when that falls in the season's start year (the Football League, 17 April 1888), on
+     * the season's first day when the authority is older (FIX-START-LEAGUES: Argentina 1965 on 1 January), else on the
+     * country calendar's `founding` day (17 April by default); a cup opens on its season calendar's opening
      * day (P2-14, season.json `calendar`, the country's own one when it has one).
      * 
      * @param editions the season's editions (in data order) with their competition
@@ -105,9 +106,17 @@ public class ScriptsLoader {
                  * Script execution date
                  */
                 LocalDateTime founded = authorityFounded != null ? authorityFounded.apply(competition) : null;
-                LocalDate day = founded != null && founded.getYear() == year ? founded.toLocalDate()
-                        : SeasonCalendar.forSeason(year, countryDataId).foundingDay(); // 17 April 1888 in England
-                LocalDateTime creation = day.atTime(19, 30);
+                LocalDateTime creation;
+                if (founded != null && founded.getYear() < year && season.getStartDate() != null) {
+                    // FIX-START-LEAGUES (D31): a league already running before the start season (Argentina 1965,
+                    // England 1892-93) exists from the career's first day with its fixtures; it waited for the
+                    // calendar's founding day (17 April), so a 1 January 1965 start had no league until mid-April
+                    creation = season.getStartDate();
+                } else {
+                    LocalDate day = founded != null && founded.getYear() == year ? founded.toLocalDate()
+                            : SeasonCalendar.forSeason(year, countryDataId).foundingDay(); // 17 April 1888 in England
+                    creation = day.atTime(19, 30);
+                }
                 theLeagueCreationScript.setExecutionTime(creation);
                 
                 /**

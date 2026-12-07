@@ -72,6 +72,41 @@ final class Career1965 {
                 startContracts.put(c.getId(), contractIds(c));
             }
         }
+        dayOneLeagues();
+    }
+
+    /**
+     * FIX-START-LEAGUES (D31): on the first day every league script due by then has run, and a start after the
+     * founding years (1900 on: every league is older than its start season) has its leagues in the main authority
+     * with their fixtures; a 1965 Argentine career once had none until 17 April
+     */
+    private void dayOneLeagues() {
+        String where = "day 1 " + today();
+        int due = 0;
+        for (com.rndmodgames.futtoboru.data.scripts.BasicScript s : game.getGameScripts()) {
+            if (s.getScriptType() == com.rndmodgames.futtoboru.data.scripts.BasicScript.LEAGUE_CREATION_SCRIPT
+                    && !s.getExecutionTime().isAfter(game.getGameDate())) {
+                due++;
+                if (!s.getIsExecuted()) {
+                    problems.add(where + ": league script not run: " + s.getName());
+                }
+            }
+        }
+        int leagues = game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null ? 0
+                : game.getMainAuthority().getLeagues().size();
+        if (leagues < due || (today().getYear() >= 1900 && leagues == 0)) {
+            problems.add(where + ": " + leagues + " leagues in the main authority (" + due + " due)");
+        }
+        if (leagues > 0 && today().getYear() >= 1900) {
+            for (com.rndmodgames.futtoboru.data.League l : game.getMainAuthority().getLeagues()) {
+                boolean fixtures = l.getLeagueClubs() != null && l.getLeagueClubs().stream()
+                        .anyMatch(c -> c.getScheduledMatches().stream().anyMatch(
+                                m -> m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH));
+                if (!fixtures) {
+                    problems.add(where + ": " + l.getName() + " has no fixtures");
+                }
+            }
+        }
     }
 
     /** New Game's 1965-66 start, as Liverpool's manager on the instant result (the slice tests the club's systems) */

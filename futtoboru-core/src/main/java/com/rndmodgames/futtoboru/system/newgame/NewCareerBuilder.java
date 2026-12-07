@@ -1029,6 +1029,11 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.atStart(
                 new com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context(currentGame, database(),
                         Futtoboru.randomOf(app), null));
+        // Step 12a1 (FIX-START-LEAGUES, D31): a season script due on the start day (a league older than the start
+        // season) runs now, so the first screen has its tables and fixtures; 1888-89's founding waits for 17 April
+        if (app.getScriptsManager() != null) {
+            app.getScriptsManager().checkGameScripts();
+        }
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
