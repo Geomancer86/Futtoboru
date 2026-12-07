@@ -263,6 +263,28 @@ class CupCalendar1965Tests extends BaseTest {
     }
 
     @Test
+    void aTieDrawnAfterItsDayMovesToTheNextFreeSaturday() {
+        // FIX-LONG1: the Scottish Cup's third round drawn on 23 February for 19 February was never played
+        Club a = game.getClubById(DatabaseLoader.getInstance().getClubByDataId("barrow").getId());
+        Club b = game.getClubById(DatabaseLoader.getInstance().getClubByDataId("rochdale").getId());
+        Match late = new Match();
+        late.setHomeClubId(a.getId());
+        late.setAwayClubId(b.getId());
+        late.setMatchType(Match.CUP_MATCH);
+        late.setMatchDateTime(d(1966, 2, 19).atTime(15, 0));
+        Match due = new Match();
+        due.setHomeClubId(a.getId());
+        due.setAwayClubId(b.getId());
+        due.setMatchType(Match.CUP_MATCH);
+        due.setMatchDateTime(d(1966, 2, 23).atTime(15, 0));
+        assertEquals(List.of(late), CupClashes.redateLate(game, List.of(late, due), d(1966, 2, 23)));
+        LocalDate moved = late.getMatchDateTime().toLocalDate();
+        assertTrue(moved.isAfter(d(1966, 2, 24)) && moved.isBefore(d(1966, 3, 25)), "moved to " + moved);
+        assertTrue(SeasonCalendar.isFree(game, a.getId(), moved) && SeasonCalendar.isFree(game, b.getId(), moved));
+        assertEquals(d(1966, 2, 23), due.getMatchDateTime().toLocalDate(), "a tie on today or later keeps its day");
+    }
+
+    @Test
     void aMidweekReplayGoesToTheNextFreeMidweek() {
         Club a = game.getClubById(DatabaseLoader.getInstance().getClubByDataId("barrow").getId());
         Club b = game.getClubById(DatabaseLoader.getInstance().getClubByDataId("rochdale").getId());
