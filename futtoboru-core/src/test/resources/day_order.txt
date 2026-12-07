@@ -41,6 +41,7 @@ scripts
 authority.schedule
 continental.cups
 matches.postpone
+cups.scratch
 alliance.founding
 leagues.founding
 clubs.arrivals

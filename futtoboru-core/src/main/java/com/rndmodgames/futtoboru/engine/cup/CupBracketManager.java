@@ -90,7 +90,19 @@ public class CupBracketManager {
         // C2-10: a save on dated tie rules whose competition has a block goes through the generic resolver
         TieRules tieRules = tieRulesFor(completedMatch);
         Long tieRootId = null;
-        if (!tieRules.legacy()) {
+        if (completedMatch.getWalkoverClubId() != null) {
+            // FIX-LINDEBT3: a scratched tie goes to the club left in it, whatever its leg or replay
+            winner = currentGame.getClubById(completedMatch.getWalkoverClubId());
+            if (!tieRules.legacy()) {
+                Match root = tieChain(completedMatch).get(0);
+                tieRootId = root.getId();
+                bracketMatch = root;
+                originalRound = root.getRound();
+                isFinal = isBracketFinal(root);
+            }
+            Log.info(Log.ENGINE_CUP, "CupBracketManager", "Tie " + completedMatch.getBracketPath() + ": walkover to "
+                    + (winner != null ? winner.getName() : completedMatch.getWalkoverClubId()));
+        } else if (!tieRules.legacy()) {
             List<Match> chain = tieChain(completedMatch);
             Match root = chain.get(0);
             TieResolver.Decision d = TieResolver.resolve(tieRules, played(chain), null, seasonYearOf(root),
