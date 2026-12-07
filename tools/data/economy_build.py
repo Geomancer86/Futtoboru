@@ -375,13 +375,85 @@ def report(built: dict) -> str:
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# START65-06 (START_1965): `python tools/data/economy_build.py 1965-66 [--write]`
+# Opening money of the 129 English + Scottish clubs of `proposed/club_strength_1965-66.json`. Output: `proposed/club_setup_START65-06.json`
+# (one row per club: balance in pounds, wageBill in pounds a year, contractBand, each with a source object); START65-07 reads it
+# next to club_setup_START65-05.json (ground/capacity). Earlier seasons' economy.json/contracts.json are not touched.
+# Strength bands (percentile_world, same cuts as fill_grounds): 1 top quarter -> wage standing `leading`, 2 and 3 -> `middling`,
+# 4 -> `small`; the weekly band is the ECO-11 1961 band of that standing in core recruitment/wages.json (no cap after 18 Jan 1961).
+# Average weekly wage = min + (max - min) * (0.15 + 0.35 * t), t the club's place inside its standing's percentile range, +-5%
+# jitter; wage bill = 22 paid players * average * 52 weeks (pence -> pounds). Balance = 0.25 * wage bill + 2 pounds a seat of
+# the ground (club_setup_START65-05 capacity, the gate reserve) with 0.8-1.2 jitter, rounded to 100. All `placeholder` (D30); a row of
+# `proposed/economy_1965_RP-31.json` (club, optional balance (pounds), wageBill (pounds a year), sources) wins and keeps its sources.
+# Deterministic (seeded per club); a second run changes nothing.
+SEASON65 = "1965-66"
+SETUP65_06 = "club_setup_START65-06.json"
+RP31 = "economy_1965_RP-31.json"
+SRC65 = "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+PAID_SQUAD = 22
+STAND65 = ((75.0, "leading", 75.0, 100.0), (25.0, "middling", 25.0, 75.0), (0.0, "small", 0.0, 25.0))
+SEAT_POUNDS = 2
+
+
+def _band65(pct: float) -> int:
+    return 1 if pct >= 75.0 else 2 if pct >= 50.0 else 3 if pct >= 25.0 else 4
+
+
+def _wage_band65(standing: str, core_root: Path) -> dict:
+    rows = _json(core_root / "core" / "recruitment" / "wages.json", [])
+    hit = [r for r in rows if r.get("type") == "band" and r.get("standing") == standing and not r.get("country")
+           and r.get("from") == "1961-01-18"]
+    if not hit:
+        raise SystemExit(f"no ECO-11 1961 wage band for {standing} in core recruitment/wages.json")
+    return hit[0]
+
+
+def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool = False) -> list:
+    import random
+    prop = staging / "proposed"
+    strength = _json(prop / "club_strength_1965-66.json", {})["clubs"]
+    caps = {r["club"]: r["capacity"] for r in _json(prop / "club_setup_START65-05.json", [])}
+    raw = _json(prop / RP31, [])
+    raw = raw.get("rows", []) if isinstance(raw, dict) else raw
+    rp = {r["club"]: r for r in raw if isinstance(r, dict) and r.get("club")}
+    out = []
+    for s in strength:
+        club, pct = s["club"], s["percentile_world"]
+        _lo, standing, plo, phi = next(x for x in STAND65 if pct >= x[0])
+        wb = _wage_band65(standing, core_root)
+        t = (pct - plo) / (phi - plo)
+        rng = random.Random(f"economy_build|{club}|1965")
+        avg = (wb["minWeeklyPence"] + (wb["maxWeeklyPence"] - wb["minWeeklyPence"]) * (0.15 + 0.35 * t)) * rng.uniform(0.95, 1.05)
+        bill = int(round(PAID_SQUAD * avg * 52 / 240.0 / 100.0)) * 100
+        bal = int(round((0.25 * bill + SEAT_POUNDS * caps.get(club, 0)) * rng.uniform(0.8, 1.2) / 100.0)) * 100
+        gen = {"kind": "generated", "confidence": "placeholder", "sources": [SRC65]}
+        r = rp.get(club, {})
+        sourced = {"kind": "sourced", "sources": list(r.get("sources") or [])}
+        out.append({"club": club, "band": _band65(pct), "percentileWorld": pct,
+                    "balance": int(r["balance"]) if r.get("balance") else bal, "balanceSource": sourced if r.get("balance") else gen,
+                    "wageBill": int(r["wageBill"]) if r.get("wageBill") else bill, "wageBillSource": sourced if r.get("wageBill") else gen,
+                    "contractBand": {"standing": standing, "currency": "gbp", "minWeeklyPence": wb["minWeeklyPence"],
+                                     "maxWeeklyPence": wb["maxWeeklyPence"], "bandId": wb["id"],
+                                     "confidence": wb.get("confidence", "placeholder")}})
+    if write:
+        (prop / SETUP65_06).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    return out
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("season", nargs="?")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--staging", type=Path, default=STAGING)
     ap.add_argument("--core-root", type=Path, default=CORE_ROOT)
+    ap.add_argument("--write", action="store_true")
     a = ap.parse_args(argv)
+    if a.season == SEASON65:
+        rows = build_1965(a.staging, a.core_root, a.write)
+        gen = sum(1 for r in rows if r["balanceSource"]["kind"] == "generated")
+        print(f"{a.season}: {len(rows)} clubs; balances generated {gen}, sourced {len(rows) - gen}")
+        return 0
     if not a.all and a.season not in seasons(a.staging):
         print("give a built season (see seasons()) or --all", file=sys.stderr)
         return 2
