@@ -58,6 +58,7 @@ public final class MenuEntries {
             new MenuEntry("match_history", GameScreenId.MATCH_HISTORY, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("competitions", GameScreenId.COMPETITIONS, Audience.MANAGER, GROUP_MATCHES),
             new MenuEntry("history", GameScreenId.HISTORY, Audience.ALL, GROUP_MATCHES),
+            new MenuEntry("season_laws_menu", GameScreenId.LAWS, Audience.ALL, GROUP_MATCHES), // POL-06
 
             new MenuEntry("club_info", GameScreenId.CLUB_INFO, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("finances", GameScreenId.FINANCES, Audience.MANAGER, GROUP_CLUB),

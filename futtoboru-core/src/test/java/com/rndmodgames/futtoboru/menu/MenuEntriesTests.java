@@ -25,7 +25,7 @@ class MenuEntriesTests {
     void managerMenu() {
         assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
                 GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
-                GameScreenId.HISTORY, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
+                GameScreenId.HISTORY, GameScreenId.LAWS, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
                 GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.CANDIDATES,
                 GameScreenId.REGISTRATIONS,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
@@ -34,7 +34,7 @@ class MenuEntriesTests {
 
     @Test
     void jobSeekerMenuHasNoClubScreens() {
-        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.HISTORY,
+        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.HISTORY, GameScreenId.LAWS,
                 GameScreenId.CLUB_BROWSER, GameScreenId.JOB_BOARD, GameScreenId.MY_APPLICATIONS,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
                 screens(MenuEntries.forProfession(false)));
