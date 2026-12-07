@@ -24892,6 +24892,270 @@
     "president": "hector-scott-1895"
   },
   {
+    "club": "cambridge-united",
+    "players": [
+      "ronnie-glover-1939",
+      "ron-skeels-1939",
+      "peter-hancock-1939",
+      "ralph-parsons-1942",
+      "peter-grummett-1944",
+      "dennis-bonetti-1940",
+      "gerry-matthewson-1937",
+      "eddie-conmy-1933",
+      "mike-fisher-1946",
+      "maurice-lea-1944",
+      "bobby-thompson-1941",
+      "mark-stokes-1933"
+    ],
+    "ground": "cambridge-united-ground",
+    "notes": "PROMO-CAMB-HER: no sourced squad; the builder generates the men (D65). Ground named from the clubs' Wikipedia pages. START-89b: balance 2000 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "ronnie-glover-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ron-skeels-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "peter-hancock-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ralph-parsons-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "peter-grummett-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "dennis-bonetti-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "gerry-matthewson-1937": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "eddie-conmy-1933": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "mike-fisher-1946": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "maurice-lea-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bobby-thompson-1941": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "mark-stokes-1933": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ronnie-glover-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ron-skeels-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "peter-hancock-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ralph-parsons-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "peter-grummett-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-bonetti-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gerry-matthewson-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "eddie-conmy-1933": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "mike-fisher-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "maurice-lea-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bobby-thompson-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "mark-stokes-1933": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 2000
+  },
+  {
+    "club": "hereford-united",
+    "players": [
+      "ron-sanderson-1944",
+      "mel-mannion-1939",
+      "doug-springett-1938",
+      "terry-leighton-1934",
+      "alf-brown-1946",
+      "terry-atkins-1937",
+      "terry-bellamy-1940",
+      "clive-sinclair-1941",
+      "colin-wood-1946",
+      "doug-ripley-1939",
+      "wilf-bacuzzi-1944",
+      "ron-mcneil-1941"
+    ],
+    "ground": "hereford-united-ground",
+    "notes": "PROMO-CAMB-HER: no sourced squad; the builder generates the men (D65). Ground named from the clubs' Wikipedia pages. START-89b: balance 2000 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "ron-sanderson-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "mel-mannion-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "doug-springett-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "terry-leighton-1934": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alf-brown-1946": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "terry-atkins-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "terry-bellamy-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "clive-sinclair-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "colin-wood-1946": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "doug-ripley-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "wilf-bacuzzi-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "ron-mcneil-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ron-sanderson-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "mel-mannion-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "doug-springett-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "terry-leighton-1934": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alf-brown-1946": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "terry-atkins-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "terry-bellamy-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "clive-sinclair-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "colin-wood-1946": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "doug-ripley-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "wilf-bacuzzi-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ron-mcneil-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 2000
+  },
+  {
     "club": "folkestone-town-1965",
     "players": [
       "david-haselden-1943",
@@ -25418,138 +25682,6 @@
     },
     "balance": 2000,
     "ground": "bedford-town-ground"
-  },
-  {
-    "club": "hereford-united",
-    "players": [
-      "ron-sanderson-1944",
-      "mel-mannion-1939",
-      "doug-springett-1938",
-      "terry-leighton-1934",
-      "alf-brown-1946",
-      "terry-atkins-1937",
-      "terry-bellamy-1940",
-      "clive-sinclair-1941",
-      "colin-wood-1946",
-      "doug-ripley-1939",
-      "wilf-bacuzzi-1944",
-      "ron-mcneil-1941"
-    ],
-    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
-    "positions": {
-      "ron-sanderson-1944": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "mel-mannion-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "doug-springett-1938": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "terry-leighton-1934": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "alf-brown-1946": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "terry-atkins-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "terry-bellamy-1940": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "clive-sinclair-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "colin-wood-1946": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "doug-ripley-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "wilf-bacuzzi-1944": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "ron-mcneil-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "ron-sanderson-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "mel-mannion-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "doug-springett-1938": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "terry-leighton-1934": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "alf-brown-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "terry-atkins-1937": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "terry-bellamy-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "clive-sinclair-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "colin-wood-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "doug-ripley-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "wilf-bacuzzi-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "ron-mcneil-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "balance": 2000,
-    "ground": "hereford-united-ground"
   },
   {
     "club": "weymouth-1965",
@@ -45878,138 +46010,6 @@
     },
     "balance": 2000,
     "ground": "nl65-minehead-ground"
-  },
-  {
-    "club": "nl65-bridgwater",
-    "players": [
-      "les-hickton-1941",
-      "dave-legg-1941",
-      "peter-brown-1941",
-      "mike-jones-1941",
-      "brian-tambling-1940",
-      "georges-hudson-1939",
-      "frank-hudson-1933",
-      "dave-bentley-1945",
-      "fred-clish-1944",
-      "clint-brown-1946",
-      "roy-greener-1936",
-      "john-neale-1939"
-    ],
-    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
-    "positions": {
-      "les-hickton-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "dave-legg-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "peter-brown-1941": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "mike-jones-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "brian-tambling-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "georges-hudson-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "frank-hudson-1933": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "dave-bentley-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "fred-clish-1944": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "clint-brown-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roy-greener-1936": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-neale-1939": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "les-hickton-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "dave-legg-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "peter-brown-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "mike-jones-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "brian-tambling-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "georges-hudson-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "frank-hudson-1933": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "dave-bentley-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "fred-clish-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "clint-brown-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roy-greener-1936": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "john-neale-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "balance": 2000,
-    "ground": "nl65-bridgwater-ground"
   },
   {
     "club": "peebles-rovers-1965",
