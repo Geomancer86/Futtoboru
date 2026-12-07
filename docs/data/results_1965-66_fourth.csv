@@ -13,10 +13,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,aldershot,hartlepools-united,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,luton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,aldershot,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-06,aldershot,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,aldershot,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-02-12,aldershot,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,aldershot,rochdale,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-01-29,aldershot,rochdale,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,aldershot,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,torquay-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -36,10 +36,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barnsley,hartlepools-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,barnsley,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-04-29,barnsley,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,barnsley,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-08-24,barnsley,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,barnsley,rochdale,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-08,barnsley,rochdale,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,barnsley,southport-central,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,stockport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,torquay-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -59,10 +59,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barrow,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,luton-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,barrow,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-02-26,barrow,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,barrow,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-11-06,barrow,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,barrow,rochdale,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-02,barrow,rochdale,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,barrow,southport-central,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,torquay-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -82,10 +82,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-city,hartlepools-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,lincoln-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,luton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,bradford-city,newport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-12-11,bradford-city,newport-county,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,bradford-city,notts-county,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-01-12,bradford-city,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,bradford-city,rochdale,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-01-01,bradford-city,rochdale,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,bradford-city,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,stockport-county,1,7,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,torquay-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -105,10 +105,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-park-avenue,hartlepools-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,luton-town,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,bradford-park-avenue,newport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-02-12,bradford-park-avenue,newport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,bradford-park-avenue,notts-county,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-05-07,bradford-park-avenue,burslem-port-vale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,bradford-park-avenue,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-08-24,bradford-park-avenue,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,bradford-park-avenue,southport-central,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -128,10 +128,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,chester,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chester,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chester,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,chester,newport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-16,chester,newport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,chester,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-03-26,chester,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,chester,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-04-02,chester,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,chester,southport-central,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chester,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chester,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -151,10 +151,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,chesterfield-fc,hartlepools-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,lincoln-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,luton-town,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,chesterfield-fc,newport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-08-21,chesterfield-fc,newport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,chesterfield-fc,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-12-18,chesterfield-fc,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,chesterfield-fc,rochdale,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-09-11,chesterfield-fc,rochdale,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,chesterfield-fc,southport-central,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -197,10 +197,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,crewe-alexandra,hartlepools-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,lincoln-city,7,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,crewe-alexandra,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-02,crewe-alexandra,newport-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,crewe-alexandra,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-03-09,crewe-alexandra,burslem-port-vale,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,crewe-alexandra,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-16,crewe-alexandra,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,crewe-alexandra,southport-central,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,torquay-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -220,10 +220,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,darlington,hartlepools-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,lincoln-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,darlington,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-05-09,darlington,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,darlington,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-09-11,darlington,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,darlington,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-02-28,darlington,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,darlington,southport-central,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,torquay-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -243,10 +243,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,doncaster-rovers,hartlepools-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,doncaster-rovers,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-19,doncaster-rovers,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,doncaster-rovers,notts-county,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-11-19,doncaster-rovers,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,doncaster-rovers,rochdale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-04,doncaster-rovers,rochdale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,doncaster-rovers,southport-central,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,torquay-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -266,10 +266,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,halifax-town,hartlepools-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,halifax-town,newport-county,4,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-12-31,halifax-town,newport-county,4,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,halifax-town,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-05-10,halifax-town,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,halifax-town,rochdale,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-29,halifax-town,rochdale,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,halifax-town,southport-central,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,stockport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,torquay-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -289,10 +289,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,hartlepools-united,halifax-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,hartlepools-united,newport-county,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-09-18,hartlepools-united,newport-county,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,hartlepools-united,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-01-08,hartlepools-united,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,hartlepools-united,rochdale,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-05-16,hartlepools-united,rochdale,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,hartlepools-united,southport-central,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,torquay-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -312,10 +312,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,halifax-town,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,hartlepools-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,luton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,lincoln-city,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-30,lincoln-city,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,lincoln-city,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-03-12,lincoln-city,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,lincoln-city,rochdale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-04-16,lincoln-city,rochdale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,lincoln-city,southport-central,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,stockport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -335,38 +335,38 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,luton-town,halifax-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,hartlepools-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,luton-town,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-09-04,luton-town,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,luton-town,notts-county,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-05-14,luton-town,burslem-port-vale,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,luton-town,rochdale,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-19,luton-town,rochdale,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,luton-town,southport-central,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,torquay-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,tranmere-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,wrexham,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,aldershot,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,barrow,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,bradford-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,chester,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,chesterfield-fc,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-11-22,newport-county,aldershot,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-04-09,newport-county,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-09-11,newport-county,barrow,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-05-07,newport-county,bradford-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-03-07,newport-county,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-05-23,newport-county,chester,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-01-31,newport-county,chesterfield-fc,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1966-05-28,newport-county,colchester-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
-,newport-county,crewe-alexandra,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,darlington,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,doncaster-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,halifax-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,hartlepools-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,luton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-21,newport-county,crewe-alexandra,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-11-08,newport-county,darlington,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-09-25,newport-county,doncaster-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-10-09,newport-county,halifax-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-03-12,newport-county,hartlepools-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-05-02,newport-county,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-05-25,newport-county,luton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-10-25,newport-county,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1966-04-11,newport-county,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,newport-county,rochdale,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,southport-central,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,torquay-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,tranmere-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,newport-county,wrexham,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-08-28,newport-county,rochdale,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-03-25,newport-county,southport-central,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-01-08,newport-county,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-09-13,newport-county,torquay-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1965-11-19,newport-county,tranmere-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-05-16,newport-county,wrexham,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,notts-county,aldershot,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,barrow,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -382,9 +382,9 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,hartlepools-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,notts-county,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-01-15,notts-county,newport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1965-09-25,notts-county,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,notts-county,rochdale,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-05-21,notts-county,rochdale,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,notts-county,southport-central,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,stockport-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -413,29 +413,29 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1966-01-01,burslem-port-vale,torquay-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
 1966-02-05,burslem-port-vale,tranmere-rovers,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
 1966-04-30,burslem-port-vale,wrexham,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,rochdale,aldershot,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,barrow,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,bradford-city,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,chester,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-08-21,rochdale,aldershot,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-04-11,rochdale,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-03-25,rochdale,barrow,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-10-08,rochdale,bradford-city,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-09-14,rochdale,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-11-05,rochdale,chester,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-02-26,rochdale,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 1966-03-11,rochdale,colchester-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
-,rochdale,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,darlington,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,doncaster-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,halifax-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,hartlepools-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,luton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-12-18,rochdale,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-04-22,rochdale,darlington,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-02-12,rochdale,doncaster-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-04-19,rochdale,halifax-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-04-26,rochdale,hartlepools-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-11-20,rochdale,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-09-24,rochdale,luton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-02-05,rochdale,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+1966-01-08,rochdale,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 1965-10-22,rochdale,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,rochdale,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,torquay-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,tranmere-rovers,3,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,rochdale,wrexham,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-05,rochdale,southport-central,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-04-09,rochdale,stockport-county,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-09-04,rochdale,torquay-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1966-05-06,rochdale,tranmere-rovers,3,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+1965-12-27,rochdale,wrexham,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,southport-central,aldershot,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,barrow,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -451,10 +451,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,southport-central,hartlepools-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,luton-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,southport-central,newport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-02,southport-central,newport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,southport-central,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-04-23,southport-central,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,southport-central,rochdale,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-11-22,southport-central,rochdale,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,southport-central,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,torquay-united,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,tranmere-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -474,10 +474,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stockport-county,hartlepools-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,stockport-county,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-05-20,stockport-county,newport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,stockport-county,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-02-18,stockport-county,burslem-port-vale,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,stockport-county,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-04-29,stockport-county,rochdale,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,stockport-county,southport-central,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,torquay-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,tranmere-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -497,10 +497,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,torquay-united,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,lincoln-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,torquay-united,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-08-25,torquay-united,newport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,torquay-united,notts-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-10-09,torquay-united,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,torquay-united,rochdale,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-02-19,torquay-united,rochdale,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,torquay-united,southport-central,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,stockport-county,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,tranmere-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -520,10 +520,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,tranmere-rovers,hartlepools-united,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,tranmere-rovers,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-04-15,tranmere-rovers,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,tranmere-rovers,notts-county,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-08-27,tranmere-rovers,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,tranmere-rovers,rochdale,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-12-10,tranmere-rovers,rochdale,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,tranmere-rovers,southport-central,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,stockport-county,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,torquay-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -543,10 +543,10 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,wrexham,hartlepools-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-,wrexham,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-04-25,wrexham,newport-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 ,wrexham,notts-county,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-05-04,wrexham,burslem-port-vale,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-,wrexham,rochdale,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1966-03-30,wrexham,rochdale,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 ,wrexham,southport-central,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,stockport-county,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,torquay-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division

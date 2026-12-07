@@ -23,30 +23,30 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,afc-bournemouth,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,afc-bournemouth,york-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,brentford,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,bristol-rovers,0,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,exeter-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,new-brompton,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-11,brentford,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-02-05,brentford,bristol-rovers,0,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-11-20,brentford,exeter-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-05-28,brentford,new-brompton,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-11-23,brentford,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 1966-04-09,brentford,hull-city,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
 1966-05-07,brentford,mansfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
-,brentford,millwall-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,oxford-united,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,peterborough-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-06,brentford,millwall-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-10-23,brentford,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-02-26,brentford,oxford-united,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-01-08,brentford,peterborough-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 1965-08-21,brentford,queens-park-rangers,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
-,brentford,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,scunthorpe-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,shrewsbury-town,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,walsall,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brentford,york-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-23,brentford,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-10-09,brentford,scunthorpe-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-09-14,brentford,shrewsbury-town,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-03-01,brentford,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-09-18,brentford,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-03-05,brentford,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-03-19,brentford,walsall,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1966-05-10,brentford,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-10-02,brentford,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
+1965-09-04,brentford,york-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,brighton-and-hove-albion,afc-bournemouth,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,brighton-and-hove-albion,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-08,brighton-and-hove-albion,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,brighton-and-hove-albion,bristol-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,brighton-and-hove-albion,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,brighton-and-hove-albion,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -69,7 +69,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,brighton-and-hove-albion,workington,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,brighton-and-hove-albion,york-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,bristol-rovers,afc-bournemouth,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,bristol-rovers,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-08-28,bristol-rovers,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,bristol-rovers,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,bristol-rovers,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,bristol-rovers,new-brompton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -92,7 +92,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bristol-rovers,workington,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,bristol-rovers,york-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,exeter-city,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,exeter-city,brentford,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-16,exeter-city,brentford,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,exeter-city,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,exeter-city,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,exeter-city,new-brompton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -115,7 +115,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,exeter-city,workington,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,exeter-city,york-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,new-brompton,afc-bournemouth,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,new-brompton,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-30,new-brompton,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,new-brompton,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,new-brompton,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,new-brompton,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -138,7 +138,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,new-brompton,workington,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,new-brompton,york-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,grimsby-town,afc-bournemouth,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,grimsby-town,brentford,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-08-24,grimsby-town,brentford,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,grimsby-town,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,grimsby-town,bristol-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,grimsby-town,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -207,7 +207,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,mansfield-town,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 1966-04-11,mansfield-town,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
 ,millwall-athletic,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,millwall-athletic,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-02,millwall-athletic,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,millwall-athletic,brighton-and-hove-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,millwall-athletic,bristol-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,millwall-athletic,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -230,7 +230,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,millwall-athletic,workington,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,millwall-athletic,york-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oldham-athletic,afc-bournemouth,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,oldham-athletic,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-01-15,oldham-athletic,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,oldham-athletic,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oldham-athletic,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oldham-athletic,exeter-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -253,7 +253,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,oldham-athletic,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oldham-athletic,york-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oxford-united,afc-bournemouth,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,oxford-united,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-09-11,oxford-united,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,oxford-united,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oxford-united,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oxford-united,exeter-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -276,7 +276,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,oxford-united,workington,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,oxford-united,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,peterborough-united,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,peterborough-united,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-21,peterborough-united,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,peterborough-united,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,peterborough-united,bristol-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,peterborough-united,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -322,7 +322,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1966-04-02,queens-park-rangers,workington,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
 1966-01-01,queens-park-rangers,york-city,7,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
 ,reading,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,reading,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-27,reading,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,reading,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,reading,bristol-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,reading,exeter-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -345,7 +345,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,reading,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,reading,york-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,scunthorpe-united,afc-bournemouth,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,scunthorpe-united,brentford,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-01-01,scunthorpe-united,brentford,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,scunthorpe-united,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,scunthorpe-united,bristol-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,scunthorpe-united,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -368,7 +368,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,scunthorpe-united,workington,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,scunthorpe-united,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,shrewsbury-town,afc-bournemouth,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,shrewsbury-town,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-06,shrewsbury-town,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,shrewsbury-town,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,shrewsbury-town,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,shrewsbury-town,exeter-city,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -391,7 +391,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,shrewsbury-town,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,shrewsbury-town,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,southend-united,afc-bournemouth,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,southend-united,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-07,southend-united,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,southend-united,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,southend-united,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,southend-united,exeter-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -414,7 +414,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,southend-united,workington,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,southend-united,york-city,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swansea-town,afc-bournemouth,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,swansea-town,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-12,swansea-town,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,swansea-town,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swansea-town,bristol-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swansea-town,exeter-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -437,7 +437,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,swansea-town,workington,1,6,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swansea-town,york-city,7,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swindon-town,afc-bournemouth,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,swindon-town,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-02-12,swindon-town,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,swindon-town,brighton-and-hove-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swindon-town,bristol-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swindon-town,exeter-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -460,7 +460,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,swindon-town,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,swindon-town,york-city,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,walsall,afc-bournemouth,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,walsall,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-09-25,walsall,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,walsall,brighton-and-hove-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,walsall,bristol-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,walsall,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -483,7 +483,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,walsall,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,walsall,york-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,watford,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,watford,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-16,watford,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,watford,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,watford,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,watford,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -506,7 +506,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,watford,workington,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,watford,york-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,workington,afc-bournemouth,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,workington,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-26,workington,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,workington,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,workington,bristol-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,workington,exeter-city,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
@@ -529,7 +529,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,workington,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,workington,york-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,york-city,afc-bournemouth,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
-,york-city,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-28,york-city,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Brentford_F.C._season
 ,york-city,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,york-city,bristol-rovers,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
 ,york-city,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
