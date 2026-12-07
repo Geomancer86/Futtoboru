@@ -134,6 +134,25 @@ public final class MatchWatchView {
     private final java.util.List<MatchCommand.Kind> orderKinds = new java.util.ArrayList<>();
     private final java.util.List<Integer> orderArgs = new java.util.ArrayList<>();
     private final java.util.List<String> orderLabels = new java.util.ArrayList<>();
+    /** TAC65-09: the Substitute button (hidden without a bench) and its picker, shown in the place of the orders */
+    private final SubstitutePanel subPanel = new SubstitutePanel("ticker.ink", "ticker.ink.soft",
+            new SubstitutePanel.Listener() {
+                @Override
+                public void picking(boolean open) {
+                    showSubPicker(open);
+                }
+
+                @Override
+                public void send(int slot, int benchPlace) {
+                    substitute(slot, benchPlace);
+                }
+            });
+    /** TAC65-09: the dock's cell of the orders, which holds the substitute picker while it is open */
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<Actor> ordersCell;
+    private VisTable ordersTable;
+    /** TAC65-09: the manager's substitute order sent and not yet made or refused (null: none), and the log read */
+    private MatchCommand pendingSub;
+    private int pendingSubRead;
     private final Team managerSide;
     /** The newspaper "GOAL!" banner over the pitch (a view of the last goal event, never the simulation). */
     private final VisTable banner = new VisTable();
@@ -686,7 +705,10 @@ public final class MatchWatchView {
         // U-20 lane C: the orders and the controls sit in a dock; on a front-end theme it takes the theme's panel and
         // the theme's buttons and fonts (dressed every frame in render), the newsprint ticker above stays as it is
         dock.add(feed()).growX().padBottom(UiTheme.space("xs")).row();
-        dock.add(orders()).growX().row();
+        ordersTable = orders();
+        ordersCell = dock.add((Actor) ordersTable).growX();
+        ordersCell.row();
+        dock.add(subPanel).growX().padTop(UiTheme.space("xs")).row(); // TAC65-09
         boolean themed = themedDock();
         if (themed) {
             dock.add(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.hairline()).growX().height(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.HAIRLINE)
@@ -949,6 +971,73 @@ public final class MatchWatchView {
         if (halfOrders != null) {
             halfOrders.refresh(st);
         }
+        refreshSubstitute();
+    }
+
+    /** TAC65-09: the Substitute button read again from the live match (the referee's own check). */
+    private void refreshSubstitute() {
+        if (session.readOnly() || live.finished()) {
+            subPanel.refresh(SubstituteMenu.HIDDEN, null);
+            return;
+        }
+        if (pendingSub != null) {
+            MatchEventLog log = live.events();
+            for (; pendingSubRead < log.size(); pendingSubRead++) {
+                MatchEventType type = log.type(pendingSubRead);
+                if ((type == MatchEventType.SUBSTITUTION || type == MatchEventType.SUB_REFUSED)
+                        && log.get(pendingSubRead).side() == managerSide) {
+                    pendingSub = null;
+                    break;
+                }
+            }
+        }
+        int team = managerSide.ordinal();
+        SubstituteMenu.State st = SubstituteMenu.of(live, managerSide,
+                slot -> surnameOf.apply(MatchEvent.ref(team, slot)), this::benchName);
+        if (pendingSub != null && !st.off().stream().anyMatch(m -> m.index() == pendingSub.subSlot())) {
+            pendingSub = null; // the man named has left the field
+        }
+        subPanel.refresh(st, pendingSub != null ? "watch_sub_waiting" : null);
+    }
+
+    /** TAC65-09: the surname of the manager's bench man at {@code place} (the frozen sheet's bench order). */
+    private String benchName(int place) {
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = managerSide == Team.HOME ? match.getHomeSheet()
+                : match.getAwaySheet();
+        Club club = managerSide == Team.HOME ? homeClub : awayClub;
+        java.util.List<Long> bench = sheet == null ? null : sheet.getBench();
+        Long id = bench != null && place >= 0 && place < bench.size() ? bench.get(place) : null;
+        if (id == null || club == null || club.getPlayers() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+            if (p != null && id.equals(p.getId())) {
+                return MatchVoices.surname(p);
+            }
+        }
+        return null;
+    }
+
+    /** TAC65-09: the substitute picker takes the place of the orders while it is open. */
+    private void showSubPicker(boolean open) {
+        if (ordersCell != null) {
+            ordersCell.setActor(open ? subPanel.picker() : ordersTable);
+            dock.invalidateHierarchy();
+        }
+    }
+
+    /** TAC65-09: the manager's substitute order, on the logged path; made at the next dead ball the laws allow. */
+    void substitute(int slot, int benchPlace) {
+        if (skipping || session.readOnly()) {
+            return;
+        }
+        MatchCommand c = SubstituteMenu.send(live, managerSide, slot, benchPlace);
+        if (c != null) {
+            pendingSub = c;
+            pendingSubRead = live.events().size();
+            Log.info(Log.UI_MATCH, "MatchWatchView", "substitute order slot " + slot + " bench " + benchPlace);
+        }
+        refreshSubstitute();
     }
 
     /** ECS-CMD: the manager's side's goals less the other side's. */
