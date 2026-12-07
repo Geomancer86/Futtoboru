@@ -736,8 +736,8 @@ public final class ForeignLeagues {
                     ring.add(null);
                 }
                 int m = ring.size();
-                LocalDate day = split.secondOpening(year);
                 for (int round = 0; round < m - 1; round++) {
+                    LocalDate day = split.secondRoundDay(year, round, m - 1);
                     for (int i = 0; i < m / 2; i++) {
                         String a = ring.get(i);
                         String b = ring.get(m - 1 - i);
@@ -752,7 +752,6 @@ public final class ForeignLeagues {
                         results.add(new Result(day, home, away,
                                 goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
                     }
-                    day = day.plusWeeks(1);
                     ring.add(1, ring.remove(m - 1));
                 }
             }
@@ -776,20 +775,54 @@ public final class ForeignLeagues {
 
         /** @return the first round day (a Sunday) of the first tournament of {@code year} */
         public LocalDate firstOpening(int year) {
-            return LocalDate.of(year, firstMonth, firstDay)
+            int[] d = SPLIT_DATES.getOrDefault(first + ":" + year, new int[] { firstMonth, firstDay });
+            return LocalDate.of(year, d[0], d[1])
                     .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
         }
 
         /** @return the first round day (a Sunday) of the second tournament of {@code year} */
         public LocalDate secondOpening(int year) {
-            return LocalDate.of(year, secondMonth, secondDay)
+            int[] d = SPLIT_DATES.getOrDefault(second + ":" + year, new int[] { secondMonth, secondDay });
+            return LocalDate.of(year, d[0], d[1])
                     .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
+        }
+
+        /**
+         * ER66-06c: the day of round {@code round} (from 0) of the second tournament of {@code year} that plays
+         * {@code rounds} rounds: a Sunday a week, or Sunday and Wednesday when the Sundays would run past 22 December
+         * (the October openings of 1971 and 1972; the year's calendar turns on 1 January: placeholder, D30).
+         */
+        public LocalDate secondRoundDay(int year, int round, int rounds) {
+            LocalDate open = secondOpening(year);
+            if (!open.plusWeeks(Math.max(0, rounds - 1L)).isAfter(LocalDate.of(year, 12, 22))) {
+                return open.plusWeeks(round);
+            }
+            return open.plusWeeks(round / 2).plusDays(round % 2 == 0 ? 0 : 3);
         }
     }
 
     /** ER66-06: the split leagues, by league id. */
     private static final Map<String, Split> SPLITS = Map.of(ARGENTINA,
             new Split(1967, "argentine-metropolitano", "argentine-nacional", 3, 3, 9, 8, 16));
+
+    /**
+     * ER66-06c: each tournament's printed opening day per year ({@code <competition>:<year>} -> month, day), es
+     * Wikipedia "Campeonato Metropolitano <year> (Argentina)" and "Campeonato Nacional <year> (Argentina)" (infobox
+     * "Fecha de inicio"). A year not listed reuses the record's 1967 day (placeholder, D30).
+     */
+    static final Map<String, int[]> SPLIT_DATES = Map.ofEntries(
+            Map.entry("argentine-metropolitano:1967", new int[] { 3, 3 }),
+            Map.entry("argentine-metropolitano:1968", new int[] { 3, 1 }),
+            Map.entry("argentine-metropolitano:1969", new int[] { 2, 21 }),
+            Map.entry("argentine-metropolitano:1970", new int[] { 3, 20 }),
+            Map.entry("argentine-metropolitano:1971", new int[] { 3, 5 }),
+            Map.entry("argentine-metropolitano:1972", new int[] { 2, 25 }),
+            Map.entry("argentine-nacional:1967", new int[] { 9, 8 }),
+            Map.entry("argentine-nacional:1968", new int[] { 9, 6 }),
+            Map.entry("argentine-nacional:1969", new int[] { 9, 5 }),
+            Map.entry("argentine-nacional:1970", new int[] { 9, 4 }),
+            Map.entry("argentine-nacional:1971", new int[] { 10, 8 }),
+            Map.entry("argentine-nacional:1972", new int[] { 10, 13 }));
 
     /** One competition's season inside a league's year (a split year has two). */
     public record Edition(String competition, Season season) {

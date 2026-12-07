@@ -95,6 +95,16 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
       ]
     },
+    "chaco-for-ever": {
+      "hook": "El club albinegro de Resistencia, fundado en 1913, dos temporadas en Primera División (1989-91).",
+      "history": [
+        "Chaco For Ever se fundó el 27 de julio de 1913 en Resistencia, Chaco, por Alfredo López Lotero, Humberto Brignole y Justino Soto, que se separaron del Club Sarmiento. Viste de blanco y negro y juega en el estadio Juan Alberto García.",
+        "Ganó el Nacional B en 1988-89, jugó en Primera División en 1989-90 y 1990-91, ganó el Argentino A en 1995-96 y volvió a la Primera B Nacional en diciembre de 2021 al vencer 1-0 a Gimnasia y Tiro en la final."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+      ]
+    },
     "club-almagro": {
       "hook": "El club tricolor que subió en 1937 y bajó en 1938.",
       "history": [
@@ -133,6 +143,26 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta",
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
+      ]
+    },
+    "club-atletico-belgrano": {
+      "hook": "El club celeste de Alberdi, en Córdoba, fundado por niños en 1905.",
+      "history": [
+        "Belgrano de Córdoba se fundó oficialmente el 19 de marzo de 1905 en un descampado del entonces Pueblo de La Toma, hoy barrio Alberdi, por un grupo de niños (entre ellos los cinco hermanos Lascano) y una mujer adulta, Rosario Soria de Lascano. Viste de celeste con detalles blancos y juega en el Julio César Villagra, el Gigante de Alberdi (capacidad 38.500, inaugurado el 17 de marzo de 1929).",
+        "Fue el primer campeón de la Liga Cordobesa en 1933, entró al campeonato nacional en 1968 y llegó por primera vez a Primera División en 1991. Su gran rival es Talleres."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ]
+    },
+    "club-atletico-central-cordoba-santiago-del-estero": {
+      "hook": "El Ferroviario de Santiago del Estero, campeón de la Copa Argentina en 2024.",
+      "history": [
+        "Central Córdoba se fundó el 3 de junio de 1919 en Santiago del Estero, en la esquina de la Av. Belgrano y Sarmiento, por un grupo que incluía a Alfredo Terrera y Cruciano Figueroa. Juega de blanco y negro en el Estadio Alfredo Terrera (inaugurado el 21 de octubre de 1946) y, en la mayoría de los partidos, en el Estadio Único Madre de Ciudades (inaugurado el 4 de marzo de 2021). Sus rivales son Güemes y Mitre.",
+        "Ganó el Torneo Federal A en 2018 y la Copa Argentina 2024 (1-0 a Vélez), el primer título de su historia, que le dio plaza en la Copa Libertadores y la Copa Sudamericana de 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ]
     },
     "club-atletico-colegiales-argentina": {
@@ -217,6 +247,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
       ]
     },
+    "club-atletico-san-martin-tucuman": {
+      "hook": "El Santo de Tucumán, fundado en 1909 por 14 jóvenes del sur de la ciudad, de rojo y blanco.",
+      "history": [
+        "San Martín de Tucumán firmó su acta de fundación el 2 de noviembre de 1909; sus 14 fundadores eran jóvenes de la populosa zona sur de la ciudad. Viste de rojo y blanco, juega en La Ciudadela, inaugurada el 24 de marzo de 1932, y es El Santo.",
+        "Ganó la Copa de la República en 1944, el Torneo Argentino B en 2004-05 y la Primera B Nacional en 2007-08, y jugó en Primera División en 1988-89, 1992-93, 2008-09 y 2018-19."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+      ]
+    },
     "club-atletico-san-telmo": {
       "hook": "El Candombero azul y celeste, fundado en 1904 en el barrio de San Telmo, con una temporada en Primera (1976).",
       "history": [
@@ -288,6 +328,16 @@
         "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
       ]
     },
+    "club-sportivo-independiente-rivadavia": {
+      "hook": "La Lepra de Mendoza, club azul fundado en 1913 y campeón de la Copa Argentina en 2025.",
+      "history": [
+        "Independiente Rivadavia de Mendoza fecha su fundación el 24 de enero de 1913 y adoptó su forma actual con la fusión con el Club Sportivo Rivadavia el 4 de enero de 1919; había empezado como Club Belgrano en 1902. Viste de azul y juega en el estadio Bautista Gargantini, inaugurado el 5 de abril de 1925.",
+        "Tiene 25 títulos de la Liga Mendocina, ganó el Torneo Regional en 1980, llegó a Primera División en 2023 y ganó la Copa Argentina el 5 de noviembre de 2025, al vencer a Argentinos Juniors por penales."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+      ]
+    },
     "club-tristan-suarez": {
       "hook": "El Lechero de Tristán Suárez, Ezeiza, azul y blanco, en la Primera Nacional desde 2021.",
       "history": [
@@ -350,6 +400,16 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+      ]
+    },
+    "gimnasia-y-esgrima-de-mendoza": {
+      "hook": "El club blanquinegro de Mendoza, fundado en 1908 y 20 veces campeón de la Liga Mendocina.",
+      "history": [
+        "Gimnasia y Esgrima de Mendoza se fundó el 30 de agosto de 1908 en la ciudad de Mendoza por miembros del Club de Pelota, heredero a su vez de un Club de Esgrima de 1890. Viste de blanco y negro y se lo conoce como el Lobo del Parque.",
+        "Ganó la Liga Mendocina en 20 ocasiones entre 1922 y 2001, participó en el campeonato nacional entre 1967 y 1985, ganó el Torneo Argentino B en 2005-06 y 2013-14 y juega en el estadio Víctor Antonio Legrotaglie, inaugurado el 25 de marzo de 1934."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
       ]
     },
     "gimnasia-y-esgrima-la-plata": {
@@ -447,6 +507,16 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
         "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "talleres-cordoba": {
+      "hook": "Un club de los talleres ferroviarios de Córdoba que tomó las rayas del Blackburn Rovers.",
+      "history": [
+        "Talleres se fundó el 12 de octubre de 1913 en Córdoba por obreros de los talleres del Ferrocarril Central Córdoba; la primera reunión fue el 4 de octubre, pero la fecha se corrió al 12 para resolver una disputa con la Liga Cordobesa. Tomás Lawson fue el primer presidente, y entre los fundadores estaban Ángel Savatelli, el escritor Juan Filloy y José María Sánchez. Lawson adoptó las rayas verticales del Blackburn Rovers, que dieron al club su albiazul.",
+        "Nació como Atlético Talleres Central Córdoba, se fusionó con Olimpo Infantil en 1913 y tomó el nombre Club Atlético Talleres en 1918. Como Central Córdoba ganó la Liga Cordobesa en 1915 y 1916, fue expulsado en 1917 por una disputa por la lesión de un arquero y volvió en 1918 como Talleres para ganar el campeonato de ese año. Su estadio de Barrio Jardín se inauguró recién en 1931."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
       ]
     },
     "talleres-remedios-de-escalada": {
