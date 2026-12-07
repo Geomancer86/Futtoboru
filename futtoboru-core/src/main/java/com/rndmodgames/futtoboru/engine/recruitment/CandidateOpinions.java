@@ -159,7 +159,15 @@ public final class CandidateOpinions {
      */
     public static double talk(com.rndmodgames.futtoboru.system.SaveGame game, com.rndmodgames.futtoboru.data.Club club,
             com.rndmodgames.futtoboru.data.Player man, com.rndmodgames.futtoboru.engine.random.RandomSource root) {
-        return com.rndmodgames.futtoboru.engine.regen.HypeEffects.interest(game, club, man, root) * ABILITY_SPAN;
+        return talk(game, club, man, null, root);
+    }
+
+    /** RG-17: as {@link #talk}, with the following the club holds on a boy turned candidate ({@code c}) on top */
+    public static double talk(com.rndmodgames.futtoboru.system.SaveGame game, com.rndmodgames.futtoboru.data.Club club,
+            com.rndmodgames.futtoboru.data.Player man, com.rndmodgames.futtoboru.data.recruitment.Candidate c,
+            com.rndmodgames.futtoboru.engine.random.RandomSource root) {
+        return (com.rndmodgames.futtoboru.engine.regen.HypeEffects.interest(game, club, man, root)
+                + com.rndmodgames.futtoboru.engine.regen.BoyPromotion.interest(c, club)) * ABILITY_SPAN;
     }
 
     /** The ordering score: his estimated ability, then the committee's and the staff's leanings. */

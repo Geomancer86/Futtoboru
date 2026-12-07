@@ -50,6 +50,8 @@ public final class Perception {
     public static final double BIAS = 1.0;
     /** what a man known in the observer's network regions is worth before anyone has seen him */
     public static final float HEARD_MINUTES = 15f;
+    /** RG-17: what a club that followed him as a boy has seen of him (placeholder, D30) */
+    public static final float FOLLOWED_MINUTES = 180f;
     /** character is slower to read than legs; an outfield man is rarely seen in goal */
     static final double MENTAL_TAU = 2.0;
     static final double KEEPER_TAU_OUTFIELD = 10.0;
@@ -524,6 +526,9 @@ public final class Perception {
         if (candidate != null && candidate.getRegion() != null
                 && o.judgement().getNetwork().contains(candidate.getRegion())) {
             m += HEARD_MINUTES;
+        }
+        if (candidate != null && candidate.followedBy(o.clubId())) {
+            m += FOLLOWED_MINUTES; // RG-17: a club that followed him as a boy has seen him at school: a smaller sigma
         }
         return m;
     }
