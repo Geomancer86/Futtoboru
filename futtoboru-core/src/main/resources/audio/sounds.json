@@ -1,6 +1,122 @@
 {
+  "applause": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 400,
+      "priority": 5,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
+  "away_cheer": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 400,
+      "priority": 6,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
+  "bed_excite": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        1.0,
+        1.0
+      ],
+      "maxVoices": 1,
+      "cooldownMs": 0,
+      "priority": 9,
+      "status": "placeholder",
+      "loop": true,
+      "durationMs": {}
+    }
+  ],
+  "bed_jeer": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        1.0,
+        1.0
+      ],
+      "maxVoices": 1,
+      "cooldownMs": 0,
+      "priority": 8,
+      "status": "placeholder",
+      "loop": true,
+      "durationMs": {}
+    }
+  ],
+  "bed_murmur": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        1.0,
+        1.0
+      ],
+      "maxVoices": 1,
+      "cooldownMs": 0,
+      "priority": 9,
+      "status": "placeholder",
+      "loop": true,
+      "durationMs": {}
+    }
+  ],
+  "block": [
+    {
+      "files": [],
+      "bus": "effects",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 60,
+      "priority": 4,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
+  "boo": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 400,
+      "priority": 6,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
   "bounce": [
     {
+      "durationMs": {},
       "files": [
         "sfx/bounce_dry.ogg"
       ],
@@ -20,8 +136,27 @@
       "wetPitchFactor": 0.92
     }
   ],
+  "chant": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        1.0,
+        1.0
+      ],
+      "maxVoices": 1,
+      "cooldownMs": 0,
+      "priority": 8,
+      "status": "placeholder",
+      "loop": true,
+      "from": 1960,
+      "durationMs": {}
+    }
+  ],
   "charge": [
     {
+      "durationMs": {},
       "files": [
         "sfx/charge.ogg"
       ],
@@ -37,8 +172,41 @@
       "status": "placeholder"
     }
   ],
+  "fall": [
+    {
+      "files": [],
+      "bus": "effects",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 150,
+      "priority": 4,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
+  "groan": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 400,
+      "priority": 7,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
   "header": [
     {
+      "durationMs": {},
       "files": [
         "sfx/header.ogg"
       ],
@@ -56,6 +224,7 @@
   ],
   "keeper_catch": [
     {
+      "durationMs": {},
       "files": [
         "sfx/keeper_catch.ogg"
       ],
@@ -73,6 +242,7 @@
   ],
   "keeper_parry": [
     {
+      "durationMs": {},
       "files": [
         "sfx/keeper_parry.ogg"
       ],
@@ -90,6 +260,7 @@
   ],
   "keeper_punch": [
     {
+      "durationMs": {},
       "files": [
         "sfx/keeper_punch.ogg"
       ],
@@ -107,6 +278,7 @@
   ],
   "kick": [
     {
+      "durationMs": {},
       "files": [
         "sfx/kick_soft.ogg",
         "sfx/kick_firm.ogg",
@@ -127,6 +299,7 @@
   ],
   "net": [
     {
+      "durationMs": {},
       "files": [
         "sfx/net.ogg"
       ],
@@ -143,8 +316,25 @@
       "from": 1891
     }
   ],
+  "ooh": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 400,
+      "priority": 7,
+      "status": "placeholder",
+      "durationMs": {}
+    }
+  ],
   "pass": [
     {
+      "durationMs": {},
       "files": [
         "sfx/kick_soft.ogg",
         "sfx/kick_firm.ogg"
@@ -162,8 +352,31 @@
       "layers": "by-strength"
     }
   ],
+  "roar": [
+    {
+      "files": [],
+      "bus": "crowd",
+      "gain": 1.0,
+      "pitch": [
+        0.95,
+        1.05
+      ],
+      "maxVoices": 1,
+      "cooldownMs": 0,
+      "priority": 9,
+      "status": "placeholder",
+      "protected": true,
+      "duck": {
+        "bus": "effects",
+        "db": -6,
+        "ms": 1500
+      },
+      "durationMs": {}
+    }
+  ],
   "shot": [
     {
+      "durationMs": {},
       "files": [
         "sfx/kick_hard.ogg"
       ],
@@ -181,6 +394,7 @@
   ],
   "touch": [
     {
+      "durationMs": {},
       "files": [
         "sfx/kick_soft.ogg"
       ],
@@ -198,6 +412,13 @@
   ],
   "whistle_full": [
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_touchline.ogg"
       ],
@@ -211,11 +432,17 @@
       "cooldownMs": 500,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "pan": "touchline",
       "until": 1890
     },
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_full.ogg"
       ],
@@ -229,12 +456,18 @@
       "cooldownMs": 500,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "from": 1891
     }
   ],
   "whistle_goal": [
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_touchline.ogg"
       ],
@@ -248,11 +481,17 @@
       "cooldownMs": 500,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "pan": "touchline",
       "until": 1890
     },
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_goal.ogg"
       ],
@@ -266,12 +505,18 @@
       "cooldownMs": 500,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "from": 1891
     }
   ],
   "whistle_half": [
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_touchline.ogg"
       ],
@@ -285,11 +530,17 @@
       "cooldownMs": 500,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "pan": "touchline",
       "until": 1890
     },
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_long.ogg"
       ],
@@ -303,12 +554,18 @@
       "cooldownMs": 500,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "from": 1891
     }
   ],
   "whistle_short": [
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_touchline.ogg"
       ],
@@ -322,11 +579,17 @@
       "cooldownMs": 300,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "pan": "touchline",
       "until": 1890
     },
     {
+      "protected": true,
+      "duck": {
+        "bus": "crowd",
+        "db": -3,
+        "ms": 300
+      },
+      "durationMs": {},
       "files": [
         "sfx/whistle_short.ogg"
       ],
@@ -340,12 +603,12 @@
       "cooldownMs": 300,
       "priority": 10,
       "status": "placeholder",
-      "protected": true,
       "from": 1891
     }
   ],
   "woodwork": [
     {
+      "durationMs": {},
       "files": [
         "sfx/woodwork.ogg",
         "sfx/woodwork_2.ogg",
