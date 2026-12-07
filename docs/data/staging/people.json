@@ -641395,5 +641395,3247 @@
       "https://www.statscrew.com/worldfootball/roster/t-HIBFC385/y-1965"
     ],
     "notes": "RP-07: name, birth date and hometown (Wallyford, Scotland) as printed on the StatsCrew 1965-66 roster page of the club (a database page, not his own article). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "bill-shankly-1915",
+    "firstName": "Bill",
+    "lastName": "Shankly",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Liverpool_F.C._managers"
+    ],
+    "notes": "Manager of liverpool at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Liverpool_F.C._managers ('Bill Shankly', 1 December 1959 to 12 July 1974); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "griffith-cooper-1907",
+    "firstName": "Griffith",
+    "lastName": "Cooper",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of liverpool 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "don-revie-1911",
+    "firstName": "Don",
+    "lastName": "Revie",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leeds_United_A.F.C._managers"
+    ],
+    "notes": "Manager of leeds-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Leeds_United_A.F.C._managers ('Don Revie', 1 March 1961 to 4 July 1974); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "jabez-hall-1909",
+    "firstName": "Jabez",
+    "lastName": "Hall",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of leeds-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "harry-potts-1910",
+    "firstName": "Harry",
+    "lastName": "Potts",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._managers"
+    ],
+    "notes": "Manager of burnley at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Burnley_F.C._managers ('Harry Potts', February 1958 to February 1970); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "william-evans-1915",
+    "firstName": "William",
+    "lastName": "Evans",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of burnley 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "matt-busby-1925",
+    "firstName": "Matt",
+    "lastName": "Busby",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers"
+    ],
+    "notes": "Manager of newton-heath at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers ('Matt Busby', 1 October 1945 to 4 June 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
+  },
+  {
+    "id": "anthony-hughes-1904",
+    "firstName": "Anthony",
+    "lastName": "Hughes",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of newton-heath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tommy-docherty-1917",
+    "firstName": "Tommy",
+    "lastName": "Docherty",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chelsea_F.C._managers"
+    ],
+    "notes": "Manager of chelsea at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Chelsea_F.C._managers ('Tommy Docherty', 1 October 1961 to 6 October 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1917: placeholder (D30)."
+  },
+  {
+    "id": "amos-clarke-1897",
+    "firstName": "Amos",
+    "lastName": "Clarke",
+    "born": "1897",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of chelsea 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jimmy-hagan-1915",
+    "firstName": "Jimmy",
+    "lastName": "Hagan",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+    ],
+    "notes": "Manager of west-bromwich-albion at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers ('Jimmy Hagan', 1 April 1963 to 31 May 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "edward-bennett-1906",
+    "firstName": "Edward",
+    "lastName": "Bennett",
+    "born": "1906",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of west-bromwich-albion 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "matt-gillies-1911",
+    "firstName": "Matt",
+    "lastName": "Gillies",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._managers"
+    ],
+    "notes": "Manager of leicester-fosse at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._managers ('Matt Gillies', 8 November 1958 to 30 November 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "paul-morgan-1901",
+    "firstName": "Paul",
+    "lastName": "Morgan",
+    "born": "1901",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of leicester-fosse 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bill-nicholson-1910",
+    "firstName": "Bill",
+    "lastName": "Nicholson",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Tottenham_Hotspur_F.C._managers"
+    ],
+    "notes": "Manager of tottenham-hotspur at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Tottenham_Hotspur_F.C._managers ('Bill Nicholson', 1958 to 1974); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "elijah-harrison-1895",
+    "firstName": "Elijah",
+    "lastName": "Harrison",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of tottenham-hotspur 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "john-harris-1924",
+    "firstName": "John",
+    "lastName": "Harris",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._managers"
+    ],
+    "notes": "Manager of sheffield-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._managers ('John Harris', 13 April 1959 to 11 July 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "horace-allen-1914",
+    "firstName": "Horace",
+    "lastName": "Allen",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of sheffield-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tony-waddington-1911",
+    "firstName": "Tony",
+    "lastName": "Waddington",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+    ],
+    "notes": "Manager of stoke at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers ('Tony Waddington', 1960 to 1977); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "robert-hall-1903",
+    "firstName": "Robert",
+    "lastName": "Hall",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stoke 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "harry-catterick-1909",
+    "firstName": "Harry",
+    "lastName": "Catterick",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+    ],
+    "notes": "Manager of everton at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers ('Harry Catterick', 17 April 1961 to 11 April 1973); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "paul-thomas-1913",
+    "firstName": "Paul",
+    "lastName": "Thomas",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of everton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ron-greenwood-1922",
+    "firstName": "Ron",
+    "lastName": "Greenwood",
+    "born": "1922",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_West_Ham_United_F.C._managers"
+    ],
+    "notes": "Manager of west-ham-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_West_Ham_United_F.C._managers ('Ron Greenwood', 1961 to 1974); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "oliver-clarke-1903",
+    "firstName": "Oliver",
+    "lastName": "Clarke",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of west-ham-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ron-suart-1920",
+    "firstName": "Ron",
+    "lastName": "Suart",
+    "born": "1920",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._managers"
+    ],
+    "notes": "Manager of blackpool at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._managers ('Ron Suart', 1 May 1958 to 1 February 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "jonas-king-1919",
+    "firstName": "Jonas",
+    "lastName": "King",
+    "born": "1919",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of blackpool 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "billy-wright-1926",
+    "firstName": "Billy",
+    "lastName": "Wright",
+    "born": "1926",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._managers"
+    ],
+    "notes": "Manager of royal-arsenal at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._managers ('Billy Wright', 1 May 1962 to 13 June 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
+    "id": "herbert-thompson-1905",
+    "firstName": "Herbert",
+    "lastName": "Thompson",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of royal-arsenal 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "joe-harvey-1924",
+    "firstName": "Joe",
+    "lastName": "Harvey",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._managers"
+    ],
+    "notes": "Manager of newcastle-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._managers ('Joe Harvey', 1 June 1962 to 11 June 1975); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "horace-morgan-1903",
+    "firstName": "Horace",
+    "lastName": "Morgan",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of newcastle-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dick-taylor-1925",
+    "firstName": "Dick",
+    "lastName": "Taylor",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._managers"
+    ],
+    "notes": "Manager of aston-villa at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._managers ('Dick Taylor', July 1964 to May 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
+  },
+  {
+    "id": "samuel-wood-1910",
+    "firstName": "Samuel",
+    "lastName": "Wood",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of aston-villa 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alan-brown-1929",
+    "firstName": "Alan",
+    "lastName": "Brown",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._managers"
+    ],
+    "notes": "Manager of sheffield-wednesday at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._managers ('Alan Brown', 1 August 1964 to February 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "josiah-cook-1904",
+    "firstName": "Josiah",
+    "lastName": "Cook",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of sheffield-wednesday 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "johnny-carey-1914",
+    "firstName": "Johnny",
+    "lastName": "Carey",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._managers"
+    ],
+    "notes": "Manager of nottingham-forest at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._managers ('Johnny Carey', 1 July 1963 to 31 December 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "caleb-hall-1906",
+    "firstName": "Caleb",
+    "lastName": "Hall",
+    "born": "1906",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of nottingham-forest 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ian-mccoll-1915",
+    "firstName": "Ian",
+    "lastName": "McColl",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._managers"
+    ],
+    "notes": "Manager of sunderland at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._managers ('Ian McColl', August 1965 to February 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "sidney-lee-1900",
+    "firstName": "Sidney",
+    "lastName": "Lee",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of sunderland 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vic-buckingham-1928",
+    "firstName": "Vic",
+    "lastName": "Buckingham",
+    "born": "1928",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._managers"
+    ],
+    "notes": "Manager of fulham at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Fulham_F.C._managers ('Vic Buckingham', 1965 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "jonas-cook-1912",
+    "firstName": "Jonas",
+    "lastName": "Cook",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of fulham 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dave-bowen-1925",
+    "firstName": "Dave",
+    "lastName": "Bowen",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._managers"
+    ],
+    "notes": "Manager of northampton-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._managers ('Dave Bowen', July 1959 to September 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
+  },
+  {
+    "id": "rees-green-1902",
+    "firstName": "Rees",
+    "lastName": "Green",
+    "born": "1902",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of northampton-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jack-marshall-1924",
+    "firstName": "Jack",
+    "lastName": "Marshall",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._managers"
+    ],
+    "notes": "Manager of blackburn-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._managers ('Jack Marshall', 1 June 1960 to 1 February 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "andrew-lewis-1904",
+    "firstName": "Andrew",
+    "lastName": "Lewis",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of blackburn-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "adam-carter-1924",
+    "firstName": "Adam",
+    "lastName": "Carter",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "aaron-king-1907",
+    "firstName": "Aaron",
+    "lastName": "King",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ted-bates-1924",
+    "firstName": "Ted",
+    "lastName": "Bates",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Southampton_F.C._managers"
+    ],
+    "notes": "Manager of southampton at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Southampton_F.C._managers ('Ted Bates', September 1955 to November 1973); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "sydney-wright-1908",
+    "firstName": "Sydney",
+    "lastName": "Wright",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of southampton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jimmy-hill-1922",
+    "firstName": "Jimmy",
+    "lastName": "Hill",
+    "born": "1922",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._managers"
+    ],
+    "notes": "Manager of coventry-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._managers ('Jimmy Hill', December 1961 to May 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "ephraim-taylor-1903",
+    "firstName": "Ephraim",
+    "lastName": "Taylor",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of coventry-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tom-johnston-1923",
+    "firstName": "Tom",
+    "lastName": "Johnston",
+    "born": "1923",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Huddersfield_Town_A.F.C._managers"
+    ],
+    "notes": "Manager of huddersfield-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Huddersfield_Town_A.F.C._managers ('Tom Johnston', 26 October 1964 to 13 May 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1923: placeholder (D30)."
+  },
+  {
+    "id": "evan-king-1896",
+    "firstName": "Evan",
+    "lastName": "King",
+    "born": "1896",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of huddersfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "fred-ford-1924",
+    "firstName": "Fred",
+    "lastName": "Ford",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._managers"
+    ],
+    "notes": "Manager of bristol-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._managers ('Fred Ford', 1960 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "thomas-morris-1919",
+    "firstName": "Thomas",
+    "lastName": "Morris",
+    "born": "1919",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bristol-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "andy-beattie-1909",
+    "firstName": "Andy",
+    "lastName": "Beattie",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers"
+    ],
+    "notes": "Manager of wolverhampton-wanderers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers ('Andy Beattie', November 1964 to September 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "isaiah-davies-1904",
+    "firstName": "Isaiah",
+    "lastName": "Davies",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of wolverhampton-wanderers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jack-mansell-1909",
+    "firstName": "Jack",
+    "lastName": "Mansell",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._managers"
+    ],
+    "notes": "Manager of rotherham-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._managers ('Jack Mansell', 1 August 1965 to 31 May 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "evan-shaw-1900",
+    "firstName": "Evan",
+    "lastName": "Shaw",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of rotherham-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tim-ward-1922",
+    "firstName": "Tim",
+    "lastName": "Ward",
+    "born": "1922",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._managers"
+    ],
+    "notes": "Manager of derby-county at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._managers ('Tim Ward', 1 June 1962 to 31 May 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "isaac-watson-1903",
+    "firstName": "Isaac",
+    "lastName": "Watson",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of derby-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bill-ridding-1910",
+    "firstName": "Bill",
+    "lastName": "Ridding",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._managers"
+    ],
+    "notes": "Manager of bolton-wanderers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._managers ('Bill Ridding', 1 October 1950 to 1 August 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "ralph-watson-1909",
+    "firstName": "Ralph",
+    "lastName": "Watson",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bolton-wanderers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "joe-mallett-1929",
+    "firstName": "Joe",
+    "lastName": "Mallett",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers"
+    ],
+    "notes": "Manager of small-heath at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers ('Joe Mallett', 1 July 1964 to 27 December 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "jonas-thomas-1913",
+    "firstName": "Jonas",
+    "lastName": "Thomas",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of small-heath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dick-graham-1925",
+    "firstName": "Dick",
+    "lastName": "Graham",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._managers"
+    ],
+    "notes": "Manager of crystal-palace at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._managers ('Dick Graham', 1962 to 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
+  },
+  {
+    "id": "herbert-edwards-1903",
+    "firstName": "Herbert",
+    "lastName": "Edwards",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of crystal-palace 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "george-smith-1914",
+    "firstName": "George",
+    "lastName": "Smith",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Portsmouth_F.C._managers"
+    ],
+    "notes": "Manager of portsmouth at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Portsmouth_F.C._managers ('George Smith', April 1961 to April 1970); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "frederic-robinson-1914",
+    "firstName": "Frederic",
+    "lastName": "Robinson",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of portsmouth 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ron-ashman-1924",
+    "firstName": "Ron",
+    "lastName": "Ashman",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._managers"
+    ],
+    "notes": "Manager of norwich-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._managers ('Ron Ashman', 10 December 1962 to 23 June 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "matthew-thomas-1904",
+    "firstName": "Matthew",
+    "lastName": "Thomas",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of norwich-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alan-ashman-1926",
+    "firstName": "Alan",
+    "lastName": "Ashman",
+    "born": "1926",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Carlisle_United_F.C._managers"
+    ],
+    "notes": "Manager of carlisle-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Carlisle_United_F.C._managers ('Alan Ashman', 1963 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
+    "id": "arthur-williams-1906",
+    "firstName": "Arthur",
+    "lastName": "Williams",
+    "born": "1906",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of carlisle-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bill-mcgarry-1928",
+    "firstName": "Bill",
+    "lastName": "McGarry",
+    "born": "1928",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._managers"
+    ],
+    "notes": "Manager of ipswich-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._managers ('Bill McGarry', 5 October 1964 to 23 November 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "walter-shaw-1897",
+    "firstName": "Walter",
+    "lastName": "Shaw",
+    "born": "1897",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of ipswich-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bob-stokoe-1914",
+    "firstName": "Bob",
+    "lastName": "Stokoe",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._managers"
+    ],
+    "notes": "Manager of charlton-athletic at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._managers ('Bob Stokoe', 1965 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "george-smith-1907",
+    "firstName": "George",
+    "lastName": "Smith",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of charlton-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jimmy-milne-1917",
+    "firstName": "Jimmy",
+    "lastName": "Milne",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+    ],
+    "notes": "Manager of preston-north-end at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers ('Jimmy Milne', 1961 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1917: placeholder (D30)."
+  },
+  {
+    "id": "sidney-wilson-1919",
+    "firstName": "Sidney",
+    "lastName": "Wilson",
+    "born": "1919",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of preston-north-end 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "derek-ufton-1920",
+    "firstName": "Derek",
+    "lastName": "Ufton",
+    "born": "1920",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._managers"
+    ],
+    "notes": "Manager of plymouth-argyle at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._managers ('Derek Ufton', 1 May 1965 to 1 February 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "matthew-ward-1917",
+    "firstName": "Matthew",
+    "lastName": "Ward",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of plymouth-argyle 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bert-head-1924",
+    "firstName": "Bert",
+    "lastName": "Head",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._managers"
+    ],
+    "notes": "Manager of bury at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Bury_F.C._managers ('Bert Head', 16 August 1965 to 10 April 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "horace-hall-1917",
+    "firstName": "Horace",
+    "lastName": "Hall",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bury 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jimmy-scoular-1924",
+    "firstName": "Jimmy",
+    "lastName": "Scoular",
+    "born": "1924",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._managers"
+    ],
+    "notes": "Manager of cardiff-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._managers ('Jimmy Scoular', 1 June 1964 to 7 November 1973); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "roger-hughes-1916",
+    "firstName": "Roger",
+    "lastName": "Hughes",
+    "born": "1916",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of cardiff-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "raich-carter-1917",
+    "firstName": "Raich",
+    "lastName": "Carter",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._managers"
+    ],
+    "notes": "Manager of middlesbrough at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._managers ('Raich Carter', January 1963 to February 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1917: placeholder (D30)."
+  },
+  {
+    "id": "nicholas-harris-1908",
+    "firstName": "Nicholas",
+    "lastName": "Harris",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of middlesbrough 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "owen-jones-1926",
+    "firstName": "Owen",
+    "lastName": "Jones",
+    "born": "1926",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of clapton-orient 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ezra-thompson-1913",
+    "firstName": "Ezra",
+    "lastName": "Thompson",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of clapton-orient 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "cliff-britton-1911",
+    "firstName": "Cliff",
+    "lastName": "Britton",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._managers"
+    ],
+    "notes": "Manager of hull-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._managers ('Cliff Britton', July 1961 to November 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "ezra-green-1899",
+    "firstName": "Ezra",
+    "lastName": "Green",
+    "born": "1899",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hull-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "billy-gray-1912",
+    "firstName": "Billy",
+    "lastName": "Gray",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Millwall_F.C._managers"
+    ],
+    "notes": "Manager of millwall-athletic at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Millwall_F.C._managers ('Billy Gray', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1912: placeholder (D30)."
+  },
+  {
+    "id": "stephen-hughes-1903",
+    "firstName": "Stephen",
+    "lastName": "Hughes",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of millwall-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alec-stock-1927",
+    "firstName": "Alec",
+    "lastName": "Stock",
+    "born": "1927",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._managers"
+    ],
+    "notes": "Manager of queens-park-rangers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._managers ('Alec Stock', 1 August 1959 to 1 August 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1927: placeholder (D30)."
+  },
+  {
+    "id": "moses-allen-1914",
+    "firstName": "Moses",
+    "lastName": "Allen",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of queens-park-rangers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "elijah-ward-1929",
+    "firstName": "Elijah",
+    "lastName": "Ward",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of scunthorpe-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "timothy-thomas-1895",
+    "firstName": "Timothy",
+    "lastName": "Thomas",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of scunthorpe-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "george-ainsley-1914",
+    "firstName": "George",
+    "lastName": "Ainsley",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Workington_A.F.C."
+    ],
+    "notes": "Manager of workington at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Workington_A.F.C. ('George Ainsley', June 1965 to November 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "edward-harris-1898",
+    "firstName": "Edward",
+    "lastName": "Harris",
+    "born": "1898",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of workington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "freddie-cox-1919",
+    "firstName": "Freddie",
+    "lastName": "Cox",
+    "born": "1919",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._managers"
+    ],
+    "notes": "Manager of new-brompton at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._managers ('Freddie Cox', 13 June 1962 to 17 December 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1919: placeholder (D30)."
+  },
+  {
+    "id": "arthur-robinson-1906",
+    "firstName": "Arthur",
+    "lastName": "Robinson",
+    "born": "1906",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of new-brompton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "danny-williams-1916",
+    "firstName": "Danny",
+    "lastName": "Williams",
+    "born": "1916",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._managers"
+    ],
+    "notes": "Manager of swindon-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._managers ('Danny Williams', July 1965 to July 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1916: placeholder (D30)."
+  },
+  {
+    "id": "morris-bennett-1912",
+    "firstName": "Morris",
+    "lastName": "Bennett",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of swindon-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roy-bentley-1909",
+    "firstName": "Roy",
+    "lastName": "Bentley",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Reading_F.C._managers"
+    ],
+    "notes": "Manager of reading at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Reading_F.C._managers ('Roy Bentley', 1 January 1963 to 1 February 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "john-jones-1917",
+    "firstName": "John",
+    "lastName": "Jones",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of reading 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ray-shaw-1929",
+    "firstName": "Ray",
+    "lastName": "Shaw",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+    ],
+    "notes": "Manager of walsall at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers ('Ray Shaw', 1 Oct 1964 to 1 Mar 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "albert-bennett-1895",
+    "firstName": "Albert",
+    "lastName": "Bennett",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of walsall 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "arthur-rowley-1914",
+    "firstName": "Arthur",
+    "lastName": "Rowley",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._managers"
+    ],
+    "notes": "Manager of shrewsbury-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._managers ('Arthur Rowley', 1958 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "rowland-cooper-1909",
+    "firstName": "Rowland",
+    "lastName": "Cooper",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of shrewsbury-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "michael-harrison-1926",
+    "firstName": "Michael",
+    "lastName": "Harrison",
+    "born": "1926",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of grimsby-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jacob-wood-1917",
+    "firstName": "Jacob",
+    "lastName": "Wood",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of grimsby-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ken-furphy-1929",
+    "firstName": "Ken",
+    "lastName": "Furphy",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Watford_F.C._managers"
+    ],
+    "notes": "Manager of watford at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Watford_F.C._managers ('Ken Furphy', November 1964 to July 1971); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "ben-king-1911",
+    "firstName": "Ben",
+    "lastName": "King",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of watford 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "gordon-clark-1918",
+    "firstName": "Gordon",
+    "lastName": "Clark",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._managers"
+    ],
+    "notes": "Manager of peterborough-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._managers ('Gordon Clark', 22 April 1964 to 28 September 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1918: placeholder (D30)."
+  },
+  {
+    "id": "ebenezer-griffiths-1909",
+    "firstName": "Ebenezer",
+    "lastName": "Griffiths",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of peterborough-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "arthur-turner-1921",
+    "firstName": "Arthur",
+    "lastName": "Turner",
+    "born": "1921",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._managers"
+    ],
+    "notes": "Manager of oxford-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._managers ('Arthur Turner', 1 January 1959 to 28 February 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "nathan-griffiths-1901",
+    "firstName": "Nathan",
+    "lastName": "Griffiths",
+    "born": "1901",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of oxford-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "archie-macaulay-1914",
+    "firstName": "Archie",
+    "lastName": "Macaulay",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._managers"
+    ],
+    "notes": "Manager of brighton-and-hove-albion at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._managers ('Archie Macaulay', 1963 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "nathan-watson-1917",
+    "firstName": "Nathan",
+    "lastName": "Watson",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of brighton-and-hove-albion 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bert-tann-1924",
+    "firstName": "Bert",
+    "lastName": "Tann",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._managers"
+    ],
+    "notes": "Manager of bristol-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._managers ('Bert Tann', January 1950 to April 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "albert-jones-1915",
+    "firstName": "Albert",
+    "lastName": "Jones",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bristol-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "glyn-davies-1923",
+    "firstName": "Glyn",
+    "lastName": "Davies",
+    "born": "1923",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._managers"
+    ],
+    "notes": "Manager of swansea-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._managers ('Glyn Davies', 1 June 1965 to 1 October 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1923: placeholder (D30)."
+  },
+  {
+    "id": "elijah-prince-1907",
+    "firstName": "Elijah",
+    "lastName": "Prince",
+    "born": "1907",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of swansea-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "reg-flewin-1923",
+    "firstName": "Reg",
+    "lastName": "Flewin",
+    "born": "1923",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_managers"
+    ],
+    "notes": "Manager of afc-bournemouth at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_managers ('Reg Flewin', 1963 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1923: placeholder (D30)."
+  },
+  {
+    "id": "walter-taylor-1903",
+    "firstName": "Walter",
+    "lastName": "Taylor",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of afc-bournemouth 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "leonard-martin-1925",
+    "firstName": "Leonard",
+    "lastName": "Martin",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of mansfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alfred-lee-1914",
+    "firstName": "Alfred",
+    "lastName": "Lee",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of mansfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "gordon-hurst-1913",
+    "firstName": "Gordon",
+    "lastName": "Hurst",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._managers"
+    ],
+    "notes": "Manager of oldham-athletic at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._managers ('Gordon Hurst', 1 April 1965 to 1 January 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1913: placeholder (D30)."
+  },
+  {
+    "id": "ernest-wood-1902",
+    "firstName": "Ernest",
+    "lastName": "Wood",
+    "born": "1902",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of oldham-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ted-fenton-1929",
+    "firstName": "Ted",
+    "lastName": "Fenton",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._managers"
+    ],
+    "notes": "Manager of southend-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._managers ('Ted Fenton', 1961 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "alexander-james-1918",
+    "firstName": "Alexander",
+    "lastName": "James",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of southend-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ellis-stuttard-1929",
+    "firstName": "Ellis",
+    "lastName": "Stuttard",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Exeter_City_F.C._managers"
+    ],
+    "notes": "Manager of exeter-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Exeter_City_F.C._managers ('Ellis Stuttard', 1 February 1965 to 1 June 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "owen-white-1903",
+    "firstName": "Owen",
+    "lastName": "White",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of exeter-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tommy-cavanagh-1924",
+    "firstName": "Tommy",
+    "lastName": "Cavanagh",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._managers"
+    ],
+    "notes": "Manager of brentford at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Brentford_F.C._managers ('Tommy Cavanagh', January 1965 to 18 April 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "lawrence-roberts-1908",
+    "firstName": "Lawrence",
+    "lastName": "Roberts",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of brentford 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tom-lockie-1915",
+    "firstName": "Tom",
+    "lastName": "Lockie",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_York_City_F.C._managers"
+    ],
+    "notes": "Manager of york-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_York_City_F.C._managers ('Tom Lockie', July 1960 to 16 October 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "enoch-davies-1907",
+    "firstName": "Enoch",
+    "lastName": "Davies",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of york-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bill-leivers-1920",
+    "firstName": "Bill",
+    "lastName": "Leivers",
+    "born": "1920",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._managers"
+    ],
+    "notes": "Manager of doncaster-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._managers ('Bill Leivers', Aug 1964 to Feb 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "gilbert-harris-1918",
+    "firstName": "Gilbert",
+    "lastName": "Harris",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of doncaster-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "adam-bennett-1913",
+    "firstName": "Adam",
+    "lastName": "Bennett",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of darlington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jonathan-cooper-1899",
+    "firstName": "Jonathan",
+    "lastName": "Cooper",
+    "born": "1899",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of darlington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "frank-ofarrell-1924",
+    "firstName": "Frank",
+    "lastName": "O'Farrell",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._managers"
+    ],
+    "notes": "Manager of torquay-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._managers ('Frank O'Farrell', May 1965 to 14 December 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "nathaniel-lewis-1909",
+    "firstName": "Nathaniel",
+    "lastName": "Lewis",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of torquay-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "neil-franklin-1925",
+    "firstName": "Neil",
+    "lastName": "Franklin",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._managers"
+    ],
+    "notes": "Manager of colchester-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._managers ('Neil Franklin', 2 December 1963 to 13 May 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
+  },
+  {
+    "id": "jesse-edwards-1913",
+    "firstName": "Jesse",
+    "lastName": "Edwards",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of colchester-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dave-russell-1909",
+    "firstName": "Dave",
+    "lastName": "Russell",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._managers"
+    ],
+    "notes": "Manager of tranmere-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._managers ('Dave Russell', 15 December 1961 to 23 December 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "simeon-allen-1912",
+    "firstName": "Simeon",
+    "lastName": "Allen",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of tranmere-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "george-martin-1928",
+    "firstName": "George",
+    "lastName": "Martin",
+    "born": "1928",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._managers"
+    ],
+    "notes": "Manager of luton-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._managers ('George Martin', 16 February 1965 to 3 November 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "dan-jackson-1905",
+    "firstName": "Dan",
+    "lastName": "Jackson",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of luton-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "peter-hauser-1913",
+    "firstName": "Peter",
+    "lastName": "Hauser",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "Manager of chester at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Chester_City_F.C. ('Peter Hauser', Aug 1963 to Feb 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1913: placeholder (D30)."
+  },
+  {
+    "id": "joshua-ward-1896",
+    "firstName": "Joshua",
+    "lastName": "Ward",
+    "born": "1896",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of chester 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "eddie-lowe-1920",
+    "firstName": "Eddie",
+    "lastName": "Lowe",
+    "born": "1920",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._managers"
+    ],
+    "notes": "Manager of notts-county at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._managers ('Eddie Lowe', 1963 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "isaiah-smith-1895",
+    "firstName": "Isaiah",
+    "lastName": "Smith",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of notts-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "billy-lucas-1920",
+    "firstName": "Billy",
+    "lastName": "Lucas",
+    "born": "1920",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Newport_County_A.F.C._managers"
+    ],
+    "notes": "Manager of newport-county at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Newport_County_A.F.C._managers ('Billy Lucas', 1 July 1962 to 30 June 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "paul-wright-1904",
+    "firstName": "Paul",
+    "lastName": "Wright",
+    "born": "1904",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of newport-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "christopher-jones-1918",
+    "firstName": "Christopher",
+    "lastName": "Jones",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of southport-central 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dennis-griffiths-1904",
+    "firstName": "Dennis",
+    "lastName": "Griffiths",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of southport-central 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jack-rowley-1914",
+    "firstName": "Jack",
+    "lastName": "Rowley",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C."
+    ],
+    "notes": "Manager of bradford-park-avenue at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C. ('Jack Rowley', 1964 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "charles-shaw-1918",
+    "firstName": "Charles",
+    "lastName": "Shaw",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bradford-park-avenue 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "don-mcevoy-1913",
+    "firstName": "Don",
+    "lastName": "McEvoy",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+    ],
+    "notes": "Manager of barrow at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Barrow_A.F.C. ('Don McEvoy', July 1964 to July 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1913: placeholder (D30)."
+  },
+  {
+    "id": "nathaniel-thomas-1914",
+    "firstName": "Nathaniel",
+    "lastName": "Thomas",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of barrow 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "trevor-porteous-1924",
+    "firstName": "Trevor",
+    "lastName": "Porteous",
+    "born": "1924",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Stockport_County_F.C._managers"
+    ],
+    "notes": "Manager of stockport-county at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Stockport_County_F.C._managers ('Trevor Porteous', 1 September 1963 to 1 October 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
+    "id": "samuel-clarke-1915",
+    "firstName": "Samuel",
+    "lastName": "Clarke",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stockport-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ernie-tagg-1910",
+    "firstName": "Ernie",
+    "lastName": "Tagg",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._managers"
+    ],
+    "notes": "Manager of crewe-alexandra at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._managers ('Ernie Tagg', November 1964 to October 1970); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "sidney-bennett-1902",
+    "firstName": "Sidney",
+    "lastName": "Bennett",
+    "born": "1902",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of crewe-alexandra 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "willie-watson-1922",
+    "firstName": "Willie",
+    "lastName": "Watson",
+    "born": "1922",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+    ],
+    "notes": "Manager of halifax-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Halifax_Town_A.F.C. ('Willie Watson', 1964 to None); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "ebenezer-davis-1918",
+    "firstName": "Ebenezer",
+    "lastName": "Davis",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of halifax-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "johnny-steele-1926",
+    "firstName": "Johnny",
+    "lastName": "Steele",
+    "born": "1926",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Barnsley_F.C._managers"
+    ],
+    "notes": "Manager of barnsley at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Barnsley_F.C._managers ('Johnny Steele', 1960 to 1971); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
+    "id": "charles-shaw-1907",
+    "firstName": "Charles",
+    "lastName": "Shaw",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of barnsley 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jabez-prince-1925",
+    "firstName": "Jabez",
+    "lastName": "Prince",
+    "born": "1925",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of aldershot 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enoch-johnson-1895",
+    "firstName": "Enoch",
+    "lastName": "Johnson",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of aldershot 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "geoff-twentyman-1929",
+    "firstName": "Geoff",
+    "lastName": "Twentyman",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Hartlepool_United_F.C._managers"
+    ],
+    "notes": "Manager of hartlepools-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Hartlepool_United_F.C._managers ('Geoff Twentyman', 1 June 1965 to 29 October 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "herbert-evans-1909",
+    "firstName": "Herbert",
+    "lastName": "Evans",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hartlepools-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jackie-mudie-1929",
+    "firstName": "Jackie",
+    "lastName": "Mudie",
+    "born": "1929",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._managers"
+    ],
+    "notes": "Manager of burslem-port-vale at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._managers ('Jackie Mudie', 14 March 1965 to 31 May 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
+  },
+  {
+    "id": "ambrose-bennett-1900",
+    "firstName": "Ambrose",
+    "lastName": "Bennett",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of burslem-port-vale 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tony-mcshane-1928",
+    "firstName": "Tony",
+    "lastName": "McShane",
+    "born": "1928",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chesterfield_F.C._managers"
+    ],
+    "notes": "Manager of chesterfield-fc at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Chesterfield_F.C._managers ('Tony McShane', 1962 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "walter-evans-1895",
+    "firstName": "Walter",
+    "lastName": "Evans",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of chesterfield-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tony-collins-1926",
+    "firstName": "Tony",
+    "lastName": "Collins",
+    "born": "1926",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._managers"
+    ],
+    "notes": "Manager of rochdale at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._managers ('Tony Collins', 1 June 1960 to 30 September 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
+    "id": "wilson-johnson-1914",
+    "firstName": "Wilson",
+    "lastName": "Johnson",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of rochdale 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roy-chapman-1911",
+    "firstName": "Roy",
+    "lastName": "Chapman",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._managers"
+    ],
+    "notes": "Manager of lincoln-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._managers ('Roy Chapman', 1 March 1965 to 31 May 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "harry-clark-1911",
+    "firstName": "Harry",
+    "lastName": "Clark",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of lincoln-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bill-harris-1917",
+    "firstName": "Bill",
+    "lastName": "Harris",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bradford_City_A.F.C._managers"
+    ],
+    "notes": "Manager of bradford-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Bradford_City_A.F.C._managers ('Bill Harris', 1 March 1965 to 31 March 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1917: placeholder (D30)."
+  },
+  {
+    "id": "charles-cook-1904",
+    "firstName": "Charles",
+    "lastName": "Cook",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bradford-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ken-barnes-1909",
+    "firstName": "Ken",
+    "lastName": "Barnes",
+    "born": "1909",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._managers"
+    ],
+    "notes": "Manager of wrexham at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._managers ('Ken Barnes', 1961 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "ezra-taylor-1899",
+    "firstName": "Ezra",
+    "lastName": "Taylor",
+    "born": "1899",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of wrexham 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "eddie-turnbull-1910",
+    "firstName": "Eddie",
+    "lastName": "Turnbull",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._managers"
+    ],
+    "notes": "Manager of aberdeen at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._managers ('Eddie Turnbull', 1965 to 1971); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "edwin-taylor-1900",
+    "firstName": "Edwin",
+    "lastName": "Taylor",
+    "born": "1900",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of aberdeen 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jock-stein-1911",
+    "firstName": "Jock",
+    "lastName": "Stein",
+    "born": "1911",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._managers"
+    ],
+    "notes": "Manager of celtic at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Celtic_F.C._managers ('Jock Stein', March 1965 to August 1978); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "edwin-prince-1913",
+    "firstName": "Edwin",
+    "lastName": "Prince",
+    "born": "1913",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of celtic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "john-prentice-1916",
+    "firstName": "John",
+    "lastName": "Prentice",
+    "born": "1916",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Clyde_F.C._managers"
+    ],
+    "notes": "Manager of clyde at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Clyde_F.C._managers ('John Prentice', 17 December 1962 to 24 March 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1916: placeholder (D30)."
+  },
+  {
+    "id": "elias-wilson-1898",
+    "firstName": "Elias",
+    "lastName": "Wilson",
+    "born": "1898",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of clyde 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bobby-ancell-1919",
+    "firstName": "Bobby",
+    "lastName": "Ancell",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Dundee_F.C._managers"
+    ],
+    "notes": "Manager of dundee at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Dundee_F.C._managers ('Bobby Ancell', March 1965 to June 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1919: placeholder (D30)."
+  },
+  {
+    "id": "edward-wood-1915",
+    "firstName": "Edward",
+    "lastName": "Wood",
+    "born": "1915",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of dundee 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jerry-kerr-1921",
+    "firstName": "Jerry",
+    "lastName": "Kerr",
+    "born": "1921",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Dundee_United_F.C._managers"
+    ],
+    "notes": "Manager of dundee-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Dundee_United_F.C._managers ('Jerry Kerr', Jun 1959 to Dec 1971); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1921: placeholder (D30)."
+  },
+  {
+    "id": "theophilus-carter-1920",
+    "firstName": "Theophilus",
+    "lastName": "Carter",
+    "born": "1920",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of dundee-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "willie-cunningham-1909",
+    "firstName": "Willie",
+    "lastName": "Cunningham",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Dunfermline_Athletic_F.C._managers"
+    ],
+    "notes": "Manager of dunfermline-athletic at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Dunfermline_Athletic_F.C._managers ('Willie Cunningham', 30 March 1964 to 22 June 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
+    "id": "hugh-hill-1909",
+    "firstName": "Hugh",
+    "lastName": "Hill",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of dunfermline-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "sammy-kean-1920",
+    "firstName": "Sammy",
+    "lastName": "Kean",
+    "born": "1920",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._managers"
+    ],
+    "notes": "Manager of falkirk at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._managers ('Sammy Kean', July 1965 to December 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "edmund-walker-1904",
+    "firstName": "Edmund",
+    "lastName": "Walker",
+    "born": "1904",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of falkirk 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "andy-paton-1914",
+    "firstName": "Andy",
+    "lastName": "Paton",
+    "born": "1914",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._managers"
+    ],
+    "notes": "Manager of hamilton-academical at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._managers ('Andy Paton', 1959 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "elias-smith-1916",
+    "firstName": "Elias",
+    "lastName": "Smith",
+    "born": "1916",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hamilton-academical 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tommy-walker-1911",
+    "firstName": "Tommy",
+    "lastName": "Walker",
+    "born": "1911",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._managers"
+    ],
+    "notes": "Manager of heart-of-midlothian at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._managers ('Tommy Walker', 18 February 1951 to 28 September 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "ralph-hall-1896",
+    "firstName": "Ralph",
+    "lastName": "Hall",
+    "born": "1896",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of heart-of-midlothian 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bob-shankly-1920",
+    "firstName": "Bob",
+    "lastName": "Shankly",
+    "born": "1920",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Hibernian_F.C._managers"
+    ],
+    "notes": "Manager of hibernian at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Hibernian_F.C._managers ('Bob Shankly', 10 March 1965 to 3 September 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1920: placeholder (D30)."
+  },
+  {
+    "id": "levi-clarke-1919",
+    "firstName": "Levi",
+    "lastName": "Clarke",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hibernian 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "malky-macdonald-1919",
+    "firstName": "Malky",
+    "lastName": "MacDonald",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+    ],
+    "notes": "Manager of kilmarnock at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Kilmarnock_F.C. ('Malky MacDonald', 1965 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1919: placeholder (D30)."
+  },
+  {
+    "id": "david-jackson-1919",
+    "firstName": "David",
+    "lastName": "Jackson",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of kilmarnock 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hal-stewart-1910",
+    "firstName": "Hal",
+    "lastName": "Stewart",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+    ],
+    "notes": "Manager of greenock-morton at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Greenock_Morton_F.C. ('Hal Stewart', 1961 to 1972); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "ambrose-smith-1907",
+    "firstName": "Ambrose",
+    "lastName": "Smith",
+    "born": "1907",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of greenock-morton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bobby-howitt-1916",
+    "firstName": "Bobby",
+    "lastName": "Howitt",
+    "born": "1916",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._managers"
+    ],
+    "notes": "Manager of motherwell at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._managers ('Bobby Howitt', 1965 to 1972); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1916: placeholder (D30)."
+  },
+  {
+    "id": "isaac-king-1904",
+    "firstName": "Isaac",
+    "lastName": "King",
+    "born": "1904",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of motherwell 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "willie-thornton-1928",
+    "firstName": "Willie",
+    "lastName": "Thornton",
+    "born": "1928",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Partick_Thistle_F.C._managers"
+    ],
+    "notes": "Manager of partick-thistle at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Partick_Thistle_F.C._managers ('Willie Thornton', 1959 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "herbert-wood-1900",
+    "firstName": "Herbert",
+    "lastName": "Wood",
+    "born": "1900",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of partick-thistle 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "scot-symon-1922",
+    "firstName": "Scot",
+    "lastName": "Symon",
+    "born": "1922",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._managers"
+    ],
+    "notes": "Manager of rangers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Rangers_F.C._managers ('Scot Symon', 15 June 1954 to 1 November 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1922: placeholder (D30)."
+  },
+  {
+    "id": "anthony-white-1908",
+    "firstName": "Anthony",
+    "lastName": "White",
+    "born": "1908",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of rangers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bobby-brown-1914",
+    "firstName": "Bobby",
+    "lastName": "Brown",
+    "born": "1914",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+    ],
+    "notes": "Manager of st-johnstone at the 1965-66 start as printed by https://en.wikipedia.org/wiki/St_Johnstone_F.C. ('Bobby Brown', 1958 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1914: placeholder (D30)."
+  },
+  {
+    "id": "stephen-hall-1919",
+    "firstName": "Stephen",
+    "lastName": "Hall",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of st-johnstone 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "doug-millward-1928",
+    "firstName": "Doug",
+    "lastName": "Millward",
+    "born": "1928",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+    ],
+    "notes": "Manager of st-mirren at the 1965-66 start as printed by https://en.wikipedia.org/wiki/St_Mirren_F.C. ('Doug Millward', June 1965 to December 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "richard-roberts-1905",
+    "firstName": "Richard",
+    "lastName": "Roberts",
+    "born": "1905",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of st-mirren 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "joe-thomas-1910",
+    "firstName": "Joe",
+    "lastName": "Thomas",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of stirling-albion-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "paul-williams-1901",
+    "firstName": "Paul",
+    "lastName": "Williams",
+    "born": "1901",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stirling-albion-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tom-mccreath-1927",
+    "firstName": "Tom",
+    "lastName": "McCreath",
+    "born": "1927",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+    ],
+    "notes": "Manager of ayr-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Ayr_United_F.C. ('Tom McCreath', 1964 to 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1927: placeholder (D30)."
+  },
+  {
+    "id": "joe-cooper-1896",
+    "firstName": "Joe",
+    "lastName": "Cooper",
+    "born": "1896",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of ayr-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hugh-white-1911",
+    "firstName": "Hugh",
+    "lastName": "White",
+    "born": "1911",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of airdrieonians 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jonathan-clark-1912",
+    "firstName": "Jonathan",
+    "lastName": "Clark",
+    "born": "1912",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of airdrieonians 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bobby-shearer-1928",
+    "firstName": "Bobby",
+    "lastName": "Shearer",
+    "born": "1928",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+    ],
+    "notes": "Manager of queen-of-the-south at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Queen_of_the_South_F.C. ('Bobby Shearer', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+  },
+  {
+    "id": "william-wright-1910",
+    "firstName": "William",
+    "lastName": "Wright",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of queen-of-the-south 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jimmy-bonthrone-1926",
+    "firstName": "Jimmy",
+    "lastName": "Bonthrone",
+    "born": "1926",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Fife_F.C."
+    ],
+    "notes": "Manager of east-fife at the 1965-66 start as printed by https://en.wikipedia.org/wiki/East_Fife_F.C. ('Jimmy Bonthrone', 1963 to 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
+    "id": "ebenezer-morris-1896",
+    "firstName": "Ebenezer",
+    "lastName": "Morris",
+    "born": "1896",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of east-fife 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "george-farm-1925",
+    "firstName": "George",
+    "lastName": "Farm",
+    "born": "1925",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+    ],
+    "notes": "Manager of raith-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Raith_Rovers_F.C. ('George Farm', 1964 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
+  },
+  {
+    "id": "caleb-wilson-1902",
+    "firstName": "Caleb",
+    "lastName": "Wilson",
+    "born": "1902",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of raith-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bert-henderson-1923",
+    "firstName": "Bert",
+    "lastName": "Henderson",
+    "born": "1923",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arbroath_F.C."
+    ],
+    "notes": "Manager of arbroath at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Arbroath_F.C. ('Bert Henderson', 1962 to 1980); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1923: placeholder (D30)."
+  },
+  {
+    "id": "jacob-smith-1906",
+    "firstName": "Jacob",
+    "lastName": "Smith",
+    "born": "1906",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of arbroath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "willie-telfer-1927",
+    "firstName": "Willie",
+    "lastName": "Telfer",
+    "born": "1927",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+    ],
+    "notes": "Manager of albion-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Albion_Rovers_F.C. ('Willie Telfer', 1962 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1927: placeholder (D30)."
+  },
+  {
+    "id": "dennis-morris-1899",
+    "firstName": "Dennis",
+    "lastName": "Morris",
+    "born": "1899",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of albion-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "archie-mcpherson-1910",
+    "firstName": "Archie",
+    "lastName": "McPherson",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+    ],
+    "notes": "Manager of alloa-athletic at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Alloa_Athletic_F.C. ('Archie McPherson', 1959 to 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "roger-james-1917",
+    "firstName": "Roger",
+    "lastName": "James",
+    "born": "1917",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of alloa-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "fred-carter-1922",
+    "firstName": "Fred",
+    "lastName": "Carter",
+    "born": "1922",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of montrose 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "richard-thompson-1898",
+    "firstName": "Richard",
+    "lastName": "Thompson",
+    "born": "1898",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of montrose 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "archie-robertson-1915",
+    "firstName": "Archie",
+    "lastName": "Robertson",
+    "born": "1915",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+    ],
+    "notes": "Manager of cowdenbeath at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Cowdenbeath_F.C. ('Archie Robertson', 1964 to 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
+  },
+  {
+    "id": "wilson-brown-1919",
+    "firstName": "Wilson",
+    "lastName": "Brown",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of cowdenbeath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ian-spence-1927",
+    "firstName": "Ian",
+    "lastName": "Spence",
+    "born": "1927",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+    ],
+    "notes": "Manager of berwick-rangers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Berwick_Rangers_F.C. ('Ian Spence', Aug 1963 to Oct 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1927: placeholder (D30)."
+  },
+  {
+    "id": "patrick-davies-1913",
+    "firstName": "Patrick",
+    "lastName": "Davies",
+    "born": "1913",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of berwick-rangers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "willie-toner-1911",
+    "firstName": "Willie",
+    "lastName": "Toner",
+    "born": "1911",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton_F.C."
+    ],
+    "notes": "Manager of dumbarton at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Dumbarton_F.C. ('Willie Toner', October 1964 to September 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "solomon-hill-1899",
+    "firstName": "Solomon",
+    "lastName": "Hill",
+    "born": "1899",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of dumbarton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "nicholas-roberts-1918",
+    "firstName": "Nicholas",
+    "lastName": "Roberts",
+    "born": "1918",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jacob-martin-1907",
+    "firstName": "Jacob",
+    "lastName": "Martin",
+    "born": "1907",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bobby-evans-1910",
+    "firstName": "Bobby",
+    "lastName": "Evans",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+    ],
+    "notes": "Manager of third-lanark at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Third_Lanark_A.C. ('Bobby Evans', 1964 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
+  },
+  {
+    "id": "charles-wright-1906",
+    "firstName": "Charles",
+    "lastName": "Wright",
+    "born": "1906",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of third-lanark 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jonathan-jones-1914",
+    "firstName": "Jonathan",
+    "lastName": "Jones",
+    "born": "1914",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of stranraer-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "oliver-smith-1909",
+    "firstName": "Oliver",
+    "lastName": "Smith",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stranraer-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "robert-lee-1917",
+    "firstName": "Robert",
+    "lastName": "Lee",
+    "born": "1917",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of brechin-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "simeon-jones-1896",
+    "firstName": "Simeon",
+    "lastName": "Jones",
+    "born": "1896",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of brechin-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "sidney-cooper-1921",
+    "firstName": "Sidney",
+    "lastName": "Cooper",
+    "born": "1921",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated secretary (the club had no manager until 1966; run by secretary and committee) of east-stirlingshire 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bernard-hall-1918",
+    "firstName": "Bernard",
+    "lastName": "Hall",
+    "born": "1918",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of east-stirlingshire 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "josiah-cook-1917",
+    "firstName": "Josiah",
+    "lastName": "Cook",
+    "born": "1917",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of stenhousemuir 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "patrick-robinson-1903",
+    "firstName": "Patrick",
+    "lastName": "Robinson",
+    "born": "1903",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stenhousemuir 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "patrick-baker-1915",
+    "firstName": "Patrick",
+    "lastName": "Baker",
+    "born": "1915",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of forfar-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "simeon-morris-1903",
+    "firstName": "Simeon",
+    "lastName": "Morris",
+    "born": "1903",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of forfar-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   }
 ]
