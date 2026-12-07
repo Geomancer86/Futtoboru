@@ -1,0 +1,720 @@
+[
+  {
+    "person": "gordon-banks-1937",
+    "season": "1965-66",
+    "capsTo": 14,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "football-league-cup",
+        "season": "1963-64"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gordon_Banks"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year England table up to 1964 (1965 caps are in the same table but not split at 31 Jul). Honours: League Cup 1963-64 (Leicester) as printed; League Cup runner-up 1964-65 is not a win."
+  },
+  {
+    "person": "george-cohen-1939",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/George_Cohen"
+    ],
+    "confidence": "medium",
+    "note": "Wikipedia prints only a career total of 37 caps (1964-67), undated and no by-year table; left null. No pre-1966 club honours printed."
+  },
+  {
+    "person": "ray-wilson-1934",
+    "season": "1965-66",
+    "capsTo": 29,
+    "capsAsOf": "1964-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year England table up to 1964 (1965 caps are in the same table but not split at 31 Jul). No club honour to 1965 printed (FA Cup 1965-66 is later)."
+  },
+  {
+    "person": "nobby-stiles-1942",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1962-63"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Nobby_Stiles"
+    ],
+    "confidence": "medium",
+    "note": "England caps printed 1965-1970 (first by-year row 1965), so none to 31 Dec 1964. Honours as printed in the Manchester United list; the page lists the 1962-63 FA Cup though his part in that final is not stated."
+  },
+  {
+    "person": "bobby-charlton-1937",
+    "season": "1965-66",
+    "capsTo": 56,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1956-57"
+      },
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1962-63"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bobby_Charlton"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year England table up to 1964 (1965 caps are in the same table but not split at 31 Jul). Charity Shield 1965 omitted (after 31 Jul 1965)."
+  },
+  {
+    "person": "john-connelly-1938",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1959-60"
+      },
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/John_Connelly_(footballer,_born_1938)"
+    ],
+    "confidence": "medium",
+    "note": "Infobox prints only 20 caps 1959-66, undated; the 1966 World Cup squad table's 19 is also undated. Left null."
+  },
+  {
+    "person": "jack-charlton-1935",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1964-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jack_Charlton"
+    ],
+    "confidence": "medium",
+    "note": "Infobox England years 1965-1970, so no cap before 1965. Second Division 1963-64 is not a listed kind; omitted."
+  },
+  {
+    "person": "bobby-moore-1941",
+    "season": "1965-66",
+    "capsTo": 26,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1963-64"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "european-cup-winners-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bobby_Moore"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year England table up to 1964 (1965 caps are in the same table but not split at 31 Jul). Charity Shield 1964 omitted."
+  },
+  {
+    "person": "alan-ball-1945",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1964-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alan_Ball_Jr."
+    ],
+    "confidence": "medium",
+    "note": "England by-year table starts 1965; no honour to 1965 printed."
+  },
+  {
+    "person": "jimmy-greaves-1940",
+    "season": "1965-66",
+    "capsTo": 42,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1961-62"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "european-cup-winners-cup",
+        "season": "1962-63"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jimmy_Greaves"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year England table up to 1964 (1965 caps are in the same table but not split at 31 Jul). Tottenham honours read from article text; the honours section was not fully read (may be incomplete)."
+  },
+  {
+    "person": "geoff-hurst-1941",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1963-64"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "european-cup-winners-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Geoff_Hurst"
+    ],
+    "confidence": "medium",
+    "note": "England years 1966-1972, first cap 1966, so none at 31 Jul 1965."
+  },
+  {
+    "person": "martin-peters-1943",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "international-trophy",
+        "competition": "european-cup-winners-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Martin_Peters"
+    ],
+    "confidence": "medium",
+    "note": "England years 1966-1974, none at 31 Jul 1965."
+  },
+  {
+    "person": "ron-springett-1935",
+    "season": "1965-66",
+    "capsTo": 30,
+    "capsAsOf": "1965-07-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ron_Springett"
+    ],
+    "confidence": "medium",
+    "note": "Per-match list printed: cap 30 on 5 Jun 1963, cap 31 on 2 Oct 1965. Second Division 1958-59 is not a listed kind; omitted."
+  },
+  {
+    "person": "peter-bonetti-1941",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "football-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Peter_Bonetti"
+    ],
+    "confidence": "medium",
+    "note": "England years 1966-1970, none at 31 Jul 1965."
+  },
+  {
+    "person": "jimmy-armfield-1935",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jimmy_Armfield"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 43 caps 1959-66, undated, no by-year table or list; left null. No club honours printed."
+  },
+  {
+    "person": "gerry-byrne-1938",
+    "season": "1965-66",
+    "capsTo": 1,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Gerry_Byrne_(footballer,_born_1938)"
+    ],
+    "confidence": "medium",
+    "note": "Per-match: Scotland 6 Apr 1963 (debut); the only other cap is Norway 29 Jun 1966 (date per the Springett cap list). Second Division 1961-62 omitted."
+  },
+  {
+    "person": "ron-flowers-1934",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1953-54"
+      },
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1957-58"
+      },
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1958-59"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1959-60"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ron_Flowers"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 49 caps 1955-66, undated; left null."
+  },
+  {
+    "person": "norman-hunter-1943",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Norman_Hunter_(footballer)"
+    ],
+    "confidence": "medium",
+    "note": "Debut 8 Dec 1965 as printed. Second Division 1963-64 omitted."
+  },
+  {
+    "person": "terry-paine-1939",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Terry_Paine"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 19 caps 1963-66, undated; left null. Only honour is Third Division 1959-60 (not a listed kind)."
+  },
+  {
+    "person": "ian-callaghan-1942",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ian_Callaghan"
+    ],
+    "confidence": "medium",
+    "note": "England years 1966-1977, none at 31 Jul 1965."
+  },
+  {
+    "person": "roger-hunt-1938",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Roger_Hunt"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 34 caps 1962-69, undated, no full list; left null."
+  },
+  {
+    "person": "george-eastham-1936",
+    "season": "1965-66",
+    "capsTo": 12,
+    "capsAsOf": "1964-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/George_Eastham"
+    ],
+    "confidence": "medium",
+    "note": "By-year table 1963:5, 1964:7 (the page's table totals 18 against the infobox's 19). No club honour to 1965 printed."
+  },
+  {
+    "person": "jim-baxter-1939",
+    "season": "1965-66",
+    "capsTo": 24,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "scottish-league-division-one",
+        "season": "1960-61"
+      },
+      {
+        "kind": "champion",
+        "competition": "scottish-league-division-one",
+        "season": "1962-63"
+      },
+      {
+        "kind": "champion",
+        "competition": "scottish-league-division-one",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1961-62"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1962-63"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1960-61"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1961-62"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jim_Baxter"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year Scotland table up to 1964. Rangers honours as printed."
+  },
+  {
+    "person": "denis-law-1940",
+    "season": "1965-66",
+    "capsTo": 28,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1964-65"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1962-63"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Denis_Law"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year Scotland table up to 1964. Charity Shield 1965 omitted."
+  },
+  {
+    "person": "ian-st-john-1938",
+    "season": "1965-66",
+    "capsTo": 20,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ian_St_John"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year Scotland table up to 1964. The SFA counts 20 in total, omitting a substitute appearance on 9 Jun 1963 (page note); Second Division 1961-62 omitted."
+  },
+  {
+    "person": "billy-mcneill-1940",
+    "season": "1965-66",
+    "capsTo": 13,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Billy_McNeill"
+    ],
+    "confidence": "medium",
+    "note": "caps to 31 Dec 1964 = sum of the printed by-year Scotland table up to 1964. Glasgow Cup omitted."
+  },
+  {
+    "person": "jimmy-johnstone-1944",
+    "season": "1965-66",
+    "capsTo": 2,
+    "capsAsOf": "1965-07-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jimmy_Johnstone"
+    ],
+    "confidence": "medium",
+    "note": "By-year table: 1964:2, 1965:none; debut 3 Oct 1964. No honour to 1965 printed (first, the 1965-66 League Cup)."
+  },
+  {
+    "person": "ron-yeats-1937",
+    "season": "1965-66",
+    "capsTo": 1,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1963-64"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ron_Yeats"
+    ],
+    "confidence": "medium",
+    "note": "Page prints 2 caps: Wales 3 Oct 1964 and Italy Dec 1965, so 1 at 31 Jul 1965. Second Division 1961-62 omitted."
+  },
+  {
+    "person": "alan-gilzean-1938",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "scottish-league-division-one",
+        "season": "1961-62"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alan_Gilzean"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 22 caps 1963-71, undated, no list; left null."
+  },
+  {
+    "person": "alex-young-1937",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "scottish-league-division-one",
+        "season": "1957-58"
+      },
+      {
+        "kind": "champion",
+        "competition": "scottish-league-division-one",
+        "season": "1959-60"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1955-56"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-league-cup",
+        "season": "1959-60"
+      },
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1962-63"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alex_Young_(footballer,_born_1937)"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 8 caps 1960-66; page gives no dated list; left null."
+  },
+  {
+    "person": "alex-scott-1936",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "football-league-first-division",
+        "season": "1962-63"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alex_Scott_(footballer,_born_1936)"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 16 caps 1956-66, undated; left null. Rangers titles/cups printed without seasons, omitted."
+  },
+  {
+    "person": "billy-bremner-1942",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1964-12-31",
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "competition": "fa-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Billy_Bremner"
+    ],
+    "confidence": "medium",
+    "note": "Debut May 1965; by-year table starts 1965. Second Division 1963-64 omitted."
+  },
+  {
+    "person": "bobby-murdoch-1944",
+    "season": "1965-66",
+    "capsTo": 0,
+    "capsAsOf": "1965-07-31",
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "competition": "scottish-cup",
+        "season": "1964-65"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Bobby_Murdoch"
+    ],
+    "confidence": "medium",
+    "note": "Debut 9 Oct 1965. Glasgow Cup omitted."
+  },
+  {
+    "person": "roberto-ferreiro-1935",
+    "season": "1965-66",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "argentine-primera-division",
+        "season": "1960"
+      },
+      {
+        "kind": "champion",
+        "competition": "argentine-primera-division",
+        "season": "1963"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "copa-libertadores",
+        "season": "1964"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "copa-libertadores",
+        "season": "1965"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Roberto_Ferreiro"
+    ],
+    "confidence": "medium",
+    "note": "Infobox 18 caps 1962-66, undated, no list; left null (the 1966 World Cup squad table's 15 is also undated)."
+  }
+]
