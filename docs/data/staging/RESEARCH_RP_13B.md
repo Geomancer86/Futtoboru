@@ -19,3 +19,14 @@ Source of the ties: es.wikipedia "Campeonato de Primera Division B 1965 (Argenti
 
 ## Clubs left
 None unvisited; clubs without staged men keep generated fill. Text beyond the first 100,000 characters of the long club articles was not read.
+
+## Fold (RP-13b, 2026-12-07)
+- `incoming/RP-13b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-13b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1965/squads.json: `colon-santa-fe` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `all-boys` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `club-atletico-temperley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `villa-dalmine` differs from the top-level record (top-level kept, sources/notes merged)
