@@ -32,6 +32,7 @@ sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
+import name_pool  # noqa: E402
 import promote_season  # noqa: E402
 import validate  # noqa: E402
 
@@ -186,11 +187,22 @@ def minimum_squad(contracts: list, club: str, league: bool) -> int:
     return 0
 
 
+def in_pool(person: dict, pool_of=None) -> bool:
+    """FIX-REUSE-POOL: both names of a generated man are still names of his country's pool (core/names, England's when
+    the country has none; any decade, since the free men draw from a decade cut of the pool, not their birth decade).
+    A pool rebuild that bars a name (a sourced man's) makes a man holding it off-pool."""
+    pool = (pool_of or name_pool.load)(person.get("country") or name_pool.FALLBACK)
+    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
+    return person.get("firstName") in firsts and person.get("lastName") in lasts
+
+
 def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
-                    here: set, staged_ids: set) -> dict:
+                    here: set, staged_ids: set, pool_of=None) -> dict:
     """FIX-BUILD-CHURN: up to `need` men the pack's last build generated for `club` (generated, in its squad, in squad
     order, not named by this staging squad or staged people), with their position and rating, to keep instead of a new
-    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him)."""
+    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him), nor is one whose first or
+    last name the current pool no longer holds (FIX-REUSE-POOL: his slot is redrawn, he is retired)."""
     old = next((r for r in prev_squads if r.get("club") == club), None) or {}
     now = {p.lower() for p in sq.get("players") or []}
     out = {"people": [], "players": [], "positions": {}, "ratings": {}}
@@ -199,6 +211,8 @@ def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_peop
         if len(out["people"]) >= need:
             break
         if low not in prev_generated or low in now or low in staged_ids or low in here or low not in prev_people:
+            continue
+        if not in_pool(prev_people[low], pool_of):
             continue
         out["people"].append(prev_people[low])
         out["players"].append(pid)
@@ -1050,6 +1064,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # PACK-AR93: an amateur calendar-year league (Argentina 1893) has no retained lists, so no released free men
     prev_free = [prev_people[i.lower()] for i in prev_free_ids
                  if i.lower() in prev_people and i.lower() in prev_generated]
+    prev_free = [r for r in prev_free if in_pool(r)]  # FIX-REUSE-POOL: an off-pool free man is redrawn (his slot index shifts)
     free = [] if is_calendar(season) or follow_on else free_agents(season, league, taken, root, staging, prev_free)
     generated += free
     if free:

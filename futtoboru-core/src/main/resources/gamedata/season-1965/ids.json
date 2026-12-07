@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212021,
+  "next": 212023,
   "ids": {
     "continent": {},
     "country": {},
@@ -2025,7 +2025,9 @@
       "luis-medina-1940": 212017,
       "luis-tremonti-1938": 212018,
       "nestor-cardoso-1935": 212019,
-      "reynaldo-aimonetti-1943": 212020
+      "reynaldo-aimonetti-1943": 212020,
+      "enrique-prieto-1943": 212021,
+      "jorge-dominguez-1944": 212022
     },
     "region": {},
     "season": {
@@ -2076,6 +2078,7 @@
   "retired": {
     "person": [
       "anibal-ernesto-bravo-1937",
+      "anibal-menendez-1938",
       "antonio-rafael-tapia-1945",
       "armando-gatti-1937",
       "armando-gatti-1944",
@@ -2087,6 +2090,7 @@
       "carlos-alberto-campos-1939",
       "carlos-juarez-1945",
       "carlos-pizarro-1937",
+      "domingo-artime-1938",
       "emilio-reynoso-1941",
       "fabian-giordano-1938",
       "fermin-paez-1937",
