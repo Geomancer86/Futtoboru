@@ -281,5 +281,76 @@
     ],
     "confidence": "medium",
     "note": "RP-09c: Banfield 1961-1967 (infobox; text says to 1969). Caps: infobox 15, text 14, 1956-1963: conflicting, so null. Honours: River Plate league titles as listed. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "roberto-telch-1943",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Roberto_Telch"
+    ],
+    "confidence": "medium",
+    "note": "RP-09c: San Lorenzo 1962-1975 (infobox). Caps: Argentina 1964-1974, 24 caps, no by-year table; span runs past 1965. League titles listed are 1968 and later. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "amadeo-carrizo-1926",
+    "season": "1965",
+    "capsTo": 20,
+    "capsAsOf": "1965-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1945"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1947"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1952"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1953"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1955"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1956"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1957"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Amadeo_Carrizo"
+    ],
+    "confidence": "medium",
+    "note": "RP-09c: River Plate 1945-1968 (infobox). Caps: Argentina 1954-1964, 20 caps; span ended 1964. Cup lines (Aldao, Ibarguren) not recorded. Birth date and club years as printed on his own en.wikipedia article."
   }
 ]

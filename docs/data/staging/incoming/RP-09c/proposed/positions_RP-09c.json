@@ -154,6 +154,28 @@
       "confidence": "low",
       "idMatch": "exact",
       "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "roberto-telch-1943",
+      "club": "san-lorenzo-de-almagro",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "Central midfielder",
+      "source": "https://en.wikipedia.org/wiki/Roberto_Telch",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "amadeo-carrizo-1926",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Amadeo_Carrizo",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
     }
   ]
 }
