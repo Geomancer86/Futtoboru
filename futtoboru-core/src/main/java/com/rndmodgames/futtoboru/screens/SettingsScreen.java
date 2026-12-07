@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.screens;
 import com.rndmodgames.futtoboru.ui.UiStage;
 import java.io.BufferedReader;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -38,6 +39,8 @@ import com.rndmodgames.futtoboru.audio.SoundLevels;
 import com.rndmodgames.futtoboru.data.DetailChange;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.foreign.DetailChanges;
+import com.rndmodgames.futtoboru.engine.regen.RegenArchiveExport;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -726,7 +729,45 @@ public class SettingsScreen implements Screen {
         if (!WorldOptions.hype(current)) { // RG-7b
             worldRow(pane, text("hype_title"), text("regen_off"), help);
         }
+        regenExportRow(pane, current);
         // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
+    }
+
+    /**
+     * RG-12 (D75, REGENS.md P4): "Export this world's archive": the men who retired in this career, with their fame, go
+     * to an {@code archive.json} in the mod folder ({@link RegenArchiveExport}) that a later career can tick at New
+     * Game. The line under the button says how many men it holds, then where it went (or that it failed).
+     */
+    private void regenExportRow(Table pane, SaveGame current) {
+        int men = RegenArchiveExport.retirees(current).size();
+        File mods = GameData.getModsFolder();
+        VisTable control = new VisTable();
+        VisTextButton export = new VisTextButton(text("rg12_export"));
+        export.setName("rg12-export");
+        export.setDisabled(men == 0 || mods == null);
+        Label line = new WrapLabel(men == 0 ? text("rg12_none")
+                : mods == null ? text("rg12_no_mods") : LanguageModLoader.format("rg12_count", Integer.toString(men)),
+                skin.smallDimStyle);
+        line.setName("rg12-export-line");
+        line.setWrap(true);
+        control.add(export).left().row();
+        control.add(line).left().width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("xs"));
+        export.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (export.isDisabled()) {
+                    return;
+                }
+                String began = current.getGameStartDate() != null ? GameFormat.longDate(current.getGameStartDate()) : "-";
+                String club = current.getCurrentClub() != null ? current.getCurrentClub().getName() : "-";
+                RegenArchiveExport.Result r = RegenArchiveExport.export(current, GameData.getModsFolder(),
+                        LanguageModLoader.format("rg12_title", club, began),
+                        LanguageModLoader.format("rg12_source", club, began));
+                line.setText(r == null ? text("rg12_failed")
+                        : LanguageModLoader.format("rg12_done", r.id(), Integer.toString(r.men())));
+            }
+        });
+        row(pane, null, text("rg12_label"), control, text("rg12_help"));
     }
 
     /**

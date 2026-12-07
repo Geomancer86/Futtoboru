@@ -177,6 +177,12 @@ the ids go to world option `regenArchives`, and the chosen profiles join the poo
 every door (pools, squad fill, AI squads, D31) draws them under the record's rules. An archive profile carrying a
 `dataId` the world already holds is drawn through that man's own profile. Settings shows the chosen ids.
 
+RG-12 as built (`engine/regen/RegenArchiveExport`, no save bump, nothing in the save changes): Settings, World tab,
+"Export this world's archive" writes the career's source B profiles (retired men of every club, D31) with their fame
+to `mods/data/world-<club>-<season>-<seed>/archive.json` in the RG-11 schema; a sourced man keeps `dataId`. A and C stay
+out; a profile the loader would refuse is left out, a peak age outside 15-45 dropped, traits/fame clamped. Exporting
+the same world again replaces the file. Off (with the reason) while nobody has retired.
+
 ## 9. Decided (producer, 2026-12-06, D75)
 
 Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 waits with the rest).
