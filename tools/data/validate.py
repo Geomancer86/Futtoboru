@@ -827,7 +827,7 @@ SPECS = {
                     "kind": ("enum:source_kind", True), "playsFor": ("str", True), "position": ("enum:position", False),
                     "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "pack": {"id": ("str", True), "name": ("str", True), "version": ("int", True), "dataVersion": ("int", True),
-             "seasons": ("strs", True), "startSeasons": ("strs", False), "files": ("strs", True),
+             "seasons": ("strs", True), "startSeasons": ("strs", False), "hiddenStart": ("bool", False), "files": ("strs", True),
              # ARG-PLAY-6: the pack level reached (D61 L1..L3), the pack's own sources and a one-line note
              "squadTarget": ("int", False), "level": ("str", False), "sources": ("strs", False), "notes": ("str", False)},
 }

@@ -593,7 +593,7 @@ public class GameData {
                 "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
-                "startSeasons", "strs", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
+                "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
         spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",
@@ -907,6 +907,8 @@ public class GameData {
     private final List<String> skippedMods = new ArrayList<>();
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
     private final List<String> startSeasons = new ArrayList<>();
+    /** ARG65-04 (producer Q4 A): declared start seasons New Game does not offer yet ({@code pack.json} {@code hiddenStart}) */
+    private final java.util.Set<String> hiddenStarts = new java.util.HashSet<>();
     /** START-89: the start season picked at New Game or read from a save ({@link #useStartSeason}); null = default */
     private volatile String chosenStartSeason;
     /** H-05: text entries read, waiting for their keys to be resolved. */
@@ -1350,7 +1352,7 @@ public class GameData {
     public List<String> startableSeasons() {
         List<String> out = new ArrayList<>();
         for (String id : startSeasons) {
-            DataRecord r = get(SEASON, id);
+            DataRecord r = hiddenStarts.contains(id) ? null : get(SEASON, id);
             if (r != null && !out.contains(r.id())) {
                 out.add(r.id());
             }
@@ -1791,6 +1793,9 @@ public class GameData {
                 report.error(manifestWhere, "start season `" + s.asString() + "` is not in `seasons`");
             } else if (!startSeasons.contains(s.asString())) {
                 startSeasons.add(s.asString());
+                if (manifest.getBoolean("hiddenStart", false)) {
+                    hiddenStarts.add(s.asString());
+                }
             }
         }
     }

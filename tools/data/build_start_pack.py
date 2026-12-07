@@ -552,7 +552,7 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
 SETUP_FILES = {"1965": "club_setup_ARG65-03.json"}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
 MANIFEST_EXTRA = {"1965": {
-    "level": "L1", "squadTarget": 20,
+    "level": "L1", "squadTarget": 20, "hiddenStart": True,
     "sources": ["https://www.rsssf.org/tablesa/arg65.html",
                 "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"],
     "notes": ("ARG65-04 (START_1965): 80 clubs of the AFA pyramid, Primera A 18 + B 23 + C 18 + D 21, every squad 20+ "
@@ -915,8 +915,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack
         manifest["name"] = f"{only_country.title()} {season} (start season)"
         manifest.update(MANIFEST_EXTRA[season])
-        manifest = {k: manifest[k] for k in ("id", "name", "version", "dataVersion", "seasons", "startSeasons", "level",
-                                             "squadTarget", "sources", "notes", "files")}
+        manifest = {k: manifest[k] for k in ("id", "name", "version", "dataVersion", "seasons", "startSeasons", "hiddenStart",
+                                             "level", "squadTarget", "sources", "notes", "files")}
     if follow_on:
         manifest["name"] = f"Season {season} (follow-on season)"
         manifest["startSeasons"] = []

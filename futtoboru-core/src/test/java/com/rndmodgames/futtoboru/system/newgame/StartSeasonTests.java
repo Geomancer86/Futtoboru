@@ -74,7 +74,7 @@ class StartSeasonTests extends BaseTest {
         GameData data = withPack();
         assertEquals(List.of(), data.getReport().getErrors(), "the shipped packs are valid data");
         List<String> starts = data.startableSeasons();
-        assertEquals(List.of("1888-89", "1889-90", "1890-91", START_1892, "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893", "1891", "1965"), starts, "the packs' start seasons, in order");
+        assertEquals(List.of("1888-89", "1889-90", "1890-91", START_1892, "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1893", "1891"), starts, "the packs' start seasons, in order");
         assertEquals("1888-89", data.startSeason(), "the default stays 1888-89");
         data.useStartSeason("1891-92"); // SCOT-PLAY-1: 1890-91 starts Scotland
         assertEquals("1888-89", data.startSeason(), "not a start season");

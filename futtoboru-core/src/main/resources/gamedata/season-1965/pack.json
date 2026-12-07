@@ -9,6 +9,7 @@
   "startSeasons": [
     "1965"
   ],
+  "hiddenStart": true,
   "level": "L1",
   "squadTarget": 20,
   "sources": [
