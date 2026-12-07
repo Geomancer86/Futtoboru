@@ -72,10 +72,11 @@ class ForeignLeaguesTests {
         Set<String> pairs = new HashSet<>();
         for (Result r : a.results()) {
             assertTrue(pairs.add(r.home() + ">" + r.away()), "each ordered pair once");
-            assertEquals(DayOfWeek.SUNDAY, r.date().getDayOfWeek());
-            assertTrue(r.date().getYear() >= 1967, "a long season may run into the next year");
+            // ER66-06: the 1967 Metropolitano plays twice a week (Sunday, Wednesday) from March, inside the year
+            assertTrue(r.date().getDayOfWeek() == DayOfWeek.SUNDAY || r.date().getDayOfWeek() == DayOfWeek.WEDNESDAY);
+            assertEquals(1967, r.date().getYear(), "the Metropolitano ends before the Nacional");
         }
-        assertFalse(a.opening().isBefore(LocalDate.of(1967, 4, 1)));
+        assertEquals(LocalDate.of(1967, 3, 5), a.opening());
         // same seed, same season; another seed, another one
         assertEquals(a.results(), ForeignLeagues.season(SEED, 1967).results());
         boolean differs = false;

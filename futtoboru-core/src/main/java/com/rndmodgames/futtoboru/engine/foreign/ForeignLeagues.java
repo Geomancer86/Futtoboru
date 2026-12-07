@@ -384,13 +384,23 @@ public final class ForeignLeagues {
             List<String> rows = new ArrayList<>();
             // W65-08: a match belongs to its season (an AM/SJ season's spring matches fall in the year after its key)
             for (int y : yearsOn(id, to, seed)) {
-                Season s = season(id, seed, y);
-                for (Result r : s.matches()) {
-                    if (rows.size() >= PAPER_LINES || r.date().isBefore(from) || !r.date().isBefore(to)) {
-                        continue;
+                for (Edition ed : editions(id, seed, y)) { // ER66-06: a split year's both tournaments
+                    Season s = ed.season();
+                    for (Result r : s.matches()) {
+                        if (rows.size() >= PAPER_LINES || r.date().isBefore(from) || !r.date().isBefore(to)) {
+                            continue;
+                        }
+                        rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
+                                r.awayGoals(), clubName(id, r.away(), y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
                     }
-                    rows.add(fill(text.apply("paper_abroad_row"), league, clubName(id, r.home(), y), r.homeGoals(),
-                            r.awayGoals(), clubName(id, r.away(), y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+                    if (ed.competition().equals(id) || ed.season() == season(id, seed, y)) {
+                        continue; // the year's main season: its champions come from endedBetween below
+                    }
+                    if (!s.matches().isEmpty() && s.champion() != null && !s.closing().isBefore(from)
+                            && s.closing().isBefore(to)) {
+                        champions.add(fill(text.apply("paper_abroad_champions"), clubName(id, s.champion(), y),
+                                league, entry(id).seasonLabel(y)) + (s.generated() ? fill(text.apply("paper_abroad_sim")) : ""));
+                    }
                 }
             }
             results.add(rows);
@@ -649,6 +659,12 @@ public final class ForeignLeagues {
                 int m = ring.size();
                 // W65-08: the opening and round day from the manifest (CY default: the Sunday on or after 23 April)
                 LocalDate day = rules.opening(year);
+                // ER66-06: a split year's first tournament opens in March and plays twice a week (Sunday, Wednesday)
+                Split split = split(entry.id(), year);
+                if (split != null) {
+                    day = split.firstOpening(year);
+                }
+                int roundNo = 0;
                 for (int leg = 0; leg < 2; leg++) {
                     for (int round = 0; round < m - 1; round++) {
                         for (int i = 0; i < m / 2; i++) {
@@ -665,7 +681,8 @@ public final class ForeignLeagues {
                             results.add(new Result(day, home, away,
                                     goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
                         }
-                        day = day.plusWeeks(1);
+                        day = split == null ? day.plusWeeks(1) : day.plusDays(roundNo % 2 == 0 ? 3 : 4);
+                        roundNo++;
                         ring.add(1, ring.remove(m - 1));
                     }
                 }
@@ -673,6 +690,134 @@ public final class ForeignLeagues {
             List<Row> rows = table(clubs, results, LocalDate.MAX, rules);
             return new Season(year, true, clubs, Collections.unmodifiableList(results), List.of(), rows);
         }
+
+        /**
+         * ER66-06: the second tournament of a split year (the Nacional): the first tournament's top
+         * {@link Split#secondClubs()} play one round, all against all, on Sundays from its opening. Strength from the
+         * first tournament's table; its own stream ({@code foreign:<league>:<year>:<competition>}).
+         */
+        Season second(long seed, int year) {
+            Split split = split(entry.id(), year);
+            if (split == null) {
+                return null;
+            }
+            String key = seed + ":" + year + ":" + split.second();
+            Season made = cache.get(key); // not computeIfAbsent: making it reads the first tournament (same map)
+            if (made == null) {
+                made = makeSecond(seed, year, split);
+                cache.put(key, made);
+            }
+            return made;
+        }
+
+        private Season makeSecond(long seed, int year, Split split) {
+            Season first = season(seed, year);
+            ForeignLeagueManifest.Rules rules = entry.rules();
+            List<Row> firstRows = first.finalRows().isEmpty()
+                    ? table(first.clubs(), first.results(), LocalDate.MAX, rules) : first.finalRows();
+            List<String> clubs = new ArrayList<>();
+            Map<String, Double> strength = new LinkedHashMap<>();
+            for (Row r : firstRows) {
+                if (clubs.size() >= split.secondClubs()) {
+                    break;
+                }
+                clubs.add(r.club());
+                double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
+                strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
+            }
+            RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year) + ":" + split.second());
+            List<Result> results = new ArrayList<>();
+            if (clubs.size() >= 2) {
+                List<String> ring = new ArrayList<>(clubs);
+                for (int i = ring.size() - 1; i > 0; i--) {
+                    Collections.swap(ring, i, rng.nextInt(i + 1));
+                }
+                if (ring.size() % 2 == 1) {
+                    ring.add(null);
+                }
+                int m = ring.size();
+                LocalDate day = split.secondOpening(year);
+                for (int round = 0; round < m - 1; round++) {
+                    for (int i = 0; i < m / 2; i++) {
+                        String a = ring.get(i);
+                        String b = ring.get(m - 1 - i);
+                        if (a == null || b == null) {
+                            continue;
+                        }
+                        boolean flip = (round + i) % 2 == 0;
+                        String home = flip ? a : b;
+                        String away = flip ? b : a;
+                        double sh = strength.getOrDefault(home, 0.5);
+                        double sa = strength.getOrDefault(away, 0.5);
+                        results.add(new Result(day, home, away,
+                                goals(rng, 1.5 * (1.0 + (sh - sa)) * 1.15), goals(rng, 1.5 * (1.0 + (sa - sh)))));
+                    }
+                    day = day.plusWeeks(1);
+                    ring.add(1, ring.remove(m - 1));
+                }
+            }
+            List<Row> rows = table(clubs, results, LocalDate.MAX, rules);
+            return new Season(year, true, Collections.unmodifiableList(clubs), Collections.unmodifiableList(results),
+                    List.of(), rows);
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------------ split years
+
+    /**
+     * ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): from {@code from} the league plays two competitions a year, each with
+     * its own id, table and champion: the Argentine Metropolitano (3 March - 6 August 1967, es Wikipedia) and Nacional
+     * (8 September - 17 December 1967, 16 clubs, one round). Openings are the 1967 days (placeholder for later years,
+     * D30); the Metropolitano's zones and final are played as one table, the Nacional's 4 interior clubs as the
+     * Metropolitano's next four (placeholder: no interior club is in the game yet).
+     */
+    public record Split(int from, String first, String second, int firstMonth, int firstDay, int secondMonth,
+            int secondDay, int secondClubs) {
+
+        /** @return the first round day (a Sunday) of the first tournament of {@code year} */
+        public LocalDate firstOpening(int year) {
+            return LocalDate.of(year, firstMonth, firstDay)
+                    .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
+        }
+
+        /** @return the first round day (a Sunday) of the second tournament of {@code year} */
+        public LocalDate secondOpening(int year) {
+            return LocalDate.of(year, secondMonth, secondDay)
+                    .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
+        }
+    }
+
+    /** ER66-06: the split leagues, by league id. */
+    private static final Map<String, Split> SPLITS = Map.of(ARGENTINA,
+            new Split(1967, "argentine-metropolitano", "argentine-nacional", 3, 3, 9, 8, 16));
+
+    /** One competition's season inside a league's year (a split year has two). */
+    public record Edition(String competition, Season season) {
+
+        /** @return the champion club's data id (top of the edition's final table) */
+        public String champion() {
+            return season.champion();
+        }
+    }
+
+    /** @return the league's split from {@code year} on, or null when the year plays one competition */
+    public static Split split(String league, int year) {
+        Split s = SPLITS.get(league);
+        return s != null && year >= s.from() ? s : null;
+    }
+
+    /**
+     * ER66-06: the competitions of {@code league}'s year: one edition (the league's own id) in a single-tournament year;
+     * from a split year, the first (Metropolitano, the year's {@link #season}) and the second (Nacional), each crowned.
+     * A split year inside the real data (research not yet split) keeps its real season as the first.
+     */
+    public static List<Edition> editions(String league, long seed, int year) {
+        Split s = split(league, year);
+        Season first = season(league, seed, year);
+        if (s == null) {
+            return List.of(new Edition(league, first));
+        }
+        return List.of(new Edition(s.first(), first), new Edition(s.second(), data(league).second(seed, year)));
     }
 
     private static Result result(String[] f) {
