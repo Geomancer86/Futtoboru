@@ -20,7 +20,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-PITCH65 (B3 next v2 #14; ECS): ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | BOOK3PRO | `b3/ENG-PITCH65` | 2026-12-07 |
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
-| FU-FLOODLIT (B3 next #1): grounds with floodlights start with GroundWorks.FLOODLIGHTS built, so they show pylons and host evening games | BOOK3PRO | `b3/FU-FLOODLIT` | 2026-12-07 |
+| FIX-REDDEV2 (D31): develop red - SeasonWindowGuardTest (YouthIntake:138, RG-19), GroundHistoryTests (deepdale capacityHistory, FIX-CAP65 9a4034db), test_fill_arg65 accents on Windows | BOOK3PRO | `b3/FIX-REDDEV2` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
