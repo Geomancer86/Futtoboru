@@ -663,11 +663,22 @@ public class NewCareerScreen implements Screen {
         intro(content, "newcareer_intro_world");
         FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.country.w"), UiTheme.space("none"), UiTheme.space("sm"));
         grid.setName("card-grid");
+        boolean abroadShown = false;
         for (CountryOption option : countries) {
+            if (option.background() && !abroadShown) {
+                // WORLD-AIONLY: the AI-only background leagues, their own group below the tickable countries
+                abroadShown = true;
+                content.add(grid).growX().left().row();
+                content.add(caption("newcareer_abroad")).left().padTop(UiTheme.space("md"))
+                        .padBottom(UiTheme.space("xs")).row();
+                grid = new FlowGrid(UiTheme.size("newcareer.country.w"), UiTheme.space("none"), UiTheme.space("sm"));
+                grid.setName("abroad-grid");
+            }
             Button card = card(option.country(), () -> {
                 toggleCountry(option.country());
                 refresh();
             });
+            card.setName(option.background() ? "abroad-" + option.country().getDataId() : card.getName());
             card.setDisabled(!option.available());
             VisCheckBox tick = new VisCheckBox("");
             tick.setName("tick");
@@ -2209,6 +2220,9 @@ public class NewCareerScreen implements Screen {
     // ------------------------------------------------------------------ helpers
 
     private String countryLine(CountryOption option) {
+        if (option.background()) {
+            return text("newcareer_abroad_why");
+        }
         if (!option.available()) {
             return text("newcareer_no_data");
         }
