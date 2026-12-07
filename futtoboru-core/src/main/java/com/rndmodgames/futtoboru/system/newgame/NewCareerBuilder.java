@@ -1014,6 +1014,12 @@ public final class NewCareerBuilder {
                 if (welcome != null) {
                     messageManager.deliverMessage(welcome);
                 }
+                // START65-13: the laws of the season, only for an era that has laws to list (not 1888)
+                Message laws = com.rndmodgames.futtoboru.engine.era.SeasonLaws.letter(currentGame.getGameStartDate(),
+                        startingCountry != null ? startingCountry.getDataId() : null);
+                if (laws != null) {
+                    messageManager.deliverMessage(laws);
+                }
             } else {
                 Log.error(Log.UI_MENU, TAG, "MessageManager not available: no welcome letter");
             }
