@@ -16,3 +16,12 @@ Main source: Report of the Committee on Football (Chester Report, HMSO 1968), ar
 - Scotland: no admission prices, no per-division 1965-66 attendance.
 - Argentina: no wages, ticket prices, socio dues or club balances found (es Wikipedia and El Gráfico pages gave none or refused: El Gráfico 403). Needs a newspaper or club-history source.
 - Dead: englishfootballleaguetables.co.uk (403); Fulham timeline page returned empty.
+
+
+## PM at fold (2026-12-06)
+Dropped the two anchors that rested on search snippets only (Johnny Haynes £100 a week, 1961; the £20 maximum wage, 1960): staging takes only figures read on a fetched page. Re-add them from a fetched source.
+
+## Fold (RP-31, 2026-12-06)
+- `incoming/RP-31/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_1965_RP-31.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
