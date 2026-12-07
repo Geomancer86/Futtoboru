@@ -1783,6 +1783,12 @@ public class ContractManager {
                 ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate())) {
             return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, band.amateurOnly());
         }
+        // WAGE-NOCAP: a band the data gives no maximum ("none") reads the top of the club's own wage band instead
+        // (before the legal cap below, which stays as it is)
+        if (band.isSeasonWageUncapped() || band.isSummerWageUncapped()) {
+            band = UncappedWages.resolve(band, com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                    .standingNow(g, club), ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate(), null);
+        }
         // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
         ContractBand capped = ContractBand.LEAGUE.equals(band.getStanding())
                 ? WageCap.capped(band, WageCap.forStanding(standing, season,

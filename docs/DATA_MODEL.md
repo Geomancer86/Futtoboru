@@ -230,6 +230,7 @@ Two optional objects on a **squad entry** (`seasons/<id>/squads.json`), keyed by
 One record per club **standing**: `league` (a club of a league that season), `other`, `amateur` (only this band lists
 `clubs`; 1888-89: the three old boys' clubs). Money in **shillings a week**, as the sources give it (the game keeps
 pounds, 20s = GBP 1): `seasonWageMin/Max` (the playing season, Sep-Apr), `summerWageMin/Max` (close season, May-Aug),
+`seasonWageMax` / `summerWageMax` may be the word `"none"` (WAGE-NOCAP: no maximum wage at all, e.g. the Football League after 18 Jan 1961): the game then reads the top of the club's own wage band (`recruitment/wages.json`, leading / middling / small) instead,
 `amateurExpenses` (an amateur takes no wage); shares 0-1: `professionalShare`, `summerPayShare`; squads:
 `minimumSquad` (a club signs free agents below it at the 1 May rollover), `squadSize` (the most a committee retains);
 `confidence`, `sources`, `notes`. Sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.1-4.5): one-season articles,

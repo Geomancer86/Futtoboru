@@ -308,9 +308,12 @@ def start_balance(contracts: list, economies: list, club: str, league: bool, men
     1 Sep 1889: a League man cost 20-22 pounds net (wages in April, retainers and overheads to September, less the
     friendlies' gates), so 26 keeps a fifth over."""
     band = band_of(contracts, club, league)
-    top = next((b.get("seasonWageMax", 0) for b in contracts if b.get("standing") == "league"), 0) or 1
+    top = next((b.get("seasonWageMax", 0) for b in contracts if b.get("standing") == "league"), 0)
     floor = next((e.get("startingBalance", 0) for e in economies if e.get("standing") == band.get("standing")), 0)
-    need = men * LEAGUE_COST_PER_MAN * band.get("seasonWageMax", 0) / top
+    mine = band.get("seasonWageMax", 0)
+    # WAGE-NOCAP: "none" (no maximum) is not a number: a band without one costs what the League's does
+    share = mine / top if isinstance(mine, (int, float)) and isinstance(top, (int, float)) and top else 1
+    need = men * LEAGUE_COST_PER_MAN * share
     return int(max(floor, -(-need // 10) * 10))
 
 

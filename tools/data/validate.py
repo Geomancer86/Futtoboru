@@ -583,7 +583,8 @@ SPECS = {
     # G-04: one-season engagements of a season, per club standing; money in shillings a week (docs/DATA_MODEL.md)
     "contract_band": {"standing": ("enum:club_standing", True), "clubs": ("refs:club", False),
                       "professionalShare": ("num", True), "seasonWageMin": ("num", True),
-                      "seasonWageMax": ("num", True), "summerWageMin": ("num", True), "summerWageMax": ("num", True),
+                      "seasonWageMax": ("numornone", True), "summerWageMin": ("num", True),
+                      "summerWageMax": ("numornone", True),
                       "summerPayShare": ("num", True), "amateurExpenses": ("num", True),
                       "minimumSquad": ("int", True), "squadSize": ("int", True),
                       "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
@@ -1890,6 +1891,8 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
         (isinstance(v, int) and not isinstance(v, bool)) or bad("a whole number")
     elif typ == "num":
         (isinstance(v, (int, float)) and not isinstance(v, bool)) or bad("a number")
+    elif typ == "numornone":  # WAGE-NOCAP: a number, or the word "none" (no maximum at all)
+        (v == "none" or isinstance(v, (int, float)) and not isinstance(v, bool)) or bad('a number or "none"')
     elif typ == "bool":
         isinstance(v, bool) or bad("true/false")
     elif typ == "date":

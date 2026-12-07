@@ -31,6 +31,9 @@ public class ContractBand {
     private BigDecimal seasonWageMax = BigDecimal.ZERO;
     private BigDecimal summerWageMin = BigDecimal.ZERO;
     private BigDecimal summerWageMax = BigDecimal.ZERO;
+    /** WAGE-NOCAP: the data says "none" (no maximum at all): the max is the club's own band, not a number of the data */
+    private boolean seasonWageUncapped;
+    private boolean summerWageUncapped;
     private double summerPayShare;
     private BigDecimal amateurExpenses = BigDecimal.ZERO;
     private int minimumSquad = 11;
@@ -149,12 +152,33 @@ public class ContractBand {
         b.seasonWageMax = seasonWageMax.min(cap);
         b.summerWageMin = summerWageMin.min(cap);
         b.summerWageMax = summerWageMax.min(cap);
+        b.seasonWageUncapped = seasonWageUncapped;
+        b.summerWageUncapped = summerWageUncapped;
         b.summerPayShare = summerPayShare;
         b.amateurExpenses = amateurExpenses;
         b.minimumSquad = minimumSquad;
         b.squadSize = squadSize;
         b.confidence = confidence;
         b.sources = sources;
+        return b;
+    }
+
+    /**
+     * WAGE-NOCAP: a band whose data gives no maximum ("none") has no number to read as its top: this is a copy whose
+     * uncapped maxima are the given tops (pounds a week; the club's own wage band, {@code UncappedWages}), the flags
+     * kept. The same band when neither maximum is uncapped.
+     */
+    public ContractBand withUncappedTops(BigDecimal seasonTop, BigDecimal summerTop) {
+        if (!seasonWageUncapped && !summerWageUncapped) {
+            return this;
+        }
+        ContractBand b = cappedAt(seasonWageMax.max(summerWageMax).max(seasonTop).max(summerTop));
+        if (seasonWageUncapped) {
+            b.seasonWageMax = seasonTop.max(seasonWageMin);
+        }
+        if (summerWageUncapped) {
+            b.summerWageMax = summerTop.max(summerWageMin);
+        }
         return b;
     }
 
@@ -188,6 +212,8 @@ public class ContractBand {
             return this;
         }
         ContractBand b = cappedAt(BigDecimal.ZERO);
+        b.seasonWageUncapped = false;
+        b.summerWageUncapped = false;
         b.professionalShare = 0;
         b.summerPayShare = 0;
         return b;
@@ -232,6 +258,23 @@ public class ContractBand {
 
     public void setSeasonWageMax(BigDecimal seasonWageMax) {
         this.seasonWageMax = seasonWageMax;
+    }
+
+    /** WAGE-NOCAP: true when the data gives the season wage no maximum ("none"); the max is then the club's band */
+    public boolean isSeasonWageUncapped() {
+        return seasonWageUncapped;
+    }
+
+    public void setSeasonWageUncapped(boolean seasonWageUncapped) {
+        this.seasonWageUncapped = seasonWageUncapped;
+    }
+
+    public boolean isSummerWageUncapped() {
+        return summerWageUncapped;
+    }
+
+    public void setSummerWageUncapped(boolean summerWageUncapped) {
+        this.summerWageUncapped = summerWageUncapped;
     }
 
     public BigDecimal getSummerWageMin() {

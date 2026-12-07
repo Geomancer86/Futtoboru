@@ -119,10 +119,16 @@ public class DataRecord {
 
     public BigDecimal decimal(String field) {
         JsonValue v = json.get(field);
-        if (v == null || v.isNull()) {
+        if (v == null || v.isNull() || v.isString() && "none".equals(v.asString())) {
             return null;
         }
         return v.isLong() ? BigDecimal.valueOf(v.asLong()) : BigDecimal.valueOf(v.asDouble());
+    }
+
+    /** WAGE-NOCAP: true when the field is the word "none" (no limit at all, a value of its own, not a number) */
+    public boolean isNone(String field) {
+        JsonValue v = json.get(field);
+        return v != null && v.isString() && "none".equals(v.asString());
     }
 
     public Boolean bool(String field, Boolean def) {
