@@ -85,24 +85,28 @@ public final class Qualification {
     /** A fallback (the cup's runner-up, the next place); as a source (CONT-05) a league's place 2. */
     public static final String RUNNER_UP = "RUNNER_UP";
     public static final String NONE = "NONE";
+    /** ER66-03: the fallback word of an edge copy that put a club in because the cup winner could not take the place. */
+    public static final String PASSED_ON = "PASSED_ON";
 
     public static final String ONE_CLUB_PER_CITY = "oneClubPerCity";
 
     /**
      * One edge: its source and the fields that source reads. {@code round}: the round the clubs it names enter (null:
      * the target's own rule); {@code fallback}: the edge's own (null: the record's); {@code qualificationDay}: the
-     * edge's own day (null: the record's).
+     * edge's own day (null: the record's). ER66-03: {@code league} on a {@code CUP_WINNER} edge is the league whose
+     * clubs may take the place (the League Cup's Fairs place is for a Division 1 club): a winner outside its table
+     * passes the place to the best free club of that table, and the pick carries {@link #PASSED_ON} as its fallback.
      */
     public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
             List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
-            String fallback, MonthDay qualificationDay, String country, List<City> cities) {
+            String fallback, MonthDay qualificationDay, String country, List<City> cities, String league) {
 
         /** An edge with no country and no city list (every source before CONT-06). */
         public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
                 List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
                 String fallback, MonthDay qualificationDay) {
             this(source, competition, pyramid, level, topFlights, places, fill, stage, count, clubs, round, fallback,
-                    qualificationDay, null, List.of());
+                    qualificationDay, null, List.of(), null);
         }
     }
 
@@ -255,6 +259,7 @@ public final class Qualification {
             LocalDate by = rule.qualificationDate(e, startYear);
             List<Long> named = new ArrayList<>();
             String source = e.source() == null ? "" : e.source();
+            boolean passedOn = false;
             if (WITHDRAWAL.equals(source) || (e.competition() != null && withdrawnSources.contains(e.competition()))) {
                 continue;
             }
@@ -275,6 +280,24 @@ public final class Qualification {
             }
             case CUP_WINNER: {
                 List<Long> f = world.finalists(e.competition(), by);
+                if (e.league() != null) { // ER66-03: only a club of that league; else the place passes down its table
+                    Long w = f.isEmpty() ? null : f.get(0);
+                    if (w == null || withdrawn.contains(w)) {
+                        break;
+                    }
+                    if (free.test(w) && world.table(e.league(), by).contains(w)) {
+                        named.add(w);
+                        break;
+                    }
+                    for (Long c : world.table(e.league(), by)) {
+                        if (free.test(c)) {
+                            named.add(c);
+                            passedOn = true;
+                            break;
+                        }
+                    }
+                    break;
+                }
                 for (int i = 0; i < f.size() && named.isEmpty() && (i == 0 || walk); i++) {
                     if (withdrawn.contains(f.get(i))) {
                         break; // the slot is empty, not passed on
@@ -341,7 +364,7 @@ public final class Qualification {
                     break;
                 }
                 if (free.test(c)) {
-                    picks.put(c, e);
+                    picks.put(c, passedOn ? passedOnCopy(e) : e);
                     if (perCity && world.town(c) != null) {
                         towns.add(world.town(c));
                     }
@@ -349,6 +372,13 @@ public final class Qualification {
             }
         }
         return new Result(Collections.unmodifiableMap(picks));
+    }
+
+    /** ER66-03: the edge as a pass-on pick shows it: the same edge with {@link #PASSED_ON} as its fallback. */
+    private static Edge passedOnCopy(Edge e) {
+        return new Edge(e.source(), e.competition(), e.pyramid(), e.level(), e.topFlights(), e.places(), e.fill(),
+                e.stage(), e.count(), e.clubs(), e.round(), PASSED_ON, e.qualificationDay(), e.country(), e.cities(),
+                e.league());
     }
 
     /**
@@ -513,7 +543,7 @@ public final class Qualification {
                 e.getBoolean("fill", false), e.getString("stage", null),
                 count != null && count.isNumber() ? count.asInt() : null, strings(e.get("clubs")),
                 e.getString("round", null), e.getString("fallback", null),
-                monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")));
+                monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")), e.getString("league", null));
     }
 
     /** CONT-06: an edge's city list ({@code [{id, clubs}]}), empty when absent. */
