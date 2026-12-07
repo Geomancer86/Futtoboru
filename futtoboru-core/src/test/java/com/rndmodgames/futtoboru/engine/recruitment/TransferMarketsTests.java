@@ -90,7 +90,7 @@ class TransferMarketsTests {
         assertTrue(at("italy", 1966, 7, 1).foreignClosed(), "summer 1966: no new foreigners");
         assertFalse(at("spain", 1962, 6, 30).foreignClosed());
         assertTrue(at("spain", 1965, 9, 1).foreignClosed(), "1962: no new foreigners");
-        assertTrue(at("spain", 1965, 9, 1).foreignCounts().contains("oriundo"), "oriundos count as Spanish");
+        assertFalse(at("spain", 1965, 9, 1).foreignCounts().contains("oriundo"), "Q-ER66-4: local by registered nationality");
     }
 
     /** identity: every value TransferFees and WageCap give equals the old Football League read */

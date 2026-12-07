@@ -13,6 +13,8 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.PersonBar;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -191,6 +193,9 @@ public final class TransferGates {
             return new Gate(ENTRY, true, line("entry_own", body));
         }
         String rule = buy != null ? buy.foreignImport() : "OPEN";
+        if (!eraAllowsForeigners(y, day)) { // ER66-05: the era parameter shuts the door too
+            rule = "CLOSED";
+        }
         switch (rule) {
         case "CLOSED":
             return new Gate(ENTRY, false, line("entry_closed", body));
@@ -210,6 +215,40 @@ public final class TransferGates {
         default:
             return new Gate(ENTRY, true, line("entry_open", body));
         }
+    }
+
+    /** ER66-05: the era parameter naming the day a country's clubs may register foreign men */
+    public static final String FOREIGN_SIGNINGS = "league.foreignSigningsAllowed";
+
+    /** @return false when the era of {@code country} on {@code day} says its clubs register no new foreign man (absent: allowed) */
+    public static boolean eraAllowsForeigners(String country, LocalDate day) {
+        try {
+            EraProfile.Resolved era = EraRules.at(day, country, null);
+            return era == null || !era.has(FOREIGN_SIGNINGS) || era.getBoolean(FOREIGN_SIGNINGS);
+        } catch (RuntimeException e) {
+            return true; // no era data (a bare test world): no rule
+        }
+    }
+
+    /** @return true when the market row or the era shuts {@code club}'s country to new foreign men on {@code day} */
+    public static boolean closedToForeigners(Club club, LocalDate day) {
+        String c = ContractCalendar.countryOf(club);
+        if (c == null || day == null) {
+            return false;
+        }
+        TransferMarkets.Market m = TransferMarkets.of(TransferMarkets.all(), c, day);
+        return (m != null && m.foreignClosed()) || !eraAllowsForeigners(c, day);
+    }
+
+    /**
+     * ER66-05: the Abroad list's why line when {@code mine}'s own country is shut to new foreign men on {@code day}
+     * ("The Italian federation registers no new foreign players: nobody abroad may come"), else null.
+     */
+    public static String closedEntryLine(Club mine, LocalDate day) {
+        if (mine == null || !closedToForeigners(mine, day)) {
+            return null;
+        }
+        return LanguageModLoader.format("er66_05_closed_home", body(mine, day));
     }
 
     // ------------------------------------------------------------------------------------------------ who counts

@@ -34,6 +34,8 @@ public final class AbroadCard {
     public static final String NAME = "trf11-abroad";
     public static final String ROW = "trf11-row";
     public static final String WHY = "trf11-why";
+    /** ER66-05: the why line of our own country being shut to new foreign men */
+    public static final String CLOSED_HOME = "er66-05-closed-home";
     public static final String APPROACH = "trf11-approach";
     public static final String NONE = "trf11-none";
     public static final String RESULT = "trf11-result";
@@ -79,6 +81,13 @@ public final class AbroadCard {
             VisLabel closed = muted(line);
             closed.setName(CLOSED);
             t.add(closed).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        // ER66-05: our own country shut to new foreign men (Italy 1966-80, Spain 1962-73): why nobody is listed
+        String shut = day == null ? null : com.rndmodgames.futtoboru.engine.recruitment.TransferGates.closedEntryLine(club, day);
+        if (shut != null) {
+            VisLabel shutLabel = muted(shut);
+            shutLabel.setName(CLOSED_HOME);
+            t.add(shutLabel).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         // LD-12: the leagues abroad whose detail holds no men (scores only): one why line each
         for (String line : Poaching.abroadNoMen(save, club)) {
