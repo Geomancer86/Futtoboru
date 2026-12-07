@@ -58,6 +58,8 @@ public final class SystemPriority {
     public static final int DRAW_ACTORS = 1200;
     /** The ball in the air above heads. */
     public static final int DRAW_OVERHEAD = 1250;
+    /** VIEW-NIGHT: the floodlight pylons of a ground with the flag (above the players, under the light grade). */
+    public static final int DRAW_PYLONS = 1255;
     /** Lamp light map (later, E-21i optional; no lamps in the 1888 era). The daylight grade is {@link #DRAW_GRADE}. */
     public static final int DRAW_LIGHT = 1300;
     public static final int DRAW_PARTICLES = 1350;

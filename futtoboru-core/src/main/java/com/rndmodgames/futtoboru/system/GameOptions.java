@@ -353,6 +353,17 @@ public final class GameOptions {
         return followMode;
     }
 
+    /** SUB-INSTANT-STOP: "Ask me at 60' and 75'" (default off): the followed instant result stops for a substitution */
+    private static volatile boolean askAtStops;
+
+    public static boolean askAtStops() {
+        return askAtStops;
+    }
+
+    public static void setAskAtStops(boolean ask) {
+        askAtStops = ask;
+    }
+
     /** MD-01e: null keeps the default */
     public static void setFollowMode(FollowMode mode) {
         followMode = mode == null ? DEFAULT_FOLLOW_MODE : mode;
@@ -549,6 +560,7 @@ public final class GameOptions {
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
         followMode = preferences.getFollowMode();
+        askAtStops = preferences.getAskAtStops();
         tickerMode = preferences.getTickerMode();
         tickerSpeed = preferences.getTickerSpeed();
         autosaveMode = preferences.getAutosaveMode();
@@ -569,6 +581,7 @@ public final class GameOptions {
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
         followMode = DEFAULT_FOLLOW_MODE;
+        askAtStops = false;
         tickerMode = DEFAULT_TICKER_MODE;
         tickerSpeed = DEFAULT_TICKER_SPEED;
         autosaveMode = DEFAULT_AUTOSAVE_MODE;

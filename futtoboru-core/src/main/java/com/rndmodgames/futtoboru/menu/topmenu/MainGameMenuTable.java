@@ -981,7 +981,7 @@ public class MainGameMenuTable extends VisTable {
         }
         if (!match.slow()) {
             if (toInterval) {
-                engine.playToInterval(match);
+                engine.playToInterval(match, GameOptions.askAtStops()); // SUB-INSTANT-STOP
             } else {
                 engine.finishMatchResult(match, match.compute());
             }

@@ -41,6 +41,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.PoseSource;
 import com.rndmodgames.futtoboru.match.ecs.view.ShadowPass;
 import com.rndmodgames.futtoboru.match.ecs.view.LightPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PostPass;
+import com.rndmodgames.futtoboru.match.ecs.view.PylonPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.StandsPass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
@@ -172,6 +173,7 @@ public final class MatchSystems {
         world.addDrawPass(new StandsPass.Front(frame));
         ActorPass actors = world.addDrawPass(new ActorPass(frame, interpolation));
         world.addDrawPass(new OverheadPass(frame, actors));
+        world.addDrawPass(new PylonPass(frame)); // VIEW-NIGHT: the pylons of a ground with the floodlight flag
         world.addDrawPass(new LabelPass(frame, interpolation));
         world.addDrawPass(new StandsPass.Near(frame));
         world.addDrawPass(new CrowdPass.Near(frame));
