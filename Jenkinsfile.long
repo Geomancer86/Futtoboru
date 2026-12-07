@@ -7,7 +7,7 @@
 //   Season1965TwoSeasonBotTest    England 1965-66 and 1966-67 through the 1967 rollover
 //   Season1965EcsBotTest          the 1965-66 season on the ECS engine
 //   Season1965SaveRoundTripBotTest save -> load -> continue mid-season 1965, save checked identical
-//   EcsSeasonSoakTests            ECS season soak with the seeds in ECS_SOAK_SEEDS (futtoboru.soak.seeds)
+//   (EcsSeasonSoakTests removed in LONG-65b: 1888-89 only, DEV daily runs it; ECS_SOAK_SEEDS kept for a manual run)
 // Each bot prints one "LONG65 <name>: ..." line (positions, goals/game, problems); they go to the build description.
 pipeline {
 
@@ -30,7 +30,9 @@ pipeline {
 
     options {
         buildDiscarder(logRotator(numToKeepStr: '30', artifactNumToKeepStr: '10'))
-        timeout(time: 360, unit: 'MINUTES')
+        // LONG-65b (7 Dec): #1 took 97 min for the ECS 1965 season alone; 8 bots need more than 360. EcsSeasonSoakTests
+        // left out: it plays 1888-89 whatever the seed and DEV's daily already runs the 1888 ECS soaks.
+        timeout(time: 540, unit: 'MINUTES')
         timestamps()
         disableConcurrentBuilds()
     }
@@ -59,7 +61,7 @@ pipeline {
                 // -Dtest runs the named slow classes whatever their tier; EcsSeasonSoakTests also needs futtoboru.soak=true.
                 // The Maven log is kept in long65.log so the post step can lift the LONG65 report lines out of it.
                 bat '''
-                    mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest="Season1965BotTest,Argentina1965SeasonBotTest,Argentina1965MultiSeasonBotTest,Argentina1965SmallClubBotTest,ArgentinaEarlyCareerBotTest,Season1965TwoSeasonBotTest,Season1965EcsBotTest,Season1965SaveRoundTripBotTest,EcsSeasonSoakTests" -Dsurefire.failIfNoSpecifiedTests=false -Dfuttoboru.soak=true "-Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" "-DargLine=-Xmx4g -Dfuttoboru.soak=true -Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" > long65.log 2>&1
+                    mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest="Season1965BotTest,Argentina1965SeasonBotTest,Argentina1965MultiSeasonBotTest,Argentina1965SmallClubBotTest,ArgentinaEarlyCareerBotTest,Season1965TwoSeasonBotTest,Season1965EcsBotTest,Season1965SaveRoundTripBotTest" -Dsurefire.failIfNoSpecifiedTests=false -Dfuttoboru.soak=true "-Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" "-DargLine=-Xmx4g -Dfuttoboru.soak=true -Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" > long65.log 2>&1
                     set RC=%ERRORLEVEL%
                     type long65.log
                     exit /b %RC%
