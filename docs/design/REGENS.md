@@ -99,6 +99,13 @@ Hype is **talk**, not truth. It rides the existing perception system and is stor
   also nudges the man's fame, AI clubs' interest (ClubJudges weight), and his wage demands, so hype costs money.
 - **Settled.** At 24 or on his peak, the claim is settled: the paper may print "lived up to it" or the `bust` line.
   The career log keeps the record: a game-long story generator with no script (pillar 2).
+- **Built (RG-8, `engine/regen/Hype`, `data/HypeClaim`, `SaveGame.hypeClaims`, no bump).** Mondays (day step
+  `regen.hype`). The size is the voice's perceived *ceiling* read like a Perception attribute (`9 + 10 R`, sigma from
+  skill and minutes x1.5, a fixed z per voice and man, a lean: own staff +0.5, paper +1, town's talk +1.5), shown with
+  PerceptionStars. Voices: own staff, rival staff (men they have seen), one paper per country, the town's talk. Grow
+  +0.1 a week he plays, fade -0.05 when not (double when the voice stops rating him), gone at 0; settled at 24 or at
+  his ceiling, `livedUp` against the compared man's peak. Caps: own 1 / rival 1 / talk 1 per club, paper 3, per season.
+  Clubs read a claim through their own judges (`Hype.reading`, D31). Only `next` is raised yet; numbers placeholder.
 - **Real names in hype.** Comparing an invented youngster to a real past footballer is press talk about the record,
   not a claim about the real man; living real people (1965 packs) are only compared *to*, never described.
 
