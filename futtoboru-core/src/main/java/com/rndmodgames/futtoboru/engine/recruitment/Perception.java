@@ -503,7 +503,7 @@ public final class Perception {
             boolean local = region != null && !network.isEmpty() && region.equals(network.get(0));
             Map<Attr, Range> ranges = new LinkedHashMap<>();
             for (Attr a : ATTRIBUTES) {
-                ranges.put(a, perceive(root, o, p, a, minutes, local, scot));
+                ranges.put(a, perceive(root, o, p, a, minutes + focusMinutes(game, o, p, a), local, scot));
             }
             views.add(new ObserverView(o, minutes, ranges));
         }
@@ -531,6 +531,21 @@ public final class Perception {
             m += FOLLOWED_MINUTES; // RG-17: a club that followed him as a boy has seen him at school: a smaller sigma
         }
         return m;
+    }
+
+    /** TS-01: the extra minutes a trial day's drills or game showed this observer of this one attribute */
+    public static float focusMinutes(SaveGame game, Observers.Observer o, Player p, Attr a) {
+        Knowledge k = game != null && p.getId() != null ? game.knowledgeOf(o.key(), p.getId(), false) : null;
+        return k != null ? k.focusMinutes(a.id()) : 0f;
+    }
+
+    /** TS-01: an observer watched a trial day; the attributes it shows get the minutes on top of the general exposure */
+    public static void watchFocus(SaveGame game, String observerKey, Player p, java.util.Collection<String> ids,
+            float minutes) {
+        if (game == null || observerKey == null || p == null || p.getId() == null || minutes <= 0) {
+            return;
+        }
+        game.knowledgeOf(observerKey, p.getId(), true).addFocus(ids, minutes);
     }
 
     public static String regionOfPlayer(SaveGame game, Player p) {
