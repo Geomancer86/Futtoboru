@@ -27737,5 +27737,203 @@
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground for buenos-aires-and-rosario-railway (placeholder, D30): no source names where the club played; a start-season club needs a ground to host its matches. Replace when research finds it."
+  },
+  {
+    "id": "ayr-united-ground-1965",
+    "name": "Ayr United ground",
+    "capacity": 26000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for ayr-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "partick-thistle-ground-1965",
+    "name": "Partick Thistle ground",
+    "capacity": 30500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "east-fife-ground-1965",
+    "name": "East Fife ground",
+    "capacity": 31500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for east-fife 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "scunthorpe-united-ground-1965",
+    "name": "Scunthorpe & Lindsey United ground",
+    "capacity": 28500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for scunthorpe-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "queen-of-the-south-ground-1965",
+    "name": "Queen of the South ground",
+    "capacity": 32000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for queen-of-the-south 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "workington-ground-1965",
+    "name": "Workington ground",
+    "capacity": 29500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for workington 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stirling-albion-fc-ground-1965",
+    "name": "Stirling Albion ground",
+    "capacity": 17500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stirling-albion-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "albion-rovers-ground-1965",
+    "name": "Albion Rovers ground",
+    "capacity": 18500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for albion-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "raith-rovers-ground-1965",
+    "name": "Raith Rovers ground",
+    "capacity": 17500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for raith-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "st-johnstone-ground-1965",
+    "name": "St Johnstone ground",
+    "capacity": 18500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "oxford-united-ground-1965",
+    "name": "Oxford United ground",
+    "capacity": 18000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for oxford-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "peterborough-united-ground-1965",
+    "name": "Peterborough United ground",
+    "capacity": 18000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for peterborough-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "colchester-united-ground-1965",
+    "name": "Colchester United ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for colchester-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "alloa-athletic-ground-1965",
+    "name": "Alloa Athletic ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for alloa-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "arbroath-ground-1965",
+    "name": "Arbroath ground",
+    "capacity": 15500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for arbroath 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "greenock-morton-ground-1965",
+    "name": "Greenock Morton ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for greenock-morton 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "berwick-rangers-ground-1965",
+    "name": "Berwick Rangers ground",
+    "capacity": 9000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for berwick-rangers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "brechin-city-ground-1965",
+    "name": "Brechin City ground",
+    "capacity": 9000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for brechin-city 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stranraer-fc-ground-1965",
+    "name": "Stranraer ground",
+    "capacity": 8500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stranraer-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "hamilton-academical-ground-1965",
+    "name": "Hamilton Academical ground",
+    "capacity": 7500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for hamilton-academical 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stenhousemuir-ground-1965",
+    "name": "Stenhousemuir ground",
+    "capacity": 8000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stenhousemuir 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "forfar-athletic-ground-1965",
+    "name": "Forfar Athletic ground",
+    "capacity": 8000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for forfar-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
   }
 ]

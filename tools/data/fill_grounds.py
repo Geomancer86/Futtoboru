@@ -6,6 +6,8 @@ Idempotent; never replaces a ground."""
 from __future__ import annotations
 
 import json
+import random
+import re
 import sys
 from pathlib import Path
 
@@ -41,8 +43,111 @@ def fill(season: str, staging: Path = pack_gate.STAGING, core_root: Path = pack_
     return done
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# START65-05 (START_1965): `python tools/data/fill_grounds.py --season 1965-66 [--write]`
+# The 1965 home ground, capacity and floodlight flag of the 129 English + Scottish clubs of `proposed/club_strength_1965-66.json`.
+# Output: `proposed/club_setup_START65-05.json` (one row per club: ground, capacity, floodlights, with a source object each).
+# START65-07's builder reads THAT file for a club's 1965 ground (the shape ARG65-03 used in club_setup_ARG65-03.json); existing
+# ground records (shared with the 1888-1939 packs) are never edited. A club that no squad row of any season places gets a NEW
+# generated ground record in staging `grounds.json`. Capacity by strength band is `placeholder` (D30); a sourced row of
+# `proposed/grounds_1965_RP-30.json` (club, optional ground, capacity, floodlights bool or floodlightsFrom year, sources)
+# overrides the generated value and keeps its sources. Deterministic: seeded per club; a second run changes nothing.
+SEASON65 = "1965-66"
+SEED65 = 1965
+SETUP65 = "club_setup_START65-05.json"
+RP30 = "grounds_1965_RP-30.json"
+SRC65 = "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+# band, min percentile_world, capacity centre, floodlight chance (bands 1-2 always on)
+BANDS65 = ((1, 75.0, 40_000, 1.0), (2, 50.0, 28_000, 1.0), (3, 25.0, 17_000, 0.5), (4, 0.0, 8_000, 0.25))
+
+
+def band65(pct: float) -> tuple:
+    return next((b for b in BANDS65 if pct >= b[1]), BANDS65[-1])
+
+
+def _read(p: Path, default=None):
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+
+def _lights_from(row: dict):
+    if isinstance(row.get("floodlights"), bool):
+        return row["floodlights"]
+    m = re.search(r"\d{4}", str(row.get("floodlightsFrom") or ""))
+    return int(m.group()) <= 1965 if m else None
+
+
+def fill_1965(staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.CORE_ROOT, write: bool = False) -> list:
+    proposed = staging / "proposed"
+    strength = _read(proposed / "club_strength_1965-66.json")["clubs"]
+    by_season = {p.name: pack_gate._rows(p / "squads.json") for p in (staging / "seasons").iterdir()
+                 if p.is_dir() and (p / "squads.json").exists()}
+    for f in sorted(proposed.glob("squad_grounds_*.json")):
+        for g in pack_gate._rows(f):
+            if isinstance(g, dict) and g.get("season") in by_season and g.get("club") and g.get("ground"):
+                by_season[g["season"]] = by_season[g["season"]] + [{"club": g["club"], "ground": g["ground"]}]
+    sidecar = [r for f in sorted(proposed.glob("regional_pool_*.json")) for r in pack_gate._rows(f)]
+    grounds_path = staging / "grounds.json"
+    grounds = _read(grounds_path, [])
+    known = {g["id"] for g in grounds}
+    for gp in [core_root / "core" / "grounds.json", *sorted(core_root.glob("season-*/grounds.json"))]:
+        known |= {g["id"] for g in _read(gp, [])}
+    names = {}
+    for cp in [staging / "clubs.json", core_root / "core" / "clubs.json", *sorted(core_root.glob("season-*/clubs.json"))]:
+        for c in _read(cp, []):
+            names.setdefault(c["id"], c.get("name") or c["id"])
+    rp = {r["club"]: r for r in pack_gate._rows(proposed / RP30) if isinstance(r, dict) and r.get("club")}
+    out, changed = [], False
+    for s in strength:
+        club, pct = s["club"], s["percentile_world"]
+        band, _lo, centre, chance = band65(pct)
+        rng = random.Random(f"fill_grounds|{club}|{SEED65}")
+        cap_gen = int(round(centre * rng.uniform(0.85, 1.15) / 500.0)) * 500
+        lights_gen = True if chance >= 1.0 else rng.random() < chance
+        r = rp.get(club, {})
+        hit = gen_fill.carried_ground(club, SEASON65, by_season, sidecar)
+        gid = r.get("ground") or (hit[0] if hit else None)
+        if gid and gid in known:
+            gsrc = {"kind": "reused", "fromSeason": "RP-30" if r.get("ground") else hit[1],
+                    "confidence": "sourced" if r.get("ground") else "unverified"}
+        else:
+            gid = f"{club}-ground-1965"
+            if gid not in known:
+                grounds.append({"id": gid, "name": f"{names.get(club, club)} ground", "capacity": cap_gen, "sources": [SRC65],
+                                "notes": f"Generated ground for {club} {SEASON65} (START65-05, D30): no squad row or source names "
+                                         f"where the club played; capacity by strength band {band}. Replace when RP-30 finds it."})
+                known.add(gid)
+                changed = True
+            gsrc = {"kind": "generated", "confidence": "placeholder", "sources": [SRC65]}
+        if isinstance(r.get("capacity"), int) and r["capacity"] > 0:
+            cap, csrc = r["capacity"], {"kind": "sourced", "sources": list(r.get("sources") or [])}
+        else:
+            cap, csrc = cap_gen, {"kind": "generated", "confidence": "placeholder", "band": band, "sources": [SRC65]}
+        fl = _lights_from(r)
+        if fl is None:
+            fl, fsrc = lights_gen, {"kind": "generated", "confidence": "placeholder", "band": band, "sources": [SRC65]}
+        else:
+            fsrc = {"kind": "sourced", "sources": list(r.get("sources") or [])}
+        out.append({"club": club, "band": band, "percentileWorld": pct, "ground": gid, "groundSource": gsrc,
+                    "capacity": cap, "capacitySource": csrc, "floodlights": fl, "floodlightsSource": fsrc})
+    if write:
+        if changed:
+            grounds_path.write_text(json.dumps(grounds, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        (proposed / SETUP65).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    return out
+
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--season" in sys.argv:
+        season = sys.argv[sys.argv.index("--season") + 1]
+        if season == SEASON65:
+            rows = fill_1965(write="--write" in sys.argv)
+            kinds = [r["capacitySource"]["kind"] for r in rows]
+            reused = sum(1 for r in rows if r["groundSource"]["kind"] == "reused")
+            print(f"{season}: {len(rows)} clubs; capacities sourced {kinds.count('sourced')}, generated {kinds.count('generated')}; "
+                  f"grounds reused {reused}, new {len(rows) - reused}")
+            sys.exit(0)
+        args = [season]
     for s in args:
         for c, g, f in fill(s, write="--write" in sys.argv):
             print(f"{s}  {c}: {g} (carried from {f})")
