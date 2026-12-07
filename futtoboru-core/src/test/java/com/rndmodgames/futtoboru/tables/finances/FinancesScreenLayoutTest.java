@@ -131,6 +131,50 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * POL-07 (D46), at 1280x720 and 2560x1440: a fee that crossed moneys this season shows in the books with our side
+     * in normal type and theirs after it in small type; a season without one has no such block.
+     */
+    @Test
+    void aFeeAcrossMoneysShowsOursAndTheirsInTheBooks() {
+        Club club = world.club(0);
+        Stage stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-fees-head") == null, "no fee, no block");
+        } finally {
+            stage.dispose();
+        }
+        // we sold a man to a club keeping its books in pesos: 480,000 m$n at 480 to the pound, paid in 1888 sterling
+        com.rndmodgames.futtoboru.data.recruitment.Approach a = new com.rndmodgames.futtoboru.data.recruitment.Approach(
+                world.club(1).getId(), club.getId(), 1L, 0, LocalDateTime.of(1888, 9, 20, 12, 0),
+                LocalDateTime.of(1888, 9, 26, 12, 0));
+        a.setId(world.game.getIdAllocator().nextId());
+        a.setFeeCurrency("ars-mn");
+        a.setFeeOriginal(new BigDecimal("480000"));
+        a.setFeeReceivedCurrency(com.rndmodgames.futtoboru.engine.finances.Amount.GBP);
+        a.setFeeRate(new BigDecimal("0.0020833333"));
+        a.setFeeAgreed(LocalDateTime.of(1888, 9, 20, 12, 0));
+        world.game.getApproaches().add(a);
+        for (float[] size : new float[][] { { 1280, 720, 1 }, { 2560, 1440, 2 } }) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertNotNull(screen.findActor("finance-fees-head"), where + ": the block");
+                Label small = screen.findActor(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.THEIRS);
+                assertNotNull(small, where + ": theirs, small");
+                assertTrue(small.getText().toString().contains("m$n"), where + ": " + small.getText());
+                Label ours = screen.findActor(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.OURS);
+                assertNotNull(ours, where + ": ours");
+                assertTrue(small.getStyle().font.getScaleY() <= ours.getStyle().font.getScaleY(), where + ": small type");
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        world.game.getApproaches().remove(a);
+    }
+
     private static Object defaultOf(Class<?> type) {
         if (type == boolean.class) {
             return false;
