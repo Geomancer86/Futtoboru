@@ -82,7 +82,7 @@ class DatedEconomyRowsTests {
 
     @Test
     void aDateBetweenRowsTakesTheEarlierRow() {
-        assertEquals(0, SUBS_1888.compareTo(subscriptions(LocalDate.of(1925, 10, 3))));
+        // (the real data's 1889-1925 rows are loaded too, so the earlier row is checked between the injected 1950 and 1965)
         assertEquals(0, SUBS_1950.compareTo(subscriptions(LocalDate.of(1960, 10, 3))));
     }
 
