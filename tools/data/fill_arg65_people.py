@@ -6,7 +6,7 @@ Staging only; reads `proposed/club_strength_1965.json` (strength band), `propose
 (Argentine director tecnico rows) and the 1965 editions of `seasons/1965/season.json`. For each of the 80 clubs it writes:
   * a director tecnico: the sourced man of RP-17a/b whose printed years cover 1965 (person by name as printed, a NEW
     person record with an estimated birth year, never matched to an existing person on name + year); else a generated man;
-  * a comision directiva president: always generated (RP-17b prints none for Argentina), from the Rioplatense pool;
+  * a comision directiva president: always generated (RP-17b prints none for Argentina), from the game's Argentine pool (core/names, RG-1b);
   * a ground (generated, capacity + floodlight flag by band; `grounds.json` and the squad row's `ground`);
   * money in m$n (`ars-mn`): opening balance, annual wage bill and socio count by band, in `proposed/club_setup_ARG65-03.json`.
 Every generated value is `placeholder` (D30) with a source tag. A man sourced for 1966 only is no evidence for 1965 (as in
@@ -27,6 +27,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import fill_arg65  # noqa: E402
 import fill_squad  # noqa: E402
+import name_pool as names  # noqa: E402
 import staging as st  # noqa: E402
 
 SEASON = "1965"
@@ -114,8 +115,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     sdoc = _read(staging / "seasons" / SEASON / "season.json")
     clubs = fill_arg65.argentine_clubs(sdoc)
     strength = {r["club"]: r for r in _read(staging / "proposed" / "club_strength_1965.json")["clubs"]}
-    pool = _read(fill_arg65.POOL)
-    firsts, lasts = pool["firstNames"], pool["lastNames"]
+    pool = names.load("argentina")  # RG-1b: the game's Argentine pool by birth decade
     people = _read(staging / "people.json")
     taken = {p["id"] for p in people}
     core_people = fill_squad.CORE / "people.json"
@@ -151,11 +151,11 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
             dt_src = {"kind": "sourced", "from": row.get("from"), "to": row.get("to"), "sources": list(row["source"]),
                       "confidence": row.get("confidence", "single-source")}
         else:
-            dt = _gen_man(rng, taken, firsts, lasts, f"Generated director tecnico of {club} {SEASON} (ARG65-03, D30): not a real man; "
+            dt = _gen_man(rng, taken, pool, f"Generated director tecnico of {club} {SEASON} (ARG65-03, D30): not a real man; "
                           f"no RP-17a/b row covers the 1965 start.", rng.randint(38, 58))
             dt_src = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}
         # --- the comision directiva president (always generated)
-        pr = _gen_man(rng, taken, firsts, lasts, f"Generated president of the comision directiva of {club} {SEASON} (ARG65-03, D30): "
+        pr = _gen_man(rng, taken, pool, f"Generated president of the comision directiva of {club} {SEASON} (ARG65-03, D30): "
                       f"not a real man; RP-17b prints no Argentine presidents.", rng.randint(42, 66))
         people += [dt, pr]
         by_id[dt["id"]], by_id[pr["id"]] = dt, pr
@@ -189,13 +189,13 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     return {r["club"]: r for r in out}
 
 
-def _gen_man(rng, taken: set, firsts: list, lasts: list, notes: str, age: int) -> dict:
+def _gen_man(rng, taken: set, pool: dict, notes: str, age: int) -> dict:
     while True:
-        first, last = rng.choice(firsts), rng.choice(lasts)
+        first, last = names.draw(pool, YEAR - age, rng)
         pid = f"{fill_arg65.slug(first)}-{fill_arg65.slug(last)}-{YEAR - age}"
         if pid not in taken:
             break
-    return _new_person(taken, first, last, YEAR - age, notes + " Name from the Rioplatense 1960s pool; birth year estimated.", [SOURCE], True)
+    return _new_person(taken, first, last, YEAR - age, notes + " Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.", [SOURCE], True)
 
 
 def main(argv=None) -> int:

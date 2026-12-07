@@ -126,6 +126,8 @@ public class DatabaseLoader {
     private Map<String, RegionModifier> regionModifiers = new LinkedHashMap<>(); // key: REGION_countryId
     private Map<Long, List<String>> firstNamesByCountry = new HashMap<>();
     private Map<Long, List<String>> lastNamesByCountry = new HashMap<>();
+    // RG-1b: core/names/<country>.json by country data id
+    private Map<String, com.rndmodgames.futtoboru.system.generators.NamePool> namePools = new HashMap<>();
 
     // number of squad places that are runtime copies of a person already in another squad
     private int personCopies;
@@ -531,6 +533,7 @@ public class DatabaseLoader {
         regionModifiers = new LinkedHashMap<>();
         firstNamesByCountry = new HashMap<>();
         lastNamesByCountry = new HashMap<>();
+        namePools = new HashMap<>();
         personCopies = 0;
         contractBands = new java.util.TreeMap<>();
         economies = new java.util.TreeMap<>();
@@ -600,6 +603,12 @@ public class DatabaseLoader {
             Country country = countriesByDataId.get(r.ref("country"));
             firstNamesByCountry.computeIfAbsent(country.getId(), k -> new ArrayList<>()).addAll(r.strs("firstNames"));
             lastNamesByCountry.computeIfAbsent(country.getId(), k -> new ArrayList<>()).addAll(r.strs("lastNames"));
+        }
+        for (DataRecord r : data.records("name_pool", null)) { // RG-1b
+            com.rndmodgames.futtoboru.system.generators.NamePool pool = com.rndmodgames.futtoboru.system.generators.NamePool.of(r);
+            if (!pool.isEmpty()) {
+                namePools.put(pool.getCountry(), pool);
+            }
         }
     }
 
@@ -1267,6 +1276,11 @@ public class DatabaseLoader {
         return out;
     }
 
+    /** RG-3a: the R a squad rating stands for (R, else the middle of the hand tier), for the man's ceiling. */
+    public static double ratingR(GameData.SquadRating rating) {
+        return rating.continuous() ? rating.r() : com.rndmodgames.futtoboru.engine.season.Ceiling.tierR(rating.tier());
+    }
+
     /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
     public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
         if (!rating.continuous()) {
@@ -1671,6 +1685,7 @@ public class DatabaseLoader {
             }
             if (rating != null) {
                 player.setRatingBasis(basisOf(rating));
+                com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(player, ratingR(rating), day.toLocalDate()); // RG-3a
             }
             out.add(player);
         }
@@ -1834,6 +1849,7 @@ public class DatabaseLoader {
                 if (rating != null) {
                     ratedMen.put(player, personId);
                     player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(player, ratingR(rating), start.toLocalDate()); // RG-3a
                 }
                 if (rating == null && evidencePack) {
                     priorMen.put(player, personId); // RAT-E5: the c = 0 prior, once positions are filled
@@ -1857,6 +1873,7 @@ public class DatabaseLoader {
                 Player p = e.getKey();
                 com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
                         rng.fork("player:" + p.getId()).fork("placeholder"));
+                com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, start.toLocalDate()); // RG-3a: from his new attributes, no dice
                 if (dribbling.containsKey(e.getValue())) {
                     p.setDribbling(dribbling.get(e.getValue()).floatValue());
                 }
@@ -1886,6 +1903,7 @@ public class DatabaseLoader {
                             com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
                                     personRecord == null ? null : personRecord.str("born"), startYear),
                             java.util.Collections.emptyList(), rng.fork("player:" + p.getId()).fork("rating"));
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(p, r, start.toLocalDate()); // RG-3a
                     if (dribbling.containsKey(e.getValue())) {
                         p.setDribbling(dribbling.get(e.getValue()).floatValue());
                     }
@@ -1945,6 +1963,7 @@ public class DatabaseLoader {
         for (Player p : season.getFreeAgents()) {
             com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
                     rng.fork("player:" + p.getId()).fork("placeholder"));
+            com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, season.getStartDate() == null ? null : season.getStartDate().toLocalDate()); // RG-3a
         }
     }
 
@@ -2351,6 +2370,14 @@ public class DatabaseLoader {
     public List<String> getFirstNames(Country country) {
         List<String> names = country == null ? null : firstNamesByCountry.get(country.getId());
         return names == null ? Collections.emptyList() : names;
+    }
+
+    /**
+     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else England's, else null (no pools loaded).
+     */
+    public com.rndmodgames.futtoboru.system.generators.NamePool getNamePool(Country country) {
+        com.rndmodgames.futtoboru.system.generators.NamePool pool = country == null ? null : namePools.get(country.getDataId());
+        return pool != null ? pool : namePools.get("england");
     }
 
     /** @return the last names the generator uses for a country (empty when there are none) */

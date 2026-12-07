@@ -105,13 +105,13 @@ def edit_ids(pack, change):
 
 
 def entry(data, club):
-    return next(c for c in data["clubs"] if c["club"] == club)
+    return next(c for c in data["clubs"] if c["club"] == club and "from" not in c)
 
 
 def test_shipped_identities_cover_every_core_club_and_preston_is_sourced():
     data = json.loads((ROOT / IDS).read_text(encoding="utf-8"))
     clubs = json.loads((ROOT / "core" / "clubs.json").read_text(encoding="utf-8"))
-    assert {c["club"] for c in data["clubs"]} == {c["id"] for c in clubs}
+    assert {c["club"] for c in data["clubs"] if "from" not in c} == {c["id"] for c in clubs}
     preston = entry(data, "preston-north-end")
     assert preston["basis"] == "sourced" and preston["settings"]["passing"] == "combination"
     assert entry(data, "everton")["settings"]["passing"] == "longShort"
@@ -135,6 +135,25 @@ def test_a_derived_identity_has_no_steps(pack):
 def test_an_identity_names_a_real_club(pack):
     errors = edit_ids(pack, lambda d: d["clubs"].append({"club": "real-madrid", "basis": "derived"}))
     assert any("real-madrid" in e for e in errors)
+
+
+def test_a_club_may_have_one_entry_per_dated_from(pack):
+    dated = {"club": "bootle", "from": "1965-07-01", "basis": "derived"}
+    assert not [e for e in edit_ids(pack, lambda d: d["clubs"].append(dict(dated))) if "bootle" in e]
+    errors = edit_ids(pack, lambda d: d["clubs"].append(dict(dated)))  # the same day twice
+    assert any("listed twice from 1965-07-01" in e for e in errors)
+
+
+def test_an_identity_from_must_be_a_day(pack):
+    errors = edit_ids(pack, lambda d: entry(d, "bootle").update({"from": "1965"}))
+    assert any("`from` must be a day" in e for e in errors)
+
+
+def test_shipped_1965_identities_are_era_shapes():
+    data = json.loads((ROOT / IDS).read_text(encoding="utf-8"))
+    dated = [c for c in data["clubs"] if c.get("from") == "1965-07-01"]
+    assert len(dated) >= 15
+    assert {c["shape"] for c in dated} <= {"FOUR_TWO_FOUR", "FOUR_THREE_THREE", "W_M"}
 
 
 # ---- TAC-13: era gates follow the era timeline

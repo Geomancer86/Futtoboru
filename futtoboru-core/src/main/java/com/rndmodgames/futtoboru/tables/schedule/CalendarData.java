@@ -30,6 +30,8 @@ public final class CalendarData {
     /** What an entry is. */
     public enum Kind {
         LEAGUE, FA_CUP, COUNTY_CUP, TEST_MATCH, FRIENDLY, TRAINING, MESSAGE,
+        /** CONT-07: a tie of a continental club competition (European Cup, Libertadores) */
+        CONTINENTAL,
         /** QOL-05: deadlines: the retained list opens / closes, a draw, a letter's reply-by day */
         RETAINED_OPENS, RETAINED_CLOSES, DRAW, REPLY_DUE
     }
@@ -239,6 +241,8 @@ public final class CalendarData {
             return "category.league";
         case FA_CUP:
             return "category.cup";
+        case CONTINENTAL:
+            return "category.continental";
         case COUNTY_CUP:
             return "category.recruitment";
         case TEST_MATCH:
@@ -327,6 +331,9 @@ public final class CalendarData {
         }
         if (m.isTestMatch()) { // LG-1892g: not a cup tie
             return Kind.TEST_MATCH;
+        }
+        if (m.isContinental()) { // CONT-07: never shown as a domestic cup tie
+            return Kind.CONTINENTAL;
         }
         if (type != null && type == Match.CUP_MATCH) {
             for (Competition c : competitions) {

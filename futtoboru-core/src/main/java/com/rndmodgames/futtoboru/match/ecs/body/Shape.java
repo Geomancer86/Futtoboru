@@ -62,20 +62,26 @@ public enum Shape {
 
     /*
      * TAC65-02 (START_1965.md §5, Shapes v2): the 1958-70 shapes, labels and slots matching data.TeamShape one to
-     * one. Spots D, placeholder (D30); no engine behaviour of their own yet. Appended after the old shapes so their
-     * ordinals (mixed into the state hash as "tac.shape") stay as they were. Not in-match orders ({@link #modern()}).
+     * one. Spots D, placeholder (D30). Appended after the old shapes so their ordinals (mixed into the state hash as
+     * "tac.shape") stay as they were. TAC65-05: 4-2-4, 4-3-3 and 4-4-2 carry their {@link Anchors} (a spot per phase
+     * and a duty per slot) and are in-match orders; catenaccio waits for TAC65-06.
      */
 
-    /** TAC65-02: 4-2-4. */
+    /**
+     * TAC65-02: 4-2-4. TAC65-05: the full backs stay home on the wingers (Brazil 1958 as told in England: a back
+     * four, two linking halves, four up); the wingers drop to help in defence.
+     */
     FOUR_TWO_FOUR("4-2-4", 8, List.of(
             new Slot(Position.GOALKEEPER, 0.02, 0),
             new Slot(Position.FULL_BACK, 0.28, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
             new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.28, 0.60),
             new Slot(Position.WING_HALF, 0.55, -0.25), new Slot(Position.WING_HALF, 0.55, 0.25),
             new Slot(Position.RIGHT_WING, 1, -0.80), new Slot(Position.STRIKER, 1, -0.15),
-            new Slot(Position.STRIKER, 1, 0.15), new Slot(Position.LEFT_WING, 1, 0.80))),
+            new Slot(Position.STRIKER, 1, 0.15), new Slot(Position.LEFT_WING, 1, 0.80)),
+            Anchors.of(Duty.STAY, Duty.HOLD, Duty.HOLD, Duty.STAY, Duty.LINK, Duty.LINK,
+                    Duty.WIDE, Duty.LEAD, Duty.LEAD, Duty.WIDE)),
 
-    /** TAC65-02: 4-3-3. */
+    /** TAC65-02: 4-3-3. TAC65-05: the full backs push up a little; three linking halves, one man leads the line. */
     FOUR_THREE_THREE("4-3-3", 9, List.of(
             new Slot(Position.GOALKEEPER, 0.02, 0),
             new Slot(Position.FULL_BACK, 0.28, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
@@ -83,16 +89,23 @@ public enum Shape {
             new Slot(Position.WING_HALF, 0.55, -0.40), new Slot(Position.WING_HALF, 0.50, 0),
             new Slot(Position.WING_HALF, 0.55, 0.40),
             new Slot(Position.RIGHT_WING, 1, -0.70), new Slot(Position.STRIKER, 1, 0),
-            new Slot(Position.LEFT_WING, 1, 0.70))),
+            new Slot(Position.LEFT_WING, 1, 0.70)),
+            Anchors.of(Duty.PUSH, Duty.HOLD, Duty.HOLD, Duty.PUSH, Duty.LINK, Duty.LINK, Duty.LINK,
+                    Duty.WIDE, Duty.LEAD, Duty.WIDE)),
 
-    /** TAC65-02: 4-4-2. */
+    /**
+     * TAC65-02: 4-4-2. TAC65-05: no wingers, so the full backs overlap (England 1966, Cohen and Wilson); four linking
+     * halves, two strikers lead the line.
+     */
     FOUR_FOUR_TWO("4-4-2", 9, List.of(
             new Slot(Position.GOALKEEPER, 0.02, 0),
             new Slot(Position.FULL_BACK, 0.28, -0.60), new Slot(Position.CENTRE_HALF, 0.22, -0.18),
             new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.28, 0.60),
             new Slot(Position.WING_HALF, 0.55, -0.65), new Slot(Position.WING_HALF, 0.52, -0.20),
             new Slot(Position.WING_HALF, 0.52, 0.20), new Slot(Position.WING_HALF, 0.55, 0.65),
-            new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15))),
+            new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15)),
+            Anchors.of(Duty.OVERLAP, Duty.HOLD, Duty.HOLD, Duty.OVERLAP, Duty.LINK, Duty.LINK, Duty.LINK, Duty.LINK,
+                    Duty.LEAD, Duty.LEAD)),
 
     /** TAC65-02: catenaccio, labelled 1-4-3-2: the sweeper (libero) behind the back four. */
     CATENACCIO("1-4-3-2", 9, List.of(
@@ -108,17 +121,124 @@ public enum Shape {
     public record Slot(Position position, double depth, double lateral) {
     }
 
+    /** TAC65-05: the phases a shape with {@link Anchors} has its own spots for. */
+    public enum Phase {
+        /** His side has the ball (build-up, final third, its set pieces). */
+        ATTACK,
+        /** The other side has it (shape, press, their set pieces). */
+        DEFEND,
+        /** The ball just lost (team phase LOST_BALL): the run back. */
+        TRANSITION
+    }
+
+    /**
+     * TAC65-05: what a slot of a 1958-70 shape does in play, as the shift of its spot from the kick-off spot per
+     * {@link Phase}: depth (share of half the length, added) and width (a factor on its lateral). All placeholder
+     * (D30). {@link #overlaps()}: in attack he may go up as far as a half (an overlapping full back).
+     */
+    public enum Duty {
+        /** The centre half holds: barely up in attack, the first back home in defence and in transition. */
+        HOLD(0.04, 1.0, -0.03, 0.90, -0.06, 0.90),
+        /** A full back who stays home on his winger (4-2-4, 1958). */
+        STAY(0.08, 1.0, -0.02, 0.95, -0.04, 0.95),
+        /** A full back who pushes up a little (4-3-3). */
+        PUSH(0.18, 1.05, -0.02, 0.95, -0.05, 0.95),
+        /** A full back who overlaps (the wingless 4-4-2, 1966-67). */
+        OVERLAP(0.32, 1.15, -0.02, 0.95, -0.08, 0.95),
+        /** A wing half (midfield) links: up behind the forwards in attack, back in front of the backs in defence. */
+        LINK(0.10, 1.0, -0.10, 0.85, -0.06, 0.90),
+        /** A winger: wide in attack, tracks back in defence. */
+        WIDE(0, 1.10, -0.22, 0.90, -0.10, 1.0),
+        /** A striker leads the line: up in defence and in transition, the outlet; narrower when defending. */
+        LEAD(0, 1.0, -0.06, 0.80, 0, 1.0);
+
+        private final double[] depth;
+        private final double[] width;
+
+        Duty(double attackDepth, double attackWidth, double defendDepth, double defendWidth, double transitionDepth,
+                double transitionWidth) {
+            this.depth = new double[] {attackDepth, defendDepth, transitionDepth};
+            this.width = new double[] {attackWidth, defendWidth, transitionWidth};
+        }
+
+        /** The depth shift (share of half the length) in phase {@code p}. */
+        public double depth(Phase p) {
+            return depth[p.ordinal()];
+        }
+
+        /** The width factor on the slot's lateral in phase {@code p}. */
+        public double width(Phase p) {
+            return width[p.ordinal()];
+        }
+
+        /** True when he may go up as far as a half in attack. */
+        public boolean overlaps() {
+            return this == OVERLAP;
+        }
+    }
+
+    /**
+     * TAC65-05: the anchors of a 1958-70 shape: a duty for each outfield slot (the keeper has none) and from it the
+     * slot's spot in each phase. Immutable.
+     */
+    public static final class Anchors {
+        private final Duty[] duties;
+
+        private Anchors(Duty[] duties) {
+            this.duties = duties;
+        }
+
+        /** The duties of slots 1..10, in slot order. */
+        static Anchors of(Duty... outfield) {
+            if (outfield.length != 10) {
+                throw new IllegalArgumentException("10 outfield duties");
+            }
+            Duty[] d = new Duty[11];
+            System.arraycopy(outfield, 0, d, 1, 10);
+            return new Anchors(d);
+        }
+
+        /** The duty of slot {@code s}; null for the keeper (slot 0). */
+        public Duty duty(int s) {
+            return duties[s];
+        }
+
+        /** The depth of {@code slot} (slot {@code s} of the shape) in phase {@code p}. */
+        public double depth(int s, Slot slot, Phase p) {
+            Duty d = duties[s];
+            return d == null ? slot.depth() : Math.min(1, Math.max(0.02, slot.depth() + d.depth(p)));
+        }
+
+        /** The lateral of {@code slot} (slot {@code s} of the shape) in phase {@code p}. */
+        public double lateral(int s, Slot slot, Phase p) {
+            Duty d = duties[s];
+            return d == null ? slot.lateral() : slot.lateral() * d.width(p);
+        }
+    }
+
     private final String label;
     private final int kicker;
     private final List<Slot> slots;
+    /** TAC65-05: null for the shapes without anchors (they play their kick-off spots shifted by the phase knobs). */
+    private final Anchors anchors;
 
     Shape(String label, int kicker, List<Slot> slots) {
+        this(label, kicker, slots, null);
+    }
+
+    Shape(String label, int kicker, List<Slot> slots, Anchors anchors) {
         if (slots.size() != 11 || slots.get(0).position() != Position.GOALKEEPER) {
             throw new IllegalArgumentException(label + ": 11 slots, keeper first");
         }
         this.label = label;
         this.kicker = kicker;
         this.slots = slots;
+        this.anchors = anchors;
+    }
+
+    /** TAC65-05: the shape's spots per phase and duties per slot; null when it has none (the 1888-1957 shapes). */
+    public Anchors anchors() {
+        return anchors;
     }
 
     /**
@@ -126,7 +246,7 @@ public enum Shape {
      * from its tactic, not a reshuffle the captain makes at a dead ball.
      */
     public boolean inMatchOrder() {
-        return this != W_M && !modern(); // TAC65-02: the modern shapes wait for their ECS anchors (TAC65-05)
+        return this != W_M && (!modern() || anchors != null); // TAC65-05: a modern shape once it has its anchors
     }
 
     /** TAC65-02: true for the Shapes v2 of the 1958-70 game (4-2-4 and after); see {@code TeamShape.modern()}. */

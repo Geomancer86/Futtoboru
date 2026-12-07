@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.50"; // CAL-25: a side three or more down loses heart (noise, wins by 5+ about 11 %), the keeper holds his ground at a penalty kick and dives late, a penalty struck truer (conversion about 70 %), 1891 referee discretion 0.11 -> 0.105; ecs-0.49 FIX-CAL91: 1891 referee discretion share 0.15 -> 0.11 (1891-92 back in its bands); ecs-0.48 RULE-EFF2: added time (1898) and the advantage (1903) from the era day; ecs-0.47 RULE-EFF1: 1889-93 laws (referee without appeal 1889/1891, kicker's second touch and dangerous play 1892, penalty for pushing 1893); ecs-0.46 ERA-25: 1903-25 laws from the era day (restarts, ten yards, offside line of the day), third back, W-M, free-kick specialist; ecs-0.45 ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
+    public static final String ENGINE_VERSION = "ecs-0.51"; // TAC65-05: ECS anchors for 4-2-4, 4-3-3 and 4-4-2 (a spot per phase from each slot's duty, overlapping full backs, brains.json markingModern; the 1888-1957 shapes play bit for bit as before); ecs-0.50 CAL-25: a side three or more down loses heart (noise, wins by 5+ about 11 %), the keeper holds his ground at a penalty kick and dives late, a penalty struck truer (conversion about 70 %), 1891 referee discretion 0.11 -> 0.105; ecs-0.49 FIX-CAL91: 1891 referee discretion share 0.15 -> 0.11 (1891-92 back in its bands); ecs-0.48 RULE-EFF2: added time (1898) and the advantage (1903) from the era day; ecs-0.47 RULE-EFF1: 1889-93 laws (referee without appeal 1889/1891, kicker's second touch and dangerous play 1892, penalty for pushing 1893); ecs-0.46 ERA-25: 1903-25 laws from the era day (restarts, ten yards, offside line of the day), third back, W-M, free-kick specialist; ecs-0.45 ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -527,6 +527,14 @@ public final class EcsMatchEngine {
             if (talk != TeamTalk.NONE) {
                 order(side, MatchCommand.Kind.TALK, talk.ordinal());
             }
+        }
+
+        /**
+         * TAC65-09: the substitutes' system, for read-only questions (the watch screen's Substitute button:
+         * {@link SubstitutionSystem#checkOrder}, its bench and the men on the field); null when the world has none.
+         */
+        public SubstitutionSystem substitutes() {
+            return s.world().engine().getSystem(SubstitutionSystem.class);
         }
 
         /** Every order given so far, in the order given: what the recorded result keeps. */
