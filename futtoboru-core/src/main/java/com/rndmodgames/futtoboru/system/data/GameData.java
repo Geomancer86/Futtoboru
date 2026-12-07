@@ -1222,7 +1222,24 @@ public class GameData {
     }
 
     /** RAT-E8: the counted facts behind an R (null = not recorded; the page omits zeros) */
-    public record Evidence(Integer leagueApps, Integer leagueGoals, Integer cupApps, Integer caps, boolean captain) {
+    public record Evidence(Integer leagueApps, Integer leagueGoals, Integer cupApps, Integer caps, boolean captain,
+            List<String> honours) {
+        /** RAT-E8: counted facts without honours */
+        public Evidence(Integer leagueApps, Integer leagueGoals, Integer cupApps, Integer caps, boolean captain) {
+            this(leagueApps, leagueGoals, cupApps, caps, captain, List.of());
+        }
+    }
+
+    /** RG-2: honours as plain kinds ("champion", "cup-winner") or {"kind": ...} objects */
+    private static List<String> honoursOf(JsonValue v) {
+        List<String> out = new ArrayList<>();
+        for (JsonValue x = v == null || !v.isArray() ? null : v.child; x != null; x = x.next) {
+            String kind = x.isObject() ? x.getString("kind", null) : x.isString() ? x.asString() : null;
+            if (kind != null) {
+                out.add(kind);
+            }
+        }
+        return out;
     }
 
     private static Evidence evidenceOf(JsonValue v) {
@@ -1230,7 +1247,7 @@ public class GameData {
             return null;
         }
         return new Evidence(intOf(v, "leagueApps"), intOf(v, "leagueGoals"), intOf(v, "cupApps"), intOf(v, "caps"),
-                v.getBoolean("captain", false));
+                v.getBoolean("captain", false), honoursOf(v.get("honours")));
     }
 
     private static Integer intOf(JsonValue v, String name) {
