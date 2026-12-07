@@ -780,6 +780,11 @@ public class ScriptsManager {
             }
         }
 
+        if (gameInstance != null && gameInstance.getGameEngine() != null
+                && gameInstance.getGameEngine().getAuthorityManager() != null) {
+            gameInstance.getGameEngine().getAuthorityManager().cupOptInLetter(cup, edition); // START65-12
+        }
+
         Log.info(Log.ENGINE_SCRIPTS, (fromData ? "Opened the data cup edition: " : "Created cup edition: ")
                 + edition.getName() + " with " + participantIds.size + " teams");
 

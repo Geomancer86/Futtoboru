@@ -2786,6 +2786,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 + " entrants, " + entry.exempt().size() + " exempt, " + entry.qualifyingRounds()
                 + " qualifying rounds for " + entry.places() + " places");
         cupEntryLetter(cup, nextEdition, entry);
+        cupOptInLetter(cup, nextEdition);
 
         // P2-14: drawn on the calendar's draw day by checkAndScheduleCupDraws (January), not on the opening day
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Opened the next cup edition: " + nextEdition.getName()
@@ -2814,6 +2815,22 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
         return data == null || cup.getDataId() == null ? null
                 : data.cupFormat(cup.getDataId(), com.rndmodgames.futtoboru.data.Season.label(startYear));
+    }
+
+    /**
+     * START65-12: the player's club is asked whether it enters a cup that has an {@code optIn} structure (the League
+     * Cup of 1965-66), before the cup's first draw; any other cup and every legacy save sends nothing.
+     */
+    public void cupOptInLetter(Competition cup, CompetitionEdition edition) {
+        MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
+        if (cup == null || edition == null || edition.getStartDate() == null || messageManager == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
+                .of(currentGame, cup, com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup,
+                        edition.getStartDate().toLocalDate()));
+        java.time.LocalDate replyBy = cupCalendar(cup, edition, edition.getStartDate()).cupFirstDraw().minusDays(1);
+        com.rndmodgames.futtoboru.engine.cup.CupOptIn.send(currentGame, edition, structure, messageManager, replyBy);
     }
 
     /** CUP-02: the player's club hears whether and how it is in the next cup, with the reason (a "why" line) */
