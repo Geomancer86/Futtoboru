@@ -1,0 +1,48 @@
+{
+  "batch": "RP-SUB67",
+  "status": "NOT SETTLED: no fetched page prints a UEFA substitutes rule with a season; two single-source readings disagree, nothing decided",
+  "rows": [
+    {
+      "competition": "european-cup",
+      "firstSeason": null,
+      "rule": "At that time the only substitute permitted was for the goalkeeping position.",
+      "count": 1,
+      "conditions": "goalkeeper only (named substitute goalkeeper); said of the 1967 final (1966-67 season)",
+      "sources": [
+        {"url": "https://en.wikipedia.org/wiki/John_Fallon_(footballer)", "quote": "At that time the only substitute permitted was for the goalkeeping position."},
+        {"url": "https://en.wikipedia.org/wiki/1967_European_Cup_final", "quote": "Substitute: Ferdinando Miniussi GK 12 (Inter); John Fallon GK 12 (Celtic) [lineup tables only, no rule text]"}
+      ],
+      "confidence": "low: single prose source for the rule, plus lineup tables showing GK-only benches in 1966-67; the 1966 final lists no bench; no printed season of introduction"
+    },
+    {
+      "competition": "european-cup",
+      "firstSeason": "1967-68",
+      "rule": "[substitutes] allowed ... in European competitions in the 1967/68 season ... rising to 3 in Europe the following season ... 5 were allowed in European games since the 1969/70 season",
+      "count": 2,
+      "conditions": "not stated; conflicts with goalkeeper-only reading; a sister page of the same site says clubs were 'invited to nominate three subs (including a goalkeeper)', earliest surviving record 1967/68 (Malmo) and 'two of five' from 1969/70",
+      "sources": [
+        {"url": "https://www.lfchistory.net/articles/29", "quote": "in European competitions in the 1967/68 season"},
+        {"url": "https://lfchistory.net/articles/4614", "quote": "Our earliest surviving record is from 1967/68"}
+      ],
+      "confidence": "low: one site (two articles, not independent); a Liverpool record date, not a UEFA rule date"
+    },
+    {
+      "competition": "cup-winners-cup",
+      "firstSeason": null,
+      "rule": "not found",
+      "count": null,
+      "conditions": "no page found; 1966-67 and 1967-68 finals on Wikipedia list no bench at all",
+      "sources": [],
+      "confidence": "none"
+    },
+    {
+      "competition": "inter-cities-fairs-cup",
+      "firstSeason": null,
+      "rule": "not found as a printed rule",
+      "count": null,
+      "conditions": "1968 final legs show substitutions used (observation only, not a rule; season never inferred from it); a search snippet attributed a 1965-66 Hibs goalkeeper-substitute claim to a Hibs Historical Trust page that returned 401, unverified",
+      "sources": [],
+      "confidence": "none"
+    }
+  ]
+}
