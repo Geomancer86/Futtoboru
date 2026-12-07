@@ -15,3 +15,8 @@ File: `proposed/economy_1965_RP-31b.json` = `{"rows": [], "anchors": [3]}`. No c
 
 ## Dead / empty
 - elgrafico.com.ar 403. es.wikipedia pages of Boca (club, historia) and Independiente (first 100000 chars) hold no 1960s money figures. Racing revista-3.pdf is over 10 MB (not read).
+
+## Fold (RP-31b, 2026-12-07)
+- `incoming/RP-31b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_1965_RP-31b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
