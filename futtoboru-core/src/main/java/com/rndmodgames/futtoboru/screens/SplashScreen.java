@@ -13,7 +13,10 @@ import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.utils.Scaling;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.LoadProgress;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.ui.LoadingOverlay;
+import com.rndmodgames.futtoboru.ui.LoadingPanel;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
@@ -39,6 +42,9 @@ public class SplashScreen implements Screen {
     private final VisTable mark;
     private float elapsed;
     private boolean done;
+    /** FIX-LOADING: what is still to load (null = nothing) and its bar */
+    private final LoadProgress load;
+    private LoadingPanel loadPanel;
 
     public SplashScreen(Game game) {
         this.game = game;
@@ -57,7 +63,13 @@ public class SplashScreen implements Screen {
         mark.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
                 .padTop(UiTheme.space("xs")).row();
         mark.add(new WrapLabel(LanguageModLoader.getValue("menu_subtitle"), skin.headingDimStyle))
-                .padTop(UiTheme.space("sm"));
+                .padTop(UiTheme.space("sm")).row();
+        // FIX-LOADING: the database and the engine load behind the wordmark, a bar and the step now running
+        load = game instanceof Futtoboru ? ((Futtoboru) game).takeStartupLoad() : null;
+        if (load != null) {
+            loadPanel = new LoadingPanel(skin, null, load, UiTheme.size("menu.column.w"));
+            mark.add(loadPanel).padTop(UiTheme.space("lg"));
+        }
         stage.addActor(mark);
         mark.getColor().a = alpha(0f);
 
@@ -94,8 +106,12 @@ public class SplashScreen implements Screen {
         return alphaAt(t, ShellOptions.reducedMotion() || skin.motion(Motion.SCREEN_MAX) <= 0f);
     }
 
+    private boolean loaded() {
+        return load == null || load.finished();
+    }
+
     private void finish() {
-        if (!done) {
+        if (!done && loaded()) { // a key or click skips the fade, never the load
             done = true;
             ((Futtoboru) game).changeScreen(Futtoboru.MENU_SCREEN);
         }
@@ -111,9 +127,24 @@ public class SplashScreen implements Screen {
         UiTheme.clearScreen("bg.splash");
         // a long first frame (building the skin) does not eat the fade
         elapsed += Math.min(delta, Motion.SCREEN_MAX);
+        if (!loaded()) {
+            // the wordmark holds (does not fade out) until the load is done
+            elapsed = Math.min(elapsed, SECONDS - FADE);
+        }
         mark.getColor().a = alpha(elapsed);
+        if (loadPanel != null) {
+            loadPanel.refresh(); // names the step about to run
+        }
         stage.act(delta);
         stage.draw();
+        if (!loaded()) {
+            // after the draw: the frame shows the bar, then a time budget of steps (render thread, never a worker)
+            load.runFor(LoadingOverlay.FRAME_BUDGET_NANOS);
+            return;
+        }
+        if (loadPanel != null) {
+            loadPanel.refresh();
+        }
         if (elapsed >= SECONDS) {
             finish();
         }

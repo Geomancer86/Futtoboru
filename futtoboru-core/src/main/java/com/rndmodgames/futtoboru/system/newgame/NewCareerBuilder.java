@@ -29,6 +29,7 @@ import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.LoadProgress;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.NewGameClubs;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -180,16 +181,28 @@ public final class NewCareerBuilder {
         if (season == null || season.getDataId() == null) {
             return season;
         }
-        DatabaseLoader db = database();
-        GameData data = db.getGameData();
-        if (data == null || !data.isStartSeason(season.getDataId())
-                || season.getDataId().equalsIgnoreCase(db.getStartSeason()) && db.getSeasonByDataId(season.getDataId()) != null) {
-            Season built = db.getSeasonByDataId(season.getDataId());
-            return built != null ? built : season;
+        if (needsRebuild(season)) {
+            useSeasonSteps(season).runAll();
         }
-        app.prepareNewGame(app.getSeed(), season.getDataId());
         Season built = database().getSeasonByDataId(season.getDataId());
         return built != null ? built : season;
+    }
+
+    /** FIX-LOADING: true when {@link #useSeason} would rebuild the world for this season (the database holds another) */
+    public boolean needsRebuild(Season season) {
+        if (season == null || season.getDataId() == null) {
+            return false;
+        }
+        DatabaseLoader db = database();
+        GameData data = db.getGameData();
+        return data != null && data.isStartSeason(season.getDataId())
+                && !(season.getDataId().equalsIgnoreCase(db.getStartSeason())
+                        && db.getSeasonByDataId(season.getDataId()) != null);
+    }
+
+    /** FIX-LOADING: the rebuild of {@link #useSeason} as steps for a loading overlay (same seed, same world) */
+    public LoadProgress useSeasonSteps(Season season) {
+        return app.newGameSteps(app.getSeed(), true, season.getDataId());
     }
 
     /**

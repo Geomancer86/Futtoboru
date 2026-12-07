@@ -61,7 +61,7 @@ class GameDataTests {
         // + SCO-1890's staged Scots and generated fillers (206)
         // + PACK-89: 24 staged Scots, 38 men moved in from the season packs, 148 generated fillers (964)
         assertEquals(964, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
-        assertEquals(15, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL's buenos-aires, rosario (season-1893)
+        assertEquals(20, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL buenos-aires, rosario (season-1893) + FIX-ARG65-POOLS 5 (season-1965)
         assertEquals(65, data.records("squad", "1888-89").size()); // PACK-89: + the 19 league-less Scottish squads
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
         // the same warnings validate.py gives (copied rosters, short squad, placeholders...)

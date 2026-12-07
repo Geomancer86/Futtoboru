@@ -148,6 +148,7 @@ class NewCareerSeasonYearsTest extends BaseTest {
             }
             Group row = screen.stage().getRoot().findActor("season:1965");
             row.fire(new ChangeListener.ChangeEvent());
+            screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
             assertEquals("1965", screen.choices().season().getDataId());
             assertEquals("argentina", screen.choices().startingCountry().getDataId(), "starts in Argentina");
             for (int[] size : SIZES) {
@@ -161,6 +162,7 @@ class NewCareerSeasonYearsTest extends BaseTest {
             screen.buildStepNow(NewCareerScreen.SEASON, false);
             Group england = screen.stage().getRoot().findActor("season:1965-66");
             england.fire(new ChangeListener.ChangeEvent());
+            screen.finishLoading();
             assertEquals("1965-66", screen.choices().season().getDataId());
             screen.buildStepNow(NewCareerScreen.SEASON, false);
             Group card = screen.stage().getRoot().findActor("year:1965");

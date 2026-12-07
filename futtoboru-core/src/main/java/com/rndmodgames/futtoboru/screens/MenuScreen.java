@@ -380,8 +380,9 @@ public class MenuScreen implements Screen {
 
     private void newCareer() {
         // P2-10: fresh database objects, not the ones a game played or loaded before changed
-        game.prepareNewGame();
-        game.changeScreen(Futtoboru.NEW_GAME_SCREEN);
+        // FIX-LOADING: "Building the world..." is drawn first, then the rebuild runs in steps
+        com.rndmodgames.futtoboru.ui.LoadingOverlay.run(stage, skin, "load_building_world",
+                game.newGameSteps(null, true, null), () -> game.changeScreen(Futtoboru.NEW_GAME_SCREEN));
     }
 
     private void openLoad() {

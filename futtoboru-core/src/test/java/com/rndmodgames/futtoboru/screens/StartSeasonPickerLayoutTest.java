@@ -117,6 +117,7 @@ class StartSeasonPickerLayoutTest extends BaseTest {
                 assertNotNull(old.findActor("season-row-line"), where + ": the 1888-89 League line");
 
                 later.fire(new ChangeListener.ChangeEvent());
+                screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
                 assertEquals(StartSeasonFixture.SEASON, screen.choices().season().getDataId(), where);
                 assertEquals(LocalDate.of(1892, 4, 1), screen.choices().season().getStartDate().toLocalDate());
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
@@ -130,6 +131,7 @@ class StartSeasonPickerLayoutTest extends BaseTest {
 
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 card(screen, "1888-89", where).fire(new ChangeListener.ChangeEvent());
+                screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
                 assertEquals("1888-89", screen.choices().season().getDataId(), where + ": back to 1888-89");
                 assertEquals(LocalDate.of(1888, 4, 1), screen.choices().season().getStartDate().toLocalDate());
             }

@@ -438,59 +438,130 @@ public class DatabaseLoader {
     }
 
     private void build(GameData data, RandomSource rng) {
+        buildSteps(data, null, () -> rng, new LoadProgress()).runAll();
+    }
 
-        clear();
-        gameData = data;
-        data.useStartSeason(startSeasonChoice); // START-89: the season New Game picked or the save started in
-        languageData = LanguageData.from(data);
-        recruitmentData = RecruitmentData.from(data);
-        press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
-        com.rndmodgames.futtoboru.engine.messages.PressRules.install(
-                com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
-
-        DataReport report = data.getReport();
-        for (String error : report.getErrors()) {
-            Log.error(Log.DATA_LOADING, "GameData", error);
+    /**
+     * FIX-LOADING: the database built in steps for the splash or a loading overlay (a frame budget per call, on the
+     * render thread). The first load reads the game data in its own step; a database already built is rebuilt from
+     * the data it holds. The same steps as {@link #getInstance()} / {@link #rebuild()}, which run them at once.
+     */
+    public static synchronized LoadProgress loadSteps() {
+        DatabaseLoader db = holder();
+        LoadProgress steps = new LoadProgress();
+        if (db.loaded && db.gameData != null) {
+            db.buildSteps(db.gameData, null, () -> db.random, steps);
+        } else if (!db.loaded) {
+            GameData[] read = new GameData[1];
+            steps.add("load_step_read", () -> {
+                synchronized (DatabaseLoader.class) {
+                    db.loading = true;
+                    try {
+                        read[0] = GameData.loadDefault();
+                    } catch (RuntimeException | Error e) {
+                        db.loading = false;
+                        throw e;
+                    }
+                }
+            });
+            db.buildSteps(null, read, () -> db.random, steps);
         }
-        for (String warning : report.getWarnings()) {
-            Log.warn(Log.DATA_LOADING, "GameData", warning);
-        }
-        Log.info(Log.DATA_LOADING, "GameData",
-                "Read packs " + data.getPacks() + ": " + report);
+        return steps;
+    }
 
-        // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
-        IdAllocator dataIds = new IdAllocator(data.getDataIdAllocator().peek());
+    /** the build as steps; {@code given} is the data, or an earlier step reads it into {@code lazy[0]} */
+    private LoadProgress buildSteps(GameData given, GameData[] lazy, java.util.function.Supplier<RandomSource> rngOf,
+            LoadProgress steps) {
+        final Object[] ctx = new Object[2]; // GameData, IdAllocator
+        Runnable fail = () -> loading = false;
+        steps.add("load_step_world", () -> guarded(fail, () -> {
+            loading = true;
+            builtOn = Thread.currentThread().getName();
+            GameData data = given != null ? given : lazy[0];
+            ctx[0] = data;
+            clear();
+            gameData = data;
+            data.useStartSeason(startSeasonChoice); // START-89: the season New Game picked or the save started in
+            languageData = LanguageData.from(data);
+            recruitmentData = RecruitmentData.from(data);
+            press = com.rndmodgames.futtoboru.engine.messages.Press.from(data);
+            com.rndmodgames.futtoboru.engine.messages.PressRules.install(
+                    com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
-        loadContinents(data);
-        for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
-            placesByDataId.put(p.id(), Place.of(p));
-        }
-        loadCountries(data);
-        loadNames(data);
-        loadAuthorities(data, dataIds);
-        loadProfessions(data);
-        loadOccupations(data);
-        loadModifiers(data, dataIds);
-        loadCompetitions(data);
-        loadPeople(data, rng);
-        loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
-        foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
-        loadSeasons(data, dataIds, rng);
-        loadGrounds(data);
-        numberAuthorities(data, dataIds);
-        // PARITY-IDS: the later clubs (and their grounds and men) number from a band of their own, so a record added
-        // to the start world (an authority, a modifier...) never moves their ids or the seeded draws keyed on them
-        if (dataIds.peek() > IdAllocator.LATER_START) {
-            Log.error(Log.DATA_LOADING, "GameData", "Start world derived ids reached " + dataIds.peek()
-                    + ", the band of later clubs starts at " + IdAllocator.LATER_START);
-        }
-        dataIds.reserveUpTo(IdAllocator.LATER_START - 1);
-        loadLaterClubs(data, dataIds, rng); // SCO-1890: after every start id, so the start world's ids never move
+            DataReport report = data.getReport();
+            for (String error : report.getErrors()) {
+                Log.error(Log.DATA_LOADING, "GameData", error);
+            }
+            for (String warning : report.getWarnings()) {
+                Log.warn(Log.DATA_LOADING, "GameData", warning);
+            }
+            Log.info(Log.DATA_LOADING, "GameData",
+                    "Read packs " + data.getPacks() + ": " + report);
+            // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
+            ctx[1] = new IdAllocator(data.getDataIdAllocator().peek());
+        }));
+        steps.add("load_step_places", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            loadContinents(data);
+            for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
+                placesByDataId.put(p.id(), Place.of(p));
+            }
+            loadCountries(data);
+            loadNames(data);
+        }));
+        steps.add("load_step_rules", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            IdAllocator dataIds = (IdAllocator) ctx[1];
+            loadAuthorities(data, dataIds);
+            loadProfessions(data);
+            loadOccupations(data);
+            loadModifiers(data, dataIds);
+            loadCompetitions(data);
+        }));
+        steps.add("load_step_people", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            RandomSource rng = rngOf.get();
+            loadPeople(data, rng);
+            loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
+            foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
+        }));
+        steps.add("load_step_seasons", () -> guarded(fail, () -> {
+            loadSeasons((GameData) ctx[0], (IdAllocator) ctx[1], rngOf.get());
+        }));
+        steps.add("load_step_clubs", () -> guarded(fail, () -> {
+            GameData data = (GameData) ctx[0];
+            IdAllocator dataIds = (IdAllocator) ctx[1];
+            loadGrounds(data);
+            numberAuthorities(data, dataIds);
+            // PARITY-IDS: the later clubs (and their grounds and men) number from a band of their own, so a record added
+            // to the start world (an authority, a modifier...) never moves their ids or the seeded draws keyed on them
+            if (dataIds.peek() > IdAllocator.LATER_START) {
+                Log.error(Log.DATA_LOADING, "GameData", "Start world derived ids reached " + dataIds.peek()
+                        + ", the band of later clubs starts at " + IdAllocator.LATER_START);
+            }
+            dataIds.reserveUpTo(IdAllocator.LATER_START - 1);
+            loadLaterClubs(data, dataIds, rngOf.get()); // SCO-1890: after every start id, so the start world's ids never move
 
-        if (dataIds.peek() >= IdAllocator.GAME_START) {
-            Log.error(Log.DATA_LOADING, "GameData",
-                    "Data runtime ids reached " + dataIds.peek() + ", the range of game objects starts at "
-                            + IdAllocator.GAME_START);
+            if (dataIds.peek() >= IdAllocator.GAME_START) {
+                Log.error(Log.DATA_LOADING, "GameData",
+                        "Data runtime ids reached " + dataIds.peek() + ", the range of game objects starts at "
+                                + IdAllocator.GAME_START);
+            }
+            bound = false;
+            loading = false;
+            loaded = true;
+        }));
+        return steps;
+    }
+
+    private static void guarded(Runnable onFail, Runnable body) {
+        synchronized (DatabaseLoader.class) {
+            try {
+                body.run();
+            } catch (RuntimeException | Error e) {
+                onFail.run();
+                throw e;
+            }
         }
     }
 
@@ -564,6 +635,7 @@ public class DatabaseLoader {
             countriesByContinent.put(continent.getId(), new ArrayList<>());
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + continents.size() + " CONTINENTS");
+        LoadProgress.note(continents.size() + " CONTINENTS");
     }
 
     private void loadCountries(GameData data) {
@@ -602,6 +674,7 @@ public class DatabaseLoader {
         com.rndmodgames.futtoboru.engine.temporal.Climate.install(southern);
         com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.install(reach);
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + countries.size() + " COUNTRIES");
+        LoadProgress.note(countries.size() + " COUNTRIES");
     }
 
     private void loadNames(GameData data) {
@@ -665,6 +738,7 @@ public class DatabaseLoader {
             }
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + authorities.size() + " AUTHORITIES");
+        LoadProgress.note(authorities.size() + " AUTHORITIES");
     }
 
     /** MC-01: derived ids for the authorities that have none yet, then the competitions' authority links. */
@@ -798,6 +872,7 @@ public class DatabaseLoader {
             professionsByDataId.put(profession.getDataId(), profession);
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + professions.size() + " PROFESSIONS");
+        LoadProgress.note(professions.size() + " PROFESSIONS");
     }
 
     private void loadOccupations(GameData data) {
@@ -1232,6 +1307,7 @@ public class DatabaseLoader {
             ScriptsLoader.load(season, editions, id -> countriesById(id), c -> authorityFounded(c));
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + seasons.size() + " SEASONS");
+        LoadProgress.note(seasons.size() + " SEASONS");
     }
 
     /**
@@ -2070,6 +2146,7 @@ public class DatabaseLoader {
                     + " they play as separate copies until the data review (docs/data/REVIEW_1888-89.md)");
         }
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + season.getClubs().size() + " SEASON CLUBS");
+        LoadProgress.note(season.getClubs().size() + " SEASON CLUBS");
     }
 
     /**
