@@ -264,6 +264,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case INSTRUCTION -> pendingInstruction = TeamInstruction.values()[c.arg()];
             case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
             case TACTIC -> pendingBookSlot = c.arg();
+            case SUBSTITUTE -> { } // TAC65-08: the SubstitutionSystem's, not the tactics'
         }
     }
 

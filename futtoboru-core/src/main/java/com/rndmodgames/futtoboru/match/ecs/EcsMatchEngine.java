@@ -178,8 +178,8 @@ public final class EcsMatchEngine {
         /** A-02: the state hash at kick-off and after every minute (reads only, so no simulated bit moves). */
         private final StateTrail trail;
         private final long ticksPerMinute;
-        /** SUB-05b: the substitutes' system of a match with a bench, else null. */
-        private final SubstitutionSystem subs;
+        /** SUB-05b: the substitutes' system of a match with a bench (TAC65-08: or a substitute order), else null. */
+        private SubstitutionSystem subs;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
@@ -563,6 +563,13 @@ public final class EcsMatchEngine {
         }
 
         private void give(MatchCommand c) {
+            if (c.kind() == MatchCommand.Kind.SUBSTITUTE) { // TAC65-08: held by the substitutes' system, not the tactics
+                if (subs == null) {
+                    subs = s.world().engine().getSystem(SubstitutionSystem.class);
+                }
+                subs.order(c.side(), c.subSlot(), c.subBench());
+                return;
+            }
             for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
                 TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
                 if (tc.team == c.side()) {
@@ -703,6 +710,12 @@ public final class EcsMatchEngine {
                         c.team(), com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.slot()),
                         c.gloves() >= 0 ? com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.gloves()) : -1,
                         c.x(), c.y(), c.benchIndex() | c.reason().ordinal() << 8);
+            }
+            // TAC65-08: a manager's order the referee would not allow (its report line: Refusal.key())
+            for (SubstitutionSystem.Refused r : subs.drainRefused()) {
+                s.events().log().add(s.world().tickCount(), MatchEventType.SUB_REFUSED, r.team(),
+                        com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(r.team(), r.slot()), -1, 0, 0,
+                        r.benchIndex() | r.why().ordinal() << 8);
             }
         }
 

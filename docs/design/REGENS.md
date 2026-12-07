@@ -1,6 +1,6 @@
 # Regens: new men drawn from the record (design, analysis only)
 
-Status: **designed and decided (D75), design only, no build** (producer, 2026-12-06: "analysis and design for the random player
+Status: **decided (D75); built with the 1965 start (producer, 2026-12-06, §11)** (producer, 2026-12-06: "analysis and design for the random player
 generator, to allow the usage of past databases, to create what they would be called regens on FM/CM; the option to
 have players touted the next X / believed to be better than Y; keep fresh the generator, and allow to reuse old
 databases/data; analysis for now, but needs to be part of the vision and goal"). Vision goal: VISION.md "Goals beyond
@@ -163,7 +163,7 @@ Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 w
 | Q5 Entry age | 17 through the pools; youth in P5 |
 | Q6 Historical | regens only where the generator already fills |
 | Q7 Cross-era | Sandbox only |
-| Q8 Order | **design only for now**; no build until the producer asks |
+| Q8 Order | first "design only"; **amended same day: built with the 1965 work, then one lane keeps going through the phases (§11)** |
 
 ### The questions as asked (recommended first)
 
@@ -188,3 +188,34 @@ Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 w
   invented-only.
 - **Save size.** Profiles of source A are rebuilt at load, not saved; only source B profiles and hype records are
   saved (small).
+
+## 11. Built with the 1965 start (producer, 2026-12-06, amends Q8)
+
+Producer: "Can we incorporate regens to the current 1965 work, when done keep a lane with work as planned."
+The 1965 A track (England/Scotland 1965-66 start at L1, Argentina 1965 riding on it) fills most squads with generated
+men (RP-15 banded fill, `AiSquads` for T2/T3). Those men are the first to benefit, so the foundations go in **with A**,
+and the rest follows on **one standing regen lane** once A's cards are merged.
+
+**With A (before RP-15 banded fill and the 1965 dry run):**
+
+| Card | What | Model | Needs |
+|---|---|---|---|
+| RG-1a | `tools/data/build_name_pools.py` + tests: first/last name frequencies per country and decade from every pack's `people.json` → `gamedata/core/names/<country>.json`; a full name equal to a sourced person's is barred | Sonnet | none |
+| RG-1b | `NameGenerator` reads country + decade pools (fallback England); `CandidatePools`, `ContractManager` fill, `AiSquads`, `gen_fill.py`, `fill_squad.py` pass country + season; drop `POOL_ALIAS argentina→england` | Sonnet | RG-1a; **before RP-15** |
+| RG-3a | hidden `ceiling` (0-1 R scale) on `Player`, optional in the save (old saves derive it from ability + age); every generator assigns it (era spread; sourced men from tier/R and age) | Opus | none |
+| RG-3b | `Ageing` grows toward the ceiling (age curve kept as the shape; youth coach multiplier kept); re-pin Ageing tests | Opus | RG-3a; before the 1965 dry run |
+| RG-2 | player fame derived from apps, goals, caps, honours, sourced evidence (1965 stars start famous) → `Person.reputation` | Sonnet | none |
+
+**After A: the standing regen lane** (one lane slot, cards in order, each under ~45 min; it never idles while cards remain):
+RG-4 profiles (record at load, retirees at retirement) → RG-5 regens in `CandidatePools` (the 1966 rollover of a 1965
+career is the first, 1888 careers too) → RG-6 regens in squad fill and `AiSquads` → RG-7 man page provenance line + New
+Game World controls (layout test) → RG-8 hype claims on Perception → RG-9 paper + scout lines with stars → RG-10 fame/
+wage/interest effects, settle and bust → RG-11..13 archives → P5 youth (era-gated).
+
+**1965 specifics.**
+- The Historical window (same country, 40 years back) covers 1925-65; installed English/Scottish record: 1919-20, 1925-26,
+  1965-66 packs. 1965 men still playing are not templates until they retire (cooldown rule).
+- Argentina's record is 1891, 1893 and 1965 only: when the window holds fewer than ~50 profiles for a country, Historical
+  widens to the country's whole record (same country, still never cross-country).
+- RP-15 offline fill stays labelled `generated` (D65) but takes RG-1 names and an era archetype shape; runtime regens
+  start at the first rollover. Packs never hold regens (rule §4.7).

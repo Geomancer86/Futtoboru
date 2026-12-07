@@ -50,6 +50,14 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * ({@link TeamTacticsComponent#gloves}). A passenger is replaced only when hurt before 70': the minute he was first seen
  * hurt, not the dead ball the substitute waits for.
  *
+ * <p><b>The manager's order</b> (TAC65-08, START_1965.md 5): a logged {@code MatchCommand.Kind.SUBSTITUTE} reaches
+ * {@link #order} at its tick and waits here for the next dead ball, where it goes before the trainer's own changes of
+ * that side. The referee checks it there against the day's rule ({@link RulesProfile}, read from
+ * {@code EraRules.at(date, country, competition)}: the injured man only in 1965-66 England, any man from 1967-68,
+ * Scotland from 13 Aug 1966), the limit and the bench; an order he will not allow is dropped with a {@link Refused}
+ * ({@link #drainRefused}, logged as {@code SUB_REFUSED}, its report line {@link Refusal#key()}). A match without an
+ * order reads and draws nothing new.
+ *
  * <p>No bench, or a season without substitutes (every match before 1965), and this system reads nothing and draws
  * nothing: the match is bit for bit as before.
  */
@@ -87,6 +95,33 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         return event != null && event.other() >= 0 ? VOICE_KEEPER_KEY : VOICE_KEY;
     }
 
+    /** TAC65-08: why the referee would not allow a manager's substitute order. Saved by ordinal: only append. */
+    public enum Refusal {
+        /** The day's rule has no substitutes (or none for this match). */
+        NO_SUBSTITUTES,
+        /** The rule allows only an injured man (or only the injured keeper) and this one is not. */
+        NOT_INJURED,
+        /** The side has used every substitute the rule allows. */
+        LIMIT,
+        /** There is no man at that bench place, or he has already come on. */
+        NO_MAN,
+        /** The man named has already gone off (replaced or sent off), or is not on the field. */
+        ALREADY_OFF;
+
+        /** The report line's language key ({@code {0}} the man off, {@code {1}} the bench man, {@code {2}} the club). */
+        public String key() {
+            return "match_sub_order_refused_" + name().toLowerCase(java.util.Locale.ROOT);
+        }
+    }
+
+    /** TAC65-08: a manager's order refused: team ordinal, the original slot named, the bench place, tick, why. */
+    public record Refused(int team, int slot, int benchIndex, long tick, Refusal why) {
+    }
+
+    /** TAC65-08: a manager's order waiting for the next dead ball. */
+    private record Order(Team team, int slot, int benchIndex) {
+    }
+
     private final MatchWorld world;
     private PitchGeometry pitch;
     private MatchRoster.Slice players;
@@ -98,6 +133,9 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
     private final int[] planDue = {-1, -1};
     private final InstantSubstitutes.Plan[] plan = new InstantSubstitutes.Plan[2];
     private final List<Change> pending = new ArrayList<>();
+    /** TAC65-08: the manager's orders waiting for a dead ball (given order), and those refused since the last drain. */
+    private final List<Order> orders = new ArrayList<>();
+    private final List<Refused> refused = new ArrayList<>();
     /** SUB-05c: per side and original slot, the minute (of the 90) the man was first seen hurt (passenger or off), -1. */
     private final int[][] hurtMinute = new int[2][MAX_SLOTS];
 
@@ -124,9 +162,37 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         teams = engine.getEntitiesFor(Families.all(TeamTacticsComponent.class));
     }
 
+    /**
+     * TAC65-08: the manager's order (a logged {@code SUBSTITUTE} command, given at its tick): bench place
+     * {@code benchIndex} of {@code team} on for the man of original slot {@code slot} at the next dead ball.
+     */
+    public void order(Team team, int slot, int benchIndex) {
+        if (team == null) {
+            throw new IllegalArgumentException("no side");
+        }
+        orders.add(new Order(team, slot, benchIndex));
+    }
+
+    /** TAC65-08: the manager's orders refused since the last drain, in order (the engine logs them); clears them. */
+    public List<Refused> drainRefused() {
+        if (refused.isEmpty()) {
+            return List.of();
+        }
+        List<Refused> out = List.copyOf(refused);
+        refused.clear();
+        return out;
+    }
+
     @Override
     public void update(float ignoredFrameDelta) {
         if (bench.size() == 0 || balls.size() == 0 || !world.params().rules.substitutesAllowed()) {
+            if (!orders.isEmpty()) { // TAC65-08: nobody may come on in this match: refused at once
+                Refusal why = world.params().rules.substitutesAllowed() ? Refusal.NO_MAN : Refusal.NO_SUBSTITUTES;
+                for (Order o : orders) {
+                    refuse(o, why);
+                }
+                orders.clear();
+            }
             return; // every match before 1965: nothing read, nothing drawn
         }
         PlayStateComponent play = balls.get(0).getComponent(PlayStateComponent.class);
@@ -259,6 +325,10 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         boolean keeperOnly = rules.substituteReason() == SubstituteReason.GOALKEEPER_INJURY;
         int n = players.refresh();
         for (Team t : TEAMS) {
+            if (!orders.isEmpty()) {
+                managerOrders(t, play, minute); // TAC65-08: the manager's own changes before the trainer's
+                n = players.refresh();
+            }
             // injuries first, in slot order (as the instant result: a hurt man before any tactical change)
             for (int i = 0; i < n; i++) {
                 if (used(t) >= rules.maxSubstitutes() || unused(t) == 0) {
@@ -286,6 +356,88 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
                 }
             }
         }
+    }
+
+    /**
+     * TAC65-08: the waiting orders of {@code team}, in the order given: each one the referee allows is made now, each
+     * one he does not is refused; either way it is done with. An order for a man still lying hurt on the field waits
+     * for the first dead ball after he has been helped off (the referee's check reads him carried off then).
+     */
+    private void managerOrders(Team t, PlayStateComponent play, int minute) {
+        RulesProfile rules = world.params().rules;
+        for (int k = 0; k < orders.size();) {
+            Order o = orders.get(k);
+            if (o.team() != t) {
+                k++;
+                continue;
+            }
+            Entity benchEntity = benchEntity(t, o.benchIndex());
+            int i = member(t, o.slot());
+            if (i >= 0 && players.injury[i] != null && players.injury[i].liesOnField()) {
+                k++; // a man still lying hurt on the field: the change waits until he has been helped off
+                continue;
+            }
+            orders.remove(k);
+            Refusal why = null;
+            Substitution.Reason reason = Substitution.Reason.TACTICAL;
+            if (benchEntity == null || benchEntity.getComponent(BenchComponent.class).active) {
+                why = Refusal.NO_MAN;
+            } else if (i < 0 || replaced(t, o.slot()) || play.sentOff(players.index[i])) {
+                why = Refusal.ALREADY_OFF;
+            } else if (used(t) >= rules.maxSubstitutes()) {
+                why = Refusal.LIMIT;
+            } else {
+                InjuryComponent inj = players.injury[i];
+                boolean hurt = inj != null && InstantSubstitutes.replaceable(inj.carriedOff,
+                        inj.state == InjuryComponent.PASSENGER, hurtAt(t, o.slot(), minute));
+                switch (rules.substituteReason()) {
+                    case GOALKEEPER_INJURY -> {
+                        why = hurt && o.slot() == 0 ? null : Refusal.NOT_INJURED;
+                        reason = Substitution.Reason.KEEPER;
+                    }
+                    case INJURY -> {
+                        why = hurt ? null : Refusal.NOT_INJURED;
+                        reason = Substitution.Reason.INJURY;
+                    }
+                    case ANY -> reason = hurt ? Substitution.Reason.INJURY : Substitution.Reason.TACTICAL;
+                    default -> why = Refusal.NO_SUBSTITUTES;
+                }
+            }
+            if (why != null) {
+                refuse(o, why);
+                continue;
+            }
+            BenchComponent sub = benchEntity.getComponent(BenchComponent.class);
+            // SUB-05c (6.4): an outfield man for the keeper: the best-handling outfield man takes the gloves
+            int gloves = o.slot() == 0 && sub.inputs.position() != Position.GOALKEEPER ? bestHandler(t, i) : -1;
+            takeOver(t, i, benchEntity, reason, gloves);
+        }
+    }
+
+    private void refuse(Order o, Refusal why) {
+        refused.add(new Refused(o.team().ordinal(), o.slot(), o.benchIndex(), world.tickCount(), why));
+    }
+
+    /** TAC65-08: the bench entity of {@code team} at bench place {@code benchIndex}, or null. */
+    private Entity benchEntity(Team team, int benchIndex) {
+        for (int i = 0; i < bench.size(); i++) {
+            BenchComponent b = bench.get(i).getComponent(BenchComponent.class);
+            if (b.team == team && b.benchIndex == benchIndex) {
+                return bench.get(i);
+            }
+        }
+        return null;
+    }
+
+    /** TAC65-08: the slice member of {@code team}'s original slot {@code slot}, or -1. */
+    private int member(Team team, int slot) {
+        int n = players.refresh();
+        for (int i = 0; i < n; i++) {
+            if (players.body[i].team == team && players.body[i].slot == slot) {
+                return i;
+            }
+        }
+        return -1;
     }
 
     /** True when original slot {@code slot} of {@code team} has already been taken over by a substitute. */

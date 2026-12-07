@@ -172,6 +172,8 @@ public class GameData {
         }
         // POS-91: the source names the line only ("a forward"): squadPositions gives him a free forward slot
         positions.add(GameData.LINE_FORWARD);
+        // TAC65-01: the staged words Position.fromDataId reads (same list as tools/data/validate.py)
+        positions.addAll(com.rndmodgames.futtoboru.data.Position.aliasWords());
         ENUMS.put("position", positions);
         // H-05: what kind of body a club grew out of (same list as tools/data/validate.py)
         ENUMS.put("club_origin", new TreeSet<>(Arrays.asList("church", "cricket", "works", "school", "old-boys",
@@ -558,7 +560,8 @@ public class GameData {
         spec("neutral_round", "round", "enum:cup_round!", "grounds", "refs:ground!", "confidence", "enum:confidence!",
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
-        spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "players", "refs:person!",
+        spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
+                "manager", "ref:person", "president", "ref:person", "wageBill", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
@@ -592,7 +595,7 @@ public class GameData {
                 "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
-                "startSeasons", "strs", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
+                "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
         spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",
@@ -906,6 +909,8 @@ public class GameData {
     private final List<String> skippedMods = new ArrayList<>();
     /** LOAD-02: the start seasons the packs declare ({@code pack.json} {@code startSeasons}), in load order. */
     private final List<String> startSeasons = new ArrayList<>();
+    /** ARG65-04 (producer Q4 A): declared start seasons New Game does not offer yet ({@code pack.json} {@code hiddenStart}) */
+    private final java.util.Set<String> hiddenStarts = new java.util.HashSet<>();
     /** START-89: the start season picked at New Game or read from a save ({@link #useStartSeason}); null = default */
     private volatile String chosenStartSeason;
     /** H-05: text entries read, waiting for their keys to be resolved. */
@@ -939,6 +944,10 @@ public class GameData {
     private String livingHistoryFile;
     private String livingHistoryWhere;
     private LivingHistoryData livingHistory;
+    /** CONT-01: continental/<id>.json of every pack in load order, parsed after them. */
+    private final List<String> continentalFiles = new ArrayList<>();
+    private final List<String> continentalWhere = new ArrayList<>();
+    private ContinentalCompetitions continental = ContinentalCompetitions.EMPTY;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -1349,7 +1358,7 @@ public class GameData {
     public List<String> startableSeasons() {
         List<String> out = new ArrayList<>();
         for (String id : startSeasons) {
-            DataRecord r = get(SEASON, id);
+            DataRecord r = hiddenStarts.contains(id) ? null : get(SEASON, id);
             if (r != null && !out.contains(r.id())) {
                 out.add(r.id());
             }
@@ -1572,6 +1581,7 @@ public class GameData {
         }
         readMods(mods);
         buildEra();
+        buildContinental();
         checkAliases();
         resolveReferences();
         resolveTexts();
@@ -1727,6 +1737,10 @@ public class GameData {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
                 continue;
             }
+            if (parts[0].equals("continental")) {
+                readContinental(source, parts, where, data); // CONT-01: parsed into ContinentalCompetitions after all packs
+                continue;
+            }
             if (f.equals("engine/ticks.json") || f.equals("engine/brains.json") || f.startsWith("engine/trees/")) {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
@@ -1790,6 +1804,9 @@ public class GameData {
                 report.error(manifestWhere, "start season `" + s.asString() + "` is not in `seasons`");
             } else if (!startSeasons.contains(s.asString())) {
                 startSeasons.add(s.asString());
+                if (manifest.getBoolean("hiddenStart", false)) {
+                    hiddenStarts.add(s.asString());
+                }
             }
         }
     }
@@ -1830,6 +1847,52 @@ public class GameData {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
                     + "era/exhibitions.json, era/bodies.json, era/livinghistory.json)");
         }
+    }
+
+    /** CONT-01: a {@code continental/<id>.json} file; its id must match the file name (validate.py says the same). */
+    private void readContinental(Source source, String[] parts, String where, JsonValue v) {
+        if (parts.length != 2 || !parts[1].endsWith(".json")) {
+            report.error(where, "a continental file is continental/<id>.json");
+            return;
+        }
+        String text = source.read(where);
+        String name = parts[1].substring(0, parts[1].length() - ".json".length());
+        if (text != null) {
+            if (!v.isObject() || !name.equals(v.getString("id", null))) {
+                report.error(where, "expected one competition object whose id is the file name `" + name + "`");
+                return;
+            }
+            continentalFiles.add(text);
+            continentalWhere.add(where);
+        }
+    }
+
+    private void buildContinental() {
+        if (continentalFiles.isEmpty()) {
+            return;
+        }
+        try {
+            continental = ContinentalCompetitions.parse(continentalFiles);
+        } catch (RuntimeException e) {
+            report.error(String.join(", ", continentalWhere), "continental competitions: " + e.getMessage());
+            return;
+        }
+        // CONT-03: each organiser is an era body (validate.py also checks its kind and founding date)
+        for (ContinentalCompetitions.Competition c : continental.all()) {
+            if (continentalOrganiser(c.id()) == null) {
+                report.error("continental/" + c.id() + ".json", "organiser `" + c.organiser() + "` is not an era body");
+            }
+        }
+    }
+
+    /** CONT-01: the continental competitions of the loaded packs (history only); empty when none or failed to load. */
+    public ContinentalCompetitions continental() {
+        return continental;
+    }
+
+    /** CONT-03: the body that organises continental competition {@code id} (e.g. UEFA), or null. */
+    public LivingHistoryData.Body continentalOrganiser(String id) {
+        return continental.organiser(id, livingHistory);
     }
 
     private void buildEra() {

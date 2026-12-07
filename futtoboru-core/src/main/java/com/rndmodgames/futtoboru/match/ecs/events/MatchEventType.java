@@ -89,7 +89,13 @@ public enum MatchEventType {
      * outfield substitute, else -1; x, y = where he came on; data = bench place | {@code Substitution.Reason}
      * ordinal &lt;&lt; 8. The voice beat is {@code SubstitutionSystem.voiceKey(event)}.
      */
-    SUBSTITUTION(23);
+    SUBSTITUTION(23),
+    /**
+     * TAC65-08: a manager's substitute order (a logged {@code MatchCommand.Kind.SUBSTITUTE}) the referee would not
+     * allow: side = the side, actor = the man he meant to take off (his ref), other = -1; data = bench place |
+     * {@code SubstitutionSystem.Refusal} ordinal &lt;&lt; 8. Its report line is {@code Refusal.key()}.
+     */
+    SUB_REFUSED(24);
 
     private static final MatchEventType[] BY_CODE = new MatchEventType[32];
     static {
