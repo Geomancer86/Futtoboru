@@ -19,10 +19,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| ENG-PITCH65 (B3 next v2 #14; ECS): ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | BOOK3PRO | `b3/ENG-PITCH65` | 2026-12-07 |
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | VIEW-CROWD65 (B3 next #1): crowd props by era in the viewer - rattles on goals, scarves, rosettes, fewer hats; view only | BOOK3PRO | `b3/VIEW-CROWD65` | 2026-12-07 |
+| VIEW-LAMPS-ERA (B3 next #2): skyline street lamps by era (gas, electric, sodium) and optional per-ground lamp points; view only | BOOK3PRO | `b3/VIEW-LAMPS-ERA` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -33,7 +33,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2 | VIEW-LAMPS-ERA | skyline street lamps by era (gas, electric, sodium) and optional per-ground lamp points; view only | Sonnet | SkylineLamps javadoc; FUT-03 E-04 |
 | 3 | VIEW-SUBS | substitutes in the viewer (1965+): bench/dugout per side, the sub walks on and the replaced man off at a dead ball, caption; view only (MatchWatchView hook: ask WS, TAC65 lock) | Sonnet | START_1965 TAC65; MATCH_VIEWER_PLAN 3 rows 25/27 |
 | 4 | ENG-SIGHT-a | fog visibility and exhibition darkZone as optional ECS perception inputs at zero effect (seed-neutral, goldens unchanged); ENG-SIGHT-b turns them on later with bands | Opus | MATCH_VIEWER_PLAN 3 row 15; ATMOSPHERE 3.6; FUT-03 B-15 |
 | 5 | GALA-01 | daytime galas: core/era/occasions.json + validator, gate bonus and costs, 'Gala and display' on the arrange form, AI galas (own fork, shared cap); chance 0 keeps today's fixtures | Sonnet | MATCH_ERA_ATMOSPHERE 4.3/6 (S16/S17/S20) |
