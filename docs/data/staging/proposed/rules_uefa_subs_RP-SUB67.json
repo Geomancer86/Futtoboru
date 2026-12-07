@@ -9,8 +9,14 @@
       "count": 1,
       "conditions": "goalkeeper only (named substitute goalkeeper); said of the 1967 final (1966-67 season)",
       "sources": [
-        {"url": "https://en.wikipedia.org/wiki/John_Fallon_(footballer)", "quote": "At that time the only substitute permitted was for the goalkeeping position."},
-        {"url": "https://en.wikipedia.org/wiki/1967_European_Cup_final", "quote": "Substitute: Ferdinando Miniussi GK 12 (Inter); John Fallon GK 12 (Celtic) [lineup tables only, no rule text]"}
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Fallon_(footballer)",
+          "quote": "At that time the only substitute permitted was for the goalkeeping position."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1967_European_Cup_final",
+          "quote": "Substitute: Ferdinando Miniussi GK 12 (Inter); John Fallon GK 12 (Celtic) [lineup tables only, no rule text]"
+        }
       ],
       "confidence": "low: single prose source for the rule, plus lineup tables showing GK-only benches in 1966-67; the 1966 final lists no bench; no printed season of introduction"
     },
@@ -21,8 +27,14 @@
       "count": 2,
       "conditions": "not stated; conflicts with goalkeeper-only reading; a sister page of the same site says clubs were 'invited to nominate three subs (including a goalkeeper)', earliest surviving record 1967/68 (Malmo) and 'two of five' from 1969/70",
       "sources": [
-        {"url": "https://www.lfchistory.net/articles/29", "quote": "in European competitions in the 1967/68 season"},
-        {"url": "https://lfchistory.net/articles/4614", "quote": "Our earliest surviving record is from 1967/68"}
+        {
+          "url": "https://www.lfchistory.net/articles/29",
+          "quote": "in European competitions in the 1967/68 season"
+        },
+        {
+          "url": "https://lfchistory.net/articles/4614",
+          "quote": "Our earliest surviving record is from 1967/68"
+        }
       ],
       "confidence": "low: one site (two articles, not independent); a Liverpool record date, not a UEFA rule date"
     },

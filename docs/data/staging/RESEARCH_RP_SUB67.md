@@ -16,3 +16,8 @@ Cup Winners' Cup (1967, 1968 finals: no bench listed, no rule). Fairs Cup rule a
 ## Pages tried
 Wikipedia: Substitute (association football) (nothing on UEFA), 1967-68 European Cup (nothing), Inter-Cities Fairs Cup (nothing), 1965/66/67/68 European Cup finals, 1967 and 1968 CWC finals, 1968 Fairs Cup final, Costa Pereira, John Fallon; lfchistory 29 and 4614; nachspielzeiten.de (nothing).
 Dead: hibshistoricaltrust.org.uk (401), tapatalk Roon Ba forum (403).
+
+## Fold (RP-SUB67, 2026-12-07)
+- `incoming/RP-SUB67/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/rules_uefa_subs_RP-SUB67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
