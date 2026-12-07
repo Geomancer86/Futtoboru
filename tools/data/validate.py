@@ -3882,8 +3882,12 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
         sid = s["id"]
         w = f"{w} `{sid}`"
         for k in s:
-            if k not in ("id", "group", "labelKey", "default", "steps"):
+            if k not in ("id", "group", "labelKey", "default", "steps", "fromSeason"):
                 rep.error(w, f"unknown field `{k}`")
+        # TAC65-11: a setting shown on the sheet only from a season on (the full-backs' overlap, 1958)
+        if "fromSeason" in s and (not isinstance(s["fromSeason"], int) or isinstance(s["fromSeason"], bool)
+                                  or not 1850 <= s["fromSeason"] <= 2100):
+            rep.error(w, "`fromSeason` must be a season start year")
         if sid in settings:
             rep.error(w, "duplicate setting")
         settings.add(sid)
