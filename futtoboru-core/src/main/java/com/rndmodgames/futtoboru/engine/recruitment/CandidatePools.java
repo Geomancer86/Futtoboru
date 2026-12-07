@@ -377,12 +377,9 @@ public final class CandidatePools {
 
         // the man; ARG-POOL: born here in a community abroad, he takes the community's names and home language
         String heritage = !foreign && region.community() != null ? region.community() : born;
+        // RG-1b: the heritage country's pool for his birth decade (England's when it has none)
         Country nameCountry = DatabaseLoader.getInstance().getCountryByDataId(heritage);
-        if (nameCountry == null || DatabaseLoader.getInstance().getFirstNames(nameCountry).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(nameCountry).size() < 2) {
-            nameCountry = DatabaseLoader.getInstance().getCountryByDataId("england");
-        }
-        String[] name = NameGenerator.generateName(nameCountry, rng);
+        String[] name = NameGenerator.generateName(nameCountry, now.getYear() - age, rng);
         Person person = new Person();
         person.setName(name[0]);
         person.setLastname(name[1]);

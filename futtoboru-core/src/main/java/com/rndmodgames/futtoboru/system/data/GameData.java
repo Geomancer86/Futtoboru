@@ -201,6 +201,8 @@ public class GameData {
                 "meeting-place", "section-of", "works-team-of")));
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
+        // RG-1a: where a name pool's decade comes from (same list as tools/data/validate.py)
+        ENUMS.put("name_origin", new TreeSet<>(Arrays.asList("packs", "staging", "packs+staging")));
         // ECO-01: £sd or a decimal money (same list as tools/data/validate.py)
         ENUMS.put("currency_display", new TreeSet<>(Arrays.asList("sd", "decimal")));
         // ECO-02: an exchange rate's pivot, regime and market (same lists as tools/data/validate.py)
@@ -352,6 +354,11 @@ public class GameData {
         spec("occupation", "id", "str!", "name", "str!", "category", "enum:occupation_category!", "bonuses", "attrs!",
                 "notes", "str");
         spec("names", "country", "ref:country!", "firstNames", "strs!", "lastNames", "strs!");
+        // RG-1a (D75, REGENS.md §6.1): names/<country>.json from tools/data/build_name_pools.py; nothing reads it yet (RG-1b)
+        spec("name_pool", "country", "ref:country!", "generatedBy", "str!", "barRule", "str!", "decades",
+                "list:name_decade!", "barred", "strs!", "notes", "str");
+        spec("name_decade", "decade", "int!", "origin", "enum:name_origin!", "people", "int!", "firstNames",
+                "weights!", "lastNames", "weights!");
         // G-08: the bottom clubs seek re-election at the annual meeting (seasons starting in From..Until)
         spec("competition", "id", "str!", "name", "str!", "longName", "str", "type", "enum:competition_type!",
                 "sources", "strs!", "notes", "str", "reElectionPlaces", "int", "reElectionFrom", "int",
@@ -1767,6 +1774,13 @@ public class GameData {
                 }
             } else {
                 spec = PACK_FILES.get(f);
+                if (spec == null && parts.length == 2 && parts[0].equals("names") && parts[1].endsWith(".json")) {
+                    spec = new String[] { "name_pool", null }; // RG-1a: one record, its country = the file name
+                    String country = parts[1].substring(0, parts[1].length() - 5);
+                    if (!data.isArray() || data.size != 1 || !country.equals(data.child.getString("country", null))) {
+                        report.error(where, "expected one record whose country is `" + country + "`");
+                    }
+                }
                 if (spec == null && RETIRED_FILES.containsKey(f)) {
                     report.error(where, "retired data file: " + RETIRED_FILES.get(f));
                     continue;
@@ -2253,6 +2267,20 @@ public class GameData {
             expect(ok, v, where, "a list of month-days MM-DD");
             break;
         }
+        case "weights":
+            // RG-1a: an object name -> whole-number weight >= 1
+            if (!v.isObject() || v.child == null) {
+                expect(false, v, where, "a non-empty object of name -> weight");
+                break;
+            }
+            for (JsonValue a = v.child; a != null; a = a.next) {
+                if (a.name.trim().isEmpty()) {
+                    report.error(where, "empty name");
+                } else if (!a.isLong() || a.asLong() < 1) {
+                    report.error(where + "." + a.name, "expected a whole number >= 1");
+                }
+            }
+            break;
         case "attrs":
             if (!v.isObject()) {
                 expect(false, v, where, "an object of attribute numbers");

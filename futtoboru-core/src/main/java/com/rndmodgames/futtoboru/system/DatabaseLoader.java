@@ -126,6 +126,8 @@ public class DatabaseLoader {
     private Map<String, RegionModifier> regionModifiers = new LinkedHashMap<>(); // key: REGION_countryId
     private Map<Long, List<String>> firstNamesByCountry = new HashMap<>();
     private Map<Long, List<String>> lastNamesByCountry = new HashMap<>();
+    // RG-1b: core/names/<country>.json by country data id
+    private Map<String, com.rndmodgames.futtoboru.system.generators.NamePool> namePools = new HashMap<>();
 
     // number of squad places that are runtime copies of a person already in another squad
     private int personCopies;
@@ -531,6 +533,7 @@ public class DatabaseLoader {
         regionModifiers = new LinkedHashMap<>();
         firstNamesByCountry = new HashMap<>();
         lastNamesByCountry = new HashMap<>();
+        namePools = new HashMap<>();
         personCopies = 0;
         contractBands = new java.util.TreeMap<>();
         economies = new java.util.TreeMap<>();
@@ -600,6 +603,12 @@ public class DatabaseLoader {
             Country country = countriesByDataId.get(r.ref("country"));
             firstNamesByCountry.computeIfAbsent(country.getId(), k -> new ArrayList<>()).addAll(r.strs("firstNames"));
             lastNamesByCountry.computeIfAbsent(country.getId(), k -> new ArrayList<>()).addAll(r.strs("lastNames"));
+        }
+        for (DataRecord r : data.records("name_pool", null)) { // RG-1b
+            com.rndmodgames.futtoboru.system.generators.NamePool pool = com.rndmodgames.futtoboru.system.generators.NamePool.of(r);
+            if (!pool.isEmpty()) {
+                namePools.put(pool.getCountry(), pool);
+            }
         }
     }
 
@@ -2334,6 +2343,14 @@ public class DatabaseLoader {
     public List<String> getFirstNames(Country country) {
         List<String> names = country == null ? null : firstNamesByCountry.get(country.getId());
         return names == null ? Collections.emptyList() : names;
+    }
+
+    /**
+     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else England's, else null (no pools loaded).
+     */
+    public com.rndmodgames.futtoboru.system.generators.NamePool getNamePool(Country country) {
+        com.rndmodgames.futtoboru.system.generators.NamePool pool = country == null ? null : namePools.get(country.getDataId());
+        return pool != null ? pool : namePools.get("england");
     }
 
     /** @return the last names the generator uses for a country (empty when there are none) */
