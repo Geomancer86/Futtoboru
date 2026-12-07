@@ -402,7 +402,7 @@ LEAGUE_FIT = {
     "England Division 1": {"wage": 0.84, "balance": 1.0},
     "England Division 2": {"wage": 1.0, "balance": 0.26},
     "England Division 3": {"wage": 1.0, "balance": 0.20},
-    "England Division 4": {"wage": 1.0, "balance": 0.25},
+    "England Division 4": {"wage": 1.0, "balance": 0.22},  # REBUILD65: RP-30 capacities, Div 4 mean back under 25% of income
     "Scotland Division 1": {"wage": 1.0, "balance": 0.42},
     "Scotland Division 2": {"wage": 0.5, "balance": 0.08},
 }

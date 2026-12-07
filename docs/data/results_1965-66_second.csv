@@ -1,38 +1,38 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,small-heath,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,bristol-city,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,cardiff-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,crystal-palace,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,derby-county,5,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,ipswich-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-19,small-heath,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1966-04-22,small-heath,bristol-city,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-12-18,small-heath,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-11-06,small-heath,cardiff-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-01-08,small-heath,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-09-04,small-heath,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-11-20,small-heath,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-08-21,small-heath,crystal-palace,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1966-04-09,small-heath,derby-county,5,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-12-28,small-heath,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-05-03,small-heath,ipswich-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-09-08,small-heath,clapton-orient,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-12-04,small-heath,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,small-heath,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,rotherham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,small-heath,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bolton-wanderers,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-09,small-heath,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1966-02-26,small-heath,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-09-18,small-heath,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1966-02-05,small-heath,preston-north-end,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1966-05-17,small-heath,rotherham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-10-23,small-heath,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1966-04-11,small-heath,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
+1965-09-25,bolton-wanderers,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,bolton-wanderers,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bolton-wanderers,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bolton-wanderers,carlisle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-23,bolton-wanderers,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-05-04,bolton-wanderers,carlisle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,bolton-wanderers,charlton-athletic,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,coventry-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,crystal-palace,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bolton-wanderers,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-15,bolton-wanderers,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,bolton-wanderers,ipswich-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bolton-wanderers,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-20,bolton-wanderers,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,bolton-wanderers,middlesbrough,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -41,19 +41,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bolton-wanderers,rotherham-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,southampton,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bolton-wanderers,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bristol-city,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-27,bristol-city,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,bristol-city,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bristol-city,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bristol-city,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-25,bristol-city,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-03-12,bristol-city,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,bristol-city,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bristol-city,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-04,bristol-city,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,bristol-city,ipswich-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,clapton-orient,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bristol-city,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-05,bristol-city,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,bristol-city,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -62,19 +62,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bristol-city,rotherham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,southampton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bristol-city,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bury,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-16,bury,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,bury,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bury,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bury,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-29,bury,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-05-10,bury,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,bury,charlton-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,crystal-palace,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,derby-county,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bury,huddersfield-town,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-19,bury,huddersfield-town,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,bury,ipswich-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,bury,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-12,bury,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,bury,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,norwich-city,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -83,61 +83,61 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bury,rotherham-united,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,southampton,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,bury,wolverhampton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,carlisle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,ipswich-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,ardwick,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,norwich-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,plymouth-argyle,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,preston-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,rotherham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,southampton,3,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,cardiff-city,wolverhampton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,bristol-city,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,coventry-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,crystal-palace,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,ipswich-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,norwich-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,plymouth-argyle,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,rotherham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,carlisle-united,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,charlton-athletic,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-02,cardiff-city,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-03-05,cardiff-city,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-03-18,cardiff-city,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-08-21,cardiff-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-04-08,cardiff-city,carlisle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-11-10,cardiff-city,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-10-06,cardiff-city,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-04-30,cardiff-city,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-08-25,cardiff-city,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-11-27,cardiff-city,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-10-30,cardiff-city,ipswich-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-11-13,cardiff-city,clapton-orient,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-09-18,cardiff-city,ardwick,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-05-04,cardiff-city,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-05-10,cardiff-city,norwich-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-01-01,cardiff-city,plymouth-argyle,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-10-16,cardiff-city,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-12-11,cardiff-city,preston-north-end,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-02-26,cardiff-city,rotherham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-12-27,cardiff-city,southampton,3,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-09-04,cardiff-city,wolverhampton-wanderers,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-11-13,carlisle-united,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-10-30,carlisle-united,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-09-17,carlisle-united,bristol-city,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-12-27,carlisle-united,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-04-12,carlisle-united,cardiff-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-01-01,carlisle-united,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-03-18,carlisle-united,coventry-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-12-11,carlisle-united,crystal-palace,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-09-07,carlisle-united,derby-county,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-04-30,carlisle-united,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-04-02,carlisle-united,ipswich-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-04-15,carlisle-united,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-02-26,carlisle-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-03-08,carlisle-united,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-08-21,carlisle-united,norwich-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-10-16,carlisle-united,plymouth-argyle,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-01-15,carlisle-united,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-10-02,carlisle-united,preston-north-end,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-09-03,carlisle-united,rotherham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1965-08-31,carlisle-united,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-02-05,carlisle-united,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
+1966-02-19,charlton-athletic,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,charlton-athletic,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,bristol-city,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,charlton-athletic,cardiff-city,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,charlton-athletic,carlisle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-14,charlton-athletic,cardiff-city,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-10-09,charlton-athletic,carlisle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,charlton-athletic,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,charlton-athletic,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-25,charlton-athletic,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,charlton-athletic,ipswich-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,clapton-orient,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,charlton-athletic,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-05-13,charlton-athletic,ardwick,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,charlton-athletic,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -146,19 +146,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,charlton-athletic,rotherham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,southampton,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,charlton-athletic,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,coventry-city,small-heath,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-16,coventry-city,small-heath,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,coventry-city,bolton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,coventry-city,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,coventry-city,carlisle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-26,coventry-city,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-09-25,coventry-city,carlisle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,coventry-city,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,crystal-palace,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,coventry-city,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-11,coventry-city,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,coventry-city,ipswich-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,coventry-city,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-04,coventry-city,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,coventry-city,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,plymouth-argyle,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -167,19 +167,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,coventry-city,rotherham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,southampton,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,coventry-city,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,crystal-palace,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-29,crystal-palace,small-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,crystal-palace,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,crystal-palace,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,crystal-palace,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-04,crystal-palace,cardiff-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-05-07,crystal-palace,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,crystal-palace,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,crystal-palace,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-11,crystal-palace,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,crystal-palace,ipswich-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,crystal-palace,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-18,crystal-palace,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,crystal-palace,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,plymouth-argyle,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -188,19 +188,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,crystal-palace,rotherham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,crystal-palace,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,derby-county,small-heath,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-30,derby-county,small-heath,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,derby-county,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,bristol-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,derby-county,cardiff-city,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,derby-county,carlisle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-01,derby-county,cardiff-city,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-09-15,derby-county,carlisle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,derby-county,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,crystal-palace,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,derby-county,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-16,derby-county,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,derby-county,ipswich-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,clapton-orient,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,derby-county,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-19,derby-county,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,derby-county,middlesbrough,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,norwich-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,plymouth-argyle,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -209,40 +209,40 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,derby-county,rotherham-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,southampton,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,derby-county,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,coventry-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,ipswich-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,middlesbrough,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,plymouth-argyle,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,rotherham-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,huddersfield-town,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ipswich-town,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-15,huddersfield-town,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-09-07,huddersfield-town,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-02-19,huddersfield-town,bristol-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-11-06,huddersfield-town,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-04-23,huddersfield-town,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-12-04,huddersfield-town,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-03-19,huddersfield-town,charlton-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-05-07,huddersfield-town,coventry-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-02-26,huddersfield-town,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-11-20,huddersfield-town,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-08-24,huddersfield-town,ipswich-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-01-29,huddersfield-town,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-10-09,huddersfield-town,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-08-28,huddersfield-town,middlesbrough,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-04-09,huddersfield-town,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-10-02,huddersfield-town,plymouth-argyle,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-04-11,huddersfield-town,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-09-18,huddersfield-town,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-12-18,huddersfield-town,rotherham-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-01-08,huddersfield-town,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1965-10-23,huddersfield-town,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
+1966-03-26,ipswich-town,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,ipswich-town,bolton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,bury,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ipswich-town,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ipswich-town,carlisle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-09,ipswich-town,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-11-06,ipswich-town,carlisle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,ipswich-town,charlton-athletic,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,crystal-palace,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ipswich-town,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-31,ipswich-town,huddersfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,ipswich-town,clapton-orient,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ipswich-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-23,ipswich-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,ipswich-town,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,plymouth-argyle,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -251,19 +251,19 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,ipswich-town,rotherham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,southampton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,ipswich-town,wolverhampton-wanderers,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,clapton-orient,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-13,clapton-orient,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,clapton-orient,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,bristol-city,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,clapton-orient,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,clapton-orient,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-08,clapton-orient,cardiff-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-11-20,clapton-orient,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,clapton-orient,charlton-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,crystal-palace,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,clapton-orient,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-21,clapton-orient,huddersfield-town,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,clapton-orient,ipswich-town,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,clapton-orient,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-05-07,clapton-orient,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,clapton-orient,middlesbrough,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -272,41 +272,41 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,clapton-orient,rotherham-united,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,clapton-orient,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,cardiff-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,crystal-palace,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,ipswich-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,clapton-orient,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-1965-11-13,ardwick,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League date:https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
-,ardwick,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,rotherham-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,ardwick,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,middlesbrough,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-30,ardwick,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-04-16,ardwick,bolton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-08-28,ardwick,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-04-08,ardwick,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-03-12,ardwick,cardiff-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-09-11,ardwick,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-10-30,ardwick,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-02-19,ardwick,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-10-16,ardwick,crystal-palace,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-09-25,ardwick,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-01-01,ardwick,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season; https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-11-27,ardwick,ipswich-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-12-11,ardwick,clapton-orient,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-01-29,ardwick,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-10-27,ardwick,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-04-02,ardwick,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-11-13,ardwick,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League date:https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-01-15,ardwick,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-01-12,ardwick,rotherham-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-05-18,ardwick,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-08-25,ardwick,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1965-08-31,middlesbrough,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,middlesbrough,bolton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,bristol-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,middlesbrough,cardiff-city,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,middlesbrough,carlisle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-20,middlesbrough,cardiff-city,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-04-23,middlesbrough,carlisle-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,middlesbrough,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,crystal-palace,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,middlesbrough,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-05,middlesbrough,huddersfield-town,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,middlesbrough,ipswich-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,middlesbrough,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-21,middlesbrough,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,middlesbrough,norwich-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,portsmouth,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -314,20 +314,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,middlesbrough,rotherham-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,middlesbrough,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,norwich-city,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-01,norwich-city,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,norwich-city,bolton-wanderers,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,bristol-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,norwich-city,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,norwich-city,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-28,norwich-city,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-01-29,norwich-city,carlisle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,norwich-city,charlton-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,crystal-palace,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,norwich-city,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-30,norwich-city,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,norwich-city,ipswich-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,norwich-city,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-15,norwich-city,ardwick,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,norwich-city,middlesbrough,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,portsmouth,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -335,20 +335,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,norwich-city,rotherham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,southampton,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,norwich-city,wolverhampton-wanderers,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,plymouth-argyle,small-heath,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-11,plymouth-argyle,small-heath,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,plymouth-argyle,bolton-wanderers,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,bristol-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,plymouth-argyle,cardiff-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,plymouth-argyle,carlisle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-09,plymouth-argyle,cardiff-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-03-14,plymouth-argyle,carlisle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,plymouth-argyle,charlton-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,crystal-palace,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,plymouth-argyle,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-25,plymouth-argyle,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,plymouth-argyle,ipswich-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,clapton-orient,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,plymouth-argyle,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-06,plymouth-argyle,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,plymouth-argyle,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -356,20 +356,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,plymouth-argyle,rotherham-united,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,southampton,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,plymouth-argyle,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,portsmouth,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-12,portsmouth,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,portsmouth,bolton-wanderers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,bristol-city,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,portsmouth,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,portsmouth,carlisle-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-18,portsmouth,cardiff-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-10-23,portsmouth,carlisle-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,portsmouth,charlton-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,crystal-palace,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,portsmouth,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-06,portsmouth,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,portsmouth,ipswich-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,clapton-orient,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-1966-01-08,portsmouth,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League date:https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
+1966-01-08,portsmouth,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League date:https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,portsmouth,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,norwich-city,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,plymouth-argyle,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -377,20 +377,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,portsmouth,rotherham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,southampton,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,portsmouth,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,preston-north-end,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-28,preston-north-end,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,preston-north-end,bolton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,preston-north-end,cardiff-city,9,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,preston-north-end,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-05-07,preston-north-end,cardiff-city,9,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-04-25,preston-north-end,carlisle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,preston-north-end,charlton-athletic,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,coventry-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,crystal-palace,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,derby-county,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,preston-north-end,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-12,preston-north-end,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,preston-north-end,ipswich-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,clapton-orient,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,preston-north-end,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-23,preston-north-end,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,preston-north-end,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -398,20 +398,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,preston-north-end,rotherham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,southampton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,preston-north-end,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,rotherham-united,small-heath,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-11,rotherham-united,small-heath,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,rotherham-united,bolton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,bristol-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,rotherham-united,cardiff-city,6,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,rotherham-united,carlisle-united,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-11,rotherham-united,cardiff-city,6,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1966-05-12,rotherham-united,carlisle-united,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,rotherham-united,charlton-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,crystal-palace,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,derby-county,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,rotherham-united,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-16,rotherham-united,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,rotherham-united,ipswich-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,rotherham-united,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-05-04,rotherham-united,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,rotherham-united,middlesbrough,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -419,20 +419,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,rotherham-united,preston-north-end,6,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,rotherham-united,wolverhampton-wanderers,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,southampton,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-05,southampton,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,southampton,bolton-wanderers,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,bristol-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,bury,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,southampton,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,southampton,carlisle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-20,southampton,cardiff-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-08-25,southampton,carlisle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,southampton,charlton-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,coventry-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,derby-county,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,southampton,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-13,southampton,huddersfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,southampton,ipswich-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,clapton-orient,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,southampton,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-02,southampton,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,southampton,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,norwich-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,plymouth-argyle,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
@@ -440,20 +440,20 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,southampton,preston-north-end,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,rotherham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,southampton,wolverhampton-wanderers,9,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,wolverhampton-wanderers,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-12,wolverhampton-wanderers,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season
 ,wolverhampton-wanderers,bolton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,bristol-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,bury,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,wolverhampton-wanderers,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,wolverhampton-wanderers,carlisle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-19,wolverhampton-wanderers,cardiff-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season
+1965-08-28,wolverhampton-wanderers,carlisle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Carlisle_United_F.C._season
 ,wolverhampton-wanderers,charlton-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,crystal-palace,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,derby-county,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,wolverhampton-wanderers,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-15,wolverhampton-wanderers,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season
 ,wolverhampton-wanderers,ipswich-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,clapton-orient,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,wolverhampton-wanderers,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-30,wolverhampton-wanderers,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season
 ,wolverhampton-wanderers,middlesbrough,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,norwich-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,wolverhampton-wanderers,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League

@@ -683,38 +683,5 @@
     ],
     "confidence": "medium",
     "note": "Debut 9 Oct 1965. Glasgow Cup omitted."
-  },
-  {
-    "person": "roberto-ferreiro-1935",
-    "season": "1965-66",
-    "capsTo": null,
-    "capsAsOf": null,
-    "honours": [
-      {
-        "kind": "champion",
-        "competition": "argentine-primera-division",
-        "season": "1960"
-      },
-      {
-        "kind": "champion",
-        "competition": "argentine-primera-division",
-        "season": "1963"
-      },
-      {
-        "kind": "international-trophy",
-        "competition": "copa-libertadores",
-        "season": "1964"
-      },
-      {
-        "kind": "international-trophy",
-        "competition": "copa-libertadores",
-        "season": "1965"
-      }
-    ],
-    "source": [
-      "https://en.wikipedia.org/wiki/Roberto_Ferreiro"
-    ],
-    "confidence": "medium",
-    "note": "Infobox 18 caps 1962-66, undated, no list; left null (the 1966 World Cup squad table's 15 is also undated)."
   }
 ]

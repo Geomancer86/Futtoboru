@@ -28,6 +28,8 @@ def _state():
 def test_every_argentine_1965_club_has_20_men():
     clubs, squads, _p, _s = _state()
     assert len(clubs) == 80
+    assert fill_arg65.entrants(STG) == ["club-atletico-defensores-unidos", "pilar-1965"]  # ARG65-07b
+    clubs = clubs + fill_arg65.entrants(STG)
     short = {c: len((squads.get(c) or {}).get("players", [])) for c in clubs
              if len((squads.get(c) or {}).get("players", [])) < 20}
     assert not short, short

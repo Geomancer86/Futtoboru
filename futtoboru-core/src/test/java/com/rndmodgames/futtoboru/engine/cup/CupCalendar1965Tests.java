@@ -138,6 +138,72 @@ class CupCalendar1965Tests extends BaseTest {
         assertEquals(d(1966, 3, 23), cal.cupFinal());
     }
 
+    /** LC65-SF: the League Cup's bracket of 83 clubs as the game draws it, dated by the calendar (RP-37 anchors). */
+    private static List<Match> leagueCupBracket() {
+        SeasonCalendar cal = NationalCups.calendar(cup("football-league-cup"), 1965);
+        List<Long> clubs = new ArrayList<>();
+        for (long i = 1; i <= 83; i++) {
+            clubs.add(i);
+        }
+        CupBracketGenerator generator = new CupBracketGenerator(
+                new com.rndmodgames.futtoboru.system.data.IdAllocator(
+                        com.rndmodgames.futtoboru.system.data.IdAllocator.GAME_START),
+                com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(SEED));
+        List<Match> all = generator.generateCompleteBracket(clubs, 1L, 2L, cal::cupRoundDates);
+        CupBracketGenerator.applyTieDays(all, cal);
+        return all;
+    }
+
+    private static LocalDate dateOf(List<Match> all, int round, int position) {
+        for (Match m : all) {
+            if (m.getRound() == round && m.getBracketPosition() == position) {
+                return m.getMatchDateTime().toLocalDate();
+            }
+        }
+        throw new AssertionError("no tie R" + round + "M" + position);
+    }
+
+    @Test
+    void leagueCupSemiFinalLegsAreOnTheirSourcedDays() {
+        SeasonCalendar cal = NationalCups.calendar(cup("football-league-cup"), 1965);
+        List<Match> all = leagueCupBracket();
+        // RP-37 league_cup_SF_legs: first legs 1 Dec and 20 Dec, second legs 15 Dec and 2 Feb
+        LocalDate sf1 = dateOf(all, 6, 1);
+        LocalDate sf2 = dateOf(all, 6, 2);
+        assertEquals(d(1965, 12, 1), sf1, "semi-final 1, first leg");
+        assertEquals(d(1965, 12, 20), sf2, "semi-final 2, first leg");
+        assertEquals(d(1965, 12, 15), cal.secondLegOf(sf1), "semi-final 1, second leg");
+        assertEquals(d(1966, 2, 2), cal.secondLegOf(sf2), "semi-final 2, second leg");
+        // RP-37 league_cup_final_legs: 9 and 23 March 1966
+        LocalDate fin = dateOf(all, 7, 1);
+        assertEquals(d(1966, 3, 9), fin, "final, first leg");
+        assertEquals(d(1966, 3, 23), cal.secondLegOf(fin), "final, second leg");
+        assertTrue(cal.midweekRound(sf2), "20 Dec is a midweek tie day: its replay goes to the next free midweek");
+    }
+
+    @Test
+    void leagueCupAndFaCupRoundsLandOnTheSourcedDays() {
+        List<Match> all = leagueCupBracket();
+        // RP-37 league_cup_R2..R5 main dates (R1: the page's 1 Sep, placeholder)
+        assertEquals(d(1965, 9, 22), dateOf(all, 2, 1), "R2");
+        assertEquals(d(1965, 10, 13), dateOf(all, 3, 1), "R3");
+        assertEquals(d(1965, 11, 3), dateOf(all, 4, 1), "R4");
+        assertEquals(d(1965, 11, 17), dateOf(all, 5, 1), "R5");
+        SeasonCalendar fa = NationalCups.calendar(cup("fa-cup"), 1965);
+        // RP-37 fa_cup_R1..F Saturdays
+        assertEquals(List.of(d(1965, 11, 13), d(1965, 12, 4), d(1966, 1, 22), d(1966, 2, 12), d(1966, 3, 5),
+                d(1966, 3, 26), d(1966, 4, 23), d(1966, 5, 14)), fa.cupSaturdays(), "FA Cup rounds");
+        for (LocalDate day : fa.cupSaturdays()) {
+            assertEquals(DayOfWeek.SATURDAY, day.getDayOfWeek(), "Saturday: " + day);
+        }
+    }
+
+    @Test
+    void theLeagueKeepsTheSecondSemiFinalDaysFree() {
+        assertFalse(leagueDays.contains(d(1965, 12, 20)), "20 Dec");
+        assertFalse(leagueDays.contains(d(1966, 2, 2)), "2 Feb");
+    }
+
     @Test
     void scottishLeagueCupSectionsAndKnockout() {
         SeasonCalendar cal = NationalCups.calendar(cup("scottish-league-cup"), 1965);

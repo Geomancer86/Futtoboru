@@ -657,6 +657,30 @@ def narrow_to_country(season_rec: dict, country, squads: list, comps: dict) -> l
     return [sq for sq in squads if sq["club"] in clubs]
 
 
+def next_calendar_season(season: str, staging: Path, countries: list, comps: dict) -> dict | None:
+    """ARG65-07b: the next calendar year's staged season (1966 after 1965), narrowed to the pack's country, for a career
+    that rolls into it: its `countryCalendars` (the second season's opening day: Argentina 6 March 1966) and its editions
+    (the roll call's reference: Primera D 1966 takes two new affiliates). Rules and reference only: no squads, no results
+    (a later season's start state and real results are never read, D17). None when the year has no staged season."""
+    if not is_calendar(season):  # REBUILD65: a split season (1965-66) has no next calendar year to parse
+        return None
+    path = staging / "seasons" / str(int(season) + 1) / "season.json"
+    if not path.exists():
+        return None
+    rec = _read(path)
+    rec["countries"] = list(countries)
+    rec["countryCalendars"] = [c for c in rec.get("countryCalendars", []) if c.get("country") in countries]
+    rec["editions"] = [ed for ed in rec.get("editions", [])
+                       if (comps.get(str(ed.get("competition"))) or {}).get("country") in countries]
+    if isinstance(rec.get("countryTiers"), dict):
+        rec["countryTiers"] = {k: v for k, v in rec["countryTiers"].items() if k in countries}
+    rec["name"] = f"{int(season) + 1} ({', '.join(c.replace('-', ' ').title() for c in countries)})"
+    rec["description"] = (f"The {rec['id']} season in {', '.join(countries)}, the year after the {season} start (ARG65-07b): "
+                          f"its calendar and editions are the rules and reference a career that rolls into it uses; no "
+                          f"squads, and real results are never read (D17).")
+    return rec
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -667,6 +691,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
     kept_ids = _read(out / "ids.json")
+    prev_generated = {r["id"].lower() for r in _read(out / "people.json") or []  # REBUILD65: the pack's own fillers
+                      if isinstance(r, dict) and r.get("id") and r.get("generated")}
     # PROMO-91 (D31): a rebuilt follow-on pack keeps the records it already held (moved in from a later pack on its first
     # build, PACK-90): they are no longer in the later pack, so without this a rebuild lost them (Burton Swifts, Bury)
     prev, prev_text = {}, {}
@@ -696,11 +722,18 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     squads = _read(sdir / "squads.json") or []
     history = _read(sdir / "history.json")
     setup = {}
+    next_rec = None
     if only_country:
         ccomps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
         for p_ in earlier_packs(root, pack) + [core]:
             ccomps.update({r["id"]: r for r in _read(p_ / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
+        all_squads = squads
         squads = narrow_to_country(season_rec, only_country.split(","), squads, ccomps)
+        next_rec = next_calendar_season(season, staging, only_country.split(","), ccomps)
+        if next_rec is not None:  # ARG65-07b: the next year's entrants (no 1965 edition lists them) are in the world, in no league
+            entrants = {c for ed in next_rec["editions"] for c in ed.get("participants") or []}
+            have_rows = {sq["club"] for sq in squads}
+            squads += [sq for sq in all_squads if sq["club"] in entrants and sq["club"] not in have_rows]
         for fname in SETUP_FILES.get(season, []):  # one row per club, the files' fields merged
             if (staging / "proposed" / fname).exists():
                 for r in _read(staging / "proposed" / fname):
@@ -787,6 +820,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             need["club"].update(ed.get("participants") or [])
         for h in hist_recs[hs][1] or []:
             need["club"].update(h.get("clubs") or [])
+    if next_rec is not None:  # ARG65-07b: its editions' clubs and competitions are the pack's
+        for ed in next_rec["editions"]:
+            need["competition"].add(ed.get("competition"))
+            need["club"].update(ed.get("participants") or [])
     results = {s: season_results(s, root, {e["id"] for e in rec.get("editions", [])},
                                  {e["id"]: set(e.get("participants") or []) for e in rec.get("editions", [])})
                for s, rec in [*((hs, r[0]) for hs, r in hist_recs.items()), (season, season_rec)]}
@@ -820,7 +857,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             else:
                 missing.append(f"{kind} `{rid}`")
     if missing:
-        raise SystemExit("needed by the season but in neither a pack nor staging: " + ", ".join(missing))
+        raise SystemExit(f"{len(missing)} records needed by the season but in neither a pack nor staging "
+                         f"(first {min(len(missing), MISSING_SHOWN)}): " + ", ".join(missing[:MISSING_SHOWN]))
 
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []
@@ -832,6 +870,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     on_start = registered(squads, start)
     taken = other_packs_people(root, pack) | {r["id"] for r in added["person"]}
     taken |= {r.get("id") for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
+    # REBUILD65: a retired id (this pack's kept registry or any other pack's) is never drawn again for a generated man
+    for reg_ in [kept_ids] + [_read(p_ / "ids.json") for p_ in root.iterdir() if p_.is_dir() and p_.name != pack]:
+        if isinstance(reg_, dict):
+            taken |= set(((reg_.get("retired") or {}).get("person")) or [])
     # START-89b: a club's squad minimum is its contract band's `minimumSquad` (never below an eleven)
     contracts = _read(sdir / "contracts.json")
     if contracts is None:
@@ -1009,6 +1051,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         put(f"seasons/{hs}/season.json", hrec)
         if hhist is not None:
             put(f"seasons/{hs}/history.json", hhist)
+    if next_rec is not None:
+        put(f"seasons/{next_rec['id']}/season.json", next_rec)
     for s, recs in results.items():
         if recs:
             put(f"seasons/{s}/results.json", recs)
@@ -1018,7 +1062,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if era:
         put("era/events.json", era)
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
-                "seasons": sorted(hist_recs) + [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
+                "seasons": sorted(hist_recs) + [season] + ([next_rec["id"]] if next_rec else []), "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack
         manifest["name"] = ("England and Scotland 1965-66 (start season)" if "," in only_country
                             else f"{only_country.title()} {season} (start season)")
@@ -1058,9 +1102,127 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if pack not in [l.strip() for l in lines]:
         index.write_text("\n".join(lines + [pack]) + "\n", encoding="utf-8", newline="\n")
     numbered = assign_ids.assign(root, write=True, strict=False)
-    return {"clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
+    retired = retire_left_fillers(root, pack, staging, prev_generated)
+    return {"retired": len(retired), "clubs": len(clubs), "grounds": len(added["ground"]), "people": len(added["person"]),
             "generated": len(generated), "numbered": len(numbered), "history seasons": len(hist_recs),
             "results": sum(len(r) for r in results.values()), "era events": len(era), "dedupe keeps": len(keep)}
+
+
+def retire_left_fillers(root: Path, pack: str, staging: Path, prev_generated=frozenset()) -> list:
+    """REBUILD65 (D31): a generated filler (staged, or one the pack's last build made) the pack numbered that no squad needs any more (research put a real man in
+    his place) keeps his number and goes to the pack's `retired` list (ids.json is append-only, never deleted). A
+    sourced record that lost its place is not retired: the build fails and names it."""
+    s = validate.scan(root)
+    reg_path = root / pack / "ids.json"
+    reg = _read(reg_path)
+    if not isinstance(reg, dict):
+        return []
+    retired = validate.retired_entries(s)
+    gen = {r["id"].lower() for r in _read(staging / "people.json") or []
+           if isinstance(r, dict) and r.get("id") and r.get("generated")} | set(prev_generated)
+    out, sourced = [], []
+    for kind, table in (reg.get("ids") or {}).items():
+        for rid in table or {}:
+            low = rid.lower()
+            if kind not in validate.KINDS or low in s.ids[kind] or (kind, low) in retired:
+                continue
+            if validate.resolve(kind, rid, s.aliases, s.ids) is not None:
+                continue
+            (out if kind == "person" and low in gen else sourced).append((kind, rid))
+    if sourced:
+        raise SystemExit(f"build failed, nothing changed: {len(sourced)} numbered sourced records left the pack, first: "
+                         + ", ".join(f"{k} `{r}`" for k, r in sourced[:MISSING_SHOWN]))
+    if out:
+        for kind, rid in out:
+            lst = reg.setdefault("retired", {}).setdefault(kind, [])
+            if rid not in lst:
+                lst.append(rid)
+        for kind in reg["retired"]:
+            reg["retired"][kind] = sorted(reg["retired"][kind])
+        _write(reg_path, reg)
+    return out
+
+
+MISSING_SHOWN = 20
+
+
+def _ids_dropped(old_root: Path, new_root: Path) -> list:
+    """FIX-BUILD-ATOMIC: ids.json is append-only: every number a pack held (ids and retired) must still be there."""
+    lost = []
+    for p in sorted(old_root.iterdir()):
+        old = _read(p / "ids.json") if p.is_dir() else None
+        if not isinstance(old, dict):
+            continue
+        new = _read(new_root / p.name / "ids.json")
+        if not isinstance(new, dict):
+            lost.append(f"{p.name}/ids.json is gone")
+            continue
+        have_ids = new.get("ids") or {}
+        for kind, table in (old.get("ids") or {}).items():
+            for rid, n in (table or {}).items():
+                if (have_ids.get(kind) or {}).get(rid) != n:
+                    lost.append(f"{p.name} {kind} `{rid}` {n}")
+        for kind, lst in (old.get("retired") or {}).items():
+            for rid in (lst or []):
+                if rid not in ((new.get("retired") or {}).get(kind) or []):
+                    lost.append(f"{p.name} retired {kind} `{rid}`")
+    return lost
+
+
+def _same_tree(a: Path, b: Path) -> bool:
+    if a.is_file() or b.is_file():
+        return a.is_file() and b.is_file() and a.read_bytes() == b.read_bytes()
+    fa = {q.relative_to(a).as_posix() for q in a.rglob("*") if q.is_file()}
+    fb = {q.relative_to(b).as_posix() for q in b.rglob("*") if q.is_file()}
+    return fa == fb and all((a / f).read_bytes() == (b / f).read_bytes() for f in fa)
+
+
+def build_atomic(season: str, pack: str, root: Path, staging: Path, **kw) -> dict:
+    """FIX-BUILD-ATOMIC (D31): the whole build runs on a copy of the data root next to it (same drive); the real root is
+    touched only when the build, validate and the append-only ids check all pass, then each changed pack folder (and
+    index.txt) is swapped in by rename, the old one kept until its swap succeeded. Any failure leaves the root as it
+    was, removes the copy and raises SystemExit with the reason."""
+    work = root.parent / f".{root.name}.building"
+    old_dir = root.parent / f".{root.name}.old"
+    for d in (work, old_dir):
+        shutil.rmtree(d, ignore_errors=True)
+    shutil.copytree(root, work)
+    try:
+        try:
+            res = build(season, pack, work, staging, **kw)
+        except KeyError as e:
+            raise SystemExit(f"build failed, nothing changed: missing key {e}")
+        rep = validate.validate(work)
+        if rep.errors:
+            raise SystemExit(f"build failed, nothing changed: {len(rep.errors)} validate errors, first: "
+                             + "; ".join(rep.errors[:5]))
+        lost = _ids_dropped(root, work)
+        if lost:
+            raise SystemExit(f"build failed, nothing changed: ids.json would drop {len(lost)} numbers (append-only), "
+                             f"first: " + "; ".join(lost[:10]))
+        changed = [n for n in sorted({q.name for q in work.iterdir()} | {q.name for q in root.iterdir()})
+                   if not (work / n).exists() or not (root / n).exists()
+                   or not _same_tree(work / n, root / n)]
+        old_dir.mkdir()
+        done = []
+        try:
+            for name in changed:
+                if (root / name).exists():
+                    (root / name).rename(old_dir / name)
+                done.append(name)
+                if (work / name).exists():
+                    (work / name).rename(root / name)
+        except OSError:
+            for name in reversed(done):  # put every swapped entry back as it was
+                if (root / name).exists():
+                    shutil.rmtree(root / name) if (root / name).is_dir() else (root / name).unlink()
+                if (old_dir / name).exists():
+                    (old_dir / name).rename(root / name)
+            raise
+        return res
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+        shutil.rmtree(old_dir, ignore_errors=True)
 
 
 def number_block(taken: list, pack: str | None = None) -> tuple:
@@ -1135,7 +1297,7 @@ def main(argv=None) -> int:
         for e in rep.errors[:40]:
             print("ERROR", e)
         return 1 if rep.errors else 0
-    res = build(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
+    res = build_atomic(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
                 evidence=True if a.evidence else None, only_country=a.country, history=not a.no_history)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
     rep = validate.validate(a.root)

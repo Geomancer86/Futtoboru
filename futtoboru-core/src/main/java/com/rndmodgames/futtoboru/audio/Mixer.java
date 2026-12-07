@@ -34,7 +34,7 @@ public final class Mixer {
     private static final class Voice {
         final long id;
         final CueSpec cue;
-        final float volume;
+        float volume;
         final long endMs;
         float sent;
 
@@ -74,6 +74,8 @@ public final class Mixer {
     private final List<Voice> voices = new ArrayList<>();
     private final List<Duck> ducks = new ArrayList<>();
     private final Map<String, Long> lastStart = new LinkedHashMap<>();
+    /** SND-05: file path to its loaded handle (negative: missing). */
+    private final Map<String, Integer> loaded = new LinkedHashMap<>();
 
     /** A mixer that is always focused. */
     public Mixer(AudioBackend backend, LongSupplier clock) {
@@ -180,6 +182,21 @@ public final class Mixer {
         refresh();
     }
 
+    // ---- loading ---------------------------------------------------------------------------------------------
+
+    /**
+     * SND-05: loads a one-shot sample once per path (a later call, from the next match too, reuses the handle, so the
+     * device never holds two copies); negative when the file is missing, and a missing file is asked for only once.
+     */
+    public int load(String path) {
+        return loaded.computeIfAbsent(path, backend::load);
+    }
+
+    /** SND-07: opens a streamed loop (crowd beds) once per path, like {@link #load}; negative when missing. */
+    public int openStream(String path) {
+        return loaded.computeIfAbsent("stream:" + path, k -> backend.openStream(path));
+    }
+
     // ---- voices ----------------------------------------------------------------------------------------------
 
     /**
@@ -253,6 +270,22 @@ public final class Mixer {
             }
         }
         return best;
+    }
+
+    /** SND-07: changes a playing voice's own volume (0..1; a crowd bed following its layer gain). */
+    public void setVolume(long voiceId, float volume) {
+        float v = clamp(volume, 0f, 1f);
+        for (Voice voice : voices) {
+            if (voice.id == voiceId) {
+                voice.volume = v;
+                float out = output(voice.cue.bus(), v);
+                if (Math.abs(out - voice.sent) > VOLUME_EPSILON) {
+                    voice.sent = out;
+                    backend.setVolume(voice.id, out);
+                }
+                return;
+            }
+        }
     }
 
     public void stop(long voiceId) {

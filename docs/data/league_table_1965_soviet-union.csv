@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965,1,torpedo-moscow,32,22,7,3,55,21,51,champions (printed),SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,2,dynamo-kyiv,32,22,6,4,58,22,50,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,3,cska-moscow,32,14,10,8,38,24,38,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,4,dinamo-minsk,32,14,9,9,37,27,37,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,5,dynamo-moscow,32,11,14,7,38,24,36,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,6,dinamo-tbilisi,32,12,12,8,37,30,36,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,7,fc-ska-rostov-on-don,32,10,14,8,42,35,34,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,8,spartak-moscow,32,10,12,10,28,26,32,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,9,fc-zenit-saint-petersburg,32,10,12,10,32,32,32,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,10,fc-pakhtakor-tashkent,32,10,12,10,34,40,32,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,11,neftchi-baku,32,11,8,13,32,33,30,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,12,fc-shakhtar-donetsk,32,7,14,11,29,34,28,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,13,pfc-krylia-sovetov-samara,32,9,9,14,34,44,27,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,14,fc-chornomorets-odesa,32,9,8,15,35,43,26,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,15,lokomotiv-moscow,32,8,8,16,37,48,24,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,16,fc-torpedo-kutaisi,32,8,3,21,29,69,19,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League
+1965,17,ska-odessa-1965,32,3,6,23,22,65,12,,SRC:https://en.wikipedia.org/wiki/1965_Soviet_Top_League

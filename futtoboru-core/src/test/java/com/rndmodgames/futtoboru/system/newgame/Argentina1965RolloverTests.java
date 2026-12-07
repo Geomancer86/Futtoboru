@@ -37,8 +37,9 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * ARG65-07 (START_1965): a 1965 Argentine career run through the calendar-year end rolls every level into 1966: the
  * Primera grows 18 to 20 (Colon and Quilmes up from B, nobody down), B takes Almirante Brown from C, C General Mitre
  * from D; the 1966 fixtures are generated; the player's club stays in its level. The reference 1966 lists are test
- * code (D17: real 1966 results are never read; the staged 1966 editions are the reference). Primera D's two 1966
- * entrants (new affiliates, no club record in the pack yet) are not link moves and are left out of the comparison.
+ * code (D17: real 1966 results are never read; the staged 1966 editions are the reference). ARG65-07b: Primera D's two
+ * 1966 entrants (new affiliates, in the world from the start in no league, with a generated squad) join it, so D has 22;
+ * the Primera's 1966 fixtures open on 6 March (the 1966 calendar block).
  */
 @Tag("slow") // a 1965 Argentine world, ~10 s
 class Argentina1965RolloverTests extends BaseTest {
@@ -63,7 +64,9 @@ class Argentina1965RolloverTests extends BaseTest {
             "leandro-n-alem-1965", "fenix-buenos-aires-1965", "jj-urquiza-1965", "defensores-de-cambaceres-1965",
             "lujan-1965", "porteno-ac-1965", "deportivo-riestra", "brown-de-adrogue-1965", "arsenal-de-llavallol-1965",
             "barracas-central", "sportivo-palermo-villa-lynch-1965", "sacachispas-1965");
-    /** the staged 1966 Primera D without its two new affiliates (club-atletico-defensores-unidos, pilar-1965) */
+    /** the two new affiliates of the 1966 Primera D (ARG65-07b) */
+    private static final List<String> D_NEW_1966 = List.of("club-atletico-defensores-unidos", "pilar-1965");
+    /** the staged 1966 Primera D without its two new affiliates */
     private static final List<String> D_1966_IN_PACK = List.of("9-de-julio-merlo-1965", "club-atletico-acassuso",
             "atlas-buenos-aires-1965", "central-argentino-san-martin-1965", "centro-espanol-villa-sarmiento-1965",
             "defensores-de-almagro-1965", "defensores-de-corrientes-1965", "deportivo-paraguayo-1965",
@@ -86,6 +89,8 @@ class Argentina1965RolloverTests extends BaseTest {
     static Map<String, Set<String>> after = new LinkedHashMap<>();
     static Map<String, Integer> fixtures1966 = new LinkedHashMap<>();
     static Map<String, String> lastEdition = new LinkedHashMap<>();
+    static LocalDateTime primeraOpening1966;
+    static Map<String, Integer> newcomerMen = new LinkedHashMap<>();
     static String managed;
     static String managedLeague;
 
@@ -161,6 +166,14 @@ class Argentina1965RolloverTests extends BaseTest {
                 }
             }
             fixtures1966.put(division, seen.size());
+            if (division.equals("argentine-primera-division")) {
+                primeraOpening1966 = seen.stream().map(Match::getMatchDateTime).min(LocalDateTime::compareTo).orElse(null);
+            }
+            for (Club c : l.getLeagueClubs()) {
+                if (D_NEW_1966.contains(c.getDataId())) {
+                    newcomerMen.put(c.getDataId(), c.getPlayers().size());
+                }
+            }
             if (l.getLeagueClubs().stream().anyMatch(c -> c.getDataId().equals(managed))) {
                 managedLeague = division;
             }
@@ -196,8 +209,10 @@ class Argentina1965RolloverTests extends BaseTest {
         assertEquals(22, after.get("argentine-primera-b").size());
         assertEquals(new HashSet<>(C_1966), after.get("argentine-primera-c"));
         assertEquals(18, after.get("argentine-primera-c").size());
-        assertEquals(new HashSet<>(D_1966_IN_PACK), after.get("argentine-primera-d"));
-        assertEquals(20, after.get("argentine-primera-d").size());
+        Set<String> d1966 = new HashSet<>(D_1966_IN_PACK);
+        d1966.addAll(D_NEW_1966);
+        assertEquals(d1966, after.get("argentine-primera-d"));
+        assertEquals(22, after.get("argentine-primera-d").size());
     }
 
     @Test
@@ -209,7 +224,21 @@ class Argentina1965RolloverTests extends BaseTest {
             all.addAll(s);
         }
         assertEquals(total, all.size());
-        assertEquals(80, total, "80 clubs: the two Primera D entrants of 1966 are not in the pack");
+        assertEquals(82, total, "82 clubs: the 80 of 1965 and the two new Primera D affiliates of 1966");
+    }
+
+    @Test
+    void theNewAffiliatesPlayWithAGeneratedSquad() {
+        assertEquals(2, newcomerMen.size(), "both are in Primera D: " + newcomerMen);
+        for (Map.Entry<String, Integer> e : newcomerMen.entrySet()) {
+            assertTrue(e.getValue() >= 18, e.getKey() + " has its squad: " + e.getValue());
+        }
+    }
+
+    @Test
+    void thePrimera1966OpensOnSixMarch() {
+        assertNotNull(primeraOpening1966);
+        assertEquals(java.time.LocalDate.of(1966, 3, 6), primeraOpening1966.toLocalDate());
     }
 
     @Test

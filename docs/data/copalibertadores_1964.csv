@@ -1,0 +1,27 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+PR,1964-04-03,deportivo-italia-caracas,esporte-clube-bahia,0,0,,Caracas,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+PR,1964-04-08,esporte-clube-bahia,deportivo-italia-caracas,1,2,,Caracas,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G1,1964-04-12,aurora-cochabamba,cerro-porteno,2,2,,Cochabamba,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G1,1964-04-19,nacional-uruguay,aurora-cochabamba,2,0,,Montevideo,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G1,1964-04-26,cerro-porteno,nacional-uruguay,2,2,,Asuncion,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G1,1964-05-03,aurora-cochabamba,nacional-uruguay,0,3,,Cochabamba,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G1,1964-05-10,nacional-uruguay,cerro-porteno,2,0,,Montevideo,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G1,1964-05-17,cerro-porteno,aurora-cochabamba,7,0,,Asuncion,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G2,1964-05-07,millonarios,alianza-lima,3,2,,Bogota,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G2,1964-05-31,club-atletico-independiente,alianza-lima,4,0,,Avellaneda,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G2,1964-06-04,alianza-lima,club-atletico-independiente,2,2,,Avellaneda,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G2,1964-06-07,club-atletico-independiente,millonarios,5,1,,Avellaneda,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G2,1964-06-28,alianza-lima,millonarios,1,2,,Bogota,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G2,1964-07-08,millonarios,club-atletico-independiente,,,,,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G3,1964-05-03,barcelona-sc,deportivo-italia-caracas,0,1,,Guayaquil,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G3,1964-05-05,colo-colo,deportivo-italia-caracas,4,0,,Santiago,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G3,1964-05-13,barcelona-sc,colo-colo,2,3,,Guayaquil,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G3,1964-05-17,deportivo-italia-caracas,colo-colo,1,2,,Caracas,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G3,1964-05-24,deportivo-italia-caracas,barcelona-sc,0,3,,Caracas,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+G3,1964-05-28,colo-colo,barcelona-sc,0,4,,Santiago,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+SF-A,1964-07-15,santos-futebol-clube,club-atletico-independiente,2,3,,Rio de Janeiro,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+SF-A,1964-07-22,club-atletico-independiente,santos-futebol-clube,2,1,,Avellaneda,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+SF-B,1964-07-15,colo-colo,nacional-uruguay,2,4,,Santiago,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+SF-B,1964-08-01,nacional-uruguay,colo-colo,4,2,,Montevideo,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+F,1964-08-06,nacional-uruguay,club-atletico-independiente,0,0,60000,Montevideo,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html
+F,1964-08-12,club-atletico-independiente,nacional-uruguay,1,0,80000,Avellaneda,https://en.wikipedia.org/wiki/1964_Copa_Libertadores;https://www.rsssf.org/sacups/copa64.html

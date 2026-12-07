@@ -9,6 +9,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| RG-5 / RG-6 / RG-7 / RG-8 (regen lane, D75) (research PM slots) | WORKSTATION | `ws/RG-5`, `ws/RG-6`, `ws/RG-7`, `ws/RG-8` | 2026-12-07 |
+| RG-4 (regen profile extraction, D75 standing regen lane; research slot reassigned while 1965 research sits at the Wikipedia ceiling) (research PM slot) | WORKSTATION | `ws/RG-4` | 2026-12-07 |
+| FIX-CARRYOVER (develop red: CarryOverFlowTest 1889 carry-on 'only the save's men', D31, Opus) (research PM slot) | WORKSTATION | `ws/FIX-CARRYOVER` | 2026-12-07 |
+| FIX-SETTINGS-960 (Settings 8 px sideways scroll at 960x540, root fix) (research PM slot) | WORKSTATION | `ws/FIX-SETTINGS-960` | 2026-12-07 |
+| TAC65-12 (CAL-65 advisory report) / PEN-WHISTLE (penalty award whistle, ECS) (research PM slots) | WORKSTATION | `ws/TAC65-12`, `ws/PEN-WHISTLE` | 2026-12-07 |
+| FIX-BUILD-ATOMIC (build_start_pack builds into temp, swaps on success) / REBUILD65 (season-1965-66 from current staging) (research PM slots); SND-07 (crowd playback, WS) | WORKSTATION | `ws/FIX-BUILD-ATOMIC`, `ws/REBUILD65`, `ws/SND-07` | 2026-12-07 |
 | SND-05 (match sound wiring in MatchWatchView, on SND-09/10/06/04b) | WORKSTATION | `ws/SND-05` | 2026-12-07 |
 | LC65-SF (League Cup semi-final legs on separate days) / CONT-SRC (UEFA 1965 subs rule + Fairs/Mitropa organisers, sourced) (research PM slots) | WORKSTATION | `ws/LC65-SF`, `ws/CONT-SRC` | 2026-12-07 |
 | SND-11 (instant-result ticker sounds, on SND-08/06/10) | WORKSTATION | `ws/SND-11` | 2026-12-07 |

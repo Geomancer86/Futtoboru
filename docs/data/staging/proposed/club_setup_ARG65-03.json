@@ -2732,5 +2732,73 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-defensores-unidos",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "jose-fogel-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "juan-chiesa-1900",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-defensores-unidos-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 812000,
+    "wageBill": 3047000,
+    "socios": 2000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "pilar-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "juan-pizarro-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "celestino-arrieta-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "pilar-1965-ground",
+    "capacity": 5000,
+    "floodlights": false,
+    "balance": 764000,
+    "wageBill": 2865000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
   }
 ]

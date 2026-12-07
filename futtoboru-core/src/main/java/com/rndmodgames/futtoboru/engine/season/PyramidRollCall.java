@@ -14,7 +14,10 @@ import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
  * ARG65-07 (START_1965): the year-end moves of a pyramid whose sourced links promote without relegating (Argentina
@@ -122,6 +125,40 @@ public final class PyramidRollCall {
     }
 
     /**
+     * ARG65-07b (FIX-LEAGUE-ENTRY for a pyramid): the clubs the season's sourced edition of this league lists that the
+     * game's world holds and no league of it lists: new affiliates (Primera D 1966: Defensores Unidos, Pilar), in the
+     * world from the start in no league. The links move clubs between levels; they never bring a club from outside.
+     *
+     * @return the clubs, in the edition's order; empty when the season has no edition of the league
+     */
+    static List<Club> newAffiliates(SaveGame save, League league, int startYear) {
+        List<Club> out = new ArrayList<>();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        if (data == null || league.getDataId() == null || league.getCountryDataId() == null) {
+            return out;
+        }
+        DataRecord season = data.get(GameData.SEASON, SeasonCalendar.forSeason(startYear, league.getCountryDataId()).label());
+        if (season == null) {
+            return out;
+        }
+        for (DataRecord e : season.children()) {
+            if (!league.getDataId().equals(e.ref("competition"))) {
+                continue;
+            }
+            for (String id : new LinkedHashSet<>(e.refs("participants"))) {
+                Club record = db.getClubByDataId(id);
+                Club club = record != null ? save.getClubById(record.getId()) : null;
+                if (club != null && Leagues.all(save).stream().noneMatch(l -> Leagues.lists(l, club))) {
+                    out.add(club);
+                }
+            }
+            break;
+        }
+        return out;
+    }
+
+    /**
      * Sets the league's members to the pyramid's moves after the season that ended. The player's club stays where it
      * is; clubs that leave stay in the world, those that arrive join (they were built with their league).
      *
@@ -135,6 +172,12 @@ public final class PyramidRollCall {
         List<Long> target = members(save, league, startYear).get(Leagues.levelOf(save, league));
         if (target == null) {
             return joined;
+        }
+        target = new ArrayList<>(target);
+        for (Club club : newAffiliates(save, league, startYear)) { // ARG65-07b: the season's edition lists them (Primera D 1966)
+            if (!target.contains(club.getId())) {
+                target.add(club.getId());
+            }
         }
         Club own = save.getCurrentClub();
         for (Club club : new ArrayList<>(league.getLeagueClubs() != null ? league.getLeagueClubs() : List.<Club>of())) {

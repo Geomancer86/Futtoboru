@@ -886,6 +886,767 @@
         "https://pt.wikipedia.org/wiki/Campeonato_Portugu%C3%AAs_de_Futebol_-_II_Divis%C3%A3o"
       ],
       "notes": "RP-19c: 28 clubs in two first-phase zones of 14 (the first 14 listed are zone Norte, the last 14 zone Sul, in the order the roster prints them); participants only, no tables or results read."
+    },
+    {
+      "id": "coppa-italia-1965-66",
+      "competition": "coppa-italia",
+      "name": "1965-66 Coppa Italia",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coppa_Italia",
+        "https://it.wikipedia.org/wiki/Coppa_Italia_1965-1966"
+      ],
+      "notes": "RP-22a: first round to final in coppaitalia_1965-66.csv (38 matches, 37 ties: the Varese-Vicenza third-round tie was declared void and replayed). Final Fiorentina 2-1 Catanzaro after extra time, 19 May 1966, Stadio Olimpico, Rome; no attendance printed. The it page prints dates and venues; the en page prints none except the final.",
+      "participants": [
+        "us-alessandria",
+        "lazio",
+        "mantova-1911",
+        "brescia-calcio",
+        "us-catanzaro-1929",
+        "messina-1965",
+        "genoa-cfc",
+        "acf-fiorentina",
+        "vicenza-calcio",
+        "calcio-padova",
+        "us-livorno",
+        "as-roma",
+        "verona-1965",
+        "atalanta-bc",
+        "lecco-1965",
+        "varese-1965",
+        "modena-fc",
+        "bologna-fc-1909",
+        "ac-monza",
+        "pro-patria-1965",
+        "novara-calcio",
+        "cagliari-calcio",
+        "potenza-1965",
+        "calcio-foggia-1920",
+        "pisa-sc",
+        "spal-ferrara",
+        "ac-reggiana-1919",
+        "palermo-fc",
+        "reggina-1914",
+        "catania-fc",
+        "trani-1965",
+        "ssc-napoli",
+        "venezia-1965",
+        "uc-sampdoria",
+        "ac-milan",
+        "torino-fc",
+        "internazionale-milano",
+        "juventus"
+      ]
+    },
+    {
+      "id": "copa-del-generalisimo-1965-66",
+      "competition": "copa-del-generalisimo",
+      "name": "1966 Copa del Generalisimo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_del_Generalis%C3%ADmo",
+        "https://en.wikipedia.org/wiki/1966_Copa_del_Generalis%C3%ADmo_Final"
+      ],
+      "notes": "RP-22a: round of 32 to final in copadelrey_1965-66.csv (the first round, Segunda Division clubs only, is not staged); legs and tiebreakers as separate rows. Final Real Zaragoza 2-0 Athletic Bilbao, 29 May 1966, Santiago Bernabeu, 95,000. The page prints no dates or leg venues except the final.",
+      "participants": [
+        "calvo-sotelo-1965",
+        "real-zaragoza",
+        "condal-1965",
+        "athletic-club",
+        "cordoba-cf",
+        "lerida-1965",
+        "rcd-espanyol",
+        "rc-celta-de-vigo",
+        "hercules-cf",
+        "ud-las-palmas",
+        "indauchu-1965",
+        "elche-cf",
+        "langreo-1965",
+        "valencia-cf",
+        "mestalla-1965",
+        "athletic-club-de-madrid",
+        "ca-osasuna",
+        "malaga-cf",
+        "real-oviedo",
+        "real-betis",
+        "pontevedra-1965",
+        "deportivo-la-coruna",
+        "madrid-fc",
+        "real-gijon-1965",
+        "rcd-mallorca",
+        "real-sociedad",
+        "ce-sabadell",
+        "cd-europa",
+        "real-santander-1965",
+        "fc-barcelona",
+        "sevilla-fc",
+        "real-valladolid"
+      ]
+    },
+    {
+      "id": "coupe-de-france-1965-66",
+      "competition": "coupe-de-france",
+      "name": "1965-66 Coupe de France",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France",
+        "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966"
+      ],
+      "notes": "RP-22a: round of 64 to final in coupedefrance_1965-66.csv (72 rows). Final Strasbourg 1-0 Nantes, 22 May 1966, Parc des Princes, 36,285. Dates are printed only for the semi-finals (29 April 1966) and the final.",
+      "participants": [
+        "as-aix-1965",
+        "cuiseaux-1965",
+        "as-mutzig-1965",
+        "stade-francais",
+        "fc-nantes",
+        "stade-lavallois",
+        "ogc-nice",
+        "as-monaco-fc",
+        "nimes-olympique",
+        "ssmc-miramas-1965",
+        "chamois-niortais-1965",
+        "as-beziers-1965",
+        "racing-club-de-france",
+        "ac-cambrai-1965",
+        "stade-de-reims",
+        "as-strasbourg-1965",
+        "stade-briochin-1965",
+        "uck-vannes-1965",
+        "red-star-fc",
+        "montpellier-hsc",
+        "sochaux",
+        "grenoble-foot-38",
+        "rc-strasbourg",
+        "saint-etienne",
+        "sporting-toulon-var",
+        "as-decize-1965",
+        "toulouse-fc-1937",
+        "sc-angouleme-1965",
+        "us-valenciennes-anzin",
+        "ca-mantes-la-ville-1965",
+        "olympique-de-marseille",
+        "girondins-de-bordeaux",
+        "olympique-lyonnais",
+        "aaj-blois-1965",
+        "rc-vichy-1965",
+        "rc-agde-1965",
+        "olympique-avignonnais-1965",
+        "gfc-ajaccio-1965",
+        "as-cannes",
+        "us-marignane-1965",
+        "as-cherbourg-1965",
+        "us-boulogne",
+        "ac-ajaccio",
+        "cs-sedan-ardennes",
+        "fc-gueugnon-1965",
+        "entente-chaumont-1965",
+        "lille-osc",
+        "rc-lens",
+        "limoges-fc-1965",
+        "fc-rouen-1965",
+        "bastia",
+        "us-cazeres-1965",
+        "angers-sco",
+        "lb-chateauroux",
+        "as-aulnoye-1965",
+        "us-quevilly",
+        "rcfc-besancon-1965",
+        "fc-mulhouse",
+        "stade-rennais-fc",
+        "rc-calais-1965",
+        "us-forbach-1965",
+        "co-saint-dizier-1965",
+        "usl-dunkerque",
+        "as-beauvais-marissel-1965"
+      ]
+    },
+    {
+      "id": "european-cup-1965-66",
+      "competition": "european-cup",
+      "name": "1965-66 European Cup",
+      "participants": [
+        "apoel-nicosia",
+        "boldklubben-1909-1965",
+        "derry-city",
+        "dinamo-bucuresti",
+        "djurgardens-if",
+        "drumcondra",
+        "fc-nantes",
+        "fc-vorwaerts-frankfurt",
+        "fenerbahce-sk",
+        "ferencvarosi-tc",
+        "feyenoord",
+        "gornik-zabrze",
+        "hjk-helsinki",
+        "internazionale-milano",
+        "kf-tirana",
+        "kilmarnock",
+        "knattspyrnudeild-keflavik",
+        "lask",
+        "lausanne-sports",
+        "levski-sofia",
+        "lyn-fotball",
+        "madrid-fc",
+        "newton-heath",
+        "panathinaikos",
+        "partizan-belgrade",
+        "rsc-anderlecht",
+        "sliema-wanderers",
+        "sparta-prague",
+        "sport-lisboa-e-benfica",
+        "stade-dudelange-1965",
+        "werder-bremen"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+        "https://www.rsssf.org/ec/ec196566det.html"
+      ],
+      "notes": "RP-26a: 31 clubs, 58 match rows in europeancup_1965-66.csv (preliminary round PR 15 ties, first round R1 8 ties, QF 4, SF 2, final). Real Madrid winners (2-1 Partizan, 11 May 1966, Heysel Stadium). Mappings by continuous club: Real Madrid = madrid-fc, Manchester United = newton-heath, Internazionale = internazionale-milano, 17 Nëntori Tirana = kf-tirana (name 1949-91), Vorwärts Berlin = fc-vorwaerts-frankfurt (moved 1971), Benfica, Lausanne-Sports, etc. one-to-one. Anderlecht v Derry City second leg forfeited (no row)."
+    },
+    {
+      "id": "cup-winners-cup-1965-66",
+      "competition": "cup-winners-cup",
+      "name": "1965-66 Cup Winners' Cup",
+      "participants": [
+        "aarhus-gymnastikforening",
+        "athletic-club-de-madrid",
+        "borussia-dortmund",
+        "budapest-honved",
+        "ca-spora-luxembourg",
+        "cardiff-city",
+        "celtic",
+        "coleraine",
+        "cska-sofia",
+        "dinamo-zagreb",
+        "dukla-prague",
+        "dynamo-kyiv",
+        "fc-sion",
+        "fc-universitatea-cluj",
+        "floriana-fc",
+        "galatasaray-sk",
+        "go-ahead-deventer",
+        "juventus",
+        "kr-reykjavik",
+        "limerick-fc",
+        "liverpool",
+        "magdeburg",
+        "olympiacos-fc",
+        "omonia-nicosia",
+        "reipas-lahti-1965",
+        "rosenborg-bk",
+        "sc-wiener-neustadt-1965",
+        "stade-rennais-fc",
+        "standard-liege",
+        "vitoria-futebol-clube-setubal",
+        "west-ham-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+        "https://www.rsssf.org/ec/ec196566.html"
+      ],
+      "notes": "RP-26a: 31 clubs staged (Czarni Żagań, printed by Wikipedia as West Ham's walkover opponent, has no id and no row). 59 match rows in cupwinnerscup_1965-66.csv (R1 15 ties, R2 8, QF 4, SF 2, final). Borussia Dortmund winners (2-1 a.e.t. Liverpool, 5 May 1966, Hampden Park). Mappings by continuous club: Atlético Madrid = athletic-club-de-madrid, Știința Cluj = fc-universitatea-cluj, CSKA Cherveno Zname = cska-sofia, Go Ahead Eagles = go-ahead-deventer, Honvéd, Dynamo Kiev, Rennes (stade-rennais-fc as the staged 1965-66 French edition)."
+    },
+    {
+      "id": "fairs-cup-1965-66",
+      "competition": "fairs-cup",
+      "name": "1965-66 Inter-Cities Fairs Cup",
+      "participants": [
+        "1-fc-koeln",
+        "1-fc-lokomotive-leipzig",
+        "1-fc-nuernberg",
+        "ac-milan",
+        "acf-fiorentina",
+        "aik",
+        "antwerp-fc",
+        "aris-thessaloniki",
+        "as-roma",
+        "b1903-1965",
+        "chelsea",
+        "cuf-barreiro-1965",
+        "daring-club-de-bruxelles",
+        "dos-1965",
+        "dunfermline-athletic",
+        "everton",
+        "fc-barcelona",
+        "fc-basel",
+        "fc-brasov-1936",
+        "fc-zbrojovka-brno",
+        "futebol-clube-do-porto",
+        "girondins-de-bordeaux",
+        "glentoran",
+        "goztepe-sk",
+        "hannover-96",
+        "heart-of-midlothian",
+        "hibernian",
+        "leeds-united",
+        "malmo-ff",
+        "nk-zagreb",
+        "paok-thessaloniki",
+        "pfc-lokomotiv-plovdiv",
+        "rc-strasbourg",
+        "rcd-espanyol",
+        "real-zaragoza",
+        "red-star-belgrade",
+        "rfc-liege",
+        "servette-fc",
+        "shamrock-rovers",
+        "sporting-clube-de-portugal",
+        "stade-francais",
+        "torino-fc",
+        "tsv-1860-muenchen",
+        "ujpest-fc",
+        "us-luxembourg-1965",
+        "valencia-cf",
+        "valerenga-fotball",
+        "wiener-sport-club"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+        "https://www.rsssf.org/ec/ec196566.html"
+      ],
+      "notes": "RP-26a: 48 clubs staged. fairscup_1965-66.csv: every tie both legs, play-offs and semi-final replays as separate rows (round suffix -PO). FC Barcelona winners (4-3 on aggregate over Real Zaragoza, 14 and 21 September 1966). Mappings by continuous club: Royal Antwerp = antwerp-fc, Spartak Brno = fc-zbrojovka-brno (Spartak ZJŠ Brno), SC Leipzig = 1-fc-lokomotive-leipzig, Steagul Roșu Brașov = fc-brasov-1936, Újpesti Dózsa = ujpest-fc, RFC Liégeois = rfc-liege."
+    },
+    {
+      "id": "bundesliga-1965-66",
+      "competition": "bundesliga",
+      "name": "1965-66 Bundesliga",
+      "participants": [
+        "tsv-1860-muenchen",
+        "borussia-dortmund",
+        "fc-bayern-muenchen",
+        "werder-bremen",
+        "1-fc-koeln",
+        "1-fc-nuernberg",
+        "eintracht-frankfurt",
+        "msv-duisburg",
+        "hamburger-sv",
+        "eintracht-braunschweig",
+        "vfb-stuttgart",
+        "hannover-96",
+        "borussia-monchengladbach",
+        "fc-schalke-04",
+        "1-fc-kaiserslautern",
+        "karlsruher-sc",
+        "borussia-neunkirchen-1965",
+        "tasmania-berlin-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga",
+        "https://www.rsssf.org/tablesd/duit66.html"
+      ]
+    },
+    {
+      "id": "irish-league-1965-66",
+      "competition": "irish-league",
+      "name": "1965-66 Irish League",
+      "participants": [
+        "linfield",
+        "derry-city",
+        "glentoran",
+        "ballymena-united-fc",
+        "glenavon",
+        "coleraine",
+        "crusaders-fc",
+        "portadown",
+        "distillery",
+        "ards",
+        "bangor-ni",
+        "cliftonville"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965-66_ireland.csv), no results."
+    },
+    {
+      "id": "league-of-ireland-1965-66",
+      "competition": "league-of-ireland",
+      "name": "1965-66 League of Ireland",
+      "participants": [
+        "waterford-fc",
+        "shamrock-rovers",
+        "bohemians",
+        "shelbourne",
+        "sligo-rovers-fc",
+        "limerick-fc",
+        "drumcondra",
+        "dundalk-gnr",
+        "st-patricks-athletic-fc",
+        "cork-hibernians",
+        "cork-celtic",
+        "drogheda-fc-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965-66_republic-of-ireland.csv), no results."
+    },
+    {
+      "id": "belgian-first-division-1965-66",
+      "competition": "belgian-first-division",
+      "name": "1965-66 Belgian First Division",
+      "participants": [
+        "rsc-anderlecht",
+        "sint-truidense-vv",
+        "standard-liege",
+        "beerschot-ac",
+        "club-brugge",
+        "kv-mechelen",
+        "kaa-gent",
+        "tilleur-fc",
+        "rfc-liege",
+        "antwerp-fc",
+        "lierse-sk",
+        "racing-white-1965",
+        "daring-club-de-bruxelles",
+        "beringen-fc-1965",
+        "berchem-sport",
+        "cercle-brugge"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+      ],
+      "notes": "RP-24a: 16 clubs, final table only (league_table_1965-66_belgium.csv), no results."
+    },
+    {
+      "id": "austrian-nationalliga-1965-66",
+      "competition": "austrian-nationalliga",
+      "name": "1965-66 Austrian Nationalliga",
+      "participants": [
+        "sk-admira-wien",
+        "sk-rapid-wien",
+        "fk-austria-wien",
+        "wiener-sport-club",
+        "sk-austria-klagenfurt-1965",
+        "first-vienna-fc",
+        "lask",
+        "wacker-innsbruck-1965",
+        "schwechater-sc-1965",
+        "grazer-ak",
+        "kapfenberger-sv",
+        "sc-wiener-neustadt-1965",
+        "sv-austria-salzburg-1965",
+        "simmeringer-sc"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_austria.csv), no results."
+    },
+    {
+      "id": "swiss-nationalliga-a-1965-66",
+      "competition": "swiss-nationalliga-a",
+      "name": "1965-66 Nationalliga A",
+      "participants": [
+        "fc-zuerich",
+        "servette-fc",
+        "lausanne-sports",
+        "fc-la-chaux-de-fonds",
+        "young-boys-bern",
+        "fc-basel",
+        "grasshopper-club-zurich",
+        "fc-sion",
+        "fc-lugano",
+        "fc-biel-bienne",
+        "fc-grenchen",
+        "young-fellows-zurich",
+        "fc-luzern",
+        "urania-geneve-sport"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Nationalliga_A"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_switzerland.csv), no results."
+    },
+    {
+      "id": "polish-i-liga-1965-66",
+      "competition": "polish-i-liga",
+      "name": "1965-66 Polish I Liga",
+      "participants": [
+        "gornik-zabrze",
+        "wisla-krakow",
+        "polonia-bytom",
+        "szombierki-bytom",
+        "zaglebie-sosnowiec",
+        "legia-warszawa",
+        "stal-rzeszow",
+        "wks-slask-wroclaw",
+        "sp-zawisza-bydgoszcz",
+        "gks-katowice",
+        "ruch-chorzow",
+        "lks-lodz",
+        "odra-opole",
+        "gwardia-warszawa-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_poland.csv), no results."
+    },
+    {
+      "id": "czechoslovak-first-league-1965-66",
+      "competition": "czechoslovak-first-league",
+      "name": "1965-66 Czechoslovak First League",
+      "participants": [
+        "dukla-prague",
+        "sparta-prague",
+        "slavia-prague",
+        "fk-inter-bratislava",
+        "tts-trencin",
+        "spartak-trnava",
+        "slovan-bratislava",
+        "fc-hradec-kralove",
+        "fc-vss-kosice",
+        "fc-zbrojovka-brno",
+        "fk-teplice",
+        "fc-lokomotiva-kosice",
+        "fc-banik-ostrava",
+        "fc-tatran-presov"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
+      ],
+      "notes": "RP-24a: 14 clubs, final table only (league_table_1965-66_czechoslovakia.csv), no results."
+    },
+    {
+      "id": "romanian-divizia-a-1965-66",
+      "competition": "romanian-divizia-a",
+      "name": "1965-66 Romanian Divizia A",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+      ],
+      "notes": "RP-24b: 14 clubs, final table only (league_table_1965-66_romania.csv), no results.",
+      "participants": [
+        "petrolul-ploiesti",
+        "rapid-bucuresti",
+        "dinamo-bucuresti",
+        "fc-arges-pitesti",
+        "steagul-rosu-brasov-1965",
+        "fc-politehnica-iasi-1945",
+        "fc-universitatea-cluj",
+        "universitatea-craiova",
+        "fcv-farul-constanta",
+        "uta-arad",
+        "fc-politehnica-timisoara",
+        "steaua-bucuresti",
+        "fc-bihor-oradea",
+        "siderurgistul-galati-1965"
+      ]
+    },
+    {
+      "id": "bulgarian-a-group-1965-66",
+      "competition": "bulgarian-a-group",
+      "name": "1965-66 Bulgarian A Group",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_bulgaria.csv), no results.",
+      "participants": [
+        "cska-sofia",
+        "levski-sofia",
+        "slavia-sofia",
+        "spartak-sofia-1965",
+        "pfc-lokomotiv-plovdiv",
+        "pfc-beroe-stara-zagora",
+        "fc-dunav-ruse",
+        "lokomotiv-sofia",
+        "spartak-plovdiv-1965",
+        "botev-plovdiv",
+        "pfc-cherno-more-varna",
+        "pfc-marek-dupnitsa",
+        "fc-botev-vratsa",
+        "fc-chernomorets-burgas",
+        "fc-spartak-varna",
+        "spartak-pleven"
+      ]
+    },
+    {
+      "id": "east-german-oberliga-1965-66",
+      "competition": "east-german-oberliga",
+      "name": "1965-66 DDR-Oberliga",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_DDR-Oberliga"
+      ],
+      "notes": "RP-24b: 14 clubs, final table only (league_table_1965-66_east-germany.csv), no results.",
+      "participants": [
+        "fc-vorwaerts-frankfurt",
+        "carl-zeiss-jena",
+        "1-fc-lokomotive-leipzig",
+        "hansa-rostock-1965",
+        "sg-dynamo-dresden",
+        "fc-erzgebirge-aue",
+        "chemnitzer-fc",
+        "bsg-chemie-leipzig-1964",
+        "bfc-dynamo",
+        "fsv-zwickau",
+        "hallescher-fc",
+        "1-fc-lok-stendal",
+        "fc-rot-weiss-erfurt",
+        "magdeburg"
+      ]
+    },
+    {
+      "id": "yugoslav-prva-liga-1965-66",
+      "competition": "yugoslav-prva-liga",
+      "name": "1965-66 Yugoslav First League",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_yugoslavia.csv), no results.",
+      "participants": [
+        "fk-vojvodina",
+        "dinamo-zagreb",
+        "fk-velez-mostar",
+        "hnk-rijeka",
+        "red-star-belgrade",
+        "ofk-belgrade",
+        "fk-radnicki-nis",
+        "nk-olimpija-ljubljana",
+        "fk-sarajevo",
+        "fk-vardar",
+        "partizan-belgrade",
+        "fk-zeljeznicar-sarajevo",
+        "hajduk-split",
+        "nk-zagreb",
+        "radnicki-beograd-1965",
+        "nk-tresnjevka-1965"
+      ]
+    },
+    {
+      "id": "greek-alpha-ethniki-1965-66",
+      "competition": "greek-alpha-ethniki",
+      "name": "1965-66 Greek Alpha Ethniki",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_greece.csv), no results.",
+      "participants": [
+        "olympiacos-fc",
+        "panathinaikos",
+        "aek-athens",
+        "panionios-gss",
+        "aris-thessaloniki",
+        "paok-thessaloniki",
+        "ethnikos-piraeus",
+        "sfk-pierikos",
+        "egaleo-city-fc",
+        "apollon-smyrnis",
+        "trikala-fc",
+        "iraklis-thessaloniki",
+        "proodeftiki",
+        "panserraikos-fc",
+        "panegialios-1965",
+        "niki-volos-fc"
+      ]
+    },
+    {
+      "id": "turkish-first-league-1965-66",
+      "competition": "turkish-first-league",
+      "name": "1965-66 Turkish First League",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+      ],
+      "notes": "RP-24b: 16 clubs, final table only (league_table_1965-66_turkey.csv), no results.",
+      "participants": [
+        "besiktas-jk",
+        "galatasaray-sk",
+        "genclerbirligi-sk",
+        "fenerbahce-sk",
+        "goztepe-sk",
+        "altay-sk",
+        "mke-ankaragucu",
+        "ferikoy-sk",
+        "turk-telekom-gsk",
+        "vefa-sk",
+        "ankara-demirspor-1965",
+        "izmirspor",
+        "hacettepe-spor-1965",
+        "istanbulspor",
+        "beypazari-sekerspor-1965",
+        "beykoz-1965"
+      ]
+    },
+    {
+      "id": "albanian-kategoria-e-pare-1965-66",
+      "competition": "albanian-kategoria-e-pare",
+      "name": "1965-66 Albanian Kategoria e Parë",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+      ],
+      "notes": "RP-24b: 12 clubs, final table only (league_table_1965-66_albania.csv), no results.",
+      "participants": [
+        "kf-tirana",
+        "fk-partizani-tirana",
+        "sk-dinamo-tirana",
+        "kf-vllaznia-shkoder",
+        "kf-elbasani",
+        "kf-teuta-durres",
+        "besa-1965",
+        "skenderbeu-1965",
+        "flamurtari-1965",
+        "tomori-1965",
+        "traktori-1965",
+        "erzeni-1965"
+      ]
+    },
+    {
+      "id": "cypriot-first-division-1965-66",
+      "competition": "cypriot-first-division",
+      "name": "1965-66 Cypriot First Division",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+      ],
+      "notes": "RP-24b: 11 clubs, final table only (league_table_1965-66_cyprus.csv), no results.",
+      "participants": [
+        "omonia-nicosia",
+        "olympiakos-nicosia-fc",
+        "nea-salamis-famagusta",
+        "anorthosis-famagusta",
+        "pezoporikos-larnaca-1965",
+        "apollon-limassol",
+        "apoel-nicosia",
+        "ael-limassol",
+        "alki-larnaca",
+        "epa-larnaca-1965",
+        "aris-limassol-fc"
+      ]
+    },
+    {
+      "id": "maltese-premier-league-1965-66",
+      "competition": "maltese-premier-league",
+      "name": "1965-66 Maltese Premier League",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Maltese_Premier_League"
+      ],
+      "notes": "RP-24b: 6 clubs, final table only (league_table_1965-66_malta.csv), no results.",
+      "participants": [
+        "sliema-wanderers",
+        "floriana-fc",
+        "hibernians-fc",
+        "valletta-fc",
+        "hamrun-spartans-fc",
+        "birkirkara-fc"
+      ]
+    },
+    {
+      "id": "luxembourg-nationaldivision-1965-66",
+      "competition": "luxembourg-nationaldivision",
+      "name": "1965-66 Luxembourg National Division",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+      ],
+      "notes": "RP-24b: 12 clubs, final table only (league_table_1965-66_luxembourg.csv), no results.",
+      "participants": [
+        "fc-aris-bonnevoie",
+        "union-luxembourg",
+        "us-dudelange-1965",
+        "us-rumelange-1965",
+        "jeunesse-esch",
+        "fc-avenir-beggen",
+        "ca-spora-luxembourg",
+        "stade-dudelange-1965",
+        "cs-petange-1965",
+        "jeunesse-wasserbillig-1965",
+        "fa-red-boys-differdange-1965",
+        "alliance-dudelange-1965"
+      ]
     }
   ],
   "calendar": {
@@ -998,8 +1759,13 @@
         "legPairs": [
           "12-01",
           "12-15",
+          "12-20",
+          "02-02",
           "03-09",
           "03-23"
+        ],
+        "tieDays": [
+          "12-20"
         ],
         "final": {
           "onOrBefore": "03-23",
@@ -1012,7 +1778,7 @@
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
           "docs/data/staging/proposed/calendar_anchors_RP-37.json"
         ],
-        "notes": "START65-11 (RP-37): midweek rounds on the printed main dates: R2 22 Sep, R3 13 Oct, R4 3 Nov, R5 17 Nov (medium), semi-final first legs 1 Dec, second legs 15 Dec, final legs 9 and 23 Mar 1966 (high). R1 PLACEHOLDER: the page prints 1 Sep, the staged CSV 6-8 Sep (sources disagree, low); the earlier, Wed 1 Sep, is used (the second semi-final's real 20 Dec / 2 Feb legs are not modelled: both semi-finals play on the one pair of days). `legPairs` = first leg, second leg of each two-legged round. A replay goes to the next free midweek; the League keeps every one of these days free (D17: the dates are the rule, never the real fixture list)."
+        "notes": "START65-11 (RP-37): midweek rounds on the printed main dates: R2 22 Sep, R3 13 Oct, R4 3 Nov, R5 17 Nov (medium), semi-final first legs 1 Dec, second legs 15 Dec, final legs 9 and 23 Mar 1966 (high). R1 PLACEHOLDER: the page prints 1 Sep, the staged CSV 6-8 Sep (sources disagree, low); the earlier, Wed 1 Sep, is used (LC65-SF: the semi-final round is split over two pairs of days, `tieDays` 20 Dec for its second tie: first semi-final legs 1 and 15 Dec, second semi-final legs 20 Dec and 2 Feb, RP-37 league_cup_SF_legs, high). `legPairs` = first leg, second leg of each two-legged round. A replay goes to the next free midweek; the League keeps every one of these days free (D17: the dates are the rule, never the real fixture list)."
       },
       {
         "competition": "fa-charity-shield",

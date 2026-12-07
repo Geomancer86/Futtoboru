@@ -331,6 +331,18 @@
     "founded": 1906
   },
   {
+    "id": "club-atletico-defensores-unidos",
+    "name": "Defensores Unidos",
+    "fullName": "Club Atlético Defensores Unidos",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_Unidos"
+    ],
+    "notes": "R-357: es Wikipedia: Zárate, Buenos Aires province; founded 14 July 1914 by members who left Club Paraná, as Club Atlético Defensores de Paraná (no individual founders; renamed Defensores Unidos two years later, year not printed); celeste; CADU, Villero. Ground Estadio Mario Losinno (El Gigante de Villa Fox), capacity 9,500 in the infobox and 12,500 in the text, opened 1942, renamed 8 December 2019. Liga Zarateña 17 titles (1928 to 1965); AFA debut 1966; Primera C 1969; Primera B 1988; Primera D champion 2007-08; Primera C champion 1993-94 and 2017-18; Primera B champion 2022. First 100,000 of 170,850 characters read.",
+    "founded": 1914
+  },
+  {
     "id": "club-atletico-ferrocarril-midland",
     "name": "Ferrocarril Midland",
     "fullName": "Club Atlético Ferrocarril Midland",
@@ -968,6 +980,17 @@
       "https://en.wikipedia.org/wiki/1925_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "R-103: founded 1 Jul 1911 in Mataderos, Buenos Aires, by Benjamín Picazza, Carlos Rodríguez (goalkeeper and first president), Felipe Maglio, José Varela, Cristóbal Cambiazo, Sergio Varela, Antonio Carini and Gastón Lespy as Los Unidos de Nueva Chicago; green and black. Played at Piedrabuena y Campana from 1913. Joined the AFA in 1913 (debut 13 Apr, 0-2 v Argentino de Lomas B), promoted to the Segunda in 1915, to the Primera on 30 Nov 1919 (4-0 at Argentinos Juniors), Primera debut 1920. Fourth in 1921, runner-up of the Copa Competencia Jockey Club 1921 (lost to Sportivo Barracas). 1925: level with Huracán on 38 points; the playoff (en: 22 Aug 1925; es Wikipedia: 26 Aug 1926, a date conflict) at Sportivo Barracas ended 1-1 with Nueva Chicago leaving the field, the title was awarded to Huracán."
+  },
+  {
+    "id": "pilar-1965",
+    "name": "Pilar",
+    "fullName": "Pilar",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1966 participant, city Pilar (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
     "id": "pirana-buenos-aires-1965",
