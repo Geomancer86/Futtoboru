@@ -186,7 +186,29 @@ def minimum_squad(contracts: list, club: str, league: bool) -> int:
     return 0
 
 
-def free_agents(season: str, league: set, taken: set, root: Path, staging: Path) -> list:
+def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
+                    here: set, staged_ids: set) -> dict:
+    """FIX-BUILD-CHURN: up to `need` men the pack's last build generated for `club` (generated, in its squad, in squad
+    order, not named by this staging squad or staged people), with their position and rating, to keep instead of a new
+    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him)."""
+    old = next((r for r in prev_squads if r.get("club") == club), None) or {}
+    now = {p.lower() for p in sq.get("players") or []}
+    out = {"people": [], "players": [], "positions": {}, "ratings": {}}
+    for pid in old.get("players") or []:
+        low = pid.lower()
+        if len(out["people"]) >= need:
+            break
+        if low not in prev_generated or low in now or low in staged_ids or low in here or low not in prev_people:
+            continue
+        out["people"].append(prev_people[low])
+        out["players"].append(pid)
+        for k in ("positions", "ratings"):
+            if pid in (old.get(k) or {}):
+                out[k][pid] = old[k][pid]
+    return out
+
+
+def free_agents(season: str, league: set, taken: set, root: Path, staging: Path, prev: list | None = None) -> list:
     """START-89b: the men released at the season's retained lists, free on the start day: generated (D65), from the
     pool region of each League club (core `recruitment/pools.json`: its birth area and the game's name pool), ages
     18-32 like fill_squad's, ability a placeholder tier 2-3 given at load. Deterministic."""
@@ -203,6 +225,11 @@ def free_agents(season: str, league: set, taken: set, root: Path, staging: Path)
     wanted = order * FREE_PER_REGION + order[:FREE_EXTRA]
     for i, club in enumerate(wanted):
         crec = clubs.get(club, {})
+        if prev and i < len(prev):  # FIX-BUILD-CHURN: the last build's i-th free man stays (same id), pools or not
+            taken.add(prev[i]["id"])
+            out.append(prev[i])
+            names.add((prev[i].get("firstName"), prev[i].get("lastName")))
+            continue
         region = next((r for r in pools if r["id"] == REGION_OF.get(club)), None) or next(
             (r for r in pools if any(x.lower().replace(" ", "-") in club for x in r.get("places", []))), None)
         area = region.get("area") if region else None
@@ -762,6 +789,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for tf in sorted((out / "text").glob("*/history.json")) if (out / "text").is_dir() else []:
             prev_text[tf.parent.name] = _read(tf) or {}
     prev_squads = _read(out / "seasons" / season / "squads.json") or []
+    # FIX-BUILD-CHURN: the last build's people and free men, read before the pack folder is rebuilt
+    prev_people = {r["id"].lower(): r for r in _read(out / "people.json") or [] if isinstance(r, dict) and r.get("id")}
+    prev_free_ids = (_read(out / "seasons" / season / "season.json") or {}).get("freeAgents") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
     carried = carried_files(out) if out.exists() else {}
     prev_alias_doc = (_read(out / "aliases.json") or {}) if out.exists() else {}
@@ -940,6 +970,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     league = league_clubs(season_rec, comps)
     low = thinnest(squads, start, opening_day(season_rec, start))
     generated = []
+    staged_ids = {r.get("id", "").lower() for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
     for sq in squads:
         for f in STRIP:
             sq.pop(f, None)
@@ -954,6 +985,20 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         here = set(on_start[club])
         row = {"club": club, "players": [p for p in sq.get("players") or [] if p in here],
                "positions": {k: v for k, v in (sq.get("positions") or {}).items() if k in here}}
+        # FIX-BUILD-CHURN (D31): the men this builder generated for the club last build keep their slot (same ids, so the
+        # name pools can be rebuilt without retiring and redrawing them); only slots beyond them are drawn
+        kept = reuse_generated(club, need, sq, prev_squads, prev_people, prev_generated, here, staged_ids)
+        if kept["people"]:
+            taken |= {r["id"] for r in kept["people"]}
+            generated += kept["people"]
+            row["players"] = row["players"] + kept["players"]
+            row["positions"].update(kept["positions"])
+            sq["players"] = list(sq.get("players") or []) + kept["players"]
+            sq.setdefault("positions", {}).update(kept["positions"])
+            sq.setdefault("ratings", {}).update(kept["ratings"])
+            need -= len(kept["players"])
+        if need <= 0:
+            continue
         batch = _fill(row, season, len(row["players"]) + need, staging, taken)
         for person in batch["people"]:
             taken.add(person["id"])
@@ -986,7 +1031,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                        f"club's {len(on_after[club])} men at about {LEAGUE_COST_PER_MAN} pounds a League man keep it "
                        f"at or above nought on 1 September with no player action.").strip()
     # PACK-AR93: an amateur calendar-year league (Argentina 1893) has no retained lists, so no released free men
-    free = [] if is_calendar(season) or follow_on else free_agents(season, league, taken, root, staging)
+    prev_free = [prev_people[i.lower()] for i in prev_free_ids
+                 if i.lower() in prev_people and i.lower() in prev_generated]
+    free = [] if is_calendar(season) or follow_on else free_agents(season, league, taken, root, staging, prev_free)
     generated += free
     if free:
         season_rec["freeAgents"] = [p["id"] for p in free]
