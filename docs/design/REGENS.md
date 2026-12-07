@@ -186,8 +186,8 @@ Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 w
 - **Hype spam.** Caps in §5; the paper's existing talking-point budget decides.
 - **Real-name sensitivity (1965, living men).** Only compared to, never described; a mod can switch hype names to
   invented-only.
-- **Save size.** Profiles of source A are rebuilt at load, not saved; only source B profiles and hype records are
-  saved (small).
+- **Save size.** A is captured at career start and saved with B (not rebuilt at load): a rebuilt A would drift with
+  career changes and break save/reload determinism. Hype records are saved too.
 
 ## 11. Built with the 1965 start (producer, 2026-12-06, amends Q8)
 
