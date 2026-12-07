@@ -69,7 +69,9 @@ public final class HistoryProvider {
         for (Competition competition : safe(game.getAllLeagues())) {
             for (CompetitionEdition ed : safe(competition.getEditions())) {
                 if (ed != null && !ed.getFinalStandings().isEmpty() && shown.add(editionKey(ed))) {
-                    out.add(playedLeague(competition.getName(), ed, clubName));
+                    out.add(playedLeague(competition.getName(), ed, clubName)
+                            .located(countryId(competition.getCountryId()), countryNameOf(competition.getCountryId()),
+                                    levelOf(competition.getLevel())));
                 }
             }
         }
@@ -139,7 +141,8 @@ public final class HistoryProvider {
             for (League league : leagues) {
                 for (CompetitionEdition ed : safe(league.getEditions())) {
                     if (ed != null && !ed.getFinalStandings().isEmpty()) {
-                        out.add(playedLeague(league.getName(), ed, clubName));
+                        out.add(playedLeague(league.getName(), ed, clubName).located(leagueCountry(league),
+                                leagueCountryName(league), levelOf(league.getLevel())));
                     }
                 }
             }
@@ -150,13 +153,102 @@ public final class HistoryProvider {
                     if (ed != null && ed.getChampionsId() != null) {
                         out.add(new HistoryEntry(season(ed), startYear(ed), cup.getName(), true,
                                 HistoryEntry.Source.PLAYED, name(clubName, ed.getChampionsId()),
-                                name(clubName, ed.getRunnersUpId()), new ArrayList<>(), new ArrayList<>()));
+                                name(clubName, ed.getRunnersUpId()), new ArrayList<>(), new ArrayList<>(),
+                                countryId(cup.getCountryId()), countryNameOf(cup.getCountryId()), 0));
                     }
                 }
             }
         }
         // newest first; in a season the league before the cup; stable for equal keys
         out.sort(Comparator.<HistoryEntry>comparingInt(e -> -e.startYear).thenComparing(e -> e.cup));
+        return out;
+    }
+
+    private static int levelOf(Integer level) {
+        return level == null ? 1 : level;
+    }
+
+    private static com.rndmodgames.futtoboru.data.Country countryById(Long id) {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        return id == null || db == null ? null : db.getCountryById(id);
+    }
+
+    private static String countryId(Long id) {
+        com.rndmodgames.futtoboru.data.Country c = countryById(id);
+        return c == null ? null : c.getDataId();
+    }
+
+    private static String countryNameOf(Long id) {
+        com.rndmodgames.futtoboru.data.Country c = countryById(id);
+        return c == null ? null : c.getCommonName();
+    }
+
+    private static String leagueCountry(League league) {
+        if (league.getCountry() != null && league.getCountry().getDataId() != null) {
+            return league.getCountry().getDataId();
+        }
+        return league.getCountryDataId();
+    }
+
+    private static String leagueCountryName(League league) {
+        return league.getCountry() != null ? league.getCountry().getCommonName() : null;
+    }
+
+    /** FIX-HISTORY: what the history screen filters on: a country (data id, null = all), a kind and a level */
+    public enum Kind {
+        ALL, LEAGUE, CUP
+    }
+
+    /** @return the entries of the country ({@code country} null = every one), the kind and the league level (0 = any) */
+    public static List<HistoryEntry> filter(List<HistoryEntry> all, String country, Kind kind, int tier) {
+        List<HistoryEntry> out = new ArrayList<>();
+        for (HistoryEntry e : all) {
+            if ((country == null || country.equals(e.country)) && (kind == null || kind == Kind.ALL
+                    || (kind == Kind.CUP) == e.cup) && (tier <= 0 || (!e.cup && e.tier == tier))) {
+                out.add(e);
+            }
+        }
+        return out;
+    }
+
+    /** @return the country data ids of the entries, {@code home} first, then by name; entries without one are left out */
+    public static List<String> countries(List<HistoryEntry> all, String home) {
+        java.util.Map<String, String> names = new java.util.TreeMap<>();
+        for (HistoryEntry e : all) {
+            if (e.country != null) {
+                names.putIfAbsent(e.country, e.countryName != null ? e.countryName : e.country);
+            }
+        }
+        List<String> ids = new ArrayList<>(names.keySet());
+        ids.sort(Comparator.<String>comparingInt(id -> id.equals(home) ? 0 : 1)
+                .thenComparing(id -> names.get(id).toLowerCase(java.util.Locale.ROOT)));
+        return ids;
+    }
+
+    /** @return the league levels that occur, ascending */
+    public static List<Integer> tiers(List<HistoryEntry> all) {
+        java.util.TreeSet<Integer> out = new java.util.TreeSet<>();
+        for (HistoryEntry e : all) {
+            if (!e.cup && e.tier > 0) {
+                out.add(e.tier);
+            }
+        }
+        return new ArrayList<>(out);
+    }
+
+    /**
+     * @return the entries grouped by country (a LinkedHashMap keyed by data id; "" for no country, last): {@code home}
+     *         first, then by name; inside a country the order of {@code all} (newest season first) is kept
+     */
+    public static java.util.Map<String, List<HistoryEntry>> grouped(List<HistoryEntry> all, String home) {
+        java.util.Map<String, List<HistoryEntry>> out = new java.util.LinkedHashMap<>();
+        for (String id : countries(all, home)) {
+            out.put(id, new ArrayList<>());
+        }
+        for (HistoryEntry e : all) {
+            out.computeIfAbsent(e.country == null ? "" : e.country, k -> new ArrayList<>()).add(e);
+        }
+        out.values().removeIf(List::isEmpty);
         return out;
     }
 
