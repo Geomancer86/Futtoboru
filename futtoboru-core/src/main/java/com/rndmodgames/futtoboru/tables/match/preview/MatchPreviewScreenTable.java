@@ -279,6 +279,14 @@ public class MatchPreviewScreenTable extends VisTable {
             info.add(l).left();
             info.row();
         }
+        if (com.rndmodgames.futtoboru.engine.schedule.FixtureTags.isContinental(match)) {
+            // CONT-07: a continental tie carries its badge, so it never reads as a domestic cup tie
+            VisTable badge = com.rndmodgames.futtoboru.ui.FixtureTagBadge.badge(
+                    com.rndmodgames.futtoboru.engine.schedule.FixtureTags.Tag.CONTINENTAL);
+            badge.setName(CONTINENTAL_BADGE_NAME);
+            info.add(badge).left();
+            info.row();
+        }
         if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
             VisLabel derby = new WrapLabel(LanguageModLoader.getValue("preview_derby"));
             derby.setColor(UiTheme.color("state.warning"));
@@ -1364,6 +1372,9 @@ public class MatchPreviewScreenTable extends VisTable {
         column.add(chips).left().colspan(4).padBottom(UiTheme.space("xs"));
         column.row();
     }
+
+    /** CONT-07: actor name of the continental-tie badge in the header (layout tests). */
+    public static final String CONTINENTAL_BADGE_NAME = "match-header-continental";
 
     /** DESK-ART: actor name of a club crest in the preview and result headers (layout tests). */
     public static final String CREST_NAME = "match-header-crest";

@@ -426,6 +426,8 @@ final class MonthView {
             return "calendar_kind_league";
         case FA_CUP:
             return "calendar_kind_fa_cup";
+        case CONTINENTAL:
+            return "calendar_kind_continental";
         case COUNTY_CUP:
             return "calendar_kind_county_cup";
         case TEST_MATCH:
