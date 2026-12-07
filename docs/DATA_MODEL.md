@@ -430,6 +430,10 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
 - **START65-10 (optional):** league `extraDays` (month-days every division plays on, whatever the weekly rhythm:
   holiday and Easter fixtures, a midweek opening; the other match days spread over the rest) and cup `roundDays`
   (the proper rounds' own month-days, earliest first, instead of fortnightly Saturdays back from `final`).
+- **START65-11 (optional):** cup `groupDays` (a groups stage's match days), `legPairs` (first leg, second leg, first
+  leg, second leg...: the days of the two-legged rounds' second legs). A `roundDays` date that is not a Saturday is a
+  midweek round: the League keeps only that day free, its replay goes to the next free midweek, and a tie whose club
+  has a League fixture that day moves to the next free midweek (`CupClashes`; the League fixture never moves).
 - **Neutral grounds:** the cup rounds (`final`, `semi-final`, `quarter-final`, counted back from the final) played
   at a neutral ground, with the candidate grounds; the game draws one per tie when its clubs are known
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
@@ -477,6 +481,17 @@ and uses them when no entry covers the season; a test pins the shipped values to
 Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
 `placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
 (D17). Saves: `Player.callUpDate`, `callUpMatch`, `callUpActive` are optional fields (no saveVersion bump).
+
+NAT-01 (NATIONAL_SIDES §6, no runtime ids; data only, `NationalData.of(data)` loads them, NAT-02/03 read them): the
+`international_match` spec gains optional `kickOff`, `stage`, `group`, `assemble`/`release` (days), `neutral`, `score`
+(history only, D17); a record without them is the one-day call-up of today. Three new files, all `placeholder` (D30)
+with the design and a Wikipedia page as sources until B-NAT-1 sources them: `internationals/competitions.json`
+(`international_competition`: `kind` round-robin/tournament/knockout, `from`/`until` years, `sides`, `groups`,
+`pointsForWin`, `tieBreaks`), `internationals/selection.json` (`national_selection`: `country`, dated `from`/`until`
+with no overlap per country, `mode` committee/committee-manager/manager/technical-commission, optional `person`,
+`clubMustRelease`, `leagueStops`, `picksAbroad`) and `internationals/sides.json` (`national_side`: one per `country`,
+`tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
+`check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
 
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:

@@ -930,6 +930,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(charity).left().pad(UiTheme.space("xs")).row();
         }
 
+        // START65-12: a cup the club may decline (Enter / Decline)
+        VisTable optIn = CupOptInLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (optIn != null) {
+            messageDetailTable.add(optIn).left().pad(UiTheme.space("xs")).row();
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {

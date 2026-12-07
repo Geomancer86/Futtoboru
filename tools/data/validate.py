@@ -499,7 +499,7 @@ SPECS = {
                      "firstDraw": ("obj:day_rule", True), "laterDraws": ("enum:later_draws", True),
                      "drawDaysAfterRound": ("int", False), "final": ("obj:day_rule", True),
                      "properFrom": ("monthday", True), "daysBetweenRounds": ("int", True),
-                     "earlyRoundsOn": ("enum:weekday", False), "maxEarlyRounds": ("int", False), "roundDays": ("monthdays", False),
+                     "earlyRoundsOn": ("enum:weekday", False), "maxEarlyRounds": ("int", False), "roundDays": ("monthdays", False), "groupDays": ("monthdays", False), "legPairs": ("monthdays", False),
                      "sources": ("strs", True), "notes": ("str", False)},
     "day_rule": {"onOrAfter": ("monthday", False), "onOrBefore": ("monthday", False), "weekday": ("enum:weekday", True),
                  "confidence": ("enum:confidence", True), "source": ("str", False), "notes": ("str", False)},
@@ -526,7 +526,9 @@ SPECS = {
               # RAT-01: a sourced rating tier (1-5) and role notes per man; no entry = the generated attributes
               "ratings": ("map:squad_rating", False),
               # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
-              "footballIq": ("map:squad_footballIq", False)},
+              "footballIq": ("map:squad_footballIq", False),
+              # START65-15 (RG-2): sourced caps and honours of a man who has no rating entry (reputation only)
+              "fame": ("map:squad_fame", False)},
     # RAT-E4 (D62): a hand `tier` or a continuous `R` (0-1, RATINGS_FROM_EVIDENCE.md) with its `confidence` (0-1)
     "squad_rating": {"tier": ("int", False), "R": ("num", False), "confidence": ("num", False),
                      "roles": ("enums:rating_role", True), "source": ("str", True),
@@ -534,6 +536,7 @@ SPECS = {
     # RAT-E8: the counted facts behind an R (the page's "why" line)
     "squad_evidence": {"leagueApps": ("int", False), "leagueGoals": ("int", False), "cupApps": ("int", False),
                        "caps": ("int", False), "captain": ("bool", False), "honours": ("strs", False)},
+    "squad_fame": {"caps": ("int", False), "honours": ("strs", False), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
     "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
@@ -829,8 +832,27 @@ SPECS = {
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
+                            # NAT-01 (NATIONAL_SIDES 6): optional; a record without them is today's one-day call-up
+                            "kickOff": ("str", False), "stage": ("str", False), "group": ("str", False),
+                            "assemble": ("int", False), "release": ("int", False), "neutral": ("bool", False),
+                            "score": ("str", False),
                             "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                             "notes": ("str", False)},
+    # NAT-01 (NATIONAL_SIDES 6): the tournaments, who selects, and the sides; data only, nothing reads them yet
+    "international_competition": {"id": ("str", True), "name": ("str", True), "kind": ("str", True),
+                                  "from": ("int", True), "until": ("int", False), "sides": ("int", True),
+                                  "groups": ("int", True), "pointsForWin": ("int", False),
+                                  "tieBreaks": ("strs", False), "confidence": ("enum:data_confidence", True),
+                                  "sources": ("strs", True), "notes": ("str", False)},
+    "national_selection": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                           "until": ("date", False), "mode": ("str", True), "person": ("str", False),
+                           "clubMustRelease": ("bool", True), "leagueStops": ("bool", True),
+                           "picksAbroad": ("bool", True), "confidence": ("enum:data_confidence", True),
+                           "sources": ("strs", True), "notes": ("str", False)},
+    "national_side": {"id": ("str", True), "country": ("ref:country", True), "tier": ("int", True),
+                      "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
+                      "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -863,7 +885,9 @@ PLAYOFF_FORMATS = {"bracket", "mini-league"}
 ASSIGN_BY = {"latitude", "area", "data"}
 EXEMPT_WHO = {"holder", "level", "previous-run", "data"}
 QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER", "INVITATION", "NOMINEE",
-                         "PYRAMID", "STAGE"}
+                         "PYRAMID", "STAGE",
+                         # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
+                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
@@ -940,7 +964,8 @@ SPECS.update({
                         "order": ("enums:table_order", False), "then": ("str", False)},
     "structure_exempt": {"round": ("str", True), "level": ("int", False), "league": ("ref:competition", False),
                          "who": ("enum:structure_who", False), "notes": ("str", False)},
-    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "notes": ("str", False)},
+    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "declined": ("strs", False),
+                         "notes": ("str", False)},
     # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
     "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
                       "edges": ("list:qualification_edge", True),
@@ -958,7 +983,9 @@ SPECS.update({
                            # C2-13: down the table to the cap, the round its clubs enter, its own fallback and day
                            "fill": ("bool", False), "round": ("str", False),
                            "fallback": ("enum:qualification_fallback", False),
-                           "qualificationDay": ("monthday", False)},
+                           "qualificationDay": ("monthday", False),
+                           # CONT-05: the day a WITHDRAWAL row was announced (the news line)
+                           "date": ("date", False)},
 })
 
 # MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
@@ -1149,6 +1176,9 @@ PACK_FILES = {
     "training/tuning.json": ("training_tuning", None),
     "travel/tuning.json": ("travel_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
+    "internationals/competitions.json": ("international_competition", None),
+    "internationals/selection.json": ("national_selection", None),
+    "internationals/sides.json": ("national_side", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -1528,6 +1558,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
                 rep.error(where, "a `LEAGUE_PLACE` edge on a pyramid needs `level`")
         elif src in ("CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE") and rec.get("competition") is None:
             rep.error(where, f"a `{src}` edge needs `competition`")
+        elif src in ("CHAMPION", "RUNNER_UP"):  # CONT-05: a league's place 1 / 2
+            if (rec.get("competition") is None) == (rec.get("pyramid") is None):
+                rep.error(where, f"a `{src}` edge names exactly one of `competition` / `pyramid`")
+            if rec.get("pyramid") is not None and rec.get("level") is None:
+                rep.error(where, f"a `{src}` edge on a pyramid needs `level`")
+        elif src == "WINNER_OF" and rec.get("competition") is None:
+            rep.error(where, "a `WINNER_OF` edge needs `competition`")
+        elif src == "WITHDRAWAL" and not rec.get("clubs") and rec.get("competition") is None:
+            rep.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
@@ -2317,6 +2356,65 @@ def check_internationals(data, where: str, rep: Report):
             rep.error(w, f"`{r.get('home')}` cannot play itself")
 
 
+SELECTION_MODES = ("committee", "committee-manager", "manager", "technical-commission")
+COMPETITION_KINDS = ("round-robin", "tournament", "knockout")
+
+
+def check_international_competitions(data, where: str, rep: Report):
+    """NAT-01: ids once; a known kind; two or more sides, one or more groups; `until` not before `from`; sourced."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"competition `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("kind") not in COMPETITION_KINDS:
+            rep.error(f"{w}.kind", "must be one of " + ", ".join(COMPETITION_KINDS))
+        if isinstance(r.get("sides"), int) and r["sides"] < 2:
+            rep.error(f"{w}.sides", "a competition has two sides or more")
+        if isinstance(r.get("groups"), int) and r["groups"] < 1:
+            rep.error(f"{w}.groups", "a competition has one group or more")
+        if isinstance(r.get("until"), int) and isinstance(r.get("from"), int) and r["until"] < r["from"]:
+            rep.error(w, "`until` is before `from`")
+
+
+def check_national_selection(data, where: str, rep: Report):
+    """NAT-01: ids once; a known mode; `until` after `from`; one country's rows never overlap; sourced."""
+    seen, spans = set(), {}
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"selection `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("mode") not in SELECTION_MODES:
+            rep.error(f"{w}.mode", "must be one of " + ", ".join(SELECTION_MODES))
+        if isinstance(r.get("until"), str) and date_key(r["until"]) <= date_key(r.get("from")):
+            rep.error(w, f"`until` {r['until']} is not after `from` {r.get('from')}")
+        spans.setdefault(r.get("country"), []).append((r, w))
+    for rows in spans.values():
+        rows.sort(key=lambda x: date_key(x[0].get("from")))
+        for (a, _), (b, wb) in zip(rows, rows[1:]):
+            if not isinstance(a.get("until"), str) or date_key(a["until"]) > date_key(b.get("from")):
+                rep.error(wb, f"overlaps `{a.get('id')}` (give it an `until` on or before {b.get('from')})")
+
+
+def check_national_sides(data, where: str, rep: Report):
+    """NAT-01: ids once; one side per country; tier 1 to 4; strength 0 to 1; sourced."""
+    seen, countries = set(), set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"side `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("country") in countries:
+            rep.error(w, f"`{r.get('country')}` has two sides")
+        countries.add(r.get("country"))
+        if isinstance(r.get("tier"), int) and not 1 <= r["tier"] <= 4:
+            rep.error(f"{w}.tier", "must be 1 to 4")
+        if is_num(r.get("strength")) and not 0 <= r["strength"] <= 1:
+            rep.error(f"{w}.strength", "must be from 0 to 1")
+
+
 def check_bank_rate(data, where: str, rep: Report):
     """FIN-OD: ids once; each series' days in order, each once (ECO-16: one series per `country`, absent = the Bank of
     England's); a rate from 0 to 20 per cent; a source or `placeholder`."""
@@ -2860,6 +2958,9 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
                "internationals/home_championship.json": check_internationals,
+               "internationals/competitions.json": check_international_competitions,
+               "internationals/selection.json": check_national_selection,
+               "internationals/sides.json": check_national_sides,
                "finances/bank_rate.json": check_bank_rate,
                "transfers/anchors.json": check_transfer_anchors,
                "finances/league_distributions.json": check_league_distributions,
@@ -3235,7 +3336,9 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes"}
+                      "notes", "calendar"}
+# CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
+CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
 CONTINENTAL_SEASON_KEYS = {"split", "calendar"}
 CONTINENTAL_KINDS = {"playable", "ai", "news"}
@@ -3295,6 +3398,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         rep.error(f"{where}.seasonKey", f"expected one of {sorted(CONTINENTAL_SEASON_KEYS)}")
     elif first_start is not None and split != (sk == "split"):
         rep.error(f"{where}.seasonKey", f"`{sk}` does not match `from` `{first}`")
+    if "calendar" in data:
+        check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3354,6 +3459,48 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+def check_continental_calendar(cal, where: str, rep: Report):
+    """CONT-08: a continental competition's round windows: a tie weekday, a confidence, and rounds each with a unique
+    id and at least one `MM-DD` week anchor."""
+    if not isinstance(cal, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in cal:
+        if k not in CONTINENTAL_CALENDAR_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    if cal.get("weekday") not in WEEKDAYS:
+        rep.error(f"{where}.weekday", f"expected one of {sorted(WEEKDAYS)}")
+    if cal.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+    rounds = cal.get("rounds")
+    if not isinstance(rounds, list) or not rounds:
+        rep.error(f"{where}.rounds", "expected a non-empty list")
+        return
+    seen = set()
+    for i, r in enumerate(rounds):
+        w = f"{where}.rounds[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in r:
+            if k not in ("round", "weeks"):
+                rep.error(f"{w}.{k}", "unknown field")
+        rid = r.get("round")
+        if not isinstance(rid, str) or not ID_RE.match(rid):
+            rep.error(f"{w}.round", "expected a lower-case id")
+        elif rid in seen:
+            rep.error(f"{w}.round", f"`{rid}` listed twice")
+        else:
+            seen.add(rid)
+        weeks = r.get("weeks")
+        if not isinstance(weeks, list) or not weeks:
+            rep.error(f"{w}.weeks", "expected a non-empty list of MM-DD")
+            continue
+        for j, x in enumerate(weeks):
+            if not isinstance(x, str) or not ERA_MONTH_DAY_RE.fullmatch(x):
+                rep.error(f"{w}.weeks[{j}]", "expected MM-DD")
 
 
 def check_continental_organisers(files, era_bodies, rep: Report):
@@ -3836,7 +3983,7 @@ TACTIC_SOURCE_TAGS = ("H", "M", "L")
 
 def check_tactics_identities(data, where: str, rep: Report, refs: list, options: dict | None):
     """TAC-11 (Tactics Core 5.6): tactics/identities.json, each club's starting way of playing. One entry per club
-    (a club ref); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
+    (a club ref; TAC65-07: one per dated `from`); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
     shape, steps or source: the game takes them from the club's eleven; an optional `note`). Same reading as
     ClubIdentities.java."""
     if not isinstance(data, dict):
@@ -3864,12 +4011,19 @@ def check_tactics_identities(data, where: str, rep: Report, refs: list, options:
             rep.error(w, "an entry needs a `club` id")
             continue
         w = f"{w} `{c['club']}`"
-        refs.append(("club", c["club"], w))
-        if c["club"] in seen:
-            rep.error(w, "club listed twice")
-        seen.add(c["club"])
+        # TAC65-07: a dated `from` (YYYY-MM-DD) lets a club have one entry per day it changes (none: from the start)
+        frm = c.get("from")
+        if frm is None:
+            refs.append(("club", c["club"], w))
+        # a dated entry names a club of a later season pack (1965 clubs are not in core): a soft ref, read only when
+        # the club exists (ClubIdentities.of(club, day)); core-only and mod-only checks must not see it as unknown
+        if frm is not None and (not isinstance(frm, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", frm)):
+            rep.error(w, "`from` must be a day YYYY-MM-DD")
+        if (c["club"], frm) in seen:
+            rep.error(w, "club listed twice" + (f" from {frm}" if frm else ""))
+        seen.add((c["club"], frm))
         for k in c:
-            if k not in ("club", "basis", "name", "shape", "settings", "source", "note"):
+            if k not in ("club", "from", "basis", "name", "shape", "settings", "source", "note"):
                 rep.error(w, f"unknown field `{k}`")
         basis = c.get("basis")
         if basis == "derived":
@@ -4346,10 +4500,11 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "confidence", "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern", "confidence",
+                     "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
-    for block in ("marking", "markingThirdBack"):
+    for block in ("marking", "markingThirdBack", "markingModern"):  # TAC65-05: markingModern, same form
         marking = data.get(block)
         if marking is not None:
             w = f"{where} {block}"
@@ -4894,9 +5049,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 rep.error("aliases.json", f"{kind} alias `{old}` is still a live id")
             if resolve(kind, new, aliases, ids) is None:
                 rep.error("aliases.json", f"{kind} alias `{old}` -> `{new}`: target does not exist")
+    # CONT-05: a qualification record's competition may be a continental one (continental/<id>.json)
+    continental_ids = {d.get("id") for d, _ in continental}
     for kind, rid, where in refs:
         soft = kind.endswith("?")  # FOUND-DIV3: refs?: a founder only a later pack holds (core-only tree)
         kind = kind.rstrip("?")
+        if kind == "competition" and rid in continental_ids:
+            continue
         if resolve(kind, rid, aliases, ids) is None:
             (rep.warn if soft else rep.error)(where, f"unknown {kind} `{rid}`" + (" (in no loaded pack)" if soft else ""))
     check_rivals(s)

@@ -121,26 +121,44 @@ public final class CupGroups {
      * home and away swapped).
      */
     public static List<long[]> fixtures(CupSection section) {
+        List<long[]> out = new ArrayList<>();
+        for (List<long[]> day : matchdays(section)) {
+            out.addAll(day);
+        }
+        return out;
+    }
+
+    /**
+     * SLC-65: a section's matches grouped by matchday, in playing order (the first leg's days, then the second leg's
+     * with home and away swapped); a club with a rest day is simply absent from that day.
+     */
+    public static List<List<long[]>> matchdays(CupSection section) {
         List<Long> clubs = new ArrayList<>(section.getClubIds());
         if (clubs.size() % 2 == 1) {
             clubs.add(null); // a rest day
         }
         int m = clubs.size();
-        List<long[]> first = new ArrayList<>();
+        List<List<long[]>> first = new ArrayList<>();
         for (int day = 0; day < m - 1; day++) {
+            List<long[]> today = new ArrayList<>();
             for (int i = 0; i < m / 2; i++) {
                 Long x = clubs.get(i);
                 Long y = clubs.get(m - 1 - i);
                 if (x != null && y != null) {
-                    first.add(day % 2 == 0 ? new long[] { x, y } : new long[] { y, x });
+                    today.add(day % 2 == 0 ? new long[] { x, y } : new long[] { y, x });
                 }
             }
+            first.add(today);
             clubs.add(1, clubs.remove(m - 1));
         }
-        List<long[]> out = new ArrayList<>(first);
+        List<List<long[]>> out = new ArrayList<>(first);
         if (section.getLegs() == 2) {
-            for (long[] f : first) {
-                out.add(new long[] { f[1], f[0] });
+            for (List<long[]> day : first) {
+                List<long[]> back = new ArrayList<>();
+                for (long[] f : day) {
+                    back.add(new long[] { f[1], f[0] });
+                }
+                out.add(back);
             }
         }
         return out;
@@ -229,14 +247,14 @@ public final class CupGroups {
     }
 
     /** The table rules of the stage: its own points and order, else the cup's {@code table} block, else 2-1-0, GA. */
-    static int[] pointsOf(Stage stage, TableRules cupTable) {
+    public static int[] pointsOf(Stage stage, TableRules cupTable) {
         if (stage.points() != null) {
             return stage.points();
         }
         return cupTable != null ? cupTable.points() : DEFAULT_POINTS;
     }
 
-    static List<TieBreaker> orderOf(Stage stage, TableRules cupTable) {
+    public static List<TieBreaker> orderOf(Stage stage, TableRules cupTable) {
         if (stage.order() != null && !stage.order().isEmpty()) {
             List<TieBreaker> out = new ArrayList<>();
             for (String w : stage.order()) {

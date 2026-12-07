@@ -69,6 +69,12 @@ def write(path: Path, data):
     path.write_text(dump(data), encoding="utf-8", newline="\n")
 
 
+def write_people(path: Path, people: list):
+    """The one canonical staging people.json writer (START65 fill tools, gen_war): sorted by id (stable), indent 2, LF,
+    trailing newline. A fill tool's output then never depends on append order, so any tool order converges."""
+    write(path, sorted(people, key=lambda p: p["id"]))
+
+
 def union(a: list, b: list) -> list:
     out = list(a)
     out.extend(x for x in b if x not in out)

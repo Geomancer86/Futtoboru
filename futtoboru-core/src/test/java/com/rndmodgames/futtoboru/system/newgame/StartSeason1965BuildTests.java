@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.system.newgame;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -19,24 +20,34 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.club.RoleTitles;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.era.Bodies;
+import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
- * START65-08 (START_1965): a career started from the hidden season-1965-66 pack (by id, New Game does not list it)
+ * START65-08 (START_1965): a career started from the season-1965-66 pack by id (New Game lists it since START65-UNHIDE)
  * builds England's four divisions (22/22/24/24) and Scotland's two (18/19) with the pack's 129 clubs, each in its
  * division, both countries Full (Q1: no digest), the Football League, FA, Scottish League and Scottish FA live with
  * their 1965-66 rules, and the four cups' editions registered.
+ *
+ * <p>START65-09: every club of the pack is set up, the player's and the AI's alike (D31): its rung and a top post titled
+ * Manager (the squad's manager at an AI club, the player at his own), the squad's president as its chairman, an
+ * engagement for every man, the squad's balance, and its wages on the squad's yearly bill.
  */
 class StartSeason1965BuildTests extends BaseTest {
 
@@ -76,6 +87,20 @@ class StartSeason1965BuildTests extends BaseTest {
     static boolean scotlandFull;
     static String startSeason;
     static boolean hidden;
+    /** START65-09: the setup of each club the pack lists a squad for, by club data id */
+    static Map<String, Setup> setups = new LinkedHashMap<>();
+    static int packSquads;
+    static String playerClub;
+
+    /** START65-09: what one club starts with, compared with its squad record */
+    record Setup(String rung, String title, String shown, boolean topPostIsPacks, boolean chairmanIsPacks,
+            int men, int engaged, boolean balanceIsPacks, boolean billIsPacks, boolean trainer, boolean packManager) {
+
+        /** the setup with the man in the top post left out (the player's own club keeps him) */
+        List<Object> shape() {
+            return List.of(rung, title, shown, chairmanIsPacks, men == engaged, balanceIsPacks, billIsPacks, trainer);
+        }
+    }
 
     @BeforeAll
     static void start() {
@@ -125,6 +150,16 @@ class StartSeason1965BuildTests extends BaseTest {
         for (Club c : game.getAllClubs()) {
             clubsInGame.add(c.getDataId());
         }
+        playerClub = game.getCurrentClub().getDataId();
+        List<DataRecord> squads = db.getGameData().records("squad", SEASON);
+        packSquads = squads.size();
+        for (DataRecord sq : squads) {
+            Club data = db.getClubByDataId(sq.ref("club"));
+            Club c = data == null ? null : game.getClubById(data.getId());
+            if (c != null) {
+                setups.put(c.getDataId(), setupOf(game, db, c, sq));
+            }
+        }
         LocalDate day = LocalDate.of(1965, 8, 21);
         englandBodies = Bodies.table().bodiesOn("england", day);
         scotlandBodies = Bodies.table().bodiesOn("scotland", day);
@@ -147,6 +182,32 @@ class StartSeason1965BuildTests extends BaseTest {
         scotlandFull = LeagueDetail.atBuild(data, "scottish-league", "scotland", 1).builds();
     }
 
+    private static Setup setupOf(SaveGame game, DatabaseLoader db, Club c, DataRecord sq) {
+        Person top = StaffRoles.topPostOf(game, c);
+        Person packManager = db.getPersonByDataId(sq.ref("manager"));
+        Person packPresident = db.getPersonByDataId(sq.ref("president"));
+        CommitteeMember chairman = c.getCommittee() == null ? null : c.getCommittee().member(CommitteeMember.PRESIDENT);
+        int engaged = 0;
+        for (Player p : c.getPlayers()) {
+            if (c.getContractForPlayer(p.getId()) != null) {
+                engaged++;
+            }
+        }
+        boolean balance = sq.decimal("balance") != null && c.getClubBalance() != null
+                && sq.decimal("balance").compareTo(c.getClubBalance()) == 0 && c.getClubBalance().signum() > 0;
+        // the bill: the squad's yearly wageBill over 52 weeks, to a pound (whole shillings a man); none named: any bill
+        java.math.BigDecimal bill = ContractTerms.wageBill(c, false);
+        boolean billIsPacks = sq.decimal("wageBill") == null ? bill.signum() >= 0
+                : Math.abs(bill.doubleValue() - sq.decimal("wageBill").doubleValue() / 52) <= 1.0;
+        return new Setup(c.getRung(), top == null ? null : top.getContractTitle(), RoleTitles.shown(game, c),
+                top != null && packManager != null && top == packManager,
+                // the squad's president when it names one (every League squad), else the committee's own
+                chairman != null && (packPresident == null || packPresident.getName().equals(chairman.getName())
+                        && packPresident.getLastname().equals(chairman.getLastname())),
+                c.getPlayers().size(), engaged, balance, billIsPacks, StaffRoles.trainerOf(game, c) != null,
+                packManager != null);
+    }
+
     @AfterAll
     static void finish() {
         DatabaseLoader.chooseStartSeason(null);
@@ -154,9 +215,9 @@ class StartSeason1965BuildTests extends BaseTest {
     }
 
     @Test
-    void builtFromTheHiddenPackById() {
+    void builtFromThePackById() {
         assertEquals(SEASON, startSeason);
-        assertTrue(hidden, "New Game does not list 1965-66 yet (Q4 A)");
+        assertFalse(hidden, "New Game lists 1965-66 (START65-UNHIDE)");
     }
 
     @Test
@@ -200,5 +261,43 @@ class StartSeason1965BuildTests extends BaseTest {
                 "scottish-league-cup-1965-66")) {
             assertTrue(editionIds.contains(id), id);
         }
+    }
+
+    @Test
+    void everyClubHasAManagerTitledTopPost() {
+        assertEquals(169, packSquads, "the pack's squads: 129 League clubs and 40 cup entrants");
+        assertEquals(packSquads, setups.size(), "every squad's club is in the game");
+        setups.forEach((club, s) -> {
+            assertEquals("manager", s.rung(), club + ": a 1965 English or Scottish club's rung");
+            assertEquals("manager", s.title(), club + ": the top post is titled Manager");
+            assertEquals("Manager", s.shown(), club);
+            if (s.packManager() && !club.equals(playerClub)) {
+                assertTrue(s.topPostIsPacks(), club + ": the squad's manager holds the post");
+            }
+        });
+        assertTrue(setups.values().stream().filter(Setup::packManager).count() >= 129, "every League squad names one");
+    }
+
+    @Test
+    void everyClubHasItsChairmanEngagementsAndBalance() {
+        setups.forEach((club, s) -> {
+            assertTrue(s.chairmanIsPacks(), club + ": a chairman, the squad's president where it names one");
+            assertTrue(s.men() >= 11, club);
+            assertEquals(s.men(), s.engaged(), club + ": an engagement for every man");
+            assertTrue(s.balanceIsPacks(), club + ": the squad's balance, above nought");
+            assertTrue(s.billIsPacks(), club + ": wages on the squad's yearly bill");
+            assertTrue(s.trainer(), club + ": a trainer");
+        });
+    }
+
+    @Test
+    void anAiClubIsSetUpAsThePlayersClub() {
+        Setup mine = setups.get("liverpool");
+        Setup theirs = setups.get("everton");
+        assertNotNull(mine);
+        assertNotNull(theirs);
+        assertEquals("liverpool", playerClub);
+        assertEquals(mine.shape(), theirs.shape(), "D31: the same setup, the player's club and the AI's");
+        assertTrue(theirs.topPostIsPacks() && !mine.topPostIsPacks(), "the player holds his own club's top post");
     }
 }

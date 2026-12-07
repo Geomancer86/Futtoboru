@@ -75,7 +75,7 @@ public final class OppositionData {
 
         /** @return the hub's one line for step 1: "Preston North End, 2-3-5 (Combination). Unbeaten in their last 4." */
         public Text hubLine() {
-            return Text.of("hub_other_side_line", clubName, shape != null ? shape.label() : "",
+            return Text.of("hub_other_side_line", clubName, MatchHub.shapeWord(shape), // TAC65-13
                     Text.of(style != null ? style.labelKey() : ClubStyle.COMBINATION.labelKey()), form);
         }
 

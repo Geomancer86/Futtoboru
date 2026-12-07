@@ -108,7 +108,7 @@ def main(argv=None) -> int:
         if not a.dry_run and r["stats"]["men"]:
             stg.write(r["path"], r["squads"])
     if not a.dry_run and total:
-        stg.write(staging / "people.json", people)
+        stg.write_people(staging / "people.json", people)
     print("generated men:", total, "(dry run)" if a.dry_run else "")
     return 0
 

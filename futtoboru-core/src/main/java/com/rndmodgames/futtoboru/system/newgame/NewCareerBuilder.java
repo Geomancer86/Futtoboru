@@ -920,6 +920,13 @@ public final class NewCareerBuilder {
         Log.info(Log.UI_MENU, TAG, "start: " + primaryProfession.getName() + " in " + startingCountry.getCommonName()
                 + (assignedClub != null ? " at " + assignedClub.getName() : ", no club"));
 
+        // Step 7a (START65-09, D31): a pack naming its squads' managers puts each in his club's top post (not the
+        // player's club: he holds it), before the first day's staff are made; nothing before 1965
+        int packPosts = com.rndmodgames.futtoboru.engine.club.PackPosts.topPosts(currentGame);
+        if (packPosts > 0) {
+            Log.info(Log.UI_MENU, TAG, "top posts from the pack: " + packPosts);
+        }
+
         // Step 8: season scripts
         if (startingSeason.getSeasonScripts() == null) {
             throw new IllegalStateException("Season scripts list is null.");
@@ -959,6 +966,8 @@ public final class NewCareerBuilder {
                         Futtoboru.randomOf(app), null));
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
+        // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
+        com.rndmodgames.futtoboru.engine.club.PackPosts.chairmen(currentGame);
         // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)
         com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(currentGame);
         // Step 12b1a (D60 P6): every club's stature, from its standing signals on day one
@@ -1004,6 +1013,12 @@ public final class NewCareerBuilder {
                         startingCountry, assignedClub, currentGame.getGameStartDate(), post);
                 if (welcome != null) {
                     messageManager.deliverMessage(welcome);
+                }
+                // START65-13: the laws of the season, only for an era that has laws to list (not 1888)
+                Message laws = com.rndmodgames.futtoboru.engine.era.SeasonLaws.letter(currentGame.getGameStartDate(),
+                        startingCountry != null ? startingCountry.getDataId() : null);
+                if (laws != null) {
+                    messageManager.deliverMessage(laws);
                 }
             } else {
                 Log.error(Log.UI_MENU, TAG, "MessageManager not available: no welcome letter");

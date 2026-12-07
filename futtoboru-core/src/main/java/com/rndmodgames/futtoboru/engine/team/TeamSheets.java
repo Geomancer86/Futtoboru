@@ -103,7 +103,7 @@ public final class TeamSheets {
     public static TeamSheet standing(Club club) {
         TeamSheet sheet = club.getTeamSheet();
         if (sheet == null) {
-            sheet = TeamSelector.bestSheet(club.getId(), available(club), null);
+            sheet = committeeSheet(club, available(club), null, null);
             club.setTeamSheet(sheet);
             return sheet;
         }
@@ -128,7 +128,7 @@ public final class TeamSheets {
     public static TeamSheet peek(Club club) {
         TeamSheet stored = club.getTeamSheet();
         if (stored == null) {
-            return TeamSelector.bestSheet(club.getId(), available(club), null);
+            return committeeSheet(club, available(club), null, null);
         }
         TeamSheet sheet = stored.copy();
         if (sheet.getClubId() == null) {
@@ -384,7 +384,23 @@ public final class TeamSheets {
         }
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
-        return TeamSelector.bestSheet(club.getId(), fit, TeamSelector.form(fit, rng));
+        return committeeSheet(club, fit, TeamSelector.form(fit, rng), match != null && match.getMatchDateTime() != null
+                ? match.getMatchDateTime() : game != null ? game.getGameDate() : null);
+    }
+
+    /**
+     * TAC65-04: the committee's best sheet ({@link TeamSelector#bestSheet(Long, List, Map, int, String)}) for the
+     * season of {@code when} in the club's country: the shapes of the era only (no 2-3-5 on a 1965 sheet; before
+     * 1958 the 1888 rule, unchanged). {@code when} null: the date of the game being played (none: 1888-89).
+     */
+    public static TeamSheet committeeSheet(Club club, List<Player> fit, Map<Long, Double> form, LocalDateTime when) {
+        if (when == null) {
+            SaveGame current = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
+            when = current != null ? current.getGameDate() : null;
+        }
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(when);
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        return TeamSelector.bestSheet(club.getId(), fit, form, season, country);
     }
 
     /**
@@ -707,7 +723,7 @@ public final class TeamSheets {
      * ({@link TeamSelector#bestSheet}, without the day's form). Nothing is changed until {@link #accept}.
      */
     public static TeamSheet bestSuggestion(Club club) {
-        return TeamSelector.bestSheet(club.getId(), available(club), null);
+        return committeeSheet(club, available(club), null, null);
     }
 
     /** SHEET-01: what {@code suggestion} would change in {@code current} (men of {@code club}'s squad). */

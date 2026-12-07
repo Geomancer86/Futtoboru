@@ -113,7 +113,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             ratings[pid] = gen_fill.rating_for(pid, SEASON, p)
         out[club] = (kept, need)
     if write:
-        st.write(staging / "people.json", people)
+        st.write_people(staging / "people.json", people)
         st.write(sq_path, squads)
     return out
 

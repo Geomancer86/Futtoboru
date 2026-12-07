@@ -238,11 +238,14 @@ public class MatchPreviewScreenTable extends VisTable {
         this.row();
         this.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
 
-        VisTable sheets = new VisTable(true);
-        addSheet(sheets, match, home, homeSheet);
-        addSheet(sheets, match, away, awaySheet);
+        // TAC65-13: the two elevens side by side where the panel has room, the away eleven under the home one where
+        // it has not (960x540: a ~650 panel)
+        VisTable homeColumn = new VisTable(true);
+        addSheet(homeColumn, match, home, homeSheet);
+        VisTable awayColumn = new VisTable(true);
+        addSheet(awayColumn, match, away, awaySheet);
         this.row();
-        this.add(sheets).center().top().padTop(UiTheme.space("sm"));
+        this.add(new com.rndmodgames.futtoboru.ui.SideBySide(homeColumn, awayColumn, 0f, 0f, false)).center().top().padTop(UiTheme.space("sm"));
     }
 
     /** Competition, round, date, the ground picture, the venue and the kick-off forecast. */
@@ -251,17 +254,21 @@ public class MatchPreviewScreenTable extends VisTable {
 
         // U-20 lane C: a header card: both clubs (kit swatch, name) in the title role, then the ground and the details
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
-        VisTable fixture = new VisTable();
+        VisTable homeSide = new VisTable();
         Color[] chips = kitColours(homeClub, awayClub, day); // MD-02b: the clash rule, as on the pitch
-        fixture.add(swatch(chips[0])).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
+        homeSide.add(swatch(chips[0])).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
         int crestScale = (int) UiTheme.size("crest.fixture.scale"); // DESK-ART: each club's crest by its name
-        fixture.add(crest(homeClub, day, crestScale)).padRight(UiTheme.space("xs"));
-        fixture.add(CompetitionUi.title(homeClub.getName()));
+        homeSide.add(crest(homeClub, day, crestScale)).padRight(UiTheme.space("xs"));
+        homeSide.add(CompetitionUi.title(homeClub.getName()));
         VisLabel vs = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
-        fixture.add(vs).padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
-        fixture.add(CompetitionUi.title(awayClub.getName()));
-        fixture.add(crest(awayClub, day, crestScale)).padLeft(UiTheme.space("xs"));
-        fixture.add(swatch(chips[1])).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
+        homeSide.add(vs).padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"));
+        VisTable awaySide = new VisTable();
+        awaySide.add(CompetitionUi.title(awayClub.getName()));
+        awaySide.add(crest(awayClub, day, crestScale)).padLeft(UiTheme.space("xs"));
+        awaySide.add(swatch(chips[1])).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
+        // TAC65-13: two long names (Preston North End v West Bromwich Albion) put the away club on a line of its own
+        // in a narrow panel
+        Actor fixture = new com.rndmodgames.futtoboru.ui.SideBySide(homeSide, awaySide, 0f, 0f, false);
 
         // P2-14: the match's neutral ground (a cup semi-final or final), else the home club's season ground
         Stadium venue = NeutralVenues.stadiumOf(match, save);
@@ -277,6 +284,14 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel l = new WrapLabel(line);
             l.setColor(UiTheme.color("text.heading"));
             info.add(l).left();
+            info.row();
+        }
+        if (com.rndmodgames.futtoboru.engine.schedule.FixtureTags.isContinental(match)) {
+            // CONT-07: a continental tie carries its badge, so it never reads as a domestic cup tie
+            VisTable badge = com.rndmodgames.futtoboru.ui.FixtureTagBadge.badge(
+                    com.rndmodgames.futtoboru.engine.schedule.FixtureTags.Tag.CONTINENTAL);
+            badge.setName(CONTINENTAL_BADGE_NAME);
+            info.add(badge).left();
             info.row();
         }
         if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
@@ -327,20 +342,19 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable header = new VisTable();
         header.setBackground(CompetitionUi.card());
         header.pad(UiTheme.space("sm"));
-        header.add(fixture).colspan(2).center().padBottom(UiTheme.space("sm")).row();
-        header.add(game.getGroundArt().picture(GroundArt.groundId(venue), false, UiTheme.size("art.ground.panel.w"),
-                UiTheme.size("art.ground.panel.h"))).top();
-        header.add(info).top().left().padLeft(UiTheme.space("md"));
+        header.add(fixture).center().padBottom(UiTheme.space("sm")).row();
+        // TAC65-13: the ground picture and the details side by side, the details under the picture in a narrow panel
+        header.add(new com.rndmodgames.futtoboru.ui.SideBySide(game.getGroundArt().picture(GroundArt.groundId(venue), false,
+                UiTheme.size("art.ground.panel.w"), UiTheme.size("art.ground.panel.h")), info,
+                UiTheme.space("md"), 0f, false)).left();
         this.row();
         if (follow == null) {
             this.add(header).center().pad(UiTheme.space("sm"));
             return;
         }
         // QOL-PREVIEW: the ways to follow the match beside the venue card (no extra height: above the fold at 1280x720)
-        VisTable top = new VisTable();
-        top.add(header).top();
-        top.add(follow).center().padLeft(UiTheme.space("md"));
-        this.add(top).center().pad(UiTheme.space("sm"));
+        // TAC65-13: under the card in a narrow panel
+        this.add(new com.rndmodgames.futtoboru.ui.SideBySide(header, follow, UiTheme.space("md"), 0f, false)).center().pad(UiTheme.space("sm"));
     }
 
     private static String competitionName(Match match, SaveGame save) {
@@ -404,10 +418,10 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         String captain = captainMan != null ? name(captainMan) : null;
         boolean confirmed = CaptainOrders.confirmed(sheet, match);
-        String shape = sheet != null ? sheet.getShape().label() : null;
+        String shape = sheet != null ? MatchHub.shapeWord(sheet.getShape()) : null; // TAC65-13
         String style = sheet != null ? LanguageModLoader.getValue(ordersStyleKey(sheet.getStyle())) : null;
         String word = DressingRoomWord.wordOf(match, mine); // MD-01d
-        VisTable strip = new VisTable(true);
+        List<VisTable> cards = new ArrayList<>();
         boolean changed = CaptainOrders.changedSince(sheet, match);
         MatchHub.StepView otherSide = MatchHub.otherSide(opposition != null ? opposition.hubLine() : null,
                 oppositionRead == match);
@@ -417,10 +431,11 @@ public class MatchPreviewScreenTable extends VisTable {
             if (view.step() == MatchHub.Step.OTHER_SIDE) {
                 watchHint(card, save, mine);
             }
-            strip.add(card).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
+            cards.add(card);
         }
+        // TAC65-13: the four steps in a row, two and two in a narrow panel (each pair stacks again if it must)
         this.row();
-        this.add(strip).center().padTop(UiTheme.space("xs"));
+        this.add(stepPairs(cards)).center().padTop(UiTheme.space("xs"));
         buildTravel(match, home, away, mine); // TRAVEL-01
         // MD-01c: step 3's card, in place under the strip
         boolean frozen = (isHome ? match.getHomeSheet() : match.getAwaySheet()) != null;
@@ -522,7 +537,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisSelectBox<TeamShape> shapeBox = new VisSelectBox<TeamShape>() {
             @Override
             protected String toString(TeamShape shape) {
-                return shape.label();
+                return MatchHub.shapeWord(shape); // TAC65-13
             }
         };
         shapeBox.setName(ORDERS_SHAPE_NAME);
@@ -840,6 +855,28 @@ public class MatchPreviewScreenTable extends VisTable {
         return card;
     }
 
+    /** TAC65-13: the step cards in pairs, the pairs side by side when the panel has room */
+    private static Actor stepPairs(List<VisTable> cards) {
+        List<Actor> pairs = new ArrayList<>();
+        for (int i = 0; i < cards.size(); i += 2) {
+            VisTable a = stepCell(cards.get(i));
+            pairs.add(i + 1 < cards.size()
+                    ? new com.rndmodgames.futtoboru.ui.SideBySide(a, stepCell(cards.get(i + 1)), 0f, 0f, false) : a);
+        }
+        Actor row = pairs.get(0);
+        for (int i = 1; i < pairs.size(); i++) {
+            row = new com.rndmodgames.futtoboru.ui.SideBySide(row, pairs.get(i), 0f, 0f, false);
+        }
+        return row;
+    }
+
+    /** a step card at its width, padded as the strip's cells were */
+    private static VisTable stepCell(VisTable card) {
+        VisTable cell = new VisTable();
+        cell.add(card).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
+        return cell;
+    }
+
     private void openStep(MatchHub.Step step) {
         MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
         if (step == MatchHub.Step.CAPTAIN_ORDERS) {
@@ -884,6 +921,11 @@ public class MatchPreviewScreenTable extends VisTable {
      * bar, their eleven in its shape with our view of each man (a word and stars, as precise as our eyes), shape and
      * style, form, their last why line, the men to fear and the men out. Reading it marks step 1 done.
      */
+    /** TAC65-13: the match's day, for the era's words (null: the base words) */
+    private static LocalDate dayOf(Match match) {
+        return match != null && match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+    }
+
     private void buildOpposition(OppositionData.Card card, Match match) {
         VisTable bar = new VisTable(true);
         bar.setBackground(CompetitionUi.card());
@@ -912,7 +954,7 @@ public class MatchPreviewScreenTable extends VisTable {
         title.setColor(UiTheme.color("text.heading"));
         body.add(title).left().colspan(2).row();
         if (card.shape() != null) {
-            VisLabel shape = new WrapLabel(LanguageModLoader.format("opp_shape_style", card.shape().label(),
+            VisLabel shape = new WrapLabel(LanguageModLoader.format("opp_shape_style", MatchHub.shapeWord(card.shape()),
                     LanguageModLoader.getValue(card.style().labelKey())));
             UiTooltips.tip(shape, card.style().tipKey());
             body.add(shape).left().colspan(2).row();
@@ -925,7 +967,7 @@ public class MatchPreviewScreenTable extends VisTable {
             left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_none"))).left().colspan(4).row();
         }
         for (OppositionData.Man man : card.eleven()) {
-            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(man.slot().labelKey()));
+            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(man.slot().labelKey(dayOf(match)))); // TAC65-13
             pos.setColor(UiTheme.color("text.secondary"));
             left.add(pos).left().width(UiTheme.size("preview.col.pos"));
             // LINK-04: their man's name opens his player page (plain text for an empty place or without a live menu)
@@ -943,8 +985,9 @@ public class MatchPreviewScreenTable extends VisTable {
             left.add(PerceptionCard.stars(man.view())).left();
             left.row();
         }
-        left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_note"))).left().colspan(4)
-                .padTop(UiTheme.space("xs")).row();
+        VisLabel elevenNote = CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_note"));
+        elevenNote.setWrap(true); // TAC65-13: the note wraps to the eleven's width, never widens the card
+        left.add(elevenNote).left().colspan(4).growX().padTop(UiTheme.space("xs")).row();
 
         VisTable right = new VisTable(true);
         right.top().left();
@@ -966,8 +1009,8 @@ public class MatchPreviewScreenTable extends VisTable {
             right.add(wrapped(OppositionData.render(t), "text.primary")).left().growX().row();
         }
 
-        body.add(left).top().left().padRight(UiTheme.space("md"));
-        body.add(right).top().left().width(UiTheme.size("col.xwide"));
+        // TAC65-13: the form and the fear under the eleven in a narrow panel
+        body.add(new com.rndmodgames.futtoboru.ui.SideBySide(left, right, UiTheme.space("md"), UiTheme.size("col.xwide"), false)).top().left();
         this.row();
         this.add(body).center().top().pad(UiTheme.space("sm"));
     }
@@ -1239,7 +1282,8 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable column = new VisTable(true);
         column.top().left();
         Color shirt = kitColour(club, date);
-        VisLabel title = new WrapLabel(club.getName() + (sheet != null ? "  " + sheet.getShape().label() : ""));
+        VisLabel title = new WrapLabel(club.getName()
+                + (sheet != null ? "  " + MatchHub.shapeWord(sheet.getShape()) : "")); // TAC65-13
         title.setFontScale(UiTheme.fontScale("subheading"));
         title.setColor(UiTheme.color("text.heading"));
         column.add(title).left().colspan(4);
@@ -1310,7 +1354,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
             column.add(man).left().width(UiTheme.size("preview.col.name"));
-            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(line.slot().labelKey()));
+            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(line.slot().labelKey(date))); // TAC65-13: "Midfield" from 1965
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
@@ -1366,6 +1410,9 @@ public class MatchPreviewScreenTable extends VisTable {
         column.add(chips).left().colspan(4).padBottom(UiTheme.space("xs"));
         column.row();
     }
+
+    /** CONT-07: actor name of the continental-tie badge in the header (layout tests). */
+    public static final String CONTINENTAL_BADGE_NAME = "match-header-continental";
 
     /** DESK-ART: actor name of a club crest in the preview and result headers (layout tests). */
     public static final String CREST_NAME = "match-header-crest";

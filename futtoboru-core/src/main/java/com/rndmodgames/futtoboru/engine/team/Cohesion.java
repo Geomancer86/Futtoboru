@@ -262,7 +262,8 @@ public final class Cohesion {
 
     /** @return how much a man counts in a place: 1 in his own position, less out of it (unknown position: 1) */
     public static double fit(Player p, Position place) {
-        if (p == null || p.getPosition() == null || place == null || p.getPosition() == place) {
+        if (p == null || p.getPosition() == null || place == null || p.getPosition().fits(place)) {
+            // TAC65-04: the nearest v2 place is his own (a half-back as wing-half); a full-back as centre-half is not
             return 1.0;
         }
         return p.getPosition().getLine() == place.getLine() ? SAME_LINE_FIT : OTHER_LINE_FIT;

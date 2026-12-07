@@ -88,6 +88,25 @@ public enum Position {
         return v2;
     }
 
+    /**
+     * TAC65-04 (START_1965.md §5, "the sheet across eras"): true when a man of this season position plays {@code slot}
+     * as his own place: the same place, or its nearest v2 place (a half-back is a wing-half, a centre-forward a
+     * striker, and back). Every other place is out of position (a full-back as centre-half: the same line, so the
+     * TAC-07 / G-01 same-line penalty). The 1888 places alone keep plain equality, so old sheets fit as before.
+     */
+    public boolean fits(Position slot) {
+        return this == slot || (slot != null && nearest() == slot.nearest());
+    }
+
+    /** The place's era-free kind: a wing-half reads as a half-back, a striker as a centre-forward. */
+    private Position nearest() {
+        return switch (this) {
+        case WING_HALF -> HALF_BACK;
+        case STRIKER -> CENTRE_FORWARD;
+        default -> this;
+        };
+    }
+
     /** @return the place's rank in {@link #ORDER} (for sorting lists of men) */
     public int displayOrder() {
         for (int i = 0; i < ORDER.length; i++) {
