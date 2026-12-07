@@ -3213,6 +3213,145 @@ def check_body_links(files, authority_ids: set, rep: Report):
                         rep.error(f"{w}.parents[{j}].from", f"before `{pid}` was founded ({founded[pid]})")
 
 
+# CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
+CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "editions", "confidence", "sources", "notes"}
+CONTINENTAL_KINDS = {"playable", "ai", "news"}
+CONTINENTAL_SCOPES = {"continents", "countries", "holdersOf"}
+CONTINENTAL_EDITION_FIELDS = {"season", "start", "end", "entries", "final", "confidence", "sources", "notes"}
+CONTINENTAL_FINAL_FIELDS = {"date", "winner", "runnerUp", "score", "extraTime", "venue", "city"}
+# CONT-03: the body kinds that may organise one (GOVERNING_BODIES 2.1; the Fairs/Mitropa committees come later)
+CONTINENTAL_ORGANISER_KINDS = {"confederation", "world", "national"}
+SCORE_RE = re.compile(r"^\d{1,2}-\d{1,2}$")
+
+
+def check_continental(data, where: str, name: str, rep: Report, refs: list) -> str | None:
+    """CONT-01: one continental competition: id = file name, an organiser body id, one scope, a kind, a first season
+    and its editions (season keys in the competition's own calendar, ascending, none before `from`; a history edition
+    holds the final: a date inside the season, winner, runner-up and a winner-first score). Returns the id when the
+    record is an object with an id."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object (one competition per file)")
+        return None
+    for k in data:
+        if k not in CONTINENTAL_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    cid = data.get("id")
+    if not isinstance(cid, str) or not ID_RE.match(cid):
+        rep.error(f"{where}.id", "expected a lower-case id")
+        cid = None
+    elif cid != name:
+        rep.error(f"{where}.id", f"`{cid}` differs from its file name `{name}`")
+    if not isinstance(data.get("name"), str) or not data["name"].strip():
+        rep.error(f"{where}.name", "required")
+    if not isinstance(data.get("organiser"), str) or not data["organiser"]:
+        rep.error(f"{where}.organiser", "required: a body id (era/bodies.json)")
+    if data.get("kind") not in CONTINENTAL_KINDS:
+        rep.error(f"{where}.kind", f"expected one of {sorted(CONTINENTAL_KINDS)}")
+    if data.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+    if not isinstance(data.get("sources"), list) or (not data["sources"] and data.get("confidence") != "placeholder"):
+        rep.error(f"{where}.sources", "at least one source (or confidence placeholder)")
+    scope = data.get("scope")
+    if not isinstance(scope, dict) or len(scope) != 1 or next(iter(scope)) not in CONTINENTAL_SCOPES:
+        rep.error(f"{where}.scope", f"expected exactly one of {sorted(CONTINENTAL_SCOPES)}")
+    else:
+        key, val = next(iter(scope.items()))
+        if not isinstance(val, list) or not val or not all(isinstance(x, str) for x in val):
+            rep.error(f"{where}.scope.{key}", "expected a non-empty list of ids")
+        elif key != "holdersOf":
+            kind = "continent" if key == "continents" else "country"
+            for i, x in enumerate(val):
+                refs.append((kind, x, f"{where}.scope.{key}[{i}]"))
+    first = data.get("from")
+    first_start = season_start(first)
+    split = isinstance(first, str) and "-" in first
+    if first_start is None:
+        rep.error(f"{where}.from", "expected a season key (1955-56, or 1960 for a calendar-year competition)")
+    eds = data.get("editions")
+    if not isinstance(eds, list):
+        rep.error(f"{where}.editions", "expected a list (empty until history lands)")
+        return cid
+    last = None
+    for i, ed in enumerate(eds):
+        w = f"{where}.editions[{i}]"
+        if not isinstance(ed, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in ed:
+            if k not in CONTINENTAL_EDITION_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        s = ed.get("season")
+        start = season_start(s)
+        if start is None:
+            rep.error(f"{w}.season", "expected a season key")
+            continue
+        if first_start is not None and ("-" in s) != split:
+            rep.error(f"{w}.season", f"`{s}` is not in the competition's calendar (`from` is `{first}`)")
+        if first_start is not None and start < first_start:
+            rep.error(f"{w}.season", f"`{s}` is before the first edition `{first}`")
+        if last is not None and start <= last:
+            rep.error(f"{w}.season", "editions must be in ascending season order, one per season")
+        last = start
+        if ed.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(ed.get("sources"), list) or (not ed["sources"] and ed.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+        if "entries" in ed and not isinstance(ed["entries"], list):
+            rep.error(f"{w}.entries", "expected a list")
+        fin = ed.get("final")
+        if fin is None:
+            continue
+        if not isinstance(fin, dict):
+            rep.error(f"{w}.final", "expected an object")
+            continue
+        for k in fin:
+            if k not in CONTINENTAL_FINAL_FIELDS:
+                rep.error(f"{w}.final.{k}", "unknown field")
+        for k in ("winner", "runnerUp"):
+            if not isinstance(fin.get(k), str) or not fin[k].strip():
+                rep.error(f"{w}.final.{k}", "required")
+        if isinstance(fin.get("winner"), str) and fin.get("winner") == fin.get("runnerUp"):
+            rep.error(f"{w}.final", "winner and runner-up are the same")
+        if not isinstance(fin.get("score"), str) or not SCORE_RE.match(fin["score"]):
+            rep.error(f"{w}.final.score", "expected the winner's goals first, `4-3`")
+        else:
+            a, b = (int(x) for x in fin["score"].split("-"))
+            if a < b:
+                rep.error(f"{w}.final.score", "the winner's goals come first")
+        if "extraTime" in fin and not isinstance(fin["extraTime"], bool):
+            rep.error(f"{w}.final.extraTime", "expected true or false")
+        d = _body_date(fin.get("date"))
+        if d is None:
+            rep.error(f"{w}.final.date", "expected a date yyyy-mm-dd")
+        elif not start <= d.year <= start + (1 if "-" in s else 0):
+            rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
+    return cid
+
+
+def check_continental_organisers(files, era_bodies, rep: Report):
+    """CONT-03: every organiser is an era body of an organising kind (a confederation, FIFA, or a national
+    association for a two-country cup), founded by the first edition's start year."""
+    bodies = {}
+    for data, _ in era_bodies:
+        for b in data.get("bodies", []) if isinstance(data, dict) else []:
+            if isinstance(b, dict) and isinstance(b.get("id"), str):
+                bodies[b["id"]] = b
+    for data, where in files:
+        org = data.get("organiser")
+        if not isinstance(org, str) or not org:
+            continue
+        b = bodies.get(org)
+        if b is None:
+            rep.error(f"{where}.organiser", f"`{org}` is not a body in era/bodies.json")
+            continue
+        if b.get("kind") not in CONTINENTAL_ORGANISER_KINDS:
+            rep.error(f"{where}.organiser", f"`{org}` is a `{b.get('kind')}` body, not one of "
+                                            f"{sorted(CONTINENTAL_ORGANISER_KINDS)}")
+        founded, first = _body_date(b.get("from")), season_start(data.get("from"))
+        if founded and first is not None and founded.year > first:
+            rep.error(f"{where}.organiser", f"`{org}` was founded {founded}, after the first edition `{data['from']}`")
+
+
 LIVING_HISTORY_SHARES = ("formation", "urgent", "returnBonus", "voteBand", "ownState", "conservatism", "narrowly")
 LIVING_HISTORY_INTS = ("streakMonths", "streakWindow", "streakWindowMonths", "boundSeasons", "lawsPerBodyYear")
 
@@ -4500,6 +4639,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
+    continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
 
     index = root / "index.txt"
     if not index.exists():
@@ -4583,6 +4723,12 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
+                continue
+            if parts[0] == "continental":
+                if len(parts) != 2 or not f.endswith(".json"):
+                    rep.error(where, "a continental file is continental/<id>.json")
+                elif check_continental(data, where, parts[1][:-5], rep, refs) is not None:
+                    continental.append((data, where))
                 continue
             if parts[0] == "tactics":
                 if f == "tactics/options.json":
@@ -4699,6 +4845,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
         check_results(data, where, sid, seasons.get(sid), rep)
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
+    check_continental_organisers(continental, era_bodies, rep)
     check_pyramid_bodies(pyramid_files, authority_ids, rep)
     check_membership_bodies(country_files, authority_rows, rep)
     check_club_state_countries(s.clubs, country_files, rep)
