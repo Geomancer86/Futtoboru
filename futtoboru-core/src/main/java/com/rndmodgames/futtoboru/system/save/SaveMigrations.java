@@ -51,6 +51,9 @@ public final class SaveMigrations {
         // MGR-03b: v10 -> v11 adds the optional Club.rung and Person.contractTitle; the legacy manager's title, the
         // latch and the titles are given after the load (TopPost.ensure, SaveCodec)
         STEPS.put(10, UnaryOperator.identity());
+        // RG-4: v11 -> v12 adds game.regenProfiles; an older save has none, so the load builds it from source A
+        // (RegenProfiles.ensure, SaveCodec) from the men the save holds
+        STEPS.put(11, UnaryOperator.identity());
     }
 
     private SaveMigrations() {
