@@ -17,6 +17,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots). **WS note 6 Dec (research PM, from PACK-91b):** the same test also fails on clean develop with a double registration: player 1003383 registered with club 29 and club 800014 in 1889 (theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
 | NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
 | 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
+| POL-01 (bug, B3 next v2 #1): friendlies get their own laws (era default, home club's country) in EraRules reads, instant + ECS, so the League substitute rule stops reaching them | BOOK3PRO | `b3/POL-01` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -27,7 +28,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | POL-01 (bug) | friendlies are unscoped matches, so the League substitute rule reaches them: friendlies get their own laws (era default, home club's country) in `EraRules` reads, instant + ECS | Sonnet | 1965 review §1; SUB-02/04 notes |
 | 2 | POL-02 (bug) | `GroundRent` / `StartingTerms` estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | Sonnet | review §4; ECO-15 note |
 | 3 | POL-03 (bug) | news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | Opus (save) | review §5 |
 | 4 | POL-04 (bug) | `dfb-1950` body becomes `germany` after 1990 (dated successor via aliases), no 1965 change | Sonnet | review §7 |
