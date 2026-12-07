@@ -45,7 +45,7 @@ public enum TeamShape {
 
     /*
      * TAC65-02 (START_1965.md §5, Shapes v2): the shapes of the 1958-70 game, labels and slots only (no engine
-     * behaviour yet). Not offered anywhere until TAC65-03 gates them in tactics/options.json ({@link #modern()}).
+     * behaviour yet). TAC65-03 gates them in tactics/options.json (offered by date and country); no committee picks them.
      * Appended after the old shapes so their ordinals (and the ECS hashes that mix them) stay as they were.
      */
 
@@ -85,13 +85,14 @@ public enum TeamShape {
 
     /** TAC-03: false for a shape no committee of the day picked by itself (the one-back 1-3-6). */
     public boolean usualPick() {
-        // ERA-25: the W-M comes with a tactic, never by itself; TAC65-02: the modern shapes wait for TAC65-03's gates
+        // ERA-25: the W-M comes with a tactic, never by itself; the modern shapes wait for TAC65-04/07 (committees)
         return this != ONE_THREE_SIX && this != W_M && !modern();
     }
 
     /**
-     * TAC65-02: true for the Shapes v2 of the 1958-70 game (4-2-4 and after). Until TAC65-03 lists them in
-     * {@code tactics/options.json} they are offered nowhere: no sheet picker, no committee pick, no in-match order.
+     * TAC65-02: true for the Shapes v2 of the 1958-70 game (4-2-4 and after). The sheet picker offers them by
+     * the era gates of {@code tactics/options.json} (TAC65-03); still no committee pick (TAC65-04/07) and no in-match
+     * order (TAC65-05).
      */
     public boolean modern() {
         return ordinal() >= FOUR_TWO_FOUR.ordinal();

@@ -69,14 +69,14 @@ class TeamShapeTests {
     }
 
     @Test
-    void theModernShapesAreOfferedNowhereYet() {
+    void theModernShapesAreNoCommitteePickNorInMatchOrderAndWaitForTheirSeason() {
         for (TeamShape shape : MODERN) {
-            assertFalse(shape.usualPick(), shape.label());
-            assertFalse(Shape.valueOf(shape.name()).inMatchOrder(), shape.label());
-            assertEquals(TeamShape.TWO_THREE_FIVE, TacticEra.shapePlayed(shape, 1966, false), shape.label());
+            assertFalse(shape.usualPick(), shape.label()); // TAC65-04/07
+            assertFalse(Shape.valueOf(shape.name()).inMatchOrder(), shape.label()); // TAC65-05
+            assertEquals(TeamShape.TWO_THREE_FIVE, TacticEra.shapePlayed(shape, 1957, false), shape.label());
         }
-        for (int season : new int[] {1888, 1930, 1966}) {
-            List<TeamShape> offered = Arrays.asList(TacticEra.shapesOffered(season, true, TeamShape.TWO_THREE_FIVE));
+        for (int season : new int[] {1888, 1930, 1957}) {
+            List<TeamShape> offered = Arrays.asList(TacticEra.shapesOffered(season, false, TeamShape.TWO_THREE_FIVE));
             for (TeamShape shape : MODERN) {
                 assertFalse(offered.contains(shape), shape.label() + " in " + season);
             }

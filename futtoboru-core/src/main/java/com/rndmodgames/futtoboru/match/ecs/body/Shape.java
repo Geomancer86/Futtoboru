@@ -126,7 +126,7 @@ public enum Shape {
      * from its tactic, not a reshuffle the captain makes at a dead ball.
      */
     public boolean inMatchOrder() {
-        return this != W_M && !modern(); // TAC65-02: the modern shapes wait for TAC65-03's era gates
+        return this != W_M && !modern(); // TAC65-02: the modern shapes wait for their ECS anchors (TAC65-05)
     }
 
     /** TAC65-02: true for the Shapes v2 of the 1958-70 game (4-2-4 and after); see {@code TeamShape.modern()}. */

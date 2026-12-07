@@ -3659,7 +3659,8 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
 
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
                     "INSIDE_LEFT", "LEFT_WING", "CENTRE_HALF", "SWEEPER", "WING_HALF", "STRIKER")
-TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M")
+TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M",
+                 "FOUR_TWO_FOUR", "FOUR_THREE_THREE", "FOUR_FOUR_TWO", "CATENACCIO")  # TAC65-03: Shapes v2
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
@@ -3752,6 +3753,20 @@ def tactic_era_seasons(root: Path | None):
     return out
 
 
+def tactic_country_ids(root: Path | None):
+    """TAC65-03: the country ids of the core pack's countries.json (for a shape step's `countryFrom`); None when the
+    file is not there."""
+    f = root / "core" / "countries.json" if root is not None else None
+    if f is None or not f.is_file():
+        return None
+    try:
+        countries = json.loads(f.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    return {c["id"] for c in countries if isinstance(c, dict) and isinstance(c.get("id"), str)} \
+        if isinstance(countries, list) else None
+
+
 def check_tactics_options(data, where: str, rep: Report, root: Path | None = None):
     """TAC-01 (Tactics Core): tactics/options.json, the one option catalogue every match engine compiles. Groups,
     settings of 2-4 steps with a listed default, and per step a label, a 'what it does' and a counter text key, a source
@@ -3807,6 +3822,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
     bundles = read_bundle_values(root) if root is not None else None
     english = bundles.get("BaseBundle_en_uk") if bundles else None
     era_seasons = tactic_era_seasons(root)  # TAC-13: era event id -> first season start year it is in force
+    tactic_countries = tactic_country_ids(root)  # TAC65-03: countryFrom keys
 
     def text_key(v, w, field):
         if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
@@ -3871,7 +3887,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, f"unknown group `{s.get('group')}`")
         text_key(s.get("labelKey"), w, "labelKey")
         st = s.get("steps")
-        most = 6 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations, not notches
+        most = 9 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations (TAC65-03: nine)
         if not isinstance(st, list) or not 2 <= len(st) <= most:
             rep.error(w, f"`steps` must list 2 to {most} steps")
             st = st if isinstance(st, list) else []
@@ -3890,7 +3906,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             for k in p:
                 if k not in ("id", "labelKey", "doesKey", "counterKey", "source", "fromSeason", "untilSeason",
                              "shape", "legacyStyle", "instruction", "note", "instant", "ecs", "eraFrom", "eraUntil",
-                             "gateKey", "needsEngine"):
+                             "gateKey", "needsEngine", "countryFrom"):
                     rep.error(pw, f"unknown field `{k}`")
             ref = f"{sid}:{pid}"
             if ref in steps:
@@ -3905,14 +3921,28 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
                     rep.error(pw, f"`{k}` must be a season start year within the data range (1888 on)")
             if is_int(fr) and is_int(un) and fr > un:
                 rep.error(pw, "`fromSeason` is after `untilSeason`")
+            # TAC65-03: a country's own first season (country data id -> season start year) replaces fromSeason there
+            cf = p.get("countryFrom")
+            if cf is not None:
+                if not isinstance(cf, dict) or not cf:
+                    rep.error(pw, "`countryFrom` must be an object of country id -> season start year")
+                    cf = {}
+                for c, v in cf.items():
+                    if not isinstance(c, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", c) \
+                            or (tactic_countries is not None and c not in tactic_countries):
+                        rep.error(pw, f"`countryFrom` `{c}` is not a country id (core countries.json)")
+                    if not is_int(v) or not 1888 <= v <= 2100:
+                        rep.error(pw, f"`countryFrom.{c}` must be a season start year within the data range")
+                    elif is_int(un) and v > un:
+                        rep.error(pw, f"`countryFrom.{c}` is after `untilSeason`")
             is_default = pid == s.get("default")
-            if is_default and (fr is not None or un is not None or p.get("needsEngine")):
+            if is_default and (fr is not None or un is not None or cf is not None or p.get("needsEngine")):
                 rep.error(pw, "a default step cannot be era-gated (it is the fallback)")
             # TAC-13: every gate has a reason key; a gate that names an era event matches the era timeline
             needs = p.get("needsEngine")
             if needs is not None and needs is not True:
                 rep.error(pw, "`needsEngine` must be true when present")
-            if fr is not None or un is not None or needs:
+            if fr is not None or un is not None or cf is not None or needs:
                 text_key(p.get("gateKey"), pw, "gateKey")
             elif "gateKey" in p:
                 rep.error(pw, "`gateKey` on a step with no gate")

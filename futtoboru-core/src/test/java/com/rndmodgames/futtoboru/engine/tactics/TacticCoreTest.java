@@ -41,7 +41,7 @@ class TacticCoreTest {
     void everyStepHasAnEffectACounterAndASource() {
         assertTrue(CAT.settings().size() >= 12, "about 15 settings");
         for (Setting s : CAT.settings()) {
-            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 6 : 4; // TAC-03: shapes are formations, not notches
+            int most = TacticCatalogue.SHAPE.equals(s.id()) ? 9 : 4; // TAC-03: shapes are formations (TAC65-03: nine)
             assertTrue(s.steps().size() >= 2 && s.steps().size() <= most, s.id());
             for (Step p : s.steps()) {
                 assertNotNull(p.instant(), p.ref());
@@ -93,9 +93,6 @@ class TacticCoreTest {
             assertEquals(p.legacyStyle(), t.legacyStyle(), p.ref());
         }
         for (TeamShape shape : TeamShape.values()) {
-            if (shape.modern()) {
-                continue; // TAC65-02: the Shapes v2 get their catalogue steps (era gates) in TAC65-03
-            }
             assertNotNull(CAT.shapeStep(shape), shape.label());
         }
         assertEquals("combination", CAT.setting(Tactic.PASSING).defaultId());
