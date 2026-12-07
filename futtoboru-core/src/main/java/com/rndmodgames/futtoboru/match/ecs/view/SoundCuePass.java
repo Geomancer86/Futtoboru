@@ -39,7 +39,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *
  * <p>SND-04b adds the referee's whistle and the crowd's triggers, read from the match's {@link MatchEventLog}
  * ({@link #setEventLog}) after the tick's ball and body cues. From 1891 (the referee on the pitch,
- * {@link #setRefereeOnField}): a short whistle for kick-offs, free kicks, corners, fouls and offsides given and
+ * {@link #setRefereeOnField}): a short whistle for kick-offs, free kicks, penalties awarded (PEN-WHISTLE), corners,
+ * fouls and offsides given and
  * substitutes; the goal whistle {@link #GOAL_WHISTLE_DELAY_S} after a goal; one long blast at half-time; three at full
  * time, panned from where the event was. Before 1891 (MATCH_SOUND Q8 A) one whistle from the touchline, only for an
  * appeal given and the end of each half. Crowd triggers (goal home or away, near miss, foul against a home man, save)
@@ -316,6 +317,9 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
                 if (e.given()) {
                     shortWhistle(e);
                 }
+                break;
+            case PENALTY_AWARDED: // PEN-WHISTLE: from 1891 only (the laws give no penalty before), appealed or not
+                shortWhistle(e);
                 break;
             case DISPUTED_GOAL:
                 if (!refereeOnField && e.given()) {
