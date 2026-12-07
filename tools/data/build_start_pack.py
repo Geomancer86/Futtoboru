@@ -681,6 +681,61 @@ def next_calendar_season(season: str, staging: Path, countries: list, comps: dic
     return rec
 
 
+# FOLD65: the files this builder writes into a pack; any other file the old pack.json lists (a hand-added file such as
+# CONT-16a's qualification.json) is carried over byte for byte with its manifest entry, never lost on a rebuild
+BUILT_FILE = re.compile(r"^(?:(?:clubs|grounds|people|competitions|ids|pack|aliases)\.json"
+                        r"|text/[^/]+/history\.json"
+                        r"|seasons/[^/]+/(?:season|history|squads|results|contracts|economy)\.json"
+                        r"|era/events\.json)$")
+
+
+# FOLD65: staging writes `-1865` into the id (and `1865` into born) of a man whose birth no source printed (the staging
+# placeholder year). promote_season renames those at promotion; a start pack of a later era must too, or a 1965 pack ships
+# `don-weston-1865` born 1865. From this year on a born-1865 man cannot be in a squad, so the year is always the placeholder.
+PLACEHOLDER_ERA = 1925
+
+
+def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set) -> dict:
+    """old id -> new id for the pack's `-1865` placeholder ids (FOLD65): the sourced birth year where staging has one
+    (`stem-1936`), else `stem-u` (promote_season's rule). An id renamed by an earlier build keeps its new id (the pack's
+    aliases.json), so a rebuild never renames twice. A placeholder `born` gets a generated date (gen_fill.birth_for,
+    seeded by the old id), confidence `placeholder` and a note."""
+    if not re.match(r"\d{4}", season) or int(season[:4]) < PLACEHOLDER_ERA:
+        return {}
+    olds = [r["id"] for r in people if promote_season.PLACEHOLDER_ID.match(r["id"])]
+    out = {o: prev_aliases[o] for o in olds if o in prev_aliases}
+    taken = set(taken) | set(out.values())
+    out.update(promote_season._plan_renames({r["id"]: r for r in people}, [o for o in olds if o not in out], taken))
+    for r in people:
+        if str(r.get("born") or "")[:4] == "1865":
+            r["born"] = gen_fill.birth_for({**r, "born": "1865"}, season)
+            r["confidence"] = "placeholder"
+            r["notes"] = (str(r.get("notes") or "") + f" FOLD65: no source prints his birth; date generated for {season} "
+                          f"(placeholder, D30), id renamed from the staging placeholder {r['id']}.").strip()
+    return out
+
+
+def rename_in_files(out: Path, files: list, renames: dict) -> None:
+    """Replace each old id by its new id as a whole JSON string in the pack's written files."""
+    if not renames:
+        return
+    pat = re.compile('"(' + "|".join(re.escape(o) for o in sorted(renames, key=len, reverse=True)) + ')"')
+    for rel in files:
+        f = out / rel
+        if f.suffix == ".json" and f.is_file():
+            t = f.read_text(encoding="utf-8")
+            n = pat.sub(lambda m: '"' + renames[m.group(1)] + '"', t)
+            if n != t:
+                f.write_text(n, encoding="utf-8", newline="\n")
+
+
+def carried_files(out: Path) -> dict:
+    """rel -> bytes: the files the pack's current pack.json lists that this builder does not make."""
+    manifest = _read(out / "pack.json") or {}
+    return {rel: (out / rel).read_bytes() for rel in manifest.get("files") or []
+            if not BUILT_FILE.match(rel) and (out / rel).is_file()}
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -708,6 +763,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             prev_text[tf.parent.name] = _read(tf) or {}
     prev_squads = _read(out / "seasons" / season / "squads.json") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
+    carried = carried_files(out) if out.exists() else {}
+    prev_alias_doc = (_read(out / "aliases.json") or {}) if out.exists() else {}
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -1009,6 +1066,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if added["ground"]:
         put("grounds.json", sorted(added["ground"], key=lambda r: r["id"]))
     people = sorted(added["person"], key=lambda r: r["id"]) + generated
+    renames = placeholder_people(people, season, prev_alias_doc.get("person") or {},
+                                 {r.get("id") for q in root.iterdir() if q.is_dir() and q.name != pack
+                                  for r in _read(q / "people.json") or [] if isinstance(r, dict)} | {r["id"] for r in people})
     if people:
         put("people.json", people)
     if added["competition"]:
@@ -1061,6 +1121,17 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     era = league_era_events(staging, root, pack, season)
     if era:
         put("era/events.json", era)
+    rename_in_files(out, files, renames)
+    if renames or any(prev_alias_doc.get(k) for k in validate.KINDS):
+        aliases = {k: dict(prev_alias_doc.get(k) or {}) for k in validate.KINDS}
+        aliases["person"].update(renames)
+        aliases["person"] = dict(sorted(aliases["person"].items()))
+        put("aliases.json", aliases)
+    for rel, data in sorted(carried.items()):  # FOLD65: hand-added pack files survive the rebuild
+        if rel not in files:
+            (out / rel).parent.mkdir(parents=True, exist_ok=True)
+            (out / rel).write_bytes(data)
+            files.append(rel)
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
                 "seasons": sorted(hist_recs) + [season] + ([next_rec["id"]] if next_rec else []), "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack

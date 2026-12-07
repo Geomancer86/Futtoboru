@@ -250,7 +250,7 @@
       },
       {
         "decade": 1940,
-        "origin": "staging",
+        "origin": "packs+staging",
         "people": 31,
         "firstNames": {
           "Göran": 2,

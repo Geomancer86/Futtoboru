@@ -567,3 +567,21 @@ def test_a_sourced_man_who_left_the_pack_fails_the_build(tmp_path, monkeypatch):
         assert False, "must fail"
     except SystemExit as e:
         assert "`real`" in str(e) and "filler" not in str(e)
+
+
+def test_a_rebuild_carries_over_hand_added_pack_files(tmp_path):
+    """FOLD65: a file the pack.json lists but the builder does not make (CONT-16a qualification.json) survives a rebuild."""
+    out = tmp_path / "season-x"
+    bsp._write(out / "pack.json", {"files": ["clubs.json", "qualification.json", "seasons/1965/squads.json",
+                                             "seasons/1965/extra/notes.json", "missing.json", "ids.json"]})
+    bsp._write(out / "qualification.json", {"slots": 2})
+    bsp._write(out / "seasons" / "1965" / "extra" / "notes.json", {"a": 1})
+    bsp._write(out / "clubs.json", [])
+    bsp._write(out / "seasons" / "1965" / "squads.json", [])
+    got = bsp.carried_files(out)
+    assert sorted(got) == ["qualification.json", "seasons/1965/extra/notes.json"]
+    assert json.loads(got["qualification.json"]) == {"slots": 2}
+    for rel in ("clubs.json", "people.json", "ids.json", "text/en/history.json", "seasons/1966/season.json",
+                "seasons/1965/economy.json", "era/events.json"):
+        assert bsp.BUILT_FILE.match(rel)
+    assert not bsp.BUILT_FILE.match("qualification.json")

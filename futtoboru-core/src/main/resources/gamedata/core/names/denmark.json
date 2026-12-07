@@ -154,9 +154,10 @@
       },
       {
         "decade": 1940,
-        "origin": "staging",
-        "people": 4,
+        "origin": "packs+staging",
+        "people": 5,
         "firstNames": {
+          "Finn": 1,
           "Henning": 1,
           "Jens": 1,
           "Preben": 1,
@@ -165,6 +166,7 @@
         "lastNames": {
           "Arentoft": 1,
           "Boel": 1,
+          "Døssing": 1,
           "Møller": 1,
           "Petersen": 1
         }
@@ -555,6 +557,7 @@
       "Emil Jørgensen",
       "Erik Jensen",
       "Erling Sørensen",
+      "Finn Døssing",
       "Flemming Christensen",
       "Frederik Carstensen",
       "Frederik Markmann",
