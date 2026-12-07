@@ -192,11 +192,13 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         }
     }
 
-    /** FUT-03 E-04: the town's gas lamps at dusk, small warm dots on the street line (never the pitch). */
+    /** FUT-03 E-04: the town's street lamps at dusk (gas, electric or sodium by the date), small dots on the street line (never the pitch). */
     private void lamps(Batch batch, TextureRegion white, SkylineArt sky, int offset, float base, float width) {
         lampsLit = 0;
         GraphicsQuality quality = view.quality();
-        int count = Math.min(SkylineLamps.MAX_LAMPS, Math.round(quality.knob(MODULE, LAMPS)));
+        GroundLamps.Points points = view.stands() == null ? null : GroundLamps.shared().points(view.stands().groundId);
+        int most = points == null ? SkylineLamps.MAX_LAMPS : points.size();
+        int count = Math.min(most, Math.round(quality.knob(MODULE, LAMPS)));
         if (count <= 0 || view.kickOff() == null) {
             return;
         }
@@ -205,25 +207,26 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         if (dusk <= SkylineLamps.FIRST_DUSK) {
             return;
         }
-        int stride = Math.max(1, SkylineLamps.MAX_LAMPS / count);
+        StreetLamps.Look look = SkylineLamps.look(view.kickOff());
+        int stride = points == null ? Math.max(1, SkylineLamps.MAX_LAMPS / count) : 1;
         batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE);
         for (int n = 0; n < count; n++) {
-            double lit = SkylineLamps.lit(n, count, dusk);
+            double lit = SkylineLamps.lit(n, count, dusk) * look.brightness();
             if (lit <= 0) {
                 continue;
             }
             int i = n * stride;
-            float sx = Math.floorMod(SkylineLamps.column(i, sky.width) - offset, sky.width);
+            float sx = Math.floorMod(SkylineLamps.column(i, sky.width, points) - offset, sky.width);
             if (sx > width + 4) {
                 sx -= sky.width;
             }
             if (sx < -4 || sx > width + 4) {
                 continue;
             }
-            float sy = base + SkylineLamps.height(i);
-            ViewColors.set(batch, SkylineLamps.GAS_RGB, (float) (0.25 * lit)); // soft halo
+            float sy = base + SkylineLamps.height(i, points);
+            ViewColors.set(batch, look.rgb(), (float) (0.25 * lit)); // soft halo
             batch.draw(white, sx - 2, sy - 2, 5, 5);
-            ViewColors.set(batch, SkylineLamps.GAS_RGB, (float) lit);
+            ViewColors.set(batch, look.rgb(), (float) lit);
             batch.draw(white, sx - 1, sy - 1, 2, 2);
             lampsLit++;
         }

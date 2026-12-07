@@ -208,7 +208,7 @@ public final class AtmosphereEra {
     }
 
     /** A year int, or yyyy / yyyy-mm / yyyy-mm-dd; {@code last}: the last day of the span (a `to`). Null when absent. */
-    private static LocalDate bound(String id, JsonValue v, boolean last) {
+    static LocalDate bound(String id, JsonValue v, boolean last) {
         if (v == null || v.isNull()) {
             return null;
         }
