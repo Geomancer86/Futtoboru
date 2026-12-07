@@ -1397,13 +1397,13 @@ public class GameData {
         return out;
     }
 
-    /** START-89: true when {@code id} is a declared start season with a live {@code season.json} (case ignored) */
+    /** START-89: true when {@code id} is a declared start season with a live {@code season.json} (case ignored), hidden ones too: only the New Game list hides them */
     public boolean isStartSeason(String id) {
         if (id == null) {
             return false;
         }
-        for (String s : startableSeasons()) {
-            if (s.equalsIgnoreCase(id)) {
+        for (String s : startSeasons) {
+            if (s.equalsIgnoreCase(id) && get(SEASON, s) != null) { // START65-08: a hidden start is startable by id
                 return true;
             }
         }
