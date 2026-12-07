@@ -555,7 +555,7 @@ public class GameData {
         spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str",
                 "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday");
         spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
-                "noMatchOn", "monthdays", "extraDays", "monthdays", "founding", "monthday", "sources", "strs!", "notes", "str");
+                "noMatchOn", "monthdays", "extraDays", "monthdays", "breakFrom", "monthday", "breakTo", "monthday", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
                 "laterDraws", "enum:later_draws!", "drawDaysAfterRound", "int", "final", "obj:day_rule!",
                 "properFrom", "monthday!", "daysBetweenRounds", "int!", "earlyRoundsOn", "enum:weekday",

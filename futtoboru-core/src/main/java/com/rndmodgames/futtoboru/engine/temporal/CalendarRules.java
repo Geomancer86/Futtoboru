@@ -140,6 +140,9 @@ public final class CalendarRules {
     final List<MonthDay> noLeagueOn;
     /** START65-10: days a league must play on whatever the weekly rhythm (holiday and Easter fixtures, a Wednesday opening) */
     final List<MonthDay> leagueExtraDays;
+    /** ARG65-06: a winter break, the league plays on no day from {@code breakFrom} to {@code breakTo} inclusive (both null = none) */
+    final MonthDay breakFrom;
+    final MonthDay breakTo;
     /** MC-03: a calendar-year season (southern hemisphere: Argentina 1891 = Mar to Nov 1891), labelled "1891" */
     final boolean inverted;
     /** MC-03: the month a date starts the next season (April in England; January for an inverted season) */
@@ -166,6 +169,15 @@ public final class CalendarRules {
     CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
             List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding,
             List<MonthDay> leagueExtraDays) {
+        this(leagueOpens, leagueCloses, midweek, noLeagueOn, cupList, inverted, seasonTurns, rollover, founding,
+                leagueExtraDays, null, null);
+    }
+
+    CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
+            List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding,
+            List<MonthDay> leagueExtraDays, MonthDay breakFrom, MonthDay breakTo) {
+        this.breakFrom = breakFrom;
+        this.breakTo = breakTo;
         this.leagueExtraDays = List.copyOf(leagueExtraDays);
         this.inverted = inverted;
         this.seasonTurns = seasonTurns;
@@ -334,6 +346,8 @@ public final class CalendarRules {
         List<MonthDay> noMatch = DEFAULTS.noLeagueOn;
         MonthDay founding = DEFAULTS.founding;
         List<MonthDay> extra = new ArrayList<>();
+        MonthDay breakFrom = null;
+        MonthDay breakTo = null;
         JsonValue league = calendar.get("league");
         if (league != null) {
             if (league.has("founding")) {
@@ -342,6 +356,10 @@ public final class CalendarRules {
             opens = dayRule(league.get("opens"), opens);
             closes = dayRule(league.get("closes"), closes);
             midweek = weekday(league.getString("midweek", null), midweek);
+            if (league.has("breakFrom") && league.has("breakTo")) {
+                breakFrom = monthDay(league.getString("breakFrom"));
+                breakTo = monthDay(league.getString("breakTo"));
+            }
             for (JsonValue d = league.has("extraDays") ? league.get("extraDays").child : null; d != null; d = d.next) {
                 extra.add(monthDay(d.asString()));
             }
@@ -377,7 +395,8 @@ public final class CalendarRules {
         Month turns = calendar.has("seasonTurns") ? Month.of(monthDay(calendar.getString("seasonTurns")).getMonthValue())
                 : inverted ? Month.JANUARY : DEFAULTS.seasonTurns;
         MonthDay rollover = calendar.has("rollover") ? monthDay(calendar.getString("rollover")) : DEFAULTS.rollover;
-        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding, extra);
+        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding, extra, breakFrom,
+                breakTo);
     }
 
     private static List<MonthDay> monthDays(JsonValue list) {
