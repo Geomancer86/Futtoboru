@@ -159,6 +159,7 @@ public final class CraftLearning {
                 false);
         kind(ReElectionManager.MSG_CANVASS, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
         kind(ReElectionManager.MSG_APPLY, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
+        kind(ReElectionManager.MSG_BALLOT, "council", W_LETTER, shares(ADMINISTRATION, 1), false); // ER66-07
         kind(AllianceFounding.MSG_INVITATION, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
         kind(Poaching.MSG_APPROACH, "approach", W_LETTER, shares(NEGOTIATING, 1), false);
         kind(ContractManager.MESSAGE_SIGNING_PROPOSAL, "signing", W_LETTER, shares(NEGOTIATING, 1), false);
