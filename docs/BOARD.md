@@ -16,22 +16,23 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots). **WS note 6 Dec (research PM, from PACK-91b):** the same test also fails on clean develop with a double registration: player 1003383 registered with club 29 and club 800014 in 1889 (theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
 | NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
-| ECO-16 (B3 next 2; ECONOMY_1965): Bank Rate continued 1892-1971 (placeholder) + per-country overdraft rates (Argentina its own series) | BOOK3PRO | `b3/ECO-16` | 2026-12-06 |
+| CONT-01 (D76; branch `ws/CONT-01` on origin, claim recorded late by WS PM) | WORKSTATION | `ws/CONT-01` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
+**WS PM 2026-12-06:** the old rows 2-10 (ECO-16, CONT-01+03, TRF-14/15/17/18, W65-14, MGR-12, C2-15) were already built and
+merged by WORKSTATION, so B3 kept finding no work; they are gone. `b3/ECO-16` duplicates the merged `ws/ECO-16`: drop it.
+From now WS never takes a card from this list, and whoever merges a card deletes its row (CLAUDE.md "Before you start").
+The regen cards RG-1a/1b, RG-2, RG-3a/3b move here from "Ready to take" (none started).
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 3 | CONT-01+03 | continental schema + loader (european-cup history only); confederations as bodies (organiser resolves) | Sonnet | GBH-02, W65-03; CONTINENTAL_CUPS (then CONT-07 fixture tag) |
-| 4 | TRF-18 | market words + stars: eligibility, willingness, converted fee (original on hover); layout test 960x540 | Sonnet | TRF-11; TRANSFERS_ABROAD |
-| 5 | TRF-15 | STATE/STRICT countries: no exits, defector bar, amateur loss to the national side | Sonnet | TRF-03, TRF-10; TRANSFERS_ABROAD |
-| 6 | TRF-17 | 1961 wage rush: after the max wage ends men ask for new terms; seeded, AI alike | Sonnet | TRF-01, TRF-04; TRANSFERS_ABROAD |
-| 7 | TRF-14a/b | a: 1948 Argentine strike + Colombia outside FIFA 1949-54 (outlaw bars); b: Pact of Lima amnesty + AI | Sonnet | TRF-03/10/13; TRANSFERS_ABROAD |
-| 8 | W65-14 | Competitions screen grouped by confederation with a tier badge; layout test 960x540 | Sonnet | W65-06; WORLD_1965 |
-| 9 | MGR-12 | Argentine comision directiva elections can dismiss the coach (risk from socios); seeded or confidence-only as a setting (D73 Q7) | Opus | MGR-04/07, ECO-15; MANAGER_CAREER |
-| 10 | C2-15a/b | a: no competition code reads ContractCalendar.country(); b: England + Argentina both live in one 1893 career (test). Run alone; check WS C2-09/13/17 call sites first | Opus | C2-04, C2-07; COMPETITIONS_V2 |
-| 11 | TS-01 | trial day offers drills or a practice game (our men + trialist, small sides); AI picks by position | Sonnet | R-06b, ENG-NVN; RECRUITMENT_AND_TRIALS §5.4b |
-| 12 | TS-02a/b | a: August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b: 1889+ gate (~£19, placeholder) + paper line per trialist (Sonnet) | Opus/Sonnet | TS-01; §5.4b, R§2.1/2.3 |
-| 13 | TS-03 | trial scenes on the ground's own pitch, weather and turf; hired field plain | Sonnet | PITCH-01b; §5.4b |
+| 1 | TS-01 | trial day offers drills or a practice game (our men + trialist, small sides); AI picks by position | Sonnet | R-06b, ENG-NVN; RECRUITMENT_AND_TRIALS §5.4b |
+| 2 | RG-1a | name pools per country + decade from all packs' people.json (`tools/data/build_name_pools.py` → `gamedata/core/names/<country>.json`), real full names barred | Sonnet | REGENS §6, §11 |
+| 3 | RG-3a | hidden `ceiling` on Player (optional in save, derived for old saves), assigned by every generator | Opus | REGENS §4 |
+| 4 | RG-2 | player fame from apps/goals/caps/honours/evidence → Person.reputation | Sonnet | REGENS §8 |
+| 5 | RG-1b | NameGenerator + CandidatePools/ContractManager/AiSquads/gen_fill/fill_squad use country + decade pools; drop argentina→england alias; before RP-15 | Sonnet | RG-1a |
+| 6 | RG-3b | Ageing grows toward the ceiling; re-pin Ageing tests | Opus | RG-3a |
+| 7 | TS-02a/b | a: August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b: 1889+ gate (~£19, placeholder) + paper line per trialist (Sonnet) | Opus/Sonnet | TS-01; §5.4b, R§2.1/2.3 |
+| 8 | TS-03 | trial scenes on the ground's own pitch, weather and turf; hired field plain | Sonnet | PITCH-01b; §5.4b |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
@@ -39,15 +40,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
-**Regens with the 1965 start (D75 amended, REGENS.md §11): RG-1b lands before RP-15 banded fill; RG-3b before the 1965 dry run:**
-| Card | What | Model | Needs / source |
-|---|---|---|---|
-| RG-1a | name pools per country + decade from all packs' people.json (`tools/data/build_name_pools.py` → `gamedata/core/names/<country>.json`), real full names barred | Sonnet | REGENS §6, §11 |
-| RG-1b | NameGenerator + CandidatePools/ContractManager/AiSquads/gen_fill/fill_squad use country + decade pools; drop argentina→england alias | Sonnet | RG-1a |
-| RG-3a | hidden `ceiling` on Player (optional in save, derived for old saves), assigned by every generator | Opus | REGENS §4 |
-| RG-3b | Ageing grows toward the ceiling; re-pin Ageing tests | Opus | RG-3a |
-| RG-2 | player fame from apps/goals/caps/honours/evidence → Person.reputation | Sonnet | REGENS §8 |
-| Regen lane (standing) | after A: one lane slot works RG-4 → RG-13 → P5 in order, one card at a time | Sonnet (Opus where engine/save) | REGENS §8, §11 |
+**Regens with the 1965 start (D75 amended, REGENS.md §11):** RG-1a/1b, RG-2, RG-3a/3b are in "B3 next" (2026-12-06). After them, one standing regen lane works RG-4 → RG-13 → P5 in order (either machine, claim first).
 
 **Fix first (red):**
 | Card | What | Model | Needs / source |
@@ -68,7 +61,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Gameplay:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
+| Trial scenes (R-09+) | designed (§5.4b); built as TS-01..03 in "B3 next" | — | RECRUITMENT_AND_TRIALS §5.4b |
 
 **QoL (QOL2 after-report open items, futtoboru-private ui-ux-inventory-2026-12-04/after.html):**
 | Card | What | Model | Needs / source |
