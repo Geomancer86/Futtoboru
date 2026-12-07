@@ -67,6 +67,42 @@ public final class OrderMenu {
         return out;
     }
 
+    /**
+     * TAC65-05: the orders open now in a match of {@code season} (start year): as {@link #open(boolean, boolean)},
+     * without the 1958-70 shapes before the season the tactic's era gate offers them ({@link #shapeOffered}).
+     */
+    public static List<Choice> open(boolean intervalOnly, boolean atBreak, int season, boolean anachronism) {
+        List<Choice> out = new ArrayList<>();
+        for (Choice c : open(intervalOnly, atBreak)) {
+            if (c.kind() != MatchCommand.Kind.SHAPE || shapeOffered(Shape.values()[c.arg()], season, anachronism)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * TAC65-05: whether an in-match shape may be ordered in a match of {@code season}: the 1888 shapes always (as
+     * before), a 1958-70 shape only once {@code TacticEra.shapesOffered} offers it (4-2-4 and 4-3-3 from 1958, 4-4-2
+     * from 1966-67; placeholder dates until RP-40), or with the anachronism option.
+     */
+    public static boolean shapeOffered(Shape shape, int season, boolean anachronism) {
+        if (!shape.inMatchOrder()) {
+            return false;
+        }
+        if (!shape.modern()) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.data.TeamShape own = com.rndmodgames.futtoboru.data.TeamShape.valueOf(shape.name());
+        for (com.rndmodgames.futtoboru.data.TeamShape s : com.rndmodgames.futtoboru.engine.tactics.TacticEra
+                .shapesOffered(season, anachronism, com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE)) {
+            if (s == own) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** The words on an order's button ("No instruction" for none). */
     public static String label(Choice c) {
         if (c.kind() == MatchCommand.Kind.INSTRUCTION && c.arg() == TeamInstruction.NONE.ordinal()) {

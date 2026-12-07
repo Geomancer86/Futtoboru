@@ -4350,10 +4350,11 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "confidence", "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern", "confidence",
+                     "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
-    for block in ("marking", "markingThirdBack"):
+    for block in ("marking", "markingThirdBack", "markingModern"):  # TAC65-05: markingModern, same form
         marking = data.get(block)
         if marking is not None:
             w = f"{where} {block}"

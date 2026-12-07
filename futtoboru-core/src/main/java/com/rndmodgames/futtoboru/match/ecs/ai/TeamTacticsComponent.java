@@ -131,6 +131,14 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return lineup.slot(s);
     }
 
+    /**
+     * TAC65-05: the spots per phase and duties of the shape played now; null for a small side (its own places) and for
+     * the shapes without anchors.
+     */
+    public Shape.Anchors anchors() {
+        return small == null ? shape.anchors() : null;
+    }
+
     /** ENG-NVN: the slot of the man who kicks off. */
     public int kickerSlot() {
         return lineup.kickerSlot();
@@ -510,7 +518,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     static boolean isForward(Position p) {
         return p == Position.RIGHT_WING || p == Position.INSIDE_RIGHT || p == Position.CENTRE_FORWARD
-                || p == Position.INSIDE_LEFT || p == Position.LEFT_WING;
+                || p == Position.INSIDE_LEFT || p == Position.LEFT_WING || p == Position.STRIKER; // TAC65-05
     }
 
     static boolean isWing(Position p) {
