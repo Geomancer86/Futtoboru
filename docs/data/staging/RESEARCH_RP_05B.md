@@ -20,3 +20,10 @@ Division 4: darlington, torquay-united, colchester-united, tranmere-rovers, luto
 
 ## Same-name rule (PM)
 A staged same-name record under 10 years apart: the man is listed and not staged (Brown, Davis, M. Jones, G. Baker). None of the new records was a same-name man 10+ years apart in this batch.
+
+## Fold (RP-05b, 2026-12-07)
+- `incoming/RP-05b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-05b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
