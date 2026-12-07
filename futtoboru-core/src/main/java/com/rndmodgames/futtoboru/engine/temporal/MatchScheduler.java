@@ -414,11 +414,17 @@ public class MatchScheduler {
      * @return what the home club keeps (the whole gate when no rule applies)
      */
     BigDecimal bookGateShares(Match match, Club home, Club away, BigDecimal gate) {
-        if (match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH || away == null) {
+        boolean league = match.getMatchType() != null && match.getMatchType() == Match.LEAGUE_MATCH;
+        boolean cup = match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+        if (!(league || cup) || away == null) {
             return gate;
         }
         com.rndmodgames.futtoboru.engine.finances.AdmissionTables.Share rule =
                 com.rndmodgames.futtoboru.engine.finances.AdmissionTables.shareOn(home, matchDay(match));
+        if (rule != null && cup) {
+            // GATE65-01: a cup tie at the home ground: the gate split between the clubs after expenses (cup columns)
+            rule = rule.hasCupRule() ? rule.forCup() : null;
+        }
         if (rule == null) {
             return gate;
         }

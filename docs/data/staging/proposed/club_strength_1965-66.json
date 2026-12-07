@@ -9,26 +9,26 @@
   "division_gaps": {
    "england": [
     {
-     "gap": 90.0,
-     "kind": "placeholder",
-     "moved_clubs": 0
+     "gap": 109.9,
+     "kind": "sourced",
+     "moved_clubs": 12
     },
     {
-     "gap": 80.0,
-     "kind": "placeholder",
-     "moved_clubs": 0
+     "gap": 67.1,
+     "kind": "sourced",
+     "moved_clubs": 12
     },
     {
-     "gap": 70.0,
-     "kind": "placeholder",
-     "moved_clubs": 0
+     "gap": 91.6,
+     "kind": "sourced",
+     "moved_clubs": 24
     }
    ],
    "scotland": [
     {
-     "gap": 100.0,
-     "kind": "placeholder",
-     "moved_clubs": 0
+     "gap": 255.4,
+     "kind": "sourced",
+     "moved_clubs": 12
     }
    ]
   },
@@ -45,7 +45,7 @@
    }
   },
   "review_spearman_england_vs_evidence_xi": {
-   "rho": 0.5,
+   "rho": 0.31,
    "clubs": 8,
    "flag_threshold": 0.7,
    "flag": "REVIEW"
@@ -161,18 +161,6 @@
    "percentile_league": 71.4
   },
   {
-   "club": "ardwick",
-   "league": "England Division 2",
-   "rating": 1616.1,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 93.0,
-   "percentile_league": 100.0
-  },
-  {
    "club": "stoke",
    "league": "England Division 1",
    "rating": 1610.7,
@@ -181,8 +169,20 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 92.2,
+   "percentile_world": 93.0,
    "percentile_league": 66.7
+  },
+  {
+   "club": "ardwick",
+   "league": "England Division 2",
+   "rating": 1596.2,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 92.2,
+   "percentile_league": 100.0
   },
   {
    "club": "tottenham-hotspur",
@@ -233,42 +233,6 @@
    "percentile_league": 47.6
   },
   {
-   "club": "southampton",
-   "league": "England Division 2",
-   "rating": 1572.6,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 88.3,
-   "percentile_league": 95.2
-  },
-  {
-   "club": "bristol-city",
-   "league": "England Division 2",
-   "rating": 1570.9,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 87.5,
-   "percentile_league": 90.5
-  },
-  {
-   "club": "hull-city",
-   "league": "England Division 3",
-   "rating": 1569.3,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 86.7,
-   "percentile_league": 100.0
-  },
-  {
    "club": "kilmarnock",
    "league": "Scotland Division 1",
    "rating": 1568.0,
@@ -277,7 +241,7 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 85.9,
+   "percentile_world": 88.3,
    "percentile_league": 88.2
   },
   {
@@ -289,8 +253,20 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 85.2,
+   "percentile_world": 87.5,
    "percentile_league": 42.9
+  },
+  {
+   "club": "hull-city",
+   "league": "England Division 3",
+   "rating": 1562.3,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 86.7,
+   "percentile_league": 100.0
   },
   {
    "club": "newcastle-united",
@@ -301,7 +277,7 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 84.4,
+   "percentile_world": 85.9,
    "percentile_league": 38.1
   },
   {
@@ -313,20 +289,20 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 83.6,
+   "percentile_world": 85.2,
    "percentile_league": 33.3
   },
   {
-   "club": "coventry-city",
+   "club": "southampton",
    "league": "England Division 2",
-   "rating": 1555.3,
+   "rating": 1552.7,
    "games": 42,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_second.csv"
    ],
-   "percentile_world": 82.8,
-   "percentile_league": 85.7
+   "percentile_world": 84.4,
+   "percentile_league": 95.2
   },
   {
    "club": "blackpool",
@@ -337,8 +313,20 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 82.0,
+   "percentile_world": 83.6,
    "percentile_league": 28.6
+  },
+  {
+   "club": "bristol-city",
+   "league": "England Division 2",
+   "rating": 1551.0,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 82.8,
+   "percentile_league": 90.5
   },
   {
    "club": "fulham",
@@ -349,7 +337,7 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 81.2,
+   "percentile_world": 82.0,
    "percentile_league": 23.8
   },
   {
@@ -361,7 +349,7 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 80.5,
+   "percentile_world": 81.2,
    "percentile_league": 82.4
   },
   {
@@ -373,7 +361,7 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 79.7,
+   "percentile_world": 80.5,
    "percentile_league": 19.0
   },
   {
@@ -385,20 +373,8 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 78.9,
+   "percentile_world": 79.7,
    "percentile_league": 76.5
-  },
-  {
-   "club": "wolverhampton-wanderers",
-   "league": "England Division 2",
-   "rating": 1542.3,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 78.1,
-   "percentile_league": 81.0
   },
   {
    "club": "royal-arsenal",
@@ -409,7 +385,7 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 77.3,
+   "percentile_world": 78.9,
    "percentile_league": 14.3
   },
   {
@@ -421,20 +397,20 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 76.6,
+   "percentile_world": 78.1,
    "percentile_league": 9.5
   },
   {
-   "club": "huddersfield-town",
+   "club": "coventry-city",
    "league": "England Division 2",
-   "rating": 1534.9,
+   "rating": 1535.4,
    "games": 42,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_second.csv"
    ],
-   "percentile_world": 75.8,
-   "percentile_league": 76.2
+   "percentile_world": 77.3,
+   "percentile_league": 85.7
   },
   {
    "club": "northampton-town",
@@ -445,32 +421,44 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 75.0,
+   "percentile_world": 76.6,
    "percentile_league": 4.8
   },
   {
    "club": "millwall-athletic",
    "league": "England Division 3",
-   "rating": 1532.3,
+   "rating": 1525.3,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 74.2,
+   "percentile_world": 75.8,
    "percentile_league": 95.7
   },
   {
-   "club": "rotherham-united",
+   "club": "wolverhampton-wanderers",
    "league": "England Division 2",
-   "rating": 1518.2,
+   "rating": 1522.4,
    "games": 42,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_second.csv"
    ],
-   "percentile_world": 73.4,
-   "percentile_league": 71.4
+   "percentile_world": 75.0,
+   "percentile_league": 81.0
+  },
+  {
+   "club": "huddersfield-town",
+   "league": "England Division 2",
+   "rating": 1515.0,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 74.2,
+   "percentile_league": 76.2
   },
   {
    "club": "heart-of-midlothian",
@@ -481,32 +469,8 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 72.7,
+   "percentile_world": 73.4,
    "percentile_league": 70.6
-  },
-  {
-   "club": "derby-county",
-   "league": "England Division 2",
-   "rating": 1514.1,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 71.9,
-   "percentile_league": 66.7
-  },
-  {
-   "club": "ayr-united",
-   "league": "Scotland Division 2",
-   "rating": 1509.7,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 71.1,
-   "percentile_league": 100.0
   },
   {
    "club": "hibernian",
@@ -517,7 +481,7 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 70.3,
+   "percentile_world": 72.7,
    "percentile_league": 64.7
   },
   {
@@ -529,80 +493,56 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 69.5,
+   "percentile_world": 71.9,
    "percentile_league": 58.8
+  },
+  {
+   "club": "rotherham-united",
+   "league": "England Division 2",
+   "rating": 1498.3,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 71.1,
+   "percentile_league": 71.4
+  },
+  {
+   "club": "derby-county",
+   "league": "England Division 2",
+   "rating": 1494.2,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 70.3,
+   "percentile_league": 66.7
   },
   {
    "club": "crystal-palace",
    "league": "England Division 2",
-   "rating": 1503.9,
+   "rating": 1484.0,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 69.5,
+   "percentile_league": 61.9
+  },
+  {
+   "club": "small-heath",
+   "league": "England Division 2",
+   "rating": 1481.0,
    "games": 42,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_second.csv"
    ],
    "percentile_world": 68.8,
-   "percentile_league": 61.9
-  },
-  {
-   "club": "small-heath",
-   "league": "England Division 2",
-   "rating": 1500.9,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 68.0,
    "percentile_league": 57.1
-  },
-  {
-   "club": "norwich-city",
-   "league": "England Division 2",
-   "rating": 1499.1,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 67.2,
-   "percentile_league": 52.4
-  },
-  {
-   "club": "portsmouth",
-   "league": "England Division 2",
-   "rating": 1492.4,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 66.4,
-   "percentile_league": 47.6
-  },
-  {
-   "club": "airdrieonians",
-   "league": "Scotland Division 2",
-   "rating": 1486.3,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 65.6,
-   "percentile_league": 94.4
-  },
-  {
-   "club": "carlisle-united",
-   "league": "England Division 2",
-   "rating": 1481.3,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 64.8,
-   "percentile_league": 42.9
   },
   {
    "club": "falkirk",
@@ -613,56 +553,20 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 64.1,
+   "percentile_world": 68.0,
    "percentile_league": 52.9
   },
   {
-   "club": "preston-north-end",
+   "club": "norwich-city",
    "league": "England Division 2",
-   "rating": 1478.5,
+   "rating": 1479.2,
    "games": 42,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_second.csv"
    ],
-   "percentile_world": 63.3,
-   "percentile_league": 38.1
-  },
-  {
-   "club": "charlton-athletic",
-   "league": "England Division 2",
-   "rating": 1476.1,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 62.5,
-   "percentile_league": 33.3
-  },
-  {
-   "club": "plymouth-argyle",
-   "league": "England Division 2",
-   "rating": 1475.9,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 61.7,
-   "percentile_league": 28.6
-  },
-  {
-   "club": "ipswich-town",
-   "league": "England Division 2",
-   "rating": 1475.5,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 60.9,
-   "percentile_league": 23.8
+   "percentile_world": 67.2,
+   "percentile_league": 52.4
   },
   {
    "club": "dundee",
@@ -673,8 +577,20 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 60.2,
+   "percentile_world": 66.4,
    "percentile_league": 47.1
+  },
+  {
+   "club": "portsmouth",
+   "league": "England Division 2",
+   "rating": 1472.5,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 65.6,
+   "percentile_league": 47.6
   },
   {
    "club": "partick-thistle",
@@ -685,32 +601,8 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 59.4,
+   "percentile_world": 64.8,
    "percentile_league": 41.2
-  },
-  {
-   "club": "bolton-wanderers",
-   "league": "England Division 2",
-   "rating": 1472.0,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 58.6,
-   "percentile_league": 19.0
-  },
-  {
-   "club": "queens-park-rangers",
-   "league": "England Division 3",
-   "rating": 1470.5,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 57.8,
-   "percentile_league": 91.3
   },
   {
    "club": "clyde",
@@ -721,7 +613,7 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 57.0,
+   "percentile_world": 64.1,
    "percentile_league": 35.3
   },
   {
@@ -733,20 +625,32 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 56.2,
+   "percentile_world": 63.3,
    "percentile_league": 29.4
   },
   {
-   "club": "east-fife",
-   "league": "Scotland Division 2",
-   "rating": 1461.2,
-   "games": 36,
+   "club": "queens-park-rangers",
+   "league": "England Division 3",
+   "rating": 1463.5,
+   "games": 46,
    "method": "results",
    "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
+    "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 55.5,
-   "percentile_league": 88.9
+   "percentile_world": 62.5,
+   "percentile_league": 91.3
+  },
+  {
+   "club": "carlisle-united",
+   "league": "England Division 2",
+   "rating": 1461.4,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 61.7,
+   "percentile_league": 42.9
   },
   {
    "club": "blackburn-rovers",
@@ -757,92 +661,116 @@
    "sources": [
     "docs/data/results_1965-66_first.csv"
    ],
-   "percentile_world": 54.7,
+   "percentile_world": 60.9,
    "percentile_league": 0.0
+  },
+  {
+   "club": "preston-north-end",
+   "league": "England Division 2",
+   "rating": 1458.6,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 60.2,
+   "percentile_league": 38.1
+  },
+  {
+   "club": "charlton-athletic",
+   "league": "England Division 2",
+   "rating": 1456.2,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 59.4,
+   "percentile_league": 33.3
+  },
+  {
+   "club": "plymouth-argyle",
+   "league": "England Division 2",
+   "rating": 1456.0,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 58.6,
+   "percentile_league": 28.6
+  },
+  {
+   "club": "ipswich-town",
+   "league": "England Division 2",
+   "rating": 1455.6,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 57.8,
+   "percentile_league": 23.8
   },
   {
    "club": "scunthorpe-united",
    "league": "England Division 3",
-   "rating": 1459.8,
+   "rating": 1452.8,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 57.0,
+   "percentile_league": 87.0
+  },
+  {
+   "club": "bolton-wanderers",
+   "league": "England Division 2",
+   "rating": 1452.1,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 56.2,
+   "percentile_league": 19.0
+  },
+  {
+   "club": "workington",
+   "league": "England Division 3",
+   "rating": 1449.9,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 55.5,
+   "percentile_league": 82.6
+  },
+  {
+   "club": "new-brompton",
+   "league": "England Division 3",
+   "rating": 1447.7,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 54.7,
+   "percentile_league": 78.3
+  },
+  {
+   "club": "reading",
+   "league": "England Division 3",
+   "rating": 1446.3,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
    "percentile_world": 53.9,
-   "percentile_league": 87.0
-  },
-  {
-   "club": "queen-of-the-south",
-   "league": "Scotland Division 2",
-   "rating": 1457.5,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 53.1,
-   "percentile_league": 83.3
-  },
-  {
-   "club": "workington",
-   "league": "England Division 3",
-   "rating": 1456.9,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 52.3,
-   "percentile_league": 82.6
-  },
-  {
-   "club": "bury",
-   "league": "England Division 2",
-   "rating": 1455.5,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 51.6,
-   "percentile_league": 14.3
-  },
-  {
-   "club": "new-brompton",
-   "league": "England Division 3",
-   "rating": 1454.7,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 50.8,
-   "percentile_league": 78.3
-  },
-  {
-   "club": "reading",
-   "league": "England Division 3",
-   "rating": 1453.3,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 50.0,
    "percentile_league": 73.9
-  },
-  {
-   "club": "cardiff-city",
-   "league": "England Division 2",
-   "rating": 1445.9,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 49.2,
-   "percentile_league": 9.5
   },
   {
    "club": "stirling-albion-fc",
@@ -853,92 +781,44 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 48.4,
+   "percentile_world": 53.1,
    "percentile_league": 23.5
   },
   {
-   "club": "middlesbrough",
+   "club": "bury",
    "league": "England Division 2",
-   "rating": 1443.7,
+   "rating": 1435.6,
    "games": 42,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_second.csv"
    ],
-   "percentile_world": 47.7,
-   "percentile_league": 4.8
+   "percentile_world": 52.3,
+   "percentile_league": 14.3
   },
   {
    "club": "swindon-town",
    "league": "England Division 3",
-   "rating": 1442.2,
+   "rating": 1435.2,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 46.9,
+   "percentile_world": 51.6,
    "percentile_league": 69.6
   },
   {
    "club": "walsall",
    "league": "England Division 3",
-   "rating": 1440.9,
+   "rating": 1433.9,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 46.1,
+   "percentile_world": 50.8,
    "percentile_league": 65.2
-  },
-  {
-   "club": "doncaster-rovers",
-   "league": "England Division 4",
-   "rating": 1439.1,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 45.3,
-   "percentile_league": 100.0
-  },
-  {
-   "club": "darlington",
-   "league": "England Division 4",
-   "rating": 1435.5,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 44.5,
-   "percentile_league": 95.7
-  },
-  {
-   "club": "albion-rovers",
-   "league": "Scotland Division 2",
-   "rating": 1433.3,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 43.4,
-   "percentile_league": 75.0
-  },
-  {
-   "club": "raith-rovers",
-   "league": "Scotland Division 2",
-   "rating": 1433.3,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 43.4,
-   "percentile_league": 75.0
   },
   {
    "club": "st-johnstone",
@@ -949,116 +829,92 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 42.2,
+   "percentile_world": 50.0,
    "percentile_league": 17.6
+  },
+  {
+   "club": "cardiff-city",
+   "league": "England Division 2",
+   "rating": 1426.0,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 49.2,
+   "percentile_league": 9.5
   },
   {
    "club": "oxford-united",
    "league": "England Division 3",
-   "rating": 1432.4,
+   "rating": 1425.4,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 41.4,
+   "percentile_world": 48.4,
    "percentile_league": 60.9
+  },
+  {
+   "club": "middlesbrough",
+   "league": "England Division 2",
+   "rating": 1423.8,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 47.7,
+   "percentile_league": 4.8
   },
   {
    "club": "shrewsbury-town",
    "league": "England Division 3",
-   "rating": 1426.5,
+   "rating": 1419.5,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 40.6,
+   "percentile_world": 46.9,
    "percentile_league": 56.5
   },
   {
    "club": "grimsby-town",
    "league": "England Division 3",
-   "rating": 1422.4,
+   "rating": 1415.4,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 39.8,
+   "percentile_world": 46.1,
    "percentile_league": 52.2
   },
   {
    "club": "peterborough-united",
    "league": "England Division 3",
-   "rating": 1420.0,
+   "rating": 1413.0,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 39.1,
+   "percentile_world": 45.3,
    "percentile_league": 47.8
   },
   {
-   "club": "colchester-united",
+   "club": "doncaster-rovers",
    "league": "England Division 4",
-   "rating": 1416.9,
+   "rating": 1410.5,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 38.3,
-   "percentile_league": 91.3
-  },
-  {
-   "club": "luton-town",
-   "league": "England Division 4",
-   "rating": 1414.7,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 37.5,
-   "percentile_league": 87.0
-  },
-  {
-   "club": "brighton-and-hove-albion",
-   "league": "England Division 3",
-   "rating": 1412.9,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 36.7,
-   "percentile_league": 43.5
-  },
-  {
-   "club": "alloa-athletic",
-   "league": "Scotland Division 2",
-   "rating": 1412.8,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 35.9,
-   "percentile_league": 66.7
-  },
-  {
-   "club": "arbroath",
-   "league": "Scotland Division 2",
-   "rating": 1411.3,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 35.2,
-   "percentile_league": 61.1
+   "percentile_world": 44.5,
+   "percentile_league": 100.0
   },
   {
    "club": "st-mirren",
@@ -1069,80 +925,44 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 34.4,
+   "percentile_world": 43.8,
    "percentile_league": 11.8
   },
   {
-   "club": "cowdenbeath",
-   "league": "Scotland Division 2",
-   "rating": 1407.4,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 33.2,
-   "percentile_league": 55.6
-  },
-  {
-   "club": "tranmere-rovers",
+   "club": "darlington",
    "league": "England Division 4",
-   "rating": 1407.4,
+   "rating": 1406.9,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 33.2,
-   "percentile_league": 82.6
+   "percentile_world": 43.0,
+   "percentile_league": 95.7
   },
   {
-   "club": "torquay-united",
-   "league": "England Division 4",
-   "rating": 1404.2,
+   "club": "brighton-and-hove-albion",
+   "league": "England Division 3",
+   "rating": 1405.9,
    "games": 46,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 32.0,
-   "percentile_league": 78.3
+   "percentile_world": 42.2,
+   "percentile_league": 43.5
   },
   {
    "club": "bristol-rovers",
    "league": "England Division 3",
-   "rating": 1402.7,
+   "rating": 1395.7,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
-   "percentile_world": 31.2,
+   "percentile_world": 41.4,
    "percentile_league": 39.1
-  },
-  {
-   "club": "swansea-town",
-   "league": "England Division 3",
-   "rating": 1401.3,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 30.5,
-   "percentile_league": 34.8
-  },
-  {
-   "club": "montrose",
-   "league": "Scotland Division 2",
-   "rating": 1399.4,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 29.7,
-   "percentile_league": 50.0
   },
   {
    "club": "greenock-morton",
@@ -1153,260 +973,248 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 28.9,
+   "percentile_world": 40.6,
    "percentile_league": 5.9
+  },
+  {
+   "club": "swansea-town",
+   "league": "England Division 3",
+   "rating": 1394.3,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 39.8,
+   "percentile_league": 34.8
+  },
+  {
+   "club": "colchester-united",
+   "league": "England Division 4",
+   "rating": 1388.3,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 39.1,
+   "percentile_league": 91.3
+  },
+  {
+   "club": "luton-town",
+   "league": "England Division 4",
+   "rating": 1386.1,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 38.3,
+   "percentile_league": 87.0
   },
   {
    "club": "afc-bournemouth",
    "league": "England Division 3",
-   "rating": 1391.7,
+   "rating": 1384.7,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 37.5,
+   "percentile_league": 30.4
+  },
+  {
+   "club": "watford",
+   "league": "England Division 3",
+   "rating": 1382.2,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 36.7,
+   "percentile_league": 26.1
+  },
+  {
+   "club": "tranmere-rovers",
+   "league": "England Division 4",
+   "rating": 1378.8,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 35.9,
+   "percentile_league": 82.6
+  },
+  {
+   "club": "torquay-united",
+   "league": "England Division 4",
+   "rating": 1375.6,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 35.2,
+   "percentile_league": 78.3
+  },
+  {
+   "club": "mansfield-town",
+   "league": "England Division 3",
+   "rating": 1368.3,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 34.4,
+   "percentile_league": 21.7
+  },
+  {
+   "club": "oldham-athletic",
+   "league": "England Division 3",
+   "rating": 1365.6,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 33.6,
+   "percentile_league": 17.4
+  },
+  {
+   "club": "chester",
+   "league": "England Division 4",
+   "rating": 1360.7,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 32.8,
+   "percentile_league": 73.9
+  },
+  {
+   "club": "southend-united",
+   "league": "England Division 3",
+   "rating": 1356.7,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 32.0,
+   "percentile_league": 13.0
+  },
+  {
+   "club": "clapton-orient",
+   "league": "England Division 2",
+   "rating": 1354.9,
+   "games": 42,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_second.csv"
+   ],
+   "percentile_world": 31.2,
+   "percentile_league": 0.0
+  },
+  {
+   "club": "ayr-united",
+   "league": "Scotland Division 2",
+   "rating": 1354.3,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 30.5,
+   "percentile_league": 100.0
+  },
+  {
+   "club": "notts-county",
+   "league": "England Division 4",
+   "rating": 1350.6,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 29.7,
+   "percentile_league": 69.6
+  },
+  {
+   "club": "exeter-city",
+   "league": "England Division 3",
+   "rating": 1345.5,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 28.9,
+   "percentile_league": 8.7
+  },
+  {
+   "club": "brentford",
+   "league": "England Division 3",
+   "rating": 1341.0,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_third.csv"
    ],
    "percentile_world": 28.1,
-   "percentile_league": 30.4
+   "percentile_league": 4.3
   },
   {
-   "club": "chester",
+   "club": "airdrieonians",
+   "league": "Scotland Division 2",
+   "rating": 1330.9,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 27.3,
+   "percentile_league": 94.4
+  },
+  {
+   "club": "barrow",
    "league": "England Division 4",
-   "rating": 1389.3,
+   "rating": 1328.6,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 27.3,
-   "percentile_league": 73.9
-  },
-  {
-   "club": "watford",
-   "league": "England Division 3",
-   "rating": 1389.2,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
    "percentile_world": 26.6,
-   "percentile_league": 26.1
+   "percentile_league": 65.2
   },
   {
-   "club": "notts-county",
+   "club": "southport-central",
    "league": "England Division 4",
-   "rating": 1379.2,
+   "rating": 1326.4,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
    "percentile_world": 25.8,
-   "percentile_league": 69.6
-  },
-  {
-   "club": "queens-park",
-   "league": "Scotland Division 2",
-   "rating": 1377.3,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 25.0,
-   "percentile_league": 44.4
-  },
-  {
-   "club": "mansfield-town",
-   "league": "England Division 3",
-   "rating": 1375.3,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 24.2,
-   "percentile_league": 21.7
-  },
-  {
-   "club": "clapton-orient",
-   "league": "England Division 2",
-   "rating": 1374.8,
-   "games": 42,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_second.csv"
-   ],
-   "percentile_world": 23.4,
-   "percentile_league": 0.0
-  },
-  {
-   "club": "oldham-athletic",
-   "league": "England Division 3",
-   "rating": 1372.6,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 22.7,
-   "percentile_league": 17.4
-  },
-  {
-   "club": "berwick-rangers",
-   "league": "Scotland Division 2",
-   "rating": 1370.8,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 21.9,
-   "percentile_league": 38.9
-  },
-  {
-   "club": "dumbarton",
-   "league": "Scotland Division 2",
-   "rating": 1365.9,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 21.1,
-   "percentile_league": 33.3
-  },
-  {
-   "club": "southend-united",
-   "league": "England Division 3",
-   "rating": 1363.7,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 20.3,
-   "percentile_league": 13.0
-  },
-  {
-   "club": "barrow",
-   "league": "England Division 4",
-   "rating": 1357.2,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 19.5,
-   "percentile_league": 65.2
-  },
-  {
-   "club": "southport-central",
-   "league": "England Division 4",
-   "rating": 1355.0,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 18.8,
    "percentile_league": 60.9
   },
   {
    "club": "bradford-park-avenue",
    "league": "England Division 4",
-   "rating": 1353.6,
+   "rating": 1325.0,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 18.0,
+   "percentile_world": 25.0,
    "percentile_league": 56.5
-  },
-  {
-   "club": "exeter-city",
-   "league": "England Division 3",
-   "rating": 1352.5,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 17.2,
-   "percentile_league": 8.7
-  },
-  {
-   "club": "third-lanark",
-   "league": "Scotland Division 2",
-   "rating": 1352.3,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 16.4,
-   "percentile_league": 27.8
-  },
-  {
-   "club": "brentford",
-   "league": "England Division 3",
-   "rating": 1348.0,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_third.csv"
-   ],
-   "percentile_world": 15.6,
-   "percentile_league": 4.3
-  },
-  {
-   "club": "newport-county",
-   "league": "England Division 4",
-   "rating": 1346.2,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 14.8,
-   "percentile_league": 52.2
-  },
-  {
-   "club": "stockport-county",
-   "league": "England Division 4",
-   "rating": 1336.0,
-   "games": 46,
-   "method": "results",
-   "sources": [
-    "docs/data/results_1965-66_fourth.csv"
-   ],
-   "percentile_world": 14.1,
-   "percentile_league": 47.8
-  },
-  {
-   "club": "brechin-city",
-   "league": "Scotland Division 2",
-   "rating": 1330.5,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 13.3,
-   "percentile_league": 22.2
-  },
-  {
-   "club": "stranraer-fc",
-   "league": "Scotland Division 2",
-   "rating": 1326.8,
-   "games": 36,
-   "method": "results",
-   "sources": [
-    "docs/data/scottish_results_1965-66_second.csv"
-   ],
-   "percentile_world": 12.5,
-   "percentile_league": 16.7
   },
   {
    "club": "hamilton-academical",
@@ -1417,185 +1225,377 @@
    "sources": [
     "docs/data/scottish_results_1965-66.csv"
    ],
-   "percentile_world": 11.7,
+   "percentile_world": 24.2,
    "percentile_league": 0.0
   },
   {
-   "club": "halifax-town",
+   "club": "newport-county",
    "league": "England Division 4",
-   "rating": 1319.7,
+   "rating": 1317.6,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 10.9,
+   "percentile_world": 23.4,
+   "percentile_league": 52.2
+  },
+  {
+   "club": "stockport-county",
+   "league": "England Division 4",
+   "rating": 1307.4,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 22.7,
+   "percentile_league": 47.8
+  },
+  {
+   "club": "east-fife",
+   "league": "Scotland Division 2",
+   "rating": 1305.8,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 21.9,
+   "percentile_league": 88.9
+  },
+  {
+   "club": "queen-of-the-south",
+   "league": "Scotland Division 2",
+   "rating": 1302.1,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 21.1,
+   "percentile_league": 83.3
+  },
+  {
+   "club": "halifax-town",
+   "league": "England Division 4",
+   "rating": 1291.1,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 20.3,
    "percentile_league": 43.5
   },
   {
    "club": "chesterfield-fc",
    "league": "England Division 4",
-   "rating": 1319.0,
+   "rating": 1290.4,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 10.2,
+   "percentile_world": 19.5,
    "percentile_league": 39.1
   },
   {
    "club": "burslem-port-vale",
    "league": "England Division 4",
-   "rating": 1315.7,
+   "rating": 1287.1,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
-   "percentile_world": 9.4,
+   "percentile_world": 18.8,
    "percentile_league": 34.8
   },
   {
    "club": "hartlepools-united",
    "league": "England Division 4",
-   "rating": 1313.7,
+   "rating": 1285.1,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 18.0,
+   "percentile_league": 30.4
+  },
+  {
+   "club": "rochdale",
+   "league": "England Division 4",
+   "rating": 1285.0,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 17.2,
+   "percentile_league": 26.1
+  },
+  {
+   "club": "crewe-alexandra",
+   "league": "England Division 4",
+   "rating": 1284.3,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 16.4,
+   "percentile_league": 21.7
+  },
+  {
+   "club": "aldershot",
+   "league": "England Division 4",
+   "rating": 1283.8,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 15.6,
+   "percentile_league": 17.4
+  },
+  {
+   "club": "york-city",
+   "league": "England Division 3",
+   "rating": 1282.0,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_third.csv"
+   ],
+   "percentile_world": 14.8,
+   "percentile_league": 0.0
+  },
+  {
+   "club": "barnsley",
+   "league": "England Division 4",
+   "rating": 1281.9,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 14.1,
+   "percentile_league": 13.0
+  },
+  {
+   "club": "albion-rovers",
+   "league": "Scotland Division 2",
+   "rating": 1277.9,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 12.9,
+   "percentile_league": 75.0
+  },
+  {
+   "club": "raith-rovers",
+   "league": "Scotland Division 2",
+   "rating": 1277.9,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 12.9,
+   "percentile_league": 75.0
+  },
+  {
+   "club": "bradford-city",
+   "league": "England Division 4",
+   "rating": 1269.0,
+   "games": 46,
+   "method": "results",
+   "sources": [
+    "docs/data/results_1965-66_fourth.csv"
+   ],
+   "percentile_world": 11.7,
+   "percentile_league": 8.7
+  },
+  {
+   "club": "alloa-athletic",
+   "league": "Scotland Division 2",
+   "rating": 1257.4,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 10.9,
+   "percentile_league": 66.7
+  },
+  {
+   "club": "arbroath",
+   "league": "Scotland Division 2",
+   "rating": 1255.9,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 10.2,
+   "percentile_league": 61.1
+  },
+  {
+   "club": "cowdenbeath",
+   "league": "Scotland Division 2",
+   "rating": 1252.0,
+   "games": 36,
+   "method": "results",
+   "sources": [
+    "docs/data/scottish_results_1965-66_second.csv"
+   ],
+   "percentile_world": 9.4,
+   "percentile_league": 55.6
+  },
+  {
+   "club": "wrexham",
+   "league": "England Division 4",
+   "rating": 1248.6,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
    "percentile_world": 8.6,
-   "percentile_league": 30.4
+   "percentile_league": 4.3
   },
   {
-   "club": "rochdale",
+   "club": "lincoln-city",
    "league": "England Division 4",
-   "rating": 1313.6,
+   "rating": 1244.6,
    "games": 46,
    "method": "results",
    "sources": [
     "docs/data/results_1965-66_fourth.csv"
    ],
    "percentile_world": 7.8,
-   "percentile_league": 26.1
+   "percentile_league": 0.0
   },
   {
-   "club": "crewe-alexandra",
-   "league": "England Division 4",
-   "rating": 1312.9,
-   "games": 46,
+   "club": "montrose",
+   "league": "Scotland Division 2",
+   "rating": 1244.0,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 7.0,
-   "percentile_league": 21.7
+   "percentile_league": 50.0
   },
   {
-   "club": "east-stirlingshire",
+   "club": "queens-park",
    "league": "Scotland Division 2",
-   "rating": 1312.7,
+   "rating": 1221.9,
    "games": 36,
    "method": "results",
    "sources": [
     "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 6.2,
-   "percentile_league": 11.1
+   "percentile_league": 44.4
   },
   {
-   "club": "aldershot",
-   "league": "England Division 4",
-   "rating": 1312.4,
-   "games": 46,
+   "club": "berwick-rangers",
+   "league": "Scotland Division 2",
+   "rating": 1215.4,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 5.5,
-   "percentile_league": 17.4
+   "percentile_league": 38.9
   },
   {
-   "club": "barnsley",
-   "league": "England Division 4",
-   "rating": 1310.5,
-   "games": 46,
+   "club": "dumbarton",
+   "league": "Scotland Division 2",
+   "rating": 1210.5,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 4.7,
-   "percentile_league": 13.0
+   "percentile_league": 33.3
   },
   {
-   "club": "bradford-city",
-   "league": "England Division 4",
-   "rating": 1297.6,
-   "games": 46,
+   "club": "third-lanark",
+   "league": "Scotland Division 2",
+   "rating": 1196.9,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 3.9,
-   "percentile_league": 8.7
+   "percentile_league": 27.8
   },
   {
-   "club": "york-city",
-   "league": "England Division 3",
-   "rating": 1289.0,
-   "games": 46,
+   "club": "brechin-city",
+   "league": "Scotland Division 2",
+   "rating": 1175.1,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_third.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 3.1,
-   "percentile_league": 0.0
+   "percentile_league": 22.2
   },
   {
-   "club": "stenhousemuir",
+   "club": "stranraer-fc",
    "league": "Scotland Division 2",
-   "rating": 1285.7,
+   "rating": 1171.4,
    "games": 36,
    "method": "results",
    "sources": [
     "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 2.3,
-   "percentile_league": 5.6
+   "percentile_league": 16.7
   },
   {
-   "club": "wrexham",
-   "league": "England Division 4",
-   "rating": 1277.2,
-   "games": 46,
+   "club": "east-stirlingshire",
+   "league": "Scotland Division 2",
+   "rating": 1157.3,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 1.6,
-   "percentile_league": 4.3
+   "percentile_league": 11.1
   },
   {
-   "club": "forfar-athletic",
+   "club": "stenhousemuir",
    "league": "Scotland Division 2",
-   "rating": 1275.7,
+   "rating": 1130.3,
    "games": 36,
    "method": "results",
    "sources": [
     "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 0.8,
-   "percentile_league": 0.0
+   "percentile_league": 5.6
   },
   {
-   "club": "lincoln-city",
-   "league": "England Division 4",
-   "rating": 1273.2,
-   "games": 46,
+   "club": "forfar-athletic",
+   "league": "Scotland Division 2",
+   "rating": 1120.3,
+   "games": 36,
    "method": "results",
    "sources": [
-    "docs/data/results_1965-66_fourth.csv"
+    "docs/data/scottish_results_1965-66_second.csv"
    ],
    "percentile_world": 0.0,
    "percentile_league": 0.0

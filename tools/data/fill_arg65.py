@@ -51,10 +51,28 @@ def argentine_clubs(season_doc: dict) -> list:
     return out
 
 
+def entrants(staging: Path, season_doc: dict | None = None) -> list:
+    """ARG65-07b: the clubs the next calendar year's Argentine editions (staged `seasons/<year+1>`) list that no edition of
+    the start season does (Primera D 1966: club-atletico-defensores-unidos, pilar-1965, two new affiliates). They are in the
+    pack's world from the start, in no league, and the 1966 rollover (PyramidRollCall) takes them into their level."""
+    sdoc = season_doc or _read(staging / "seasons" / SEASON / "season.json")
+    path = staging / "seasons" / str(int(SEASON) + 1) / "season.json"
+    if not path.exists():
+        return []
+    have = set(argentine_clubs(sdoc))
+    out = []
+    for c in argentine_clubs(_read(path)):
+        if c not in have and c not in out:
+            out.append(c)
+    return out
+
+
 def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int = TO, seed: int = SEED, write: bool = True) -> dict:
     """Returns {club: (sourced men kept, generated added)}."""
     sdoc = _read(staging / "seasons" / SEASON / "season.json")
     clubs = argentine_clubs(sdoc)
+    new = entrants(staging, sdoc)
+    clubs = clubs + new
     pct = gen_fill.load_strength(strength)
     pool = names.load(COUNTRY)
     people = _read(staging / "people.json")
@@ -69,7 +87,9 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     for club in clubs:
         row = rows.get(club)
         if row is None:
-            row = {"club": club, "players": [], "notes": f"ARG65-02: Calendar-year season {SEASON}; no sourced 1965 squad staged."}
+            row = {"club": club, "players": [], "notes": (f"ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the {SEASON} start in no "
+                                                  f"league; generated squad (placeholder)." if club in new else
+                                                  f"ARG65-02: Calendar-year season {SEASON}; no sourced 1965 squad staged.")}
             squads.append(row)
             rows[club] = row
         kept = len(row["players"])

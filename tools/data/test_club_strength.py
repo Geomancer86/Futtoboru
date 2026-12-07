@@ -153,9 +153,11 @@ def test_argentina_real_1965_shape_and_england_unchanged():
                  ("argentine-primera-c", "table"): 18, ("argentine-primera-d", "table"): 8,
                  ("argentine-primera-d", "placeholder"): 13}
     assert d == cs.build_argentina("1965")
-    eng = cs.build("1965-66")  # START65-01 output pinned: the Argentina mode must not move it
+    # START65-01 output pinned: the Argentina mode must not move it. Re-pinned batch 13: the RP-14in fold staged the
+    # ENG/SCO tables 1962-65, so the division gaps went from placeholder to sourced (last was lincoln-city 1273.2)
+    eng = cs.build("1965-66")
     assert (len(eng["clubs"]), eng["clubs"][0]["club"], eng["clubs"][0]["rating"],
-            eng["clubs"][-1]["club"], eng["clubs"][-1]["rating"]) == (129, "liverpool", 1705.8, "lincoln-city", 1273.2)
+            eng["clubs"][-1]["club"], eng["clubs"][-1]["rating"]) == (129, "liverpool", 1705.8, "forfar-athletic", 1120.3)
     assert eng["params"]["country_offset"]["england"]["offset"] == 90.0
     assert eng["params"]["country_offset"]["scotland"]["offset"] == -10.0
 

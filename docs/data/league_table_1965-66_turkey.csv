@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,besiktas-jk,30,20,8,2,52,16,48,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,2,galatasaray-sk,30,17,8,5,53,20,42,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,3,genclerbirligi-sk,30,15,8,7,32,24,38,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,4,fenerbahce-sk,30,10,12,8,32,25,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,5,goztepe-sk,30,12,8,10,33,27,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,6,altay-sk,30,10,8,12,28,28,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,7,mke-ankaragucu,30,10,7,13,52,52,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,8,ferikoy-sk,30,7,13,10,28,32,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,9,turk-telekom-gsk,30,9,9,12,30,39,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,10,vefa-sk,30,9,9,12,26,36,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,11,ankara-demirspor-1965,30,8,11,11,32,43,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,12,izmirspor,30,11,5,14,33,46,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,13,hacettepe-spor-1965,30,8,9,13,26,35,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,14,istanbulspor,30,10,5,15,28,45,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,15,beypazari-sekerspor-1965,30,7,10,13,40,47,24,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig
+1965-66,16,beykoz-1965,30,6,12,12,22,32,24,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig

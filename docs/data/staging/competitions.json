@@ -1211,5 +1211,420 @@
       "https://www.rsssf.org/tablesd/duit66.html"
     ],
     "notes": "RP-19d: West Germany's top flight, level 1; 1965-66 has 18 clubs (enlarged from 16), 34 games each, 2 points a win; Borussia Neunkirchen and Tasmania Berlin relegated (as printed)."
+  },
+  {
+    "id": "world-cup-1966",
+    "name": "1966 FIFA World Cup",
+    "longName": "1966 FIFA World Cup finals, England, 11-30 July 1966",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "RP-29a (NATIONAL_SIDES 4.1): 16 finalists, four groups of four (Group 1 England, Uruguay, Mexico, France; Group 2 West Germany, Argentina, Spain, Switzerland; Group 3 Portugal, Hungary, Brazil, Bulgaria; Group 4 Soviet Union, North Korea, Italy, Chile), then quarter-finals, semi-finals, third place, final; 32 matches, results in internationals_1965-66.json. National-side competition: no club participants (participants stay empty until NAT-01 gives sides an id)."
+  },
+  {
+    "id": "british-home-championship-1965-66",
+    "name": "British Home Championship 1965-66",
+    "longName": "British Home Championship, October 1965 to April 1966",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship"
+    ],
+    "notes": "RP-29a: round robin of England, Scotland, Wales, Northern Ireland (Wikipedia prints 'Ireland'); six matches, results in internationals_1965-66.json. The final table is printed on the page without a source ('citation needed'): England 5 points, Northern Ireland 4, Scotland 2, Wales 1 (2 points a win), computed from the six printed results, not from a source table."
+  },
+  {
+    "id": "world-cup-1966-qualifying",
+    "name": "1966 FIFA World Cup qualification",
+    "longName": "1966 FIFA World Cup qualification (matches of 1 Aug 1965 to 31 Jul 1966 only)",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(UEFA)"
+    ],
+    "notes": "RP-29a: only the qualifiers of Argentina, Scotland, Italy, Spain, France, West Germany, Netherlands and Portugal that fall in the window; the group stage ran from 1964, so earlier matches are not here."
+  },
+  {
+    "id": "international-friendly",
+    "name": "International friendlies",
+    "longName": "Full international friendlies",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "RP-29a: a bucket for friendly internationals so records can name a competition; not a real competition."
+  },
+  {
+    "id": "liga-rosarina-de-futbol",
+    "name": "Liga Rosarina de Fútbol",
+    "longName": "Liga Rosarina de Fútbol (Rosario)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Rosarina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Rosario; founded 1905 as printed; AFA affiliation not printed. The page prints no champions after 1930 and no affiliation status for the Liga itself (only that the Federación Rosarina de Football joined the Federación Argentina de Football in 1913)."
+  },
+  {
+    "id": "liga-cordobesa-de-futbol",
+    "name": "Liga Cordobesa de Fútbol",
+    "longName": "Liga Cordobesa de Fútbol (Córdoba)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Córdoba; founded 1913 as printed; affiliation as printed: organised by the AFA; its championship sits below the fourth category for clubs \"indirectamente afiliados a la AFA\". City not printed as a founding city (clubs of the city of Córdoba and nearby places). The champions table has no column headers in the text read; the Palmarés section lists Racing 1965 and Instituto 1966."
+  },
+  {
+    "id": "federacion-tucumana-de-futbol",
+    "name": "Federación Tucumana de Fútbol (Liga Tucumana de Fútbol from 1977)",
+    "longName": "Federación Tucumana de Fútbol (Liga Tucumana de Fútbol from 1977) (San Miguel de Tucumán)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city San Miguel de Tucumán; founded 1977 as printed; affiliation as printed: infobox Afiliación: Asociación del Fútbol Argentino. The page's founding date (5 Feb 1977) is the Liga's; the 1919-1976 champions are printed as 'Campeones Federación Tucumana'. 1966 disagrees on the same page: yearly list 'San Martín de Tucumán', palmarés table 'Desierto' (no tournament, lack of dates); left blank."
+  },
+  {
+    "id": "liga-mendocina-de-futbol",
+    "name": "Liga Mendocina de Fútbol",
+    "longName": "Liga Mendocina de Fútbol (Mendoza)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Mendoza; founded 1921 as printed; AFA affiliation not printed. City not printed as headquarters (localities near the city of Mendoza). AFA status not printed. Champions are the División A table."
+  },
+  {
+    "id": "liga-santafesina-de-futbol",
+    "name": "Liga Santafesina de Fútbol",
+    "longName": "Liga Santafesina de Fútbol (Santa Fe)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Santa Fe; founded 1931 as printed; affiliation as printed: printed: one of few interior leagues with clubs directly affiliated to the AFA (Unión 1940, Colón 1948). Both years print 'Unión (Reserva)' under Oficial (1965 number XXXV, 19th; 1966 XXXVI, 20th). That it is Unión's reserve side is not stated by the page; kept as printed, no club id."
+  },
+  {
+    "id": "liga-paranaense-de-futbol",
+    "name": "Liga Paranaense de Fútbol",
+    "longName": "Liga Paranaense de Fútbol (Paraná)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Paraná; founded 1942 as printed; AFA affiliation not printed. AFA status not printed (the page says only Patronato had representation in AFA tournaments)."
+  },
+  {
+    "id": "liga-marplatense-de-futbol",
+    "name": "Liga Marplatense de Fútbol",
+    "longName": "Liga Marplatense de Fútbol (Mar del Plata)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Mar del Plata; founded 1913 as printed; AFA affiliation not printed. AFA not mentioned on the page."
+  },
+  {
+    "id": "liga-del-sur-bahia-blanca",
+    "name": "Liga del Sur (Bahía Blanca)",
+    "longName": "Liga del Sur (Bahía Blanca) (Bahía Blanca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "notes": "RP-12: regional (interior) league, city Bahía Blanca; founded 1908 as printed; AFA affiliation not printed. AFA status not printed (AFA mentioned only in a 1941 decision about regional play). Bahía Blanca is the 'Liga Bahiense' of the brief; the page title is Liga del Sur."
+  },
+  {
+    "id": "liga-saltena-de-futbol",
+    "name": "Liga Salteña de Fútbol",
+    "longName": "Liga Salteña de Fútbol (Salta)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Salta; founded 1921 as printed; affiliation as printed: infobox confederation AFA; lead: fifth category level for clubs \"indirectamente afiliados a la AFA\". Page prints 'Central Norte (15)' for 1965 and '(16)' for 1966."
+  },
+  {
+    "id": "liga-santiaguena-de-futbol",
+    "name": "Liga Santiagueña de Fútbol",
+    "longName": "Liga Santiagueña de Fútbol (Santiago del Estero)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Santiago del Estero; founding year not given; affiliation as printed: history: in 1917 the league 'se afilió a la Asociación Argentina de Football'. Founding year disagrees on the page: infobox 1931, history 'organized in 1915'; left blank. Two 1966 Torneo Anual champions printed."
+  },
+  {
+    "id": "belgian-first-division",
+    "name": "Belgian First Division",
+    "longName": "Belgian First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "belgium",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: 1965-66 Belgian First Division: 16 clubs, final table only (league_table_1965-66_belgium.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "austrian-nationalliga",
+    "name": "Austrian Nationalliga",
+    "longName": "Austrian Nationalliga (top flight)",
+    "type": "LEAGUE",
+    "country": "austria",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: 1965-66 Austrian Nationalliga: 14 clubs, final table only (league_table_1965-66_austria.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "swiss-nationalliga-a",
+    "name": "Nationalliga A",
+    "longName": "Swiss Nationalliga A (top flight)",
+    "type": "LEAGUE",
+    "country": "switzerland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Nationalliga_A"
+    ],
+    "notes": "RP-24a: 1965-66 Nationalliga A: 14 clubs, final table only (league_table_1965-66_switzerland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "swedish-allsvenskan",
+    "name": "Allsvenskan",
+    "longName": "Allsvenskan (Swedish top flight)",
+    "type": "LEAGUE",
+    "country": "sweden",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Allsvenskan"
+    ],
+    "notes": "RP-24a: 1965 Allsvenskan: 12 clubs, final table only (league_table_1965_sweden.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "norwegian-first-division",
+    "name": "Norwegian First Division",
+    "longName": "Norwegian First Division (Norway top flight)",
+    "type": "LEAGUE",
+    "country": "norway",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: 1965 Norwegian First Division: 10 clubs, final table only (league_table_1965_norway.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "danish-first-division",
+    "name": "Danish 1st Division",
+    "longName": "Danish 1st Division (top flight)",
+    "type": "LEAGUE",
+    "country": "denmark",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+    ],
+    "notes": "RP-24a: 1965 Danish 1st Division: 12 clubs, final table only (league_table_1965_denmark.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "finnish-mestaruussarja",
+    "name": "Mestaruussarja",
+    "longName": "Mestaruussarja (Finnish top flight)",
+    "type": "LEAGUE",
+    "country": "finland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: 1965 Mestaruussarja: 12 clubs, final table only (league_table_1965_finland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "soviet-class-a",
+    "name": "Soviet Class A",
+    "longName": "Soviet Class A (Top League)",
+    "type": "LEAGUE",
+    "country": "soviet-union",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+    ],
+    "notes": "RP-24a: 1965 Soviet Class A: 17 clubs, final table only (league_table_1965_soviet-union.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "polish-i-liga",
+    "name": "Polish I Liga",
+    "longName": "Polish I Liga (Ekstraklasa, top flight)",
+    "type": "LEAGUE",
+    "country": "poland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+    ],
+    "notes": "RP-24a: 1965-66 Polish I Liga: 14 clubs, final table only (league_table_1965-66_poland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "czechoslovak-first-league",
+    "name": "Czechoslovak First League",
+    "longName": "Czechoslovak First League (top flight)",
+    "type": "LEAGUE",
+    "country": "czechoslovakia",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
+    ],
+    "notes": "RP-24a: 1965-66 Czechoslovak First League: 14 clubs, final table only (league_table_1965-66_czechoslovakia.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "hungarian-nb-i",
+    "name": "Hungarian NB I",
+    "longName": "Hungarian Nemzeti Bajnokság I (top flight)",
+    "type": "LEAGUE",
+    "country": "hungary",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "RP-24b: 1965 Hungarian NB I: 14 clubs, final table only (league_table_1965_hungary.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "romanian-divizia-a",
+    "name": "Romanian Divizia A",
+    "longName": "Romanian Divizia A (top flight)",
+    "type": "LEAGUE",
+    "country": "romania",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+    ],
+    "notes": "RP-24b: 1965-66 Romanian Divizia A: 14 clubs, final table only (league_table_1965-66_romania.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "bulgarian-a-group",
+    "name": "Bulgarian A Group",
+    "longName": "Bulgarian A Group (top flight)",
+    "type": "LEAGUE",
+    "country": "bulgaria",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+    ],
+    "notes": "RP-24b: 1965-66 Bulgarian A Group: 16 clubs, final table only (league_table_1965-66_bulgaria.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "east-german-oberliga",
+    "name": "DDR-Oberliga",
+    "longName": "East German DDR-Oberliga (top flight)",
+    "type": "LEAGUE",
+    "country": "east-germany",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_DDR-Oberliga"
+    ],
+    "notes": "RP-24b: 1965-66 DDR-Oberliga: 14 clubs, final table only (league_table_1965-66_east-germany.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "yugoslav-prva-liga",
+    "name": "Yugoslav First League",
+    "longName": "Yugoslav First League (top flight)",
+    "type": "LEAGUE",
+    "country": "yugoslavia",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ],
+    "notes": "RP-24b: 1965-66 Yugoslav First League: 16 clubs, final table only (league_table_1965-66_yugoslavia.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "greek-alpha-ethniki",
+    "name": "Greek Alpha Ethniki",
+    "longName": "Greek Alpha Ethniki (top flight)",
+    "type": "LEAGUE",
+    "country": "greece",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+    ],
+    "notes": "RP-24b: 1965-66 Greek Alpha Ethniki: 16 clubs, final table only (league_table_1965-66_greece.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "turkish-first-league",
+    "name": "Turkish First League",
+    "longName": "Turkish 1. Lig (top flight)",
+    "type": "LEAGUE",
+    "country": "turkey",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+    ],
+    "notes": "RP-24b: 1965-66 Turkish First League: 16 clubs, final table only (league_table_1965-66_turkey.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "albanian-kategoria-e-pare",
+    "name": "Albanian Kategoria e Parë",
+    "longName": "Albanian Kategoria e Parë (top flight)",
+    "type": "LEAGUE",
+    "country": "albania",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: 1965-66 Albanian Kategoria e Parë: 12 clubs, final table only (league_table_1965-66_albania.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "cypriot-first-division",
+    "name": "Cypriot First Division",
+    "longName": "Cypriot First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "cyprus",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+    ],
+    "notes": "RP-24b: 1965-66 Cypriot First Division: 11 clubs, final table only (league_table_1965-66_cyprus.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "maltese-premier-league",
+    "name": "Maltese Premier League",
+    "longName": "Maltese Premier League (top flight)",
+    "type": "LEAGUE",
+    "country": "malta",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Maltese_Premier_League"
+    ],
+    "notes": "RP-24b: 1965-66 Maltese Premier League: 6 clubs, final table only (league_table_1965-66_malta.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "luxembourg-nationaldivision",
+    "name": "Luxembourg National Division",
+    "longName": "Luxembourg National Division (top flight)",
+    "type": "LEAGUE",
+    "country": "luxembourg",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: 1965-66 Luxembourg National Division: 12 clubs, final table only (league_table_1965-66_luxembourg.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "icelandic-first-division",
+    "name": "Icelandic First Division",
+    "longName": "Icelandic First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "iceland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild"
+    ],
+    "notes": "RP-24b: 1965 Icelandic First Division: 6 clubs, final table only (league_table_1965_iceland.csv), no results. T3 L1 data (club list + table)."
   }
 ]

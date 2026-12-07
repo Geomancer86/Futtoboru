@@ -37,7 +37,23 @@ public final class AdmissionTables {
     }
 
     /** A country's League gate rule from {@code day}: the visitors' share (after the levy) and the levy. */
-    public record Share(String country, LocalDate day, BigDecimal visitorsShare, BigDecimal levy) {
+    public record Share(String country, LocalDate day, BigDecimal visitorsShare, BigDecimal levy,
+            BigDecimal cupVisitorsShare, BigDecimal cupLevy) {
+
+        /** A League-only rule (no cup rule). */
+        public Share(String country, LocalDate day, BigDecimal visitorsShare, BigDecimal levy) {
+            this(country, day, visitorsShare, levy, null, null);
+        }
+
+        /** @return true when the country's cup ties at the home ground are split too (GATE65-01) */
+        public boolean hasCupRule() {
+            return cupVisitorsShare != null && cupLevy != null;
+        }
+
+        /** @return the rule a cup tie is split by: the cup shares in the League's place (GATE65-01) */
+        public Share forCup() {
+            return new Share(country, day, cupVisitorsShare, cupLevy, null, null);
+        }
     }
 
     /** The money split of one gate: the league's levy, the visitors' share, and what the home club keeps. */
@@ -83,7 +99,9 @@ public final class AdmissionTables {
                     continue;
                 }
                 s.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Share(r.str("country"),
-                        LocalDate.parse(day), share(r, "visitorsShare"), share(r, "levy")));
+                        LocalDate.parse(day), share(r, "visitorsShare"), share(r, "levy"),
+                        r.has("cupVisitorsShare") ? share(r, "cupVisitorsShare") : null,
+                        r.has("cupLevy") ? share(r, "cupLevy") : null));
             }
         }
         p.values().forEach(l -> l.sort(Comparator.comparing(Price::day)));

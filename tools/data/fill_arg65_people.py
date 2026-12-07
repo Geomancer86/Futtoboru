@@ -113,7 +113,7 @@ def _new_person(taken: set, first: str, last: str, born: int, notes: str, source
 
 def build(staging: Path = STAGING, write: bool = True) -> dict:
     sdoc = _read(staging / "seasons" / SEASON / "season.json")
-    clubs = fill_arg65.argentine_clubs(sdoc)
+    clubs = fill_arg65.argentine_clubs(sdoc) + fill_arg65.entrants(staging, sdoc)  # ARG65-07b: the 1966 Primera D entrants
     strength = {r["club"]: r for r in _read(staging / "proposed" / "club_strength_1965.json")["clubs"]}
     pool = names.load("argentina")  # RG-1b: the game's Argentine pool by birth decade
     people = _read(staging / "people.json")
