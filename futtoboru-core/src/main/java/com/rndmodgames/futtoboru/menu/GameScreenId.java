@@ -71,7 +71,10 @@ public enum GameScreenId {
     AUTHORITIES(50002),
 
     // POL-06: the laws of the season in words, a menu entry in every era (START65-13's letter opens it)
-    LAWS(50003);
+    LAWS(50003),
+
+    // POL-10: the club's staff posts, who holds them, what they do (a menu entry for a manager)
+    STAFF(50004);
 
     private final int id;
 

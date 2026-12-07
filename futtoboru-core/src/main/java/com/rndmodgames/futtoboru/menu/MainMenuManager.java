@@ -143,6 +143,7 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.data.Country selectedCountry = null;
     private com.rndmodgames.futtoboru.tables.country.CountryScreenTable countryScreenTable = null;
     private com.rndmodgames.futtoboru.tables.laws.LawsScreenTable lawsScreenTable = null; // POL-06
+    private com.rndmodgames.futtoboru.tables.club.StaffScreenTable staffScreenTable = null; // POL-10
     // MC-05: the governing body a link opened (null = the tree of all of them)
     private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
     private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
@@ -175,6 +176,7 @@ public class MainMenuManager {
         countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
         countryScreenTable.setMenuManager(this);
         lawsScreenTable = new com.rndmodgames.futtoboru.tables.laws.LawsScreenTable(game); // POL-06
+        staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -838,6 +840,16 @@ public class MainMenuManager {
             parentTable.add(authoritiesScreenTable).grow();
             break;
 
+        // POL-10: the club's staff posts
+        case STAFF:
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            staffScreenTable.updateDynamicComponents();
+            parentTable.add(staffScreenTable).grow();
+            break;
+
         // POL-06: the laws of the season
         case LAWS:
             lawsScreenTable.updateDynamicComponents();
@@ -1403,6 +1415,10 @@ public class MainMenuManager {
 
         case AUTHORITIES:
             authoritiesScreenTable.updateDynamicComponents(selectedAuthority);
+            break;
+
+        case STAFF:
+            staffScreenTable.updateDynamicComponents(); // POL-10: a hire or a new day shows at once
             break;
 
         case LAWS:
