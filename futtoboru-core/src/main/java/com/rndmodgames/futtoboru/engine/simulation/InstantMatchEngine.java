@@ -134,7 +134,9 @@ public final class InstantMatchEngine implements MatchEngine {
         List<Substitution> awaySubs = InstantSubstitutes.of(fixture, false, random);
         home = home.withSubstitutes(homeSubs);
         away = away.withSubstitutes(awaySubs);
-        double homeAdvantage = fixture.neutral() ? 1.0 : HOME_ADVANTAGE_MULTIPLIER;
+        // CAL65-FIX: the post-war home edge (1888-1939 keep CAL-00's)
+        double homeAdvantage = fixture.neutral() ? 1.0
+                : EraScoring.homeAdvantage(fixture, HOME_ADVANTAGE_MULTIPLIER);
 
         // MATCH-04: frost and mud widen the form on the day (the same draw, a wider range); a still dry or wet day
         // keeps CAL-00's range bit for bit
@@ -158,7 +160,9 @@ public final class InstantMatchEngine implements MatchEngine {
         MatchToss toss = MatchToss.draw(fixture.weather(), random.fork("toss"), home.tactic.step("toss"),
                 away.tactic.step("toss"));
         // RULE-EFF2: the laws of the day (added time 1898, the advantage 1903); exactly 1 before, bit for bit
-        double ground = (surface == Surface.MUDDY ? MUD_GOALS : 1.0) * LawGoals.factor(fixture);
+        // CAL65-FIX: the post-war scoring level (exactly 1 before 1946)
+        double ground = (surface == Surface.MUDDY ? MUD_GOALS : 1.0) * LawGoals.factor(fixture)
+                * EraScoring.goals(fixture);
 
         // TAC-02: the tactics' multipliers per half (conditions of the day, counters against the other side)
         boolean mud = surface == Surface.MUDDY;
@@ -547,8 +551,12 @@ public final class InstantMatchEngine implements MatchEngine {
         double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack();
         double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence();
 
-        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, random);
-        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, random);
+        // CAL65-FIX: the post-war strength exponent (CAL-00's before 1946)
+        double exponent = EraScoring.strengthExponent(fixture, STRENGTH_EXPONENT);
+        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, exponent,
+                random);
+        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, exponent,
+                random);
         // SUB-03: the eleven at the end of the half (a substitute who came on in it may score; the man he replaced not)
         List<Long> homeScorers = scorers(home.sheetAt(to), home.club, home.injuries, to, homeGoals, random);
         List<Long> awayScorers = scorers(away.sheetAt(to), away.club, away.injuries, to, awayGoals, random);
@@ -671,9 +679,15 @@ public final class InstantMatchEngine implements MatchEngine {
      */
     static int generateScore(double teamStrength, double opponentStrength, double halfShare, int cap,
             RandomSource random) {
+        return generateScore(teamStrength, opponentStrength, halfShare, cap, STRENGTH_EXPONENT, random);
+    }
+
+    /** As {@link #generateScore(double, double, double, int, RandomSource)} with its strength exponent (CAL65-FIX). */
+    static int generateScore(double teamStrength, double opponentStrength, double halfShare, int cap, double exponent,
+            RandomSource random) {
         double totalStrength = teamStrength + opponentStrength;
         double share = totalStrength > 0 ? teamStrength / totalStrength : 0.5;
-        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, STRENGTH_EXPONENT) * halfShare;
+        double mean = BASE_MEAN_GOALS * Math.pow(2 * share, exponent) * halfShare;
         double r = random.nextDouble();
         double p = Math.exp(-mean);
         double cumulative = p;
