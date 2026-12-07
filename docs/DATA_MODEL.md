@@ -365,8 +365,14 @@ exactly as before. D42: no historical values go into `gamedata/core` before 16 D
     "works":           [ { "date": "1892-05", "kind": "stand", "name": "Town End", "places": 4000,
                            "confidence": "...", "sources": [...] }, ... ],
     "recordGate":      { "date": "1888-10-06", "attendance": 14000, "confidence": "...", "sources": [...] },
-    "closed":          { "date": "1920-05-01", "successor": "<ground id>", "confidence": "...", "sources": [...] }
+    "closed":          { "date": "1920-05-01", "successor": "<ground id>", "confidence": "...", "sources": [...] },
+    "floodlights":     { "date": "1957-10-01", "confidence": "...", "sources": [...] }
 
+- `floodlights` (FU-FLOODLIT): the day the ground's lights were switched on. At the start of a game (and when a club
+  arrives with a later pack) a ground whose date is on or before the day has `GroundWorks.FLOODLIGHTS` already built
+  (`Floodlights.fitFromData`, AI and player alike), but only where the country's era rule allows lights that day
+  (`league.floodlitMatches`; Argentina from the placeholder event `afa-1950-floodlit-matches`). The generated 1965
+  Argentine grounds carry a placeholder date of 1960-01-01 where their notes say "floodlights yes".
 - `capacityHistory`: from the season starting in `from` (a start year) the ground holds `capacity`. The game reads the
   latest entry on or before the save's start season; with no entry that early, or no history, the record's single
   `capacity` (`GroundHistory.capacityFor`, called by `DatabaseLoader` where it builds a ground, so gates, attendance,
@@ -379,7 +385,7 @@ exactly as before. D42: no historical values go into `gamedata/core` before 16 D
 - Every entry needs `sources` (links) or `"confidence": "placeholder"` (D30); `confidence` is required and uses the
   data confidence scale (`high`, `medium`, `low`, `estimate`, `placeholder`).
 - Checked by `tools/data/validate.py` and `GameData` alike (specs `ground_capacity`, `ground_work`, `ground_record`,
-  `ground_closed`; rules `check_ground_fact`, `check_ground_history`).
+  `ground_closed`, `ground_floodlights`; rules `check_ground_fact`, `check_ground_history`).
 
 ## Places (PLACE-01, D61 F7)
 

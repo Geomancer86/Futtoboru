@@ -51,6 +51,8 @@ public final class SceneWatchView {
 
     private final ScenePlaylist playlist;
     private final String clubDataId;
+    /** TS-03: where the day is held and the day's weather; null: the plain field of every scene before it. */
+    private final TrialGround ground;
     private final Stage stage;
     private final SpriteBatch batch;
     private ViewFrame frame;
@@ -75,8 +77,17 @@ public final class SceneWatchView {
      * @param root the game's root stream: the one the day was held on, so each scene is the one judged
      */
     public SceneWatchView(TrialDays.Session session, RandomSource root, String clubDataId) {
+        this(session, root, clubDataId, null);
+    }
+
+    /**
+     * TS-03: as above on {@code ground}, the club's own ground with its pitch, turf, light and the day's weather, or a
+     * plain field ({@link TrialGround}).
+     */
+    public SceneWatchView(TrialDays.Session session, RandomSource root, String clubDataId, TrialGround ground) {
         this.playlist = new ScenePlaylist(session, root);
         this.clubDataId = clubDataId;
+        this.ground = ground;
         batch = Gdx.gl == null ? null : new SpriteBatch(2000); // headless tests have no GL
         stage = new UiStage(UiScale.newViewport());
         pauseButton = new VisTextButton(LanguageModLoader.getValue("scene_pause"), UiTheme.style("button.toggle"));
@@ -169,10 +180,13 @@ public final class SceneWatchView {
             public String position(int team, int slot) {
                 return null;
             }
-        });
+        }, ground);
         frame.setBatch(batch);
         viewer = new MatchViewer(playlist.live().world(), frame, new ViewerClock(playlist.live().world().tickSeconds()),
                 playlist::tick);
+        if (ground != null) {
+            viewer.setWeather(ground.weather().surface(), ground.weather().wetness()); // the day's weather, view only
+        }
         viewer.setSpeed(speed);
         viewer.setPaused(paused);
         viewWidth = -1;
@@ -185,16 +199,30 @@ public final class SceneWatchView {
      */
     public static ViewFrame sceneFrame(GraphicsQuality gfx, TrialScenes.Live live, String clubDataId,
             ActorLabels.Names names) {
+        return sceneFrame(gfx, live, clubDataId, names, null);
+    }
+
+    /**
+     * As {@link #sceneFrame(GraphicsQuality, TrialScenes.Live, String, ActorLabels.Names)} on {@code ground} (TS-03):
+     * its pitch, stands, turf, era look and light. The weather is the viewer's ({@code MatchViewer#setWeather}).
+     */
+    public static ViewFrame sceneFrame(GraphicsQuality gfx, TrialScenes.Live live, String clubDataId,
+            ActorLabels.Names names, TrialGround ground) {
         ViewFrame frame = new ViewFrame(gfx);
-        PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
-        frame.setPitch(pitch, PitchArt.Style.of1888(), live.input().forkName().hashCode());
+        if (ground == null) {
+            PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
+            frame.setPitch(pitch, PitchArt.Style.of1888(), live.input().forkName().hashCode());
+            frame.setStands(null); // a training field: pitch P1 with no stands drawn
+        } else {
+            ground.apply(frame, live.input().forkName().hashCode()); // a plain field has no stands either
+        }
         frame.setSprites(new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, clubDataId, clubDataId));
         frame.setCrowdSize(live.input().spectators());
-        frame.setStands(null); // a training field: pitch P1 with no stands drawn
         frame.setLabelMode(LabelPass.Mode.ALL);
         frame.setNames(names);
         if (live.input().type() != SceneType.TRIAL_MATCH) {
-            frame.setCameraFocus(live::focusX); // the viewer is rebuilt for each scene, so this live is the one shown
+            // the viewer is rebuilt for each scene, so this live is the one shown; the drill's x is in the sim's pitch
+            frame.setCameraFocus(() -> frame.pitchMap().x(live.focusX()));
         }
         return frame;
     }
