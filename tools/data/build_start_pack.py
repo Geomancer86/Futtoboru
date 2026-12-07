@@ -621,15 +621,15 @@ SETUP_FILES = {"1965": ["club_setup_ARG65-03.json"],
 SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
 FA_CUP_SOURCE = "docs/data/staging/proposed/formats_C2-18R.json"
 MANIFEST_EXTRA = {"1965-66": {
-    "level": "L1", "squadTarget": 20, "hiddenStart": True,
+    "level": "L1", "squadTarget": 20,
     "sources": ["https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
                 "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League"],
     "notes": ("START65-07 (START_1965): England and Scotland 1965-66, 129 clubs in 6 divisions (Football League 22 + 22 + "
               "24 + 24, Scottish League 18 + 19), every squad 20+ men (sourced men first, banded generated fillers D65), "
               "manager and chairman per club (sourced where a source says so, else generated placeholders, D30), balance "
               "and wage bill in pounds (placeholders, D30); FA Cup, League Cup, Charity Shield, Scottish Cup and Scottish "
-              "League Cup editions; the real 1965-66 results are reference data only (D17). Hidden from New Game until "
-              "START65-14 + TAC65-04 (producer Q4 A)."),
+              "League Cup editions; the real 1965-66 results are reference data only (D17). Listed on New Game since "
+              "START65-UNHIDE (the START65-14 + TAC65-04 gate, producer Q4 A)."),
 }, "1965": {
     "level": "L1", "squadTarget": 20, "hiddenStart": True,
     "sources": ["https://www.rsssf.org/tablesa/arg65.html",

@@ -60,7 +60,7 @@ class CupOptInTests {
         assertNotNull(cup);
         CupStructure.testBlocks("football-league-cup", cup.get("structure").toJson(com.badlogic.gdx.utils.JsonWriter.OutputType.json));
         CupStructure s = CupStructure.at(1965, "football-league-cup");
-        assertEquals(List.of("arsenal", "chelsea", "everton", "liverpool", "newton-heath", "nottingham-forest",
+        assertEquals(List.of("royal-arsenal", "chelsea", "everton", "liverpool", "newton-heath", "nottingham-forest",
                 "sheffield-wednesday", "tottenham-hotspur", "wolverhampton-wanderers"), s.declined());
         assertTrue(s.sourcedSeason());
         assertFalse(CupStructure.at(1966, "football-league-cup").sourcedSeason(), "later seasons: the placeholder rule");
