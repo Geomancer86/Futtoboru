@@ -33,6 +33,8 @@ def test_every_t1_t3_country_has_a_tier_and_a_calendar_in_1965_66():
             assert tiers.get(c) == tier, c
             assert c in s["countries"], c
     calendars = {b["country"] for b in s["countryCalendars"]}
+    if s.get("calendar"):  # START65-14: England, the home country, runs on the season's own calendar
+        calendars.add("england")
     assert (T1 | T2 | T3) <= calendars
     assert "england" in s["countries"] and s["editions"], "the existing England content stays"
 
