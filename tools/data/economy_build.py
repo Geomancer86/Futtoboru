@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import copy
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -425,6 +426,12 @@ PER_SQUAD65 = {"England Division 1": ("England Division 2", "England Division 3"
 CHESTER_D1_D2 = round(2000 / 1560, 2)  # 1.28: Chester Report 1968 Table 4, average annual earnings 1964, Div 1 / Div 2
 CHESTER_SRC = "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
 ANCHOR_BALANCE_SHARE = 0.25  # placeholder (D30): a quarter of a year's income in hand at the start, as the D2-D4 test cap reads it
+# ECO65-ANCHOR2 (WS PM): the bottom anchor. Chester Report 1968 para 164: the Fourth Division's wage bill 1963-66 was 2.4 million
+# pounds, so 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year is the Div 4 mean bill. Div 1 stays on Everton; Divs 2-3 sit
+# between the two anchors where the per-squad fit put them (their share of the log distance Div 1 -> Div 4 is kept).
+CHESTER_D4_TOTAL, CHESTER_D4_SEASONS, CHESTER_D4_CLUBS = 2_400_000, 3, 24
+CHESTER_D4_MEAN = CHESTER_D4_TOTAL / CHESTER_D4_SEASONS / CHESTER_D4_CLUBS
+BOTTOM_ANCHOR65 = {"England Division 1": "England Division 4"}
 
 
 def _accounts65(prop: Path) -> dict:
@@ -500,6 +507,15 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
             share = _mean(top, wage_k[top]) / CHESTER_D1_D2 / _mean(lower[0], 1.0)
             for lg_name in lower:
                 wage_k[lg_name] = per_squad[lg_name] = share
+            bottom = BOTTOM_ANCHOR65.get(top)
+            if bottom in lower and _mean(bottom, share) > 0:
+                # ECO65-ANCHOR2: pin the bottom on Chester's Div 4 bill, the divisions between keep their log position
+                m1, m4 = _mean(top, wage_k[top]), _mean(bottom, share)
+                now = {lg_name: _mean(lg_name, share) for lg_name in lower}
+                for lg_name in lower:
+                    f = math.log(m1 / now[lg_name]) / math.log(m1 / m4)
+                    target = m1 * (CHESTER_D4_MEAN / m1) ** f
+                    wage_k[lg_name] = per_squad[lg_name] = share * target / now[lg_name]
     for s, club, pct, standing, wb, fit, bill_raw, jitter in raw_rows:
         lg = s.get("league")
         if lg in per_squad:
@@ -515,9 +531,12 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
             top = next(t for t, low in PER_SQUAD65.items() if lg in low)
             a = acc[ACCOUNTS_ANCHOR[top]]
             bill_src = {**gen, "sources": [SRC65] + a["sources"] + [CHESTER_SRC],
-                        "note": (f"generated, priced per squad like the {top} anchor ({a['note']}): the {top} : {PER_SQUAD65[top][0]} "
-                                 f"mean bill is Chester's {CHESTER_D1_D2:g} (all-players earnings 2,000 / 1,560, 1964), "
-                                 f"Divisions 2-4 one share x{per_squad[lg]:.3f} (placeholder estimate, D30)")}
+                        "note": (f"generated between two anchors: the {top} anchor ({a['note']}) and the Chester Report's "
+                                 f"{BOTTOM_ANCHOR65[top]} wage bill 1963-66 (para 164: {CHESTER_D4_TOTAL:,} / {CHESTER_D4_SEASONS} "
+                                 f"seasons / {CHESTER_D4_CLUBS} clubs = {CHESTER_D4_MEAN:,.0f} a club-year, its mean); "
+                                 f"Divisions 2-3 keep their log position between them from the per-squad fit (Chester "
+                                 f"{CHESTER_D1_D2:g} Div 1 : Div 2 is a check, not a target); share x{per_squad[lg]:.3f} "
+                                 f"(placeholder estimate, D30)")}
         if anchor:
             a = acc[anchor]
             bill_src = {**gen, "sources": [SRC65] + a["sources"],
