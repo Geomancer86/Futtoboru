@@ -812,9 +812,23 @@ public final class GameInvariants {
                 check(new HashSet<>(eds.get(i).getParticipantClubsIds()).size() == now,
                         where + " " + league.getName(), eds.get(i).getName() + " lists a club twice");
             }
-            check(league.getLeagueClubs().size() == eds.get(eds.size() - 1).getParticipantClubsIds().size(),
-                    where + " " + league.getName(), "the league has " + league.getLeagueClubs().size()
-                            + " clubs, its edition " + eds.get(eds.size() - 1).getParticipantClubsIds().size());
+            CompetitionEdition last = eds.get(eds.size() - 1);
+            // FIX-ALLIANCE-GAP (D31): between a finished season and its own annual meeting (the Alliance meets the day
+            // after the League, ALL-01c), a club the League has just elected has left: the league lists fewer clubs
+            // than its last season, never one it did not play; its meeting fills the chairs for the next season
+            boolean meetingDue = !last.getFinalStandings().isEmpty() && last.getReElection() != null
+                    && !last.getReElection().isHeld();
+            if (meetingDue) {
+                for (com.rndmodgames.futtoboru.data.Club c : league.getLeagueClubs()) {
+                    check(c != null && last.getParticipantClubsIds().contains(c.getId()), where + " " + league.getName(),
+                            (c != null ? c.getName() : "a null club") + " listed before its meeting but not in "
+                                    + last.getName());
+                }
+            } else {
+                check(league.getLeagueClubs().size() == last.getParticipantClubsIds().size(),
+                        where + " " + league.getName(), "the league has " + league.getLeagueClubs().size()
+                                + " clubs, its edition " + last.getParticipantClubsIds().size());
+            }
         }
     }
 

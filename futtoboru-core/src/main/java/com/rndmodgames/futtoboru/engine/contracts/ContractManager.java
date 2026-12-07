@@ -1243,12 +1243,14 @@ public class ContractManager {
         List<Player> signed = new ArrayList<>();
         int locals = 0;
         Regens.Door door = null; // RG-6: made at the first local man (a club of free agents only never looks)
+        boolean tookFree = false;
         for (int guard = 0; guard < MAX_SIGNINGS && (club.getPlayers().size() < minimum
                 || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers())); guard++) {
             Position.Line line = shortLine(club.getPlayers());
             Player p = bestFreeAgent(g, line, club, none, judges);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
+                tookFree = true;
             } else {
                 if (locals == 0) {
                     door = Regens.Door.of(g);
@@ -1257,6 +1259,11 @@ public class ContractManager {
             }
             sign(g, club, p, band, season, start, root);
             signed.add(p);
+        }
+        if (tookFree) {
+            // FIX-SHORTLIST-ELEVEN (D31): keepEleven runs after the day's shortlist prune; a free agent it engages
+            // must leave every club's list now (a not-retained man listed today stayed listed while in a squad)
+            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.prune(g);
         }
         return signed;
     }

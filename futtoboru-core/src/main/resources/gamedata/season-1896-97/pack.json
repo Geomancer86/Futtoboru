@@ -1,0 +1,24 @@
+{
+  "id": "season-1896-97",
+  "name": "Season 1896-97 (follow-on season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1896-97"
+  ],
+  "startSeasons": [],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1896-97/contracts.json",
+    "seasons/1896-97/economy.json",
+    "seasons/1896-97/history.json",
+    "seasons/1896-97/results.json",
+    "seasons/1896-97/season.json",
+    "seasons/1896-97/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}
