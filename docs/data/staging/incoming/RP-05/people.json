@@ -108,6 +108,18 @@
     "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
   },
   {
+    "id": "john-simpson-1933",
+    "firstName": "John",
+    "lastName": "Simpson",
+    "born": "1933-10-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Simpson_(footballer,_born_1933)"
+    ],
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+  },
+  {
     "id": "brian-yeo-1944",
     "firstName": "Brian",
     "lastName": "Yeo",
@@ -176,6 +188,18 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Tony_Weston_(footballer,_born_1946)"
+    ],
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "bill-brown-1943",
+    "firstName": "Bill",
+    "lastName": "Brown",
+    "born": "1943-02-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Brown_(footballer,_born_1943)"
     ],
     "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
   },
@@ -372,6 +396,18 @@
     "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
   },
   {
+    "id": "george-harris-1940",
+    "firstName": "George",
+    "lastName": "Harris",
+    "born": "1940-06-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Harris_(footballer_born_1940)"
+    ],
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+  },
+  {
     "id": "billy-houghton-1939",
     "firstName": "Billy",
     "lastName": "Houghton",
@@ -380,6 +416,18 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Billy_Houghton"
+    ],
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "bryn-jones-1931",
+    "firstName": "Bryn",
+    "lastName": "Jones",
+    "born": "1931-05-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryn_Jones_(footballer_born_1931)"
     ],
     "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
   },

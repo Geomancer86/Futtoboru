@@ -46,6 +46,17 @@
       "note": "Club list page prints the position next to his club years"
     },
     {
+      "person": "john-simpson-1933",
+      "nameAsPrinted": "John Simpson",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
       "person": "brian-yeo-1944",
       "nameAsPrinted": "Brian Yeo",
       "club": "new-brompton",
@@ -70,6 +81,17 @@
     {
       "person": "john-meredith-1940",
       "nameAsPrinted": "John Meredith",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "bill-brown-1943",
+      "nameAsPrinted": "Bill Brown",
       "club": "new-brompton",
       "season": "1965-66",
       "position": "forward",
