@@ -979,6 +979,11 @@ public class GameData {
     private final List<String> atmosphereFiles = new ArrayList<>();
     private final List<String> atmosphereWhere = new ArrayList<>();
     private AtmosphereEra atmosphere = AtmosphereEra.EMPTY;
+    /** VIEW-LAMPS-ERA: era/street_lamps.json of every pack in load order. */
+    private final List<String> streetLampFiles = new ArrayList<>();
+    private final List<String> streetLampWhere = new ArrayList<>();
+    private com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps =
+            com.rndmodgames.futtoboru.match.ecs.view.StreetLamps.GAS_ONLY;
     /** E-05: era/exhibitions.json of every pack in load order, parsed after them. */
     private final List<String> exhibitionFiles = new ArrayList<>();
     private final List<String> exhibitionWhere = new ArrayList<>();
@@ -1935,6 +1940,9 @@ public class GameData {
         } else if (f.equals("era/exhibitions.json")) {
             exhibitionFiles.add(text);
             exhibitionWhere.add(where);
+        } else if (f.equals("era/street_lamps.json")) {
+            streetLampFiles.add(text);
+            streetLampWhere.add(where);
         } else if (f.equals("era/bodies.json")) {
             bodyFiles.add(text);
             bodyWhere.add(where);
@@ -1943,7 +1951,7 @@ public class GameData {
             livingHistoryWhere = where;
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
-                    + "era/exhibitions.json, era/bodies.json, era/livinghistory.json)");
+                    + "era/exhibitions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json)");
         }
     }
 
@@ -2015,6 +2023,13 @@ public class GameData {
                 report.error(String.join(", ", atmosphereWhere), "atmosphere era: " + e.getMessage());
             }
         }
+        if (!streetLampFiles.isEmpty()) {
+            try {
+                streetLamps = com.rndmodgames.futtoboru.match.ecs.view.StreetLamps.parse(streetLampFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", streetLampWhere), "street lamps: " + e.getMessage());
+            }
+        }
         if (eraBaseline == null) {
             if (!eraEvents.isEmpty()) {
                 report.error(eraEventsWhere.get(0), "era events without an era/baseline.json");
@@ -2073,6 +2088,11 @@ public class GameData {
     }
 
     /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */
+    /** VIEW-LAMPS-ERA: the street lamps by date of the loaded packs (gas only when none). */
+    public com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps() {
+        return streetLamps;
+    }
+
     public AtmosphereEra atmosphere() {
         return atmosphere;
     }
