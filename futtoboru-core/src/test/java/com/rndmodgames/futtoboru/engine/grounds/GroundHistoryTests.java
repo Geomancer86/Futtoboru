@@ -71,15 +71,20 @@ class GroundHistoryTests extends BaseTest {
     void aGroundWithoutHistoryReadsAsBeforeForEverySeason() {
         GameData shipped = GameData.loadDefault();
         assertEquals("", errors(shipped));
+        int without = 0;
         for (DataRecord g : shipped.all(GameData.GROUND)) {
             GroundHistory h = GroundHistory.of(g);
-            assertTrue(h.isEmpty(), g.id() + " has no history yet (D42: none before 16 Dec)");
+            if (!h.isEmpty()) {
+                continue; // a ground with researched history is read by the tests below; this one is the no-history rule
+            }
+            without++;
             assertNull(h.closure());
             assertFalse(h.closedBy(2100));
             for (int year = 1870; year <= 1930; year += 3) {
                 assertEquals(g.integer("capacity"), GroundHistory.capacityFor(g, year), g.id() + " " + year);
             }
         }
+        assertTrue(without > 0, "the shipped pack still holds grounds without history");
     }
 
     @Test
