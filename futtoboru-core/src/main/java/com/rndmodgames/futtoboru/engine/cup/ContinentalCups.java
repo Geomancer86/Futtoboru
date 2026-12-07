@@ -54,8 +54,11 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * the instant result like a domestic tie; {@link CupBracketManager} hands a continental match to {@link #afterMatch},
  * which settles the tie with the competition's own {@code ties} blocks ({@link TieRules#fromBlocks}: aggregate, away
  * goals in the Cup Winners' Cup from 1965-66, a play-off, the coin; placeholder D30) through {@link TieResolver}.</li>
- * <li><b>Foreign entrants</b> not in the world get a squad at a placeholder strength ({@link #FOREIGN_LEVEL}, D30) so
- * the instant result can play them (CONTINENTAL_CUPS 5).</li>
+ * <li><b>Foreign entrants</b> not in the world get a squad at a placeholder strength ({@link #FOREIGN_LEVEL}, D30) when
+ * drawn against a club of the world, so the instant result can play them (CONTINENTAL_CUPS 5).</li>
+ * <li><b>CONT-11, the whole bracket</b>: the field is filled past the graph's entrants from the edition's staged
+ * {@code entries}, then one placeholder entrant per country slot ({@link #field}), so 1965-66 starts in round one; a
+ * tie between two foreign entrants is settled in the background ({@link ContinentalBackground}).</li>
  * </ul>
  * The player's club and AI clubs pass the same path (D31): nothing here asks which club is the player's.
  */
@@ -158,10 +161,73 @@ public final class ContinentalCups {
                         clubs.add(entrant.getId());
                     }
                 }
+                field(game, c, key, clubs, history, date, random, gameData);
                 made.add(create(game, c, key, clubs, date, random, data));
             }
         }
+        // CONT-11: the day's ties between two foreign entrants, settled in the background (no squad, no instant result)
+        ContinentalBackground.settle(game, date, random, data);
         return made;
+    }
+
+    /**
+     * CONT-11: the rest of the field after the qualification graph's entrants: the edition's staged {@code entries}
+     * (names as printed, matched like history rows), then one placeholder entrant per country slot of the field block
+     * that no staged entrant fills (D30), so the edition starts from its first round. Appended to {@code clubs}.
+     */
+    static void field(SaveGame game, ContinentalCompetitions.Competition c, String key, List<Long> clubs,
+            SaveHistory history, LocalDate date, RandomSource random, GameData gameData) {
+        java.util.Set<String> covered = new java.util.HashSet<>();
+        ContinentalCompetitions.Edition row = c.edition(key);
+        for (ContinentalCompetitions.Entrant en : row != null ? row.entries()
+                : List.<ContinentalCompetitions.Entrant>of()) {
+            Club entrant = history.club(history.byName(en.club()), date, random);
+            if (entrant != null && !clubs.contains(entrant.getId())) {
+                clubs.add(entrant.getId());
+            }
+            if (en.country() != null) {
+                covered.add(en.country());
+            }
+        }
+        ContinentalCompetitions.Field f = c.field(ContinentalSeasonKeys.startYear(key));
+        if (f == null) {
+            return;
+        }
+        for (ContinentalCompetitions.Slot s : f.slots()) {
+            if (covered.contains(s.country())) {
+                continue;
+            }
+            String id = slotId(c.id(), s.country());
+            Club entrant = history.clubOf(id);
+            if (entrant == null) {
+                entrant = foreignClub(game, id, f.placeholderName().replace("{0}", countryName(gameData, s.country())),
+                        date, random);
+            }
+            if (!clubs.contains(entrant.getId())) {
+                clubs.add(entrant.getId());
+            }
+        }
+    }
+
+    /** CONT-11: the data id of competition {@code competition}'s placeholder entrant for {@code country}. */
+    public static String slotId(String competition, String country) {
+        return competition + "-" + country;
+    }
+
+    /** A country's name from the records, else its id in title case. */
+    private static String countryName(GameData gameData, String country) {
+        DataRecord rec = gameData != null ? gameData.get(GameData.COUNTRY, country) : null;
+        if (rec != null && rec.str("name") != null) {
+            return rec.str("name");
+        }
+        StringBuilder out = new StringBuilder();
+        for (String w : country.split("-")) {
+            if (out.length() > 0) {
+                out.append(' ');
+            }
+            out.append(w.isEmpty() ? w : Character.toUpperCase(w.charAt(0)) + w.substring(1));
+        }
+        return out.toString();
     }
 
     /** True for a competition the engine plays: kind playable, with round windows. */
@@ -293,6 +359,14 @@ public final class ContinentalCups {
         for (int i = byes; i + 1 < order.size(); i += 2) {
             Long home = order.get(i);
             Long away = order.get(i + 1);
+            Club homeClub = game.getClubById(home);
+            Club awayClub = game.getClubById(away);
+            if (ContinentalBackground.held(game, homeClub) || ContinentalBackground.held(game, awayClub)) {
+                // CONT-11: a club of the world in the tie: the instant result plays it, so a foreign entrant needs men
+                LocalDate squadDay = e.getStartDate() != null ? e.getStartDate().toLocalDate() : legs.get(0);
+                ensureSquad(game, homeClub, squadDay, random);
+                ensureSquad(game, awayClub, squadDay, random);
+            }
             Match first = match(game, comp, e, round, position, home, away, legs.get(0), "C" + round + "M" + position);
             ties.add(first);
             schedule(game, first);
@@ -596,8 +670,9 @@ public final class ContinentalCups {
 
     /**
      * CONTINENTAL_CUPS 5: a foreign entrant the world does not hold yet, made once at entry: its name from the club
-     * records (else as printed), a ground, and a squad of {@link #SQUAD} at {@link #FOREIGN_LEVEL} (placeholder, D30;
-     * the D65 generated fill until WORLD_1965 squads land), seeded per club ({@code cont:squad:<data id>}).
+     * records (else as printed) and a ground. CONT-11: no squad at entry; its ties with another foreign entrant are
+     * settled in the background ({@link ContinentalBackground}); it gets one ({@link #ensureSquad}) when drawn against
+     * a club of the world, whose tie the instant result plays.
      */
     public static Club foreignClub(SaveGame game, String dataId, String name, LocalDate today, RandomSource random) {
         Club club = new Club(name != null ? name : dataId);
@@ -607,6 +682,21 @@ public final class ContinentalCups {
         ground.setName(club.getName());
         ground.setCapacity(FOREIGN_CAPACITY);
         club.setStadium(ground);
+        game.addClub(club);
+        Log.info(Log.ENGINE_CUP, "ContinentalCups", club.getName() + " (" + dataId + ") joins for a continental cup");
+        return club;
+    }
+
+    /**
+     * A foreign entrant's squad, made once when it first meets a club of the world: {@link #SQUAD} at
+     * {@link #FOREIGN_LEVEL} (placeholder, D30; the D65 generated fill until WORLD_1965 squads land), seeded per club
+     * ({@code cont:squad:<data id>}). A club with men already is left alone.
+     */
+    public static void ensureSquad(SaveGame game, Club club, LocalDate today, RandomSource random) {
+        if (club == null || (club.getPlayers() != null && !club.getPlayers().isEmpty())) {
+            return;
+        }
+        String dataId = club.getDataId() != null ? club.getDataId() : "#" + club.getId();
         RandomSource r = random.fork(STREAM + "squad:" + dataId);
         for (int i = 0; i < SQUAD.length; i++) {
             Person person = new Person();
@@ -625,10 +715,8 @@ public final class ContinentalCups {
             }
             club.getPlayers().add(player);
         }
-        game.addClub(club);
-        Log.info(Log.ENGINE_CUP, "ContinentalCups", club.getName() + " (" + dataId + ") joins for a continental cup: "
+        Log.info(Log.ENGINE_CUP, "ContinentalCups", club.getName() + " (" + dataId + ") meets a club of the world: "
                 + SQUAD.length + " generated men at level " + FOREIGN_LEVEL + " (placeholder)");
-        return club;
     }
 
     /** Every attribute a foreign entrant's man gets at the level. */
@@ -764,7 +852,7 @@ public final class ContinentalCups {
             return id;
         }
 
-        private Club clubOf(String dataId) {
+        Club clubOf(String dataId) {
             if (dataId == null) {
                 return null;
             }

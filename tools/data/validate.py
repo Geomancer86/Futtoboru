@@ -3231,7 +3231,10 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties"}
+                      "notes", "calendar", "ties", "field"}
+# CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries
+CONTINENTAL_FIELD_FIELDS = {"from", "confidence", "placeholderName", "rating", "slots", "notes", "sources"}
+CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
 # CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
 CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
@@ -3297,6 +3300,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
     if "ties" in data:  # CONT-09: dated tie blocks, the competitions.json `ties` shape (TieRules)
         check_value(data["ties"], "list:tie_block", f"{where}.ties", rep, refs)
+    if "field" in data:
+        check_continental_field(data["field"], f"{where}.field", rep, refs)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3326,8 +3331,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
             rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
         if not isinstance(ed.get("sources"), list) or (not ed["sources"] and ed.get("confidence") != "placeholder"):
             rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
-        if "entries" in ed and not isinstance(ed["entries"], list):
-            rep.error(f"{w}.entries", "expected a list")
+        if "entries" in ed:
+            check_continental_entries(ed["entries"], f"{w}.entries", rep, refs)
         fin = ed.get("final")
         if fin is None:
             continue
@@ -3356,6 +3361,72 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+def check_continental_field(blocks, where: str, rep: Report, refs: list):
+    """CONT-11: the field blocks: each a first season, a confidence, a default rating and country slots (a country
+    once per block, each with an optional rating)."""
+    if not isinstance(blocks, list) or not blocks:
+        rep.error(where, "expected a non-empty list of field blocks")
+        return
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in CONTINENTAL_FIELD_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        if season_start(b.get("from")) is None:
+            rep.error(f"{w}.from", "expected a season key")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if "rating" in b and not isinstance(b["rating"], (int, float)):
+            rep.error(f"{w}.rating", "expected a number")
+        if "placeholderName" in b and (not isinstance(b["placeholderName"], str) or "{0}" not in b["placeholderName"]):
+            rep.error(f"{w}.placeholderName", "expected a name holding {0} (the country)")
+        slots = b.get("slots")
+        if not isinstance(slots, list) or not slots:
+            rep.error(f"{w}.slots", "expected a non-empty list")
+            continue
+        seen = set()
+        for j, sl in enumerate(slots):
+            sw = f"{w}.slots[{j}]"
+            if not isinstance(sl, dict) or not isinstance(sl.get("country"), str):
+                rep.error(sw, "expected {country, rating}")
+                continue
+            for k in sl:
+                if k not in ("country", "rating"):
+                    rep.error(f"{sw}.{k}", "unknown field")
+            if sl["country"] in seen:
+                rep.error(f"{sw}.country", f"`{sl['country']}` listed twice")
+            seen.add(sl["country"])
+            refs.append(("country", sl["country"], f"{sw}.country"))
+            if "rating" in sl and not isinstance(sl["rating"], (int, float)):
+                rep.error(f"{sw}.rating", "expected a number")
+
+
+def check_continental_entries(entries, where: str, rep: Report, refs: list):
+    """CONT-11: an edition's staged entrants: a club name, or {club, country, rating}."""
+    if not isinstance(entries, list):
+        rep.error(where, "expected a list")
+        return
+    for i, e in enumerate(entries):
+        w = f"{where}[{i}]"
+        if isinstance(e, str):
+            if not e.strip():
+                rep.error(w, "expected a club name")
+            continue
+        if not isinstance(e, dict) or not isinstance(e.get("club"), str) or not e["club"].strip():
+            rep.error(w, "expected a club name or {club, country, rating}")
+            continue
+        for k in e:
+            if k not in CONTINENTAL_ENTRY_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        if "country" in e:
+            refs.append(("country", e["country"], f"{w}.country"))
+        if "rating" in e and not isinstance(e["rating"], (int, float)):
+            rep.error(f"{w}.rating", "expected a number")
 
 
 def check_continental_calendar(cal, where: str, rep: Report):
