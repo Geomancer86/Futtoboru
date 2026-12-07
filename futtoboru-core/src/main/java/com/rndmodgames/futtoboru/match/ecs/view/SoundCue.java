@@ -28,7 +28,32 @@ public enum SoundCue {
     /** A shoulder charge between two men. */
     CHARGE("charge", Thin.AT_4X),
     /** A man going down from a contact. */
-    FALL("fall", Thin.AT_4X);
+    FALL("fall", Thin.AT_4X),
+    // ---- SND-04b: the referee's whistle, read from the event log (appended: the ordinals above seed variants) ----
+    /** Kick-off, free kick, corner, a foul or offside given, a substitute on (from 1891; before, given appeals only). */
+    WHISTLE_SHORT("whistle_short", Thin.NEVER, Bus.WHISTLE),
+    /** One firm blast {@link SoundCuePass#GOAL_WHISTLE_DELAY_S} after a goal (from 1891). */
+    WHISTLE_GOAL("whistle_goal", Thin.NEVER, Bus.WHISTLE),
+    /** Half-time: one long blast. */
+    WHISTLE_HALF("whistle_half", Thin.NEVER, Bus.WHISTLE),
+    /** Full time: three blasts from 1891 (three cues, staggered by their delay); one from the touchline before. */
+    WHISTLE_FULL("whistle_full", Thin.NEVER, Bus.WHISTLE),
+    // ---- SND-04b: crowd triggers for the crowd model (SND-06): what happened, not what it sounds like ----
+    /** A goal for the home side (roar). */
+    CROWD_GOAL_HOME("crowd_goal_home", Thin.NEVER, Bus.CROWD),
+    /** A goal for the away side (groan, and the away end's cheer). */
+    CROWD_GOAL_AWAY("crowd_goal_away", Thin.NEVER, Bus.CROWD),
+    /** A near miss or the woodwork ({@link SoundCues#HOME}: the attacking side is home). */
+    CROWD_NEAR_MISS("crowd_near_miss", Thin.NEVER, Bus.CROWD),
+    /** A foul, or a forbidden charge, against a home man (boo). */
+    CROWD_FOUL_HOME("crowd_foul_home", Thin.NEVER, Bus.CROWD),
+    /** A keeper's save ({@link SoundCues#HOME}: the home keeper; strength 1 for a big save). */
+    CROWD_SAVE("crowd_save", Thin.NEVER, Bus.CROWD);
+
+    /** Which mixer bus a cue belongs to (MATCH_SOUND §3). */
+    public enum Bus {
+        EFFECTS, WHISTLE, CROWD
+    }
 
     /** At which match speed a cue kind is dropped (MATCH_AUDIO_GRAPHICS §2.5: no pitch change, only fewer sounds). */
     enum Thin {
@@ -47,10 +72,21 @@ public enum SoundCue {
 
     private final String id;
     private final Thin thin;
+    private final Bus bus;
 
     SoundCue(String id, Thin thin) {
+        this(id, thin, Bus.EFFECTS);
+    }
+
+    SoundCue(String id, Thin thin, Bus bus) {
         this.id = id;
         this.thin = thin;
+        this.bus = bus;
+    }
+
+    /** The mixer bus this cue plays on. */
+    public Bus bus() {
+        return bus;
     }
 
     /** The cue id as the sound manifest names it ({@code audio/sounds.json}, SND-03). */

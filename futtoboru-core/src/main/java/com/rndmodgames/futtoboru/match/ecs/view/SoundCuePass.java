@@ -18,6 +18,9 @@ import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
  * SND-04a (D77, docs/design/MATCH_SOUND.md §1, the cue tap): turns what the ball and the men did in a simulation tick
@@ -33,6 +36,16 @@ import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
  * {@link #draw(FrameContext)} catches up a tick nobody captured. Replays, the pre-match, half-time and post-match
  * scenes run no ticks and so feed nothing. Output only: the simulation never reads this pass, and nothing here imports
  * audio (AudioOutputOnlyGuardTest); SND-05 plays the cues.
+ *
+ * <p>SND-04b adds the referee's whistle and the crowd's triggers, read from the match's {@link MatchEventLog}
+ * ({@link #setEventLog}) after the tick's ball and body cues. From 1891 (the referee on the pitch,
+ * {@link #setRefereeOnField}): a short whistle for kick-offs, free kicks, corners, fouls and offsides given and
+ * substitutes; the goal whistle {@link #GOAL_WHISTLE_DELAY_S} after a goal; one long blast at half-time; three at full
+ * time, panned from where the event was. Before 1891 (MATCH_SOUND Q8 A) one whistle from the touchline, only for an
+ * appeal given and the end of each half. Crowd triggers (goal home or away, near miss, foul against a home man, save)
+ * are cues on the crowd bus for the crowd model (SND-06). Every cue heard live is kept in the viewer's
+ * {@link SoundCueRing}; a replay re-emits the ring's cues of the ticks it shows ({@link #replay}) and live capture
+ * waits while it plays.
  */
 public final class SoundCuePass extends EntitySystem implements DrawPass {
 
@@ -57,6 +70,18 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
     static final double DEFAULT_HALF_VIEW_M = 30.0;
     /** Further than this from the camera centre (m) a cue is FAR (the player lowers it 4 dB). */
     public static final double FAR_M = 60.0;
+    /** SND-04b: the goal whistle sounds this long after the ball is in (seconds). placeholder (D30) */
+    public static final double GOAL_WHISTLE_DELAY_S = 0.6;
+    /** SND-04b: the gap between the three full-time blasts (seconds). placeholder (D30) */
+    public static final double FULL_TIME_BLAST_GAP_S = 0.45;
+    /** SND-04b: blasts of the full-time whistle from 1891 (one before, from the touchline). */
+    public static final int FULL_TIME_BLASTS = 3;
+    /** SND-04b: a second short whistle this soon after one (a foul given, then its free kick) is not blown (s). */
+    static final double SHORT_WHISTLE_GAP_S = 1.0;
+    /** SND-04b: how far off the touchline the referee stands before 1891 (m). */
+    static final double TOUCHLINE_OFFSET_M = 3.0;
+    /** SND-04b: crowd strength of an ordinary save (a big save is 1). placeholder (D30) */
+    static final double SAVE_STRENGTH = 0.6;
     private static final long SALT = 0x5D0C_0E5A_D04AL;
     private static final SoundCue[] KICK_BY_INTENT = new SoundCue[ActionIntent.values().length];
 
@@ -75,6 +100,12 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
     private long lastFrameContacts = -1;
     private long cueTick;
     private int ordinal;
+    /** SND-04b: the match's events, read up to {@link #eventsRead}; null = no whistles or crowd triggers. */
+    private MatchEventLog events;
+    private int eventsRead;
+    private boolean refereeOnField = true;
+    private long lastShortWhistleTick = Long.MIN_VALUE;
+    private SoundCueRing ring;
 
     public SoundCuePass(ViewFrame view) {
         super(SystemPriority.DRAW_SOUND_CUES);
@@ -99,9 +130,46 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
         }
     }
 
-    /** Reads simulation tick {@code tick} once (a second call for the same tick does nothing). */
+    /**
+     * SND-04b: the match's event log, read for whistles and crowd triggers from its first event (null: none). The
+     * match screen sets it before the first tick ({@link MatchViewer#setEventLog}).
+     */
+    public void setEventLog(MatchEventLog log) {
+        this.events = log;
+        this.eventsRead = 0;
+        this.lastShortWhistleTick = Long.MIN_VALUE;
+    }
+
+    /** SND-04b: the referee stands on the pitch (from 1891, {@code RulesProfile.refereeOnField()}); default true. */
+    public void setRefereeOnField(boolean onField) {
+        this.refereeOnField = onField;
+    }
+
+    public boolean refereeOnField() {
+        return refereeOnField;
+    }
+
+    /** SND-04b: where every live cue is kept for replays (null: not kept). */
+    public void setRing(SoundCueRing ring) {
+        this.ring = ring;
+    }
+
+    /**
+     * SND-04b: a replay shows the ticks {@code (afterTick, toTick]}: re-emits their kept cues into the view's queue,
+     * flagged {@link SoundCues#REPLAY}. Nothing live is read.
+     *
+     * @return cues re-emitted
+     */
+    public int replay(long afterTick, long toTick) {
+        return ring == null || toTick <= afterTick ? 0 : ring.replay(afterTick, toTick, view.soundCues());
+    }
+
+    /**
+     * Reads simulation tick {@code tick} once (a second call for the same tick does nothing). SND-04b: nothing while a
+     * replay plays (its ring cues sound instead).
+     */
     public void capture(long tick) {
-        if (tick == lastTick || getEngine() == null) {
+        if (tick == lastTick || getEngine() == null || view.replaying()) {
             return;
         }
         boolean first = lastTick == Long.MIN_VALUE;
@@ -134,6 +202,19 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
         if (contacts != null) {
             for (int k = 0; k < contacts.contactCount(); k++) {
                 contact(contacts.contact(k));
+            }
+        }
+        readEvents(tick);
+    }
+
+    /** SND-04b: the logged events up to {@code tick} not read yet. */
+    void readEvents(long tick) {
+        if (events == null) {
+            return;
+        }
+        for (; eventsRead < events.size() && events.tick(eventsRead) <= tick; eventsRead++) {
+            if (events.type(eventsRead) != null) {
+                event(events.get(eventsRead));
             }
         }
     }
@@ -203,14 +284,107 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
         emit(SoundCue.WOODWORK, WOODWORK_BASE + speed / WOODWORK_FULL, x, y, 0);
     }
 
+    /**
+     * SND-04b: one event of the log: the referee's whistle in the era's pattern and the crowd's trigger. Package-private
+     * for scripted tests.
+     */
+    void event(MatchEvent e) {
+        boolean home = e.side() == Team.HOME;
+        switch (e.type()) {
+            case KICK_OFF:
+            case FREE_KICK:
+            case CORNER:
+            case SUBSTITUTION:
+                if (refereeOnField) {
+                    shortWhistle(e);
+                }
+                break;
+            case FOUL:
+                if (e.given()) {
+                    shortWhistle(e);
+                }
+                if (e.side() == Team.AWAY) { // the offender is away: a home man was wronged
+                    crowd(SoundCue.CROWD_FOUL_HOME, 1, e, true);
+                }
+                break;
+            case OFFSIDE_APPEAL:
+                if (e.given()) {
+                    shortWhistle(e);
+                }
+                break;
+            case DISPUTED_GOAL:
+                if (!refereeOnField && e.given()) {
+                    shortWhistle(e);
+                }
+                break;
+            case CHARGE:
+                if (e.chargeKind() == MatchEvent.CHARGE_FORBIDDEN && e.side() == Team.AWAY) {
+                    crowd(SoundCue.CROWD_FOUL_HOME, 1, e, true);
+                }
+                break;
+            case GOAL:
+                if (refereeOnField) {
+                    whistle(SoundCue.WHISTLE_GOAL, e, GOAL_WHISTLE_DELAY_S);
+                }
+                crowd(home ? SoundCue.CROWD_GOAL_HOME : SoundCue.CROWD_GOAL_AWAY, 1, e, home);
+                break;
+            case HALF_TIME:
+                whistle(SoundCue.WHISTLE_HALF, e, 0);
+                break;
+            case FULL_TIME: {
+                int blasts = refereeOnField ? FULL_TIME_BLASTS : 1;
+                for (int b = 0; b < blasts; b++) {
+                    whistle(SoundCue.WHISTLE_FULL, e, b * FULL_TIME_BLAST_GAP_S);
+                }
+                break;
+            }
+            case NEAR_MISS:
+            case WOODWORK:
+                crowd(SoundCue.CROWD_NEAR_MISS, 1, e, home);
+                break;
+            case SAVE:
+                crowd(SoundCue.CROWD_SAVE, e.bigSave() ? 1 : SAVE_STRENGTH, e, home);
+                break;
+            default:
+                break;
+        }
+    }
+
+    /** A short whistle, unless one was blown within {@link #SHORT_WHISTLE_GAP_S} (the foul and its free kick). */
+    private void shortWhistle(MatchEvent e) {
+        long gap = Math.round(SHORT_WHISTLE_GAP_S / view.tickSeconds());
+        if (lastShortWhistleTick != Long.MIN_VALUE && e.tick() - lastShortWhistleTick < gap) {
+            return;
+        }
+        lastShortWhistleTick = e.tick();
+        whistle(SoundCue.WHISTLE_SHORT, e, 0);
+    }
+
+    /** From 1891 the referee blows where play is; before, from the touchline at halfway. */
+    private void whistle(SoundCue cue, MatchEvent e, double delay) {
+        if (refereeOnField) {
+            PitchMap map = view.pitchMap();
+            emitDrawn(cue, 1, map.x(e.x()), map.y(e.y()), 0, delay);
+        } else {
+            emitDrawn(cue, 1, 0, -(view.pitch().width() / 2 + TOUCHLINE_OFFSET_M), SoundCues.TOUCHLINE, delay);
+        }
+    }
+
+    private void crowd(SoundCue cue, double strength, MatchEvent e, boolean home) {
+        PitchMap map = view.pitchMap();
+        emitDrawn(cue, strength, map.x(e.x()), map.y(e.y()), home ? SoundCues.HOME : 0, 0);
+    }
+
     private void emit(SoundCue cue, double strength, double simX, double simY, int flags) {
+        PitchMap map = view.pitchMap();
+        emitDrawn(cue, strength, map.x(simX), map.y(simY), flags, 0);
+    }
+
+    private void emitDrawn(SoundCue cue, double strength, double x, double y, int flags, double delay) {
         int n = ordinal++;
         if (!cue.heardAt(view.matchSpeed())) {
             return;
         }
-        PitchMap map = view.pitchMap();
-        double x = map.x(simX);
-        double y = map.y(simY);
         ViewCamera cam = view.viewCamera();
         double camX = cam.x();
         double half = cam.worldX(cam.orthoWidth(), 0) - camX;
@@ -223,7 +397,11 @@ public final class SoundCuePass extends EntitySystem implements DrawPass {
             flags |= SoundCues.FAR;
         }
         double s = Double.isNaN(strength) ? 0 : strength;
-        view.soundCues().push(cue, cueTick, s, pan, x, y, flags, seedOf(view.vfxSeed(), cueTick, cue, n));
+        SoundCues live = view.soundCues();
+        live.push(cue, cueTick, s, pan, x, y, flags, seedOf(view.vfxSeed(), cueTick, cue, n), delay);
+        if (ring != null) {
+            ring.record(live, live.size() - 1);
+        }
     }
 
     private boolean wetGround() {

@@ -409,6 +409,7 @@ public final class MatchWatchView {
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        viewer.setEventLog(live.events()); // SND-04b: whistles and crowd triggers for the cue tap
         feedAtmosphere(frame, homeClub, lastRoundOf(game.getCurrentGame(), match));
         // SET-QOL: the match starts at the speed the player left the last one at
         speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED

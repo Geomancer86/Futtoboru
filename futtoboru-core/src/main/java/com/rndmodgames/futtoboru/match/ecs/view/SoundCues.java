@@ -15,20 +15,56 @@ public final class SoundCues {
     public static final int FAR = 1;
     /** Flag: the ground is wet (a duller, lower bounce layer). */
     public static final int WET = 2;
+    /** SND-04b flag: the cue's side is home (goal, near miss: the attacking side; save: the keeper's side). */
+    public static final int HOME = 4;
+    /** SND-04b flag: the referee blows from the touchline (before 1891, off the pitch). */
+    public static final int TOUCHLINE = 8;
+    /** SND-04b flag: re-emitted by a replay from the {@link SoundCueRing}, not heard live. */
+    public static final int REPLAY = 16;
 
     private static final SoundCue[] KINDS = SoundCue.values();
 
-    private final byte[] kind = new byte[CAPACITY];
-    private final long[] tick = new long[CAPACITY];
-    private final float[] strength = new float[CAPACITY];
-    private final float[] pan = new float[CAPACITY];
-    private final float[] x = new float[CAPACITY];
-    private final float[] y = new float[CAPACITY];
-    private final byte[] flags = new byte[CAPACITY];
-    private final long[] seed = new long[CAPACITY];
+    private final int capacity;
+    private final byte[] kind;
+    private final long[] tick;
+    private final float[] strength;
+    private final float[] pan;
+    private final float[] x;
+    private final float[] y;
+    private final byte[] flags;
+    private final long[] seed;
+    /** SND-04b: seconds after the cue's tick the sound starts (the goal whistle, the full-time blasts). */
+    private final float[] delay;
     private int head;
     private int size;
     private long pushed;
+
+    /** The live queue: {@link #CAPACITY} slots. */
+    public SoundCues() {
+        this(CAPACITY);
+    }
+
+    /** A ring of {@code capacity} slots (SND-04b: the replay's {@link SoundCueRing} holds more). */
+    public SoundCues(int capacity) {
+        if (capacity < 1) {
+            throw new IllegalArgumentException("capacity " + capacity);
+        }
+        this.capacity = capacity;
+        kind = new byte[capacity];
+        tick = new long[capacity];
+        strength = new float[capacity];
+        pan = new float[capacity];
+        x = new float[capacity];
+        y = new float[capacity];
+        flags = new byte[capacity];
+        seed = new long[capacity];
+        delay = new float[capacity];
+    }
+
+    /** Slots in this ring. */
+    public int capacity() {
+        return capacity;
+    }
 
     /**
      * Queues one cue.
@@ -37,9 +73,17 @@ public final class SoundCues {
      * @param pan      -1 (left) .. 1 (right) (clamped)
      */
     public void push(SoundCue cue, long tick, double strength, double pan, double px, double py, int flags, long seed) {
-        int slot = (head + size) % CAPACITY;
-        if (size == CAPACITY) {
-            head = (head + 1) % CAPACITY;
+        push(cue, tick, strength, pan, px, py, flags, seed, 0);
+    }
+
+    /**
+     * SND-04b: as above, sounding {@code delaySeconds} after the tick.
+     */
+    public void push(SoundCue cue, long tick, double strength, double pan, double px, double py, int flags, long seed,
+            double delaySeconds) {
+        int slot = (head + size) % capacity;
+        if (size == capacity) {
+            head = (head + 1) % capacity;
         } else {
             size++;
         }
@@ -51,7 +95,15 @@ public final class SoundCues {
         y[slot] = (float) py;
         this.flags[slot] = (byte) flags;
         this.seed[slot] = seed;
+        this.delay[slot] = (float) Math.max(0, delaySeconds);
         pushed++;
+    }
+
+    /** SND-04b: queues a copy of {@code src}'s {@code i}-th cue with {@code extraFlags} added. */
+    public void copyFrom(SoundCues src, int i, int extraFlags) {
+        int s = src.slot(i);
+        push(KINDS[src.kind[s]], src.tick[s], src.strength[s], src.pan[s], src.x[s], src.y[s], src.flags[s] | extraFlags,
+                src.seed[s], src.delay[s]);
     }
 
     /** Cues waiting. */
@@ -74,7 +126,7 @@ public final class SoundCues {
         if (i < 0 || i >= size) {
             throw new IndexOutOfBoundsException(i);
         }
-        return (head + i) % CAPACITY;
+        return (head + i) % capacity;
     }
 
     /** The {@code i}-th waiting cue, oldest first. */
@@ -108,6 +160,26 @@ public final class SoundCues {
 
     public boolean wet(int i) {
         return (flags[slot(i)] & WET) != 0;
+    }
+
+    /** SND-04b: the cue's side is home. */
+    public boolean home(int i) {
+        return (flags[slot(i)] & HOME) != 0;
+    }
+
+    /** SND-04b: the whistle comes from the touchline (before 1891). */
+    public boolean touchline(int i) {
+        return (flags[slot(i)] & TOUCHLINE) != 0;
+    }
+
+    /** SND-04b: re-emitted by a replay. */
+    public boolean replayed(int i) {
+        return (flags[slot(i)] & REPLAY) != 0;
+    }
+
+    /** SND-04b: seconds after its tick the cue sounds. */
+    public double delay(int i) {
+        return delay[slot(i)];
     }
 
     /** The cue's own seed (variant and pitch picks; the same match always picks the same). */
