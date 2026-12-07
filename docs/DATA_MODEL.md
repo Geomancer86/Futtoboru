@@ -111,7 +111,8 @@ the list above. A pack that would outgrow 10 000 numbers needs a new rule (a sec
   below `next`; an entry without a record must be retired or an old (aliased) id. `assign_ids.py --check` fails when
   a record has no number. Numbers 900 000-999 999 are for objects built at load (copies, random contracts): the start
   world takes 900 000-949 999, the later clubs (founding-day entrants, their grounds and men) 950 000+ so a new
-  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play.
+  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play; inbox letters count on their own from
+  1 000 000 000 000 (POL-03), so writing a letter never shifts a match id.
 
 ## Quality: confidence and sources
 Every person has `confidence`: `unverified` (typed by hand from the cited pages, may have errors; the default),

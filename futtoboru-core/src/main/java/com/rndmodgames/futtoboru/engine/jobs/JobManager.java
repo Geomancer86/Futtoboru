@@ -69,12 +69,19 @@ public class JobManager {
     }
 
     /**
-     * Ids of openings, applications, offers and messages come from the game's allocator (P2-4)
+     * Ids of openings, applications and offers come from the game's allocator (P2-4); letters from their own (POL-03)
      */
     private long nextId() {
         SaveGame game = gameInstance != null && gameInstance.getCurrentGame() != null
                 ? gameInstance.getCurrentGame() : currentGame;
         return game.getIdAllocator().nextId();
+    }
+
+    /** POL-03: a letter's id, from the letters' own counter (never moves a game id) */
+    private long nextLetterId() {
+        SaveGame game = gameInstance != null && gameInstance.getCurrentGame() != null
+                ? gameInstance.getCurrentGame() : currentGame;
+        return game.nextLetterId();
     }
 
     private RandomSource random() {
@@ -777,7 +784,7 @@ public class JobManager {
 
     private void sendRefusal(Person applicant, Club club, String reasonKey, Integer asked) {
         Message message = new Message();
-        message.setId(nextId());
+        message.setId(nextLetterId());
         message.setRemitent(null);
         message.setMessageTime(currentGame.getGameDate());
         message.setCategory(MessageCategory.JOB);
@@ -1248,7 +1255,7 @@ public class JobManager {
 
         // Create message (J-01: in the JOB category, which the inbox shows a job seeker; it had none)
         Message message = new Message();
-        message.setId(nextId());
+        message.setId(nextLetterId());
         message.setRemitent(null); // System message
         message.setMessageTime(currentGame.getGameDate());
         message.setCategory(MessageCategory.JOB);

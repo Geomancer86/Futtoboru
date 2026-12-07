@@ -195,6 +195,12 @@ public class SaveGame implements Serializable {
     private IdAllocator idAllocator = new IdAllocator(IdAllocator.GAME_START);
 
     /**
+     * POL-03: ids of inbox letters, from IdAllocator.LETTER_START, saved with the game (an older save has none: it
+     * starts there, above every letter it holds, see {@link #reserveLetterIds()})
+     */
+    private IdAllocator letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+
+    /**
      * The save slot's name (P2-5): set when the game is saved or loaded, not saved inside the game itself
      * (it is in the save file's summary)
      */
@@ -487,6 +493,42 @@ public class SaveGame implements Serializable {
 
     public void setIdAllocator(IdAllocator idAllocator) {
         this.idAllocator = idAllocator;
+    }
+
+    /** POL-03: @return the allocator for inbox letter ids (never null; its own band, see IdAllocator.LETTER_START) */
+    public IdAllocator getLetterIdAllocator() {
+        if (letterIdAllocator == null) {
+            letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+        }
+        return letterIdAllocator;
+    }
+
+    public void setLetterIdAllocator(IdAllocator letterIdAllocator) {
+        this.letterIdAllocator = letterIdAllocator;
+    }
+
+    /** POL-03: @return a new inbox letter id; never a game id, so letters never move a match's or a man's id */
+    public long nextLetterId() {
+        return getLetterIdAllocator().nextId();
+    }
+
+    /**
+     * POL-03: puts the letter allocator above every letter the game holds (delivered and scheduled). A save from
+     * before POL-03 has no letter allocator and letters numbered by the game allocator; they keep their ids and the
+     * next letter is still unique. Idempotent: a current save is already above its letters.
+     */
+    public void reserveLetterIds() {
+        IdAllocator letters = getLetterIdAllocator();
+        if (letters.peek() < IdAllocator.LETTER_START) {
+            letters.reserveUpTo(IdAllocator.LETTER_START - 1);
+        }
+        for (List<Message> list : List.of(getAllMessages(), getScheduledMessages())) {
+            for (Message m : list) {
+                if (m != null && m.getId() != null) {
+                    letters.reserveUpTo(m.getId());
+                }
+            }
+        }
     }
 
     /**

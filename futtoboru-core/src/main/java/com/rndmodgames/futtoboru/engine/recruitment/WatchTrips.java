@@ -201,7 +201,7 @@ public final class WatchTrips {
                     conf != null ? LanguageModLoader.getValue(conf) : "?", words.toString());
         }
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(MSG_WATCH);
         m.setPriority(MessagePriority.NORMAL);

@@ -64,7 +64,7 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  *   <li><b>Game objects</b> (the eight tables) are written exactly once, sorted by runtime id; everywhere else a
  *       reference to one is its runtime id. On load every table entry becomes one object first, then the fields are
  *       read, so every reference resolves to that single object.</li>
- *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocator) is plain state
+ *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocators) is plain state
  *       owned by one object and written inside it.</li>
  *   <li>A reference that doesn't resolve is left out (null, or dropped from its list) and reported in
  *       {@link LoadResult#getProblems()}; loading goes on.</li>
@@ -534,7 +534,10 @@ public final class SaveCodec {
             // ECO-06 + ECO-11: the books and the contract terms stay in each club's money (no conversion)
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {
-                // E-01b: a player the save and the data give no position (e.g. moved in the data since) gets the
+                // POL-03: letters have their own id counter (optional field, no version bump); an older save starts it
+                // above every letter it holds, first, before any load step below writes a letter
+                result.getGame().reserveLetterIds();
+                // E-01b:a player the save and the data give no position (e.g. moved in the data since) gets the
                 // slot his squad is shortest of
                 com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
                         result.getGame().getAllClubs(), "loaded save");
