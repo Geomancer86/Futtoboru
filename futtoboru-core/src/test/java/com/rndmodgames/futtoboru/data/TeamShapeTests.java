@@ -72,8 +72,8 @@ class TeamShapeTests {
     void theModernShapesAreNoCommitteePickNorInMatchOrderAndWaitForTheirSeason() {
         for (TeamShape shape : MODERN) {
             assertFalse(shape.usualPick(), shape.label()); // TAC65-04/07
-            // TAC65-05: an in-match order once anchored (catenaccio waits for TAC65-06)
-            assertEquals(shape != TeamShape.CATENACCIO, Shape.valueOf(shape.name()).inMatchOrder(), shape.label());
+            // TAC65-05/06: an in-match order once anchored (catenaccio too since TAC65-06)
+            assertTrue(Shape.valueOf(shape.name()).inMatchOrder(), shape.label());
             assertEquals(TeamShape.TWO_THREE_FIVE, TacticEra.shapePlayed(shape, 1957, false), shape.label());
         }
         for (int season : new int[] {1888, 1930, 1957}) {

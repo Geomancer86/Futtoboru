@@ -271,6 +271,8 @@ public final class MatchWatchView {
     /** TAC65-05: the match's season (start year) and anachronism option: which 1958-70 shapes are orders. */
     private final int orderSeason;
     private final boolean orderAnachronism;
+    /** TAC65-06: the country (data id) the match is played in, for the shapes' country gates; null unknown. */
+    private final String orderCountry;
 
     public MatchWatchView(Futtoboru game, FuttoboruGameEngine.WatchSession session, Runnable onDone) {
         this.session = session;
@@ -285,6 +287,7 @@ public final class MatchWatchView {
         this.orderSeason = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
                 fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
         this.orderAnachronism = fixture.anachronism();
+        this.orderCountry = homeClub.getCountry() == null ? null : homeClub.getCountry().getDataId();
         this.surnameOf = ref -> MatchEvents.surname(game.getCurrentGame(), match, ref);
         this.playerOf = ref -> MatchEvents.player(game.getCurrentGame(), match, ref);
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
@@ -840,7 +843,7 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
-            if (!OrderMenu.shapeOffered(shape, orderSeason, orderAnachronism)) {
+            if (!OrderMenu.shapeOffered(shape, orderSeason, orderCountry, orderAnachronism)) {
                 continue; // ERA-25: the W-M comes from the tactic; TAC65-05: a 1958-70 shape from its season
             }
             t.add(intervalTip(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
@@ -2106,7 +2109,7 @@ public final class MatchWatchView {
         ordersButton.setText(LanguageModLoader.getValue(ordersButtonKey(ordersView)));
         if (ordersView && statsTalks) { // ECS-CMD: the orders for the second half
             halfOrders = new OrdersGrid(goalDiff(), minuteNow(), intervalOnly(), true, "ticker.ink", "ticker.ink.soft",
-                    this::orderChoice, orderSeason, orderAnachronism);
+                    this::orderChoice, orderSeason, orderCountry, orderAnachronism);
             halfOrders.refresh(live.orderState(managerSide));
             statsBody.add(halfOrders);
             menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));

@@ -64,7 +64,7 @@ public enum Shape {
      * TAC65-02 (START_1965.md §5, Shapes v2): the 1958-70 shapes, labels and slots matching data.TeamShape one to
      * one. Spots D, placeholder (D30). Appended after the old shapes so their ordinals (mixed into the state hash as
      * "tac.shape") stay as they were. TAC65-05: 4-2-4, 4-3-3 and 4-4-2 carry their {@link Anchors} (a spot per phase
-     * and a duty per slot) and are in-match orders; catenaccio waits for TAC65-06.
+     * and a duty per slot) and are in-match orders; TAC65-06: catenaccio too (the libero and the stoppers).
      */
 
     /**
@@ -107,7 +107,13 @@ public enum Shape {
             Anchors.of(Duty.OVERLAP, Duty.HOLD, Duty.HOLD, Duty.OVERLAP, Duty.LINK, Duty.LINK, Duty.LINK, Duty.LINK,
                     Duty.LEAD, Duty.LEAD)),
 
-    /** TAC65-02: catenaccio, labelled 1-4-3-2: the sweeper (libero) behind the back four. */
+    /**
+     * TAC65-02: catenaccio, labelled 1-4-3-2: the sweeper (libero) behind the back four. TAC65-06: the libero sweeps
+     * behind the line, free of any man, and reads the runs; the four in front of him mark man for man (the stoppers on
+     * the strikers, the full backs on the wide men), three halves screen them, two strikers lead the line for the
+     * counter, and the side sits deep (Rocco's Padova and Milan, Herrera's Inter, early 1960s; Catenaccio, Wikipedia;
+     * M). Brains.json {@code markingSweeper}; spots and duties placeholder (D30).
+     */
     CATENACCIO("1-4-3-2", 9, List.of(
             new Slot(Position.GOALKEEPER, 0.02, 0),
             new Slot(Position.SWEEPER, 0.12, 0),
@@ -115,7 +121,9 @@ public enum Shape {
             new Slot(Position.CENTRE_HALF, 0.22, 0.18), new Slot(Position.FULL_BACK, 0.25, 0.60),
             new Slot(Position.WING_HALF, 0.50, -0.40), new Slot(Position.WING_HALF, 0.48, 0),
             new Slot(Position.WING_HALF, 0.50, 0.40),
-            new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15)));
+            new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15)),
+            Anchors.of(Duty.SWEEP, Duty.MARK, Duty.MARK, Duty.MARK, Duty.MARK, Duty.SCREEN, Duty.SCREEN, Duty.SCREEN,
+                    Duty.LEAD, Duty.LEAD));
 
     /** One place in a shape. */
     public record Slot(Position position, double depth, double lateral) {
@@ -150,7 +158,22 @@ public enum Shape {
         /** A winger: wide in attack, tracks back in defence. */
         WIDE(0, 1.10, -0.22, 0.90, -0.10, 1.0),
         /** A striker leads the line: up in defence and in transition, the outlet; narrower when defending. */
-        LEAD(0, 1.0, -0.06, 0.80, 0, 1.0);
+        LEAD(0, 1.0, -0.06, 0.80, 0, 1.0),
+        /**
+         * TAC65-06: the libero (catenaccio): behind the back line in every phase, central, free of any man; he
+         * sweeps up what comes through ({@link #sweeps()}).
+         */
+        SWEEP(0.03, 1.0, -0.04, 1.0, -0.06, 1.0),
+        /**
+         * TAC65-06: a stopper (catenaccio's centre half): stays home in attack and marks his man tight wherever he
+         * goes in defence ({@link #marksTight()}).
+         */
+        MARK(0.02, 1.0, -0.02, 0.90, -0.05, 0.90),
+        /**
+         * TAC65-06: a catenaccio half: screens the back line, barely up in attack, deep in front of the markers in
+         * defence; the counter is left to the two strikers.
+         */
+        SCREEN(0.02, 1.0, -0.12, 0.85, -0.10, 0.90);
 
         private final double[] depth;
         private final double[] width;
@@ -174,6 +197,16 @@ public enum Shape {
         /** True when he may go up as far as a half in attack. */
         public boolean overlaps() {
             return this == OVERLAP;
+        }
+
+        /** TAC65-06: true for the libero, who covers behind the line instead of taking a man. */
+        public boolean sweeps() {
+            return this == SWEEP;
+        }
+
+        /** TAC65-06: true for a stopper, who follows his man further and tighter than a centre half. */
+        public boolean marksTight() {
+            return this == MARK;
         }
     }
 
@@ -214,6 +247,16 @@ public enum Shape {
             Duty d = duties[s];
             return d == null ? slot.lateral() : slot.lateral() * d.width(p);
         }
+
+        /** TAC65-06: true when a slot of this shape sweeps (a libero behind the line). */
+        public boolean hasSweeper() {
+            for (Duty d : duties) {
+                if (d != null && d.sweeps()) {
+                    return true;
+                }
+            }
+            return false;
+        }
     }
 
     private final String label;
@@ -243,7 +286,8 @@ public enum Shape {
 
     /**
      * ERA-25: whether the shape is offered as an order during a match (the period shapes); the W-M is a side's shape
-     * from its tactic, not a reshuffle the captain makes at a dead ball.
+     * from its tactic, not a reshuffle the captain makes at a dead ball. TAC65-05/06: a 1958-70 shape once it has its
+     * anchors (catenaccio included); the season (and country) gate is {@code OrderMenu.shapeOffered}.
      */
     public boolean inMatchOrder() {
         return this != W_M && (!modern() || anchors != null); // TAC65-05: a modern shape once it has its anchors
