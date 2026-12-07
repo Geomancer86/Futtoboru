@@ -444,7 +444,7 @@ public final class DetailMaterialiser {
     public static final int SKILL_SPAN = 12;
     /** placeholder (D30): a man's wage is the band's middling wage times (WAGE_BASE + his rating) */
     public static final double WAGE_BASE = 0.5;
-    /** placeholder (D30): an engagement runs to the end of June, 1 to CONTRACT_YEARS years after the season starts */
+    /** placeholder (D30): an engagement runs 1 to CONTRACT_YEARS seasons of the club's country */
     public static final int CONTRACT_YEARS = 3;
 
     /**
@@ -586,7 +586,10 @@ public final class DetailMaterialiser {
             contract.setClubId(club.getId());
             contract.setSeason(year);
             contract.setStartDate(start);
-            LocalDateTime end = LocalDate.of(year + 1 + manRng.nextInt(CONTRACT_YEARS), 6, 30).atTime(23, 59, 59);
+            // FIX-REDDEV: the engagement ends with a season of the club's own country (30 April; 31 December)
+            int first = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(club, day);
+            LocalDateTime end = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(club,
+                    first + manRng.nextInt(CONTRACT_YEARS));
             contract.setEndDate(end);
             contract.setContractLengthMonths((int) Math.max(1, ChronoUnit.MONTHS.between(start, end)));
             contract.setContractType(ContractType.PROFESSIONAL);

@@ -426,7 +426,9 @@ class FullSeasonTests extends BaseTest {
             for (CompetitionEdition e : c.getEditions()) {
                 editions += e.getName() != null && e.getName().contains("1888-89") ? 1 : 0;
             }
-            assertEquals(1, editions, c.getName() + " has one 1888-89 edition");
+            // FIX-REDDEV: a cup listed before its first season (C2-18a openFrom: the League Cup from 1965) has none
+            int expected = com.rndmodgames.futtoboru.engine.cup.NationalCups.opens(c, 1888) ? 1 : 0;
+            assertEquals(expected, editions, c.getName() + " has " + expected + " 1888-89 edition");
         }
         // P2-9: the league too; the season's edition is the one from season.json, the next season comes once
         for (String season : new String[] { "1888-89", "1889-90" }) {
