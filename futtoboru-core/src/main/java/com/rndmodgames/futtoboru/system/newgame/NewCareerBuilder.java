@@ -213,6 +213,17 @@ public final class NewCareerBuilder {
                 }
             }
         }
+        // FIX-ARG65-WORLD: an Argentine start of the modern era shows the countries the data has clubs of but no pack
+        // holds near its start (Ireland, Wales in 1965), greyed with the no-data line, never their 1888 clubs
+        GameData data = database().getGameData();
+        if (data != null && calendarYearStart(season) && startDay(season).getYear() >= 1946) {
+            for (DataRecord club : data.all(GameData.CLUB)) {
+                Country c = club.ref("country") == null ? null : database().getCountryByDataId(club.ref("country"));
+                if (c != null) {
+                    listed.add(c);
+                }
+            }
+        }
         // W65-02: only the states of the start day (no West Germany in 1888, no Russia beside the USSR in 1965)
         List<Country> offered = com.rndmodgames.futtoboru.system.data.StatesByDate.offered(database().getCountries(),
                 startDay(season));
@@ -939,6 +950,19 @@ public final class NewCareerBuilder {
             logScripts(startingSeason);
         }
         currentGame.getGameScripts().addAll(startingSeason.getSeasonScripts());
+        // FIX-ARG65-WORLD: the creation scripts of a ticked country's own season (England 1965-66 in an Argentine start)
+        for (BasicScript script : database.getCompanionScripts()) {
+            Object country = script.getScriptValues().get(com.rndmodgames.futtoboru.system.loaders.ScriptsLoader.LEAGUE_COUNTRY);
+            if (country == null) {
+                country = script.getScriptValues().get(com.rndmodgames.futtoboru.system.loaders.ScriptsLoader.CUP_COUNTRY);
+            }
+            for (Country c : selectedCountries) {
+                if (c != null && c.getId() != null && c.getId().equals(country)) {
+                    currentGame.getGameScripts().add(script);
+                    break;
+                }
+            }
+        }
 
         // Step 9: job system
         app.initializeJobSystem();

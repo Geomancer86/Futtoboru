@@ -40,6 +40,9 @@ public final class NewGameClubs {
                 if (cupOfAnotherCountry(comp, selectedCountries)) {
                     continue; // FIX-ARG-WORLD: no FA Cup (its clubs, draws and letters) in an Argentine career
                 }
+                if (companionOfAnotherCountry(comp, selectedCountries)) {
+                    continue; // FIX-ARG65-WORLD: England 1965-66's league, not ticked, brings no clubs to an Argentine one
+                }
                 // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
                 if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
                     if (!listsCompetition(game.getAllCups(), comp)) {
@@ -121,6 +124,31 @@ public final class NewGameClubs {
             }
         }
         return true;
+    }
+
+    /**
+     * FIX-ARG65-WORLD: true for a competition whose play editions all come from a companion season (another
+     * country's start season, DatabaseLoader.loadCompanions) of a country the career did not select.
+     */
+    static boolean companionOfAnotherCountry(Competition comp, List<Country> selectedCountries) {
+        if (comp.getCountryId() == null || comp.getEditions() == null || selectedCountries == null) {
+            return false;
+        }
+        for (Country country : selectedCountries) {
+            if (country != null && comp.getCountryId().equals(country.getId())) {
+                return false;
+            }
+        }
+        boolean companion = false;
+        for (CompetitionEdition e : comp.getEditions()) {
+            if (DatabaseLoader.getInstance().isPlayEdition(e)) {
+                if (!DatabaseLoader.getInstance().isCompanionEdition(e)) {
+                    return false;
+                }
+                companion = true;
+            }
+        }
+        return companion;
     }
 
     /** SCO-1890: true when the competition is a league founded after the game's start (competitions.json `founded`). */

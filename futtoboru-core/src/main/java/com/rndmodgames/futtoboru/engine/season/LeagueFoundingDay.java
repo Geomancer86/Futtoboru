@@ -132,7 +132,7 @@ public final class LeagueFoundingDay {
     static final int FOUNDING_REACH_YEARS = 40;
 
     /** PLAY65-01: true when the league was founded no more than {@link #FOUNDING_REACH_YEARS} before {@code start} */
-    static boolean withinReach(FoundedLeague f, LocalDateTime start) {
+    public static boolean withinReach(FoundedLeague f, LocalDateTime start) {
         return !f.founded().plusYears(FOUNDING_REACH_YEARS).isBefore(start);
     }
 
