@@ -19,3 +19,8 @@ Already staged in `docs/data` (`league_table_196x_argentina.csv`, `results_196x_
 
 ## Part (d): Copa Libertadores 1964, 1963, 1962
 Not reached.
+
+## Fold (RP-14in, 2026-12-06)
+- `incoming/RP-14in/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

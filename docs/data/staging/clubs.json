@@ -88852,5 +88852,14 @@
       "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild"
     ],
     "notes": "RP-24b: printed 'ÍBA' in the 1965 Icelandic First Division table; the page prints only 'ÍBA'; place not printed; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "spartak-plovdiv-1963",
+    "name": "Spartak Plovdiv",
+    "country": "bulgaria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "RP-14in: printed 'Spartak Plovdiv' in the 1963-64 European Cup preliminary and first round; not merged with botev-plovdiv or pfc-lokomotiv-plovdiv on the name alone; city Plovdiv (club-name place); no founding year read. confidence placeholder."
   }
 ]

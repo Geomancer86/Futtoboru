@@ -7,7 +7,36 @@
     "https://www.rsssf.org/tablesm/mex64.html"
   ],
   "countries": [
-    "mexico"
+    "mexico",
+    "england",
+    "wales",
+    "scotland",
+    "norway",
+    "germany",
+    "turkey",
+    "hungary",
+    "ireland",
+    "switzerland",
+    "albania",
+    "bulgaria",
+    "serbia",
+    "cyprus",
+    "czech-republic",
+    "malta",
+    "romania",
+    "poland",
+    "austria",
+    "italy",
+    "monaco",
+    "greece",
+    "finland",
+    "luxembourg",
+    "denmark",
+    "netherlands",
+    "spain",
+    "portugal",
+    "belgium",
+    "sweden"
   ],
   "editions": [
     {
@@ -34,6 +63,237 @@
         "https://www.rsssf.org/tablesm/mex64.html"
       ],
       "notes": "R-894: Liga Mayor 1963-64: 14 clubs, 26 rounds, 182 matches staged (27 Jun 1963 to 7 Jan 1964); table equals the rows for every club and the es Wikipedia table. Guadalajara champions (printed). Nacional (14th, 12 points) played the promotion tournament (Nacional, Veracruz, Ciudad Madero, Poza Rica; 6 matches and a second-place playoff staged in the _playoff file) and remained at first level; Cruz Azul (second-level champions) and Veracruz promoted (printed). Three matches postponed by storm are staged once on the day played (Monterrey v Oro, Monterrey v Nacional, Atlas v Leon)."
+    },
+    {
+      "id": "football-league-1963-64",
+      "competition": "football-league",
+      "name": "1963-64 Football League First Division",
+      "participants": [
+        "liverpool",
+        "newton-heath",
+        "everton",
+        "tottenham-hotspur",
+        "chelsea",
+        "sheffield-wednesday",
+        "blackburn-rovers",
+        "royal-arsenal",
+        "burnley",
+        "west-bromwich-albion",
+        "leicester-fosse",
+        "sheffield-united",
+        "nottingham-forest",
+        "west-ham-united",
+        "fulham",
+        "wolverhampton-wanderers",
+        "stoke",
+        "blackpool",
+        "aston-villa",
+        "small-heath",
+        "bolton-wanderers",
+        "ipswich-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League"
+      ]
+    },
+    {
+      "id": "football-league-fourth-1963-64",
+      "competition": "football-league-fourth",
+      "name": "1963-64 Football League Fourth Division",
+      "participants": [
+        "new-brompton",
+        "carlisle-united",
+        "workington",
+        "exeter-city",
+        "bradford-city",
+        "torquay-united",
+        "tranmere-rovers",
+        "brighton-and-hove-albion",
+        "aldershot",
+        "halifax-town",
+        "lincoln-city",
+        "chester",
+        "bradford-park-avenue",
+        "doncaster-rovers",
+        "newport-county",
+        "chesterfield-fc",
+        "stockport-county",
+        "oxford-united",
+        "darlington",
+        "rochdale",
+        "southport-central",
+        "york-city",
+        "hartlepools-united",
+        "barrow"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League"
+      ]
+    },
+    {
+      "id": "scottish-league-1963-64",
+      "competition": "scottish-league",
+      "name": "1963-64 Scottish Division One",
+      "participants": [
+        "rangers",
+        "kilmarnock",
+        "celtic",
+        "heart-of-midlothian",
+        "dunfermline-athletic",
+        "dundee",
+        "partick-thistle",
+        "dundee-united",
+        "aberdeen",
+        "hibernian",
+        "motherwell",
+        "st-mirren",
+        "st-johnstone",
+        "falkirk",
+        "airdrieonians",
+        "third-lanark",
+        "queen-of-the-south",
+        "east-stirlingshire"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_in_Scottish_football"
+      ]
+    },
+    {
+      "id": "scottish-league-second-1963-64",
+      "competition": "scottish-league-second",
+      "name": "1963-64 Scottish Division Two",
+      "participants": [
+        "greenock-morton",
+        "clyde",
+        "arbroath",
+        "east-fife",
+        "montrose",
+        "dumbarton",
+        "queens-park",
+        "stranraer-fc",
+        "albion-rovers",
+        "raith-rovers",
+        "stenhousemuir",
+        "berwick-rangers",
+        "hamilton-academical",
+        "ayr-united",
+        "brechin-city",
+        "alloa-athletic",
+        "cowdenbeath",
+        "forfar-athletic",
+        "stirling-albion-fc"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_in_Scottish_football"
+      ]
+    },
+    {
+      "id": "football-league-second-1963-64",
+      "competition": "football-league-second",
+      "name": "1963-64 Football League Second Division",
+      "participants": [
+        "leeds-united",
+        "sunderland",
+        "preston-north-end",
+        "charlton-athletic",
+        "southampton",
+        "ardwick",
+        "rotherham-united",
+        "newcastle-united",
+        "portsmouth",
+        "middlesbrough",
+        "northampton-town",
+        "huddersfield-town",
+        "derby-county",
+        "swindon-town",
+        "cardiff-city",
+        "clapton-orient",
+        "norwich-city",
+        "bury",
+        "swansea-town",
+        "plymouth-argyle",
+        "grimsby-town",
+        "scunthorpe-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League"
+      ]
+    },
+    {
+      "id": "football-league-third-1963-64",
+      "competition": "football-league-third",
+      "name": "1963-64 Football League Third Division",
+      "participants": [
+        "coventry-city",
+        "crystal-palace",
+        "watford",
+        "afc-bournemouth",
+        "bristol-city",
+        "reading",
+        "mansfield-town",
+        "hull-city",
+        "oldham-athletic",
+        "peterborough-united",
+        "shrewsbury-town",
+        "bristol-rovers",
+        "burslem-port-vale",
+        "southend-united",
+        "queens-park-rangers",
+        "brentford",
+        "colchester-united",
+        "luton-town",
+        "walsall",
+        "barnsley",
+        "millwall-athletic",
+        "crewe-alexandra",
+        "wrexham",
+        "notts-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League"
+      ]
+    },
+    {
+      "id": "european-cup-1963-64",
+      "competition": "european-cup",
+      "name": "1963-64 European Cup",
+      "participants": [
+        "lyn-fotball",
+        "borussia-dortmund",
+        "galatasaray-sk",
+        "ferencvarosi-tc",
+        "dundalk-gnr",
+        "fc-zuerich",
+        "fk-partizani-tirana",
+        "spartak-plovdiv-1963",
+        "partizan-belgrade",
+        "anorthosis-famagusta",
+        "dukla-prague",
+        "valletta-fc",
+        "dinamo-bucuresti",
+        "carl-zeiss-jena",
+        "gornik-zabrze",
+        "fk-austria-wien",
+        "everton",
+        "internazionale-milano",
+        "as-monaco-fc",
+        "aek-athens",
+        "fc-haka",
+        "jeunesse-esch",
+        "esbjerg-fb",
+        "psv-eindhoven",
+        "rangers",
+        "madrid-fc",
+        "distillery",
+        "sport-lisboa-e-benfica",
+        "standard-liege",
+        "ifk-norrkoping",
+        "ac-milan"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+      ]
     }
-  ]
+  ],
+  "countryCalendars": []
 }

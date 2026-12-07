@@ -7,7 +7,10 @@
     "https://www.rsssf.org/tablesm/mex65.html"
   ],
   "countries": [
-    "mexico"
+    "mexico",
+    "england",
+    "wales",
+    "scotland"
   ],
   "editions": [
     {
@@ -180,6 +183,195 @@
         "https://www.rsssf.org/ec/ec196465det.html"
       ],
       "notes": "RP-26b: 48 clubs, 102 match rows, RSSSF only (Wikipedia not read for this edition); a third match is its own -PO row. Winners Ferencvaros 1-0 Juventus, Stadio Comunale, Turin, 23 June 1965 (a single-match final)."
+    },
+    {
+      "id": "football-league-1964-65",
+      "competition": "football-league",
+      "name": "1964-65 Football League First Division",
+      "participants": [
+        "newton-heath",
+        "leeds-united",
+        "chelsea",
+        "everton",
+        "nottingham-forest",
+        "tottenham-hotspur",
+        "liverpool",
+        "sheffield-wednesday",
+        "west-ham-united",
+        "blackburn-rovers",
+        "stoke",
+        "burnley",
+        "royal-arsenal",
+        "west-bromwich-albion",
+        "sunderland",
+        "aston-villa",
+        "blackpool",
+        "leicester-fosse",
+        "sheffield-united",
+        "fulham",
+        "wolverhampton-wanderers",
+        "small-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League"
+      ]
+    },
+    {
+      "id": "football-league-fourth-1964-65",
+      "competition": "football-league-fourth",
+      "name": "1964-65 Football League Fourth Division",
+      "participants": [
+        "brighton-and-hove-albion",
+        "millwall-athletic",
+        "york-city",
+        "oxford-united",
+        "tranmere-rovers",
+        "rochdale",
+        "bradford-park-avenue",
+        "chester",
+        "doncaster-rovers",
+        "crewe-alexandra",
+        "torquay-united",
+        "chesterfield-fc",
+        "notts-county",
+        "wrexham",
+        "hartlepools-united",
+        "newport-county",
+        "darlington",
+        "aldershot",
+        "bradford-city",
+        "southport-central",
+        "barrow",
+        "lincoln-city",
+        "halifax-town",
+        "stockport-county"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League"
+      ]
+    },
+    {
+      "id": "scottish-league-1964-65",
+      "competition": "scottish-league",
+      "name": "1964-65 Scottish Division One",
+      "participants": [
+        "kilmarnock",
+        "heart-of-midlothian",
+        "dunfermline-athletic",
+        "hibernian",
+        "rangers",
+        "dundee",
+        "clyde",
+        "celtic",
+        "dundee-united",
+        "greenock-morton",
+        "partick-thistle",
+        "aberdeen",
+        "st-johnstone",
+        "motherwell",
+        "st-mirren",
+        "falkirk",
+        "airdrieonians",
+        "third-lanark"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_in_Scottish_football"
+      ]
+    },
+    {
+      "id": "scottish-league-second-1964-65",
+      "competition": "scottish-league-second",
+      "name": "1964-65 Scottish Division Two",
+      "participants": [
+        "stirling-albion-fc",
+        "hamilton-academical",
+        "queen-of-the-south",
+        "queens-park",
+        "east-stirlingshire",
+        "stranraer-fc",
+        "arbroath",
+        "berwick-rangers",
+        "east-fife",
+        "alloa-athletic",
+        "albion-rovers",
+        "cowdenbeath",
+        "raith-rovers",
+        "dumbarton",
+        "stenhousemuir",
+        "montrose",
+        "forfar-athletic",
+        "ayr-united",
+        "brechin-city"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_in_Scottish_football"
+      ]
+    },
+    {
+      "id": "football-league-second-1964-65",
+      "competition": "football-league-second",
+      "name": "1964-65 Football League Second Division",
+      "participants": [
+        "newcastle-united",
+        "northampton-town",
+        "bolton-wanderers",
+        "southampton",
+        "ipswich-town",
+        "norwich-city",
+        "crystal-palace",
+        "huddersfield-town",
+        "derby-county",
+        "coventry-city",
+        "ardwick",
+        "preston-north-end",
+        "cardiff-city",
+        "rotherham-united",
+        "plymouth-argyle",
+        "bury",
+        "middlesbrough",
+        "charlton-athletic",
+        "clapton-orient",
+        "portsmouth",
+        "swindon-town",
+        "swansea-town"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League"
+      ]
+    },
+    {
+      "id": "football-league-third-1964-65",
+      "competition": "football-league-third",
+      "name": "1964-65 Football League Third Division",
+      "participants": [
+        "carlisle-united",
+        "bristol-city",
+        "mansfield-town",
+        "hull-city",
+        "brentford",
+        "bristol-rovers",
+        "new-brompton",
+        "peterborough-united",
+        "watford",
+        "grimsby-town",
+        "afc-bournemouth",
+        "southend-united",
+        "reading",
+        "queens-park-rangers",
+        "workington",
+        "shrewsbury-town",
+        "exeter-city",
+        "scunthorpe-united",
+        "walsall",
+        "oldham-athletic",
+        "luton-town",
+        "burslem-port-vale",
+        "colchester-united",
+        "barnsley"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League"
+      ]
     }
   ],
   "countryCalendars": []
