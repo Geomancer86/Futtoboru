@@ -9,8 +9,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| LONG-65 (D79 gate: 1965 long tier bots + Jenkinsfile.long on TOSHIBA H 1; windows-soak manual) (WS lane) | WORKSTATION | `ws/LONG-65` | 2026-12-07 |
+| ARG-PLAY-8b part A (milestone digest letter, season-1890 manifest + pack_gate L2) (research PM slot); ER66-01 (FA Cup any-reason sub date aligned with the League, D31) (WS lane) | WORKSTATION | `ws/ARG-PLAY-8b`, `ws/ER66-01` | 2026-12-07 |
 | FIX-BUILD-CHURN (builder redraws its own generated men each build) → ECO65-ANCHOR (D79: RP-31c money into the 1965 economy) → FA-QUAL65 (research PM slot, sequential) | WORKSTATION | `ws/FIX-BUILD-CHURN`, `ws/ECO65-ANCHOR`, `ws/FA-QUAL65` | 2026-12-07 |
-| RG-18 (P5: hype lines for boys) (research PM slot); CAL65-FIXb (ECS 1965 scoring) (WS lane) | WORKSTATION | `ws/RG-18`, `ws/CAL65-FIXb` | 2026-12-07 |
 | RG-15 / FIX-PACK96-BLOCK (research PM slots); FIX-GATE65 (1965 gate under the League minimum, D31, WS lane) | WORKSTATION | `ws/RG-15`, `ws/FIX-PACK96-BLOCK`, `ws/FIX-GATE65` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |

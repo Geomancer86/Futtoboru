@@ -74,7 +74,8 @@ public final class LeagueFoundingDay {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
                     || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
                     || opensByEdition(ctx.database(), f.competitionDataId()) // FIX-ARG-DOUBLE: started with it
-                    || replacedBy(ctx.database(), f.competitionDataId(), now)) { // FOUND-DIV3: taken over
+                    || replacedBy(ctx.database(), f.competitionDataId(), now) // FOUND-DIV3: taken over
+                    || dissolvedBy(ctx.database(), f.competitionDataId(), now)) { // ARG-PLAY-8: its body is gone
                 continue;
             }
             League replaced = f.replaces() != null ? Leagues.byDataId(ctx.game(), f.replaces()) : null;
@@ -108,7 +109,8 @@ public final class LeagueFoundingDay {
                     || opensByEdition(ctx.database(), f.competitionDataId())
                     || replacedBy(ctx.database(), f.competitionDataId(), start)
                     || f.replaces() != null // FOUND-DIV3: a take-over is a day of play, never a start
-                    || !withinReach(f, start)) { // PLAY65-01: its founders no longer stand for it
+                    || !withinReach(f, start) // PLAY65-01: its founders no longer stand for it
+                    || dissolvedBy(ctx.database(), f.competitionDataId(), start)) { // ARG-PLAY-8: its body is gone
                 continue;
             }
             League league = found(new Context(ctx.game(), ctx.database(), ctx.random(), null), f, start);
@@ -132,6 +134,15 @@ public final class LeagueFoundingDay {
     /** PLAY65-01: true when the league was founded no more than {@link #FOUNDING_REACH_YEARS} before {@code start} */
     static boolean withinReach(FoundedLeague f, LocalDateTime start) {
         return !f.founded().plusYears(FOUNDING_REACH_YEARS).isBefore(start);
+    }
+
+    /**
+     * ARG-PLAY-8: true when the body that runs the competition was dissolved on or before {@code day} (the 1891
+     * Argentine Association Football League, founded 7 March 1891 and gone in 1892): an 1893 start never founds it.
+     */
+    public static boolean dissolvedBy(DatabaseLoader db, String competitionDataId, LocalDateTime day) {
+        LocalDate gone = db.getCompetitionDissolved(competitionDataId);
+        return gone != null && day != null && !gone.isAfter(day.toLocalDate());
     }
 
     /**

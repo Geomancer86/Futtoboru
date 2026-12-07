@@ -99,7 +99,7 @@ class AdmissionTablesTests extends BaseTest {
         Match match = world.leagueMatch(home, world.club(1));
         match.setMatchDateTime(LocalDateTime.of(1965, 10, 2, 15, 0));
         assertEquals(0, new BigDecimal("0.2").compareTo(new MatchScheduler(application).ticketPrice(home, match)),
-                "the club's own 4s (FIX-GATE65), above the League's 3s minimum");
+                "the club's own 4s (FIX-GATE65), above the League's 2s 6d minimum");
     }
 
     @Test

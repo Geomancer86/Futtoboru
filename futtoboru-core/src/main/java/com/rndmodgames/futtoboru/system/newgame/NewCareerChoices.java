@@ -123,6 +123,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** RG-19: true when only sourced youth dates count; false (placeholder dates on) by default (Q-P5-5) */
+    private boolean youthSourcedOnly;
+
+    public boolean youthSourcedOnly() {
+        return youthSourcedOnly;
+    }
+
+    public NewCareerChoices youthSourcedOnly(boolean on) {
+        this.youthSourcedOnly = on;
+        return this;
+    }
+
     /** RG-11: the regen archives (mod folder ids) the career opts into; none by default (REGENS Q3) */
     private final java.util.TreeSet<String> regenArchives = new java.util.TreeSet<>();
 

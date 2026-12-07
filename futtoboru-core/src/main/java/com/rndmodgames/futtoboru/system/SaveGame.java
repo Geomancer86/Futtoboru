@@ -360,6 +360,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles;
     /** RG-8 (D75): hype claims about young men, raised/grown/faded by {@code engine.regen.Hype} (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.HypeClaim> hypeClaims = new ArrayList<>();
+    /** RG-14 (REGENS.md §12): boys of 14-16 noted before the pools at 17 (optional, no bump; older saves: empty) */
+    private List<com.rndmodgames.futtoboru.data.Boy> boys = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -700,6 +702,14 @@ public class SaveGame implements Serializable {
 
     public void setRegenProfiles(List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles) {
         this.regenProfiles = regenProfiles;
+    }
+
+    /** RG-14: the boys (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.Boy> getBoys() {
+        if (boys == null) {
+            boys = new ArrayList<>();
+        }
+        return boys;
     }
 
     /** RG-8: the hype claims (never null; empty in older saves) */

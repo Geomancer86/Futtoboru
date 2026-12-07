@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.cup.CupOptIn;
 import com.rndmodgames.futtoboru.engine.era.SeasonLaws;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -73,23 +74,32 @@ final class Career1965 {
 
     /** New Game's 1965-66 start, as Liverpool's manager on the instant result (the slice tests the club's systems) */
     static Career1965 start() {
+        return start(SEASON, "england", "liverpool", List.of("england", "scotland"), PlayerBot.onEcs());
+    }
+
+    /** LONG-65: any 1965 start: season data id, the manager's country and club, the countries played, the engine */
+    static Career1965 start(String seasonDataId, String startCountry, String clubDataId, List<String> countries,
+            boolean ecs) {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         Futtoboru app = new Futtoboru(SEED);
-        app.prepareNewGame(SEED, SEASON);
+        app.prepareNewGame(SEED, seasonDataId);
         DatabaseLoader db = DatabaseLoader.getInstance();
-        Season season = db.getSeasonByDataId(SEASON);
-        Country england = db.getCountryByDataId("england");
+        Season season = db.getSeasonByDataId(seasonDataId);
+        Country home = db.getCountryByDataId(startCountry);
         Person owner = new Person();
         owner.setName("Bot");
         owner.setLastname("Manager");
         owner.setBirthDate(LocalDateTime.of(1925, 7, 14, 0, 0));
-        owner.setCountry(england);
-        List<Country> selected = new ArrayList<>(List.of(england, db.getCountryByDataId("scotland")));
+        owner.setCountry(home);
+        List<Country> selected = new ArrayList<>();
+        for (String c : countries) {
+            selected.add(db.getCountryByDataId(c));
+        }
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
-                .countries(selected).startingCountry(england)
-                .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId("liverpool"))
-                .ecsEngine(PlayerBot.onEcs()).seed(SEED));
+                .countries(selected).startingCountry(home)
+                .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId(clubDataId))
+                .ecsEngine(ecs).seed(SEED));
         return new Career1965(app, game);
     }
 
@@ -253,6 +263,75 @@ final class Career1965 {
             }
         }
         return out;
+    }
+
+    /** LONG-65: the leagues' last final tables: "name: champion pts, goals/game" (leagues with no final table yet are left out) */
+    List<String> finalTables() {
+        List<String> out = new ArrayList<>();
+        if (game.getMainAuthority() == null) {
+            return out;
+        }
+        for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
+            List<com.rndmodgames.futtoboru.data.LeagueStandingRow> rows = null;
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e.getFinalStandings() != null && !e.getFinalStandings().isEmpty()) {
+                    rows = e.getFinalStandings();
+                }
+            }
+            if (rows == null) {
+                continue;
+            }
+            int played = 0;
+            int goals = 0;
+            for (com.rndmodgames.futtoboru.data.LeagueStandingRow r : rows) {
+                played += r.getPlayed() == null ? 0 : r.getPlayed();
+                goals += r.getGoalsFor() == null ? 0 : r.getGoalsFor();
+            }
+            Club champion = game.getClubById(rows.get(0).getClubId());
+            out.add(String.format(java.util.Locale.ROOT, "%s: %s %s pts, %.2f goals/game (%d clubs)", league.getName(),
+                    champion == null ? "?" : champion.getName(), rows.get(0).getPoints(),
+                    played == 0 ? 0.0 : 2.0 * goals / played, rows.size()));
+        }
+        return out;
+    }
+
+    /** the player's club in its league table now: "club Nth of M with P pts" */
+    String ownPosition() {
+        Club own = game.getCurrentClub();
+        for (com.rndmodgames.futtoboru.data.League league : Leagues.all(game)) {
+            if (league.getLeagueClubs() != null && league.getLeagueClubs().contains(own)) {
+                List<Club> sorted = new ArrayList<>(league.getLeagueClubs());
+                sorted.sort((a, b) -> Integer.compare(b.getPoints() == null ? 0 : b.getPoints(),
+                        a.getPoints() == null ? 0 : a.getPoints()));
+                return own.getName() + " " + (sorted.indexOf(own) + 1) + " of " + sorted.size() + " in "
+                        + league.getName();
+            }
+        }
+        return own.getName() + " (no league)";
+    }
+
+    /** the League goals per game over everything played so far (a plausible 1965 figure is about 2 to 4) */
+    double leagueGoalsPerGame() {
+        Set<Long> seen = new HashSet<>();
+        int matches = 0;
+        int goals = 0;
+        for (Club c : game.getAllClubs()) {
+            for (Match m : c.getPlayedMatches()) {
+                if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH && seen.add(m.getId())) {
+                    matches++;
+                    goals += (m.getHomeGoals() == null ? 0 : m.getHomeGoals())
+                            + (m.getAwayGoals() == null ? 0 : m.getAwayGoals());
+                }
+            }
+        }
+        return matches == 0 ? 0 : goals / (double) matches;
+    }
+
+    /** LONG-65: the one-block report the long tier prints (its "LONG65 " lines go to the Jenkins build description) */
+    String longReport(String name) {
+        return "LONG65 " + name + ": to " + today() + " (" + days + " days), " + ownPosition() + ", "
+                + String.format(java.util.Locale.ROOT, "%.2f", leagueGoalsPerGame()) + " goals/game, tables "
+                + finalTables() + ", problems " + problems;
     }
 
     String report() {

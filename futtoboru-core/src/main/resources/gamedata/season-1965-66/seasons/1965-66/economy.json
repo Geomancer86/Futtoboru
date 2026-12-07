@@ -13,18 +13,22 @@
     "friendlyGuarantee": 500,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
+      30,
       36,
-      42,
       48,
+      54,
       60
     ],
     "confidence": "placeholder",
     "sources": [
-      "docs/data/history/GROUNDS_1888-89.md: Burnley 4d admission in 1888-89; Bolton 3d and 6d, stand extra; Everton v Accrington 8 Sep 1888, 8,000-12,000 and receipts 'considerably over £100' (about 3d a head)",
-      "docs/data/history/GROUNDS_1888-89.md: the steps 2d (a small ground once fenced), 3d and 6d (Bolton), 4d (Burnley) are the prices found; no club of the season is known to have charged between them",
-      "docs/data/history/RECRUITMENT_1888-1900.md 4.4: by 1894 over 70% of gross receipts went on wages, outfits and travel"
+      "https://bluecorrespondent.co.uk/1965-66/march1966.html",
+      "https://bluecorrespondent.co.uk/1965-66/december1965.html",
+      "https://bluecorrespondent.co.uk/1965-66/september1965.html",
+      "https://www.red11.org/mufc/stats/prices.htm",
+      "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
+      "https://historyandpolicy.org/opinion-articles/articles/football-ticket-prices-so"
     ],
-    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Pence. A League ground's terrace at 4s (48d) for League and Cup, friendlies 3s; the steps a club may choose 3s, 3s 6d, 4s and 5s. Season-ticket and members' money 500 pounds, a friendly's guarantee 500 pounds. A squad's own balance (squads.json) stands; startingBalance only for a squad without one. Replaces the 1888-89 values carried over by START-89."
+    "notes": "1965-66: sourced fields leagueAdmissionPence, cupAdmissionPence, admissionSteps; the rest placeholder (D30). ECO65-ANCHOR (RP-31/RP-31c, all unverified). Pence. A First Division terrace at 4s (48d) for League and Cup: Everton ground 4s at the FA Cup tie of 5 Mar 1966 (no League-match ground price of 1965-66 printed), Manchester United standing 20p = 4s in 1965-66. The steps a club may choose: 2s 6d (the League's last printed minimum, 1960; also Everton's boys' pen), 3s ('3s or so' in 1960, Chester Report), 4s, 4s 6d (Everton Cup replay, Mar 1966; Chester '4s 6d or 5s at many grounds', 1967) and 5s (Everton at the England v Poland international and the Fairs Cup, 1965-66); 3s 6d was never printed and is dropped. The League minimum itself is admission.json (GatePrice floors the step at it, FIX-GATE65). No economy field for seats, paddock (Everton 7s 6d), boys' pen (2s 6d / 3s 6d) or season-ticket prices (Manchester United 8.50 / 12.50 pounds, decimal as the source printed): kept here as notes. Placeholder estimates: friendlies 3s; season-ticket and members' money 500 pounds is one figure for all 92 League clubs, far under Everton's printed season-ticket sales of 78,572 pounds in 1964-65, kept until the ledger reads money by club; a friendly's guarantee 500 pounds. A squad's own balance (squads.json) stands; startingBalance only for a squad without one."
   },
   {
     "standing": "other",

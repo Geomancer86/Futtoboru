@@ -10,7 +10,8 @@ Staging only. For each of the 129 clubs of the six 1965-66 English/Scottish divi
     only when they do (a full date or a month fixes the day); else the first row is kept and the ambiguity noted.
     A club with no covering row (East Stirlingshire had no manager until 1966) gets a generated man; East Stirlingshire's
     is labelled the secretary/committee post, not a manager.
-  * a chairman: the sourced man of `chairmen_RP-17c.json` when that file exists, else generated.
+  * a chairman: the sourced man of the `chairmen_*.json` files (RP-17c/d/e...) in post on the opening day, else
+    generated. A row whose `person` id is already staged (or in core) is that man; otherwise a new person by name as printed.
 Names: `name_pool.draw` on the country pool by birth decade, seeded by (club, post, season, seed) only. Generated values are
 `placeholder` (D30). Deterministic; people made by an earlier run are dropped and rebuilt, so a second run changes nothing.
 """
@@ -40,7 +41,7 @@ PROPOSED = STAGING / "proposed"
 DIVISIONS = ("football-league-1965-66", "football-league-second-1965-66", "football-league-third-1965-66",
              "football-league-fourth-1965-66", "scottish-league-1965-66", "scottish-league-second-1965-66")
 MANAGER_FILES = ("managers_RP-17a.json", "managers_RP-17b.json")
-CHAIRMEN_FILE = "chairmen_RP-17c.json"
+CHAIRMEN_GLOB = "chairmen_*.json"
 SETUP = "club_setup_START65-04.json"
 TAG = "START65-04"
 SOURCE = "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
@@ -63,6 +64,14 @@ def parse_range(text):
     m = re.fullmatch(r"([a-z]+) (\d{4})", t)
     if m and m.group(1) in MONTHS:
         y, mo = int(m.group(2)), MONTHS[m.group(1)]
+        return date(y, mo, 1), date(y, mo, calendar.monthrange(y, mo)[1])
+    m = re.fullmatch(r"(\d{4})-(\d\d)-(\d\d)", t)
+    if m:
+        d = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        return d, d
+    m = re.fullmatch(r"(\d{4})-(\d\d)", t)
+    if m:
+        y, mo = int(m.group(1)), int(m.group(2))
         return date(y, mo, 1), date(y, mo, calendar.monthrange(y, mo)[1])
     m = re.fullmatch(r"(\d{4})", t)
     if m:
@@ -94,17 +103,29 @@ def pick(rows: list):
         return None, None
     if len(maybe) == 1:
         return maybe[0], None
-    names = ", ".join(f"{r['nameAsPrinted']} ({r.get('from')} to {r.get('to')})" for r in maybe)
+    names = ", ".join(f"{printed(r)} ({r.get('from')} to {r.get('to')})" for r in maybe)
     return maybe[0], f"printed dates do not decide who was in post on 21 Aug 1965 ({names}); first row kept"
 
 
-def _rows(proposed: Path, files) -> dict:
+def printed(row: dict) -> str:
+    """The name as printed: managers files say `nameAsPrinted`, chairmen files (RP-17c/d/e) say `name`."""
+    return row.get("nameAsPrinted") or row.get("name") or ""
+
+
+def chairmen_files(proposed: Path) -> tuple:
+    return tuple(sorted(p.name for p in proposed.glob(CHAIRMEN_GLOB)))
+
+
+def _rows(proposed: Path, files, role=None) -> dict:
+    """Rows by club; with `role`, a row printing another role (RP-17c's presidente/missed-manager rows) is skipped."""
     out = {}
     for f in files:
         p = proposed / f
         if p.exists():
             for r in _read(p)["rows"]:
-                if r.get("nameAsPrinted") and r.get("club"):
+                if role and r.get("role", role) != role:
+                    continue
+                if printed(r) and r.get("club"):
                     out.setdefault(r["club"], []).append(r)
     return out
 
@@ -175,7 +196,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         core = _read(core_people)
         taken |= {p["id"] for p in core}
         existing += core
-    mgr_rows, chair_rows = _rows(proposed, MANAGER_FILES), _rows(proposed, (CHAIRMEN_FILE,))
+    mgr_rows, chair_rows = _rows(proposed, MANAGER_FILES), _rows(proposed, chairmen_files(proposed), "chairman")
     pools = {}
     out = []
     for club in clubs:
@@ -189,8 +210,10 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
             row, note = pick(rows) if rows else (None, None)
             title = "Manager" if post == "manager" else "Chairman"
             if row:
-                first, last = split_name(row["nameAsPrinted"])
-                rid = reusable(first, last, row.get("birthDate"), existing)
+                first, last = split_name(printed(row))
+                # a row naming a staged person id (RP-17d/e chairmen) is that man; else exact name + full birth date only
+                rid = row.get("person") if row.get("person") in {e["id"] for e in existing} else None
+                rid = rid or reusable(first, last, row.get("birthDate"), existing)
                 src = {"kind": "sourced", "from": row.get("from"), "to": row.get("to"), "sources": list(row["source"]),
                        "confidence": row.get("confidence", "single-source")}
                 if note:
@@ -200,7 +223,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                 else:
                     born = YEAR - rng.randint(*ages)
                     p = _person(taken, first, last, born, country,
-                                f"{title} of {club} at the 1965-66 start as printed by {row['source'][0]} ('{row['nameAsPrinted']}', "
+                                f"{title} of {club} at the 1965-66 start as printed by {row['source'][0]} ('{printed(row)}', "
                                 f"{row.get('from')} to {row.get('to')}); new person by name as printed, never matched to an existing "
                                 f"man on name + year ({TAG}). Birth year estimated {born}: placeholder (D30).", list(row["source"]), False)
                     people.append(p)

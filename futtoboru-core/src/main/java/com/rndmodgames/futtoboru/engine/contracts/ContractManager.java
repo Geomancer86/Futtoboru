@@ -1607,6 +1607,21 @@ public class ContractManager {
         return player;
     }
 
+    /**
+     * RG-17: an AI club engages a boy who turned 17 on the same path as any engagement (same band, same terms).
+     *
+     * @return false when its squad is already full (nothing changes)
+     */
+    public static boolean engageBoy(SaveGame g, Club club, Player p, int season, LocalDateTime start,
+            RandomSource root) {
+        ContractBand band = bandOf(g, club, season);
+        if (band == null || club.getPlayers().size() >= band.getSquadSize()) {
+            return false;
+        }
+        sign(g, club, p, band, season, start, root);
+        return true;
+    }
+
     /** Signs him for the season on his asking terms (a professional by the band's share, some with summer pay). */
     /**
      * DELEG-EXT: static so a delegate's chooser ({@code engine/inbox/InboxDelegate}) can engage a proposed man off the

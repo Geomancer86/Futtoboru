@@ -1,5 +1,19 @@
 [
   {
+    "id": "agustin-balbuena-1945",
+    "firstName": "Agustín",
+    "lastName": "Balbuena",
+    "born": "1945-09-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Balbuena",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg. R-195: 1974 FIFA World Cup squad of Argentina (shirt 4), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
     "id": "agustin-zubiria-1942",
     "firstName": "Agustín",
     "lastName": "Zubiría",
@@ -615,6 +629,18 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
+    "id": "alejo-medina-1941",
+    "firstName": "Alejo",
+    "lastName": "Medina",
+    "born": "1941-02-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alejo_Medina"
+    ],
+    "notes": "RP-13b: birth date as printed on his es.wikipedia article; nationality printed Argentine; clubs table lists Colon 1965 (also in the Primera B 1965 scorer table, 21 goals, and the Colon champion squad table)."
+  },
+  {
     "id": "alfredo-arias-1939",
     "firstName": "Alfredo",
     "lastName": "Arias",
@@ -925,6 +951,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for pirana-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
+  },
+  {
+    "id": "alfredo-obberti-1945",
+    "firstName": "Alfredo",
+    "lastName": "Obberti",
+    "born": "1945-08-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Obberti"
+    ],
+    "notes": "RP-13: birth date as printed on his es.wikipedia article (born Buenos Aires); clubs table lists Colon 1965-1966 (text says one season at Colon in 1965; the Huracan 1962-65 span also overlaps); also in the Colon 1965 champion squad table."
   },
   {
     "id": "alfredo-rios-1940",
@@ -1989,6 +2027,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
+  },
+  {
+    "id": "anibal-tarabini-1941",
+    "firstName": "Aníbal",
+    "lastName": "Tarabini",
+    "born": "1941-08-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 22), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "anibal-torres-1939",
@@ -3588,19 +3638,6 @@
     "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
   },
   {
-    "id": "bernardo-palumbo-1943",
-    "firstName": "Bernardo",
-    "lastName": "Palumbo",
-    "born": "1943-09-08",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
-  },
-  {
     "id": "bernardo-ramirez-1939",
     "firstName": "Bernardo",
     "lastName": "Ramírez",
@@ -3729,19 +3766,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
-  },
-  {
-    "id": "bruno-echeverria-1943",
-    "firstName": "Bruno",
-    "lastName": "Echeverría",
-    "born": "1943-10-25",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
   },
   {
     "id": "bruno-ferrari-1941",
@@ -12125,10 +12149,10 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
-    "id": "jose-paflik-1865",
+    "id": "jose-paflik-u",
     "firstName": "José",
     "lastName": "Paflik",
-    "born": "1865-01-01",
+    "born": "1937-03-21",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -12136,7 +12160,7 @@
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder jose-paflik-1865."
   },
   {
     "id": "jose-pastoriza-1942",
@@ -13729,6 +13753,18 @@
     "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
   },
   {
+    "id": "luis-medina-1940",
+    "firstName": "Luis",
+    "lastName": "Medina",
+    "born": "1940-11-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Medina"
+    ],
+    "notes": "RP-13b: birth date as printed on his es.wikipedia article (born Machagai, Chaco); nationality printed Argentina; clubs table lists All Boys 1964-1965 and 1971; also in the Primera B 1965 scorer table (21 goals)."
+  },
+  {
     "id": "luis-montenegro-1942",
     "firstName": "Luis",
     "lastName": "Montenegro",
@@ -13794,10 +13830,10 @@
     "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "luis-suarez-1865",
+    "id": "luis-suarez-u",
     "firstName": "Luis",
     "lastName": "Suárez",
-    "born": "1865-01-01",
+    "born": "1939-12-09",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -13805,7 +13841,7 @@
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder luis-suarez-1865."
   },
   {
     "id": "luis-suarez-1938",
@@ -13819,6 +13855,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
+  },
+  {
+    "id": "luis-tremonti-1938",
+    "firstName": "Luis",
+    "lastName": "Tremonti",
+    "born": "1938-06-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Tremonti"
+    ],
+    "notes": "RP-13: birth date as printed on his es.wikipedia article (born Olivos); nationality printed Argentine; clubs table lists Colon 1965 (40 matches)."
   },
   {
     "id": "luis-weber-1942",
@@ -15322,6 +15370,19 @@
     "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
   },
   {
+    "id": "nestor-cardoso-1935",
+    "firstName": "Néstor",
+    "lastName": "Cardoso",
+    "born": "1935-11-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Merged duplicate nestor-lucas-cardoso-1935. R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "nestor-casas-1940",
     "firstName": "Néstor",
     "lastName": "Casas",
@@ -16450,19 +16511,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
-  },
-  {
-    "id": "orlando-olmos-1944",
-    "firstName": "Orlando",
-    "lastName": "Olmos",
-    "born": "1944-12-27",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
   },
   {
     "id": "orlando-romano-1940",
@@ -18028,19 +18076,6 @@
     "generated": true
   },
   {
-    "id": "pedro-pablo-lombardi-1942",
-    "firstName": "Pedro Pablo",
-    "lastName": "Lombardi",
-    "born": "1942-10-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
-  },
-  {
     "id": "pedro-pablo-luna-1939",
     "firstName": "Pedro Pablo",
     "lastName": "Luna",
@@ -18468,19 +18503,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
-  },
-  {
-    "id": "ramiro-leiva-1945",
-    "firstName": "Ramiro",
-    "lastName": "Leiva",
-    "born": "1945-09-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
   },
   {
     "id": "ramiro-mendizabal-1937",
@@ -19188,10 +19210,10 @@
     "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
   },
   {
-    "id": "raul-decaria-1865",
+    "id": "raul-decaria-u",
     "firstName": "Raúl",
     "lastName": "Decaria",
-    "born": "1865-01-01",
+    "born": "1942-03-03",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -19199,7 +19221,7 @@
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder raul-decaria-1865."
   },
   {
     "id": "raul-escobar-1938",
@@ -19345,6 +19367,18 @@
     "notes": "Director tecnico of river-plate-buenos-aires at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate ('Renato Cesarini', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1916: placeholder (D30)."
   },
   {
+    "id": "reynaldo-aimonetti-1943",
+    "firstName": "Reynaldo",
+    "lastName": "Aimonetti",
+    "born": "1943-02-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://historiadeboca.com.ar/jugadores/reynaldo-silvio-aimonetti/338/1966/1966/9.html"
+    ],
+    "notes": "RP-09: birth date as printed on his Historia de Boca player page (born Valentín Alsina (Buenos Aires)); nationality not printed, country is that of his club."
+  },
+  {
     "id": "ricardo-calvo-1937",
     "firstName": "Ricardo",
     "lastName": "Calvo",
@@ -19369,19 +19403,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
-  },
-  {
-    "id": "ricardo-daniel-arias-1941",
-    "firstName": "Ricardo Daniel",
-    "lastName": "Arias",
-    "born": "1941-06-18",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
   },
   {
     "id": "ricardo-daniel-barbieri-1945",
@@ -20657,19 +20678,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "roque-antonio-gimenez-1943",
-    "firstName": "Roque Antonio",
-    "lastName": "Giménez",
-    "born": "1943-04-12",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-temperley 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
   },
   {
     "id": "roque-antonio-gomez-1940",
@@ -22469,19 +22477,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
-  },
-  {
-    "id": "vicente-arias-1942",
-    "firstName": "Vicente",
-    "lastName": "Arias",
-    "born": "1942-07-11",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
   },
   {
     "id": "vicente-arias-1945",

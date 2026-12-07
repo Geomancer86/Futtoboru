@@ -97,8 +97,9 @@ pipeline {
 
     options {
         buildDiscarder(logRotator(numToKeepStr: '40', artifactNumToKeepStr: '10'))
-        // the per-commit fast tier has its own 45-minute limit on its Maven stage; this bounds the daily run
-        timeout(time: 300, unit: 'MINUTES')
+        // the per-commit fast tier has its own 45-minute limit on its Maven stage; this bounds the daily run.
+        // FIX-NIGHTLY (7 Dec): 300 cut the nightly before the soaks (#515-#519); verify 4 h + soaks 5.3 h + sweep/drift fit 12 h
+        timeout(time: 720, unit: 'MINUTES')
         timestamps()
     }
 
@@ -161,7 +162,8 @@ pipeline {
 
         stage('Maven verify') {
             steps {
-                timeout(time: env.TIER == 'daily' ? 120 : 45, unit: 'MINUTES') {
+                // FIX-NIGHTLY: #519 hit 120 min at 1751 tests (single surefire fork, -Pfull,smoke,coverage)
+                timeout(time: env.TIER == 'daily' ? 240 : 45, unit: 'MINUTES') {
                     script {
                         if (isUnix()) {
                             // libGDX tests need a display on Linux agents: xvfb-run (installed on EXECUTOR_BACKUP)

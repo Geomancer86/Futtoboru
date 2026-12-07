@@ -32,7 +32,9 @@ public final class CommitteeHoliday {
         /** the first League Saturday of the next League season */
         LEAGUE_OPENING,
         /** a day he picked */
-        DATE
+        DATE,
+        /** ARG-PLAY-8 (D71 Q5): jump ahead to the next milestone ({@link Milestones#next}), its day passed as picked */
+        MILESTONE
     }
 
     /** Why the holiday ended. */
@@ -78,7 +80,7 @@ public final class CommitteeHoliday {
 
     // ------------------------------------------------------------------------------------------------ the dialog's days
 
-    /** The day each choice means from {@code today}; {@code picked} is used for {@link Until#DATE}. */
+    /** The day each choice means from {@code today}; {@code picked} is used for {@link Until#DATE} and MILESTONE. */
     public static LocalDate dateFor(LocalDate today, Until kind, LocalDate picked) {
         SeasonCalendar cal = SeasonCalendar.forDate(today);
         switch (kind) {

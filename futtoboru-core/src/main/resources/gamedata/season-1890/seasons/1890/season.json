@@ -1,0 +1,43 @@
+{
+  "id": "1890",
+  "name": "Argentina 1890",
+  "description": "The 1890 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
+  "start": "1890-01-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Argentine_Association_Football_League",
+    "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "rollover": "01-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "04-12",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+          "notes": "First matches 12 April 1891 (en Wikipedia). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "09-13",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+          "notes": "The playoff of 13 September 1891 is the last match printed; the last league round was 30 August."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1891.html",
+          "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "Placeholder (D30): the 1891 league's printed days (12 April, 13 September); no 1890 league existed."
+      },
+      "notes": "ARG-PLAY-8 (D71 Q1/Q2, placeholder D30): Argentina 1890 has no league (the first, the 1891 Argentine Association Football League, was founded on 7 March 1891, R-16); calendar-year season, label 1890. The league days are the 1891 league's, standing in so the engagements year and close season read as in 1891; no 1890 league is drawn (no edition, no league in the world until the founding day). ARG-PLAY-8 (D71 Q1/Q2): the pre-league start. R-16 stages two clubs founded in 1890, St. Andrew's (formed 1890 by the St Andrew's Scots School with railway workers) and Old Caledonians (founded 1890 in Barracas by Scots of Batman, Parsons & Bateman); only the year is printed, so the 1 January start is the calendar-year convention (DATA_MODEL MC-03), not a founding day. They play friendlies until the Argentine Association Football League is founded on 7 March 1891 (R-16, staged 1891 history); the three other 1891 members (founding years not sourced) enter the world with it, from their 1891 squads."
+    }
+  ]
+}

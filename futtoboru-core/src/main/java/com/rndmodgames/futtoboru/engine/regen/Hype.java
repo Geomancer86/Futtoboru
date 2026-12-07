@@ -10,6 +10,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import com.rndmodgames.futtoboru.data.Boy;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.HypeClaim;
 import com.rndmodgames.futtoboru.data.Match;
@@ -24,6 +25,7 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Attr;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
 import com.rndmodgames.futtoboru.engine.season.Ceiling;
@@ -97,10 +99,12 @@ public final class Hype {
     static final float PRESS_MINUTES_PER_MATCH = 45f; // placeholder (D30)
     static final float TALK_MINUTES_PER_MATCH = 20f; // placeholder (D30)
     static final int MATCHES_COUNTED = 10; // placeholder (D30)
+    /** RG-18: what the paper hears of a boy at school (or a lad in no club yet), in minutes a man would be seen */
+    static final float BOY_MINUTES = 90f; // placeholder (D30)
 
     /** the R scale on the attribute scale (RatingProfile: key = 9 + 10 R) */
-    static final double KEY_BASE = 9.0;
-    static final double KEY_SPAN = 10.0;
+    public static final double KEY_BASE = 9.0;
+    public static final double KEY_SPAN = 10.0;
 
     /** Perception's attribute ids (snake) in the profile shape's names (camel) */
     private static final Map<String, Attr> SHAPE_ATTR = new LinkedHashMap<>();
@@ -316,6 +320,15 @@ public final class Hype {
                 }
             }
         }
+        // RG-18: a boy of the youth list, a candidate of the pools or a free man is a subject too (the same id for life)
+        for (Boy b : game.getBoys()) {
+            if (b != null && b.getPlayer() != null && b.getPlayer().getId() != null) {
+                byId.putIfAbsent(b.getPlayer().getId(), b.getPlayer());
+            }
+        }
+        for (Map.Entry<Long, Player> e : Shortlists.men(game).entrySet()) {
+            byId.putIfAbsent(e.getKey(), e.getValue());
+        }
         Map<Long, ClubJudges> judges = new HashMap<>();
         settleAndFade(game, day, root, byId, clubOf, judges);
         raise(game, day, root, clubs, judges);
@@ -356,7 +369,10 @@ public final class Hype {
                 c.setHi(toR(r.hi()));
             }
             double conf = c.getConfidence() == null ? START_CONFIDENCE : c.getConfidence();
-            if (playedLastWeek(club, p, day) && stillRates) {
+            if (club == null && stillRates) {
+                // RG-18: a boy at school or a lad in no club plays no first-team match: the talk neither grows nor fades
+                conf += 0;
+            } else if (playedLastWeek(club, p, day) && stillRates) {
                 conf += GROW;
             } else {
                 conf -= stillRates ? FADE : 2 * FADE;
@@ -426,6 +442,37 @@ public final class Hype {
             Voice paper = papers.get(country);
             for (Player p : youngOf.get(club)) {
                 consider(game, day, season, root, paper, p, club, judges, week);
+            }
+        }
+        raiseAboutBoys(game, day, season, root, clubs, papers, judges, week);
+    }
+
+    /**
+     * RG-18: the paper of a boy's country may hear of him at school, as of any young man (one {@link #consider}, the
+     * same caps, chance, perception and likeness; the paper sees {@link #BOY_MINUTES} of him). Only boys of a country
+     * with a club of a Full or Quick league are talked about (the Squads rule, {@link #levelAllows}). One look-up per
+     * club for the countries, then one pass over the boys: O(clubs + boys), never clubs squared times boys.
+     */
+    static void raiseAboutBoys(SaveGame game, LocalDate day, int season, RandomSource root, List<Club> clubs,
+            Map<String, Voice> papers, Map<Long, ClubJudges> judges, Week week) {
+        if (game.getBoys().isEmpty()) {
+            return;
+        }
+        java.util.Set<String> speaking = new java.util.HashSet<>();
+        for (Club club : clubs) {
+            if (speaksAbout(game, club)) {
+                speaking.add(club.getCountry() != null ? club.getCountry().getDataId() : "world");
+            }
+        }
+        for (Boy b : game.getBoys()) {
+            if (b == null || b.getPlayer() == null || b.getPlayer().getId() == null
+                    || b.getPlayer().getCeiling() == null) {
+                continue;
+            }
+            String country = b.getHomeCountry() != null ? b.getHomeCountry() : "world";
+            Voice paper = speaking.contains(country) ? papers.get(country) : null;
+            if (paper != null) {
+                consider(game, day, season, root, paper, b.getPlayer(), null, judges, week);
             }
         }
     }
@@ -584,6 +631,9 @@ public final class Hype {
     /** the same, the voice's club found in {@code clubsById} when given (FIX-B14-STALL), else among the game's */
     static double minutes(SaveGame game, Voice v, Player p, Club club, Map<Long, ClubJudges> judges, RandomSource root,
             Map<Long, Club> clubsById) {
+        if (HypeClaim.BY_PRESS.equals(v.kind()) && club == null) {
+            return BOY_MINUTES; // RG-18: a boy at school, or a lad in no club: the paper hears of him by report
+        }
         if (HypeClaim.BY_PRESS.equals(v.kind()) || HypeClaim.BY_TALK.equals(v.kind())) {
             int n = Math.min(MATCHES_COUNTED, appearances(club, p));
             return n * (HypeClaim.BY_PRESS.equals(v.kind()) ? PRESS_MINUTES_PER_MATCH : TALK_MINUTES_PER_MATCH);
@@ -772,6 +822,17 @@ public final class Hype {
     }
 
     private static Player player(SaveGame game, Long id) {
+        if (id != null) {
+            for (Boy b : game.getBoys()) {
+                if (b != null && b.getPlayer() != null && id.equals(b.getPlayer().getId())) {
+                    return b.getPlayer();
+                }
+            }
+            Player lad = Shortlists.men(game).get(id);
+            if (lad != null) {
+                return lad;
+            }
+        }
         for (Club club : ContractManager.uniqueClubs(game)) {
             for (Player p : club.getPlayers()) {
                 if (p != null && id != null && id.equals(p.getId())) {

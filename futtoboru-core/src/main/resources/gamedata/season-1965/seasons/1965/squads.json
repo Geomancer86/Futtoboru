@@ -4,16 +4,16 @@
     "players": [
       "miguel-angel-santoro-1942",
       "ruben-navarro-1933",
-      "raul-decaria-1865",
+      "raul-decaria-u",
       "roberto-ferreiro-1935",
       "david-acevedo-1937",
       "juan-carlos-guzman-1941",
       "raul-bernao-1941",
       "osvaldo-mura-1942",
-      "luis-suarez-1865",
+      "luis-suarez-u",
       "roque-avallay-1945",
       "raul-savoy-1940",
-      "jose-paflik-1865",
+      "jose-paflik-u",
       "miguel-mori-1943",
       "vicente-de-la-mata-1944",
       "mario-rodriguez-1937",
@@ -53,7 +53,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "raul-decaria-1865": {
+      "raul-decaria-u": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -77,7 +77,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "luis-suarez-1865": {
+      "luis-suarez-u": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -89,7 +89,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jose-paflik-1865": {
+      "jose-paflik-u": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -3948,9 +3948,9 @@
       "elias-orellana-1941",
       "dante-ernesto-lucero-1941",
       "angel-antonio-nunez-1944",
-      "orlando-olmos-1944"
+      "luis-medina-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-04: balance 11615000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (All Boys 1964-1965). Partial. ARG65-04: balance 11615000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jose-perez-1938": {
         "position": "goalkeeper",
@@ -4028,7 +4028,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "orlando-olmos-1944": {
+      "luis-medina-1940": {
         "position": "inside-left",
         "source": "placeholder"
       }
@@ -4126,11 +4126,6 @@
       },
       "angel-antonio-nunez-1944": {
         "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "orlando-olmos-1944": {
-        "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -5029,13 +5024,13 @@
       "ismael-martinez-1937",
       "angel-antonio-perez-1943",
       "fabian-cano-1941",
-      "pedro-pablo-lombardi-1942",
-      "bernardo-palumbo-1943",
-      "ramiro-leiva-1945",
-      "bruno-echeverria-1943",
-      "ricardo-daniel-arias-1941"
+      "luis-tremonti-1938",
+      "alfredo-obberti-1945",
+      "agustin-balbuena-1945",
+      "nestor-cardoso-1935",
+      "alejo-medina-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-04: balance 11798000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13: Primera B 1965 champion squad table on es.wikipedia Club Atletico Colon (El plantel Campeon que logro el ascenso, 24 names); only men whose own es.wikipedia article prints a full birth date and a club span covering 1965 are staged (partial list, not a full squad). Calendar-year season 1965. RP-13b: Colon men whose own es.wikipedia article prints a full birth date and a club span covering 1965 (partial; RP-13 staged three more). Calendar-year season 1965. ARG65-04: balance 11798000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jorge-omar-barbieri-1938": {
         "position": "goalkeeper",
@@ -5097,23 +5092,23 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "pedro-pablo-lombardi-1942": {
+      "luis-tremonti-1938": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "bernardo-palumbo-1943": {
+      "alfredo-obberti-1945": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ramiro-leiva-1945": {
+      "agustin-balbuena-1945": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "bruno-echeverria-1943": {
+      "nestor-cardoso-1935": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "ricardo-daniel-arias-1941": {
+      "alejo-medina-1941": {
         "position": "inside-left",
         "source": "placeholder"
       }
@@ -5190,31 +5185,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "fabian-cano-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-pablo-lombardi-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bernardo-palumbo-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ramiro-leiva-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bruno-echeverria-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-daniel-arias-1941": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -8071,9 +8041,9 @@
       "miguel-franco-1942",
       "raul-benitez-1943",
       "gabriel-gatti-1941",
-      "roque-antonio-gimenez-1943"
+      "anibal-tarabini-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-04: balance 5644000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (Temperley 1962-1965). Partial. ARG65-04: balance 5644000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "norberto-luis-ferreyra-1945": {
         "position": "goalkeeper",
@@ -8151,7 +8121,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "roque-antonio-gimenez-1943": {
+      "anibal-tarabini-1941": {
         "position": "inside-left",
         "source": "placeholder"
       }
@@ -8249,11 +8219,6 @@
       },
       "gabriel-gatti-1941": {
         "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roque-antonio-gimenez-1943": {
-        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -8722,9 +8687,9 @@
       "ricardo-daniel-vazquez-1942",
       "walter-duarte-1944",
       "ramiro-cabrera-1937",
-      "vicente-arias-1942"
+      "reynaldo-aimonetti-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-04: balance 6487000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (Villa Dalmine 1965). Partial. ARG65-04: balance 6487000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "pedro-vidal-1937": {
         "position": "goalkeeper",
@@ -8802,7 +8767,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "vicente-arias-1942": {
+      "reynaldo-aimonetti-1943": {
         "position": "inside-left",
         "source": "placeholder"
       }
@@ -8899,11 +8864,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramiro-cabrera-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "vicente-arias-1942": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"

@@ -1327,6 +1327,11 @@ public class FuttoboruGameEngine {
             com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
                     messageManager);
         });
+        // RG-15: on 1 May the regions and the AI clubs note their boys of 14-16 (era-gated by youth/intake.json)
+        if (com.rndmodgames.futtoboru.engine.regen.YouthIntake.intakeDay(newDate.toLocalDate())) {
+            step("regen.boys", () -> com.rndmodgames.futtoboru.engine.regen.YouthIntake.daily(
+                    gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        }
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));

@@ -108,13 +108,47 @@ def _by_league():
     return out
 
 
-def test_wage_per_player_within_tolerance_of_chester_earnings():
+# ECO65-ANCHOR (WS PM): Divisions 2-4 are priced per squad like the Everton-anchored Division 1, so their bill / 22 no longer
+# reads as Chester's per-man earnings (re-pinned old -> new mean bill: D2 36,795 -> 59,809, D3 30,446 -> 49,500, D4 22,921 ->
+# 37,279; per man over 22: +74% on Chester for each). What is checked instead is Chester's shape: Div 1 : Div 2 = 1.28
+# (2,000 / 1,560) and the D2 : D3 : D4 steps within TOL of Chester's (0.888, 0.771; the model keeps the old fit's 0.828, 0.623).
+# Context, not asserted: Chester's Fourth Division total wage bill 1963-66 (2.4m / 3 / 24 = 33.3k a club) vs the model's 37.3k.
+def test_wage_shape_follows_chester_earnings():
     by = _by_league()
-    for d in (1, 2, 3, 4):
-        anchor = _num(_pick("England", f"average annual earnings, all League players, Division {d}"))
-        rows = by[f"England Division {d}"]
-        model = sum(r["wageBill"] for r in rows) / len(rows) / eb.PAID_SQUAD
-        assert abs(model / anchor - 1) <= TOL, (d, model, anchor)
+    mean = {d: sum(r["wageBill"] for r in by[f"England Division {d}"]) / len(by[f"England Division {d}"]) for d in (1, 2, 3, 4)}
+    earn = {d: _num(_pick("England", f"average annual earnings, all League players, Division {d}")) for d in (1, 2, 3, 4)}
+    assert abs(mean[1] / mean[2] - earn[1] / earn[2]) <= 0.02, mean
+    for d in (3, 4):
+        assert abs((mean[d] / mean[2]) / (earn[d] / earn[2]) - 1) <= TOL, (d, mean)
+    assert mean[1] > mean[2] > mean[3] > mean[4]
+    for d in (2, 3, 4):
+        assert all("everton accounts" in r["wageBillSource"]["note"] and "1.28" in r["wageBillSource"]["note"]
+                   and r["wageBillSource"]["confidence"] == "placeholder" for r in by[f"England Division {d}"])
+
+
+# ECO65-ANCHOR (D79): Division 1 is centred on Everton's 1964-65 accounts (RP-31c, Liverpool Echo 6 Jul 1965): Everton's own
+# bill is the printed players' wages line 76,687 (sourced); the other 21 take the share that brings Everton's formula figure to
+# it. Re-pinned: Div 1 mean bill 48,168 -> 76,577 (per man over the model's 22: 2,189 -> 3,481, +74% on Chester's all-players
+# 2,000, so the Chester check stays for D2-D4 only; over Everton's 27-man squad the line is 2,840 a man, +6% on Chester's
+# first-team 2,680). Opening balance: no printed cash, so Everton = 0.25 of its printed income 286,338 = 71,600 (estimate) and the
+# division scales with it: Div 1 mean balance 89,250 -> 67,141, total 1.92m -> 1.48m (-13% on the 1.7m accumulated anchor).
+def test_division_one_centred_on_everton_accounts():
+    rows = _by_league()["England Division 1"]
+    ev = next(r for r in rows if r["club"] == "everton")
+    assert ev["wageBill"] == 76687 and ev["wageBillSource"]["kind"] == "sourced"
+    assert ev["balance"] == 71600 and ev["balanceSource"]["kind"] == "estimate"
+    mean = sum(r["wageBill"] for r in rows) / len(rows)
+    assert abs(mean / 76687 - 1) <= TOL, mean
+    for r in rows:
+        if r["club"] != "everton":
+            assert r["wageBillSource"]["confidence"] == "placeholder" and "everton accounts" in r["wageBillSource"]["note"]
+            assert "everton accounts" in r["balanceSource"]["note"]
+
+
+def test_anchor_absent_leaves_generated_formula(tmp_path):
+    st, core = _fake(tmp_path)
+    rows = eb.build_1965(st, core)
+    assert all(r["wageBillSource"]["kind"] == "generated" and "note" not in r["wageBillSource"] for r in rows)
 
 
 def _income_per_club(div, clubs):

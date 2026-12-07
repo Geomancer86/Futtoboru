@@ -90,3 +90,17 @@ def test_idempotent_and_deterministic(tmp_path):
     assert json.dumps(list(res.values()), ensure_ascii=False, sort_keys=True) == json.dumps(
         _read(STG / "proposed" / fp.SETUP), ensure_ascii=False, sort_keys=True)
     assert before == (STG / "proposed" / fp.SETUP).read_text(encoding="utf-8")
+
+
+def test_sourced_chairmen_rp17d_e_replace_generated():
+    """FOLD65: the chairmen_*.json rows (RP-17d/e) name staged men by id; they are the clubs' chairmen, not generated."""
+    setup, people = _state()
+    want = {"chelsea": "joe-mears-1905", "royal-arsenal": "denis-hill-wood-1906", "newton-heath": "louis-edwards-1914",
+            "celtic": "robert-kelly-1902", "burnley": "robert-lord-1908", "west-ham-united": "reg-pratt-1905",
+            "sheffield-wednesday": "andrew-stephen-1906", "fulham": "tommy-trinder-1909"}
+    for club, pid in want.items():
+        assert setup[club]["chairman"] == pid and setup[club]["chairmanSource"]["kind"] == "sourced"
+        assert "generated" not in people[pid]
+    # RP-17c's presidente and missed-manager rows are not chairmen
+    assert setup["grimsby-town"]["chairmanSource"]["kind"] == "generated"
+    assert fp.parse_range("1965-06") == (date(1965, 6, 1), date(1965, 6, 30))

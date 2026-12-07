@@ -46,6 +46,26 @@ public final class EraScoring {
     static final double POSTWAR_ECS_COVER_M = 2.8;
     /** placeholder (D30): as {@link #POSTWAR_ECS_COVER_M} in Scotland (real 1965-66: 3.7 goals a game). */
     static final double POSTWAR_ECS_COVER_M_SCOTLAND = 3.5;
+    /**
+     * CAL65-FIXb placeholder (D30): the worst keeper's dive reach after 1946, metres (engine/ticks.json: 0.22). The cover
+     * floor stops taking goals off below 2.8 m and the dry roll drag barely moves them (1.4 against the clock's 2.1: under
+     * 0.05 goals), so the post-war keeper, gloved and trained, reaches further: England's four divisions 3.33-3.66 to
+     * 2.9-3.2 goals a game with {@link #POSTWAR_ECS_DIVE_REACH_MAX_M} (real 1965-66: 2.95-3.15, Cal65AdvisoryTest).
+     */
+    static final double POSTWAR_ECS_DIVE_REACH_MIN_M = 0.40;
+    /** CAL65-FIXb placeholder (D30): the best keeper's dive reach after 1946, metres (engine/ticks.json: 0.45). */
+    static final double POSTWAR_ECS_DIVE_REACH_MAX_M = 0.62;
+    /**
+     * CAL65-FIXb placeholder (D30): the away side's noise gain after 1946 (engine/ticks.json: 0.45; higher, the away side
+     * plays the ball worse). The better keepers took the home edge down with the goals (Division 4 home wins 49.5 %);
+     * at 0.6 England's home wins sit at 48-55 % and the home goal share at 0.60-0.64 (real 1965-66: 52-55 %, 0.60-0.63).
+     */
+    static final double POSTWAR_ECS_AWAY_NOISE = 0.6;
+    /**
+     * CAL65-FIXb placeholder (D30): Scotland's away noise gain after 1946: its home goal share ran about +0.04 over the real
+     * 0.57-0.59 at the clock's 0.45. Scotland keeps the clock's keeper (its goals sit at the real 3.7 already).
+     */
+    static final double POSTWAR_ECS_AWAY_NOISE_SCOTLAND = 0.4;
 
     private EraScoring() {
     }
@@ -53,13 +73,21 @@ public final class EraScoring {
     /**
      * The ECS engine's post-war tuning for a match on {@code date} at a club of {@code homeCountry} (paths of
      * {@code PhysicsParams#withTuning}); empty before 1946 (or with no date), so 1888-1939 play bit for bit the same.
+     * The adapter lays it over the clock's calibration (engine/ticks.json sets its own keeper and noise values), so these
+     * win after 1946.
      */
     public static Map<String, Double> ecsTuning(LocalDate date, String homeCountry) {
         if (!postwar(date)) {
             return Map.of();
         }
-        boolean scotland = "scotland".equals(homeCountry);
-        return Map.of("ai.coverBehindMinM", scotland ? POSTWAR_ECS_COVER_M_SCOTLAND : POSTWAR_ECS_COVER_M);
+        if ("scotland".equals(homeCountry)) {
+            return Map.of("ai.coverBehindMinM", POSTWAR_ECS_COVER_M_SCOTLAND,
+                    "action.awayNoiseGain", POSTWAR_ECS_AWAY_NOISE_SCOTLAND);
+        }
+        return Map.of("ai.coverBehindMinM", POSTWAR_ECS_COVER_M,
+                "action.diveReachMinM", POSTWAR_ECS_DIVE_REACH_MIN_M,
+                "action.diveReachMaxM", POSTWAR_ECS_DIVE_REACH_MAX_M,
+                "action.awayNoiseGain", POSTWAR_ECS_AWAY_NOISE);
     }
 
     /** The day is after the war (a null day is 1888-89). */

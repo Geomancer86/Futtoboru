@@ -674,7 +674,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "officiating-disputes",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
@@ -1974,7 +1974,7 @@
     "confidence": "verified",
     "activation": "T",
     "earliest": "1928-01-01",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
@@ -3052,7 +3052,7 @@
       {
         "param": "rules.substituteReason",
         "op": "set",
-        "value": "ANY"
+        "value": "INJURY"
       },
       {
         "param": "kit.substituteNumber",
@@ -3063,13 +3063,14 @@
     "message": {
       "key": "era.fa-1966-cup-substitute"
     },
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "activation": "Q",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_FA_Cup"
     ],
-    "notes": "ER65-03 placeholder (D30): the FA Cup follows the League's substitute rule from 1966-67; the 1965-66 Cup had none (verify both)."
+    "notes": "ER66-01 (D31): the FA Cup follows the League: one named substitute for an injured man in 1966-67, any reason from 1967-68 (fa-1967-cup-substitute-any-reason). Before this fix the record set ANY from 1966-09-01. The 1965-66 Cup had none."
   },
   {
     "id": "press-1966-1225-african-champions-cup-1966-final",
@@ -3163,6 +3164,37 @@
       "https://www.soccerhistory.co.uk/"
     ],
     "notes": "ER65-03 (D73): the League's one substitute may replace a man for any reason, not only injury. RP-18 (6 Dec): two sources put tactical substitutes in 1967-68 and none in 1966-67, so the rule takes effect on 1967-68's first Saturday (19 Aug 1967); 1966-67 keeps injury-only. The id keeps its 1966 (ids never change)."
+  },
+  {
+    "id": "fa-1967-cup-substitute-any-reason",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.fa-1967-cup-substitute-any-reason"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_FA_Cup"
+    ],
+    "notes": "ER66-01 (D31): the Cup's substitute may replace a man for any reason from 1967-68, the day the League's does (league-1966-substitute-any-reason)."
   },
   {
     "id": "afa-1968-field-player-substitute",

@@ -6,25 +6,21 @@ Visibility: **A** the secretary reads the number on screen; **B** a rule or rate
 
 Rows are ranked by visibility, then by area (money first). Research (RP-31) should take the A rows from the top.
 
-## A shown on screen (44 rows, 264 records)
+## A shown on screen (40 rows, 366 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
-| economy | `season-1965-66/seasons/1965-66/economy.json` | leagueAdmissionPence (league) | 48 | 1 | terrace price in pence (48d = 4s); feeds the start-gate estimate and ground rent (StartingTerms, GroundRent) |
-| economy | `season-1965-66/seasons/1965-66/economy.json` | admissionSteps (league) | [36, 42, 48, 60] | 1 | the prices the secretary may move between in the admission motion |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | subscriptions (league) | 500 | 1 | season-ticket and members' money, a line of the ledger |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyGuarantee (league) | 500 | 1 | guarantee a visiting club asks for a friendly (shown in the offer) |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyAdmissionPence (league) | 36 | 1 | friendly price (shown on the fixture gate) |
-| economy | `season-1965-66/seasons/1965-66/economy.json` | cupAdmissionPence (league) | 48 | 1 | cup-tie terrace price |
-| economy | `season-1965-66/seasons/1965-66/squads.json` | balance (per club) | 55500..132000 gbp | 22 | opening bank balance of 22 of the 22 Div 1 clubs is a generated placeholder (D30) |
-| economy | `season-1965-66/seasons/1965-66/squads.json` | wageBill (per club) | 27200..61200 gbp | 22 | weekly wage bill; StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures |
-| economy | `core/finances/admission.json` | admission-england-1965-08-01 | 0.15 gbp (3 shillings) | 1 | league terrace price GatePrice reads for the gate; differs from economy.json 48d, so two admission figures meet |
+| economy | `season-1965-66/seasons/1965-66/squads.json` | balance (per club) | 41200..98800 gbp | 22 | opening bank balance of 22 of the 22 Div 1 clubs is a generated placeholder (D30) |
+| economy | `season-1965-66/seasons/1965-66/squads.json` | wageBill (per club) | 43300..97200 gbp | 21 | yearly wage bill (pounds; Div 1 centred on the Everton 1964-65 accounts); StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures |
 | economy | `core/finances/rules.json` | secretary-wage | secretary-wage=1.5 | 1 | the secretary's own pay, shown on his contract and the ledger |
 | economy | `core/finances/rules.json` | expense bands (kit, trainer, groundsman, medical, insurance, training, entertainment, admin) | kit-min=0.025, kit-max=0.06, trainer-min=1, trainer-max=2 ... | 16 | min/max shares and wages of the monthly ledger lines (gbp, scaled by the price index) |
 | economy | `core/finances/rules.json` | overdraft limits | overdraft-margin=1, overdraft-ground-share=0.1, overdraft-guarantee-le | 5 | how far the bank lets the club go below zero; shown in the finance screen |
-| contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMin (league) | 240 | 1 | lowest weekly wage in shillings on offer for a League man; contract screen and wage bill |
+| contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMin (league) | 100 | 1 | lowest weekly wage in shillings on offer for a League man; contract screen and wage bill |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMax (league) | 2000 | 1 | highest weekly wage band (shillings); where the committee vote starts |
-| contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMin (league) | 200 | 1 | close-season pay floor |
+| contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMin (league) | 100 | 1 | close-season pay floor |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMax (league) | 1600 | 1 | close-season pay ceiling |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | minimumSquad (league) | 16 | 1 | squad count the secretary is warned about |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerPayShare (league) | 1.0 | 1 | share of the season wage paid in summer |
@@ -35,8 +31,8 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | contracts | `ContractTerms.java` | lines marked placeholder | lines 28, 30, 36, 38, 41, 43, 48, 98 | 16 | contract length, notice, wage step and release terms offered to a man |
 | grounds | `season-1965-66/grounds.json + core/grounds.json` | capacityHistory.capacity (per club) | liverpool=43500, burnley=39500, sheffield-united=45500 ... | 5 | capacity shown on the ground card; drives crowds and gate takings |
 | grounds | `core/finances/rules.json` | default-ground-capacity, default-ground-value | 10000, 5000 (1888 gbp) | 2 | used when a ground has no figure of its own |
-| people | `season-1965-66/people.json` | generated fill men | 5 of 494 Div 1 men | 5 | names, birth years and ratings of the filler men (D65 rule, labelled generated, not in the register count) |
-| people | `season-1965-66/people.json` | placeholder rows | 1 Div 1 men | 1 | sourced men whose birth or attributes are placeholders |
+| people | `season-1965-66/people.json` | generated fill men | 5 of 493 Div 1 men | 5 | names, birth years and ratings of the filler men (D65 rule, labelled generated, not in the register count) |
+| people | `season-1965-66/people.json` | placeholder rows | 108 Div 1 men | 108 | sourced men whose birth or attributes are placeholders |
 | staff | `core/roles/ladder.json` | england posts/rungs: trainer, scout, coach, chief-scout, physio, youth-coach, assistant-manager, secretary, manager | 9 placeholder start dates | 9 | which staff posts a 1965 club has (trainer, coach, physio, scouts, youth coach, manager) - who is on the staff screen |
 | staff | `core/roles/ladder.json` | secretary powers (sign, fee, staff) | committee holds the vote | 1 | powers of the secretary in a 1965 club; the manager role from its earliest sourced date is still a placeholder |
 | staff | `ClubRoles.java` | lines marked placeholder | lines 22, 39, 41, 43, 47, 49 | 6 | which posts a club of this size has and what they cost |

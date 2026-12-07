@@ -30,6 +30,8 @@ public final class Observers {
         private final String role;
         private final String name;
         private final StaffJudgement judgement;
+        /** RG-17: the club he judges for (set by {@link Observers#of}), null when none */
+        private Long clubId;
 
         public Observer(String key, String role, String name, StaffJudgement judgement) {
             this.key = key;
@@ -53,6 +55,16 @@ public final class Observers {
 
         public StaffJudgement judgement() {
             return judgement;
+        }
+
+        /** @return the club he judges for, or null */
+        public Long clubId() {
+            return clubId;
+        }
+
+        Observer forClub(Club club) {
+            this.clubId = club == null ? null : club.getId();
+            return this;
         }
 
         @Override
@@ -100,6 +112,9 @@ public final class Observers {
         if (captain != null) {
             out.add(captain);
         }
+        for (Observer o : out) {
+            o.forClub(club);
+        }
         return out;
     }
 
@@ -111,7 +126,7 @@ public final class Observers {
         }
         for (CommitteeMember m : club.getCommittee().getMembers()) {
             if (m != null && m.getJudgement() != null) {
-                out.add(new Observer(committeeKey(club, m), COMMITTEE, m.getFullName(), m.getJudgement()));
+                out.add(new Observer(committeeKey(club, m), COMMITTEE, m.getFullName(), m.getJudgement()).forClub(club));
             }
         }
         return out;
@@ -135,7 +150,7 @@ public final class Observers {
         StaffJudgement j = person.getJudgement() != null ? person.getJudgement()
                 : StaffRoles.judgementFor(StaffRoles.CAPTAIN, StaffRoles.networkOf(club),
                         root.fork("judge:captain:" + person.getId()));
-        return new Observer(personKey(person), CAPTAIN, fullName(person), j);
+        return new Observer(personKey(person), CAPTAIN, fullName(person), j).forClub(club);
     }
 
     private static String fullName(Person p) {

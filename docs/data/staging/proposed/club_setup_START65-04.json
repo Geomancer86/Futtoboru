@@ -70,13 +70,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "leonard-walsh-1908",
+    "chairman": "robert-lord-1908",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1955",
+      "to": "1981-09",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Bob_Lord_(football_chairman)"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -99,13 +101,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "roy-gillies-1912",
+    "chairman": "louis-edwards-1914",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965-06",
+      "to": "1980-02",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Louis_Edwards_(businessman)"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -128,13 +132,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "don-smith-1918",
+    "chairman": "joe-mears-1905",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1940",
+      "to": "1966",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Joe_Mears"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -331,13 +337,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "ernest-roxburgh-1898",
+    "chairman": "reg-pratt-1905",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1950",
+      "to": "1979",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Reg_Pratt"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -389,13 +397,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "david-carr-1898",
+    "chairman": "denis-hill-wood-1906",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1982",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Denis_Hill-Wood"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -476,13 +486,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "norman-buckley-1901",
+    "chairman": "andrew-stephen-1906",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1956",
+      "to": null,
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Andrew_Stephen"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -563,13 +575,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "albert-woodcock-1895",
+    "chairman": "tommy-trinder-1909",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1976",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Tommy_Trinder"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -2697,13 +2711,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "whitey-lang-1907",
+    "chairman": "robert-kelly-1902",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1947",
+      "to": "1971",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Robert_Kelly_(football_chairman)"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
