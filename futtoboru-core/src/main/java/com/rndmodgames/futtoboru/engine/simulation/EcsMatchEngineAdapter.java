@@ -188,6 +188,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss, bare), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
+        live.autoSubs(Team.HOME, Team.AWAY); // TAC65-10: a booked man taken off under ANY, logged
         while (!live.finished()) {
             live.tick();
         }
@@ -207,6 +208,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
+        live.autoSubs(Team.HOME, Team.AWAY); // TAC65-10: a booked man taken off under ANY, logged
         return new WatchedMatch(live,
                 () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng, bare));
     }
