@@ -560,8 +560,18 @@ public final class TestMatches {
                     LanguageModLoader.format(promoted ? "promotion_automatic_own_up_title"
                             : "promotion_automatic_own_down_title", own.getName(), season(series)),
                     LanguageModLoader.format(promoted ? "promotion_automatic_own_up_text"
-                            : "promotion_automatic_own_down_text", own.getName(), fl.getName(), second.getName())));
+                            : "promotion_automatic_own_down_text", own.getName(), fl.getName(), second.getName())
+                            + "\n\n" + whyOwn(series, mine, promoted, fl, second)));
         }
+    }
+
+    /** FIX-SQUADTARGET: the why line of the player's own move: the rule (the bottom n down / the top n up) and the place. */
+    private static String whyOwn(TestMatchSeries series, TestMatchTie mine, boolean promoted, League fl, League second) {
+        int n = series.getTies().size();
+        int size = Math.max(1, (promoted ? second : fl).getLeagueClubs().size());
+        int place = Math.max(1, promoted ? mine.getSecondPlace() : mine.getFirstPlace());
+        String rule = (promoted ? "move_why_up" : "move_why_down") + (n == 1 ? "_one" : "");
+        return MoveWhy.line(rule, n == 1 ? 0 : n, place, size);
     }
 
     /** A pending meeting of either division due on or before the last tie's day moves to the day after it. */
