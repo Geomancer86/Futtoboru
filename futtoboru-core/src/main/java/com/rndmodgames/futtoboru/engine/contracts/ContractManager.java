@@ -1776,6 +1776,12 @@ public class ContractManager {
 
     public static ContractBand bandOf(SaveGame g, Club club, int season) {
         String standing = leagueStanding(g, club, season, false);
+        // FIX-PRESEASON-BAND (D31): before the League has its clubs (a fresh career's close season, April to July
+        // before the new season is drawn up) a club the club's own league doesn't place is a League club when the
+        // data season lists it, never "other"; a club listed nowhere stays "other". AI clubs read the same path.
+        if (ContractBand.OTHER.equals(standing) && !hasLeagueClubs(g)) {
+            standing = leagueStanding(g, club, season, true);
+        }
         ContractBand band = ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
                 club != null ? club.getDataId() : null, standing);
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
