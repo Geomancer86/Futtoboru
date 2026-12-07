@@ -141,7 +141,10 @@ public class MatchResultRecorder {
                 && match.getCompetitionEditionId() != null;
         com.rndmodgames.futtoboru.data.CompetitionEdition cupEdition = cup ? cupEdition(game, match) : null;
         Long championBefore = cupEdition != null ? cupEdition.getChampionsId() : null;
-        if (cup) {
+        if (cup && com.rndmodgames.futtoboru.engine.cup.CupGroupStage.isSectionMatch(match)) {
+            // SLC-65: a section match counts in its section's table; no winner to advance, never replayed
+            com.rndmodgames.futtoboru.engine.cup.CupGroupStage.record(game, cupOf(game, cupEdition), cupEdition, match);
+        } else if (cup) {
             Match next = new CupBracketManager(game, gameInstance).advanceWinner(match);
             Log.info(Log.ENGINE_CUP, "MatchResultRecorder",
                 "Cup match " + match.getBracketPath() + " recorded"
@@ -210,6 +213,9 @@ public class MatchResultRecorder {
             }
         }
 
+        // CONT-15: after an away leg abroad, the home paper's line about the player's club (once per match)
+        com.rndmodgames.futtoboru.engine.cup.ContinentalPress.afterMatch(game, match);
+
         // BUG-02: men of the player's sheet who could not play were replaced at kick-off: a letter names both men
         // (asked before this match's injuries change anyone's availability)
         if (messageManager != null && manager != null) {
@@ -252,6 +258,20 @@ public class MatchResultRecorder {
         Log.info(Log.ENGINE_MATCH, "MatchResultRecorder",
             "Recorded " + homeClub.getName() + " " + match.getHomeGoals() + " - " + match.getAwayGoals()
             + " " + awayClub.getName());
+    }
+
+    /** SLC-65: the cup an edition belongs to, or null */
+    private static com.rndmodgames.futtoboru.data.Competition cupOf(SaveGame game,
+            com.rndmodgames.futtoboru.data.CompetitionEdition edition) {
+        if (edition == null || game.getAllCups() == null) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.Competition c : game.getAllCups()) {
+            if (c != null && c.getEditions() != null && c.getEditions().contains(edition)) {
+                return c;
+            }
+        }
+        return null;
     }
 
     /** G-10: the cup edition a cup match belongs to (null when not found). */

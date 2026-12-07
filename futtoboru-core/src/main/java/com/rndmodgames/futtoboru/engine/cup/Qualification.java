@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.time.MonthDay;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -56,6 +57,11 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * that names one gives its place to nobody (no fallback), its {@code competition} feeds nobody. The design's lower-case
  * names ({@code cup-winner}, {@code winner-of}) parse to the same sources. The one-UEFA-cup rule is the data's
  * {@code excludeIfIn} resolved in order ({@link ContinentalEntry}).
+ *
+ * <p>CONT-06: {@code INVITATION} with a {@code cities} list is the Fairs Cup's entry: one club per listed city, the
+ * best-placed free club of the edge's table (a club in a higher cup is not free, so its city's next club takes it);
+ * without a city list it is still the named {@code clubs}. {@code REGIONAL} is an organiser's fixed national slots (the
+ * Mitropa Cup): the top {@code count} free clubs of the edge's table or of its {@code country}'s top flight.
  */
 public final class Qualification {
 
@@ -72,6 +78,8 @@ public final class Qualification {
     public static final String WINNER_OF = "WINNER_OF";
     /** CONT-05: a dated row that empties a slot (a club or a whole source withdraws). */
     public static final String WITHDRAWAL = "WITHDRAWAL";
+    /** CONT-06: an organiser's fixed national slots (the Mitropa Cup): the top {@code count} free clubs of a country. */
+    public static final String REGIONAL = "REGIONAL";
 
     public static final String NEXT_PLACE = "NEXT_PLACE";
     /** A fallback (the cup's runner-up, the next place); as a source (CONT-05) a league's place 2. */
@@ -87,7 +95,22 @@ public final class Qualification {
      */
     public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
             List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
-            String fallback, MonthDay qualificationDay) {
+            String fallback, MonthDay qualificationDay, String country, List<City> cities) {
+
+        /** An edge with no country and no city list (every source before CONT-06). */
+        public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
+                List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
+                String fallback, MonthDay qualificationDay) {
+            this(source, competition, pyramid, level, topFlights, places, fill, stage, count, clubs, round, fallback,
+                    qualificationDay, null, List.of());
+        }
+    }
+
+    /**
+     * CONT-06: one city of an {@code INVITATION} edge's list (the Fairs Cup's trade-fair cities): its id (a places.json
+     * id, matched against a club's town) and the clubs that belong to it as data ids (used while clubs carry no town).
+     */
+    public record City(String id, List<String> clubs) {
     }
 
     /** One record of {@code qualification.json}. */
@@ -157,6 +180,14 @@ public final class Qualification {
         default Long winnerOf(String competition, LocalDate by) {
             return holder(competition, by);
         }
+
+        /**
+         * CONT-06: the last final table of a country's top flight ({@code REGIONAL} with no competition of its own),
+         * top first; empty by default (a world that does not hold the country's league).
+         */
+        default List<Long> topFlight(String country, LocalDate by) {
+            return List.of();
+        }
     }
 
     /** The clubs that qualify, in order, each with the edge that named it. */
@@ -211,6 +242,7 @@ public final class Qualification {
             }
         }
         Set<String> towns = new HashSet<>();
+        Set<String> invitedCities = new HashSet<>(); // CONT-06: one club per city across the rule's city edges
         boolean perCity = rule.constraints() != null && rule.constraints().contains(ONE_CLUB_PER_CITY);
         Predicate<Long> free = id -> id != null && !withdrawn.contains(id) && !picks.containsKey(id)
                 && !excluded.contains(id) && eligible.test(id) && !(perCity && world.town(id) != null && towns.contains(world.town(id)));
@@ -285,6 +317,11 @@ public final class Qualification {
                 break;
             }
             case INVITATION:
+                if (e.cities() != null && !e.cities().isEmpty()) {
+                    named.addAll(invited(e, world, by, free, invitedCities));
+                    break;
+                }
+                // fall through: a named list of clubs
             case NOMINEE:
                 for (String d : e.clubs() != null ? e.clubs() : List.<String>of()) {
                     Long c = world.club(d);
@@ -292,6 +329,9 @@ public final class Qualification {
                         named.add(c);
                     }
                 }
+                break;
+            case REGIONAL:
+                named.addAll(regional(e, world, by, free));
                 break;
             default:
                 break; // PYRAMID: the pyramid's moves; topFlights: the continental cups (later cards)
@@ -309,6 +349,65 @@ public final class Qualification {
             }
         }
         return new Result(Collections.unmodifiableMap(picks));
+    }
+
+    /**
+     * CONT-06: an {@code INVITATION} edge with a city list (the Fairs Cup): down the edge's table, the best-placed free
+     * club of each listed city whose city has no club yet; a club already in a higher cup ({@code excludeIfIn}) is not
+     * free, so its city falls to the next club of that city. At most {@code count} clubs (null: one per city).
+     */
+    private static List<Long> invited(Edge e, Outcomes world, LocalDate by, Predicate<Long> free, Set<String> taken) {
+        Map<Long, String> byClub = new HashMap<>();
+        Set<String> ids = new HashSet<>();
+        for (City c : e.cities()) {
+            if (c == null || c.id() == null) {
+                continue;
+            }
+            ids.add(c.id());
+            for (String d : c.clubs() != null ? c.clubs() : List.<String>of()) {
+                Long id = world.club(d);
+                if (id != null) {
+                    byClub.putIfAbsent(id, c.id());
+                }
+            }
+        }
+        List<Long> table = e.pyramid() != null ? world.table(e.pyramid(), e.level() != null ? e.level() : 1, by)
+                : world.table(e.competition(), by);
+        int want = e.count() != null ? e.count() : Integer.MAX_VALUE;
+        List<Long> out = new ArrayList<>();
+        for (Long club : table) {
+            if (out.size() >= want) {
+                break;
+            }
+            String town = world.town(club);
+            String city = town != null && ids.contains(town) ? town : byClub.get(club);
+            if (city == null || taken.contains(city) || !free.test(club)) {
+                continue;
+            }
+            taken.add(city);
+            out.add(club);
+        }
+        return out;
+    }
+
+    /**
+     * CONT-06: a {@code REGIONAL} edge's clubs (the Mitropa Cup's national slots): the top {@code count} free clubs (one
+     * when unset) of the edge's table, or of its country's top flight ({@link Outcomes#topFlight}) when it names none.
+     */
+    private static List<Long> regional(Edge e, Outcomes world, LocalDate by, Predicate<Long> free) {
+        List<Long> table = e.pyramid() != null ? world.table(e.pyramid(), e.level() != null ? e.level() : 1, by)
+                : e.competition() != null ? world.table(e.competition(), by) : world.topFlight(e.country(), by);
+        int want = e.count() != null ? e.count() : 1;
+        List<Long> out = new ArrayList<>();
+        for (Long club : table) {
+            if (out.size() >= want) {
+                break;
+            }
+            if (free.test(club) && !out.contains(club)) {
+                out.add(club);
+            }
+        }
+        return out;
     }
 
     /**
@@ -414,7 +513,18 @@ public final class Qualification {
                 e.getBoolean("fill", false), e.getString("stage", null),
                 count != null && count.isNumber() ? count.asInt() : null, strings(e.get("clubs")),
                 e.getString("round", null), e.getString("fallback", null),
-                monthDay(e.getString("qualificationDay", null)));
+                monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")));
+    }
+
+    /** CONT-06: an edge's city list ({@code [{id, clubs}]}), empty when absent. */
+    private static List<City> cities(JsonValue list) {
+        List<City> out = new ArrayList<>();
+        for (JsonValue c = child(list); c != null; c = c.next) {
+            if (c.isObject()) {
+                out.add(new City(c.getString("id", null), strings(c.get("clubs"))));
+            }
+        }
+        return out;
     }
 
     /**

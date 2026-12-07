@@ -189,13 +189,26 @@ public final class TieRules {
             return null;
         }
         String country = EraRules.competitionScope(competition)[0];
-        int season = date != null ? SeasonCalendar.startYearOf(date, country) : Integer.MIN_VALUE;
+        return fromBlocks(blocks, date != null ? SeasonCalendar.startYearOf(date, country) : null, round);
+    }
+
+    /**
+     * CONT-09: the block of {@code blocks} (a dated {@code ties} list, the shape above) for the season starting in
+     * {@code season} (null: the first block) and the round {@code round}, or null. A continental competition keeps its
+     * blocks in its own file ({@code continental/<id>.json}), not in {@code competitions.json}.
+     */
+    public static TieRules fromBlocks(JsonValue blocks, Integer seasonYear, String round) {
+        if (blocks == null || !blocks.isArray() || blocks.child == null) {
+            return null;
+        }
+        boolean undated = seasonYear == null;
+        int season = undated ? Integer.MIN_VALUE : seasonYear;
         JsonValue found = null;
         for (JsonValue b = blocks.child; b != null; b = b.next) {
             int start = seasonYear(b.getString("from", null));
             String untilKey = b.getString("until", null);
             int until = untilKey != null ? seasonYear(untilKey) : Integer.MAX_VALUE;
-            boolean covers = date == null ? found == null : start <= season && season <= until;
+            boolean covers = undated ? found == null : start <= season && season <= until;
             String rounds = b.getString("rounds", null);
             if (rounds != null && !roundIn(round, rounds)) {
                 continue;

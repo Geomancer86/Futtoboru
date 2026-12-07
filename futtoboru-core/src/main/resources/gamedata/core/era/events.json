@@ -2919,6 +2919,34 @@
     "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): from 1965-66 an Italian side may replace an injured goalkeeper (Sostituzione page: substitutions possible from 1965-66; an extra outfield man on the bench only from 1968-69). The keeper-only reason is from the gap analysis (verify); the number 12 is a stand-in (placeholder). Effective on the Serie A opening day, 5 September 1965 (Serie A 1965-66 page). Scoped by country until COMPETITIONS_V2 adds the Italian competition ids; the European Cup and the World Cup keep 0."
   },
   {
+    "id": "press-1965-1201-concacaf-champions-cup-1965-void",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-01",
+    "effective": "1965-12-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala",
+        "costa-rica",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1201-concacaf-champions-cup-1965-void",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_CONCACAF_Champions%27_Cup"
+    ],
+    "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6) placeholder (D30, verify the day and the clubs): the CONCACAF Champions' Cup 1965 was not completed and was declared void; a news-only line (`kind: news` competition, nothing plays it). Scope = the region's countries in the core pack (placeholder list)."
+  },
+  {
     "id": "sfl-1966-one-substitute",
     "kind": "rule",
     "authority": "press",
@@ -3042,6 +3070,32 @@
       "https://en.wikipedia.org/wiki/Substitute_(association_football)"
     ],
     "notes": "ER65-03 placeholder (D30): the FA Cup follows the League's substitute rule from 1966-67; the 1965-66 Cup had none (verify both)."
+  },
+  {
+    "id": "press-1966-1225-african-champions-cup-1966-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-25",
+    "effective": "1966-12-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1225-african-champions-cup-1966-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6, verify): African Cup of Champions Clubs 1966 final: Real Bamako 3-1 Stade d'Abidjan (first leg, Bamako), Stade d'Abidjan 4-1 Real Bamako (second leg, Abidjan, 25 December 1966); Stade d'Abidjan win 5-4 on aggregate. A news-only line (`kind: news`, nothing plays it)."
   },
   {
     "id": "afa-1967-reclasificatorio",

@@ -520,6 +520,64 @@ def apply_evidence(squads: list, season: str, staging: Path) -> dict:
     return n
 
 
+def apply_honours(squads: list, season: str, staging: Path) -> dict:
+    """START65-15 (RG-2 fame): carry the season's sourced caps and honours (`proposed/evidence_honours_*.json`, rows
+    {person, season, capsTo, honours[{kind,...}], source}) into the rating entry of each named man as
+    `evidence {caps, honours}`, so PlayerFame scores him. `capsTo` null writes no `caps` field (never 0 by default). A
+    man with no rating entry, or only a generated one, gets his RAT-E1 evidence rating first (R, never invented); a man
+    with neither goes to the squad's `fame` table (caps and honours only) and is listed under `skipped`, a man in no squad of the pack under `absent`. The row's
+    source links are appended to the entry's source. Never adds a man to a squad."""
+    import ratings_from_evidence as rfe
+    prop = staging / "proposed"
+    rows = [r for f in sorted(prop.glob("evidence_honours_*.json")) for r in rfe._rows(rfe._load(f, []))
+            if isinstance(r, dict) and r.get("season") == season and r.get("person")]
+    rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
+             if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}
+    facts = {(r.get("person"), r.get("club")): r for r in rfe.merged_evidence(prop) if r.get("season") == season}
+    out = {"wired": 0, "skipped": [], "absent": []}
+    for row in rows:
+        pid = row["person"]
+        placed = [sq for sq in squads if pid in (sq.get("players") or [])]
+        if not placed:
+            out["absent"].append(pid)
+            continue
+        for sq in placed:
+            ratings = sq.get("ratings") or {}
+            entry = ratings.get(pid)
+            rr = rated.get((pid, sq.get("club")))
+            if rr and (entry is None or str(entry.get("source", "")).startswith("generated")):
+                links = [e for e in rr.get("evidence") or [] if _is_url(e)]
+                entry = {"R": rr["R"], "confidence": rr["confidence"], "roles": list(rr.get("roles") or []),
+                         "source": f"RAT-E1 ratings from evidence ({rr.get('method', 'RATINGS_FROM_EVIDENCE')}): "
+                                   + ", ".join(links or rr.get("evidence") or [])}
+                ev = facts.get((pid, sq.get("club"))) or {}
+                counted = {k: ev[k] for k in ("leagueApps", "leagueGoals", "cupApps")
+                           if isinstance(ev.get(k), int) and not isinstance(ev.get(k), bool)}
+                if ev.get("captain") is True:
+                    counted["captain"] = True
+                entry["evidence"] = counted
+                ratings[pid] = entry
+                sq["ratings"] = ratings
+            if entry is not None:
+                target = entry.setdefault("evidence", {})
+            else:  # no rating to attach to, none invented: the `fame` table sets reputation only
+                out["skipped"].append(pid)
+                target = sq.setdefault("fame", {}).setdefault(pid, {})
+            caps = row.get("capsTo")
+            if isinstance(caps, int) and not isinstance(caps, bool):
+                target["caps"] = caps
+            kinds = [h["kind"] for h in row.get("honours") or [] if isinstance(h, dict) and h.get("kind")]
+            if kinds:
+                target["honours"] = kinds
+            links = [x for x in row.get("source") or [] if _is_url(x)]
+            note = "RG-2 caps/honours: " + ", ".join(links)
+            holder = entry if entry is not None else target
+            if links and note not in holder.get("source", ""):
+                holder["source"] = (holder.get("source", "") + "; " + note).lstrip("; ")
+            out["wired"] += 1
+    return out
+
+
 # POS-91: men whose staged id and source disagree on the birth year (R-866 ties on exact name and club only): their
 # evidence stays staged until the tie is checked
 HELD = {"1891-92": ("joe-lofthouse-1864", "george-haworth-1863", "john-mclellan-1863", "james-tattersall-1864",
@@ -536,6 +594,13 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
     for e in prev.get("editions") or []:
         if e.get("competition") not in staged:
             season_rec.setdefault("editions", []).append(e)
+    # START65-07: an edition the pack holds with a wider field than staging (FA Cup 1965-66: round 1 and 2 clubs, C2-18)
+    # keeps that field
+    held = {e.get("id"): e for e in prev.get("editions") or []}
+    for e in season_rec.get("editions") or []:
+        old = held.get(e.get("id")) or {}
+        if set(e.get("participants") or []) < set(old.get("participants") or []):
+            e["participants"] = list(old["participants"])
     for pc in prev.get("countryCalendars") or []:
         for sc in season_rec.get("countryCalendars") or []:
             if sc.get("country") != pc.get("country"):
@@ -550,9 +615,22 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
 
 # ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
 # bill, socios) by season, from staging/proposed
-SETUP_FILES = {"1965": "club_setup_ARG65-03.json"}
+SETUP_FILES = {"1965": ["club_setup_ARG65-03.json"],
+               # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
+               "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
-MANIFEST_EXTRA = {"1965": {
+FA_CUP_SOURCE = "docs/data/staging/proposed/formats_C2-18R.json"
+MANIFEST_EXTRA = {"1965-66": {
+    "level": "L1", "squadTarget": 20,
+    "sources": ["https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+                "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League"],
+    "notes": ("START65-07 (START_1965): England and Scotland 1965-66, 129 clubs in 6 divisions (Football League 22 + 22 + "
+              "24 + 24, Scottish League 18 + 19), every squad 20+ men (sourced men first, banded generated fillers D65), "
+              "manager and chairman per club (sourced where a source says so, else generated placeholders, D30), balance "
+              "and wage bill in pounds (placeholders, D30); FA Cup, League Cup, Charity Shield, Scottish Cup and Scottish "
+              "League Cup editions; the real 1965-66 results are reference data only (D17). Listed on New Game since "
+              "START65-UNHIDE (the START65-14 + TAC65-04 gate, producer Q4 A)."),
+}, "1965": {
     "level": "L1", "squadTarget": 20, "hiddenStart": True,
     "sources": ["https://www.rsssf.org/tablesa/arg65.html",
                 "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"],
@@ -564,16 +642,17 @@ MANIFEST_EXTRA = {"1965": {
 }}
 
 
-def narrow_to_country(season_rec: dict, country: str, squads: list, comps: dict) -> list:
+def narrow_to_country(season_rec: dict, country, squads: list, comps: dict) -> list:
     """ARG65-04: keep one country's editions, calendars and tiers in a staged season that lists several (the 1965
     shell holds the whole continent); returns the squads of the clubs those editions name."""
+    countries = [country] if isinstance(country, str) else list(country)  # START65-07: "england,scotland"
     keep = [ed for ed in season_rec.get("editions", [])
-            if (comps.get(str(ed.get("competition"))) or {}).get("country") == country]
+            if (comps.get(str(ed.get("competition"))) or {}).get("country") in countries]
     season_rec["editions"] = keep
-    season_rec["countries"] = [country]
-    season_rec["countryCalendars"] = [c for c in season_rec.get("countryCalendars", []) if c.get("country") == country]
+    season_rec["countries"] = countries
+    season_rec["countryCalendars"] = [c for c in season_rec.get("countryCalendars", []) if c.get("country") in countries]
     if isinstance(season_rec.get("countryTiers"), dict):
-        season_rec["countryTiers"] = {k: v for k, v in season_rec["countryTiers"].items() if k == country}
+        season_rec["countryTiers"] = {k: v for k, v in season_rec["countryTiers"].items() if k in countries}
     clubs = {c for ed in keep for c in ed.get("participants") or []}
     return [sq for sq in squads if sq["club"] in clubs]
 
@@ -591,7 +670,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # PROMO-91 (D31): a rebuilt follow-on pack keeps the records it already held (moved in from a later pack on its first
     # build, PACK-90): they are no longer in the later pack, so without this a rebuild lost them (Burton Swifts, Bury)
     prev, prev_text = {}, {}
-    if follow_on and out.exists():
+    keep_prev = follow_on or bool(only_country)  # START65-07: a rebuilt country start pack keeps its held records too
+    prev_hist = _read(out / "seasons" / season / "history.json") if keep_prev else None
+    prev_results = _read(out / "seasons" / season / "results.json") if keep_prev else None
+    if keep_prev and out.exists():
         for kind, fname in promote_season.KIND_FILE.items():
             for r in _read(out / fname) or []:
                 if isinstance(r, dict) and r.get("id"):
@@ -599,7 +681,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for tf in sorted((out / "text").glob("*/history.json")) if (out / "text").is_dir() else []:
             prev_text[tf.parent.name] = _read(tf) or {}
     prev_squads = _read(out / "seasons" / season / "squads.json") or []
-    prev_season = _read(out / "seasons" / season / "season.json") if follow_on else None
+    prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -618,15 +700,25 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         ccomps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
         for p_ in earlier_packs(root, pack) + [core]:
             ccomps.update({r["id"]: r for r in _read(p_ / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
-        squads = narrow_to_country(season_rec, only_country, squads, ccomps)
-        if season in SETUP_FILES and (staging / "proposed" / SETUP_FILES[season]).exists():
-            setup = {r["club"]: r for r in _read(staging / "proposed" / SETUP_FILES[season])}
+        squads = narrow_to_country(season_rec, only_country.split(","), squads, ccomps)
+        for fname in SETUP_FILES.get(season, []):  # one row per club, the files' fields merged
+            if (staging / "proposed" / fname).exists():
+                for r in _read(staging / "proposed" / fname):
+                    row = setup.setdefault(r["club"], {})
+                    row.update({k: v for k, v in r.items() if k not in ("notes", "sources", "confidence", "generated")})
 
     if is_calendar(season):  # PACK-AR93: a calendar-year season, named for its country ("Argentina 1893")
         country = str((season_rec.get("countries") or ["argentina"])[0]).replace("-", " ").title()
         season_rec["name"] = f"{country} {season}"
         season_rec["description"] = (f"The {season} season in {country}, January to December: a career may start "
                                      f"here (PACK-AR93). Its league members, squads and money are the start state.")
+    for ed in season_rec.get("editions", []):  # START65-07: the FA Cup qualifying rounds are sourced (C2-18R)
+        fmt = ed.get("format")
+        if ed.get("id") == "fa-cup-1965-66" and isinstance(fmt, dict):
+            fmt["sources"] = list(dict.fromkeys(list(fmt.get("sources") or []) + [FA_CUP_SOURCE]))
+            fmt["notes"] = ("Format sourced by C2-18R (" + FA_CUP_SOURCE + "): qualifying rounds Q1-Q4 on 4 Sep, 18 Sep, "
+                            "2 Oct and 16 Oct 1965; the 44 Division 1 and 2 clubs enter at round 3, the 48 Division 3 "
+                            "and 4 clubs at round 1 (START65-07).")
     if only_country and is_calendar(season):  # ARG65-04: the card reads "1965 (Argentina)" (START_1965 section 2)
         season_rec["name"] = f"{season} ({country})"
     carry_unowned(season_rec, prev_season)
@@ -646,6 +738,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             _write(Path(tmp) / "season.json", season_rec)
             need = promote_season._needs(Path(tmp))
     later = {}  # PACK-90: kind -> id -> (pack, record) of the records later packs hold
+    if not follow_on:
+        for kind, recs in prev.items():  # START65-07: a record the pack held and staging lacks stays
+            for rid, r in recs.items():
+                later.setdefault(kind, {}).setdefault(rid, (out, r))
     if follow_on:
         for p in later_packs(root, pack):
             for kind, fname in promote_season.KIND_FILE.items():
@@ -670,7 +766,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             need = promote_season._needs(Path(tmp))
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
-        need["person"].update(row[k] for k in ("manager", "president") if row.get(k))
+        need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
@@ -694,6 +790,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     results = {s: season_results(s, root, {e["id"] for e in rec.get("editions", [])},
                                  {e["id"]: set(e.get("participants") or []) for e in rec.get("editions", [])})
                for s, rec in [*((hs, r[0]) for hs, r in hist_recs.items()), (season, season_rec)]}
+    if prev_results and len(prev_results) > len(results.get(season, [])):  # START65-07: the held reference results stay
+        results[season] = prev_results
     for recs in results.values():
         for r in recs:
             need["club"].update((r["home"], r["away"]))
@@ -779,7 +877,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for f in SETUP_FIELDS + ("manager", "president"):
                 if row.get(f) is not None:
                     sq[f] = row[f]
-            sq["notes"] = (str(sq.get("notes", "")) + f" ARG65-04: balance {row['balance']} {row['currency']} and "
+            if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
+                sq["president"] = row["chairman"]
+            sq["notes"] = (str(sq.get("notes", "")) + f" ARG65-04: balance {row['balance']} {row.get('currency', 'gbp')} and "
                            f"the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).").strip()
             continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
@@ -796,6 +896,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         evidence = carries_evidence(prev_squads)
     if evidence:
         print("evidence: " + ", ".join(f"{v} {k}" for k, v in apply_evidence(squads, season, staging).items()))
+
+    h = apply_honours(squads, season, staging)  # START65-15: sourced caps and honours, so the famous start famous
+    if h["wired"] or h["skipped"] or h["absent"]:
+        print(f"honours: {h['wired']} wired; no rating row: {h['skipped']}; not in a squad: {h['absent']}")
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
@@ -878,7 +982,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                 for rid in moved[kind]:
                     if rid in (ptext.get(kind) or {}):
                         texts[lang].setdefault(kind, {})[rid] = ptext[kind][rid]
-    for lang, ptext in prev_text.items() if follow_on else []:  # PROMO-91: a held record keeps its text
+    for lang, ptext in prev_text.items():  # PROMO-91: a held record keeps its text
         for kind in ("club", "person"):
             for rid, entry in (ptext.get(kind) or {}).items():
                 if lang in texts:
@@ -893,6 +997,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         if own:
             put(f"text/{lang}/history.json", own)
     put(f"seasons/{season}/season.json", season_rec)
+    if history is None:
+        history = prev_hist  # START65-07: the held history tables stay
     if history is not None:
         put(f"seasons/{season}/history.json", history)
     put(f"seasons/{season}/squads.json", squads)
@@ -914,7 +1020,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
                 "seasons": sorted(hist_recs) + [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack
-        manifest["name"] = f"{only_country.title()} {season} (start season)"
+        manifest["name"] = ("England and Scotland 1965-66 (start season)" if "," in only_country
+                            else f"{only_country.title()} {season} (start season)")
         manifest.update(MANIFEST_EXTRA[season])
         manifest = {k: manifest[k] for k in ("id", "name", "version", "dataVersion", "seasons", "startSeasons", "hiddenStart",
                                              "level", "squadTarget", "sources", "notes", "files")}

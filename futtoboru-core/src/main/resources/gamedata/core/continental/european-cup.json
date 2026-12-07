@@ -11,6 +11,53 @@
     "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics"
   ],
   "notes": "CONT-01 (CONTINENTAL_CUPS 2.1, D75): history only, no entries, no fixtures; nothing plays it yet (`kind` is the design's target). Editions 1955-56 to 1964-65 = the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-european-cup-final-*); 1965-66 is the edition a 1965 career plays. Club names as printed (history rows, no club ids yet: CONT-02). The tie rules sit in the staged competitions.json `european-cup` (C2-11).",
+  "ties": [
+    {"from": "1955-56", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"], "notes": "CONT-09, from the staged competitions.json european-cup (C2-11): two legs on aggregate; level, a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, 1964-65). Away goals from 1967-68 (later block, a later card)."},
+    {"from": "1955-56", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1974_European_Cup_final"], "notes": "CONT-09: one final on a neutral ground; level after extra time, replayed."}
+  ],
+  "field": [
+    {
+      "from": "1965-66",
+      "confidence": "placeholder",
+      "placeholderName": "Champions of {0}",
+      "rating": 1600,
+      "notes": "CONT-11 (D30, D76 Q5): placeholder field so the edition starts from its first round: one entrant per country slot that neither the qualification graph (holders, England, Scotland) nor the edition's staged `entries` fill. Ratings are Elo-style points on the club_strength_1965-66 scale (English top flight about 1590), guessed per country, for the background tie model only. One national champion per member association. Replace with the edition's entrant list (CONT-R).",
+      "slots": [
+      {"country": "spain", "rating": 1680},
+      {"country": "italy", "rating": 1680},
+      {"country": "portugal", "rating": 1660},
+      {"country": "west-germany", "rating": 1620},
+      {"country": "hungary", "rating": 1600},
+      {"country": "czechoslovakia", "rating": 1580},
+      {"country": "yugoslavia", "rating": 1580},
+      {"country": "belgium", "rating": 1560},
+      {"country": "east-germany", "rating": 1540},
+      {"country": "netherlands", "rating": 1540},
+      {"country": "france", "rating": 1540},
+      {"country": "austria", "rating": 1520},
+      {"country": "bulgaria", "rating": 1510},
+      {"country": "switzerland", "rating": 1500},
+      {"country": "poland", "rating": 1500},
+      {"country": "romania", "rating": 1500},
+      {"country": "sweden", "rating": 1480},
+      {"country": "turkey", "rating": 1460},
+      {"country": "denmark", "rating": 1450},
+      {"country": "greece", "rating": 1450},
+      {"country": "norway", "rating": 1420},
+      {"country": "finland", "rating": 1380},
+      {"country": "republic-of-ireland", "rating": 1380},
+      {"country": "ireland", "rating": 1380},
+      {"country": "cyprus", "rating": 1300},
+      {"country": "luxembourg", "rating": 1300},
+      {"country": "iceland", "rating": 1300},
+      {"country": "malta", "rating": 1280}
+      ]
+    }
+  ],
+  "rules": [
+    {"from": "1955-56", "set": {"rules.maxSubstitutes": 0, "rules.substitutesNamed": 0, "rules.substituteReason": "NONE"}, "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Substitute_(association_football)"], "notes": "CONT-12 (D76 Q5, D30): no substitute in UEFA club ties through 1965-66, whatever the clubs' own leagues allow (the Football League's injury substitute of 1965-66 does not reach a European tie). The season UEFA first allowed one is not sourced here: a later block when it is (CONT-R)."}
+  ],
+  "gate": {"levy": 0.05, "neutral": "shared", "confidence": "placeholder", "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home leg's gate; a play-off or the one-match final is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources who kept the gate and UEFA's levy."},
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",

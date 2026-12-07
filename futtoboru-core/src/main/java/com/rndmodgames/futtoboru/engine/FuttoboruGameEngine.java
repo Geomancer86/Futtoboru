@@ -1043,6 +1043,11 @@ public class FuttoboruGameEngine {
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
 
+        // CONT-09: a UEFA cup edition made at its season's start (entrants from the qualification graph, round one
+        // drawn and dated in its reserved weeks); nothing before 1955
+        step("continental.cups", () -> com.rndmodgames.futtoboru.engine.cup.ContinentalCups.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+
         // POST-01: the morning of the new day: a frozen or flooded ground puts its match off (every club alike); the
         // League match is rearranged, the cup tie played on the next free day, a friendly cancelled
         step("matches.postpone", () -> com.rndmodgames.futtoboru.engine.temporal.Postponements.daily(

@@ -476,6 +476,11 @@ public class NewCareerScreen implements Screen {
                 league.setWrap(true);
                 card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
             }
+            // START65-13: the laws of the season, from EraRules (nothing for an era without substitutes: 1888)
+            Label laws = lawsLine(option);
+            if (laws != null) {
+                card.add(laws).growX().left().padTop(UiTheme.space("xxs")).row();
+            }
             StringBuilder line = new StringBuilder();
             if (option.startDate() != null) {
                 line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
@@ -1217,11 +1222,38 @@ public class NewCareerScreen implements Screen {
             String key = SEASON_DESC_KEY + id;
             String worded = LanguageModLoader.getValue(key);
             if (worded != null && !worded.isEmpty() && !worded.equals(key)) {
-                return worded;
+                return worded + books(id);
             }
         }
         return option.description();
     }
+
+    /** START65-13: the "laws of the day" line of a season card, or null when the era lists none. */
+    Label lawsLine(SeasonOption option) {
+        if (option.startDate() == null) {
+            return null;
+        }
+        java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
+                option.startDate().toLocalDate());
+        if (rules.isEmpty()) {
+            return null;
+        }
+        Label laws = new WrapLabel(LanguageModLoader.format("newcareer_season_laws", String.join(" ", rules)),
+                skin.smallDimStyle);
+        laws.setName("season-laws");
+        laws.setWrap(true);
+        return laws;
+    }
+
+    /** ARG65-08: a start whose books are kept in its own money says so on its card (the second line, when the language has it) */
+    private static String books(String seasonId) {
+        String key = SEASON_BOOKS_KEY + seasonId;
+        String line = LanguageModLoader.getValue(key);
+        return line == null || line.isEmpty() || line.equals(key) ? "" : "\n" + line;
+    }
+
+    /** the bundle key of a start season's books line ({@code newcareer_season_books_1965}) */
+    static final String SEASON_BOOKS_KEY = "newcareer_season_books_";
 
     /** START-89: the season cards in order (what the season step shows) */
     List<SeasonOption> seasonOptions() {

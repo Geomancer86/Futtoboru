@@ -52,11 +52,11 @@ public class MessageManager {
     }
     
     /**
-     * Message ids come from the game's allocator (P2-4); null when there is no game yet
+     * Message ids come from the game's letter allocator (P2-4, POL-03: never a game id); null when there is no game yet
      */
     private Long nextId() {
         SaveGame game = getCurrentGame();
-        return game != null ? game.getIdAllocator().nextId() : null;
+        return game != null ? game.nextLetterId() : null;
     }
     
     /**
@@ -753,6 +753,12 @@ public class MessageManager {
         // Match type
         content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
         content.append("\n\n");
+        // CONT-15: a continental tie names its round and leg; after the last match, the aggregate and who goes through
+        String continental = reportGame != null
+                ? com.rndmodgames.futtoboru.engine.cup.ContinentalPress.reportLine(reportGame, match) : null;
+        if (continental != null) {
+            content.append(continental).append("\n\n");
+        }
 
         // Result summary
         if (match.getHomeGoals() > match.getAwayGoals()) {

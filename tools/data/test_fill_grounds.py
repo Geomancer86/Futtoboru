@@ -68,3 +68,50 @@ def test_idempotent(tmp_path):
     assert [r["ground"] for r in first] == [r["ground"] for r in second]
     assert [r["capacity"] for r in first] == [r["capacity"] for r in second]
     assert snap == {p.name: p.read_text(encoding="utf-8") for p in (st / "grounds.json", st / "proposed" / fg.SETUP65)}
+
+
+def _cap_for(rec: dict, year: int):
+    """GroundHistory.capacityFor in Python: the latest step on or before the year, else the record's capacity."""
+    cap = rec.get("capacity")
+    for h in sorted(rec.get("capacityHistory") or [], key=lambda h: h["from"]):
+        if h["from"] <= year:
+            cap = h["capacity"]
+    return cap
+
+
+def test_capacity_steps_reach_old_and_new_records(tmp_path):
+    """FIX-CAP65: a reused ground gets a 1965 step (earlier seasons unchanged); a ground already holding the figure gets
+    none; a sourced 1965 step is kept; a second run changes nothing."""
+    st, core = tmp_path / "staging", tmp_path / "gd"
+    st.mkdir()
+    (core / "core").mkdir(parents=True)
+    (core / "season-1905-06").mkdir()
+    (core / "core" / "grounds.json").write_text(json.dumps([{"id": "old-park", "name": "Old", "capacity": 10000}]), encoding="utf-8")
+    (core / "season-1905-06" / "grounds.json").write_text(json.dumps([
+        {"id": "kept", "name": "Kept", "capacityHistory": [{"from": 1965, "capacity": 55555, "confidence": "high", "sources": ["https://x"]}]},
+        {"id": "new-1965", "name": "New", "capacity": 8000}]), encoding="utf-8")
+    (st / "grounds.json").write_text(json.dumps([{"id": "old-park", "name": "Old", "capacity": 10000}]), encoding="utf-8")
+    rows = [{"club": "a", "ground": "old-park", "band": 1, "capacity": 39000, "capacitySource": {"kind": "generated"}},
+            {"club": "b", "ground": "kept", "band": 1, "capacity": 40000, "capacitySource": {"kind": "generated"}},
+            {"club": "c", "ground": "new-1965", "band": 4, "capacity": 8000, "capacitySource": {"kind": "generated"}}]
+    done = fg.apply_capacities_1965(rows, st, core, write=True)
+    assert sorted(g for _f, g, _c in done) == ["old-park", "old-park"]
+    for p in (core / "core" / "grounds.json", st / "grounds.json"):
+        old = json.loads(p.read_text(encoding="utf-8"))[0]
+        assert _cap_for(old, 1888) == 10000 and _cap_for(old, 1965) == 39000
+        assert old["capacityHistory"][0]["confidence"] == "placeholder"
+    kept, new = json.loads((core / "season-1905-06" / "grounds.json").read_text(encoding="utf-8"))
+    assert _cap_for(kept, 1965) == 55555 and "capacityHistory" not in new
+    assert fg.apply_capacities_1965(rows, st, core, write=True) == []
+
+
+def test_live_1965_capacities_match_setup():
+    """FIX-CAP65: every 1965-66 club's ground reads its START65-05 capacity in 1965, never the flat builder default."""
+    recs = {}
+    for p in [pack_gate.CORE_ROOT / "core" / "grounds.json", *sorted(pack_gate.CORE_ROOT.glob("season-*/grounds.json"))]:
+        for g in json.loads(p.read_text(encoding="utf-8")):
+            recs[g["id"]] = g
+    rows = json.loads((pack_gate.STAGING / "proposed" / fg.SETUP65).read_text(encoding="utf-8"))
+    bad = [(r["club"], r["ground"], _cap_for(recs[r["ground"]], 1965), r["capacity"]) for r in rows
+           if _cap_for(recs[r["ground"]], 1965) != r["capacity"]]
+    assert not bad, bad

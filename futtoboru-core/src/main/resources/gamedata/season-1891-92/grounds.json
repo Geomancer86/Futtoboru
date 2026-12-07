@@ -7,7 +7,18 @@
       "https://en.wikipedia.org/wiki/Clyde_F.C."
     ],
     "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "gigg-lane",
@@ -17,7 +28,18 @@
       "https://en.wikipedia.org/wiki/Bury_F.C."
     ],
     "notes": "Capacity about 35,000 before the 1990s rebuild, not for 1888-92. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "paradise-ground-middlesbrough",

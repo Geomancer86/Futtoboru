@@ -147,7 +147,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return era().friendly(date, homeCountry);
         }
         String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
-        return era().scoped(date, scope[0], competition, scope[1]);
+        // CONT-12: the competition's own rule block (no substitutes in UEFA cups 1965-66) holds over the events
+        return com.rndmodgames.futtoboru.engine.era.CompetitionRules.apply(
+                era().scoped(date, scope[0], competition, scope[1]), competition, date);
     }
 
     /** Season (starting year) of a kick-off: seasons start in July. */
@@ -202,6 +204,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss, bare), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
+        live.autoSubs(Team.HOME, Team.AWAY); // TAC65-10: a booked man taken off under ANY, logged
         while (!live.finished()) {
             live.tick();
         }
@@ -221,6 +224,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
+        live.autoSubs(Team.HOME, Team.AWAY); // TAC65-10: a booked man taken off under ANY, logged
         return new WatchedMatch(live,
                 () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng, bare));
     }

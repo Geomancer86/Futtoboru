@@ -160,6 +160,31 @@ class SubstituteMenuEcsTests {
     }
 
     @Test
+    void aEuropeanTieIn1965RefusesEvenTheInjuredMan() {
+        // CONT-12: the competition's own rule (no substitutes in UEFA cups 1965-66) reaches the ECS laws
+        LocalDate day = LocalDate.of(1965, 10, 20);
+        RulesProfile tie = RulesProfile.fromEra(com.rndmodgames.futtoboru.engine.era.CompetitionRules.apply(
+                ERA.scoped(day, null, "european-cup", null), "european-cup", day), 1965);
+        assertFalse(tie.substitutesAllowed());
+        EcsMatchEngine.Live live = start(tie, oneMan());
+        playTo(live, ORDER_AT);
+        carryOff(live.world(), HURT_SLOT);
+        SubstituteMenu.State st = state(live);
+        assertFalse(st.open(), "no substitute in the tie");
+        assertEquals(Refusal.NO_SUBSTITUTES, st.why());
+        assertNull(SubstituteMenu.send(live, Team.HOME, HURT_SLOT, 0), "nothing can be sent");
+        while (!live.finished()) {
+            live.tick();
+        }
+        MatchEventLog log = live.events();
+        for (int i = 0; i < log.size(); i++) {
+            assertFalse(log.type(i) == MatchEventType.SUBSTITUTION, "nobody comes on in the tie");
+        }
+        // the domestic match of the same week keeps the injury substitute
+        assertTrue(league(day).substitutesAllowed());
+    }
+
+    @Test
     void theButtonsCheckIsTheEnginesCheck() {
         RulesProfile injuries = league(LocalDate.of(1965, 9, 4));
         assertNull(SubstitutionSystem.check(injuries, true, true, 0, true, false));

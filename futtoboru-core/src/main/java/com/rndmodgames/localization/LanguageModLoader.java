@@ -331,6 +331,15 @@ public class LanguageModLoader {
 	    return value.replace("???", "");
 	}
 
+	/** TAC65-11: true when the loaded language (or its fallbacks) has a value for {@code key}; logs nothing. */
+	public static boolean hasValue(String key) {
+	    if (baseBundle == null && activePack == null) {
+	        String value = fallback().getProperty(key);
+	        return value != null && !value.isEmpty();
+	    }
+	    return lookup(key) != null;
+	}
+
 	private static String lookup(String key) {
 	    LanguagePack pack = activePack;
 	    if (pack != null) {

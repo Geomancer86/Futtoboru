@@ -1,0 +1,956 @@
+[
+  {
+    "id": "albion-rovers-ground-1965",
+    "name": "Albion Rovers ground",
+    "capacity": 18500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for albion-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "alloa-athletic-ground-1965",
+    "name": "Alloa Athletic ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for alloa-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "altrincham-ground",
+    "name": "Altrincham ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cheshire_Senior_Cup"
+    ],
+    "notes": "START-89: generated ground for altrincham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "arbroath-ground-1965",
+    "name": "Arbroath ground",
+    "capacity": 15500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for arbroath 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "ayr-united-ground-1965",
+    "name": "Ayr United ground",
+    "capacity": 26000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for ayr-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "barnet-1965-ground",
+    "name": "Barnet ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for barnet-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "bath-city-1965-ground",
+    "name": "Bath City ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for bath-city-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "bedford-town-ground",
+    "name": "Bedford Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for bedford-town 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "berwick-rangers-ground-1965",
+    "name": "Berwick Rangers ground",
+    "capacity": 9000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for berwick-rangers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "bootham-crescent-york",
+    "name": "Bootham Crescent",
+    "description": "York City's home for 88 years, officially opened on 31 August 1932 and left in 2021.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/York_City_F.C."
+    ],
+    "notes": "R-329: no capacity printed; no coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1932,
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "brechin-city-ground-1965",
+    "name": "Brechin City ground",
+    "capacity": 9000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for brechin-city 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "brisbane-road",
+    "name": "Brisbane Road",
+    "description": "Leyton Orient's ground in Leyton, home since 1937; completed as a four-sided ground before 2007-08.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+    ],
+    "notes": "R-329: capacity 9,271; no opening year printed. Earlier grounds Glyn Road 1884-96, Millfields Road to 1930, Lea Bridge Road 1930-37; no coordinates read.",
+    "capacity": 9271,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "brunton-park",
+    "name": "Brunton Park",
+    "opened": 1909,
+    "description": "Carlisle United's ground since 2 September 1909 (opened with a match v Newcastle United), after the Duke of Devonshire evicted the club from Devonshire Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park",
+      "https://en.wikipedia.org/wiki/Carlisle_United_F.C."
+    ],
+    "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "burton-albion-1965-ground",
+    "name": "Burton Albion ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for burton-albion-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "carrow-road",
+    "name": "Carrow Road",
+    "opened": 1935,
+    "description": "Norwich City's ground since 1935, purpose-built by the club in 82 days and opened on 31 August 1935 (Second Division v West Ham United).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carrow_Road"
+    ],
+    "notes": "R-786: infobox Opened 1935, tenant Norwich City (1935-present); capacity not read. Unverified. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "celtic-park-1892",
+    "name": "Celtic Park (new)",
+    "opened": 1892,
+    "capacity": 40000,
+    "ownedByClub": false,
+    "description": "Celtic's second ground at Janefield Street, Parkhead, a disused brickyard about 200 yards from the first, opened 20 August 1892 against Renton and nicknamed Paradise. The first terracing held about 40,000; a pavilion and seated stand stood on the north side with running and cycling tracks round the pitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "colchester-united-ground-1965",
+    "name": "Colchester United ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for colchester-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "corby-town-1965-ground",
+    "name": "Corby Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for corby-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "corinthian-casuals-1965-ground",
+    "name": "Corinthian-Casuals ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for corinthian-casuals-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "crook-town-1965-ground",
+    "name": "Crook Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for crook-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "dartford-1965-ground",
+    "name": "Dartford ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for dartford-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "dens-park",
+    "name": "Dens Park",
+    "opened": 1899,
+    "description": "Dundee's ground since 1899, when the club moved from Carolina Port; hosted Scotland v Wales in March 1904 and March 1908.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dens_Park",
+      "https://en.wikipedia.org/wiki/Dundee_F.C."
+    ],
+    "notes": "R-77: no exact opening date, first match or early capacity on the pages. Dundee's first League game was 12 Aug 1893 at West Craigie Park (3-3 v Rangers); the early home was Carolina Port (not staged). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 26500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "east-end-park",
+    "name": "East End Park",
+    "description": "Dunfermline Athletic's ground from 1885 (the first pitch slightly west of today's stadium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "east-fife-ground-1965",
+    "name": "East Fife ground",
+    "capacity": 31500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for east-fife 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "easter-road",
+    "name": "Easter Road",
+    "opened": 1893,
+    "description": "Hibernian's ground in Leith/Easter Road, first used for a friendly against Clyde on 4 February 1893 and the League's venue when Hibs joined that year; before it the club had Hibernian Park (from 1880) and Drum Park (1892).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Easter_Road"
+    ],
+    "notes": "R-77: in 1902 Hibs considered moving to Aberdeen; in 1909 work began on a Piershill ground but a North British Railway court order let a railway be built over it. A 25-year lease came only in 1922; the 1924 rebuild raised capacity to 45,000. The page does not mention Powderhall as a former Hibs ground. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "elgin-city-fc-ground",
+    "name": "Elgin City ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+    ],
+    "notes": "START-89: generated ground for elgin-city-fc 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "field-mill-mansfield",
+    "name": "Field Mill",
+    "description": "Mansfield Town's ground since 1919 (now the One Call Stadium, renamed in 2012; capacity 10,022 today).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-116: opening date and the 1930s capacity are not on the page read; no rent or coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "fir-park",
+    "name": "Fir Park",
+    "opened": 1895,
+    "description": "Motherwell's ground on Lord Hamilton of Dalzell's estate, laid out in a wood; earlier grounds Roman Road and Dalziel Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fir_Park",
+      "https://en.wikipedia.org/wiki/Motherwell_F.C."
+    ],
+    "notes": "R-77: opened 1895 on the stadium page, but the page also says the move was in 1896 and the club page says 'up until 1895'; 1895 used. Capacity about 35,000 before 1977 (record 35,632, a 1951-52 Scottish Cup replay v Rangers). Lord Hamilton's racing colours, claret and amber, became the club's in 1913 (replacing blue). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "fleetwood-1965-ground",
+    "name": "Fleetwood ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for fleetwood-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "folkestone-town-1965-ground",
+    "name": "Folkestone Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for folkestone-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "forfar-athletic-ground-1965",
+    "name": "Forfar Athletic ground",
+    "capacity": 8000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for forfar-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "fraserburgh-1965-ground",
+    "name": "Fraserburgh ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "START-89: generated ground for fraserburgh-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gala-fairydean-rovers-ground",
+    "name": "Gala Fairydean Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "START-89: generated ground for gala-fairydean-rovers 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gateshead-1965-ground",
+    "name": "Gateshead ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for gateshead-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "glasgow-university-1965-ground",
+    "name": "Glasgow University ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "START-89: generated ground for glasgow-university-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "grantham-1965-ground",
+    "name": "Grantham ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for grantham-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gravesend-and-northfleet-1965-ground",
+    "name": "Gravesend & Northfleet ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for gravesend-and-northfleet-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "greenock-morton-ground-1965",
+    "name": "Greenock Morton ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for greenock-morton 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "guildford-city-1965-ground",
+    "name": "Guildford City ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for guildford-city-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "hamilton-academical-ground-1965",
+    "name": "Hamilton Academical ground",
+    "capacity": 7500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for hamilton-academical 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "hendon-1965-ground",
+    "name": "Hendon ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for hendon-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "hereford-united-ground",
+    "name": "Hereford United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "START-89: generated ground for hereford-united 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "ibrox-park-1899",
+    "name": "Ibrox Park (second)",
+    "opened": 1899,
+    "capacity": 40000,
+    "description": "Rangers' second Ibrox, beside the first, opened 30 December 1899 with a 3-1 win over Hearts; about 40,000 at opening, wooden terracing took it to 75,000 before the stand collapse of 5 April 1902. Leitch's earth-banked rebuild reached 63,000 by 1910.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "inverness-caledonian-ground",
+    "name": "Inverness Caledonian ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
+    ],
+    "notes": "START-89: generated ground for inverness-caledonian 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "kidderminster-harriers-1965-ground",
+    "name": "Kidderminster Harriers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for kidderminster-harriers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "leytonstone-1965-ground",
+    "name": "Leytonstone ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for leytonstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "merthyr-tydfil-1965-ground",
+    "name": "Merthyr Tydfil ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for merthyr-tydfil-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "north-end-park-cowdenbeath",
+    "name": "North End Park (Cowdenbeath)",
+    "description": "Cowdenbeath's ground from 1888 until Central Park in 1917.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "oxford-united-ground-1965",
+    "name": "Oxford United ground",
+    "capacity": 18000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for oxford-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "partick-thistle-ground-1965",
+    "name": "Partick Thistle ground",
+    "capacity": 30500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "peebles-rovers-1965-ground",
+    "name": "Peebles Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "START-89: generated ground for peebles-rovers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "peterborough-united-ground-1965",
+    "name": "Peterborough United ground",
+    "capacity": 18000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for peterborough-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "plainmoor",
+    "name": "Plainmoor",
+    "opened": 1921,
+    "description": "Torquay United's ground in Torquay, in use since 1921 (shared earlier with Torquay Athletic RFC); a wooden grandstand from Buckfastleigh racecourse was put up for the club's first League season in 1927.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor",
+      "https://en.wikipedia.org/wiki/Torquay_United_F.C."
+    ],
+    "notes": "R-111: capacity 6,200 at present (about 3,000 seated); record 21,908 (Huddersfield Town, FA Cup fourth round, 29 January 1955). The 1920s capacity and rent are not on the pages; the land is owned by the local council (undated). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "portman-road",
+    "name": "Portman Road",
+    "description": "Ipswich's ground since 1884; goal nets used here from 1890.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Portman_Road"
+    ],
+    "notes": "Capacity then not given. R-23: Ipswich moved there in 1884 from Broomhill Park. The land belongs to the borough council; no 1880s-90s landlord, capacity or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1884,
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "queen-of-the-south-ground-1965",
+    "name": "Queen of the South ground",
+    "capacity": 32000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for queen-of-the-south 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "raith-rovers-ground-1965",
+    "name": "Raith Rovers ground",
+    "capacity": 17500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for raith-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "recreation-ground-aldershot",
+    "name": "Recreation Ground (Aldershot)",
+    "description": "Home of Aldershot F.C. throughout its Football League years (1932-92), later shared with Aldershot Town.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aldershot_F.C."
+    ],
+    "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "romford-1965-ground",
+    "name": "Romford ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for romford-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "ross-county-ground",
+    "name": "Ross County ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ross_County_F.C."
+    ],
+    "notes": "START-89: generated ground for ross-county 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "scarborough-1965-ground",
+    "name": "Scarborough ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for scarborough-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "scunthorpe-united-ground-1965",
+    "name": "Scunthorpe & Lindsey United ground",
+    "capacity": 28500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for scunthorpe-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "sealand-road",
+    "name": "Sealand Road",
+    "description": "Chester's ground from 1906 to 1991, known as 'The Stadium'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "R-116: the page gives no opening date, capacity or rent for Sealand Road (the 6,500 capacity on the page is the later Deva Stadium); no coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "selkirk-1965-ground",
+    "name": "Selkirk ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "START-89: generated ground for selkirk-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "south-liverpool-1965-ground",
+    "name": "South Liverpool ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for south-liverpool-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "south-shields-1965-ground",
+    "name": "South Shields ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for south-shields-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "southend-stadium",
+    "name": "Southend Stadium",
+    "opened": 1933,
+    "description": "Southend Stadium (Southchurch Road): opened 15 April 1933, closed 26 December 1985; home ground of Southend United F.C. between 1934 and 1955.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "st-johnstone-ground-1965",
+    "name": "St Johnstone ground",
+    "capacity": 18500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stenhousemuir-ground-1965",
+    "name": "Stenhousemuir ground",
+    "capacity": 8000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stenhousemuir 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stirling-albion-fc-ground-1965",
+    "name": "Stirling Albion ground",
+    "capacity": 17500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stirling-albion-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stranraer-fc-ground-1965",
+    "name": "Stranraer ground",
+    "capacity": 8500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stranraer-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "tannadice-park",
+    "name": "Tannadice Park",
+    "opened": 1909,
+    "capacity": 10000,
+    "description": "Formerly Clepington Park (used from the 1870s; Dundee East End 1882-83 and later Johnstone Wanderers, who enclosed it in 1891 and held the first League match there on 25 Aug 1894 as Dundee Wanderers), renamed Tannadice Park by Dundee Hibernian in 1909; first match 18 August 1909 v Hibernian, about 7,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tannadice_Park"
+    ],
+    "notes": "R-77: Hibs outbid Wanderers' rent; Wanderers stripped the stand, changing rooms, fencing and goalposts before leaving. Original capacity around 10,000; 15,000 for a Qualifying Cup tie v Forfar Athletic on 1 Nov 1913.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "wealdstone-1965-ground",
+    "name": "Wealdstone ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for wealdstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wellingborough-town-1965-ground",
+    "name": "Wellingborough Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for wellingborough-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "weymouth-1965-ground",
+    "name": "Weymouth ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for weymouth-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wigan-athletic-ground",
+    "name": "Wigan Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Athletic_F.C."
+    ],
+    "notes": "START-89: generated ground for wigan-athletic 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wimbledon-1965-ground",
+    "name": "Wimbledon ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for wimbledon-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wisbech-town-1965-ground",
+    "name": "Wisbech Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for wisbech-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "workington-ground-1965",
+    "name": "Workington ground",
+    "capacity": 29500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for workington 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "wycombe-wanderers-1965-ground",
+    "name": "Wycombe Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for wycombe-wanderers-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "yeovil-town-1965-ground",
+    "name": "Yeovil Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for yeovil-town-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  }
+]

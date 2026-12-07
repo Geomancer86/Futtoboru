@@ -107,10 +107,18 @@ public final class TacticCatalogue {
         }
     }
 
-    /** One setting: its steps in catalogue order and the default. */
-    public record Setting(String id, String group, String labelKey, String defaultId, List<Step> steps) {
+    /**
+     * One setting: its steps in catalogue order and the default; {@code fromSeason} (TAC65-11, null: always) is the
+     * first season the sheet shows it (the full-backs' overlap, 1958).
+     */
+    public record Setting(String id, String group, String labelKey, String defaultId, List<Step> steps,
+            Integer fromSeason) {
         public Setting {
             steps = List.copyOf(steps);
+        }
+
+        public Setting(String id, String group, String labelKey, String defaultId, List<Step> steps) {
+            this(id, group, labelKey, defaultId, steps, null);
         }
 
         /** @return the step with this id, or null */
@@ -304,7 +312,7 @@ public final class TacticCatalogue {
                 steps.add(step(sid, p, knobs));
             }
             Setting setting = new Setting(sid, s.getString("group"), s.getString("labelKey"), s.getString("default"),
-                    steps);
+                    steps, s.has("fromSeason") && !s.get("fromSeason").isNull() ? s.getInt("fromSeason") : null);
             if (setting.defaultStep() == null) {
                 throw new IllegalArgumentException("tactics/options.json: " + sid + ": default is not a step");
             }

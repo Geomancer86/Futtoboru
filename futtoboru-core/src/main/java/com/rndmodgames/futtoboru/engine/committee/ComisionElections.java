@@ -267,7 +267,7 @@ public final class ComisionElections {
     private static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
             boolean urgent) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.JOB);
         m.setMessageType(type);
         m.setPriority(urgent ? MessagePriority.URGENT : MessagePriority.NORMAL);

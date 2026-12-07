@@ -19,7 +19,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Baseball_Ground"
     ],
-    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read."
+    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 26500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "burnden-park",
@@ -33,7 +44,18 @@
       "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
     ],
     "notes": "R-80: completed August 1895 in the text; infobox date 11 September 1895 (conflict, 1895 used). Opened by a benefit match v Preston; first League match v Everton drew 15,000. Land leased at 130 pounds a year, yet the infobox calls the club the owner (conflict left: ownedByClub false from the lease). No capacity for the period given (the 70,000 on the page is the later maximum). Record 69,912 (18 February 1933) is later. Coordinates 53.5689, -2.4161. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "celtic-ground",

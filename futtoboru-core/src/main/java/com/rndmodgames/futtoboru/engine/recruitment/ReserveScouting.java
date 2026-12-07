@@ -154,7 +154,7 @@ public final class ReserveScouting {
             judges.add(LanguageModLoader.getValue("trial_judge_trainer"));
         }
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(Trials.MSG_TRIAL);
         m.setPriority(MessagePriority.NORMAL);

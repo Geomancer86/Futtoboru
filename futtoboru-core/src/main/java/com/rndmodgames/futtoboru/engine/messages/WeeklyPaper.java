@@ -208,7 +208,9 @@ public final class WeeklyPaper {
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
                 "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_new_clubs", "paper_abroad", "paper_abroad_row",
-                "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
+                "paper_abroad_sim", "paper_abroad_champions", "paper_abroad_cont_row", "paper_abroad_cont_champions",
+                "cont_round_preliminary", "cont_round_first", "cont_round_quarter-final", "cont_round_semi-final",
+                "cont_round_final", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
                 "scotpro2_paper_signed", "scotpro2_paper_kept", "marron_paper_hint", "marron_paper_verdict_fine",
@@ -1312,12 +1314,15 @@ public final class WeeklyPaper {
      */
     private void abroad(StringBuilder out, LocalDate from) {
         List<String> leagues = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.running(game);
-        if (leagues.isEmpty()) {
-            return;
-        }
         long seed = game.getSeed() == null ? 0L : game.getSeed();
-        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
-                key -> t(key));
+        List<String> lines = new ArrayList<>();
+        if (!leagues.isEmpty()) {
+            lines.addAll(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
+                    key -> t(key)));
+        }
+        // CONT-11: the notable continental results settled abroad in the background
+        lines.addAll(com.rndmodgames.futtoboru.engine.cup.ContinentalBackground.weekLines(game, from, monday,
+                key -> t(key)));
         if (lines.isEmpty()) {
             return;
         }

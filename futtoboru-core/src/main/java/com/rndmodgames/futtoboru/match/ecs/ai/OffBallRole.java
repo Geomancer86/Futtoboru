@@ -223,7 +223,13 @@ final class OffBallRole {
         double tx = ax;
         double ty = ay;
         Position.Line line = tc.slot(slot).position().getLine();
-        if (line == Position.Line.BACK || line == Position.Line.HALF) {
+        Shape.Anchors anchors = tc.anchors();
+        Shape.Duty slotDuty = anchors == null ? null : anchors.duty(slot);
+        if (slotDuty != null && slotDuty.sweeps()) {
+            sweep(i, tc); // TAC65-06: the libero takes no man; he covers behind the line
+            tx = c.ax;
+            ty = c.ay;
+        } else if (line == Position.Line.BACK || line == Position.Line.HALF) {
             int mark = -1;
             double md = p.markRadiusM;
             for (int j = 0; j < c.cached; j++) {
@@ -254,20 +260,34 @@ final class OffBallRole {
                     duty = -1;
                 }
             }
+            boolean stopper = slotDuty != null && slotDuty.marksTight();
+            if (stopper) {
+                dutyRadius *= p.brains.sweeper().stopperRadiusGain(); // TAC65-06: a stopper follows his man further
+            }
             if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= dutyRadius) {
                 mark = duty; // B-08: his duty man, followed while he stays within the duty radius of the anchor
-                weight = p.dutyWeight;
+                weight = stopper ? p.brains.sweeper().stopperWeight() : p.dutyWeight; // TAC65-06: and tighter
                 c.brain[i].roleTarget = duty;
             } else if (p.roleHolds) {
                 mark = keepMark(i, mark, md, ax, ay);
             }
             if (mark >= 0) {
                 double gx = -tc.attackSign * c.hl;
-                double ux = gx - pc.x(mark);
-                double uy = -pc.y(mark);
+                double manX = pc.x(mark);
+                double manY = pc.y(mark);
+                double goalSide = p.markGoalSideM;
+                if (stopper && mark == duty) {
+                    // TAC65-06: a stopper goes with his man's run (where he will be) and a step deeper
+                    double lead = p.throughLeadS * p.brains.sweeper().stopperLeadShare();
+                    manX = c.clampX(manX + pc.vx(mark) * lead);
+                    manY = c.clampY(manY + pc.vy(mark) * lead);
+                    goalSide = p.brains.sweeper().stopperGoalSideM();
+                }
+                double ux = gx - manX;
+                double uy = -manY;
                 double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
-                double mx = pc.x(mark) + ux / n * p.markGoalSideM;
-                double my = pc.y(mark) + uy / n * p.markGoalSideM;
+                double mx = manX + ux / n * goalSide;
+                double my = manY + uy / n * goalSide;
                 double w = AiGeometry.clamp01(weight
                         * (1 + p.markingWeightGain * (c.skill[i].marking - 0.5))); // B-14: marking
                 tx = ax + (mx - ax) * w;
@@ -308,6 +328,60 @@ final class OffBallRole {
         boolean danger = tc.attackSign * pc.ballX < -c.hl + 35;
         double recover = p.positioningRecoverM * (1.5 - c.skill[i].positioning); // B-14: positioning
         c.go(i, tx, ty, (far > recover || danger) && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+    }
+
+    /**
+     * TAC65-06: the libero's spot when the other side has the ball (into {@link AiContext#ax}, {@link AiContext#ay},
+     * from his anchor already there): no deeper than his anchor, {@code behindM} goal-side of his deepest team-mate in
+     * the back line and {@code goalSideM} goal-side of the deepest opposing outfielder (as he sees them), slid
+     * {@code ballPull} of the way across toward that man. He reads a run: when an opponent runs at his goal faster than
+     * a through ball's runner ({@code throughMinSpeedMps}), he goes toward the spot a through ball to the deepest such
+     * man would be played to (brains.json {@code markingSweeper}). No draws.
+     */
+    private void sweep(int i, TeamTacticsComponent tc) {
+        PerceptionComponent pc = c.perception[i];
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.SweeperKnobs k = p.brains.sweeper();
+        int t = c.side[i];
+        int s = tc.attackSign;
+        double x = s * c.ax; // his own frame: his goal at -hl
+        double deepest = Double.POSITIVE_INFINITY;
+        double deepY = pc.ballY;
+        int runner = -1;
+        double runnerX = Double.POSITIVE_INFINITY;
+        for (int j = 0; j < c.cached; j++) {
+            if (j == i || !c.onField(j) || c.athlete[j].isKeeper()) {
+                continue;
+            }
+            double xj = s * pc.x(j);
+            if (c.side[j] == t) {
+                int sj = tc.slotOf[c.body[j].slot];
+                if (sj != TeamTacticsComponent.NO_SLOT && c.lineOf(t, sj) == Position.Line.BACK) {
+                    x = Math.min(x, xj - k.behindM());
+                }
+            } else {
+                x = Math.min(x, xj - k.goalSideM());
+                if (xj < deepest) {
+                    deepest = xj;
+                    deepY = pc.y(j);
+                }
+                // a man running at his goal, the deepest of them: the one a through ball looks for
+                if (-s * pc.vx(j) > p.throughMinSpeedMps && xj < runnerX) {
+                    runnerX = xj;
+                    runner = j;
+                }
+            }
+        }
+        double y = c.ay + (deepY - c.ay) * k.ballPull();
+        if (runner >= 0) {
+            // he reads the run: to the spot a through ball would be played to, ahead of the runner
+            double lx = s * (pc.x(runner) + pc.vx(runner) * p.throughLeadS);
+            x = Math.min(x, lx);
+            double ly = pc.y(runner) + pc.vy(runner) * p.throughLeadS;
+            y = c.ay + (ly - c.ay) * k.ballPull();
+        }
+        x = Math.max(x, -c.hl + 3);
+        c.ax = s * x;
+        c.ay = c.clampY(y);
     }
 
     /**
@@ -391,6 +465,10 @@ final class OffBallRole {
             double shift = line == Position.Line.BACK ? k[BrainProfiles.K_SHIFT_BACKS]
                     : (line == Position.Line.HALF ? k[BrainProfiles.K_SHIFT_HALVES] : k[BrainProfiles.K_SHIFT_FORWARDS]);
             x = baseX + shift * bxT - k[BrainProfiles.K_DROP];
+            if (anchors != null && anchors.hasSweeper()
+                    && (line == Position.Line.BACK || line == Position.Line.HALF)) {
+                x -= p.brains.sweeper().blockDropM(); // TAC65-06: the bolt sits deep
+            }
         }
         if (line != Position.Line.GOAL) {
             // B-17: the line height ordered ("backs up to halfway" / "stay home") and the captain's stance

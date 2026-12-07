@@ -106,6 +106,42 @@ class SubstituteButtonLayoutTest extends BaseTest {
     }
 
     @Test
+    void aCompetitionWithoutSubstitutesGreysTheButtonWithItsWhy() {
+        // CONT-12: a European tie of 1965-66 names no bench; the button shows greyed with the competition's why
+        String line = com.rndmodgames.futtoboru.engine.era.CompetitionRules.substituteWhy("european-cup",
+                LocalDate.of(1965, 10, 20));
+        assertTrue(line != null && !line.contains("cont12_"), "the competition's why: " + line);
+        SubstituteMenu.State st = SubstituteMenu.competition(SubstituteMenu.HIDDEN, line);
+        assertTrue(st.shown());
+        assertFalse(st.open());
+        assertEquals(SubstituteMenu.HIDDEN, SubstituteMenu.competition(SubstituteMenu.HIDDEN, null),
+                "a domestic match without a bench keeps no button");
+        for (float[] size : SIZES) {
+            String where = (int) size[0] + "x" + (int) size[1];
+            Stage stage = stage(size);
+            try {
+                VisTable column = new VisTable();
+                column.pad(UiTheme.space("sm"));
+                SubstitutePanel panel = new SubstitutePanel("ticker.ink", "ticker.ink.soft", null);
+                column.add(panel).growX().row();
+                column.setSize(UiTheme.size("ticker.w"), stage.getHeight());
+                stage.addActor(column);
+                panel.refresh(st, null);
+                settle(stage, column);
+                assertTrue(panel.isVisible(), where);
+                assertTrue(panel.button().isDisabled(), where + ": greyed");
+                assertEquals(line, String.valueOf(panel.why().getText()), where + ": the competition's why");
+                inside(column, panel.why(), where + " why");
+                assertTrue(panel.why().getHeight() >= panel.why().getPrefHeight() - EPS, where + ": why wrapped");
+                panel.setPicking(true);
+                assertFalse(panel.picking(), where + ": opens nothing");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
     void theButtonIsHiddenGreyedOrOpenAsTheLawsSay() {
         for (String key : new String[] { "watch_sub_button", "watch_sub_send", "watch_sub_why_not_injured",
                 "watch_sub_waiting", "watch_sub_off", "watch_sub_on", "watch_sub_cancel" }) {
