@@ -209,6 +209,17 @@
     "notes": "START-89: generated ground for burton-albion-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "cambridge-united-ground",
+    "name": "Abbey Stadium",
+    "description": "Cambridge United's ground on Newmarket Road, used since 1932.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "PROMO-CAMB-HER: opening match a friendly v Cambridge University Press on 31 August 1932 (Wikipedia). No 1960s capacity printed (modern figures 7,953 infobox, 8,127 stadium section; see abbey-stadium-cambridge), so no capacity here: the builder gives the placeholder band (D30, D67). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1932,
+    "capacity": 3000
+  },
+  {
     "id": "carrow-road",
     "name": "Carrow Road",
     "opened": 1935,
@@ -579,12 +590,13 @@
   },
   {
     "id": "hereford-united-ground",
-    "name": "Hereford United ground",
-    "capacity": 3000,
+    "name": "Edgar Street",
+    "description": "Hereford United's ground throughout its history.",
     "sources": [
       "https://en.wikipedia.org/wiki/Hereford_United_F.C."
     ],
-    "notes": "START-89: generated ground for hereford-united 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "PROMO-CAMB-HER: Edgar Street, played at throughout (Wikipedia; no opening year printed). No 1960s capacity printed (modern infobox 5,250; see edgar-street-hereford), so no capacity here: the builder gives the placeholder band (D30, D67). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
   },
   {
     "id": "ibrox-park-1899",
@@ -796,15 +808,6 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "START-89: generated ground for nl65-braintree 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "nl65-bridgwater-ground",
-    "name": "Bridgwater Amateurs ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "START-89: generated ground for nl65-bridgwater 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "nl65-bridlington-ground",

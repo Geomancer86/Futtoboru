@@ -59,4 +59,4 @@ def test_the_pack_holds_the_field():
     assert ed["format"]["qualifyingDays"] == fq.QUALIFYING_DAYS
     squads = {s["club"]: s for s in json.loads((PACK / "seasons/1965-66/squads.json").read_text(encoding="utf-8"))}
     gen = [c for c in ed["participants"] if c.startswith("nl65-")]
-    assert len(gen) == 128 and all(len(squads[c]["players"]) >= 11 and squads[c].get("ground") for c in gen)
+    assert len(gen) == 127 and "cambridge-united" in ed["participants"] and all(len(squads[c]["players"]) >= 11 and squads[c].get("ground") for c in gen)

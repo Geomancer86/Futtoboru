@@ -3,7 +3,7 @@
     860000,
     869999
   ],
-  "next": 867341,
+  "next": 867355,
   "ids": {
     "continent": {},
     "country": {},
@@ -199,7 +199,8 @@
       "nl65-witney": 865673,
       "nl65-woking": 865674,
       "nl65-worksop": 865675,
-      "nl65-worthing": 865676
+      "nl65-worthing": 865676,
+      "cambridge-united": 867341
     },
     "ground": {
       "albion-rovers-ground-1965": 860073,
@@ -412,7 +413,8 @@
       "nl65-witney-ground": 865801,
       "nl65-woking-ground": 865802,
       "nl65-worksop-ground": 865803,
-      "nl65-worthing-ground": 865804
+      "nl65-worthing-ground": 865804,
+      "cambridge-united-ground": 867342
     },
     "person": {
       "aaron-king-1907": 860153,
@@ -7343,7 +7345,19 @@
       "fred-clish-1944": 867337,
       "clint-brown-1946": 867338,
       "roy-greener-1936": 867339,
-      "john-neale-1939": 867340
+      "john-neale-1939": 867340,
+      "ronnie-glover-1939": 867343,
+      "ron-skeels-1939": 867344,
+      "peter-hancock-1939": 867345,
+      "ralph-parsons-1942": 867346,
+      "peter-grummett-1944": 867347,
+      "dennis-bonetti-1940": 867348,
+      "gerry-matthewson-1937": 867349,
+      "eddie-conmy-1933": 867350,
+      "mike-fisher-1946": 867351,
+      "maurice-lea-1944": 867352,
+      "bobby-thompson-1941": 867353,
+      "mark-stokes-1933": 867354
     },
     "region": {},
     "season": {
@@ -7732,6 +7746,7 @@
       "brian-stainwright-1947",
       "brian-storey-1935",
       "brian-storey-moore-1941",
+      "brian-tambling-1940",
       "brian-thomas-1946",
       "brian-thwaites-1944",
       "brian-turnbull-1941",
@@ -7780,6 +7795,7 @@
       "cliff-edwards-1936",
       "cliff-keeble-1934",
       "cliff-kettleborough-1934",
+      "clint-brown-1946",
       "colin-allen-1937",
       "colin-brown-1939",
       "colin-charlton-1935",
@@ -7819,6 +7835,7 @@
       "dave-atyeo-1934",
       "dave-baker-1940",
       "dave-bates-1945",
+      "dave-bentley-1945",
       "dave-bowen-1925",
       "dave-callaghan-1942",
       "dave-charnley-1938",
@@ -7834,6 +7851,7 @@
       "dave-husband-1946",
       "dave-lawton-1944",
       "dave-lea-1945",
+      "dave-legg-1941",
       "dave-livermore-1942",
       "dave-long-1937",
       "dave-mcinally-1937",
@@ -8086,6 +8104,7 @@
       "frank-guthrie-1943",
       "frank-hazell-1945",
       "frank-hector-1944",
+      "frank-hudson-1933",
       "frank-hughes-1939",
       "frank-hunter-1940",
       "frank-hutchinson-1943",
@@ -8108,6 +8127,7 @@
       "frank-wagstaffe-1944",
       "fred-booth-1941",
       "fred-carter-1922",
+      "fred-clish-1944",
       "fred-deacon-1911",
       "fred-dobson-1941",
       "fred-ford-1924",
@@ -8188,6 +8208,7 @@
       "george-st-john-1939",
       "george-stobart-1935",
       "george-stuart-1938",
+      "georges-hudson-1939",
       "georges-schofield-1933",
       "georges-upton-1938",
       "gerry-angus-1938",
@@ -8547,6 +8568,7 @@
       "john-munro-1946",
       "john-myerscough-1934",
       "john-myerscough-1939",
+      "john-neale-1939",
       "john-newman-1935",
       "john-newton-1944",
       "john-ogley-1941",
@@ -8680,6 +8702,7 @@
       "leonard-walsh-1908",
       "les-blunstone-1932",
       "les-griffiths-1911",
+      "les-hickton-1941",
       "les-jenkins-1942",
       "les-keen-1941",
       "les-kinsey-1935",
@@ -8770,6 +8793,7 @@
       "mike-harvey-1943",
       "mike-jackson-1947",
       "mike-jenkins-1946",
+      "mike-jones-1941",
       "mike-jones-1947",
       "mike-keelan-1945",
       "mike-matthews-1935",
@@ -8848,6 +8872,7 @@
       "peter-birchenall-1942",
       "peter-boyce-1947",
       "peter-branfoot-1944",
+      "peter-brown-1941",
       "peter-brown-1944",
       "peter-cheesebrough-1937",
       "peter-clark-1940",
@@ -9044,6 +9069,7 @@
       "roy-else-1932",
       "roy-gauden-1945",
       "roy-gillies-1912",
+      "roy-greener-1936",
       "roy-hale-1936",
       "roy-hellawell-1937",
       "roy-hodgkinson-1935",
@@ -9317,6 +9343,12 @@
       "winston-pickering-1944",
       "winston-smethurst-1944",
       "wyn-page-1942"
+    ],
+    "ground": [
+      "nl65-bridgwater-ground"
+    ],
+    "club": [
+      "nl65-bridgwater"
     ]
   }
 }

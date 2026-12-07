@@ -106,8 +106,9 @@ class England1965PackTests {
         assertEquals(4, s.qualifyingRounds());
         List<String> fa = participants("fa-cup-1965-66");
         // FA-QUAL65: 124 -> 252, the 128 generated non-League clubs of the qualifying rounds joined the edition
-        assertEquals(252, fa.size(), "44 + 48 League clubs, 32 staged non-League clubs and 128 generated qualifiers");
-        assertEquals(128, fa.stream().filter(c -> c.startsWith("nl65-")).count());
+        assertEquals(252, fa.size(), "44 + 48 League clubs, 33 staged non-League clubs (Cambridge United enters at Q1) and 127 generated qualifiers");
+        assertEquals(127, fa.stream().filter(c -> c.startsWith("nl65-")).count());
+        assertTrue(fa.contains("cambridge-united"), "PROMO-CAMB-HER: the 1970 re-election pins Cambridge United by id");
         assertTrue(fa.contains("new-brompton"), "Gillingham is the League's new-brompton");
     }
 

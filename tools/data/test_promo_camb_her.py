@@ -15,10 +15,10 @@ def test_pinned_clubs_are_outsiders_that_can_apply():
     grounds = {g["id"]: g for g in _read("grounds.json")}
     squads = {s["club"]: s for s in _read("seasons/1965-66/squads.json")}
     ids = _read("ids.json")["ids"]
-    for club, ground in (("cambridge-united", "abbey-stadium-cambridge"), ("hereford-united", "hereford-united-ground")):
+    for club, ground in (("cambridge-united", "cambridge-united-ground"), ("hereford-united", "hereford-united-ground")):
         assert clubs[club]["sources"] and clubs[club]["country"] == "england"
         assert squads[club]["ground"] == ground and ground in grounds
         assert len(squads[club]["players"]) >= 11
         assert club in ids["club"] and ground in ids["ground"]
-    assert grounds["abbey-stadium-cambridge"]["name"] == "Abbey Stadium"
+    assert grounds["cambridge-united-ground"]["name"] == "Abbey Stadium"
     assert grounds["hereford-united-ground"]["name"] == "Edgar Street"

@@ -641,8 +641,13 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
     held = {e.get("id"): e for e in prev.get("editions") or []}
     for e in season_rec.get("editions") or []:
         old = held.get(e.get("id")) or {}
-        if set(e.get("participants") or []) < set(old.get("participants") or []):
+        new_ = list(e.get("participants") or [])
+        if set(new_) < set(old.get("participants") or []):
             e["participants"] = list(old["participants"])
+        elif old.get("participants") and set(old["participants"]) - set(new_):
+            # PROMO-CAMB-HER: staging gained a club the held field lacks (a non-League club the data needs): keep the held
+            # field and add it, instead of dropping the wider field
+            e["participants"] = list(old["participants"]) + [c for c in new_ if c not in old["participants"]]
     for pc in prev.get("countryCalendars") or []:
         for sc in season_rec.get("countryCalendars") or []:
             if sc.get("country") != pc.get("country"):
