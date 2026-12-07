@@ -10,6 +10,7 @@ import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.engine.finances.Amount;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
+import com.rndmodgames.futtoboru.engine.finances.ForeignMoney;
 import com.rndmodgames.futtoboru.engine.finances.FxRates;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.localization.GameFormat;
@@ -151,6 +152,24 @@ public final class TransferMoney {
         }
         Fee f = of(buyer, seller, pence, day);
         return Money.format(Amount.of(f.received(), f.seller()), day);
+    }
+
+    /** POL-07: the fee {@code buyer} offers as a pair, ours (the buyer's money) and theirs (the seller's); null in one money */
+    public static ForeignMoney buyerPair(Club buyer, Club seller, int pence, LocalDate day) {
+        if (!crossed(buyer, seller)) {
+            return null;
+        }
+        Fee f = of(buyer, seller, pence, day);
+        return ForeignMoney.of(Amount.of(f.original(), f.buyer()), Amount.of(f.received(), f.seller()), day);
+    }
+
+    /** POL-07: the same fee as the seller's pair, ours (the seller's money) and theirs (the buyer's); null in one money */
+    public static ForeignMoney sellerPair(Club buyer, Club seller, int pence, LocalDate day) {
+        if (!crossed(buyer, seller)) {
+            return null;
+        }
+        Fee f = of(buyer, seller, pence, day);
+        return ForeignMoney.of(Amount.of(f.received(), f.seller()), Amount.of(f.original(), f.buyer()), day);
     }
 
     /** TRF-18: {@code pence} offered by {@code buyer} as the buyer reads it: in its own money (the old pence text in one money) */

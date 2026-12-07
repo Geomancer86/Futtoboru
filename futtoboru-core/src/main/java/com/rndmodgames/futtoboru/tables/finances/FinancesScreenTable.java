@@ -216,6 +216,11 @@ public class FinancesScreenTable extends VisTable {
         sourceOfEconomy(tickets, club); // FILLER-MARK: where the season-ticket price comes from
         tickets.setWrap(true);
         this.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
+        // POL-07: the season's fees that crossed moneys, ours in normal type and theirs in small
+        VisTable fees = feesAcrossMoneys(club);
+        if (fees != null) {
+            this.add(fees).left().padLeft(gap).padRight(gap).row();
+        }
         // VH-4b: what illness, hurt and drink did to the books, in words (doctor's bills, fines, wages to men abed)
         String vices = vicesLine(club);
         if (vices != null) {
@@ -296,6 +301,57 @@ public class FinancesScreenTable extends VisTable {
             t.row();
             t.add(l).left();
         }
+    }
+
+    /**
+     * POL-07: this season's transfer fees that crossed moneys, one row each: who the other club was, our side of the
+     * fee in normal type and theirs after it in small type (as the fee passed, at the rate of its day). Null when
+     * there were none.
+     */
+    VisTable feesAcrossMoneys(Club club) {
+        if (club == null || club.getId() == null || currentGame == null) {
+            return null;
+        }
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        VisTable t = null;
+        for (com.rndmodgames.futtoboru.data.recruitment.Approach a : currentGame.getApproaches()) {
+            if (a == null || a.getFeeOriginal() == null || a.getFeeCurrency() == null
+                    || a.getFeeReceivedCurrency() == null || a.getFeeRate() == null
+                    || a.getFeeAgreed() == null || a.getFeeAgreed().isBefore(seasonStart)) {
+                continue;
+            }
+            boolean bought = club.getId().equals(a.getClub());
+            if (!bought && !club.getId().equals(a.getOwnClub())) {
+                continue;
+            }
+            Club other = currentGame.getClubById(bought ? a.getOwnClub() : a.getClub());
+            java.time.LocalDate day = a.getFeeAgreed().toLocalDate();
+            BigDecimal original = a.getFeeOriginal();
+            BigDecimal received = original.multiply(a.getFeeRate()).setScale(2, java.math.RoundingMode.HALF_UP);
+            com.rndmodgames.futtoboru.engine.finances.Amount paid = com.rndmodgames.futtoboru.engine.finances.Amount
+                    .of(original, a.getFeeCurrency());
+            com.rndmodgames.futtoboru.engine.finances.Amount got = com.rndmodgames.futtoboru.engine.finances.Amount
+                    .of(received, a.getFeeReceivedCurrency());
+            com.rndmodgames.futtoboru.engine.finances.ForeignMoney pair = bought
+                    ? com.rndmodgames.futtoboru.engine.finances.ForeignMoney.of(paid, got, day)
+                    : com.rndmodgames.futtoboru.engine.finances.ForeignMoney.of(got, paid, day);
+            if (pair == null) {
+                continue;
+            }
+            if (t == null) {
+                t = new VisTable(true);
+                VisLabel head = Cards.tinted(LanguageModLoader.getValue("pol07_finances_fees"), "text.secondary");
+                head.setName("finance-fees-head");
+                t.add(head).left().colspan(2).row();
+            }
+            VisLabel who = Cards.tinted(LanguageModLoader.format(
+                    bought ? "pol07_finances_fee_bought" : "pol07_finances_fee_sold",
+                    other != null ? other.getName() : ""), "text.secondary");
+            t.add(who).left().minWidth(UiTheme.size("col.xwide"));
+            t.add(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.of(pair.ours(), pair,
+                    UiTheme.size("col.xwide") * 2)).left().row();
+        }
+        return t;
     }
 
     /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
