@@ -163,6 +163,41 @@ def test_qualification_graph_fields(pack):
     assert "`fill` is a `LEAGUE_PLACE` edge's" in out
 
 
+def test_continental_entry_edges(pack):
+    """CONT-05: CHAMPION / RUNNER_UP / WINNER_OF / WITHDRAWAL edges validate, a continental id is a valid `to` and
+    `excludeIfIn`; each malformed edge is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q.update({"to": "cup-winners-cup", "excludeIfIn": ["european-cup"], "closed": True})
+    q["edges"] = [{"source": "CHAMPION", "competition": "football-league"},
+                  {"source": "RUNNER_UP", "pyramid": "england-fl", "level": 1, "fallback": "NEXT_PLACE"},
+                  {"source": "WINNER_OF", "competition": "european-cup"},
+                  {"source": "WITHDRAWAL", "clubs": ["kilmarnock"], "date": "1965-08-01"}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "CHAMPION"}, {"source": "RUNNER_UP", "pyramid": "england-fl"},
+                  {"source": "WINNER_OF"}, {"source": "WITHDRAWAL"}]
+    q["to"] = "no-such-cup"
+    write(pack, qualification=q)
+    out = errors(pack)
+    assert "a `CHAMPION` edge names exactly one of `competition` / `pyramid`" in out
+    assert "a `RUNNER_UP` edge on a pyramid needs `level`" in out
+    assert "a `WINNER_OF` edge needs `competition`" in out
+    assert "a `WITHDRAWAL` edge names `clubs` or a `competition`" in out
+    assert "unknown competition `no-such-cup`" in out
+
+
+def test_shipped_european_cup_1965_entry_rows():
+    """CONT-05: the 1965-66 European Cup and Cup Winners' Cup records; the CWC excludes EC entrants (one UEFA cup)."""
+    _, _, quals = _shipped()
+    ec = next(q for q in quals if q["to"] == "european-cup")
+    cwc = next(q for q in quals if q["to"] == "cup-winners-cup")
+    assert ec["from"] == cwc["from"] == "1965-66" and ec["closed"] and cwc["closed"]
+    assert [e["source"] for e in ec["edges"]] == ["HOLDER", "CHAMPION", "CHAMPION"]
+    assert {e.get("competition") for e in ec["edges"]} == {None, "football-league", "scottish-league"}
+    assert cwc["excludeIfIn"] == ["european-cup"]
+    assert all(e.get("fallback") == "RUNNER_UP" for e in cwc["edges"] if e["source"] == "CUP_WINNER")
+
+
 def test_shipped_fa_cup_graph_has_the_1927_holder_record():
     _, _, quals = _shipped()
     fa = [q for q in quals if q["to"] == "fa-cup"]

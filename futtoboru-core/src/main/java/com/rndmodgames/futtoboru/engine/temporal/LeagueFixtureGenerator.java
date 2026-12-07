@@ -40,6 +40,15 @@ public class LeagueFixtureGenerator {
         this.currentGame = game;
     }
     
+    /** CONT-08: the continental round windows to read (null = the loaded game data's). */
+    private com.rndmodgames.futtoboru.system.data.ContinentalCompetitions continentalData;
+
+    /** CONT-08: reads the continental round windows from {@code data} instead of the loaded game data (tests, tools). */
+    public LeagueFixtureGenerator withContinental(com.rndmodgames.futtoboru.system.data.ContinentalCompetitions data) {
+        this.continentalData = data;
+        return this;
+    }
+
     /**
      * Match ids come from the game's allocator (P2-4), read fresh in case the game was replaced
      */
@@ -267,6 +276,11 @@ public class LeagueFixtureGenerator {
             matchesAddedToClubs += 2;
         }
         
+        // CONT-08: an entrant's midweek league game leaves its continental cup's reserved weeks (none in 1888)
+        ContinentalCalendar.Reservations reserved = continentalData != null
+                ? ContinentalCalendar.reservations(game(), continentalData) : ContinentalCalendar.reservations(game());
+        ContinentalCalendar.avoid(game(), allMatches, reserved, league.getCountryDataId());
+
         Log.info(Log.ENGINE_SCHEDULING, "========================================");
         Log.info(Log.ENGINE_SCHEDULING, "MATCHES ADDED TO CLUBS:");
         Log.info(Log.ENGINE_SCHEDULING, "Matches added: " + matchesAddedToClubs + " references (2 per match)");

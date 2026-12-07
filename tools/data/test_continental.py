@@ -34,12 +34,12 @@ def organiser_errors(rec):
 
 def test_shipped_files_are_clean_and_listed():
     assert [f for f in shipped("pack.json")["files"] if f.startswith("continental/")] == [
-        "continental/copa-libertadores.json", "continental/european-cup.json"]
-    for name in ("european-cup", "copa-libertadores"):
+        "continental/copa-libertadores.json", "continental/cup-winners-cup.json", "continental/european-cup.json"]
+    for name in ("european-cup", "copa-libertadores", "cup-winners-cup"):
         rec = shipped(f"continental/{name}.json")
         errs, refs = errors(rec, name)
         assert errs == [] and organiser_errors(rec) == [], (name, errs)
-        assert refs and all(k == "continent" for k, _, _ in refs)
+        assert refs and all(k in ("continent", "country") for k, _, _ in refs)  # CONT-11: field slots name countries
 
 
 def test_european_cup_history_is_the_finals_before_1965():
@@ -118,3 +118,60 @@ def test_season_key_kind_is_required_and_matches_from():
     assert any("does not match `from`" in e for e in errors(rec)[0])
     rec["seasonKey"] = "academic"
     assert any(".seasonKey" in e and "expected one of" in e for e in errors(rec)[0])
+
+
+def test_round_windows_calendar():
+    """CONT-08 (CONTINENTAL_CUPS 4): each shipped cup carries placeholder round windows; the block is checked."""
+    for name in ("european-cup", "cup-winners-cup", "copa-libertadores"):
+        cal = shipped(f"continental/{name}.json")["calendar"]
+        assert cal["confidence"] == "placeholder" and cal["weekday"] == "wednesday"
+        assert cal["rounds"] and all(r["weeks"] for r in cal["rounds"])
+    rec = copy.deepcopy(EC)
+    rec["calendar"].update(weekday="midweek", extra=1)
+    rec["calendar"]["rounds"][1]["round"] = "preliminary"
+    rec["calendar"]["rounds"][2]["weeks"] = ["13-01"]
+    rec["calendar"]["rounds"][3]["weeks"] = []
+    errs, _ = errors(rec)
+    assert any(".calendar.weekday" in e for e in errs)
+    assert any(".calendar.extra" in e and "unknown field" in e for e in errs)
+    assert any("listed twice" in e for e in errs)
+    assert any("rounds[2].weeks[0]" in e for e in errs)
+    assert any("rounds[3].weeks" in e and "non-empty" in e for e in errs)
+    rec["calendar"] = {"weekday": "wednesday", "confidence": "placeholder", "rounds": []}
+    assert any(".calendar.rounds" in e for e in errors(rec)[0])
+
+
+def test_tie_blocks_cont09():
+    """CONT-09: a playable cup's dated `ties` blocks (the competitions.json shape) are checked like a cup's."""
+    cwc = shipped("continental/cup-winners-cup.json")
+    by_from = {(b["from"], b.get("rounds")): b for b in cwc["ties"]}
+    assert by_from[("1965-66", None)]["awayGoalsFrom"] == "1965-66"
+    assert "AWAY_GOALS" not in next(b for b in EC["ties"] if "rounds" not in b)["tie"]
+    rec = copy.deepcopy(EC)
+    rec["ties"] = [{"from": "1965-66", "legs": 3, "tie": ["BOGUS"]},
+                   {"from": "1965-66", "legs": 1, "tie": ["AGGREGATE"]},
+                   {"from": "1965-66", "rounds": "X", "tie": ["COIN_TOSS"]}]
+    errs, _ = errors(rec)
+    assert any("ties[0].legs" in e for e in errs)
+    assert any("ties[0].tie" in e and "BOGUS" in e for e in errs)
+    assert any("ties[1].tie" in e and "AGGREGATE" in e for e in errs)
+    assert any("ties[2].rounds" in e for e in errs)
+
+
+def test_field_and_entries_cont11():
+    """CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries."""
+    field = EC["field"][0]
+    countries = [s["country"] for s in field["slots"]]
+    assert field["from"] == "1965-66" and field["confidence"] == "placeholder" and "{0}" in field["placeholderName"]
+    assert len(countries) == len(set(countries)) and "england" not in countries and "scotland" not in countries
+    assert len(countries) + 3 <= 32  # the graph's three (holders, England, Scotland) and the slots fit five rounds
+    rec = copy.deepcopy(EC)
+    rec["field"] = [{"from": "x", "confidence": "bogus", "placeholderName": "no country", "rating": "high",
+                     "slots": [{"country": "spain"}, {"country": "spain", "seed": 1}], "extra": 1}]
+    rec["editions"][0]["entries"] = ["Real Madrid", {"club": "Reims", "country": "france", "rating": 1600},
+                                     {"country": "italy"}, {"club": "Milan", "pot": 1}]
+    errs, refs = errors(rec)
+    for part in (".field[0].from", ".field[0].confidence", ".field[0].placeholderName", ".field[0].rating",
+                 ".field[0].extra", "slots[1].country", "slots[1].seed", "entries[2]", "entries[3].pot"):
+        assert any(part in e for e in errs), part
+    assert ("country", "france", "core/continental/x.json.editions[0].entries[1].country") in refs

@@ -47,6 +47,15 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * A national cup reads its exemptions here ({@link CupEntry#next}, {@link CupStructure#entry}); AI clubs and the
  * player's club alike (D31). {@code PYRAMID} edges stay with the pyramid's moves ({@code PyramidSeason}), and
  * {@code topFlights} / {@code perAssociation} wait for the continental cups: both resolve to nobody here.
+ *
+ * <p>CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges. {@code CHAMPION} and {@code RUNNER_UP} are a league's
+ * place 1 and 2 (a {@code competition} or a {@code pyramid} level); {@code HOLDER} names the target's last winner;
+ * {@code CUP_WINNER} with the {@code RUNNER_UP} fallback passes the slot to the cup's runner-up when the winner is
+ * already in or excluded; {@code WINNER_OF} is the winner of another edition ({@link Outcomes#winnerOf}, the
+ * Intercontinental); {@code WITHDRAWAL} is a data row that empties a slot: its {@code clubs} never enter and the edge
+ * that names one gives its place to nobody (no fallback), its {@code competition} feeds nobody. The design's lower-case
+ * names ({@code cup-winner}, {@code winner-of}) parse to the same sources. The one-UEFA-cup rule is the data's
+ * {@code excludeIfIn} resolved in order ({@link ContinentalEntry}).
  */
 public final class Qualification {
 
@@ -57,8 +66,15 @@ public final class Qualification {
     public static final String INVITATION = "INVITATION";
     public static final String NOMINEE = "NOMINEE";
     public static final String STAGE = "STAGE";
+    /** CONT-05: a league's place 1 (the country's champion). */
+    public static final String CHAMPION = "CHAMPION";
+    /** CONT-05: the winner of another competition's edition (EC and Libertadores winners into the Intercontinental). */
+    public static final String WINNER_OF = "WINNER_OF";
+    /** CONT-05: a dated row that empties a slot (a club or a whole source withdraws). */
+    public static final String WITHDRAWAL = "WITHDRAWAL";
 
     public static final String NEXT_PLACE = "NEXT_PLACE";
+    /** A fallback (the cup's runner-up, the next place); as a source (CONT-05) a league's place 2. */
     public static final String RUNNER_UP = "RUNNER_UP";
     public static final String NONE = "NONE";
 
@@ -133,6 +149,14 @@ public final class Qualification {
 
         /** A club's town (oneClubPerCity), or null. */
         String town(Long club);
+
+        /**
+         * CONT-05: the winner of {@code competition}'s edition that feeds the target ({@code WINNER_OF}); by default its
+         * last finished edition's winner, as {@link #holder}. A continental world maps the edition by season keys.
+         */
+        default Long winnerOf(String competition, LocalDate by) {
+            return holder(competition, by);
+        }
     }
 
     /** The clubs that qualify, in order, each with the edge that named it. */
@@ -173,10 +197,23 @@ public final class Qualification {
         for (String c : rule.excludeIfIn() != null ? rule.excludeIfIn() : List.<String>of()) {
             excluded.addAll(world.entrants(c));
         }
+        Set<Long> withdrawn = new HashSet<>();
+        Set<String> withdrawnSources = new HashSet<>();
+        for (Edge e : rule.edges(WITHDRAWAL)) {
+            for (String d : e.clubs() != null ? e.clubs() : List.<String>of()) {
+                Long c = world.club(d);
+                if (c != null) {
+                    withdrawn.add(c);
+                }
+            }
+            if (e.competition() != null) {
+                withdrawnSources.add(e.competition());
+            }
+        }
         Set<String> towns = new HashSet<>();
         boolean perCity = rule.constraints() != null && rule.constraints().contains(ONE_CLUB_PER_CITY);
-        Predicate<Long> free = id -> id != null && !picks.containsKey(id) && !excluded.contains(id)
-                && eligible.test(id) && !(perCity && world.town(id) != null && towns.contains(world.town(id)));
+        Predicate<Long> free = id -> id != null && !withdrawn.contains(id) && !picks.containsKey(id)
+                && !excluded.contains(id) && eligible.test(id) && !(perCity && world.town(id) != null && towns.contains(world.town(id)));
         for (Edge e : rule.edges()) {
             if (picks.size() >= cap) {
                 break;
@@ -185,7 +222,11 @@ public final class Qualification {
             boolean walk = NEXT_PLACE.equals(fallback) || RUNNER_UP.equals(fallback);
             LocalDate by = rule.qualificationDate(e, startYear);
             List<Long> named = new ArrayList<>();
-            switch (e.source()) {
+            String source = e.source() == null ? "" : e.source();
+            if (WITHDRAWAL.equals(source) || (e.competition() != null && withdrawnSources.contains(e.competition()))) {
+                continue;
+            }
+            switch (source) {
             case HOLDER: {
                 Long h = world.holder(e.competition(), by);
                 if (free.test(h)) {
@@ -193,9 +234,19 @@ public final class Qualification {
                 }
                 break;
             }
+            case WINNER_OF: {
+                Long w = world.winnerOf(e.competition(), by);
+                if (free.test(w)) {
+                    named.add(w);
+                }
+                break;
+            }
             case CUP_WINNER: {
                 List<Long> f = world.finalists(e.competition(), by);
                 for (int i = 0; i < f.size() && named.isEmpty() && (i == 0 || walk); i++) {
+                    if (withdrawn.contains(f.get(i))) {
+                        break; // the slot is empty, not passed on
+                    }
                     if (free.test(f.get(i))) {
                         named.add(f.get(i));
                     }
@@ -213,7 +264,13 @@ public final class Qualification {
                 break;
             }
             case LEAGUE_PLACE:
-                named.addAll(places(e, world, by, free, walk, cap - picks.size()));
+                named.addAll(places(e, e.places(), world, by, free, withdrawn, walk, cap - picks.size()));
+                break;
+            case CHAMPION:
+                named.addAll(places(e, List.of(1), world, by, free, withdrawn, walk, cap - picks.size()));
+                break;
+            case RUNNER_UP:
+                named.addAll(places(e, List.of(2), world, by, free, withdrawn, walk, cap - picks.size()));
                 break;
             case STAGE: {
                 int want = e.count() != null ? e.count() : Integer.MAX_VALUE;
@@ -259,28 +316,31 @@ public final class Qualification {
      * free club down the table, so the edge names as many clubs as it has places; {@code fill}: from its first place
      * down the table until {@code room} is used.
      */
-    private static List<Long> places(Edge e, Outcomes world, LocalDate by, Predicate<Long> free, boolean walk,
-            int room) {
-        if (e.topFlights() || e.places() == null || e.places().isEmpty()) {
+    private static List<Long> places(Edge e, List<Integer> places, Outcomes world, LocalDate by,
+            Predicate<Long> free, Set<Long> withdrawn, boolean walk, int room) {
+        if (e.topFlights() || places == null || places.isEmpty()) {
             return List.of();
         }
         List<Long> table = e.pyramid() != null ? world.table(e.pyramid(), e.level() != null ? e.level() : 1, by)
                 : world.table(e.competition(), by);
         List<Long> out = new ArrayList<>();
         int first = Integer.MAX_VALUE;
-        for (Integer p : e.places()) {
+        for (Integer p : places) {
             first = Math.min(first, p);
         }
         if (e.fill() || walk) {
-            int want = e.fill() ? room : e.places().size();
-            for (int i = Math.max(0, first - 1); i < table.size() && out.size() < want; i++) {
-                if (free.test(table.get(i))) {
+            int want = e.fill() ? room : places.size();
+            int used = 0; // CONT-05: a withdrawn club uses its place up (the slot stays empty)
+            for (int i = Math.max(0, first - 1); i < table.size() && out.size() + used < want; i++) {
+                if (withdrawn.contains(table.get(i))) {
+                    used++;
+                } else if (free.test(table.get(i))) {
                     out.add(table.get(i));
                 }
             }
             return out;
         }
-        for (Integer p : e.places()) {
+        for (Integer p : places) {
             if (p != null && p >= 1 && p <= table.size() && free.test(table.get(p - 1))) {
                 out.add(table.get(p - 1));
             }
@@ -349,12 +409,23 @@ public final class Qualification {
         }
         JsonValue level = e.get("level");
         JsonValue count = e.get("count");
-        return new Edge(e.getString("source", null), e.getString("competition", null), e.getString("pyramid", null),
+        return new Edge(source(e.getString("source", null)), e.getString("competition", null), e.getString("pyramid", null),
                 level != null && level.isNumber() ? level.asInt() : null, e.getBoolean("topFlights", false), places,
                 e.getBoolean("fill", false), e.getString("stage", null),
                 count != null && count.isNumber() ? count.asInt() : null, strings(e.get("clubs")),
                 e.getString("round", null), e.getString("fallback", null),
                 monthDay(e.getString("qualificationDay", null)));
+    }
+
+    /**
+     * CONT-05: a source as written: the upper-case name, or the design's lower-case word ({@code champion},
+     * {@code cup-winner}, {@code runner-up}, {@code winner-of}, {@code withdrawal}, {@code holder}).
+     */
+    static String source(String raw) {
+        if (raw == null || raw.equals(raw.toUpperCase(java.util.Locale.ROOT))) {
+            return raw;
+        }
+        return raw.toUpperCase(java.util.Locale.ROOT).replace('-', '_');
     }
 
     /** A {@code MM-DD} day, or null. */
