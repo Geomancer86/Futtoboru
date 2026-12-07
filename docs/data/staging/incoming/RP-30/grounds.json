@@ -1,0 +1,20 @@
+[
+  {
+    "id": "victoria-ground-stoke",
+    "name": "Victoria Ground (Stoke)",
+    "description": "Ground of stoke in 1965-66. Record attendance: 51380 on 29 March 1937 (v Arsenal) Floodlights: Floodlights installed 1956; official switch-on friendly 10 October 1956.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only)."
+  },
+  {
+    "id": "rugby-park",
+    "name": "Rugby Park",
+    "description": "Ground of kilmarnock in 1965-66. Record attendance: 35995 on 10 March 1962 (v Rangers) Floodlights: Floodlights began operating at Rugby Park on 28 October 1953.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; new grandstand 1961 'to accommodate 4,000 spectators' (stand figure)."
+  }
+]
