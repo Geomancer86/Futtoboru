@@ -1,41 +1,71 @@
 {
   "applause": [
     {
-      "files": [],
+      "files": [
+        "crowd/applause_polite.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.7,
       "pitch": [
-        0.95,
-        1.05
+        0.97,
+        1.03
       ],
       "maxVoices": 2,
       "cooldownMs": 400,
       "priority": 5,
       "status": "placeholder",
-      "durationMs": {}
+      "durationMs": {
+        "crowd/applause_polite.ogg": 4500
+      },
+      "until": 1964
+    },
+    {
+      "files": [
+        "crowd/applause_full.ogg"
+      ],
+      "bus": "crowd",
+      "gain": 0.9,
+      "pitch": [
+        0.97,
+        1.03
+      ],
+      "maxVoices": 2,
+      "cooldownMs": 400,
+      "priority": 5,
+      "status": "placeholder",
+      "durationMs": {
+        "crowd/applause_full.ogg": 6000
+      },
+      "from": 1965
     }
   ],
   "away_cheer": [
     {
-      "files": [],
+      "files": [
+        "crowd/away_cheer.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.6,
       "pitch": [
         0.95,
-        1.05
+        1.08
       ],
       "maxVoices": 2,
       "cooldownMs": 400,
       "priority": 6,
       "status": "placeholder",
-      "durationMs": {}
+      "durationMs": {
+        "crowd/away_cheer.ogg": 2600
+      }
     }
   ],
   "bed_excite": [
     {
-      "files": [],
+      "files": [
+        "crowd/bed_excite.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.9,
       "pitch": [
         1.0,
         1.0
@@ -45,14 +75,18 @@
       "priority": 9,
       "status": "placeholder",
       "loop": true,
-      "durationMs": {}
+      "durationMs": {
+        "crowd/bed_excite.ogg": 10000
+      }
     }
   ],
   "bed_jeer": [
     {
-      "files": [],
+      "files": [
+        "crowd/bed_jeer.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.8,
       "pitch": [
         1.0,
         1.0
@@ -62,14 +96,18 @@
       "priority": 8,
       "status": "placeholder",
       "loop": true,
-      "durationMs": {}
+      "durationMs": {
+        "crowd/bed_jeer.ogg": 10000
+      }
     }
   ],
   "bed_murmur": [
     {
-      "files": [],
+      "files": [
+        "crowd/bed_murmur.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.8,
       "pitch": [
         1.0,
         1.0
@@ -79,7 +117,9 @@
       "priority": 9,
       "status": "placeholder",
       "loop": true,
-      "durationMs": {}
+      "durationMs": {
+        "crowd/bed_murmur.ogg": 12000
+      }
     }
   ],
   "block": [
@@ -104,18 +144,22 @@
   ],
   "boo": [
     {
-      "files": [],
+      "files": [
+        "crowd/boo.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.8,
       "pitch": [
-        0.95,
+        0.93,
         1.05
       ],
       "maxVoices": 2,
       "cooldownMs": 400,
       "priority": 6,
       "status": "placeholder",
-      "durationMs": {}
+      "durationMs": {
+        "crowd/boo.ogg": 2200
+      }
     }
   ],
   "bounce": [
@@ -145,9 +189,12 @@
   ],
   "chant": [
     {
-      "files": [],
+      "files": [
+        "crowd/chant_clap.ogg",
+        "crowd/chant_swell.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.7,
       "pitch": [
         1.0,
         1.0
@@ -157,8 +204,11 @@
       "priority": 8,
       "status": "placeholder",
       "loop": true,
-      "from": 1960,
-      "durationMs": {}
+      "from": 1965,
+      "durationMs": {
+        "crowd/chant_clap.ogg": 4286,
+        "crowd/chant_swell.ogg": 10000
+      }
     }
   ],
   "charge": [
@@ -203,18 +253,22 @@
   ],
   "groan": [
     {
-      "files": [],
+      "files": [
+        "crowd/groan.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.9,
       "pitch": [
-        0.95,
-        1.05
+        0.93,
+        1.07
       ],
       "maxVoices": 2,
       "cooldownMs": 400,
       "priority": 7,
       "status": "placeholder",
-      "durationMs": {}
+      "durationMs": {
+        "crowd/groan.ogg": 2400
+      }
     }
   ],
   "header": [
@@ -345,18 +399,22 @@
   ],
   "ooh": [
     {
-      "files": [],
+      "files": [
+        "crowd/ooh.ogg"
+      ],
       "bus": "crowd",
-      "gain": 1.0,
+      "gain": 0.8,
       "pitch": [
-        0.95,
-        1.05
+        0.93,
+        1.07
       ],
       "maxVoices": 2,
       "cooldownMs": 400,
       "priority": 7,
       "status": "placeholder",
-      "durationMs": {}
+      "durationMs": {
+        "crowd/ooh.ogg": 1600
+      }
     }
   ],
   "pass": [
@@ -384,7 +442,9 @@
   ],
   "roar": [
     {
-      "files": [],
+      "files": [
+        "crowd/roar.ogg"
+      ],
       "bus": "crowd",
       "gain": 1.0,
       "pitch": [
@@ -401,7 +461,9 @@
         "db": -6,
         "ms": 1500
       },
-      "durationMs": {}
+      "durationMs": {
+        "crowd/roar.ogg": 3400
+      }
     }
   ],
   "shot": [

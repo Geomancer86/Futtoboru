@@ -1,5 +1,113 @@
 [
   {
+    "file": "crowd/applause_full.ogg",
+    "sha256": "ba4c8b9b3681e2f04e7045ec98b5001d61a407a8f54f216ff28d1424a3b602e0",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "recorded: Applause_i.ogg cut 0.5 s + 6.0 s, 0.25 s fade in, 2.0 s fade out, normalised -1 dBFS, ffmpeg libvorbis q3 mono; script tools/audio/bake_crowd.py; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/applause_polite.ogg",
+    "sha256": "cdf32e6a176ce565d71710c9258833841935bd75c488c80b2746668582d9b70b",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "recorded: Applause_ii.ogg cut 0.3 s + 4.5 s, 0.2 s fade in, 1.5 s fade out, normalised -1 dBFS, ffmpeg libvorbis q3 mono; script tools/audio/bake_crowd.py; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/away_cheer.ogg",
+    "sha256": "ea9b36ce7e75b384b14afe1276cf7fa3097b6f326dc30340e635d03014c853bb",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/bed_excite.ogg",
+    "sha256": "0888625a68ac7f647c1e878c8a6c21d9ba0d3b91252b65ffffd44f42bee548a7",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "granular bed: seeded grains (Hann window, seeded gain and resample pitch) cut from both PD takes, wrapped around the loop end, FFT band-limited, soft-flattened, stereo (two clouds), ffmpeg libvorbis q2 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/bed_jeer.ogg",
+    "sha256": "b76522eb1127094e2279ea3ed75d5602277872726ad35e6978afbe6becdf9211",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "granular bed: seeded grains (Hann window, seeded gain and resample pitch) cut from both PD takes, wrapped around the loop end, FFT band-limited, soft-flattened, stereo (two clouds), ffmpeg libvorbis q2 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/bed_murmur.ogg",
+    "sha256": "07cb4649aa1bf02bf4c339ccdeccf72cbeb45b7a6af658eb581efc606eee6d87",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "granular bed: seeded grains (Hann window, seeded gain and resample pitch) cut from both PD takes, wrapped around the loop end, FFT band-limited, soft-flattened, stereo (two clouds), ffmpeg libvorbis q2 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/boo.ogg",
+    "sha256": "2bbb80581de6e9186e9c6935042d7a7347e0471d8a24149db76c6deef8bed116",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/chant_clap.ogg",
+    "sha256": "fe5969dab0b0569221633b2202741e5b5f0c7c88cbe4ccef57535e28a8ed884d",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "wordless rhythmic clapping: 8-beat pattern at 112 BPM, each clap a cloud of 40 jittered short grains from both PD takes, circular, band 500-6000 Hz, ffmpeg libvorbis q2 mono; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/chant_swell.ogg",
+    "sha256": "8f293578eaa15e87c6b800854eabeb70e5bc612eb9523e2c8669939074c6bdf6",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "wordless low terrace swell: slow grains pitched down 0.45-0.65 from both PD takes, band 90-700 Hz, circular loop; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/groan.ogg",
+    "sha256": "eef1bad1850124197cb7f6587a2f11bab21aa53da190673fa88098a6ca187899",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/ooh.ogg",
+    "sha256": "fc50531f3218faa68bb46283372eea5e44a952b56d828962d7fb345a732c04e6",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/roar.ogg",
+    "sha256": "fd0b3be02ba94b0e4a0a140371056c46f68afae05794ae9284825cca231e7515",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
     "file": "sfx/bounce_dry.ogg",
     "sha256": "a293060fe718a85fc42a493541e7feb0ae5ee78da635e578fa93b06944a3da08",
     "author": "futtoboru contributors",
