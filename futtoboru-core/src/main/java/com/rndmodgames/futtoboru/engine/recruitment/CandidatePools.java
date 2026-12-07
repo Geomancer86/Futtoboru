@@ -25,6 +25,7 @@ import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.regen.Regens;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -50,6 +51,10 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  * (Q14); languages and literacy from his birth country, area and cohort (R-11a), English native when he came as a
  * child. All on his own fork {@code fork("recruit:cand:" + season + ":" + region + ":" + n)} (a real man:
  * {@code "recruit:cand:" + dataId}, so he is the same man every season), so a reload cannot reroll a man.
+ *
+ * <p>RG-5 (D75, REGENS.md §4): a share of the generated men of 17-19 are <b>regens</b> ({@link Regens}): they take
+ * after a profile of the game's pool (same country, era window, cooldown), with a new name. The pools are the one door
+ * every club recruits from, the player's club and the AI clubs alike (D31).
  *
  * <p>Placeholders (D30 A3): age bands per kind, the 70% of the foreign-born who came as children, the 35% chance of a
  * sourced origin club, the in-season months and turnover.
@@ -164,8 +169,9 @@ public final class CandidatePools {
             }
         }
         List<PoolRegion> regions = regions(game);
+        Regens.Door door = Regens.Door.of(game); // RG-5: after last season's men left, before this season's arrive
         for (PoolRegion region : regions) {
-            game.getCandidates().addAll(buildRegion(game, region, season, now, root, inSquads));
+            game.getCandidates().addAll(buildRegion(game, region, season, now, root, inSquads, door));
         }
         game.setCandidatePoolSeason(season);
         game.setCandidateArrivalsMonth(month(now.toLocalDate()));
@@ -202,6 +208,12 @@ public final class CandidatePools {
     /** One region's pool: its real men first, then generated men up to its size. */
     static List<Candidate> buildRegion(SaveGame game, PoolRegion region, int season, LocalDateTime now,
             RandomSource root, Set<String> inSquads) {
+        return buildRegion(game, region, season, now, root, inSquads, Regens.Door.of(game));
+    }
+
+    /** One region's pool, with the regen door of this build (null: no regens). */
+    static List<Candidate> buildRegion(SaveGame game, PoolRegion region, int season, LocalDateTime now,
+            RandomSource root, Set<String> inSquads, Regens.Door door) {
         List<Candidate> out = new ArrayList<>();
         for (PoolRegion.PoolPerson pp : region.people()) {
             if (out.size() >= region.size() || !pp.listedIn(season) || inSquads.contains(pp.person())) {
@@ -212,10 +224,13 @@ public final class CandidatePools {
                 continue;
             }
             out.add(real(game, region, pp, person, season, now, root.fork("recruit:cand:" + pp.person())));
+            if (door != null) {
+                door.playing(person); // a real man in the pools still plays: no regen of him
+            }
         }
         for (int n = 0; out.size() < region.size(); n++) {
             out.add(generated(game, region, season, now,
-                    root.fork("recruit:cand:" + season + ":" + region.dataId() + ":" + n)));
+                    root.fork("recruit:cand:" + season + ":" + region.dataId() + ":" + n), door));
         }
         return out;
     }
@@ -224,10 +239,11 @@ public final class CandidatePools {
     public static void arrivals(SaveGame game, int season, LocalDateTime now, RandomSource root) {
         String month = month(now.toLocalDate());
         Set<Long> held = Shortlists.held(game); // R-05: a man some club is looking at does not leave
+        Regens.Door door = Regens.Door.of(game); // RG-5
         for (PoolRegion region : regions(game)) {
             for (int n = 0; n < region.monthly(); n++) {
                 game.getCandidates().add(generated(game, region, season, now,
-                        root.fork("recruit:cand:" + season + ":" + region.dataId() + ":" + month + ":" + n)));
+                        root.fork("recruit:cand:" + season + ":" + region.dataId() + ":" + month + ":" + n), door));
             }
             int over = inRegion(game, region.dataId()).size() - region.size();
             for (Iterator<Candidate> it = game.getCandidates().iterator(); it.hasNext() && over > 0;) {
@@ -337,11 +353,26 @@ public final class CandidatePools {
 
     /** A generated man of the region (see the class comment). */
     static Candidate generated(SaveGame game, PoolRegion region, int season, LocalDateTime now, RandomSource rng) {
+        return generated(game, region, season, now, rng, null);
+    }
+
+    /**
+     * A generated man of the region; with a regen door, a man of a kind young enough may be a regen (RG-5): his age
+     * 17-19, born in the region's country, his body, traits, ceiling and position after the template's, his name never
+     * the template's. Every regen draw is on the man's {@code "regen"} fork, so a man who is not one is unchanged.
+     */
+    static Candidate generated(SaveGame game, PoolRegion region, int season, LocalDateTime now, RandomSource rng,
+            Regens.Door door) {
         RecruitmentData data = data();
         List<String> kinds = region.sourceKinds();
         String kind = kinds.isEmpty() ? "local-junior" : kinds.get(rng.nextInt(kinds.size()));
         int[] band = ageBand(kind);
         int age = Math.max(MIN_AGE, band[0] + rng.nextInt(band[1] - band[0] + 1));
+        Regens.Pick regen = door == null ? null
+                : door.roll(region.country(), region.area(), season, band[0], band[1], rng);
+        if (regen != null) {
+            age = regen.age();
+        }
 
         // born abroad at the region's rates (D28 Q13)
         String born = region.country();
@@ -353,6 +384,9 @@ public final class CandidatePools {
                 born = e.getKey();
                 break;
             }
+        }
+        if (regen != null) {
+            born = region.country(); // a regen is a man of the template's country (the draw above still taken)
         }
         boolean foreign = !born.equals(region.country());
         Integer arrived = null;
@@ -377,12 +411,13 @@ public final class CandidatePools {
 
         // the man; ARG-POOL: born here in a community abroad, he takes the community's names and home language
         String heritage = !foreign && region.community() != null ? region.community() : born;
+        // RG-1b: the heritage country's pool for his birth decade (England's when it has none)
         Country nameCountry = DatabaseLoader.getInstance().getCountryByDataId(heritage);
-        if (nameCountry == null || DatabaseLoader.getInstance().getFirstNames(nameCountry).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(nameCountry).size() < 2) {
-            nameCountry = DatabaseLoader.getInstance().getCountryByDataId("england");
+        String[] name = NameGenerator.generateName(nameCountry, now.getYear() - age, rng);
+        for (int i = 0; regen != null && i < Regens.NAME_REDRAWS && Regens.sameName(name[0], name[1], regen.template());
+                i++) {
+            name = NameGenerator.generateName(nameCountry, now.getYear() - age, regen.fork().fork("name:" + i));
         }
-        String[] name = NameGenerator.generateName(nameCountry, rng);
         Person person = new Person();
         person.setName(name[0]);
         person.setLastname(name[1]);
@@ -414,15 +449,28 @@ public final class CandidatePools {
                 taken.add(t.getKey());
             }
         }
+        if (regen != null) {
+            Regens.body(player, regen.template(), regen.fork().fork("body")); // the template's shape
+        }
         player.setDribbling(PlayerAttributeGenerator.deriveDribbling(player.getDexterity(), player.getAcceleration(),
                 player.getTrickShots(), player.getSpeed()));
         player.setFootballIq(PlayerAttributeGenerator.deriveFootballIq(player.getPerception(),
                 player.getPositioning(), player.getTeamwork(), player.getConcentration()));
-        player.setPosition(PositionAssigner.forGenerated(player));
+        Position templatePosition = regen != null ? player.getPosition() : null;
+        player.setPosition(templatePosition != null ? templatePosition : PositionAssigner.forGenerated(player));
+        if (regen != null) {
+            Regens.traits(player, regen.template(), regen.fork());
+            player.setCeiling(Regens.ceiling(player, regen.template(), now.getYear(), regen.fork()));
+        }
 
         languages(person, region, heritage, arrived, origin, rng.fork("lang"));
         if (!heritage.equals(born)) {
             person.setBirthArea(null); // born abroad of the community: no area of the community's country
+        } else if (regen != null && Regens.takesArea(regen.template(), regen.fork())) {
+            person.setBirthArea(regen.template().getBirthArea());
+        }
+        if (regen != null) {
+            Regens.label(person, regen.template(), season);
         }
 
         Candidate c = base(region, season, now, player, kind);

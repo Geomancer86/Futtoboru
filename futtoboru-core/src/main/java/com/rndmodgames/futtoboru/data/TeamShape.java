@@ -41,7 +41,33 @@ public enum TeamShape {
      */
     W_M("3-2-2-3", Position.GOALKEEPER, Position.FULL_BACK, Position.FULL_BACK, Position.HALF_BACK,
             Position.HALF_BACK, Position.HALF_BACK, Position.RIGHT_WING, Position.INSIDE_RIGHT,
-            Position.CENTRE_FORWARD, Position.INSIDE_LEFT, Position.LEFT_WING);
+            Position.CENTRE_FORWARD, Position.INSIDE_LEFT, Position.LEFT_WING),
+
+    /*
+     * TAC65-02 (START_1965.md §5, Shapes v2): the shapes of the 1958-70 game, labels and slots only (no engine
+     * behaviour yet). TAC65-03 gates them in tactics/options.json (offered by date and country); no committee picks them.
+     * Appended after the old shapes so their ordinals (and the ECS hashes that mix them) stay as they were.
+     */
+
+    /** TAC65-02: Brazil 1958's 4-2-4: two centre-halves between the full-backs, two in midfield, four up. */
+    FOUR_TWO_FOUR("4-2-4", Position.GOALKEEPER, Position.FULL_BACK, Position.CENTRE_HALF, Position.CENTRE_HALF,
+            Position.FULL_BACK, Position.WING_HALF, Position.WING_HALF, Position.RIGHT_WING, Position.STRIKER,
+            Position.STRIKER, Position.LEFT_WING),
+
+    /** TAC65-02: the 4-3-3: a winger of the 4-2-4 drops into a midfield three. */
+    FOUR_THREE_THREE("4-3-3", Position.GOALKEEPER, Position.FULL_BACK, Position.CENTRE_HALF, Position.CENTRE_HALF,
+            Position.FULL_BACK, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF, Position.RIGHT_WING,
+            Position.STRIKER, Position.LEFT_WING),
+
+    /** TAC65-02: the wingless 4-4-2 (England 1966): four across midfield, two strikers. */
+    FOUR_FOUR_TWO("4-4-2", Position.GOALKEEPER, Position.FULL_BACK, Position.CENTRE_HALF, Position.CENTRE_HALF,
+            Position.FULL_BACK, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF,
+            Position.STRIKER, Position.STRIKER),
+
+    /** TAC65-02: catenaccio (1-4-3-2): a sweeper behind a back four, three in midfield, two strikers. */
+    CATENACCIO("1-4-3-2", Position.GOALKEEPER, Position.SWEEPER, Position.FULL_BACK, Position.CENTRE_HALF,
+            Position.CENTRE_HALF, Position.FULL_BACK, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF,
+            Position.STRIKER, Position.STRIKER);
 
     /** Places on a team sheet. */
     public static final int SLOTS = 11;
@@ -57,9 +83,23 @@ public enum TeamShape {
         this.slots = List.of(slots);
     }
 
-    /** TAC-03: false for a shape no committee of the day picked by itself (the one-back 1-3-6). */
+    /**
+     * TAC-03: true for the shapes an old-era committee picks by itself (2-3-5, 2-2-6, 1-2-7; not the one-back 1-3-6).
+     * TAC65-04: the 1958-70 shapes are not in it; once the era gates offer them, a committee picks among those
+     * instead ({@code TacticEra.committeeShapes}).
+     */
     public boolean usualPick() {
-        return this != ONE_THREE_SIX && this != W_M; // ERA-25: the W-M comes with a tactic, never by itself
+        // ERA-25: the W-M comes with a tactic, never by itself
+        return this != ONE_THREE_SIX && this != W_M && !modern();
+    }
+
+    /**
+     * TAC65-02: true for the Shapes v2 of the 1958-70 game (4-2-4 and after). The sheet picker offers them by
+     * the era gates of {@code tactics/options.json} (TAC65-03); still no committee pick (TAC65-04/07) and no in-match
+     * order (TAC65-05).
+     */
+    public boolean modern() {
+        return ordinal() >= FOUR_TWO_FOUR.ordinal();
     }
 
     /** "2-3-5" (also the label of the ECS engine's shape). */

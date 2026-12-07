@@ -31,10 +31,40 @@ public class NameGenerator {
         //
         java.util.List<String> names = DatabaseLoader.getInstance().getFirstNames(country);
         java.util.List<String> lastnames = DatabaseLoader.getInstance().getLastNames(country);
+        if (names.size() < 2 || lastnames.size() < 2) {
+            throw new IllegalArgumentException("No names to generate a person from " + country);
+        }
+        return generateName(names, lastnames, rng);
+    }
+
+    /**
+     * RG-1b (D75, REGENS.md §6.1): a name from the country's pool for a man born in {@code birthYear}
+     * ({@code core/names/<country>.json}, his birth decade or the nearest well-filled one; England's pool when the
+     * country has none), never a sourced man's barred full name. Two numbers from {@code rng}, like the flat lists;
+     * with no pools loaded at all it falls back to {@link #generateName(Country, RandomSource)} on England.
+     */
+    public static String [] generateName(Country country, int birthYear, RandomSource rng) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        NamePool pool = db.getNamePool(country);
+        if (pool != null) {
+            return pool.draw(birthYear, rng);
+        }
+        Country flat = country;
+        if (flat == null || db.getFirstNames(flat).size() < 2 || db.getLastNames(flat).size() < 2) {
+            flat = db.getCountryByDataId("england");
+        }
+        return generateName(flat, rng);
+    }
+
+    /**
+     * W65-10: a first name and a last name drawn from the given lists, the same draws as
+     * {@link #generateName(Country, RandomSource)}, for callers that already hold the lists (an AI-only club's squad).
+     */
+    public static String [] generateName(java.util.List<String> names, java.util.List<String> lastnames, RandomSource rng) {
         int numberOfNames = names.size();
         int numberOfLastnames = lastnames.size();
         if (numberOfNames < 2 || numberOfLastnames < 2) {
-            throw new IllegalArgumentException("No names to generate a person from " + country);
+            throw new IllegalArgumentException("No names to generate a person from");
         }
         
         /**

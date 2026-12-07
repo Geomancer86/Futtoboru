@@ -39,10 +39,12 @@ injuries.influenza
 internationals.callups
 scripts
 authority.schedule
+continental.cups
 matches.postpone
 alliance.founding
 leagues.founding
 clubs.arrivals
+detail.pending
 committee
 preseason
 money.redenominate
@@ -60,6 +62,7 @@ trainer.hiring
 spirits
 words
 words.ai
+regen.hype
 motions.ai
 motions.tabled
 press.ai

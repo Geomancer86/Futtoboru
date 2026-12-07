@@ -70,7 +70,11 @@ public final class TacticCatalogue {
     public record Step(String setting, String id, String labelKey, String doesKey, String counterKey, Source source,
             Integer fromSeason, Integer untilSeason, TeamShape shape, ClubStyle legacyStyle,
             TeamInstruction instruction, Instant instant, Ecs ecs, String eraFrom, String eraUntil, String gateKey,
-            boolean needsEngine) {
+            boolean needsEngine, Map<String, Integer> countryFrom) {
+
+        public Step {
+            countryFrom = countryFrom == null ? Map.of() : Collections.unmodifiableMap(new TreeMap<>(countryFrom));
+        }
 
         /** "setting:step", the form the counter table and the ordinal map use. */
         public String ref() {
@@ -79,20 +83,42 @@ public final class TacticCatalogue {
 
         /** True when the laws of the season starting in {@code seasonStart} allow it (no gate: always). */
         public boolean allowedIn(int seasonStart) {
-            return (fromSeason == null || seasonStart >= fromSeason)
-                    && (untilSeason == null || seasonStart <= untilSeason);
+            return allowedIn(seasonStart, null);
+        }
+
+        /**
+         * TAC65-03: as {@link #allowedIn(int)} in {@code country} (a country data id; null: unknown, the general
+         * {@link #fromSeason} applies), whose own first season in {@code countryFrom} replaces the general one.
+         */
+        public boolean allowedIn(int seasonStart, String country) {
+            Integer from = fromSeason(country);
+            return (from == null || seasonStart >= from) && (untilSeason == null || seasonStart <= untilSeason);
+        }
+
+        /** TAC65-03: the first season in {@code country}: its {@code countryFrom} entry, else {@link #fromSeason}. */
+        public Integer fromSeason(String country) {
+            Integer own = country == null ? null : countryFrom.get(country);
+            return own != null ? own : fromSeason;
         }
 
         /** TAC-13: true when the step has an era gate (a first or last season). */
         public boolean eraGated() {
-            return fromSeason != null || untilSeason != null;
+            return fromSeason != null || untilSeason != null || !countryFrom.isEmpty();
         }
     }
 
-    /** One setting: its steps in catalogue order and the default. */
-    public record Setting(String id, String group, String labelKey, String defaultId, List<Step> steps) {
+    /**
+     * One setting: its steps in catalogue order and the default; {@code fromSeason} (TAC65-11, null: always) is the
+     * first season the sheet shows it (the full-backs' overlap, 1958).
+     */
+    public record Setting(String id, String group, String labelKey, String defaultId, List<Step> steps,
+            Integer fromSeason) {
         public Setting {
             steps = List.copyOf(steps);
+        }
+
+        public Setting(String id, String group, String labelKey, String defaultId, List<Step> steps) {
+            this(id, group, labelKey, defaultId, steps, null);
         }
 
         /** @return the step with this id, or null */
@@ -286,7 +312,7 @@ public final class TacticCatalogue {
                 steps.add(step(sid, p, knobs));
             }
             Setting setting = new Setting(sid, s.getString("group"), s.getString("labelKey"), s.getString("default"),
-                    steps);
+                    steps, s.has("fromSeason") && !s.get("fromSeason").isNull() ? s.getInt("fromSeason") : null);
             if (setting.defaultStep() == null) {
                 throw new IllegalArgumentException("tactics/options.json: " + sid + ": default is not a step");
             }
@@ -367,7 +393,18 @@ public final class TacticCatalogue {
                 shape != null ? TeamShape.valueOf(shape) : null, style != null ? ClubStyle.valueOf(style) : null,
                 instruction != null ? TeamInstruction.valueOf(instruction) : null, instant,
                 new Ecs(knobs(ecs, knobs, setting + ":" + id), plans), p.getString("eraFrom", null),
-                p.getString("eraUntil", null), p.getString("gateKey", null), p.getBoolean("needsEngine", false));
+                p.getString("eraUntil", null), p.getString("gateKey", null), p.getBoolean("needsEngine", false),
+                countryFrom(p));
+    }
+
+    /** TAC65-03: a step's {@code countryFrom} (country data id to its first season start year), empty when absent. */
+    private static Map<String, Integer> countryFrom(JsonValue p) {
+        Map<String, Integer> out = new TreeMap<>();
+        JsonValue c = p.get("countryFrom");
+        for (JsonValue e = c == null ? null : c.child; e != null; e = e.next) {
+            out.put(e.name, e.asInt());
+        }
+        return out;
     }
 
     private static Map<String, Double> knobs(JsonValue ecs, List<String> known, String where) {

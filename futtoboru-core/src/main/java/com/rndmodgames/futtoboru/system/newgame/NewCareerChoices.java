@@ -89,6 +89,59 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** RG-7: regens on (the default) or off, and the share of generated newcomers that are regens */
+    private boolean regens = true;
+    private RegenShare regenShare = RegenShare.DEFAULT;
+
+    public boolean regens() {
+        return regens;
+    }
+
+    public NewCareerChoices regens(boolean on) {
+        this.regens = on;
+        return this;
+    }
+
+    /** RG-7b: press hype on (the default) or off */
+    private boolean hype = true;
+
+    public boolean hype() {
+        return hype;
+    }
+
+    public NewCareerChoices hype(boolean on) {
+        this.hype = on;
+        return this;
+    }
+
+    public RegenShare regenShare() {
+        return regenShare;
+    }
+
+    public NewCareerChoices regenShare(RegenShare share) {
+        this.regenShare = share != null ? share : RegenShare.DEFAULT;
+        return this;
+    }
+
+    /** RG-11: the regen archives (mod folder ids) the career opts into; none by default (REGENS Q3) */
+    private final java.util.TreeSet<String> regenArchives = new java.util.TreeSet<>();
+
+    /** @return the chosen archive ids, sorted (a copy) */
+    public java.util.List<String> regenArchives() {
+        return new java.util.ArrayList<>(regenArchives);
+    }
+
+    public NewCareerChoices regenArchive(String id, boolean on) {
+        if (id != null) {
+            if (on) {
+                regenArchives.add(id);
+            } else {
+                regenArchives.remove(id);
+            }
+        }
+        return this;
+    }
+
     /** W-11: the Sandbox rule book picks of the new career (only read when the world setting is Sandbox) */
     private final com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks sandboxPicks =
             new com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks();

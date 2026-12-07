@@ -290,7 +290,8 @@ public class MatchSimulator {
         // RULE-EFF1: dangerous play a foul from 1892, a little fewer knocks (1 before: the same draws as ever)
         double lawKnocks = MatchInjuries.lawKnockFactor(
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
-                competitionDataId(currentGame, match)); // ER65-01: the scoped read
+                competitionDataId(currentGame, match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(homeClub)); // ER65-01 / POL-01: the scoped read
         match.setHomeInjuries(MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, homeClub), injuryRules,
                 injuries.fork("home"), lawKnocks));
         match.setAwayInjuries(MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, awayClub), injuryRules,
@@ -372,6 +373,21 @@ public class MatchSimulator {
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub) {
         InstantMatchEngine instant = new InstantMatchEngine(
                 IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)));
+        return instant.play(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
+    /**
+     * SUB-INSTANT-STOP: as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord,
+     * java.util.Map, InstantSubstitutes.Order)} with the second half played in stages to 60' and 75' ({@code later}:
+     * the secretary's orders by stop minute, a {@link InstantSubstitutes.Order#KEEP} cancels the trainer's change).
+     * Goals before a stop never depend on the order given at it. The player's side is the club of the game.
+     */
+    public MatchOutcome computeStaged(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
+            java.util.Map<Integer, InstantSubstitutes.Order> later) {
+        InstantMatchEngine instant = new InstantMatchEngine(
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)))
+                .withStops(p.homeClub.getId().equals(playerClubIdOf(currentGame)), later);
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
@@ -557,7 +573,8 @@ public class MatchSimulator {
             match.setAwayGoalMinutes(new java.util.ArrayList<>(outcome.awayGoalMinutes()));
         } else {
             // MATCH-01: a result played in two halves puts each goal in its half
-            GoalMinutes.assign(match, outcome.halfTime(), root.fork("minutes:" + matchKey));
+            GoalMinutes.assign(match, outcome.halfTime(), outcome.interval() != null ? outcome.interval().cuts() : null,
+                    root.fork("minutes:" + matchKey));
         }
         // E-05 (S10): an abandoned match (a total lamp failure) is recorded as played to the minute the referee stopped
         // it. The ECS engine stopped at that minute itself; the instant result drew its minutes above, so the goals
@@ -580,6 +597,7 @@ public class MatchSimulator {
         match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
         groundRiskKnocks(p, match);
         // SUB-03: the substitutions made (none before the era allows them; an abandoned match keeps those before it)
+        match.clearSubstitutions(); // applied again at the interval or a stop: the outcome is the whole record
         for (com.rndmodgames.futtoboru.data.Substitution s : outcome.substitutions()) {
             if (abandon <= 0 || s.getMinute() < abandon) {
                 match.addSubstitution(s);

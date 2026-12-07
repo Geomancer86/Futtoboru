@@ -23,6 +23,10 @@ final class UnitDefence {
     private final MarkingDuties table;
     /** ERA-25: the duties of a side playing a third back (brains.json {@code markingThirdBack}). */
     private final MarkingDuties thirdBackTable;
+    /** TAC65-05: the duties of a side playing a 1958-70 shape with anchors (brains.json {@code markingModern}). */
+    private final MarkingDuties modernTable;
+    /** TAC65-06: the duties of a side with a libero (brains.json {@code markingSweeper}); the libero takes no man. */
+    private final MarkingDuties sweeperTable;
     private long key = Long.MIN_VALUE;
     private boolean[] taken = new boolean[0];
 
@@ -30,6 +34,8 @@ final class UnitDefence {
         this.c = c;
         this.table = c.p.brains.marking();
         this.thirdBackTable = c.p.brains.markingThirdBack();
+        this.modernTable = c.p.brains.markingModern();
+        this.sweeperTable = c.p.brains.markingSweeper();
     }
 
     /** Once a tick: rebuilds {@link AiContext#duty} when a shape, a slot or a man's state changed. */
@@ -62,6 +68,12 @@ final class UnitDefence {
         // ERA-25: a side with a third back: he takes their centre forward, then its own table (backs on the wingers)
         boolean thirdBack = mine.knobs().thirdBack() && thirdBackTable.size() > 0;
         MarkingDuties table = thirdBack ? thirdBackTable : this.table;
+        if (!thirdBack && mine.anchors() != null && modernTable.size() > 0) {
+            table = modernTable; // TAC65-05: centre halves on the strikers, full backs on the wingers
+            if (mine.anchors().hasSweeper() && sweeperTable.size() > 0) {
+                table = sweeperTable; // TAC65-06: the stoppers on the strikers, the libero free
+            }
+        }
         if (thirdBack) {
             stopperDuty(t, mine, theirs);
         }

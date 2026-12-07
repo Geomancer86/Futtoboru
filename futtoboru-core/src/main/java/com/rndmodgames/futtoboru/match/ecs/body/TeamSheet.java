@@ -8,14 +8,32 @@ import java.util.List;
  * slot order (slot 0 = keeper when the side has one). Eleven a side plays the shape's own places; ENG-NVN small sides
  * ({@link #smallSided}) play {@link Lineup#small} and keep the shape only as their nominal one. Stand-in for the team
  * sheet of the V2 {@code MatchInput} (E-17).
+ *
+ * <p>SUB-05a (D73): {@link #bench} names the substitutes, in bench order. They are created at kick-off as inactive
+ * entities off the field ({@link BenchComponent}: no body, never simulated, but in the state hash); empty for every
+ * match before 1965, which then spawns exactly as before. SUB-05b brings one on.
  */
-public record TeamSheet(Shape shape, List<AthleteInputs> players, Lineup lineup) {
+public record TeamSheet(Shape shape, List<AthleteInputs> players, Lineup lineup, List<AthleteInputs> bench) {
 
     public TeamSheet {
         if (shape == null || players == null || lineup == null || players.size() != lineup.size()) {
             throw new IllegalArgumentException("a shape, a lineup and one player per slot are required");
         }
         players = List.copyOf(players);
+        bench = bench == null ? List.of() : List.copyOf(bench);
+    }
+
+    /** No substitutes named. */
+    public TeamSheet(Shape shape, List<AthleteInputs> players, Lineup lineup) {
+        this(shape, players, lineup, List.of());
+    }
+
+    /** SUB-05a: the same side with {@code substitutes} on its bench (null or empty: none). */
+    public TeamSheet withBench(List<AthleteInputs> substitutes) {
+        if ((substitutes == null || substitutes.isEmpty()) && bench.isEmpty()) {
+            return this;
+        }
+        return new TeamSheet(shape, players, lineup, substitutes);
     }
 
     /** Eleven in {@code shape}'s places. */

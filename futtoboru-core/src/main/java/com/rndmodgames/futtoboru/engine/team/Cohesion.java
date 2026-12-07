@@ -262,7 +262,8 @@ public final class Cohesion {
 
     /** @return how much a man counts in a place: 1 in his own position, less out of it (unknown position: 1) */
     public static double fit(Player p, Position place) {
-        if (p == null || p.getPosition() == null || place == null || p.getPosition() == place) {
+        if (p == null || p.getPosition() == null || place == null || p.getPosition().fits(place)) {
+            // TAC65-04: the nearest v2 place is his own (a half-back as wing-half); a full-back as centre-half is not
             return 1.0;
         }
         return p.getPosition().getLine() == place.getLine() ? SAME_LINE_FIT : OTHER_LINE_FIT;
@@ -314,14 +315,15 @@ public final class Cohesion {
         return switch (p) {
             case RIGHT_WING -> 0;
             case INSIDE_RIGHT -> 1;
-            case CENTRE_FORWARD -> 2;
+            case CENTRE_FORWARD, STRIKER -> 2;
             case INSIDE_LEFT -> 3;
             default -> 4;
         };
     }
 
     private static boolean inner(Position p) {
-        return p == Position.INSIDE_RIGHT || p == Position.CENTRE_FORWARD || p == Position.INSIDE_LEFT;
+        return p == Position.INSIDE_RIGHT || p == Position.CENTRE_FORWARD || p == Position.STRIKER
+                || p == Position.INSIDE_LEFT;
     }
 
     /** @return true when slot {@code s} is the middle one of an odd half-back line (the centre half) */

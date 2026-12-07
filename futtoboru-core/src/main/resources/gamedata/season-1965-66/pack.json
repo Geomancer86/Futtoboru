@@ -1,0 +1,33 @@
+{
+  "id": "season-1965-66",
+  "name": "England and Scotland 1965-66 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1965-66"
+  ],
+  "startSeasons": [
+    "1965-66"
+  ],
+  "level": "L1",
+  "squadTarget": 20,
+  "sources": [
+    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+    "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League"
+  ],
+  "notes": "START65-07 (START_1965): England and Scotland 1965-66, 129 clubs in 6 divisions (Football League 22 + 22 + 24 + 24, Scottish League 18 + 19), every squad 20+ men (sourced men first, banded generated fillers D65), manager and chairman per club (sourced where a source says so, else generated placeholders, D30), balance and wage bill in pounds (placeholders, D30); FA Cup, League Cup, Charity Shield, Scottish Cup and Scottish League Cup editions; the real 1965-66 results are reference data only (D17). Listed on New Game since START65-UNHIDE (the START65-14 + TAC65-04 gate, producer Q4 A).",
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1965-66/contracts.json",
+    "seasons/1965-66/economy.json",
+    "seasons/1965-66/history.json",
+    "seasons/1965-66/results.json",
+    "seasons/1965-66/season.json",
+    "seasons/1965-66/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

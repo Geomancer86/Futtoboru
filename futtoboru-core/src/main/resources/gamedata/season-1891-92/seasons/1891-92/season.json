@@ -152,6 +152,7 @@
         "alloa-athletic",
         "arbroath",
         "ayr",
+        "broxburn-shamrock",
         "cambuslang",
         "celtic",
         "clyde",
@@ -159,6 +160,7 @@
         "dumbarton",
         "dykebar",
         "east-stirlingshire",
+        "falkirk",
         "greenock-morton",
         "heart-of-midlothian",
         "hurlford",
@@ -202,7 +204,7 @@
         ],
         "notes": "SCO-CUP, sourced (docs/data/scottishcup_1891-92.csv, Wikipedia 1891-92 Scottish Cup): four preliminary rounds (P1 81 ties, P2 40, P3 23, P4 8) then a first round proper of 32 clubs (16 ties), R2, quarter-finals, semi-finals, final. An entry of 32 or fewer plays no preliminary round."
       },
-      "notes": "Participants: the Scottish clubs of the game's data that played in the real 1891-92 Scottish Cup (reference, D17; the real entry was about 180 clubs). Hibernian did not enter (dormant from 1891). A running career enters its own Scottish clubs by rule."
+      "notes": "Participants: the Scottish clubs of the game's data that played in the real 1891-92 Scottish Cup (reference, D17; the real entry was about 180 clubs). Hibernian did not enter (dormant from 1891). A running career enters its own Scottish clubs by rule. PACK-91b: Broxburn Shamrock (rounds 1-2 and the preliminaries) and Falkirk (preliminary rounds P1-P3) are loaded as clubs and entered here from the Scottish Cup results (docs/data/scottishcup_1891-92.csv). Kilmarnock, Montrose and Mossend Swifts were already entered; Kilmarnock and Montrose carry their staged Home Championship men. Falkirk and Mossend Swifts carry no squad: their one staged man each (Jock Drummond, David Ellis) is sourced at Rangers / Hearts the same season and no dated move is sourced (never invented), so they are filled by the game. Staged clubs left out of the 1891-92 pack: Old Etonians (FA Cup qualifying rounds Q1-Q3 only; the edition lists the 32 clubs of round 1 proper) and Llanberis (Welsh Cup; the pack has no Welsh edition and no Wales country yet)."
     }
   ],
   "calendar": {

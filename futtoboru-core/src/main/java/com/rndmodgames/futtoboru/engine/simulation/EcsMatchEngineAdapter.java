@@ -133,8 +133,23 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      */
     static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
             String competition) {
+        return scopedEra(date, competition, null);
+    }
+
+    /**
+     * POL-01: as {@link #scopedEra(java.time.LocalDate, String)}; a friendly (null competition) reads the era default
+     * of {@code homeCountry} (the home club's), never a competition-only rule: the same scope as the instant result's
+     * {@code EraRules.matchAt}.
+     */
+    static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
+            String competition, String homeCountry) {
+        if (competition == null) {
+            return era().friendly(date, homeCountry);
+        }
         String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
-        return era().scoped(date, scope[0], competition, scope[1]);
+        // CONT-12: the competition's own rule block (no substitutes in UEFA cups 1965-66) holds over the events
+        return com.rndmodgames.futtoboru.engine.era.CompetitionRules.apply(
+                era().scoped(date, scope[0], competition, scope[1]), competition, date);
     }
 
     /** Season (starting year) of a kick-off: seasons start in July. */
@@ -164,9 +179,12 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
         // ER65-01: the Laws, ball and kit for the fixture's country and competition (scoped read)
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition());
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home()));
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
-        com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
+        com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year)
+                .withTuning(EraScoring.ecsTuning(date, // CAL65-FIX: the post-war scoring level (none before 1946)
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())));
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,
                 com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
     }
@@ -188,6 +206,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         EcsMatchEngine.Live live = engineFor(fixture, profile).start(input(fixture, home, away, toss, bare), rng);
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
+        live.autoSubs(Team.HOME, Team.AWAY); // TAC65-10: a booked man taken off under ANY, logged
         while (!live.finished()) {
             live.tick();
         }
@@ -207,6 +226,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         // view is ordered after it and overrides it
         live.autoTalks(Team.HOME, Team.AWAY);
         live.autoCaptains(Team.HOME, Team.AWAY); // B-17: the captains' orders, logged
+        live.autoSubs(Team.HOME, Team.AWAY); // TAC65-10: a booked man taken off under ANY, logged
         return new WatchedMatch(live,
                 () -> outcome(home, away, live.result(), live.commands(), fixture, profile, toss, rng, bare));
     }
@@ -392,7 +412,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
             date = java.time.LocalDate.of(1888, 7, 1);
         }
-        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition()), p.lengthYd(),
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())), p.lengthYd(),
                 p.widthYd());
     }
 
@@ -506,8 +527,21 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (TAC-13 era gates, the anachronism option). */
     static TacticEffect compiled(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
-        return TacticCompiler.compile(sheet.getTactic(),
-                TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism())); // TAC-13 gates via TacticEra
+        return TacticCompiler.compile(sheet.getTactic(), TacticContext.of(fixture.kickOff())
+                .withAnachronism(fixture.anachronism()) // TAC-13 gates via TacticEra
+                .withCountryOf(clubOf(sheet, fixture))); // TAC65-04: the country gates (catenaccio in Italy 1960)
+    }
+
+    /** TAC65-04: the fixture's club whose sheet this is (by club id), or null. */
+    static Club clubOf(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
+        Long id = sheet == null ? null : sheet.getClubId();
+        if (id == null || fixture == null) {
+            return null;
+        }
+        if (fixture.home() != null && id.equals(fixture.home().getId())) {
+            return fixture.home();
+        }
+        return fixture.away() != null && id.equals(fixture.away().getId()) ? fixture.away() : null;
     }
 
     /** The passing games the club styles already are (no brain profile of their own needed). */
@@ -694,10 +728,11 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 d = EngineSnapshot.decode(EngineSnapshot.encode(expectedAttendance(fixture), home.sheet, home.style,
                         away.sheet, away.style));
             }
+            // SUB-05a: the snapshot keeps the eleven; the bench comes from the frozen sheet (empty before 1965)
             return new Eleven[] {
-                    new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
+                    new Eleven(d.homeSheet().withBench(home.sheet.bench()), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
                             home.tactics, home.book, home.understanding),
-                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
+                    new Eleven(d.awaySheet().withBench(away.sheet.bench()), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
                             away.tactics, away.book, away.understanding) };
         }
 
@@ -716,7 +751,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                         : shifted(onTheDay(inputs(p, pos, fixture), p, fixture), -RATED_SCALE_OFFSET));
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
-            return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
+            // SUB-05a: the named substitutes at their own position, inactive on the engine's bench
+            List<AthleteInputs> bench = new ArrayList<>();
+            for (Long benchId : gameSheet.getBench()) {
+                Player p = benchId != null ? squad.get(benchId) : null;
+                if (p != null && p.getPosition() != null) {
+                    bench.add(shifted(onTheDay(inputs(p, p.getPosition(), fixture), p, fixture),
+                            -RATED_SCALE_OFFSET));
+                }
+            }
+            return new Eleven(new TeamSheet(shape, inputs).withBench(bench), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
                     tacticsOf(gameSheet.getTactic(), effect, TacticCatalogue.loadDefault()),
                     bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture));
@@ -774,7 +818,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return null;
         }
         TacticEffect effect = TacticCompiler.compile(t, TacticContext.of(fixture != null ? fixture.kickOff() : null)
-                .withAnachronism(fixture != null && fixture.anachronism()));
+                .withAnachronism(fixture != null && fixture.anachronism()).withCountryOf(club)); // TAC65-04
         return new CaptainBook.Plan(shapeOf(playedShape(t.getShape(), effect)), styleOf(t.legacyStyle()),
                 tacticsOf(t, effect, TacticCatalogue.loadDefault()));
     }
@@ -859,7 +903,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 age = years;
             }
         }
-        double handling = (v(p.getShotStopping()) + v(p.getHandToHand())) / 2;
+        double handling = InstantSubstitutes.handling(p); // SUB-05c: the one reading, shared with the keeper swap
         return new AthleteInputs(slot, v(p.getSpeed()), v(p.getAcceleration()), v(p.getDexterity()),
                 v(p.getStamina()), v(p.getEndurance()), v(p.getStrength()), age, condition(p), null,
                 v(p.getKicking()), v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()),

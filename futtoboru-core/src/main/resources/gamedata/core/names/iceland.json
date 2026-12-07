@@ -1,0 +1,150 @@
+[
+  {
+    "country": "iceland",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Eidur": 1,
+          "Eiður": 1,
+          "Hermann": 1
+        },
+        "lastNames": {
+          "Gudjohnsen": 1,
+          "Guðjohnsen": 1,
+          "Hreiðarsson": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 12,
+        "firstNames": {
+          "Birkir": 2,
+          "Alfreð": 1,
+          "Ari": 1,
+          "Aron": 1,
+          "Emil": 1,
+          "Gylfi": 1,
+          "Hannes": 1,
+          "Kári": 1,
+          "Ragnar": 1,
+          "Rúrik": 1,
+          "Ólafur": 1
+        },
+        "lastNames": {
+          "Sigurðsson": 2,
+          "Bjarnason": 1,
+          "Finnbogason": 1,
+          "Freyr Skúlason": 1,
+          "Gunnarsson": 1,
+          "Gíslason": 1,
+          "Hallfreðsson": 1,
+          "Ingi Skúlason": 1,
+          "Már Sævarsson": 1,
+          "Árnason": 1,
+          "Þór Halldórsson": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 14,
+        "firstNames": {
+          "Albert": 1,
+          "Alfons": 1,
+          "Arnór": 1,
+          "Björn": 1,
+          "Frederik": 1,
+          "Guðmundur": 1,
+          "Hólmar": 1,
+          "Hörður": 1,
+          "Jóhann": 1,
+          "Jón": 1,
+          "Kolbeinn": 1,
+          "Rúnar": 1,
+          "Samúel": 1,
+          "Sverrir": 1
+        },
+        "lastNames": {
+          "Alex Rúnarsson": 1,
+          "Berg Guðmundsson": 1,
+          "Bergmann Sigurðarson": 1,
+          "Björgvin Magnússon": 1,
+          "Daði Böðvarsson": 1,
+          "Finnsson": 1,
+          "Friðjónsson": 1,
+          "Guðmundsson": 1,
+          "Ingi Ingason": 1,
+          "Ingvi Traustason": 1,
+          "Sampsted": 1,
+          "Schram": 1,
+          "Örn Eyjólfsson": 1,
+          "Þórarinsson": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 6,
+        "firstNames": {
+          "Hákon": 2,
+          "Kjartan": 1,
+          "Kristian": 1,
+          "Orri": 1,
+          "Viktor": 1
+        },
+        "lastNames": {
+          "Daðason": 1,
+          "Haraldsson": 1,
+          "Hlynsson": 1,
+          "Már Kjartansson": 1,
+          "Valdimarsson": 1,
+          "Óskarsson": 1
+        }
+      }
+    ],
+    "barred": [
+      "Albert Guðmundsson",
+      "Alfons Sampsted",
+      "Alfreð Finnbogason",
+      "Ari Freyr Skúlason",
+      "Arnór Guðjohnsen",
+      "Arnór Ingvi Traustason",
+      "Aron Gunnarsson",
+      "Birkir Bjarnason",
+      "Birkir Már Sævarsson",
+      "Björn Bergmann Sigurðarson",
+      "Eidur Gudjohnsen",
+      "Eiður Guðjohnsen",
+      "Emil Hallfreðsson",
+      "Frederik Schram",
+      "Guðmundur Þórarinsson",
+      "Gylfi Sigurðsson",
+      "Hannes Þór Halldórsson",
+      "Hermann Hreiðarsson",
+      "Hákon Haraldsson",
+      "Hákon Valdimarsson",
+      "Hólmar Örn Eyjólfsson",
+      "Hörður Björgvin Magnússon",
+      "Jóhann Berg Guðmundsson",
+      "Jón Daði Böðvarsson",
+      "Kjartan Már Kjartansson",
+      "Kolbeinn Finnsson",
+      "Kristian Hlynsson",
+      "Kári Árnason",
+      "Orri Óskarsson",
+      "Ragnar Sigurðsson",
+      "Rúnar Alex Rúnarsson",
+      "Rúrik Gíslason",
+      "Samúel Friðjónsson",
+      "Sverrir Ingi Ingason",
+      "Viktor Daðason",
+      "Ólafur Ingi Skúlason"
+    ]
+  }
+]

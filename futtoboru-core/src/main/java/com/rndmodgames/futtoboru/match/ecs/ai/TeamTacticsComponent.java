@@ -47,6 +47,12 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public final int[] slotOf;
     /** Players of this side already handled as off / moved as passengers (bit per original slot). */
     public int offMask, passengerMask;
+    /**
+     * SUB-05c (D73, ERA_RULES_1946_1966.md 6.4): original slot of the outfield man who took the gloves when the keeper
+     * was replaced by an outfield substitute (he keeps goal, the substitute plays his place), -1 none. Kept through
+     * every later relayout (a substitution, a change of shape).
+     */
+    public int gloves = -1;
     /** Original slot of the player who takes the current restart, -1 none. */
     public int restartTaker = -1;
     /** Ready tick of the restart {@link #restartTaker} was picked for (identifies the dead ball). */
@@ -123,6 +129,14 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     /** ENG-NVN: the place of shape slot {@code s} now (position, kick-off spot). */
     public Shape.Slot slot(int s) {
         return lineup.slot(s);
+    }
+
+    /**
+     * TAC65-05: the spots per phase and duties of the shape played now; null for a small side (its own places) and for
+     * the shapes without anchors.
+     */
+    public Shape.Anchors anchors() {
+        return small == null ? shape.anchors() : null;
     }
 
     /** ENG-NVN: the slot of the man who kicks off. */
@@ -258,6 +272,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case INSTRUCTION -> pendingInstruction = TeamInstruction.values()[c.arg()];
             case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
             case TACTIC -> pendingBookSlot = c.arg();
+            case SUBSTITUTE -> { } // TAC65-08: the SubstitutionSystem's, not the tactics'
         }
     }
 
@@ -337,6 +352,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         offMask = off;
         passengerMask = passengers;
+        keepGloves();
     }
 
     public void setEnds(MatchEnds ends) {
@@ -351,6 +367,77 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             }
         }
         return -1;
+    }
+
+    /**
+     * SUB-05b (D73): a substitute has taken over original slot {@code k}: the man is fit and on the field, so the side
+     * lays out its places again from the shape (as after a change of shape), the men still off or passengers moved as
+     * before; whoever keeps goal for an injured keeper still off keeps it. A fit man replaced (ANY) changes nothing.
+     */
+    public void substituted(int k) {
+        substituted(k, -1);
+    }
+
+    /**
+     * SUB-05c (D73, 6.4): as {@link #substituted(int)}; with {@code keeperPick} (an original slot, -1 none) the keeper of
+     * original slot {@code k} was replaced by an outfield substitute: the man of {@code keeperPick} takes the gloves
+     * ({@link #gloves}) and the substitute plays his place.
+     */
+    public void substituted(int k, int keeperPick) {
+        int bit = 1 << k;
+        if (keeperPick >= 0 && keeperPick != k && keeperPick < size && (offMask & (1 << keeperPick)) == 0
+                && keeperSlot(k)) {
+            gloves = keeperPick;
+        }
+        if (((offMask | passengerMask) & bit) == 0) {
+            keepGloves();
+            return;
+        }
+        int holder = -1;
+        for (int j = 0; j < size; j++) {
+            if (slotOf[j] >= 0 && keeperSlot(slotOf[j])) {
+                holder = j;
+            }
+        }
+        int off = offMask & ~bit;
+        int passengers = passengerMask & ~bit;
+        offMask = 0;
+        passengerMask = 0;
+        for (int j = 0; j < size; j++) {
+            slotOf[j] = j;
+        }
+        for (int j = 0; j < size; j++) {
+            if ((off & (1 << j)) != 0) {
+                goneOff(j, keeperSlot(j) && holder != j && holder >= 0 && (off & (1 << holder)) == 0 ? holder : -1);
+            }
+        }
+        for (int j = 0; j < size; j++) {
+            if ((passengers & (1 << j)) != 0 && (off & (1 << j)) == 0) {
+                passenger(j);
+            }
+        }
+        offMask = off;
+        passengerMask = passengers;
+        keepGloves();
+    }
+
+    /**
+     * SUB-05c: the man of {@link #gloves} keeps goal after a relayout: he swaps places with whoever holds the keeper's
+     * place now (the substitute who came on for the keeper). Nothing without {@link #gloves}, or once he is off.
+     */
+    private void keepGloves() {
+        if (gloves < 0 || gloves >= size || slotOf[gloves] == NO_SLOT || !lineup.keeper()) {
+            return;
+        }
+        int holder = playerIn(0);
+        if (holder == gloves) {
+            return;
+        }
+        int place = slotOf[gloves];
+        slotOf[gloves] = 0;
+        if (holder >= 0) {
+            slotOf[holder] = place;
+        }
     }
 
     /** Players still on the field. */
@@ -431,7 +518,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
 
     static boolean isForward(Position p) {
         return p == Position.RIGHT_WING || p == Position.INSIDE_RIGHT || p == Position.CENTRE_FORWARD
-                || p == Position.INSIDE_LEFT || p == Position.LEFT_WING;
+                || p == Position.INSIDE_LEFT || p == Position.LEFT_WING || p == Position.STRIKER; // TAC65-05
     }
 
     static boolean isWing(Position p) {
@@ -449,6 +536,9 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         }
         h.mix("tac.off", offMask);
         h.mix("tac.passenger", passengerMask);
+        if (gloves >= 0) { // SUB-05c: a match with no keeper swap hashes as before
+            h.mix("tac.gloves", gloves);
+        }
         h.mix("tac.taker", restartTaker);
         h.mix("tac.takerTick", takerForRestart);
         if (talk != TeamTalk.NONE) { // likewise for a match with no talk

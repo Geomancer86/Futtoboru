@@ -924,10 +924,28 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(election).left().pad(UiTheme.space("xs")).row();
         }
 
+        // CONT-15: a continental entry letter (competition, why, field) or draw letter (the opponent's card)
+        VisTable continental = ContinentalLetterCard.of(currentGame, message);
+        if (continental != null) {
+            messageDetailTable.add(continental).left().pad(UiTheme.space("xs")).row();
+        }
+
         // CHARITY-01: a local charity cup's invitation (Accept / Decline)
         VisTable charity = CharityLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (charity != null) {
             messageDetailTable.add(charity).left().pad(UiTheme.space("xs")).row();
+        }
+
+        // START65-12: a cup the club may decline (Enter / Decline)
+        VisTable optIn = CupOptInLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (optIn != null) {
+            messageDetailTable.add(optIn).left().pad(UiTheme.space("xs")).row();
+        }
+
+        // CONT-13: the travel choice before a continental away leg (fly the day before / two days before)
+        VisTable airTravel = AirTravelLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (airTravel != null) {
+            messageDetailTable.add(airTravel).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // G-13: an AI club's invitation to a friendly (Accept / Decline)

@@ -1,0 +1,56 @@
+{
+  "id": "fairs-cup",
+  "name": "Inter-Cities Fairs Cup",
+  "organiser": "fairs-cup-committee",
+  "scope": {"continents": ["europe"]},
+  "kind": "playable",
+  "from": "1955-56",
+  "seasonKey": "split",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+  ],
+  "notes": "CONT-06 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-*fairs-cup-final-*). CONT-SRC: the organiser is the Fairs Cup Committee (era/bodies.json), not UEFA; Wikipedia prints \"The competition was organised by the Fairs Cup Committee which was led by some FIFA executives until 1971.\" An edition is keyed by the season its final was played in: the first edition ran 1955-58 (city XIs, keyed 1957-58), the second 1958-60 (keyed 1959-60). 1960-61: the final was played in the autumn of 1961, at the start of the next season (date kept). 1961-62 (Valencia beat Barcelona, final September 1962) is not staged yet (R-172 stops at the semi-finals) and is left out. Entry is by city, one club per city, from the leagues (qualification.json, INVITATION with `cities`). Club names as printed.",
+  "editions": [
+    {
+      "season": "1957-58",
+      "final": {"date": "1958-05-01", "winner": "Barcelona XI", "runnerUp": "London XI", "score": "8-2"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup_1955%E2%80%9358"],
+      "notes": "Two legs: London XI 2-2 Barcelona XI (5 March 1958, Stamford Bridge) and Barcelona XI 6-0 London XI (1 May 1958, Camp Nou); aggregate and second-leg date."
+    },
+    {
+      "season": "1959-60",
+      "final": {"date": "1960-05-04", "winner": "Barcelona", "runnerUp": "Birmingham City", "score": "4-1"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1958%E2%80%9360_Inter-Cities_Fairs_Cup"],
+      "notes": "The 1958-60 edition. Two legs: 0-0 at St Andrew's (29 March 1960), Barcelona 4-1 at Camp Nou (4 May 1960)."
+    },
+    {
+      "season": "1960-61",
+      "final": {"date": "1961-10-11", "winner": "Roma", "runnerUp": "Birmingham City", "score": "4-2"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1960%E2%80%9361_Inter-Cities_Fairs_Cup"],
+      "notes": "Two legs: Birmingham City 2-2 Roma (27 September 1961, St Andrew's), Roma 2-0 Birmingham City (11 October 1961, Stadio Olimpico)."
+    },
+    {
+      "season": "1962-63",
+      "final": {"date": "1963-06-26", "winner": "Valencia", "runnerUp": "Dinamo Zagreb", "score": "4-1"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1962%E2%80%9363_Inter-Cities_Fairs_Cup"],
+      "notes": "Two legs: Dinamo Zagreb 1-2 Valencia (12 June 1963, Maksimir), Valencia 2-0 Dinamo Zagreb (26 June 1963, Luis Casanova)."
+    },
+    {
+      "season": "1963-64",
+      "final": {"date": "1964-06-25", "winner": "Real Zaragoza", "runnerUp": "Valencia", "score": "2-1", "venue": "Camp Nou", "city": "Barcelona"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1963%E2%80%9364_Inter-Cities_Fairs_Cup"]
+    },
+    {
+      "season": "1964-65",
+      "final": {"date": "1965-06-23", "winner": "Ferencvaros", "runnerUp": "Juventus", "score": "1-0", "venue": "Stadio Comunale", "city": "Turin"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1964%E2%80%9365_Inter-Cities_Fairs_Cup"]
+    }
+  ]
+}

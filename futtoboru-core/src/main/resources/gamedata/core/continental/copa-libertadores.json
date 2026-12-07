@@ -1,0 +1,305 @@
+{
+  "id": "copa-libertadores",
+  "name": "Copa Libertadores de America",
+  "organiser": "conmebol",
+  "scope": {
+    "continents": [
+      "south-america"
+    ]
+  },
+  "kind": "playable",
+  "from": "1960",
+  "seasonKey": "calendar",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Copa_Libertadores"
+  ],
+  "notes": "CONT-03 (CONTINENTAL_CUPS 2.1, D75): the organiser link (CONMEBOL, era/bodies.json); a calendar-year competition (`1966` follows the 1965 domestic season, CONTINENTAL_CUPS 3.2). CONT-16a: the 1965 final (the holders of 1966) and the 1966 entrants promoted from the staged RP-26a/RP-26b rows (docs/data/staging/seasons/1965 and 1966, docs/data/copalibertadores_1965/1966.csv); the Argentine champions and runners-up and the holders come from the qualification graph (qualification.json), the other 14 from `entries`. The 1960-64 winners wait for CONT-R3.",
+  "gate": {
+    "levy": 0.05,
+    "neutral": "shared",
+    "confidence": "placeholder",
+    "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home gate; a play-off on a neutral ground is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources CONMEBOL's rule."
+  },
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30), CONT-16a: placeholder round windows for a calendar-year edition, one week per match day: the first-round groups (up to ten match days, a group of six double round-robin) February to mid-April, the semi-final groups with the holders (six match days) April to May, the two-legged final in June. The 1966 edition itself ran 30 January to 20 May (copalibertadores_1966.csv). An Argentine league reads them as reserved midweeks for its entrants. Replace with the edition's record (CONT-R3).",
+    "rounds": [
+      {
+        "round": "group",
+        "weeks": [
+          "02-09",
+          "02-16",
+          "02-23",
+          "03-02",
+          "03-09",
+          "03-16",
+          "03-23",
+          "03-30",
+          "04-06",
+          "04-13"
+        ]
+      },
+      {
+        "round": "semi-final-group",
+        "weeks": [
+          "04-20",
+          "04-27",
+          "05-04",
+          "05-11",
+          "05-18",
+          "05-25"
+        ]
+      },
+      {
+        "round": "final",
+        "weeks": [
+          "06-01",
+          "06-08"
+        ]
+      }
+    ]
+  },
+  "ties": [
+    {
+      "from": "1966",
+      "legs": 2,
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the final over two legs on points (the stages block orders it by POINTS: a win each is level whatever the goals); level, a play-off on a neutral ground with extra time (1966: Penarol 2-0, River 3-2, then Penarol 4-2 a.e.t. in Santiago). The coin after a drawn play-off is a placeholder (D30)."
+    }
+  ],
+  "stages": [
+    {
+      "from": "1966",
+      "kind": "groups",
+      "rounds": "1",
+      "groups": 3,
+      "groupSize": 6,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 2,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: three first-round groups, double round-robin, 2-1-0, the first two of each through; compatriots in one group (1966: Argentina, Peru, Venezuela / Uruguay, Ecuador, Bolivia / Chile, Paraguay; the game draws the country pairs, placeholder D30). Level on points at the second place, a play-off (Guarani v Olimpia, G2-PO, 23 March 1966); goal difference not used."
+    },
+    {
+      "from": "1966",
+      "kind": "groups",
+      "rounds": "2",
+      "groups": 2,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "holders": true,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the six qualifiers and the holders (1966: Independiente) in two semi-final groups of four and three, double round-robin, the winners to the final; level at the top, a play-off (River v Independiente, SF-A-PO, 10 May 1966)."
+    },
+    {
+      "from": "1966",
+      "kind": "knockout",
+      "rounds": "F",
+      "legs": 2,
+      "order": [
+        "POINTS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the two group winners, two legs on points, then the `ties` play-off."
+    }
+  ],
+  "field": [
+    {
+      "from": "1967",
+      "confidence": "placeholder",
+      "placeholderName": "Champions of {0}",
+      "rating": 1480,
+      "notes": "CONT-16a (D30), as CONT-11 for UEFA: from 1967, until an edition's entrants are staged, one placeholder entrant per country slot that neither the qualification graph nor the edition's `entries` fill. Ratings guessed per country.",
+      "slots": [
+        {
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "season": "1965",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa65.html"
+      ],
+      "notes": "CONT-16a: the final from the staged RP-26a rows (copalibertadores_1965.csv F, F-PO): Independiente 1-0 and 1-3 against Penarol, then 4-1 in the play-off in Santiago; the holders of 1966.",
+      "final": {
+        "date": "1965-04-15",
+        "winner": "Independiente",
+        "runnerUp": "Peñarol",
+        "score": "4-1",
+        "extraTime": false,
+        "venue": "Estadio Nacional",
+        "city": "Santiago"
+      }
+    },
+    {
+      "season": "1966",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the 14 entrants beside Argentina's (champions Boca Juniors and runners-up River Plate, from the qualification graph) and the holders (Independiente), from the staged RP-26b participants; Brazil stayed out. Names as printed; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country.",
+      "entries": [
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1640
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1610
+        },
+        {
+          "club": "Universidad Católica",
+          "country": "chile",
+          "rating": 1540
+        },
+        {
+          "club": "Universidad de Chile",
+          "country": "chile",
+          "rating": 1540
+        },
+        {
+          "club": "Guaraní",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Olimpia",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Alianza Lima",
+          "country": "peru",
+          "rating": 1490
+        },
+        {
+          "club": "Emelec",
+          "country": "ecuador",
+          "rating": 1460
+        },
+        {
+          "club": "9 de Octubre",
+          "country": "ecuador",
+          "rating": 1440
+        },
+        {
+          "club": "Jorge Wilstermann",
+          "country": "bolivia",
+          "rating": 1430
+        },
+        {
+          "club": "Municipal",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Deportivo Italia",
+          "country": "venezuela",
+          "rating": 1380
+        },
+        {
+          "club": "Lara",
+          "country": "venezuela",
+          "rating": 1360
+        }
+      ]
+    }
+  ]
+}

@@ -212,7 +212,9 @@ public final class TacticSheetView {
         Rated fit = fit(club, sheet, tactic, catalogue);
         if (fit.stars().seen() && PerceptionStars.band(fit.value(), FIT_CUTS) <= POOR_FIT_BAND) {
             Step passing = stepOf(tactic, catalogue.setting(Tactic.PASSING), catalogue);
-            lines.add(new Line("tac_capt_poor_fit", List.of(LanguageModLoader.getValue(passing.labelKey()))));
+            boolean modern = TacticWords.modern(TacticContext.seasonOf(game != null ? game.getGameDate() : null),
+                    club.getCountry() == null ? null : club.getCountry().getDataId()); // TAC65-11
+            lines.add(new Line("tac_capt_poor_fit", List.of(TacticWords.text(passing.labelKey(), modern))));
         }
         if (complexity(tactic, catalogue) >= BUSY) {
             lines.add(new Line("tac_capt_busy", List.of()));

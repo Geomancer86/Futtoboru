@@ -63,8 +63,10 @@ public final class ClubArrivals {
      * @param seasonYear  that season's start year
      * @param day         the day it enters
      * @param founded     the year it was founded, or null
+     * @param country     C2-15: the club's country (data id), whose calendar reckons its seasons; null = England's
      */
-    public record Arrival(String clubDataId, String squadSeason, int seasonYear, LocalDate day, Integer founded) {
+    public record Arrival(String clubDataId, String squadSeason, int seasonYear, LocalDate day, Integer founded,
+            String country) {
     }
 
     /**
@@ -132,13 +134,14 @@ public final class ClubArrivals {
         List<Arrival> out = new ArrayList<>();
         for (DataRecord s : seasons) {
             LocalDate handover = LocalDateTime.parse(s.str("start")).toLocalDate();
-            int year = SeasonCalendar.startYearOf(handover);
             for (DataRecord sq : data.records("squad", s.id())) {
                 DataRecord club = data.get(GameData.CLUB, sq.ref("club"));
                 if (club == null || !seen.add(club.id()) || !countries.contains(club.ref("country"))
                         || db.entersLater(club.id()) || db.entersWithItsLeague(club.id())) { // ARG-PLAY-7
                     continue;
                 }
+                String country = club.ref("country");
+                int year = SeasonCalendar.dataSeasonOf(handover, country); // C2-15: the club's calendar
                 LocalDate day = handover;
                 if (club.has("foundedOn")) {
                     LocalDate on = LocalDate.parse(club.str("foundedOn"));
@@ -146,7 +149,7 @@ public final class ClubArrivals {
                         day = on;
                     }
                 }
-                out.add(new Arrival(club.id(), s.id(), year, day, club.integer("founded")));
+                out.add(new Arrival(club.id(), s.id(), year, day, club.integer("founded"), country));
             }
         }
         out.sort(Comparator.comparing(Arrival::day)); // stable: data order within a day
@@ -214,7 +217,7 @@ public final class ClubArrivals {
     static Club arrive(Context ctx, Arrival a, LocalDateTime now) {
         SaveGame save = ctx.game();
         DatabaseLoader db = ctx.database();
-        int year = Math.max(a.seasonYear(), SeasonCalendar.startYearOf(now.toLocalDate()));
+        int year = Math.max(a.seasonYear(), SeasonCalendar.dataSeasonOf(now.toLocalDate(), a.country())); // C2-15
         Club club = db.arrivalClub(a.clubDataId(), a.squadSeason(), year, save.getIdAllocator(),
                 id -> stadiumInUse(save, id));
         if (club == null) {
@@ -305,7 +308,7 @@ public final class ClubArrivals {
     /** At load (no message manager): the item goes straight into the game's messages with an id of its own. */
     public static Consumer<Message> intoGame(SaveGame game) {
         return m -> {
-            m.setId(game.getIdAllocator().nextId());
+            m.setId(game.nextLetterId());
             if (game.getAllMessages() == null) {
                 game.setAllMessages(new ArrayList<>());
             }

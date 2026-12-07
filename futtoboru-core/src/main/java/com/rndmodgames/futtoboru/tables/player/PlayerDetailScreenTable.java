@@ -163,13 +163,24 @@ public class PlayerDetailScreenTable extends VisTable {
         }
 
         // the attributes: two groups a row (technical, physical / mental, goalkeeping)
-        VisTable attributes = new VisTable(true);
-        target = attributes;
+        // FIX-PLAYERPAGE-960: each pair is a SideBySide, so at 960x540 (a ~738 px pane) the second card of a pair
+        // drops under the first instead of the page asking for 858 px
+        VisTable technical = new VisTable(true);
+        VisTable physical = new VisTable(true);
+        VisTable mental = new VisTable(true);
+        VisTable goalkeeping = new VisTable(true);
+        target = technical;
         buildTechnicalAttributesSection();
+        target = physical;
         buildPhysicalAttributesSection();
-        attributes.row();
+        target = mental;
         buildMentalAttributesSection();
+        target = goalkeeping;
         buildGoalkeeperAttributesSection();
+        VisTable attributes = new VisTable(true);
+        attributes.add(new com.rndmodgames.futtoboru.ui.SideBySide(technical, physical, 0f, 0f, false)).left().top().growX();
+        attributes.row();
+        attributes.add(new com.rndmodgames.futtoboru.ui.SideBySide(mental, goalkeeping, 0f, 0f, false)).left().top().growX();
         target = contentTable;
         contentTable.add(attributes).left().top();
     }
@@ -295,6 +306,8 @@ public class PlayerDetailScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(spirits),
                 com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor.spiritsStars(spirits), null, false)).left();
         infoTable.row();
+        addRegenRows(infoTable);
+        HypeCard.add(infoTable, futtoboru.getSession().getGame(), currentPlayer); // RG-9: the talk he is the subject of
         addMakeupRows(infoTable);
         addWordRows(infoTable);
         addIndividualWorkRow(infoTable);
@@ -570,6 +583,47 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.row();
     }
 
+    /**
+     * RG-7 (REGENS section 5): a regen's provenance in period words ("Said to be cut from the same cloth as W. Goodall")
+     * and how alike the two are, a word and stars by the observer (never a number). Nothing for a man who is no regen
+     * or whose template is not in the pool.
+     */
+    private static final String[] ALIKE_WORDS = { "regen_alike_1", "regen_alike_2", "regen_alike_3", "regen_alike_4",
+            "regen_alike_5" };
+
+    private void addRegenRows(VisTable infoTable) {
+        String id = currentPlayer.getPerson().getRegenOf();
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        if (id == null || save == null || save.getRegenProfiles() == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.data.RegenProfile template = null;
+        for (com.rndmodgames.futtoboru.data.RegenProfile r : save.getRegenProfiles()) {
+            if (id.equals(r.getId())) {
+                template = r;
+                break;
+            }
+        }
+        if (template == null || template.getLabel() == null || template.getLabel().isBlank()) {
+            return;
+        }
+        infoTable.add(Cards.dim(LanguageModLoader.getValue("regen_page_label"))).left().width(UiTheme.size("col.label"));
+        WrapLabel line = new WrapLabel(LanguageModLoader.format("regen_page_cloth", template.getLabel()));
+        line.setName("regen-provenance");
+        infoTable.add(line).left().growX();
+        infoTable.row();
+        Double like = com.rndmodgames.futtoboru.engine.regen.Regens.likeness(currentPlayer, template);
+        if (like != null) {
+            boolean own = com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer);
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("regen_page_alike"))).left()
+                    .width(UiTheme.size("col.label"));
+            infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                    LanguageModLoader.getValue(ALIKE_WORDS[com.rndmodgames.futtoboru.engine.regen.Regens.likenessBand(like) - 1]),
+                    com.rndmodgames.futtoboru.engine.regen.Regens.likenessStars(like, own), null, false)).left();
+            infoTable.row();
+        }
+    }
+
     /** RAT-E8 (D46): where his rating comes from, and how sure the club is (another club's man: only the public facts). */
     private void addRatingBasisRow(VisTable infoTable) {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
@@ -697,7 +751,7 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
         final Player man = currentPlayer;
-        int pence = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.payUpPence(contract,
+        int pence = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.payUpPence(mine, contract,
                 save.getGameDate().toLocalDate());
         String why = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.whyNot(mine, man);
         VisTextButton release = new VisTextButton(LanguageModLoader.getValue("release_button"));
@@ -1432,7 +1486,10 @@ public class PlayerDetailScreenTable extends VisTable {
             log.row();
             log.add(new WrapLabel(row.date.format(dateFormatter))).left().width(UiTheme.size("col.number"));
             log.add(matchLink(row.opponent, row.match)).left().width(UiTheme.size("col.club"));
-            log.add(new WrapLabel(row.competition == null ? "" : row.competition)).left().width(UiTheme.size("col.wide"));
+            // FIX-PLAYERPAGE-960: the competition column is the one that gives (it wraps), so the log is 80 px narrower
+            WrapLabel competition = new WrapLabel(row.competition == null ? "" : row.competition);
+            competition.setWrap(true);
+            log.add(competition).left().width(UiTheme.size("col.long"));
             VisLabel result = new WrapLabel(row.result);
             result.setColor(UiTheme.color(row.outcome > 0 ? "state.positive" : row.outcome < 0 ? "state.negative" : "text.secondary"));
             log.add(result).left().width(UiTheme.size("col.score"));

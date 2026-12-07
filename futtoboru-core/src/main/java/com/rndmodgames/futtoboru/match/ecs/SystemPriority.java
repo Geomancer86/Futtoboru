@@ -19,6 +19,8 @@ public final class SystemPriority {
     public static final int BALL = 70;
     public static final int CONTACT = 80;
     public static final int LAWS = 90;
+    /** SUB-05b: substitutes come on at a dead ball, after the laws have stopped play. */
+    public static final int SUBSTITUTION = 95;
     public static final int CROWD = 100;
     public static final int EVENT_DETECTION = 110;
     public static final int CLOCK = 120;
@@ -32,6 +34,8 @@ public final class SystemPriority {
     public static final int DRAW_SKY = 1004;
     /** Match events turned into view events (particles, camera kicks, crowd reactions). */
     public static final int DRAW_EVENTS = 1010;
+    /** SND-04a: match facts turned into sound cues (pure data, output only). */
+    public static final int DRAW_SOUND_CUES = 1011;
     /** Light sources gathered for the light map. */
     public static final int DRAW_LIGHTS = 1015;
     /** Skyline backdrop behind the far side of the ground (K1), with chimney smoke. */
@@ -54,6 +58,8 @@ public final class SystemPriority {
     public static final int DRAW_ACTORS = 1200;
     /** The ball in the air above heads. */
     public static final int DRAW_OVERHEAD = 1250;
+    /** VIEW-NIGHT: the floodlight pylons of a ground with the flag (above the players, under the light grade). */
+    public static final int DRAW_PYLONS = 1255;
     /** Lamp light map (later, E-21i optional; no lamps in the 1888 era). The daylight grade is {@link #DRAW_GRADE}. */
     public static final int DRAW_LIGHT = 1300;
     public static final int DRAW_PARTICLES = 1350;

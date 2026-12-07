@@ -44,7 +44,18 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
     ],
-    "notes": "R-07: first League match 7 September 1889, 2-0 v Notts County before 4,000. Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves; Wolves bought the freehold in 1923. Capacity and early stands not given by Wikipedia. Coordinates 52.5903, -2.1303. | R-80: Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves (rent not given); freehold bought 1923, so ownedByClub false for 1895-1914. No stands, capacity or record for 1889-1914 on the page. | R-418: Wolves' average League home gate 1888-89 3,727 (at Dudley Road), 1889-90 5,530, 1890-91 5,845, 1891-92 4,850, 1892-93 5,520 (Wikipedia League season pages, the last four at Molineux). Admission prices and capacity not found."
+    "notes": "R-07: first League match 7 September 1889, 2-0 v Notts County before 4,000. Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves; Wolves bought the freehold in 1923. Capacity and early stands not given by Wikipedia. Coordinates 52.5903, -2.1303. | R-80: Grounds sold in 1889 to the Northampton Brewery, which rented them to Wolves (rent not given); freehold bought 1923, so ownedByClub false for 1895-1914. No stands, capacity or record for 1889-1914 on the page. | R-418: Wolves' average League home gate 1888-89 3,727 (at Dudley Road), 1889-90 5,530, 1890-91 5,845, 1891-92 4,850, 1892-93 5,520 (Wikipedia League season pages, the last four at Molineux). Admission prices and capacity not found.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "newcastle-road",
@@ -118,7 +129,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Clyde_F.C."
     ],
-    "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given."
+    "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "grosvenor-park",
@@ -482,7 +504,18 @@
       "https://en.wikipedia.org/wiki/Portman_Road"
     ],
     "notes": "Capacity then not given. R-23: Ipswich moved there in 1884 from Broomhill Park. The land belongs to the borough council; no 1880s-90s landlord, capacity or rent given.",
-    "opened": 1884
+    "opened": 1884,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "feethams",
@@ -494,7 +527,18 @@
     ],
     "notes": "Capacity not given. R-23: football from 1883; Darlington Cricket Club owned the ground and the football club was its tenant (1883-2003); cricket began 1886. Infobox capacity 8,500 is modern; rent not given.",
     "opened": 1883,
-    "ownedByClub": false
+    "ownedByClub": false,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "st-james-park-newcastle",
@@ -505,7 +549,18 @@
       "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
       "https://en.wikipedia.org/wiki/St_James%27_Park"
     ],
-    "notes": "Capacity not given. R-54: West End took over the ground in 1886 (Newcastle Rangers first played there in 1880); East End's first game there 3 September 1892. The Town Moor land belonged to the Freemen of the city and the council was the landlord; rent, 1893 capacity not given (first official capacity 30,000 standing came with the 1899 rebuild; a first small stand at the Gallowgate End after the first League games, year not given). Coordinates 54.9756, -1.6217."
+    "notes": "Capacity not given. R-54: West End took over the ground in 1886 (Newcastle Rangers first played there in 1880); East End's first game there 3 September 1892. The Town Moor land belonged to the Freemen of the city and the council was the landlord; rent, 1893 capacity not given (first official capacity 30,000 standing came with the 1899 rebuild; a first small stand at the Gallowgate End after the first League games, year not given). Coordinates 54.9756, -1.6217.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "chillingham-road-heaton",
@@ -626,7 +681,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
-    "notes": "Capacity not given."
+    "notes": "Capacity not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 36500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "gigg-lane",
@@ -635,7 +701,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bury_F.C."
     ],
-    "notes": "Capacity about 35,000 before the 1990s rebuild, not for 1888-92."
+    "notes": "Capacity about 35,000 before the 1990s rebuild, not for 1888-92.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "higher-walton-football-ground",
@@ -751,7 +828,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Shrewsbury_Town_F.C."
     ],
-    "notes": "Capacity not given."
+    "notes": "Capacity not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "penrhyn-park-bangor",
@@ -785,7 +873,18 @@
       "https://bluecorrespondent.co.uk/1892-93/june1893.html",
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
     ],
-    "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute. | R-80: Everton bought the ground after the 22 March 1895 announcement (Dr James Baxter later lent 5,000 pounds at 3.5 percent to redeem the mortgage early). Bullens Road stand built summer 1895 and the original Goodison Road stand roofed; double-decker Goodison Avenue (Park End) stand 1906 (page; some sources say 1907), upper tier 2,657 seats; Leitch replaced the Goodison Road main stand in 1909. Hosted the 1894 FA Cup final (Notts County 4-1 Bolton, 37,000) and the 1910 final replay (Newcastle United 2-0 Barnsley). No pre-1914 record or total capacity on the page. R-179: venue of 5 matches of the 1966 World Cup: Brazil 2-0 Bulgaria (12 July, 47,308); Hungary 3-1 Brazil (15 July, 51,387); Portugal 3-1 Brazil (19 July, 58,479); Portugal 5-3 North Korea (23 July, 40,248); West Germany 2-1 Soviet Union (25 July, 38,273). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. | R-418: stands, hoarding and erections at Goodison Park 'cost the company GBP 3820 16s 6d' (Liverpool Mercury 17 Jun 1893 via Blue Correspondent; the Wikipedia 'stands 1,640 pounds' is the stands alone). Wikipedia Goodison Park: hoardings GBP 150, twelve turnstiles at GBP 7 each. Everton's first-year (ten months to 29 Apr 1893) gate receipts GBP 8815 19s 1d; average League home gate 1892-93 13,230, the First Division's highest (Wikipedia 1892-93 Football League). Admission prices and capacity: not found."
+    "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute. | R-80: Everton bought the ground after the 22 March 1895 announcement (Dr James Baxter later lent 5,000 pounds at 3.5 percent to redeem the mortgage early). Bullens Road stand built summer 1895 and the original Goodison Road stand roofed; double-decker Goodison Avenue (Park End) stand 1906 (page; some sources say 1907), upper tier 2,657 seats; Leitch replaced the Goodison Road main stand in 1909. Hosted the 1894 FA Cup final (Notts County 4-1 Bolton, 37,000) and the 1910 final replay (Newcastle United 2-0 Barnsley). No pre-1914 record or total capacity on the page. R-179: venue of 5 matches of the 1966 World Cup: Brazil 2-0 Bulgaria (12 July, 47,308); Hungary 3-1 Brazil (15 July, 51,387); Portugal 3-1 Brazil (19 July, 58,479); Portugal 5-3 North Korea (23 July, 40,248); West Germany 2-1 Soviet Union (25 July, 38,273). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. | R-418: stands, hoarding and erections at Goodison Park 'cost the company GBP 3820 16s 6d' (Liverpool Mercury 17 Jun 1893 via Blue Correspondent; the Wikipedia 'stands 1,640 pounds' is the stands alone). Wikipedia Goodison Park: hoardings GBP 150, twelve turnstiles at GBP 7 each. Everton's first-year (ten months to 29 Apr 1893) gate receipts GBP 8815 19s 1d; average League home gate 1892-93 13,230, the First Division's highest (Wikipedia 1892-93 Football League). Admission prices and capacity: not found.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "athletic-ground-cobridge",
@@ -818,7 +917,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Celtic_Park"
     ],
-    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given."
+    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "love-street",
@@ -849,7 +959,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Sincil_Bank"
     ],
-    "notes": "R-23: capacity 11,400 is modern and not staged. Club owned it later, sold it to the council in 1982 for 225,000 pounds on a 125-year lease and bought it back in 2000. No 1890s landlord or rent found."
+    "notes": "R-23: capacity 11,400 is modern and not staged. Club owned it later, sold it to the council in 1982 for 225,000 pounds on a 125-year lease and bought it back in 2000. No 1890s landlord or rent found.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "new-logie-green",
@@ -950,7 +1071,18 @@
       "https://en.wikipedia.org/wiki/Falkirk_F.C.",
       "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final"
     ],
-    "notes": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity. | R-77: hosted no final; Falkirk's 1913 Scottish Cup win was at Celtic Park (see press-1913-scottish-cup-final-falkirk-raith-rovers)."
+    "notes": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity. | R-77: hosted no final; Falkirk's 1913 Scottish Cup win was at Celtic Park (see press-1913-scottish-cup-final-falkirk-raith-rovers).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 30500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "st-jamess-park-dumbarton",
@@ -1437,7 +1569,18 @@
       "https://en.wikipedia.org/wiki/Fellows_Park",
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ],
-    "notes": "R-60: opening date, capacity and rent not given; the Fellows Park page says the club moved from West Bromwich Road in 1896, the Walsall page says both 'the start of the 1895 season' and 'from 1896 until 1990': the year is unresolved (R-55 staged Walsall at the Chuckery in 1894-95). Last League game 1 May 1990, 1-1 v Rotherham United; record 25,453 v Newcastle United, 29 August 1961."
+    "notes": "R-60: opening date, capacity and rent not given; the Fellows Park page says the club moved from West Bromwich Road in 1896, the Walsall page says both 'the start of the 1895 season' and 'from 1896 until 1990': the year is unresolved (R-55 staged Walsall at the Chuckery in 1894-95). Last League game 1 May 1990, 1-1 v Rotherham United; record 25,453 v Newcastle United, 29 August 1961.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "athletic-grounds-blackpool",
@@ -1490,7 +1633,18 @@
     "notes": "R-63: Thomas spent 7,500 to 9,000 pounds on the site and stands. Original layout (Southampton Observer): standing area on the north side for about 5,500, covered east and west stands seating about 4,000, bank on the south side for about 15,000, total about 24,500 (capacity field uses that). Hosted England 3-0 Ireland in 1900-01. Coordinates 50.9147, -1.4131.",
     "opened": 1898,
     "capacity": 24500,
-    "ownedByClub": false
+    "ownedByClub": false,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 41000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "northumberland-park-tottenham",
@@ -1514,7 +1668,18 @@
     ],
     "notes": "R-63: opening friendly v Notts County 4 Sep 1899 (4-1, about 5,000, 115 pounds); first competitive match v Queens Park Rangers five days later (1-0, 11,000). Lease required a guarantee of 1,000 spectators for first-team matches and 500 for reserves; groundsman John Over cleared the greenhouses. No 1899 capacity given. Coordinates 51.6033, -0.0658 (later stadium). | R-80: check: already staged with opening and coordinates; no pre-1914 capacity or record figures were read (not duplicated).",
     "opened": 1899,
-    "ownedByClub": false
+    "ownedByClub": false,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fratton-park",
@@ -1526,7 +1691,18 @@
     ],
     "notes": "R-63: December 1898 tenders for a 100-foot south stand (seven rows of seats) and a 240-foot north terrace; first match a friendly v Southampton 6 Sep 1899 (2-0, 4,141, gate 141 pounds 14s 9d); finished early 1900; a 1901 gale blew the roof off the south stand. Named after Fratton station, a mile west. No 1899 capacity given. Coordinates 50.7964, -1.0639.",
     "opened": 1899,
-    "ownedByClub": true
+    "ownedByClub": true,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "elm-park-reading",
@@ -1536,7 +1712,18 @@
       "https://en.wikipedia.org/wiki/Reading_F.C."
     ],
     "notes": "R-63: built after the club went professional in 1895; earlier grounds Reading Recreation Ground (to 1878), Reading Cricket Ground (1878-82), Coley Park (1882-89), Caversham Cricket Ground (1889-96). No capacity given; the Elm Park page was not reachable (404).",
-    "opened": 1896
+    "opened": 1896,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "memorial-grounds-west-ham",
@@ -1590,7 +1777,18 @@
       "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C."
     ],
     "notes": "R-63: the page lists the 1897 first appearance as its only date before 1901; the later record is 39,462 (1960). Coordinates 51.4725, -2.5635. Earlier grounds: Purdown, Three Acres, Schoolmasters Cricket Ground, Durdham Down, Ridgeway.",
-    "opened": 1897
+    "opened": 1897,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "priestfield-new-brompton",
@@ -1602,7 +1800,18 @@
     ],
     "notes": "R-63: first called the Athletic Ground, Priestfield Road until 1947; a 500-seat stand contract and in 1899 a second stand on the Gordon Road side. Coordinates 51.3842, 0.5608.",
     "opened": 1893,
-    "ownedByClub": true
+    "ownedByClub": true,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 30000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "kensal-rise-athletic-ground",
@@ -1633,7 +1842,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Baseball_Ground"
     ],
-    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read."
+    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 26500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "oakwell",
@@ -1644,7 +1864,18 @@
       "https://en.wikipedia.org/wiki/Oakwell",
       "https://en.wikipedia.org/wiki/Barnsley_F.C."
     ],
-    "notes": "R-65: the Barnsley page says the club moved to Oakwell the year after its 1887 founding. No 1898 capacity, rent or opening match on any page read (23,287 is the modern figure; record 40,225 v Stoke, 15 Feb 1936). The club owned the stadium until 2003."
+    "notes": "R-65: the Barnsley page says the club moved to Oakwell the year after its 1887 founding. No 1898 capacity, rent or opening match on any page read (23,287 is the modern figure; record 40,225 v Stoke, 15 Feb 1936). The club owned the stadium until 2003.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "north-road-glossop",
@@ -1675,7 +1906,18 @@
       "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
     ],
     "notes": "R-66: opening date and capacity not given on the page. | R-77: first match 2 September 1899, a 7-1 win over Dumbarton, on land leased from Mr Knight Erskine of Pittodrie (a former police-horse dung hill, cleared); the merged Aberdeen's first game there 15 August 1903 (about 8,000); bought outright with the final payment on 1 December 1920. Opened 1899.",
-    "opened": 1899
+    "opened": 1899,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 24000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "broomfield-park",
@@ -1684,7 +1926,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
     ],
-    "notes": "R-66: opening date and capacity not given on the page."
+    "notes": "R-66: opening date and capacity not given on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "north-end-park-cowdenbeath",
@@ -1693,7 +1946,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
     ],
-    "notes": "R-66: opening date and capacity not given on the page."
+    "notes": "R-66: opening date and capacity not given on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "east-end-park",
@@ -1702,7 +1966,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
     ],
-    "notes": "R-66: opening date and capacity not given on the page."
+    "notes": "R-66: opening date and capacity not given on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "recreation-park-lochgelly",
@@ -1749,7 +2024,18 @@
       "https://en.wikipedia.org/wiki/Saltergate",
       "https://en.wikipedia.org/wiki/Chesterfield_F.C."
     ],
-    "notes": "R-69: the club owned the ground per the page; 8,504 is the late capacity and not an 1899 figure (record 30,561 v Tottenham, Feb 1938); the pitch sloped from north to south and the club removed a hill in the north-west corner and enlarged the grandstand (about 800) around the move into the League."
+    "notes": "R-69: the club owned the ground per the page; 8,504 is the late capacity and not an 1899 figure (record 30,561 v Tottenham, Feb 1938); the pitch sloped from north to south and the club removed a hill in the north-west corner and enlarged the grandstand (about 800) around the move into the League.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "green-lane-heaton-norris",
@@ -1770,7 +2056,18 @@
       "https://en.wikipedia.org/wiki/Valley_Parade",
       "https://en.wikipedia.org/wiki/Bradford_City_A.F.C."
     ],
-    "notes": "R-75: first association football match at Valley Parade 6 April 1903; Bradford City's first home League match 5 September 1903 v Gainsborough Trinity, 11,000. Archibald Leitch redevelopment only from 1908. No 1903 capacity, rent or landlord figure in the pages read."
+    "notes": "R-75: first association football match at Valley Parade 6 April 1903; Bradford City's first home League match 5 September 1903 v Gainsborough Trinity, 11,000. Archibald Leitch redevelopment only from 1908. No 1903 capacity, rent or landlord figure in the pages read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "craven-cottage",
@@ -1781,7 +2078,18 @@
       "https://en.wikipedia.org/wiki/Fulham_F.C."
     ],
     "notes": "R-76: first gate-money match v Minerva, Middlesex Senior Cup, 10 Oct 1896 (the club page says it began playing there in 1896); Leitch scheme cost 15,000 pounds, a record then; court case Jan 1905. Capacity 1896-1905 not given (about 1,000 seats in the first stand); no record crowd before 1910. Earlier grounds 1879-96: Mud Pond (Star Road), Lillie Road, Ranelagh House, Barn Elms, Parsons Green, Half Moon Putney, Captain James Field. Coordinates 51.475, -0.2217.",
-    "opened": 1896
+    "opened": 1896,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "goldstone-ground",
@@ -1792,7 +2100,18 @@
       "https://en.wikipedia.org/wiki/History_of_Brighton_%26_Hove_Albion_F.C."
     ],
     "notes": "R-76: club used the Hove County Ground first (history page). No capacity or stands before 1910 on the page (18,203 at closure in 1997; record 36,747 on 27 Dec 1958). Lease or rent not stated. Coordinates 50.8381, -0.1741 (50 50 17 N, 0 10 27 W).",
-    "opened": 1902
+    "opened": 1902,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "county-ground-northampton",
@@ -1804,7 +2123,18 @@
       "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
     ],
     "notes": "R-76: football from 1897 to 1994 (last match 12 Oct 1994); capacity 6,500 on the page (a later figure); stands and record crowd not given. Coordinates 52.2481, -0.8711.",
-    "opened": 1897
+    "opened": 1897,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "newmarket-road-norwich",
@@ -1838,7 +2168,18 @@
     ],
     "notes": "R-76: first competitive football v Northampton Town 5 Sep 1903 (2-0, 4,438). Total capacity for the period not given; freehold bought only in Dec 2006. Coordinates 50.3881, -4.1508.",
     "opened": 1901,
-    "ownedByClub": false
+    "ownedByClub": false,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-nest-croydon",
@@ -1858,7 +2199,18 @@
       "https://en.wikipedia.org/wiki/Coventry_City_F.C."
     ],
     "notes": "R-76: capacity not read.",
-    "opened": 1899
+    "opened": 1899,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "st-james-park-exeter",
@@ -1867,7 +2219,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Exeter_City_F.C."
     ],
-    "notes": "R-76: opening year, capacity and ownership not given."
+    "notes": "R-76: opening year, capacity and ownership not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "roots-hall-field-southend",
@@ -1888,7 +2251,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ibrox_Stadium"
     ],
-    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899."
+    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "hampden-park-1903",
@@ -1899,7 +2273,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hampden_Park"
     ],
-    "notes": "R-77: capacity given only as 'over 100,000' at opening (peak about 150,000 by 1937, so no figure staged). Records: 1904 Scottish Cup final 64,672; Scotland v England 1906 102,741, 1908 121,452, 1912 127,307; the two 1909 Old Firm final matches about 131,000 combined; a fire destroyed the pavilion in 1914. The second Hampden (hampden-park-1884) became Third Lanark's Cathkin Park."
+    "notes": "R-77: capacity given only as 'over 100,000' at opening (peak about 150,000 by 1937, so no figure staged). Records: 1904 Scottish Cup final 64,672; Scotland v England 1906 102,741, 1908 121,452, 1912 127,307; the two 1909 Old Firm final matches about 131,000 combined; a fire destroyed the pavilion in 1914. The second Hampden (hampden-park-1884) became Third Lanark's Cathkin Park.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "firhill",
@@ -1930,7 +2315,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Easter_Road"
     ],
-    "notes": "R-77: in 1902 Hibs considered moving to Aberdeen; in 1909 work began on a Piershill ground but a North British Railway court order let a railway be built over it. A 25-year lease came only in 1922; the 1924 rebuild raised capacity to 45,000. The page does not mention Powderhall as a former Hibs ground."
+    "notes": "R-77: in 1902 Hibs considered moving to Aberdeen; in 1909 work began on a Piershill ground but a North British Railway court order let a railway be built over it. A 25-year lease came only in 1922; the 1924 rebuild raised capacity to 45,000. The page does not mention Powderhall as a former Hibs ground.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "dens-park",
@@ -1941,7 +2337,18 @@
       "https://en.wikipedia.org/wiki/Dens_Park",
       "https://en.wikipedia.org/wiki/Dundee_F.C."
     ],
-    "notes": "R-77: no exact opening date, first match or early capacity on the pages. Dundee's first League game was 12 Aug 1893 at West Craigie Park (3-3 v Rangers); the early home was Carolina Port (not staged)."
+    "notes": "R-77: no exact opening date, first match or early capacity on the pages. Dundee's first League game was 12 Aug 1893 at West Craigie Park (3-3 v Rangers); the early home was Carolina Port (not staged).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 26500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fir-park",
@@ -1952,7 +2359,18 @@
       "https://en.wikipedia.org/wiki/Fir_Park",
       "https://en.wikipedia.org/wiki/Motherwell_F.C."
     ],
-    "notes": "R-77: opened 1895 on the stadium page, but the page also says the move was in 1896 and the club page says 'up until 1895'; 1895 used. Capacity about 35,000 before 1977 (record 35,632, a 1951-52 Scottish Cup replay v Rangers). Lord Hamilton's racing colours, claret and amber, became the club's in 1913 (replacing blue)."
+    "notes": "R-77: opened 1895 on the stadium page, but the page also says the move was in 1896 and the club page says 'up until 1895'; 1895 used. Capacity about 35,000 before 1977 (record 35,632, a 1951-52 Scottish Cup replay v Rangers). Lord Hamilton's racing colours, claret and amber, became the club's in 1913 (replacing blue).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "starks-park",
@@ -1974,7 +2392,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Tannadice_Park"
     ],
-    "notes": "R-77: Hibs outbid Wanderers' rent; Wanderers stripped the stand, changing rooms, fencing and goalposts before leaving. Original capacity around 10,000; 15,000 for a Qualifying Cup tie v Forfar Athletic on 1 Nov 1913."
+    "notes": "R-77: Hibs outbid Wanderers' rent; Wanderers stripped the stand, changing rooms, fencing and goalposts before leaving. Original capacity around 10,000; 15,000 for a Qualifying Cup tie v Forfar Athletic on 1 Nov 1913.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "douglas-park-hamilton",
@@ -2162,7 +2591,18 @@
       "https://en.wikipedia.org/wiki/Villa_Park",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847. R-179: venue of 3 matches of the 1966 World Cup: Argentina 2-1 Spain (13 July, 42,738); Argentina 0-0 West Germany (16 July, 46,587); West Germany 2-1 Spain (20 July, 42,187). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847. R-179: venue of 3 matches of the 1966 World Cup: Argentina 2-1 Spain (13 July, 42,738); Argentina 0-0 West Germany (16 July, 46,587); West Germany 2-1 Spain (20 July, 42,187). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "roker-park",
@@ -2176,7 +2616,17 @@
       "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 40310,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Roker_Park"
+        ]
+      }
+    ]
   },
   {
     "id": "owlerton-hillsborough",
@@ -2189,7 +2639,18 @@
       "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-hawthorns",
@@ -2202,7 +2663,17 @@
       "https://en.wikipedia.org/wiki/The_Hawthorns",
       "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
     ],
-    "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639."
+    "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 50000,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Hawthorns"
+        ]
+      }
+    ]
   },
   {
     "id": "st-andrews-birmingham",
@@ -2215,7 +2686,18 @@
       "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
       "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
     ],
-    "notes": "R-80: opened 26 December 1906 by Sir John Holder; first match Birmingham 0-0 Middlesbrough before 32,000 (snow delayed kick-off an hour). Site found by director Harry Morris, Harry Pumfrey surveyor and engineer; cost 10,000 pounds; 21-year lease (landlord and rent not named, ownedByClub false). Capacity 'estimated at 75,000' on the page (staged as that estimate). Record 66,844 / 67,341 (1939) is later; the 28,000 v Aston Villa in 1905 was at Muntz Street. Coordinates 52.4758, -1.8681."
+    "notes": "R-80: opened 26 December 1906 by Sir John Holder; first match Birmingham 0-0 Middlesbrough before 32,000 (snow delayed kick-off an hour). Site found by director Harry Morris, Harry Pumfrey surveyor and engineer; cost 10,000 pounds; 21-year lease (landlord and rent not named, ownedByClub false). Capacity 'estimated at 75,000' on the page (staged as that estimate). Record 66,844 / 67,341 (1939) is later; the 28,000 v Aston Villa in 1905 was at Muntz Street. Coordinates 52.4758, -1.8681.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stamford-bridge",
@@ -2227,7 +2709,18 @@
       "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
       "https://en.wikipedia.org/wiki/Chelsea_F.C."
     ],
-    "notes": "R-80: opened 28 April 1877 as an athletics ground. Archibald Leitch was hired to rebuild it; original plan about 100,000, the second-largest ground in England after Crystal Palace (not staged as capacity). One 5,000-seat stand on the east side, open terracing elsewhere; after 1904-05 the East Stand had a gabled corrugated-iron roof, about 6,000 seats and a terraced enclosure. Earliest dated Chelsea match on the page September 1905 (v West Bromwich Albion). Hosted England Amateurs 9-1 Netherlands 11 December 1909 and England 1-0 Scotland 5 April 1913. Rent and price not given; Chelsea were tenants of the Mears brothers. No pre-1914 record attendance on the page. Coordinates 51.4817, -0.1911."
+    "notes": "R-80: opened 28 April 1877 as an athletics ground. Archibald Leitch was hired to rebuild it; original plan about 100,000, the second-largest ground in England after Crystal Palace (not staged as capacity). One 5,000-seat stand on the east side, open terracing elsewhere; after 1904-05 the East Stand had a gabled corrugated-iron roof, about 6,000 seats and a terraced enclosure. Earliest dated Chelsea match on the page September 1905 (v West Bromwich Albion). Hosted England Amateurs 9-1 Netherlands 11 December 1909 and England 1-0 Scotland 5 April 1913. Rent and price not given; Chelsea were tenants of the Mears brothers. No pre-1914 record attendance on the page. Coordinates 51.4817, -0.1911.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 34500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "old-trafford",
@@ -2241,7 +2734,18 @@
       "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914. R-179: venue of 3 matches of the 1966 World Cup: Portugal 3-1 Hungary (13 July, 29,886); Portugal 3-0 Bulgaria (16 July, 25,438); Hungary 3-1 Bulgaria (20 July, 24,129). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914. R-179: venue of 3 matches of the 1966 World Cup: Portugal 3-1 Hungary (13 July, 29,886); Portugal 3-0 Bulgaria (16 July, 25,438); Hungary 3-1 Bulgaria (20 July, 24,129). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "highbury",
@@ -2253,7 +2757,18 @@
       "https://en.wikipedia.org/wiki/Arsenal_Stadium",
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
-    "notes": "R-80: opened 6 September 1913, Arsenal 2-1 Leicester Fosse in the Second Division (Tommy Benfield scored the first goal, George Jobey the first for Arsenal); built hurriedly over the summer and not fully finished. Leased for 21 years for 20,000 pounds (the page's wording; no annual rent given). One stand on the east side, banked terracing on three sides; cost 125,000 pounds; intended to hold 90,000 (a design goal, not staged). Crowd not given on the page. Record 73,295 (1935) is later. Replaced the Manor Ground, Plumstead (manor-ground-plumstead). Coordinates 51.5578, -0.1028."
+    "notes": "R-80: opened 6 September 1913, Arsenal 2-1 Leicester Fosse in the Second Division (Tommy Benfield scored the first goal, George Jobey the first for Arsenal); built hurriedly over the summer and not fully finished. Leased for 21 years for 20,000 pounds (the page's wording; no annual rent given). One stand on the east side, banked terracing on three sides; cost 125,000 pounds; intended to hold 90,000 (a design goal, not staged). Crowd not given on the page. Record 73,295 (1935) is later. Replaced the Manor Ground, Plumstead (manor-ground-plumstead). Coordinates 51.5578, -0.1028.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 37500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "ayresome-park",
@@ -2266,7 +2781,18 @@
       "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: built in time for the 1903-04 season (no day or first match given). Owned by the club (infobox). Capacity, cost, rent and early stands not on the page (the 26,667 given there is undated). Record 53,802 (1949) is later. Coordinates 54.5642, -1.2469. R-179: venue of 3 matches of the 1966 World Cup: Soviet Union 3-0 North Korea (12 July, 23,006); Chile 1-1 North Korea (15 July, 13,792); North Korea 1-0 Italy (19 July, 17,829). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: built in time for the 1903-04 season (no day or first match given). Owned by the club (infobox). Capacity, cost, rent and early stands not on the page (the 26,667 given there is undated). Record 53,802 (1949) is later. Coordinates 54.5642, -1.2469. R-179: venue of 3 matches of the 1966 World Cup: Soviet Union 3-0 North Korea (12 July, 23,006); Chile 1-1 North Korea (15 July, 13,792); North Korea 1-0 Italy (19 July, 17,829). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "elland-road",
@@ -2279,7 +2805,18 @@
       "https://en.wikipedia.org/wiki/Elland_Road",
       "https://en.wikipedia.org/wiki/Leeds_United_F.C."
     ],
-    "notes": "R-80: first football match a neutral West Yorkshire Cup final 23 April 1898 (Hunslet 1-0 Harrogate). Leeds City formed August 1904; lease signed 13 October 1904 at 75 pounds a year (landlord not named); option to buy 5,000 pounds (March 1905), cut to 4,500 pounds in November 1905. 1905: covered west stand seating 5,000 (1,050 pounds); 1906: 4,000-seat grandstand (3,000 pounds) unveiled by Lord Mayor Joseph Hepworth before Chelsea 17 November 1906. Over 22,500 for a Bradford City derby on 30 December (gate 487 pounds; the year is not explicit on the page, probably 1905). Total capacity not given. Coordinates 53.7778, -1.5722."
+    "notes": "R-80: first football match a neutral West Yorkshire Cup final 23 April 1898 (Hunslet 1-0 Harrogate). Leeds City formed August 1904; lease signed 13 October 1904 at 75 pounds a year (landlord not named); option to buy 5,000 pounds (March 1905), cut to 4,500 pounds in November 1905. 1905: covered west stand seating 5,000 (1,050 pounds); 1906: 4,000-seat grandstand (3,000 pounds) unveiled by Lord Mayor Joseph Hepworth before Chelsea 17 November 1906. Over 22,500 for a Bradford City derby on 30 December (gate 487 pounds; the year is not explicit on the page, probably 1905). Total capacity not given. Coordinates 53.7778, -1.5722.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "burnden-park",
@@ -2292,7 +2829,18 @@
       "https://en.wikipedia.org/wiki/Burnden_Park",
       "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
     ],
-    "notes": "R-80: completed August 1895 in the text; infobox date 11 September 1895 (conflict, 1895 used). Opened by a benefit match v Preston; first League match v Everton drew 15,000. Land leased at 130 pounds a year, yet the infobox calls the club the owner (conflict left: ownedByClub false from the lease). No capacity for the period given (the 70,000 on the page is the later maximum). Record 69,912 (18 February 1933) is later. Coordinates 53.5689, -2.4161."
+    "notes": "R-80: completed August 1895 in the text; infobox date 11 September 1895 (conflict, 1895 used). Opened by a benefit match v Preston; first League match v Everton drew 15,000. Land leased at 130 pounds a year, yet the infobox calls the club the owner (conflict left: ownedByClub false from the lease). No capacity for the period given (the 70,000 on the page is the later maximum). Record 69,912 (18 February 1933) is later. Coordinates 53.5689, -2.4161.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "city-ground-nottingham",
@@ -2304,7 +2852,18 @@
       "https://en.wikipedia.org/wiki/City_Ground",
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
     ],
-    "notes": "R-80: first used a week before the 1898 FA Cup final; officially opened at the first match of 1898-99, a Division One game v Blackburn Rovers on 3 September 1898 (15,000). Wooden main stand on the west side with a barrel roof, a narrow shelter over the Trent End, a shorter roof over part of the east side. Rent not given. 32,070 for an FA Cup first-round tie v Aston Villa 'in 1898' (no date; the page does not call it a record). Coordinates 52.9400, -1.1328."
+    "notes": "R-80: first used a week before the 1898 FA Cup final; officially opened at the first match of 1898-99, a Division One game v Blackburn Rovers on 3 September 1898 (15,000). Wooden main stand on the west side with a barrel roof, a narrow shelter over the Trent End, a shorter roof over part of the east side. Rent not given. 32,070 for an FA Cup first-round tie v Aston Villa 'in 1898' (no date; the page does not call it a record). Coordinates 52.9400, -1.1328.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "meadow-lane-1910",
@@ -2316,7 +2875,18 @@
       "https://en.wikipedia.org/wiki/Meadow_Lane",
       "https://en.wikipedia.org/wiki/Notts_County_F.C."
     ],
-    "notes": "R-80: County moved there 3 September 1910; first game 1-1 v Nottingham Forest before 27,000 paying 775 pounds. A temporary stand from Trent Bridge was used at first. Landlord the city council (named only generally); rent and cost not given. No capacity or record for the period (47,310 in 1955 is later). Core meadow-lane-1886 (Notts Rangers) is a separate record; whether it is the same site is not confirmed. Coordinates 52.9425, -1.1372."
+    "notes": "R-80: County moved there 3 September 1910; first game 1-1 v Nottingham Forest before 27,000 paying 775 pounds. A temporary stand from Trent Bridge was used at first. Landlord the city council (named only generally); rent and cost not given. No capacity or record for the period (47,310 in 1955 is later). Core meadow-lane-1886 (Notts Rangers) is a separate record; whether it is the same site is not confirmed. Coordinates 52.9425, -1.1372.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "boleyn-ground-upton-park",
@@ -2328,7 +2898,18 @@
       "https://en.wikipedia.org/wiki/Boleyn_Ground",
       "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
     ],
-    "notes": "R-80: tenancy taken in 1904 (first match not given). From about 1912 West Ham rented Green Street House and grounds in East Ham from the Roman Catholic Church (the page marks this citation needed). Rent, capacity and early stands not given; the 35,016 on the page is the capacity at closure (2016). Coordinates 51.5319, 0.0394."
+    "notes": "R-80: tenancy taken in 1904 (first match not given). From about 1912 West Ham rented Green Street House and grounds in East Ham from the Roman Catholic Church (the page marks this citation needed). Rent, capacity and early stands not given; the 35,016 on the page is the capacity at closure (2016). Coordinates 51.5319, 0.0394.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-den-1910",
@@ -2339,7 +2920,18 @@
       "https://en.wikipedia.org/wiki/The_Den",
       "https://en.wikipedia.org/wiki/Millwall_F.C."
     ],
-    "notes": "R-80: opened 1910 (day, first match, builder, landlord and capacity not on the page); last game 8 May 1993. Earlier Millwall grounds per the page: Glengall Road 1885-86, Lord Nelson Ground 1886-90, Athletic Grounds 1890-1901, North Greenwich 1901-10. Coordinates not read."
+    "notes": "R-80: opened 1910 (day, first match, builder, landlord and capacity not on the page); last game 8 May 1993. Earlier Millwall grounds per the page: Glengall Road 1885-86, Lord Nelson Ground 1886-90, Athletic Grounds 1890-1901, North Greenwich 1901-10. Coordinates not read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 40500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-boulevard-hull",
@@ -2367,7 +2959,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
     ],
-    "notes": "R-82: first match, capacity and cost not read. Hull City's first League season, 1905-06, was played before it opened."
+    "notes": "R-82: first match, capacity and cost not read. Hull City's first League season, 1905-06, was played before it opened.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "bloomfield-road",
@@ -2377,7 +2980,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Bloomfield_Road"
     ],
-    "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given."
+    "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "blundell-park",
@@ -2387,7 +3001,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Blundell_Park"
     ],
-    "notes": "R-82: original capacity not given."
+    "notes": "R-82: original capacity not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "ashton-gate",
@@ -2397,7 +3022,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
     ],
-    "notes": "R-82: after the 1900 Bedminster merger City played some games there in 1900-01 but stayed at St John's Lane until 1904. Early capacity, first match and lease not given."
+    "notes": "R-82: after the 1900 Bedminster merger City played some games there in 1900-01 but stayed at St John's Lane until 1904. Early capacity, first match and lease not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "solar-de-estrada-madrid",
@@ -2452,7 +3088,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Edgeley_Park"
     ],
-    "notes": "R-86: opened 1891 for Stockport RFC; Stockport County's first game there was a 1-1 draw with Gainsborough Trinity (1902). No capacity or rent for 1902-10 on the page (the current capacity is about 10,900); record attendance 27,833 (FA Cup, Liverpool, 1950). Ownership in 1905-07 not stated; recorded as not club-owned."
+    "notes": "R-86: opened 1891 for Stockport RFC; Stockport County's first game there was a 1-1 draw with Gainsborough Trinity (1902). No capacity or rent for 1902-10 on the page (the current capacity is about 10,900); record attendance 27,833 (FA Cup, Liverpool, 1950). Ownership in 1905-07 not stated; recorded as not club-owned.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "boundary-park",
@@ -2462,7 +3109,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
     ],
-    "notes": "R-86 minimal record: the page says Boundary Park was originally opened for Oldham County F.C. and Pine Villa moved in after County folded in 1899; the opening year 1896 is not on the page read (placeholder from the page's date for the park, unverified; first-read text cut off). Capacity, rent and ownership not researched."
+    "notes": "R-86 minimal record: the page says Boundary Park was originally opened for Oldham County F.C. and Pine Villa moved in after County folded in 1899; the opening year 1896 is not on the page read (placeholder from the page's date for the park, unverified; first-read text cut off). Capacity, rent and ownership not researched.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 14500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "park-royal-qpr",
@@ -2614,7 +3272,18 @@
       "https://en.wikipedia.org/wiki/Leeds_Road",
       "https://en.wikipedia.org/wiki/Huddersfield_Town_A.F.C."
     ],
-    "notes": "R-92 minimal record: opening, Leitch plans and record from the two pages; the ground page gives no capacity; the club page names 34,000 as the planned capacity. Rent and value not researched."
+    "notes": "R-92 minimal record: opening, Leitch plans and record from the two pages; the ground page gives no capacity; the club page names 34,000 as the planned capacity. Rent and value not researched.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "exerzierweide-altona",
@@ -3116,7 +3785,18 @@
       "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
       "https://en.wikipedia.org/wiki/Vetch_Field"
     ],
-    "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated. R-105: capacity at opening not on the page (about 12,000 at closure, upwards of 30,000 at its peak; record 32,796, v Arsenal 17 Feb 1968). Coordinates 51.6164 N 3.9500 W from the page: not staged as a field."
+    "notes": "R-104: the Swansea page says Vetch Field was the home ground from 1912 and gives no opening date or capacity; the year 1912 is the club's start there. Ownership not stated. R-105: capacity at opening not on the page (about 12,000 at closure, upwards of 30,000 at its peak; record 32,796, v Arsenal 17 Feb 1968). Coordinates 51.6164 N 3.9500 W from the page: not staged as a field.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "somerton-park",
@@ -3127,7 +3807,18 @@
       "https://en.wikipedia.org/wiki/Newport_County_A.F.C.",
       "https://en.wikipedia.org/wiki/Somerton_Park"
     ],
-    "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated. R-105: the page's opening date is only '1912' and the first match is not stated. Coordinates 51.5836 N 2.9651 W from the page."
+    "notes": "R-104: the page says Somerton Park was where the club started in 1912; capacity and owner not stated. R-105: the page's opening date is only '1912' and the first match is not stated. Coordinates 51.5836 N 2.9651 W from the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-valley-charlton",
@@ -3137,7 +3828,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
     ],
-    "notes": "R-104: work began after the First World War; the first match there was played in September 1919 and it has been home since, except the 1923-24 season at The Mount, Catford. No capacity on the page."
+    "notes": "R-104: work began after the First World War; the first match there was played in September 1919 and it has been home since, except the 1923-24 season at The Mount, Catford. No capacity on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "peel-park-accrington",
@@ -3185,7 +3887,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
     ],
-    "notes": "R-104: the club's earlier fields were Steeles Field and Ravenshaws Field (bought 1887, renamed Prenton Park 1895); the 1912 opening is the present ground. Surrounded by open terraces and a paddock."
+    "notes": "R-104: the club's earlier fields were Steeles Field and Ravenshaws Field (bought 1887, renamed Prenton Park 1895); the 1912 opening is the present ground. Surrounded by open terraces and a paddock.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 14500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "spotland",
@@ -3195,7 +3908,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
     ],
-    "notes": "R-104: the page says Spotland Stadium officially opened in 1920 and has been the home ground since; no capacity."
+    "notes": "R-104: the page says Spotland Stadium officially opened in 1920 and has been the home ground since; no capacity.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "haig-avenue",
@@ -3205,7 +3929,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Southport_F.C."
     ],
-    "notes": "R-104: the page gives no opening date or historical capacity (current 6,008)."
+    "notes": "R-104: the page gives no opening date or historical capacity (current 6,008).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "bower-fold",
@@ -3225,7 +3960,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Barrow_A.F.C."
     ],
-    "notes": "R-104: opening match a 5-2 win over Eccles Borough; no capacity on the page."
+    "notes": "R-104: opening match a 5-2 win over Eccles Borough; no capacity on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 15500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-shay",
@@ -3234,7 +3980,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
     ],
-    "notes": "R-104: the page says the club moved to The Shay in 1921; it does not give the opening date or earlier use."
+    "notes": "R-104: the page says the club moved to The Shay in 1921; it does not give the opening date or earlier use.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "victoria-ground-hartlepool",
@@ -3244,7 +4001,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
     ],
-    "notes": "R-104: land bought by the rugby club in 1886 (the page says named for the Diamond Jubilee, which is 1897: not resolved); first Hartlepools United fixture 2 Sep 1908, a 6-0 win over a Newcastle United side. Capacity not on the page."
+    "notes": "R-104: land bought by the rugby club in 1886 (the page says named for the Diamond Jubilee, which is 1897: not resolved); first Hartlepools United fixture 2 Sep 1908, a 6-0 win over a Newcastle United side. Capacity not on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "seedhill",
@@ -3274,7 +4042,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Rotherham_County_F.C."
     ],
-    "notes": "R-104: earlier grounds Greasbrough Road and the Red House Ground (from 1882); capacity not on the page."
+    "notes": "R-104: earlier grounds Greasbrough Road and the Red House Ground (from 1882); capacity not on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "wembley-stadium-1923",
@@ -3310,7 +4089,18 @@
       "https://en.wikipedia.org/wiki/Ninian_Park",
       "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
     ],
-    "notes": "R-105: opening capacity not on the page (closing capacity 21,508 in 2009; record 62,634, Wales v England 17 Oct 1959). Coordinates 51.4747 N 3.2000 W from the page: not staged as a field. R-106: first purpose-built ground of the club, replacing Sophia Gardens (which lacked the facilities needed to join the Southern League). Cardiff Corporation granted the lease (seven years at 90 pounds a year at the start; later the city council as landlord); the page also lists the club as owner. Capacity 21,508 at closure in 2009 and record 62,634 (Wales v England, 17 October 1959): the 1920s capacity is not on the page."
+    "notes": "R-105: opening capacity not on the page (closing capacity 21,508 in 2009; record 62,634, Wales v England 17 Oct 1959). Coordinates 51.4747 N 3.2000 W from the page: not staged as a field. R-106: first purpose-built ground of the club, replacing Sophia Gardens (which lacked the facilities needed to join the Southern League). Cardiff Corporation granted the lease (seven years at 90 pounds a year at the start; later the city council as landlord); the page also lists the club as owner. Capacity 21,508 at closure in 2009 and record 62,634 (Wales v England, 17 October 1959): the 1920s capacity is not on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 15000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "penydarren-park",
@@ -3342,7 +4132,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Maine_Road"
     ],
-    "notes": "R-106: replaced Hyde Road (no room to expand, main stand badly damaged by fire in 1920). Record 84,569 (FA Cup v Stoke City, 3 March 1934, the highest for an English club at its own ground); all-seated capacity 35,150 at closure in 2003. The 1923 capacity, rent and ownership are not on the page."
+    "notes": "R-106: replaced Hyde Road (no room to expand, main stand badly damaged by fire in 1920). Record 84,569 (FA Cup v Stoke City, 3 March 1934, the highest for an English club at its own ground); all-seated capacity 35,150 at closure in 2003. The 1923 capacity, rent and ownership are not on the page.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "sandheys-park",
@@ -3524,7 +4325,18 @@
       "https://en.wikipedia.org/wiki/Plainmoor",
       "https://en.wikipedia.org/wiki/Torquay_United_F.C."
     ],
-    "notes": "R-111: capacity 6,200 at present (about 3,000 seated); record 21,908 (Huddersfield Town, FA Cup fourth round, 29 January 1955). The 1920s capacity and rent are not on the pages; the land is owned by the local council (undated)."
+    "notes": "R-111: capacity 6,200 at present (about 3,000 seated); record 21,908 (Huddersfield Town, FA Cup fourth round, 29 January 1955). The 1920s capacity and rent are not on the pages; the land is owned by the local council (undated).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "brunton-park",
@@ -3535,7 +4347,18 @@
       "https://en.wikipedia.org/wiki/Brunton_Park",
       "https://en.wikipedia.org/wiki/Carlisle_United_F.C."
     ],
-    "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages."
+    "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "estadio-centenario",
@@ -3651,7 +4474,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
     ],
-    "notes": "R-116: opening date and the 1930s capacity are not on the page read; no rent or coordinates read."
+    "notes": "R-116: opening date and the 1930s capacity are not on the page read; no rent or coordinates read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "sealand-road",
@@ -3660,7 +4494,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Chester_City_F.C."
     ],
-    "notes": "R-116: the page gives no opening date, capacity or rent for Sealand Road (the 6,500 capacity on the page is the later Deva Stadium); no coordinates read."
+    "notes": "R-116: the page gives no opening date, capacity or rent for Sealand Road (the 6,500 capacity on the page is the later Deva Stadium); no coordinates read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stadion-am-gesundbrunnen-berlin",
@@ -3749,7 +4594,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Aldershot_F.C."
     ],
-    "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded."
+    "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stadio-nazionale-pnf-rome",
@@ -4693,7 +5549,18 @@
       "https://en.wikipedia.org/wiki/Selhurst_Park",
       "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
     ],
-    "notes": "R-150: opened 30 August 1924. Capacity 25,194 is the present infobox figure (not 1948). Coordinates 51.39833, -0.08556 (51 23 54 N, 0 5 8 W). Hosted two matches of the 1948 Olympic football tournament (Denmark 3-1 Egypt a.e.t., 31 July, 12,000; Sweden 12-0 South Korea, 5 August, 7,110)."
+    "notes": "R-150: opened 30 August 1924. Capacity 25,194 is the present infobox figure (not 1948). Coordinates 51.39833, -0.08556 (51 23 54 N, 0 5 8 W). Hosted two matches of the 1948 Olympic football tournament (Denmark 3-1 Egypt a.e.t., 31 July, 12,000; Sweden 12-0 South Korea, 5 August, 7,110).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "griffin-park",
@@ -4706,7 +5573,18 @@
       "https://en.wikipedia.org/wiki/Griffin_Park",
       "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics"
     ],
-    "notes": "R-150: first match 1 September 1904. Capacity 12,300 is the infobox figure (12,573 in 2016 in the text), not 1948. Coordinates 51.4881833, -0.3026389. Staged the 1948 Olympic first-round match Italy 9-0 United States (2 August 1948, 20,000)."
+    "notes": "R-150: first match 1 September 1904. Capacity 12,300 is the infobox figure (12,573 in 2016 in the text), not 1948. Coordinates 51.4881833, -0.3026389. Staged the 1948 Olympic first-round match Italy 9-0 United States (2 August 1948, 20,000).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "champion-hill",
@@ -5841,7 +6719,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Kenilworth_Road"
     ],
-    "notes": "R-216: opened 1905, the year Luton Town moved in. Capacity 12,056 is the present infobox figure (not 1987-90). Coordinates 51.88417, -0.43167. Owned by Luton Borough Council, which bought the freehold from the club in February 1989 for 3.25 million pounds (so the club owned it before that date; ownedByClub is the present state). Record attendance 30,069, Luton Town v Blackpool, FA Cup sixth-round replay, 4 March 1959. 1987-90 facts as the page prints: chairman David Evans banned away supporters from the start of 1986-87 after a 1985 riot, the ban lasting four seasons with exceptions for cup matches and being repealed before 1990-91; a replacement artificial pitch was installed in summer 1989 at 60,000 pounds after a Football League Commission found excessive wear."
+    "notes": "R-216: opened 1905, the year Luton Town moved in. Capacity 12,056 is the present infobox figure (not 1987-90). Coordinates 51.88417, -0.43167. Owned by Luton Borough Council, which bought the freehold from the club in February 1989 for 3.25 million pounds (so the club owned it before that date; ownedByClub is the present state). Record attendance 30,069, Luton Town v Blackpool, FA Cup sixth-round replay, 4 March 1959. 1987-90 facts as the page prints: chairman David Evans banned away supporters from the start of 1986-87 after a 1985 riot, the ban lasting four seasons with exceptions for cup matches and being repealed before 1990-91; a replacement artificial pitch was installed in summer 1989 at 60,000 pounds after a Football League Commission found excessive wear.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stadio-olimpico-rome",
@@ -15302,7 +16191,18 @@
       "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
     ],
     "notes": "R-329: capacity 9,271; no opening year printed. Earlier grounds Glyn Road 1884-96, Millfields Road to 1930, Lea Bridge Road 1930-37; no coordinates read.",
-    "capacity": 9271
+    "capacity": 9271,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "dean-court-bournemouth",
@@ -15312,7 +16212,18 @@
       "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
     ],
     "notes": "R-329: capacity 12,357 (infobox); no opening year printed. Dorchester Town's ground used early in 2001-02 during redevelopment; no coordinates read.",
-    "capacity": 12357
+    "capacity": 12357,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 15000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "vale-park",
@@ -15584,7 +16495,18 @@
       "https://en.wikipedia.org/wiki/York_City_F.C."
     ],
     "notes": "R-329: no capacity printed; no coordinates read.",
-    "opened": 1932
+    "opened": 1932,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "york-community-stadium",
@@ -27593,7 +28515,18 @@
       "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
     ],
     "notes": "R-760 (unverified): club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973 Opened year as printed on the ground page infobox.",
-    "opened": 1872
+    "opened": 1872,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "belle-vue-doncaster",
@@ -27603,7 +28536,18 @@
       "https://en.wikipedia.org/wiki/Belle_Vue_(Doncaster)"
     ],
     "notes": "R-760 (unverified): Doncaster Rovers (1922-2006) infobox Opened year as printed on the ground page infobox.",
-    "opened": 1922
+    "opened": 1922,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "gresty-road",
@@ -27613,7 +28557,18 @@
       "https://en.wikipedia.org/wiki/Gresty_Road"
     ],
     "notes": "R-760 (unverified): Crewe Alexandra F.C. (1906-present) infobox Opened year as printed on the ground page infobox.",
-    "opened": 1906
+    "opened": 1906,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "holiday-park-durham",
@@ -27632,7 +28587,18 @@
       "https://en.wikipedia.org/wiki/County_Ground_(Swindon)"
     ],
     "notes": "R-760 (unverified): \"home to Swindon Town Football Club since 1896\" Opened year as printed on the ground page infobox.",
-    "opened": 1892
+    "opened": 1892,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "vicarage-road",
@@ -27642,7 +28608,18 @@
       "https://en.wikipedia.org/wiki/Vicarage_Road"
     ],
     "notes": "R-760 (unverified): Watford (1922-present) infobox Opened year as printed on the ground page infobox.",
-    "opened": 1921
+    "opened": 1921,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "loftus-road",
@@ -27652,7 +28629,18 @@
       "https://en.wikipedia.org/wiki/Loftus_Road"
     ],
     "notes": "R-760 (unverified): Queens Park Rangers (1917-1931, 1933-1962, 1963-present) infobox Opened year as printed on the ground page infobox.",
-    "opened": 1904
+    "opened": 1904,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "the-kursaal-southend",
@@ -27679,7 +28667,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Port_Vale_F.C."
     ],
-    "notes": "R-760 (unverified): \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912) Opened year not printed on the page read."
+    "notes": "R-760 (unverified): \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912) Opened year not printed on the page read.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fulfordgate-york",
@@ -27718,7 +28717,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Carrow_Road"
     ],
-    "notes": "R-786: infobox Opened 1935, tenant Norwich City (1935-present); capacity not read. Unverified."
+    "notes": "R-786: infobox Opened 1935, tenant Norwich City (1935-present); capacity not read. Unverified.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "southend-stadium",
@@ -27728,7 +28738,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Southend_Stadium"
     ],
-    "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified."
+    "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 15500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "buenos-aires-and-rosario-railway-ground",
@@ -27737,5 +28758,1080 @@
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
     ],
     "notes": "generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground for buenos-aires-and-rosario-railway (placeholder, D30): no source names where the club played; a start-season club needs a ground to host its matches. Replace when research finds it."
+  },
+  {
+    "id": "ayr-united-ground-1965",
+    "name": "Ayr United ground",
+    "capacity": 26000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for ayr-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "partick-thistle-ground-1965",
+    "name": "Partick Thistle ground",
+    "capacity": 30500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "east-fife-ground-1965",
+    "name": "East Fife ground",
+    "capacity": 31500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for east-fife 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "scunthorpe-united-ground-1965",
+    "name": "Scunthorpe & Lindsey United ground",
+    "capacity": 28500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for scunthorpe-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "queen-of-the-south-ground-1965",
+    "name": "Queen of the South ground",
+    "capacity": 32000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for queen-of-the-south 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "workington-ground-1965",
+    "name": "Workington ground",
+    "capacity": 29500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for workington 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stirling-albion-fc-ground-1965",
+    "name": "Stirling Albion ground",
+    "capacity": 17500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stirling-albion-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "albion-rovers-ground-1965",
+    "name": "Albion Rovers ground",
+    "capacity": 18500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for albion-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "raith-rovers-ground-1965",
+    "name": "Raith Rovers ground",
+    "capacity": 17500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for raith-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "st-johnstone-ground-1965",
+    "name": "St Johnstone ground",
+    "capacity": 18500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 30000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "oxford-united-ground-1965",
+    "name": "Oxford United ground",
+    "capacity": 18000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for oxford-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "peterborough-united-ground-1965",
+    "name": "Peterborough United ground",
+    "capacity": 18000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for peterborough-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "colchester-united-ground-1965",
+    "name": "Colchester United ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for colchester-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "alloa-athletic-ground-1965",
+    "name": "Alloa Athletic ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for alloa-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "arbroath-ground-1965",
+    "name": "Arbroath ground",
+    "capacity": 15500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for arbroath 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "greenock-morton-ground-1965",
+    "name": "Greenock Morton ground",
+    "capacity": 16500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for greenock-morton 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+  },
+  {
+    "id": "berwick-rangers-ground-1965",
+    "name": "Berwick Rangers ground",
+    "capacity": 9000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for berwick-rangers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "brechin-city-ground-1965",
+    "name": "Brechin City ground",
+    "capacity": 9000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for brechin-city 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stranraer-fc-ground-1965",
+    "name": "Stranraer ground",
+    "capacity": 8500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stranraer-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "hamilton-academical-ground-1965",
+    "name": "Hamilton Academical ground",
+    "capacity": 7500,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for hamilton-academical 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "stenhousemuir-ground-1965",
+    "name": "Stenhousemuir ground",
+    "capacity": 8000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for stenhousemuir 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "forfar-athletic-ground-1965",
+    "name": "Forfar Athletic ground",
+    "capacity": 8000,
+    "sources": [
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+    ],
+    "notes": "Generated ground for forfar-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
+  },
+  {
+    "id": "argentinos-juniors-ground",
+    "name": "Argentinos Juniors ground",
+    "capacity": 31500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for argentinos-juniors 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "banfield-athletic-club-ground",
+    "name": "Banfield ground",
+    "capacity": 53000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for banfield-athletic-club 1965 (ARG65-03, D30): capacity 53000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "boca-juniors-ground",
+    "name": "Boca Juniors ground",
+    "capacity": 61500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "chacarita-juniors-ground",
+    "name": "Chacarita Juniors ground",
+    "capacity": 28000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for chacarita-juniors 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-atlanta-ground",
+    "name": "Atlanta ground",
+    "capacity": 32000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-atlanta 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-huracan-ground",
+    "name": "Huracan ground",
+    "capacity": 52000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-huracan 1965 (ARG65-03, D30): capacity 52000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-independiente-ground",
+    "name": "Independiente ground",
+    "capacity": 63000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-independiente 1965 (ARG65-03, D30): capacity 63000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-lanus-ground",
+    "name": "Lanús ground",
+    "capacity": 29500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-lanus 1965 (ARG65-03, D30): capacity 29500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "estudiantes-la-plata-ground",
+    "name": "Estudiantes (La Plata) ground",
+    "capacity": 61500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for estudiantes-la-plata 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "ferro-carril-oeste-ground",
+    "name": "Ferro Carril Oeste ground",
+    "capacity": 57000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for ferro-carril-oeste 1965 (ARG65-03, D30): capacity 57000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "gimnasia-y-esgrima-la-plata-ground",
+    "name": "Gimnasia y Esgrima La Plata ground",
+    "capacity": 35000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "newells-old-boys-ground",
+    "name": "Newell's Old Boys ground",
+    "capacity": 48000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for newells-old-boys 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "platense-ground",
+    "name": "Platense ground",
+    "capacity": 49000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for platense 1965 (ARG65-03, D30): capacity 49000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "racing-club-avellaneda-ground",
+    "name": "Racing Club ground",
+    "capacity": 48000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for racing-club-avellaneda 1965 (ARG65-03, D30): capacity 48000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "river-plate-buenos-aires-ground",
+    "name": "River Plate ground",
+    "capacity": 60500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for river-plate-buenos-aires 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "rosario-central-ground",
+    "name": "Rosario Central ground",
+    "capacity": 60500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for rosario-central 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "san-lorenzo-de-almagro-ground",
+    "name": "San Lorenzo ground",
+    "capacity": 59000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for san-lorenzo-de-almagro 1965 (ARG65-03, D30): capacity 59000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "velez-sarsfield-ground",
+    "name": "Vélez Sarsfield ground",
+    "capacity": 55000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for velez-sarsfield 1965 (ARG65-03, D30): capacity 55000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "all-boys-ground",
+    "name": "All Boys ground",
+    "capacity": 61000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for all-boys 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-almagro-ground",
+    "name": "Almagro ground",
+    "capacity": 36500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-almagro 1965 (ARG65-03, D30): capacity 36500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "argentino-de-quilmes-ground",
+    "name": "Argentino de Quilmes ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for argentino-de-quilmes 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "arsenal-de-sarandi-ground",
+    "name": "Arsenal ground",
+    "capacity": 35500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for arsenal-de-sarandi 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "central-cordoba-rosario-ground",
+    "name": "Central Córdoba (Rosario) ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for central-cordoba-rosario 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "colon-santa-fe-ground",
+    "name": "Colón (Santa Fe) ground",
+    "capacity": 61000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for colon-santa-fe 1965 (ARG65-03, D30): capacity 61000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-defensores-de-belgrano-ground",
+    "name": "Defensores de Belgrano ground",
+    "capacity": 36500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-defensores-de-belgrano 1965 (ARG65-03, D30): capacity 36500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-espanol-buenos-aires-ground",
+    "name": "Deportivo Español ground",
+    "capacity": 34000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-espanol-buenos-aires 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-deportivo-moron-ground",
+    "name": "Deportivo Morón ground",
+    "capacity": 50500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-deportivo-moron 1965 (ARG65-03, D30): capacity 50500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "sportivo-dock-sud-ground",
+    "name": "Sportivo Dock Sud ground",
+    "capacity": 16000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for sportivo-dock-sud 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-el-porvenir-ground",
+    "name": "El Porvenir ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-el-porvenir 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "excursionistas-buenos-aires-ground",
+    "name": "Excursionistas ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for excursionistas-buenos-aires 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-italiano-buenos-aires-ground",
+    "name": "Deportivo Italiano ground",
+    "capacity": 16500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-italiano-buenos-aires 1965 (ARG65-03, D30): capacity 16500 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-los-andes-ground",
+    "name": "Los Andes ground",
+    "capacity": 59500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-los-andes 1965 (ARG65-03, D30): capacity 59500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "nueva-chicago-ground",
+    "name": "Nueva Chicago ground",
+    "capacity": 34000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for nueva-chicago 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "quilmes-cricket-club-ground",
+    "name": "Quilmes Cricket Club ground",
+    "capacity": 51500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for quilmes-cricket-club 1965 (ARG65-03, D30): capacity 51500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-san-telmo-ground",
+    "name": "San Telmo ground",
+    "capacity": 35500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-san-telmo 1965 (ARG65-03, D30): capacity 35500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-sarmiento-junin-ground",
+    "name": "Sarmiento (Junín) ground",
+    "capacity": 28000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-sarmiento-junin 1965 (ARG65-03, D30): capacity 28000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "talleres-remedios-de-escalada-ground",
+    "name": "Talleres (RdE) ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for talleres-remedios-de-escalada 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-temperley-ground",
+    "name": "Temperley ground",
+    "capacity": 34500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-temperley 1965 (ARG65-03, D30): capacity 34500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-tigre-ground",
+    "name": "Tigre ground",
+    "capacity": 13500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-tigre 1965 (ARG65-03, D30): capacity 13500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-union-santa-fe-ground",
+    "name": "Unión de Santa Fe ground",
+    "capacity": 29000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-union-santa-fe 1965 (ARG65-03, D30): capacity 29000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "villa-dalmine-ground",
+    "name": "Villa Dálmine ground",
+    "capacity": 35000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for villa-dalmine 1965 (ARG65-03, D30): capacity 35000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-almirante-brown-ground",
+    "name": "Almirante Brown ground",
+    "capacity": 33500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-almirante-brown 1965 (ARG65-03, D30): capacity 33500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "estudiantes-buenos-aires-ground",
+    "name": "Estudiantes (Buenos Aires) ground",
+    "capacity": 48500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for estudiantes-buenos-aires 1965 (ARG65-03, D30): capacity 48500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-colegiales-argentina-ground",
+    "name": "Colegiales ground",
+    "capacity": 30500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-colegiales-argentina 1965 (ARG65-03, D30): capacity 30500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "fenix-buenos-aires-1965-ground",
+    "name": "Fénix ground",
+    "capacity": 32000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for fenix-buenos-aires-1965 1965 (ARG65-03, D30): capacity 32000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "lujan-1965-ground",
+    "name": "Luján ground",
+    "capacity": 34000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for lujan-1965 1965 (ARG65-03, D30): capacity 34000 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "liniers-1965-ground",
+    "name": "Liniers ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for liniers-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "leandro-n-alem-1965-ground",
+    "name": "Leandro N. Alem ground",
+    "capacity": 31500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for leandro-n-alem-1965 1965 (ARG65-03, D30): capacity 31500 by strength band 2, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "defensores-de-cambaceres-1965-ground",
+    "name": "Defensores de Cambaceres ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for defensores-de-cambaceres-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "arsenal-de-llavallol-1965-ground",
+    "name": "Arsenal de Llavallol ground",
+    "capacity": 14000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for arsenal-de-llavallol-1965 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "flandria-1965-ground",
+    "name": "Flandria ground",
+    "capacity": 15000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for flandria-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-riestra-ground",
+    "name": "Deportivo Riestra ground",
+    "capacity": 16000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-riestra 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "comunicaciones-buenos-aires-1965-ground",
+    "name": "Comunicaciones ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for comunicaciones-buenos-aires-1965 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "sacachispas-1965-ground",
+    "name": "Sacachispas ground",
+    "capacity": 15500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for sacachispas-1965 1965 (ARG65-03, D30): capacity 15500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "barracas-central-ground",
+    "name": "Barracas Central ground",
+    "capacity": 13000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for barracas-central 1965 (ARG65-03, D30): capacity 13000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "jj-urquiza-1965-ground",
+    "name": "J.J. Urquiza ground",
+    "capacity": 15000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for jj-urquiza-1965 1965 (ARG65-03, D30): capacity 15000 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "brown-de-adrogue-1965-ground",
+    "name": "Brown de Adrogué ground",
+    "capacity": 13500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for brown-de-adrogue-1965 1965 (ARG65-03, D30): capacity 13500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "porteno-ac-1965-ground",
+    "name": "Porteño AC ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for porteno-ac-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "sportivo-palermo-villa-lynch-1965-ground",
+    "name": "Sportivo Palermo ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for sportivo-palermo-villa-lynch-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "9-de-julio-merlo-1965-ground",
+    "name": "9 de Julio ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for 9-de-julio-merlo-1965 1965 (ARG65-03, D30): capacity 7000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-acassuso-ground",
+    "name": "Acassuso ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-acassuso 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "atlas-buenos-aires-1965-ground",
+    "name": "Atlas ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for atlas-buenos-aires-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "central-argentino-san-martin-1965-ground",
+    "name": "Central Argentino ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for central-argentino-san-martin-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "centro-espanol-villa-sarmiento-1965-ground",
+    "name": "Centro Español ground",
+    "capacity": 17000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for centro-espanol-villa-sarmiento-1965 1965 (ARG65-03, D30): capacity 17000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "defensores-de-almagro-1965-ground",
+    "name": "Defensores de Almagro ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for defensores-de-almagro-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "defensores-de-corrientes-1965-ground",
+    "name": "Defensores de Corrientes ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for defensores-de-corrientes-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "deportivo-paraguayo-1965-ground",
+    "name": "Deportivo Paraguayo ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for deportivo-paraguayo-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-atletico-ferrocarril-midland-ground",
+    "name": "Ferrocarril Midland ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-ferrocarril-midland 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "general-lamadrid-1965-ground",
+    "name": "General Lamadrid ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for general-lamadrid-1965 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "general-mitre-sarandi-1965-ground",
+    "name": "General Mitre ground",
+    "capacity": 54500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for general-mitre-sarandi-1965 1965 (ARG65-03, D30): capacity 54500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "general-san-martin-avellaneda-1965-ground",
+    "name": "General San Martín ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "ituzaingo-1965-ground",
+    "name": "Ituzaingó ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for ituzaingo-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-de-bernal-1965-ground",
+    "name": "Juventud de Bernal ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for juventud-de-bernal-1965 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "juventud-unida-san-miguel-1965-ground",
+    "name": "Juventud Unida ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): capacity 7000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "la-paternal-1965-ground",
+    "name": "La Paternal ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for la-paternal-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "luz-y-fuerza-villa-udaondo-1965-ground",
+    "name": "Luz y Fuerza ground",
+    "capacity": 16500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-03, D30): capacity 16500 by strength band 3, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "macabi-buenos-aires-1965-ground",
+    "name": "Macabi ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for macabi-buenos-aires-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "pirana-buenos-aires-1965-ground",
+    "name": "Piraña ground",
+    "capacity": 16000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for pirana-buenos-aires-1965 1965 (ARG65-03, D30): capacity 16000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "club-tristan-suarez-ground",
+    "name": "Tristán Suárez ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-tristan-suarez 1965 (ARG65-03, D30): capacity 6000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "victoriano-arenas-1965-ground",
+    "name": "Victoriano Arenas ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for victoriano-arenas-1965 1965 (ARG65-03, D30): capacity 5500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "victoria-ground-stoke",
+    "name": "Victoria Ground (Stoke)",
+    "description": "Ground of stoke in 1965-66. Record attendance: 51380 on 29 March 1937 (v Arsenal) Floodlights: Floodlights installed 1956; official switch-on friendly 10 October 1956.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "rugby-park",
+    "name": "Rugby Park",
+    "description": "Ground of kilmarnock in 1965-66. Record attendance: 35995 on 10 March 1962 (v Rangers) Floodlights: Floodlights began operating at Rugby Park on 28 October 1953.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; new grandstand 1961 'to accommodate 4,000 spectators' (stand figure).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "club-atletico-defensores-unidos-ground",
+    "name": "Defensores Unidos ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-defensores-unidos 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "pilar-1965-ground",
+    "name": "Pilar ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for pilar-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   }
 ]

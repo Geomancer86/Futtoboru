@@ -49,8 +49,8 @@ final class ClubFacts {
             names.add(Cards.tinted(club.getFullName(), "text.secondary")).left().row();
         }
         StringBuilder line = new StringBuilder();
-        if (club.getCountry() != null) {
-            line.append(club.getCountry().getCommonName());
+        if (club.getCountry() != null) { // W65-15: the state the club played for on the day (Soviet Union in 1965)
+            line.append(com.rndmodgames.futtoboru.system.data.StatesByDate.countryNameOf(club, today));
         }
         if (club.getYear() != null) {
             if (line.length() > 0) {
@@ -68,14 +68,15 @@ final class ClubFacts {
         return card;
     }
 
-    /** the club's facts (name, full name, country, founded) */
-    static void clubFacts(Table table, Club club) {
+    /** the club's facts (name, full name, its country or state on {@code today} (W65-15, null = its own), founded) */
+    static void clubFacts(Table table, Club club, java.time.LocalDate today) {
         Cards.fact(table, t("club_label_club"), club.getName());
         if (club.getFullName() != null && !club.getFullName().equals(club.getName())) {
             Cards.fact(table, t("club_full_name"), club.getFullName());
         }
         if (club.getCountry() != null) {
-            Cards.fact(table, t("club_country"), club.getCountry().getCommonName());
+            Cards.fact(table, t("club_country"),
+                    com.rndmodgames.futtoboru.system.data.StatesByDate.countryNameOf(club, today));
         }
         if (club.getYear() != null) {
             Cards.fact(table, t("club_founded"), club.getYear().toString());

@@ -74,6 +74,11 @@ public final class ArtMath {
         return a + (b - a) * ux + (c - a) * uy + (a - b - c + d) * ux * uy;
     }
 
+    /** VIEW-65: perceived lightness of 0xRRGGBB, 0..255 (Rec. 601 weights). */
+    public static int luma(int rgb) {
+        return (int) Math.round(0.299 * ((rgb >> 16) & 255) + 0.587 * ((rgb >> 8) & 255) + 0.114 * (rgb & 255));
+    }
+
     /** Linear mix of two colours (0xRRGGBB). */
     public static int mix(int a, int b, double t) {
         int r = (int) Math.round(red(a) + (red(b) - red(a)) * t);

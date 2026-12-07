@@ -62,6 +62,30 @@ public final class NationalCups {
         return from != null && startYear >= from && (until == null || startYear <= until);
     }
 
+    /**
+     * C2-18a: true when the cup engine may open an edition of the cup for the season starting in {@code startYear}.
+     * A competition with {@code pyramidStage} (the 1893-98 test matches: the pyramid's moves play them) never; one
+     * with {@code openFrom} only from that season (the League Cup, the Charity Shield: listed in every English career,
+     * played only once their season's format is in the data). Without either field, always (the FA Cup).
+     */
+    public static boolean opens(Competition cup, int startYear) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        com.rndmodgames.futtoboru.system.data.GameData data = db != null ? db.getGameData() : null;
+        if (cup == null || cup.getDataId() == null || data == null) {
+            return true;
+        }
+        com.rndmodgames.futtoboru.system.data.DataRecord rec = data.get(
+                com.rndmodgames.futtoboru.system.data.GameData.COMPETITION, cup.getDataId());
+        if (rec == null) {
+            return true;
+        }
+        if (Boolean.TRUE.equals(rec.bool("pyramidStage", Boolean.FALSE))) {
+            return false;
+        }
+        Integer from = rec.integer("openFrom");
+        return from == null || startYear >= from;
+    }
+
     /** The season (start year) a date belongs to for the cup: its country's for its own calendar, else England's */
     public static int seasonOf(Competition cup, LocalDate date) {
         return ownCalendar(cup) ? SeasonCalendar.startYearOf(date, countryOf(cup))
@@ -98,7 +122,12 @@ public final class NationalCups {
                 }
             }
         }
-        return ownCalendar(cup) ? calendarOf(cup, date) : SeasonCalendar.forCupDate(date);
+        if (ownCalendar(cup)) {
+            return calendarOf(cup, date);
+        }
+        // START65-11: a cup listed in England's calendar after the FA Cup (the League Cup) reads its own rules
+        return cup != null && cup.getDataId() != null ? SeasonCalendar.forCupDate(date).withCup(cup.getDataId())
+                : SeasonCalendar.forCupDate(date);
     }
 
     /** The season label of a start year for the cup ("1890-91") */

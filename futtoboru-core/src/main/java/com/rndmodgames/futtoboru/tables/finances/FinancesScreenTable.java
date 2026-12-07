@@ -106,6 +106,16 @@ public class FinancesScreenTable extends VisTable {
             this.add(prices).left().growX().padLeft(gap).padRight(gap).row();
         }
         this.add(summaryCard(club)).left().growX().pad(gap).row();
+        com.rndmodgames.futtoboru.engine.finances.WageBudget wages = // MGR65-DESK: the board's wage budget
+                com.rndmodgames.futtoboru.engine.finances.WageBudget.of(currentGame, club);
+        if (wages != null) {
+            VisLabel budget = new WrapLabel(LanguageModLoader.format("finances_wage_budget_line",
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.budget()), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.bill()),
+                    LanguageModLoader.getValue(wages.over() ? "finances_wage_budget_over"
+                            : "finances_wage_budget_within")));
+            budget.setName(WAGE_BUDGET_NAME);
+            this.add(budget).left().growX().padLeft(gap).padRight(gap).row();
+        }
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
@@ -135,6 +145,10 @@ public class FinancesScreenTable extends VisTable {
                 calculateMatchIncomeStats(club, Match.CUP_MATCH), awayPlayed(club, Match.CUP_MATCH));
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
                 calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH), awayPlayed(club, Match.FRIENDLY_MATCH));
+        // CONT-14: each continental cup has its own line, by name (its gates are out of the cup row)
+        for (String competition : continentalNames(club)) {
+            displayMatchIncomeRow(income, competition, calculateMatchIncomeStats(club, Match.CUP_MATCH, competition), 0);
+        }
         // FIX-INCOME (playtest 4 Dec, bug 6): the rows add up to the total: tickets already sold for a home match
         // still to come, and any match of another kind, were in the total but in no row
         BigDecimal[] rest = aheadAndOther(club);
@@ -158,6 +172,15 @@ public class FinancesScreenTable extends VisTable {
         VisLabel awayNote = Cards.prose(LanguageModLoader.getValue("finances_away_note"), "text.secondary");
         awayNote.setName("finance-away-note");
         this.add(awayNote).left().padLeft(gap).padRight(gap).row();
+        // GATE65-01: what the gate rules took and gave this season (levy, visitors' shares), when any rule ran
+        com.rndmodgames.futtoboru.engine.finances.GateRuleTotals rules =
+                com.rndmodgames.futtoboru.engine.finances.GateRuleTotals.of(club, getCurrentSeasonStart(), null);
+        if (!rules.isEmpty()) {
+            VisLabel gateRules = Cards.prose(LanguageModLoader.format("finances_gate_rules", books(rules.levy()),
+                    books(rules.shareGiven()), books(rules.shareTaken())), "text.secondary");
+            gateRules.setName("finance-gate-rules-line");
+            this.add(gateRules).left().padLeft(gap).padRight(gap).row();
+        }
 
         // G-13: friendly guarantees, season and month; then the season's whole income
         LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
@@ -203,6 +226,16 @@ public class FinancesScreenTable extends VisTable {
         sourceOfEconomy(tickets, club); // FILLER-MARK: where the season-ticket price comes from
         tickets.setWrap(true);
         this.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
+        // POL-07: the season's fees that crossed moneys, ours in normal type and theirs in small
+        VisTable fees = feesAcrossMoneys(club);
+        if (fees != null) {
+            this.add(fees).left().padLeft(gap).padRight(gap).row();
+        }
+        // POL-09: the pools and television money still to come at season end, from last year's share
+        VisLabel coming = distributionForecast(club);
+        if (coming != null) {
+            this.add(coming).left().growX().padLeft(gap).padRight(gap).row();
+        }
         // VH-4b: what illness, hurt and drink did to the books, in words (doctor's bills, fines, wages to men abed)
         String vices = vicesLine(club);
         if (vices != null) {
@@ -285,6 +318,103 @@ public class FinancesScreenTable extends VisTable {
         }
     }
 
+    /**
+     * POL-09: "Pools and television money, paid in June: about £X (last season's share)", or null when the League pays
+     * none in this era or this season's money is already in the books. A first season without history says the figure
+     * is a rough one (placeholder, D30).
+     */
+    VisLabel distributionForecast(Club club) {
+        if (club == null || currentGame == null || currentGame.getGameDate() == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, club);
+        if (league == null || league.getDataId() == null) {
+            return null;
+        }
+        java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+        int season = SeasonCalendar.playedSeasonOf(today,
+                com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league));
+        java.time.LocalDate due = null;
+        if (league.getEditions() != null) {
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition ed : league.getEditions()) {
+                if (ed != null && ed.getStartDate() != null && ed.getEndDate() != null
+                        && ed.getStartDate().getYear() == season) {
+                    due = ed.getEndDate().toLocalDate();
+                }
+            }
+        }
+        int members = league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0;
+        com.rndmodgames.futtoboru.engine.finances.DistributionForecast.Forecast f =
+                com.rndmodgames.futtoboru.engine.finances.DistributionForecast.of(club, league.getDataId(), season,
+                        getCurrentSeasonStart(),
+                        due, com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.series(), members);
+        if (f == null) {
+            return null;
+        }
+        String money = com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, f.books());
+        String key = (f.due() != null ? "pol09_finances_coming" : "pol09_finances_coming_end")
+                + (f.lastYear() ? "" : "_rough");
+        String text = f.due() != null
+                ? LanguageModLoader.format(key, com.rndmodgames.futtoboru.engine.messages.MessageManager
+                        .monthName(f.due().getMonthValue()), money)
+                : LanguageModLoader.format(key, money);
+        VisLabel l = Cards.tinted(text, "text.secondary");
+        l.setName("finance-distribution-forecast");
+        l.setWrap(true);
+        return l;
+    }
+
+    /**
+     * POL-07: this season's transfer fees that crossed moneys, one row each: who the other club was, our side of the
+     * fee in normal type and theirs after it in small type (as the fee passed, at the rate of its day). Null when
+     * there were none.
+     */
+    VisTable feesAcrossMoneys(Club club) {
+        if (club == null || club.getId() == null || currentGame == null) {
+            return null;
+        }
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        VisTable t = null;
+        for (com.rndmodgames.futtoboru.data.recruitment.Approach a : currentGame.getApproaches()) {
+            if (a == null || a.getFeeOriginal() == null || a.getFeeCurrency() == null
+                    || a.getFeeReceivedCurrency() == null || a.getFeeRate() == null
+                    || a.getFeeAgreed() == null || a.getFeeAgreed().isBefore(seasonStart)) {
+                continue;
+            }
+            boolean bought = club.getId().equals(a.getClub());
+            if (!bought && !club.getId().equals(a.getOwnClub())) {
+                continue;
+            }
+            Club other = currentGame.getClubById(bought ? a.getOwnClub() : a.getClub());
+            java.time.LocalDate day = a.getFeeAgreed().toLocalDate();
+            BigDecimal original = a.getFeeOriginal();
+            BigDecimal received = original.multiply(a.getFeeRate()).setScale(2, java.math.RoundingMode.HALF_UP);
+            com.rndmodgames.futtoboru.engine.finances.Amount paid = com.rndmodgames.futtoboru.engine.finances.Amount
+                    .of(original, a.getFeeCurrency());
+            com.rndmodgames.futtoboru.engine.finances.Amount got = com.rndmodgames.futtoboru.engine.finances.Amount
+                    .of(received, a.getFeeReceivedCurrency());
+            com.rndmodgames.futtoboru.engine.finances.ForeignMoney pair = bought
+                    ? com.rndmodgames.futtoboru.engine.finances.ForeignMoney.of(paid, got, day)
+                    : com.rndmodgames.futtoboru.engine.finances.ForeignMoney.of(got, paid, day);
+            if (pair == null) {
+                continue;
+            }
+            if (t == null) {
+                t = new VisTable(true);
+                VisLabel head = Cards.tinted(LanguageModLoader.getValue("pol07_finances_fees"), "text.secondary");
+                head.setName("finance-fees-head");
+                t.add(head).left().colspan(2).row();
+            }
+            VisLabel who = Cards.tinted(LanguageModLoader.format(
+                    bought ? "pol07_finances_fee_bought" : "pol07_finances_fee_sold",
+                    other != null ? other.getName() : ""), "text.secondary");
+            t.add(who).left().minWidth(UiTheme.size("col.xwide"));
+            t.add(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.of(pair.ours(), pair,
+                    UiTheme.size("col.xwide") * 2)).left().row();
+        }
+        return t;
+    }
+
     /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
     private com.rndmodgames.futtoboru.system.data.GameData gameData() {
         return game.getSession().database() == null ? null : game.getSession().database().getGameData();
@@ -364,6 +494,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** TRAVEL-01: name of the standing travel policy button, for the flow test */
+    public static final String WAGE_BUDGET_NAME = "finance-wage-budget";
     public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
 
     /**
@@ -788,6 +919,7 @@ public class FinancesScreenTable extends VisTable {
         int n = 0;
         for (Match m : club.getPlayedMatches()) {
             if (m != null && m.getMatchType() != null && m.getMatchType() == matchType
+                    && !m.isContinental() // CONT-14: a continental cup has its own line
                     && club.getId().equals(m.getAwayClubId()) && m.getMatchDateTime() != null
                     && !m.getMatchDateTime().isBefore(seasonStart)) {
                 n++;
@@ -916,21 +1048,20 @@ public class FinancesScreenTable extends VisTable {
         }
         displayExpenseRow(d, LanguageModLoader.getValue("finances_debt_interest"), b.getActualInterest());
         if (today != null) {
+            // ECO-16: the club borrows at its own country's series (Argentina's banks), the Bank of England's elsewhere
             com.rndmodgames.futtoboru.engine.finances.BankRate.Change now = com.rndmodgames.futtoboru.engine.finances
-                    .BankRate.changeOn(com.rndmodgames.futtoboru.engine.finances.BankRate.series(), today);
+                    .BankRate.changeOn(com.rndmodgames.futtoboru.engine.finances.BankRate.forClub(club), today);
             if (now != null) {
-                VisLabel rate = Cards.tinted(LanguageModLoader.format("finances_bank_rate_line",
-                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(now.rate()),
-                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(BudgetManager.annualRate(today))),
-                        "text.primary");
+                VisLabel rate = Cards.tinted(BudgetManager.bankRateLine(club, today), "text.primary");
                 rate.setName("finance-bank-rate");
                 com.rndmodgames.futtoboru.system.data.GameData data = gameData(); // FILLER-MARK: Bank Rate and margin
                 com.rndmodgames.futtoboru.ui.UiTooltips.tipText(rate, com.rndmodgames.futtoboru.system.data.Provenance.weakest(
-                        com.rndmodgames.futtoboru.system.data.Provenance.bankRate(data, now.day().toString()),
+                        com.rndmodgames.futtoboru.system.data.Provenance.bankRate(data,
+                                com.rndmodgames.futtoboru.engine.finances.BankRate.ownSeriesOf(club), now.day().toString()),
                         data == null ? null : data.get(com.rndmodgames.futtoboru.system.data.GameData.FINANCE_RULE,
                                 com.rndmodgames.futtoboru.engine.finances.FinanceRules.OVERDRAFT_MARGIN)));
                 d.add(rate).colspan(2).left().padTop(UiTheme.space("xxs")).row();
-                VisLabel why = Cards.prose(BudgetManager.bankRateWhy(today), "text.secondary");
+                VisLabel why = Cards.prose(BudgetManager.bankRateWhy(club, today), "text.secondary");
                 why.setName("finance-bank-why");
                 d.add(why).colspan(2).left().growX().row();
             }
@@ -1107,6 +1238,27 @@ public class FinancesScreenTable extends VisTable {
      * If MatchIncome exists, it means tickets were sold, so we count it.
      */
     private MatchIncomeStats calculateMatchIncomeStats(Club club, Integer matchType) {
+        return calculateMatchIncomeStats(club, matchType, null);
+    }
+
+    /** CONT-14: the names of the continental cups the club booked a gate in this season, in first-booked order */
+    java.util.List<String> continentalNames(Club club) {
+        java.util.LinkedHashSet<String> names = new java.util.LinkedHashSet<>();
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        for (MatchIncome i : club.getMatchIncomes()) {
+            if (i != null && i.getCompetitionName() != null && i.getMatchDate() != null
+                    && !i.getMatchDate().isBefore(seasonStart)) {
+                names.add(i.getCompetitionName());
+            }
+        }
+        return new java.util.ArrayList<>(names);
+    }
+
+    /**
+     * CONT-14: as {@link #calculateMatchIncomeStats(Club, Integer)} for the gates of one continental cup
+     * ({@code competition}, its name on the gate entry); null counts only the gates of no continental cup.
+     */
+    private MatchIncomeStats calculateMatchIncomeStats(Club club, Integer matchType, String competition) {
         MatchIncomeStats stats = new MatchIncomeStats();
         List<MatchIncome> matchIncomes = club.getMatchIncomes();
         
@@ -1129,8 +1281,8 @@ public class FinancesScreenTable extends VisTable {
                 typeMatches = true;
             }
             
-            if (typeMatches &&
-                income.getMatchDate() != null && 
+            if (typeMatches && java.util.Objects.equals(competition, income.getCompetitionName()) &&
+                income.getMatchDate() != null &&
                 !income.getMatchDate().isBefore(seasonStart)) {
                 
                 // Only count each match once (by match ID)

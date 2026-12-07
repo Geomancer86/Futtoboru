@@ -98,7 +98,8 @@ class AdmissionTablesTests extends BaseTest {
         Club home = world.club(0); // no country, pound books: England's table
         Match match = world.leagueMatch(home, world.club(1));
         match.setMatchDateTime(LocalDateTime.of(1965, 10, 2, 15, 0));
-        assertEquals(0, new BigDecimal("0.15").compareTo(new MatchScheduler(application).ticketPrice(home, match)), "3s");
+        assertEquals(0, new BigDecimal("0.2").compareTo(new MatchScheduler(application).ticketPrice(home, match)),
+                "the club's own 4s (FIX-GATE65), above the League's 3s minimum");
     }
 
     @Test

@@ -209,10 +209,18 @@ public final class PlayerBot {
      * ({@link NewCareerBuilder}) for a new manager, England and {@code strategy.clubDataId}.
      */
     public static PlayerBot newGame(long seed, Strategy strategy) {
+        return newGame(seed, strategy, "1888-89");
+    }
+
+    /** LD-14: as {@link #newGame(long, Strategy)}, starting in the season of that data id ("1893-94") */
+    public static PlayerBot newGame(long seed, Strategy strategy, String seasonDataId) {
         Futtoboru app = new Futtoboru(seed);
         app.prepareNewGame();
 
-        Season season = DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
+        Season season = DatabaseLoader.getInstance().getSeasonByDataId(seasonDataId);
+        if (season == null) {
+            throw new IllegalArgumentException("no season " + seasonDataId + " in the new game");
+        }
         Country england = DatabaseLoader.getInstance().getCountryByDataId("england");
         Profession secretary = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
         Person owner = new Person();

@@ -260,7 +260,7 @@ public final class StaffPosts {
         }
         String label = label(game, club, s.getPost());
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(MSG_APPLICANTS);
         m.setPriority(MessagePriority.NORMAL);

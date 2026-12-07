@@ -47,19 +47,33 @@ public final class Overdraft {
 
     /** @return the part of the limit an owned ground secures (none for a tenant) */
     public static BigDecimal groundSecurity(Club club, Map<String, BigDecimal> rules) {
+        return groundSecurity(club, rules, BigDecimal.ONE);
+    }
+
+    /**
+     * ECO65-WALK: as above, the default ground value (a figure of 1888 pounds) carried to the day's price level by
+     * {@code level} ({@link com.rndmodgames.futtoboru.system.newgame.Inflation#costFactor}); a ground's own value
+     * in the data stands as it is.
+     */
+    public static BigDecimal groundSecurity(Club club, Map<String, BigDecimal> rules, BigDecimal level) {
         Stadium ground = club != null ? club.getStadium() : null;
         if (ground == null || !ground.isOwned()) {
             return BigDecimal.ZERO;
         }
         // Stadium.getValue() reads zero for a ground with no value in the data: the default value stands in
         BigDecimal value = ground.getValue() != null && ground.getValue().signum() > 0 ? ground.getValue()
-                : rules.get(FinanceRules.DEFAULT_GROUND_VALUE);
+                : rules.get(FinanceRules.DEFAULT_GROUND_VALUE).multiply(level);
         BigDecimal share = rules.get(FinanceRules.OVERDRAFT_GROUND_SHARE);
         return value == null || share == null ? BigDecimal.ZERO : value.multiply(share).setScale(2, RoundingMode.HALF_UP);
     }
 
     /** @return the part of the limit the guarantors' names secure: their generosity times the pounds of a name */
     public static BigDecimal guarantee(Club club, String standing, Map<String, BigDecimal> rules) {
+        return guarantee(club, standing, rules, BigDecimal.ONE);
+    }
+
+    /** ECO65-WALK: as above, a name's pounds (a figure of 1888) carried to the day's price level by {@code level} */
+    public static BigDecimal guarantee(Club club, String standing, Map<String, BigDecimal> rules, BigDecimal level) {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         if (committee == null) {
             return BigDecimal.ZERO;
@@ -73,7 +87,7 @@ public final class Overdraft {
             }
         }
         return each == null ? BigDecimal.ZERO
-                : each.multiply(BigDecimal.valueOf(generosity)).setScale(2, RoundingMode.HALF_UP);
+                : each.multiply(level).multiply(BigDecimal.valueOf(generosity)).setScale(2, RoundingMode.HALF_UP);
     }
 
     /**
@@ -81,7 +95,13 @@ public final class Overdraft {
      *         club's book money (ECO-06; the parts are engine pounds)
      */
     public static BigDecimal limit(Club club, String standing, Map<String, BigDecimal> rules) {
-        return BookMoney.toBooks(club, groundSecurity(club, rules).add(guarantee(club, standing, rules)));
+        return limit(club, standing, rules, BigDecimal.ONE);
+    }
+
+    /** ECO65-WALK: {@link #limit(Club, String, Map)} with the 1888-pound figures carried to the price level {@code level} */
+    public static BigDecimal limit(Club club, String standing, Map<String, BigDecimal> rules, BigDecimal level) {
+        return BookMoney.toBooks(club,
+                groundSecurity(club, rules, level).add(guarantee(club, standing, rules, level)));
     }
 
     /** @return true when {@code debt} has reached the near share of {@code limit} but not passed the limit */
@@ -108,6 +128,16 @@ public final class Overdraft {
      *         without a series
      */
     public static String whyKey(List<BankRate.Change> series, LocalDate day) {
+        return whyKey(series, day, null);
+    }
+
+    /**
+     * ECO-16: the why line's key for a club borrowing at {@code country}'s own series ({@code null}: the Bank of
+     * England's): a change's own reason as above, else the country's raised/lowered/stands line
+     * ({@code finances_bank_why_argentina_up}...).
+     */
+    public static String whyKey(List<BankRate.Change> series, LocalDate day, String country) {
+        String generic = country == null ? "finances_bank_why_" : "finances_bank_why_" + country.replace('-', '_') + "_";
         BankRate.Change c = BankRate.changeOn(series, day);
         if (c == null) {
             return null;
@@ -117,8 +147,13 @@ public final class Overdraft {
         }
         BankRate.Change before = BankRate.previous(series, c);
         if (before == null) {
-            return "finances_bank_why_stands";
+            return generic + "stands";
         }
-        return c.rate().compareTo(before.rate()) >= 0 ? "finances_bank_why_up" : "finances_bank_why_down";
+        return generic + (c.rate().compareTo(before.rate()) >= 0 ? "up" : "down");
+    }
+
+    /** ECO-16: the key of the screen's rate line: "Bank Rate 6 per cent..." or the country's own bank's line */
+    public static String rateLineKey(String country) {
+        return country == null ? "finances_bank_rate_line" : "finances_bank_rate_line_" + country.replace('-', '_');
     }
 }

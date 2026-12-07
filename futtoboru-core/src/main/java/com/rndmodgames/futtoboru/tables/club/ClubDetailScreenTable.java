@@ -79,7 +79,8 @@ public class ClubDetailScreenTable extends VisTable {
         // prose, the staff posts (with status chips and Apply) on a card; below the front page (F-18)
         VisTable clubCard = Cards.card();
         Cards.section(clubCard, LanguageModLoader.getValue("club_information"), 2);
-        ClubFacts.clubFacts(clubCard, club);
+        ClubFacts.clubFacts(clubCard, club, currentGame == null || currentGame.getGameDate() == null ? null
+                : currentGame.getGameDate().toLocalDate());
         if (club.getClubBalance() != null) {
             Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance()),
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);

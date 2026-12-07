@@ -577,6 +577,40 @@ public final class Signings {
             BetterTerms.aiDaily(game, now, root); // AIP-03 (D31): AI clubs reward a deserving regular by the same raise
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
+        keepEleven(game, now, root); // FIX-SCOTREG (D31): after the day's moves, no club is left under eleven men
+    }
+
+    /** FIX-SCOTREG: the player's club's letter when its committee engaged local men to keep eleven */
+    public static final String MSG_KEPT_ELEVEN = "KEPT_ELEVEN";
+
+    /**
+     * FIX-SCOTREG (D31): every club left under eleven registered men (or without a 2-3-5) by the day's moves engages
+     * local men up to eleven ({@link ContractManager#keepEleven}); the player's club is told by its committee, with
+     * the why line.
+     */
+    static void keepEleven(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            int before = club.getPlayers() != null ? club.getPlayers().size() : 0;
+            List<Player> men = ContractManager.keepEleven(game, club, day, root);
+            if (!men.isEmpty()) {
+                com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME, "Signings",
+                        club.getName() + " had " + before + " men on " + day + ": " + men.size() + " local men engaged");
+            }
+            if (men.isEmpty() || !Shortlists.isHuman(game, club)) {
+                continue;
+            }
+            StringBuilder names = new StringBuilder();
+            for (Player p : men) {
+                names.append(names.length() > 0 ? ", " : "").append(CandidateSources.name(p.getPerson()));
+            }
+            Message m = post(game, club, now, MSG_KEPT_ELEVEN,
+                    LanguageModLoader.format("scotreg_kept_eleven_title", club.getName()),
+                    LanguageModLoader.format("scotreg_kept_eleven_body", club.getName(), Integer.toString(before),
+                            Integer.toString(men.size()), names.toString())
+                            + "\n\n" + LanguageModLoader.getValue("scotreg_kept_eleven_why"));
+            m.setActionScreen(GameScreenId.MAIN_SQUAD);
+        }
     }
 
     /** Every offer due today is answered, in (due, id) order: the first acceptance wins the man. */
@@ -752,7 +786,10 @@ public final class Signings {
             }
             ClubJudges judges = ClubJudges.of(game, club, root); // SCT-03: its own judges' estimates, not the truth
             Map<Position.Line, Double> weakest = fill ? null : weakestRegulars(club, judges::ability);
-            List<Player> ranked = ranked(game, club, judges::ability, weakest, now);
+            // RG-10 (D31): the talk it has heard about a man, read through its own judges, lifts its interest in him
+            List<Player> ranked = ranked(game, club,
+                    com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, club, judges::ability, root),
+                    weakest, now);
             if (ranked.isEmpty()) {
                 // AIP-02: nobody worth an offer: the trainer goes to see a man of the list, else an advert for one
                 if (inCredit(club) && (fill || !scout(game, club, judges, now, root))) {
@@ -1124,7 +1161,7 @@ public final class Signings {
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
     public static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);

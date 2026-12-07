@@ -29,7 +29,8 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.system.Log;
-import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -401,7 +402,8 @@ public final class TacticLedger {
         try {
             if (match.getOrders() != null && !match.getOrders().isBlank()) {
                 for (MatchCommand c : MatchCommand.decode(match.getOrders())) {
-                    if (c.side() == (home ? Team.HOME : Team.AWAY) && c.kind() != MatchCommand.Kind.TALK) {
+                    if (c.side() == (home ? Team.HOME : Team.AWAY) && c.kind() != MatchCommand.Kind.TALK
+                            && c.kind() != MatchCommand.Kind.SUBSTITUTE) {
                         orders.add(c);
                     }
                 }

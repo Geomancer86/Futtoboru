@@ -56,6 +56,7 @@ public final class ViewFrame implements FrameContext {
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private LocalDateTime kickOff;
+    private boolean floodlit;
     private double latitude = Double.NaN;
     private double longitude = Double.NaN;
     private String place;
@@ -77,6 +78,7 @@ public final class ViewFrame implements FrameContext {
     private final double[] tossEra = { 1, 0, 0 };
     private AtmosphereContext atmosphere;
     private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    private EraLook eraLook = EraLook.VICTORIAN;
     /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
     private boolean nets;
     private final GoalMoment moment = new GoalMoment();
@@ -89,6 +91,7 @@ public final class ViewFrame implements FrameContext {
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
+    private final SoundCues soundCues = new SoundCues();
     private long vfxSeed = DEFAULT_COSMETIC_SEED;
     private ActorLabels.Names names;
     private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
@@ -267,6 +270,15 @@ public final class ViewFrame implements FrameContext {
         this.longitude = longitude;
     }
 
+    /** VIEW-NIGHT: the ground has floodlight pylons (the flag); false keeps the plain daylight view. */
+    public boolean floodlit() {
+        return floodlit;
+    }
+
+    public void setFloodlit(boolean floodlit) {
+        this.floodlit = floodlit;
+    }
+
     /** C-11 / E-07: the home club's data id, the key of the town's smoke level ({@link FogClimate}); null when unknown. */
     public String place() {
         return place;
@@ -435,6 +447,15 @@ public final class ViewFrame implements FrameContext {
         return atmosphere;
     }
 
+    /** VIEW-65: the look of the match's day (white ball, numbers, kit cut, stands); the 1888 look until set. */
+    public EraLook eraLook() {
+        return eraLook;
+    }
+
+    public void setEraLook(EraLook look) {
+        this.eraLook = look == null ? EraLook.VICTORIAN : look;
+    }
+
     public AtmosphereEra atmosphereEra() {
         return atmosphereEra;
     }
@@ -504,6 +525,11 @@ public final class ViewFrame implements FrameContext {
     /** VFX-01: the view events waiting for the particle pass, and the last woodwork strike (the frame's shudder). */
     public VfxEvents vfx() {
         return vfx;
+    }
+
+    /** SND-04a: the sound cues waiting for the match screen's player (pure data; nothing plays here). */
+    public SoundCues soundCues() {
+        return soundCues;
     }
 
     /**
@@ -591,6 +617,18 @@ public final class ViewFrame implements FrameContext {
     public void setBallView(double x, double y) {
         this.ballViewX = x;
         this.ballViewY = y;
+    }
+
+    /** SND-07: the sign of x the home side attacks now (+1 or -1; 0 until a pass has read it). View only. */
+    private int homeAttackSign;
+
+    public int homeAttackSign() {
+        return homeAttackSign;
+    }
+
+    /** SND-07: set by {@link SoundCuePass} each frame from the home side's tactics (the crowd's danger reads it). */
+    public void setHomeAttackSign(int sign) {
+        this.homeAttackSign = Integer.signum(sign);
     }
 
     /** MD-02b: which surname labels show (the ball carrier by default). */

@@ -1,0 +1,135 @@
+[
+  {
+    "country": "trinidad-and-tobago",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1960,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Russell": 1
+        },
+        "lastNames": {
+          "Latapy": 1
+        }
+      },
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 15,
+        "firstNames": {
+          "Aurtis": 1,
+          "Avery": 1,
+          "Brent": 1,
+          "Carlos": 1,
+          "Clayton": 1,
+          "Cyd": 1,
+          "David": 1,
+          "Dennis": 1,
+          "Dwight": 1,
+          "Evans": 1,
+          "Ian": 1,
+          "Jason": 1,
+          "Kelvin": 1,
+          "Marvin": 1,
+          "Stern": 1
+        },
+        "lastNames": {
+          "John": 2,
+          "Andrews": 1,
+          "Charles": 1,
+          "Cox": 1,
+          "Edwards": 1,
+          "Gray": 1,
+          "Ince": 1,
+          "Jack": 1,
+          "Lawrence": 1,
+          "Sancho": 1,
+          "Scotland": 1,
+          "Whitley": 1,
+          "Wise": 1,
+          "Yorke": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 6,
+        "firstNames": {
+          "Anthony": 1,
+          "Chris": 1,
+          "Collin": 1,
+          "Cornell": 1,
+          "Densill": 1,
+          "Kenwyne": 1
+        },
+        "lastNames": {
+          "Birchall": 1,
+          "Glen": 1,
+          "Jones": 1,
+          "Samuel": 1,
+          "Theobald": 1,
+          "Wolfe": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 2,
+        "firstNames": {
+          "Joevin": 1,
+          "Kevin": 1
+        },
+        "lastNames": {
+          "Jones": 1,
+          "Molino": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Rio": 1
+        },
+        "lastNames": {
+          "Cardines": 1
+        }
+      }
+    ],
+    "barred": [
+      "Anthony Wolfe",
+      "Aurtis Whitley",
+      "Avery John",
+      "Brent Sancho",
+      "Carlos Edwards",
+      "Chris Birchall",
+      "Clayton Ince",
+      "Collin Samuel",
+      "Cornell Glen",
+      "Cyd Gray",
+      "David Charles",
+      "David Edwards",
+      "David Jack",
+      "David Jones",
+      "Dennis Jones",
+      "Dennis Lawrence",
+      "Dennis Wise",
+      "Densill Theobald",
+      "Dwight Yorke",
+      "Evans Wise",
+      "Ian Cox",
+      "Jason Scotland",
+      "Joevin Jones",
+      "Kelvin Jack",
+      "Kenwyne Jones",
+      "Kevin Molino",
+      "Marvin Andrews",
+      "Rio Cardines",
+      "Russell Latapy",
+      "Stern John"
+    ]
+  }
+]

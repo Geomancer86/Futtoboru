@@ -76,6 +76,7 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
             case CORNER:
             case FREE_KICK:
             case BALL_CONTROL:
+            case PENALTY_AWARDED: // PEN-WHISTLE: the whistle's cue; the later PENALTY carries the story
                 return MatchEventLevel.FULL; // MD-02h: counted for the stats, the reporter has no line for them
             default:
                 return MatchEventLevel.KEY;

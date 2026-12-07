@@ -26,6 +26,11 @@ public final class MatchViewer {
     /** D-10: the goal replay's own speed (a share of normal) and whether it wears the newsprint plate */
     private double replaySpeed = 1.0;
     private boolean replayPlate;
+    /** SND-04b: every live sound cue with its tick, so a replay re-emits the cues of the ticks it shows. */
+    private final SoundCueRing soundRing = new SoundCueRing();
+    private final SoundCuePass sounds;
+    /** SND-04b: the last replay tick whose ring cues were re-emitted. */
+    private long replayHeardTick;
     private PreMatchScene intro;
     private PostMatchScene outro;
     private HalfTimeScene halfTime;
@@ -68,9 +73,18 @@ public final class MatchViewer {
             throw new IllegalStateException("MatchSystems.installDrawPasses must install the InterpolationPass");
         }
         interpolation.setCelebration(frame.celebration());
+        SoundCuePass sounds = world.engine().getSystem(SoundCuePass.class);
+        this.sounds = sounds;
+        if (sounds != null) {
+            sounds.setRing(soundRing); // SND-04b: live cues kept beside the replay buffer
+            sounds.setRefereeOnField(world.params().rules == null || world.params().rules.refereeOnField());
+        }
         this.step = () -> {
             tick.run();
             interpolation.capture();
+            if (sounds != null) {
+                sounds.capture(world.tickCount()); // SND-04a: every tick, so fast-forward misses no shot
+            }
             recorder.record(interpolation, world.tickCount(), frame);
         };
     }
@@ -87,6 +101,11 @@ public final class MatchViewer {
         this.atmosphere = atmosphere;
         frame.setExhibitionPlan(atmosphere == null ? null : atmosphere.exhibition());
         frame.setAtmosphere(atmosphere, era);
+    }
+
+    /** VIEW-65: the era look of the match's day, set once by the match screen. */
+    public void setEraLook(EraLook look) {
+        frame.setEraLook(look);
     }
 
     public AtmosphereContext atmosphere() {
@@ -119,6 +138,13 @@ public final class MatchViewer {
             }
         }
         boolean replaying = replayClip != null;
+        if (replaying && sounds != null) { // SND-04b: the replay's own cues, tick by tick as it shows them
+            long shown = shownTick();
+            if (shown > replayHeardTick) {
+                sounds.replay(replayHeardTick, shown);
+            }
+            replayHeardTick = shown;
+        }
         int steps = paused || replaying || introOn || outroOn || halfOn ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused);
@@ -182,6 +208,21 @@ public final class MatchViewer {
         return halfTime;
     }
 
+    /**
+     * SND-04b: the match's event log, for the referee's whistle and the crowd triggers of the cue tap (the match screen
+     * passes {@code live.events()} before the first frame). Null: ball and body cues only.
+     */
+    public void setEventLog(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log) {
+        if (sounds != null) {
+            sounds.setEventLog(log);
+        }
+    }
+
+    /** SND-04b: the sound cues of the last ticks run, by tick, for replays. */
+    public SoundCueRing soundRing() {
+        return soundRing;
+    }
+
     /** The poses of the last ~20 s of ticks run through this viewer. */
     public ReplayBuffer recorder() {
         return recorder;
@@ -208,6 +249,8 @@ public final class MatchViewer {
         replayPlate = false;
         replayClip = clip;
         replayAt = 0;
+        replayHeardTick = clip.tickAt(0) - 1;
+        frame.setReplaying(true); // SND-04b: live cue capture waits from now, not from the next frame
         interpolation.setReplay(clip, 0);
         int b = ballIndex();
         if (b >= 0 && b < clip.entities()) {
@@ -236,6 +279,7 @@ public final class MatchViewer {
         replayClip = null;
         replayPlate = false;
         frame.setPlate(false);
+        frame.setReplaying(false); // SND-04b: the ticks after the replay are heard live again
         interpolation.setReplay(null, 0);
         int b = ballIndex();
         if (b >= 0) {

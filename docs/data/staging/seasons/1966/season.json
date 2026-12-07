@@ -661,6 +661,97 @@
         "https://www.rsssf.org/tablesp/peru2hist.html"
       ],
       "notes": "POOL-LATAM: 10 clubs, 18 matches, table as printed (no goals). Porvenir Miraflores champions and promoted; Atletico Lusitania relegated to the Liga de Lima. es Wikipedia (Segunda Division Peruana 1966) was seen only through a search summary and said its columns do not fully reconcile with RSSSF; the cuadrangular de ascenso (Chalaco, Sacachispas, Union Buenos Aires, Bancoper) is the tier below and not staged. No results staged. Reused ids on exact name within the Peruvian pyramid: Mariscal Sucre, Porvenir Miraflores (Primera 1957), Union America, KDT Nacional, Atletico Deportivo Olimpico (atletico-deportivo-olimpico-callao), Atletico Chalaco, Ciclista Lima. RSSSF prints no cities or notes besides promotion and relegation."
+    },
+    {
+      "id": "argentine-primera-c-1966",
+      "competition": "argentine-primera-c",
+      "name": "1966 Argentine Primera C (Asociacion del Futbol Argentino)",
+      "participants": [
+        "estudiantes-buenos-aires",
+        "general-mitre-sarandi-1965",
+        "liniers-1965",
+        "comunicaciones-buenos-aires-1965",
+        "club-atletico-colegiales-argentina",
+        "flandria-1965",
+        "leandro-n-alem-1965",
+        "fenix-buenos-aires-1965",
+        "jj-urquiza-1965",
+        "defensores-de-cambaceres-1965",
+        "lujan-1965",
+        "porteno-ac-1965",
+        "deportivo-riestra",
+        "brown-de-adrogue-1965",
+        "arsenal-de-llavallol-1965",
+        "barracas-central",
+        "sportivo-palermo-villa-lynch-1965",
+        "sacachispas-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+      ],
+      "notes": "RP-11: 18 clubs, 34 fechas. Estudiantes (BA) champions and promoted to Primera B. General Mitre up from Primera D 1965 (only new entrant). No relegation printed."
+    },
+    {
+      "id": "argentine-primera-d-1966",
+      "competition": "argentine-primera-d",
+      "name": "1966 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+      "participants": [
+        "9-de-julio-merlo-1965",
+        "club-atletico-acassuso",
+        "atlas-buenos-aires-1965",
+        "central-argentino-san-martin-1965",
+        "centro-espanol-villa-sarmiento-1965",
+        "club-atletico-defensores-unidos",
+        "defensores-de-almagro-1965",
+        "defensores-de-corrientes-1965",
+        "deportivo-paraguayo-1965",
+        "club-atletico-ferrocarril-midland",
+        "general-lamadrid-1965",
+        "general-san-martin-avellaneda-1965",
+        "ituzaingo-1965",
+        "juventud-unida-san-miguel-1965",
+        "juventud-de-bernal-1965",
+        "la-paternal-1965",
+        "luz-y-fuerza-villa-udaondo-1965",
+        "macabi-buenos-aires-1965",
+        "pilar-1965",
+        "pirana-buenos-aires-1965",
+        "club-tristan-suarez",
+        "victoriano-arenas-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+      ],
+      "notes": "RP-11: 22 clubs in two zones of 11 (Zona Sur, Zona Norte); the top 4 of each zone went to the Torneo Octogonal Final. Luz y Fuerza champions, promoted to Primera C. New: Defensores Unidos (new affiliate) and Pilar (re-affiliated). Central Argentino and Ituzaingo show 19 played in their zone tables as printed."
+    },
+    {
+      "id": "copa-libertadores-1966",
+      "competition": "copa-libertadores",
+      "name": "1966 Copa Libertadores",
+      "participants": [
+        "9-de-octubre-futbol-club",
+        "alianza-lima",
+        "boca-juniors",
+        "club-atletico-independiente",
+        "curcc",
+        "deportivo-italia-caracas",
+        "emelec",
+        "guarani-asuncion",
+        "jorge-wilstermann-cochabamba",
+        "lara-fc-venezuela",
+        "municipal-la-paz",
+        "nacional-uruguay",
+        "olimpia-asuncion",
+        "river-plate-buenos-aires",
+        "universidad-catolica",
+        "universidad-de-chile",
+        "universitario-de-deportes"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "RP-26b: 17 clubs, 95 match rows in copalibertadores_1966.csv (G1-G3 groups, G2-PO second-place play-off, SF-A/SF-B semi-final groups, SF-A-PO first-place play-off, F two legs, F-PO play-off). Peñarol (curcc) winners, 4-2 a.e.t. over River Plate in the play-off. The edition id follows the RP-26a season-folder rule (<competition>-<season> of the season folder that holds the calendar year: 1966 is in 1966-67); the cup was played January to May 1966. PM at fold: calendar-year competition, moved from season 1966-67 (copa-libertadores-1966-67)."
     }
   ]
 }

@@ -197,7 +197,8 @@ public class LeagueDetailScreenTable extends VisTable {
         }
 
         // Competition Rules Section
-        com.rndmodgames.futtoboru.data.CompetitionRules rules = selectedLeague.getRulesOrDefault();
+        com.rndmodgames.futtoboru.data.CompetitionRules rules = // LD-13: a Sandbox row comes first
+                com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(currentGame, selectedLeague);
         contentTable.add(UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("league_rules")), "league_rules")).pad(gap, pad, UiTheme.space("xs"), pad).row();
         String pointsSystem = LanguageModLoader.format("league_points_system", rules.getPointsForWin(),
                 rules.getPointsForDraw(), rules.getPointsForLoss());

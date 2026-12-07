@@ -64,7 +64,7 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  *   <li><b>Game objects</b> (the eight tables) are written exactly once, sorted by runtime id; everywhere else a
  *       reference to one is its runtime id. On load every table entry becomes one object first, then the fields are
  *       read, so every reference resolves to that single object.</li>
- *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocator) is plain state
+ *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocators) is plain state
  *       owned by one object and written inside it.</li>
  *   <li>A reference that doesn't resolve is left out (null, or dropped from its list) and reported in
  *       {@link LoadResult#getProblems()}; loading goes on.</li>
@@ -88,12 +88,16 @@ public final class SaveCodec {
      * 10: a club's committee wage band is in its book money, ECO-11;
      * 11: clubs have an optional latched {@code rung} and a top post's person a {@code contractTitle}; an older save's
      * {@code manager} loads as a secretary-manager and every club latches its rung on load
-     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b).
+     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b;
+     * 12: the game holds its regen profile pool ({@code game.regenProfiles}); an older save gets it built from the
+     * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4).
      */
-    public static final int SAVE_VERSION = 11;
+    public static final int SAVE_VERSION = 12;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;
+    /** RG-4: a save older than this has no regen profile pool; the load builds it (source A) */
+    public static final int REGEN_POOL_BEFORE = 12;
 
     /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
     public static final int ENGINE_SWITCH_BEFORE = 5;
@@ -534,7 +538,10 @@ public final class SaveCodec {
             // ECO-06 + ECO-11: the books and the contract terms stay in each club's money (no conversion)
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {
-                // E-01b: a player the save and the data give no position (e.g. moved in the data since) gets the
+                // POL-03: letters have their own id counter (optional field, no version bump); an older save starts it
+                // above every letter it holds, first, before any load step below writes a letter
+                result.getGame().reserveLetterIds();
+                // E-01b:a player the save and the data give no position (e.g. moved in the data since) gets the
                 // slot his squad is shortest of
                 com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
                         result.getGame().getAllClubs(), "loaded save");
@@ -571,6 +578,9 @@ public final class SaveCodec {
                 }
                 // TRF-03: an old save's single SFA flag becomes one SFA bar on the man (optional field, no version bump)
                 com.rndmodgames.futtoboru.engine.recruitment.Bars.migrate(loaded);
+                // RG-3a: a man an older save gives no ceiling gets one from his ability and age (optional field, no
+                // dice, no version bump; a current save has them all, so the load stays idempotent)
+                com.rndmodgames.futtoboru.engine.season.Ceiling.backfill(loaded);
                 // CAREER-02: a career from before the fame log is not stuck at 50
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
@@ -578,11 +588,6 @@ public final class SaveCodec {
                 // FIX-ECORATE: the pound rate is read on the loaded game's day
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(
                         loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
-                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
-                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
-                // top post gets his title (a current save has them already: the load stays idempotent)
-                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
                 // (a save the day loop kept up to date has none: the load stays idempotent)
                 if (loaded.getSeed() != null && loaded.getGameDate() != null) {
@@ -591,10 +596,25 @@ public final class SaveCodec {
                                     DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()),
                                     com.rndmodgames.futtoboru.engine.season.ClubArrivals.intoGame(loaded)));
                 }
+                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's.
+                // FIX-REDDEV: after the arrivals, so a club the catch-up just took in opens its books on the loaded
+                // day as the save would (before, it kept pounds until the next save opened them on that day)
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
+                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
+                // top post gets his title (a current save has them already: the load stays idempotent); FIX-REDDEV:
+                // after the arrivals too, as the save does
+                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),
                             RandomSource.seeded(loaded.getSeed()));
+                }
+                // RG-4 (last, once the world is complete): a save from before the regen pool (v11 or older) gets its source A profiles from the world it
+                // holds; a current save has its pool (even an empty one), so the load stays idempotent. RG-6 (D31): a
+                // current save without one (a hand-built game) is left as saved, so save-load-save is stable
+                if (parsed.fileVersion < REGEN_POOL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
+                            DatabaseLoader.getInstance().getGameData());
                 }
             }
             return result;
@@ -735,6 +755,27 @@ public final class SaveCodec {
                     return null;
                 }
                 return LocalDateTime.parse(v.isObject() ? v.getString("value") : v.asString());
+            }
+        });
+        // LD-11: a day (DetailChange, DetailUpgrade, Tour) as "1894-03-01"; it had no serializer, so a save holding one
+        // could be written but not read back (LocalDate has no no-arg constructor). An object written before this
+        // (its year, month, day fields) still reads.
+        json.setSerializer(java.time.LocalDate.class, new Json.Serializer<java.time.LocalDate>() {
+            @Override
+            public void write(Json j, java.time.LocalDate d, @SuppressWarnings("rawtypes") Class knownType) {
+                raw(j, d.toString());
+            }
+
+            @Override
+            public java.time.LocalDate read(Json j, JsonValue v, @SuppressWarnings("rawtypes") Class type) {
+                if (v == null || v.isNull()) {
+                    return null;
+                }
+                if (v.isObject()) {
+                    return v.has("value") ? java.time.LocalDate.parse(v.getString("value"))
+                            : java.time.LocalDate.of(v.getInt("year"), v.getInt("month"), v.getInt("day"));
+                }
+                return java.time.LocalDate.parse(v.asString());
             }
         });
         json.setSerializer(BigDecimal.class, new Json.Serializer<BigDecimal>() {

@@ -49,7 +49,9 @@ public class Club implements Serializable {
     private State state;
     private City city;
     private Place place;
-    
+    /** W65-15 (Q2): the states the club played for by date when its successor rule is ambiguous (null = none) */
+    private List<StateSpan> stateHistory;
+
     /**
      * Club Ground
      */
@@ -151,6 +153,22 @@ public class Club implements Serializable {
      * reckons in pounds until ECO-06 (the save codec converts at its boundary).
      */
     private String bookCurrency;
+
+    /**
+     * FIX-ARG-WAGES: the factor a start pack's stated wage bill set the opening contracts by ({@code PackBooks}), kept
+     * so every later band (asking wages, offers, renewals, AI signings) is scaled the same way; and a pack's wage bill
+     * is a year's pay over 52 weeks, so a club with one pays its men the playing wage the year round. Null (no pack
+     * books, every 1888-1893 and England club) changes nothing.
+     */
+    private BigDecimal wageScale;
+
+    public BigDecimal getWageScale() {
+        return wageScale;
+    }
+
+    public void setWageScale(BigDecimal wageScale) {
+        this.wageScale = wageScale;
+    }
 
     /**
      * MGR-03b (D73, MANAGER_CAREER §5): the highest rung of the role ladder the club has reached ({@code secretary},
@@ -392,6 +410,15 @@ public class Club implements Serializable {
 
     public void setPlace(Place place) {
         this.place = place;
+    }
+
+    /** W65-15: the club's state spells (never null) */
+    public List<StateSpan> getStateHistory() {
+        return stateHistory == null ? java.util.Collections.<StateSpan>emptyList() : stateHistory;
+    }
+
+    public void setStateHistory(List<StateSpan> stateHistory) {
+        this.stateHistory = stateHistory == null || stateHistory.isEmpty() ? null : stateHistory;
     }
 
     public Stadium getStadium() {

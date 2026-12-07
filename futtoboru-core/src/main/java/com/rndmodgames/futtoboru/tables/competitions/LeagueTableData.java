@@ -96,7 +96,7 @@ public final class LeagueTableData {
             return out;
         }
         // rebuild each club's record from the matches before the last matchday, in throw-away copies
-        CompetitionRules rules = league.getRulesOrDefault();
+        CompetitionRules rules = com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(league); // LD-13
         Map<Long, Club> snap = new HashMap<>();
         List<Club> copies = new ArrayList<>();
         for (Club c : league.getLeagueClubs()) {

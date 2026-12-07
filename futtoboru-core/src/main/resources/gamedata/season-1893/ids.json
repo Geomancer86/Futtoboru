@@ -3,14 +3,17 @@
     90000,
     99999
   ],
-  "next": 90104,
+  "next": 90107,
   "ids": {
     "continent": {},
     "country": {},
     "profession": {},
     "occupation": {},
     "competition": {
-      "argentine-primera-division": 90005
+      "argentine-primera-division": 90005,
+      "argentine-primera-b": 90104,
+      "argentine-primera-c": 90105,
+      "argentine-primera-d": 90106
     },
     "club": {
       "buenos-aires-and-rosario-railway": 90000,

@@ -16,7 +16,9 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.regen.HypeLines;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 import com.rndmodgames.futtoboru.engine.season.MeetingReport;
 import com.rndmodgames.futtoboru.engine.season.TestMatchReport;
 import com.rndmodgames.futtoboru.data.Match;
@@ -43,6 +45,8 @@ import com.rndmodgames.futtoboru.engine.report.TacticLedger;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
@@ -205,11 +209,14 @@ public final class WeeklyPaper {
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
                 "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_new_clubs", "paper_abroad", "paper_abroad_row",
-                "paper_abroad_sim", "paper_abroad_champions", "foreign_argentina_name", "msg_date", "paper_rumour",
+                "paper_abroad_sim", "paper_abroad_champions", "paper_abroad_cont_row", "paper_abroad_cont_champions",
+                "cont_round_preliminary", "cont_round_first", "cont_round_quarter-final", "cont_round_semi-final",
+                "cont_round_final", "foreign_argentina_name", "msg_date", "paper_rumour",
                 "paper_reliability_1", "paper_reliability_2", "paper_reliability_3", "paper_reliability_4",
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
                 "scotpro2_paper_signed", "scotpro2_paper_kept", "marron_paper_hint", "marron_paper_verdict_fine",
                 "marron_paper_verdict_points", "marron_paper_verdict_ban"));
+        keys.addAll(HypeLines.keys());
         for (String key : TONED) {
             for (String tone : TONES) {
                 keys.add(key + "_" + tone);
@@ -258,7 +265,7 @@ public final class WeeklyPaper {
         table(out, league, own);
         leading(out, league);
         systems(out, league);
-        otherLeagues(out, league);
+        otherLeagues(out, league, from);
         out.append(news);
         talkingPoints(out, week, facts);
         gates(out, week);
@@ -494,10 +501,39 @@ public final class WeeklyPaper {
         }
     }
 
-    /** ALL-01f: the top of each other league that played, its own table under its own name (never merged). */
-    private void otherLeagues(StringBuilder out, League own) {
+    /** LD-12: what the paper prints of another league, by its detail (LEAGUE_DETAIL 3.6, paper row) */
+    enum OtherShare {
+        /** Full / Quick: its table's top rows, as before */
+        TABLE,
+        /** Squads / Scores: the week's result lines only, capped at {@link ForeignLeagues#PAPER_LINES} */
+        RESULTS,
+        /** Names / Off: nothing runs, nothing printed */
+        NONE
+    }
+
+    /** LD-12: the paper's share of a league at this detail */
+    static OtherShare otherShare(Detail detail) {
+        if (detail == null || detail.canBePlayable()) {
+            return OtherShare.TABLE;
+        }
+        return detail.stars() >= Detail.SCORES.stars() ? OtherShare.RESULTS : OtherShare.NONE;
+    }
+
+    /**
+     * ALL-01f: the top of each other league that played, its own table under its own name (never merged). LD-12: a
+     * league below Quick prints only its week's result lines (capped), one at Names or Off nothing.
+     */
+    private void otherLeagues(StringBuilder out, League own, LocalDate from) {
         for (League other : Leagues.all(game)) {
             if (other == own || other.getName() == null || other.getLeagueClubs() == null) {
+                continue;
+            }
+            OtherShare share = otherShare(LeagueDetail.of(game, other).detail());
+            if (share == OtherShare.NONE) {
+                continue;
+            }
+            if (share == OtherShare.RESULTS) {
+                otherResults(out, other, from);
                 continue;
             }
             List<Club> standings = new LeagueStandingsManager().calculateStandings(other);
@@ -509,6 +545,34 @@ public final class WeeklyPaper {
             for (int i = 0; i < standings.size() && i < OTHER_TOP; i++) {
                 out.append(tableRow(i + 1, standings.get(i))).append('\n');
             }
+        }
+    }
+
+    /** LD-12: a league below Quick: the week's League results under its name, at most {@link ForeignLeagues#PAPER_LINES} */
+    private void otherResults(StringBuilder out, League other, LocalDate from) {
+        Map<Long, Match> byId = new LinkedHashMap<>();
+        for (Club c : other.getLeagueClubs()) {
+            if (c == null || c.getPlayedMatches() == null) {
+                continue;
+            }
+            for (Match m : c.getPlayedMatches()) {
+                if (m != null && Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchType() != null
+                        && m.getMatchType() == Match.LEAGUE_MATCH && inWeek(m, from)) {
+                    byId.putIfAbsent(m.getId(), m);
+                }
+            }
+        }
+        if (byId.isEmpty()) {
+            return;
+        }
+        List<Match> week = new ArrayList<>(byId.values());
+        week.sort(Comparator.comparing(Match::getMatchDateTime).thenComparing(Match::getId));
+        out.append('\n');
+        section(out, "ld12_paper_results", other.getName());
+        for (int i = 0; i < week.size() && i < ForeignLeagues.PAPER_LINES; i++) {
+            MatchFacts f = MatchFacts.of(game, week.get(i));
+            out.append(t("paper_abroad_row", other.getName(), f.home(), f.homeGoals(), f.awayGoals(), f.away()))
+                    .append('\n');
         }
     }
 
@@ -637,7 +701,7 @@ public final class WeeklyPaper {
                     sentOff.add(t("paper_tp_sent_off", inc.name(), club, inc.minute()));
                 } else if (inc.type() == MatchEventType.DISPUTED_GOAL) {
                     // ERA-1891-VIEW: from 1891-92 the referee rules on the field, not the umpires
-                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date(), f.competitionId())
+                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date(), f.competitionId(), f.homeCountry())
                             ? "_lm" : "";
                     disputed.add(t((inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off") + lm,
                             club, other, inc.minute()));
@@ -764,6 +828,7 @@ public final class WeeklyPaper {
         lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
         lines.addAll(marronLines(from)); // ARG-PLAY-3: talk of men paid under the table, and the body's verdicts
         lines.addAll(electionLines(from)); // MGR-12: the socios' votes of the week
+        lines.addAll(hypeLines(from)); // RG-9: "the next X" raised, grown, faded or settled in public talk
         if (lines.isEmpty()) {
             return;
         }
@@ -869,6 +934,24 @@ public final class WeeklyPaper {
     }
 
     static final int ELECTION_LINES = 2;
+
+    /**
+     * RG-9: the public talk of a young man as "the next X" (a paper's, the town's), one line per claim that was raised,
+     * grew loud, faded or was settled in the week, at most {@link HypeLines#PAPER_LINES}; the words and stars are the
+     * voice's own (never a number). Nothing when the World's press hype is off.
+     */
+    public static List<String> hypeLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).hypeLines(monday.minusDays(7));
+    }
+
+    private List<String> hypeLines(LocalDate from) {
+        List<String> out = new ArrayList<>();
+        for (HypeLines.Line l : HypeLines.paperLines(game, from, monday, text, c -> HypeLines.paperName(press, c),
+                GameOptions.showStars())) {
+            out.add(l.text());
+        }
+        return out;
+    }
 
     private List<String> electionLines(LocalDate from) {
         record Line(LocalDateTime when, long id, String text) {
@@ -1252,12 +1335,15 @@ public final class WeeklyPaper {
      */
     private void abroad(StringBuilder out, LocalDate from) {
         List<String> leagues = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.running(game);
-        if (leagues.isEmpty()) {
-            return;
-        }
         long seed = game.getSeed() == null ? 0L : game.getSeed();
-        List<String> lines = com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
-                key -> t(key));
+        List<String> lines = new ArrayList<>();
+        if (!leagues.isEmpty()) {
+            lines.addAll(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.weekLines(leagues, seed, from, monday,
+                    key -> t(key)));
+        }
+        // CONT-11: the notable continental results settled abroad in the background
+        lines.addAll(com.rndmodgames.futtoboru.engine.cup.ContinentalBackground.weekLines(game, from, monday,
+                key -> t(key)));
         if (lines.isEmpty()) {
             return;
         }

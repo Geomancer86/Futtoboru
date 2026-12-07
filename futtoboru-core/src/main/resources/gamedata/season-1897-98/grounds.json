@@ -33,6 +33,17 @@
       "https://en.wikipedia.org/wiki/Villa_Park",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847. R-179: venue of 3 matches of the 1966 World Cup: Argentina 2-1 Spain (13 July, 42,738); Argentina 0-0 West Germany (16 July, 46,587); West Germany 2-1 Spain (20 July, 42,187). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: opened 17 April 1897 with a friendly v Blackburn Rovers (3-0). Lease 300 pounds a year for 21 years with an option to buy; freehold bought 1911 for 8,250 pounds (so ownedByClub false until 1911, rent 300 for 1897-1911). Capacity 40,000, mostly banking, at opening. 1899 after the League title: Trinity Road terracing extended (887 pounds) and track-side terracing relaid (1,300 pounds). 1911: office buildings (1,500 pounds) and the carriage drive and bowling green (2,000 pounds) bought. June 1914: cycle track removed, Holte End banked, Leitch plan for big end stands (hampered by the war). The page's 104,000 (1911) and 120,000 (1914 plan) are not staged as capacities. No pre-1914 single-match record on the page (average 21,000 in 1899-1900). Wellington Road (core) was the home to 1897. Coordinates 52.5092, -1.8847. R-179: venue of 3 matches of the 1966 World Cup: Argentina 2-1 Spain (13 July, 42,738); Argentina 0-0 West Germany (16 July, 46,587); West Germany 2-1 Spain (20 July, 42,187). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   }
 ]

@@ -1099,8 +1099,9 @@ public class ReElectionManager {
     }
 
     private static int perWin(League league) {
-        return league.getRulesOrDefault().getPointsForWin() != null
-                ? league.getRulesOrDefault().getPointsForWin() : 2;
+        com.rndmodgames.futtoboru.data.CompetitionRules rules =
+                com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(league); // LD-13
+        return rules.getPointsForWin() != null ? rules.getPointsForWin() : 2;
     }
 
     private static double tableRecord(Club club, League league, CompetitionEdition season) {
@@ -1465,7 +1466,7 @@ public class ReElectionManager {
                 LanguageModLoader.format("msg_reelection_result_title", own.getName(), seasonName(league, season)),
                 text);
         if (offer != null) {
-            m.setId(save().getIdAllocator().nextId());
+            m.setId(save().nextLetterId());
             offer.setOwnLetterId(m.getId());
             LocalDate today = save().getGameDate().toLocalDate();
             LocalDate replyBy = offer.getMeeting().toLocalDate().minusDays(1);
@@ -1521,7 +1522,7 @@ public class ReElectionManager {
         Message m = message(MessageCategory.AUTHORITY, MSG_APPLY, MessagePriority.URGENT,
                 LanguageModLoader.format("msg_reelection_apply_title", league.getName(), seasonName(league, season)),
                 text);
-        m.setId(save().getIdAllocator().nextId());
+        m.setId(save().nextLetterId());
         m.setActionData(own.getId());
         vote.setOwnLetterId(m.getId());
         LocalDate replyBy = vote.getMeeting().toLocalDate().minusDays(1);

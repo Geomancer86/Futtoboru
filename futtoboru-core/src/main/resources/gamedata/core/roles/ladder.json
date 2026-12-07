@@ -908,6 +908,16 @@
             "confidence": "placeholder",
             "sources": [],
             "notes": "MGR-12: the socios elect the comision directiva at the asamblea, yearly in the autumn before the season (club by club a few weeks apart); cadence and dates unsourced (verify, R-MGR-5)"
+          },
+          {
+            "from": "1965",
+            "every": 1,
+            "month": 12,
+            "day": 5,
+            "spread": 20,
+            "confidence": "placeholder",
+            "sources": [],
+            "notes": "ARG65-08: from the calendar-year seasons of 1965 the asamblea falls in December, after the last round (club by club up to three weeks apart); cadence and dates unsourced (verify, R-MGR-5)"
           }
         ],
         "notes": "English UI by default (D71 Q7), the Spanish term shown in italics; the DT title date is a placeholder (R-MGR-5)"

@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.MarketVerdict;
 import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
+import com.rndmodgames.futtoboru.engine.recruitment.SellWilling;
 import com.rndmodgames.futtoboru.engine.recruitment.StateFootball;
 import com.rndmodgames.futtoboru.engine.recruitment.TransferMoney;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -36,8 +37,13 @@ public final class AbroadCard {
     public static final String APPROACH = "trf11-approach";
     public static final String NONE = "trf11-none";
     public static final String RESULT = "trf11-result";
+    /** POL-08: the word saying whether his club would sell, and the line saying why it will not */
+    public static final String SALE = "pol08-sale";
+    public static final String SALE_WHY = "pol08-sale-why";
     /** TRF-15: the why line of a body that lets no man go abroad (state football) */
     public static final String CLOSED = "trf15-closed";
+    /** LD-12: the why line of a league abroad with no men in this world (Scores, Names or Off) */
+    public static final String NO_MEN = "ld12-no-men";
 
     /** the last answer of a button (shown on the card; not saved) */
     private static String lastResult;
@@ -47,6 +53,12 @@ public final class AbroadCard {
 
     /** @return the card: a title, a line of intro, the men (or a line saying none may come) */
     public static VisTable card(SaveGame save, Club club, LocalDateTime today, RandomSource root, Runnable refresh) {
+        return card(save, club, today, root, false, refresh);
+    }
+
+    /** POL-08: the card; {@code willingOnly} leaves out the men whose club would not sell */
+    public static VisTable card(SaveGame save, Club club, LocalDateTime today, RandomSource root, boolean willingOnly,
+            Runnable refresh) {
         VisTable t = new VisTable(true);
         t.setName(NAME);
         VisLabel title = new WrapLabel(text("trf11_abroad_title"));
@@ -54,7 +66,7 @@ public final class AbroadCard {
         t.add(title).left().colspan(4).row();
         t.add(muted(text("trf11_abroad_intro"))).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         LocalDate day = today != null ? today.toLocalDate() : null;
-        List<Poaching.AbroadMan> men = Poaching.abroad(save, club, day, root, LISTED);
+        List<Poaching.AbroadMan> men = Poaching.abroad(save, club, day, root, LISTED, willingOnly);
         if (lastResult != null) {
             VisLabel r = new WrapLabel(lastResult);
             r.setWrap(true);
@@ -68,8 +80,15 @@ public final class AbroadCard {
             closed.setName(CLOSED);
             t.add(closed).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
+        // LD-12: the leagues abroad whose detail holds no men (scores only): one why line each
+        for (String line : Poaching.abroadNoMen(save, club)) {
+            VisLabel noMen = muted(line);
+            noMen.setName(NO_MEN);
+            t.add(noMen).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
         if (men.isEmpty()) {
-            VisLabel none = muted(text("trf11_abroad_none"));
+            VisLabel none = muted(text(willingOnly && Poaching.abroad(save, club, day, root, 1, false).size() > 0
+                    ? "pol08_none_willing" : "trf11_abroad_none"));
             none.setName(NONE);
             t.add(none).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             return t;
@@ -109,6 +128,19 @@ public final class AbroadCard {
             }
         });
         t.add(go).left().row();
+        // POL-08 (D46): up front, a word (will sell / will not sell) and, when not, the line saying why
+        SellWilling.Result sale = m.sale();
+        VisLabel word = new WrapLabel(sale.word());
+        word.setName(SALE);
+        word.setColor(UiTheme.color(sale.willing() ? "state.positive" : "state.negative"));
+        t.add(sale.why() != null ? com.rndmodgames.futtoboru.ui.UiTooltips.tipText(word, sale.why()) : word).left()
+                .colspan(sale.why() != null ? 1 : 4);
+        if (sale.why() != null) {
+            VisLabel saleWhy = muted(sale.why());
+            saleWhy.setName(SALE_WHY);
+            t.add(saleWhy).left().colspan(3).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
+        }
+        t.row();
         VisLabel why = muted(m.answer().why());
         why.setName(WHY);
         t.add(why).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
@@ -118,7 +150,8 @@ public final class AbroadCard {
         double spread = MarketVerdict.spread(MarketVerdict.seenMinutes(save, club, p, root));
         Integer fee = Poaching.abroadFee(save, club, m.club(), p, day, root);
         t.add(MarketWords.line(v, spread, feeText(club, m.club(), fee, day), fee != null && fee >= 0
-                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null)).left().colspan(4)
+                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null, feeTheirs(club, m.club(), fee, day)))
+                .left().colspan(4)
                 .padBottom(UiTheme.space("xs")).row();
     }
 
@@ -131,6 +164,13 @@ public final class AbroadCard {
             return text("trf18_fee_beyond");
         }
         return LanguageModLoader.format("trf18_fee", TransferMoney.buyerText(mine, seller, fee, day));
+    }
+
+    /** POL-07: the same fee in the other club's money (small, after ours), or null in one money or without a fee */
+    static String feeTheirs(Club mine, Club seller, Integer fee, LocalDate day) {
+        com.rndmodgames.futtoboru.engine.finances.ForeignMoney pair = fee == null || fee < 0 ? null
+                : TransferMoney.buyerPair(mine, seller, fee, day);
+        return pair == null ? null : pair.theirs();
     }
 
     private static VisLabel head(String key) {

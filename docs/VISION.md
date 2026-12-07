@@ -49,6 +49,13 @@ person can start, play through four seasons and want to continue.
 (PH-01) printed; the hand-played script covers each season; the engine on screen is the engine that calibrated;
 the producer answers "would you start the next season?" with yes after each sitting set.
 
+## Goals beyond 1.0
+- **A generator that stays fresh and remembers (regens, D75).** A career that runs for decades keeps meeting new men
+  who take after the footballers the game already knows: the record in every installed pack, the men who retired in
+  this career, and old databases or other careers brought in as archives. They are invented and labelled, with
+  names of their own country and decade; the scouts and papers tout them as "the next X" or "better than Y", and are
+  often wrong. Design: `docs/design/REGENS.md`.
+
 ## Never
 - **No anachronisms by default.** A modern option (roles, substitutes, cards...) may exist only as an option in
   Settings, labelled as an anachronism, off at New Game.

@@ -1,0 +1,66 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,iraklis-thessaloniki,real-zaragoza,0,3,,,https://www.rsssf.org/ec/ec196364.html
+R1,,real-zaragoza,iraklis-thessaloniki,6,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,lausanne-sports,heart-of-midlothian,2,2,,,https://www.rsssf.org/ec/ec196364.html
+R1,,heart-of-midlothian,lausanne-sports,2,2,,,https://www.rsssf.org/ec/ec196364.html
+R1-PO,,lausanne-sports,heart-of-midlothian,3,2,,Lausanne,"https://www.rsssf.org/ec/ec196364.html ; play-off at a neutral ground, first-named team listed as home"
+R1,,athletic-club-de-madrid,futebol-clube-do-porto,2,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,futebol-clube-do-porto,athletic-club-de-madrid,0,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,juventus,ofk-belgrade,2,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,ofk-belgrade,juventus,2,1,,,https://www.rsssf.org/ec/ec196364.html
+R1-PO,,juventus,ofk-belgrade,1,0,,Trieste,"https://www.rsssf.org/ec/ec196364.html ; play-off at a neutral ground, first-named team listed as home"
+R1,,fc-zbrojovka-brno,servette-fc,5,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,servette-fc,fc-zbrojovka-brno,1,2,,,https://www.rsssf.org/ec/ec196364.html
+R1,,glentoran,partick-thistle,1,4,,,https://www.rsssf.org/ec/ec196364.html
+R1,,partick-thistle,glentoran,3,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,staevnet-copenhagen-xi-1963,royal-arsenal,1,7,,,https://www.rsssf.org/ec/ec196364.html
+R1,,royal-arsenal,staevnet-copenhagen-xi-1963,2,3,,,https://www.rsssf.org/ec/ec196364.html
+R1,,fc-aris-bonnevoie,rfc-liege,0,2,,,https://www.rsssf.org/ec/ec196364.html
+R1,,rfc-liege,fc-aris-bonnevoie,0,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,1-fc-koeln,kaa-gent,3,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,kaa-gent,1-fc-koeln,1,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,dos-1965,sheffield-wednesday,1,4,,,https://www.rsssf.org/ec/ec196364.html
+R1,,sheffield-wednesday,dos-1965,4,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,nk-tresnjevka-1965,clube-de-futebol-os-belenenses,0,2,,,https://www.rsssf.org/ec/ec196364.html
+R1,,clube-de-futebol-os-belenenses,nk-tresnjevka-1965,2,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,hertha-bsc,as-roma,1,3,,,https://www.rsssf.org/ec/ec196364.html
+R1,,as-roma,hertha-bsc,2,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,1-fc-lokomotive-leipzig,ujpest-fc,0,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,ujpest-fc,1-fc-lokomotive-leipzig,3,2,,,https://www.rsssf.org/ec/ec196364.html
+R1,,fc-brasov-1936,pfc-lokomotiv-plovdiv,1,3,,,https://www.rsssf.org/ec/ec196364.html
+R1,,pfc-lokomotiv-plovdiv,fc-brasov-1936,2,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,sk-rapid-wien,racing-club-de-france,1,0,,,https://www.rsssf.org/ec/ec196364.html
+R1,,racing-club-de-france,sk-rapid-wien,2,3,,,https://www.rsssf.org/ec/ec196364.html
+R1,,shamrock-rovers,valencia-cf,0,1,,,https://www.rsssf.org/ec/ec196364.html
+R1,,valencia-cf,shamrock-rovers,2,2,,,https://www.rsssf.org/ec/ec196364.html
+R2,,lausanne-sports,real-zaragoza,1,2,,,https://www.rsssf.org/ec/ec196364.html
+R2,,real-zaragoza,lausanne-sports,3,0,,,https://www.rsssf.org/ec/ec196364.html
+R2,,juventus,athletic-club-de-madrid,1,0,,,https://www.rsssf.org/ec/ec196364.html
+R2,,athletic-club-de-madrid,juventus,1,2,,,https://www.rsssf.org/ec/ec196364.html
+R2,,partick-thistle,fc-zbrojovka-brno,3,2,,,https://www.rsssf.org/ec/ec196364.html
+R2,,fc-zbrojovka-brno,partick-thistle,4,0,,,https://www.rsssf.org/ec/ec196364.html
+R2,,royal-arsenal,rfc-liege,1,1,,,https://www.rsssf.org/ec/ec196364.html
+R2,,rfc-liege,royal-arsenal,3,1,,,https://www.rsssf.org/ec/ec196364.html
+R2,,1-fc-koeln,sheffield-wednesday,3,2,,,https://www.rsssf.org/ec/ec196364.html
+R2,,sheffield-wednesday,1-fc-koeln,1,2,,,https://www.rsssf.org/ec/ec196364.html
+R2,,as-roma,clube-de-futebol-os-belenenses,2,1,,,https://www.rsssf.org/ec/ec196364.html
+R2,,clube-de-futebol-os-belenenses,as-roma,0,1,,,https://www.rsssf.org/ec/ec196364.html
+R2,,ujpest-fc,pfc-lokomotiv-plovdiv,0,0,,,https://www.rsssf.org/ec/ec196364.html
+R2,,pfc-lokomotiv-plovdiv,ujpest-fc,1,3,,,https://www.rsssf.org/ec/ec196364.html
+R2,,sk-rapid-wien,valencia-cf,0,0,,,https://www.rsssf.org/ec/ec196364.html
+R2,,valencia-cf,sk-rapid-wien,3,2,,,https://www.rsssf.org/ec/ec196364.html
+QF,,real-zaragoza,juventus,3,2,,,https://www.rsssf.org/ec/ec196364.html
+QF,,juventus,real-zaragoza,0,0,,,https://www.rsssf.org/ec/ec196364.html
+QF,,rfc-liege,fc-zbrojovka-brno,2,0,,,https://www.rsssf.org/ec/ec196364.html
+QF,,fc-zbrojovka-brno,rfc-liege,2,0,,,https://www.rsssf.org/ec/ec196364.html
+QF-PO,,rfc-liege,fc-zbrojovka-brno,1,0,,Liege,"https://www.rsssf.org/ec/ec196364.html ; play-off at a neutral ground, first-named team listed as home"
+QF,,as-roma,1-fc-koeln,3,1,,,https://www.rsssf.org/ec/ec196364.html
+QF,,1-fc-koeln,as-roma,4,0,,,https://www.rsssf.org/ec/ec196364.html
+QF,,valencia-cf,ujpest-fc,5,2,,,https://www.rsssf.org/ec/ec196364.html
+QF,,ujpest-fc,valencia-cf,3,1,,,https://www.rsssf.org/ec/ec196364.html
+SF,,rfc-liege,real-zaragoza,1,0,,,https://www.rsssf.org/ec/ec196364.html
+SF,,real-zaragoza,rfc-liege,2,1,,,https://www.rsssf.org/ec/ec196364.html
+SF-PO,,rfc-liege,real-zaragoza,0,2,,Zaragoza,"https://www.rsssf.org/ec/ec196364.html ; play-off at a neutral ground, first-named team listed as home"
+SF,,valencia-cf,1-fc-koeln,4,1,,,https://www.rsssf.org/ec/ec196364.html
+SF,,1-fc-koeln,valencia-cf,2,0,,,https://www.rsssf.org/ec/ec196364.html
+F,1964-06-25,real-zaragoza,valencia-cf,2,1,50000,"Nou Camp, Barcelona",https://www.rsssf.org/ec/ec196364.html

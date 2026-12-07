@@ -1,0 +1,174 @@
+{
+  "id": "1965",
+  "name": "1965 (Argentina)",
+  "description": "The 1965 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
+  "start": "1965-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965",
+    "https://www.rsssf.org/tablesa/arg65.html",
+    "https://en.wikipedia.org/wiki/1965_in_association_football"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-18",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg65.html",
+          "notes": "First match printed 1965-04-18. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-19",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg65.html",
+          "notes": "Last match printed within 1965: 1965-12-19. Weekday is the calendar day of that date, not a printed rule."
+        },
+        "breakFrom": "07-19",
+        "breakTo": "09-04",
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg65.html",
+          "docs/data/staging/proposed/calendar_anchors_RP-37.json"
+        ],
+        "notes": "Matches mostly on Sundays; no no-match day is printed. ARG65-06 (RP-37, primera_winter_break, medium): no Primera match is printed from 19 July to 4 September 1965 (last 18 July, next 5 September); the generator takes that observed gap as the winter break (`breakFrom`/`breakTo`, placeholder: no cause or rule is printed). 18 clubs play 34, B 23 clubs 44, C 18 clubs 34, D 21 clubs 40 (placeholder dates, Sundays then midweek days; the staged results are never read to schedule, D17)."
+      },
+      "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
+      "rollover": "01-01"
+    }
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1965",
+      "competition": "argentine-primera-division",
+      "name": "1965 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "argentinos-juniors",
+        "banfield-athletic-club",
+        "boca-juniors",
+        "chacarita-juniors",
+        "club-atletico-atlanta",
+        "club-atletico-huracan",
+        "club-atletico-independiente",
+        "club-atletico-lanus",
+        "estudiantes-la-plata",
+        "ferro-carril-oeste",
+        "gimnasia-y-esgrima-la-plata",
+        "newells-old-boys",
+        "platense",
+        "racing-club-avellaneda",
+        "river-plate-buenos-aires",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "velez-sarsfield"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "notes": "R-883: 18 clubs, 34 rounds, 306 rows (1 without goals: Independiente v Racing suspended at 68 minutes, 2-2, not continued); Boca Juniors champions. The printed table counts that match's goals but not the match played (exception for Racing and Independiente); every other club equals its rows."
+    },
+    {
+      "id": "argentine-primera-b-1965",
+      "competition": "argentine-primera-b",
+      "name": "1965 Argentine Primera B (Asociacion del Futbol Argentino)",
+      "participants": [
+        "all-boys",
+        "club-almagro",
+        "argentino-de-quilmes",
+        "arsenal-de-sarandi",
+        "central-cordoba-rosario",
+        "colon-santa-fe",
+        "club-atletico-defensores-de-belgrano",
+        "deportivo-espanol-buenos-aires",
+        "club-deportivo-moron",
+        "sportivo-dock-sud",
+        "club-el-porvenir",
+        "excursionistas-buenos-aires",
+        "deportivo-italiano-buenos-aires",
+        "club-atletico-los-andes",
+        "nueva-chicago",
+        "quilmes-cricket-club",
+        "club-atletico-san-telmo",
+        "club-atletico-sarmiento-junin",
+        "talleres-remedios-de-escalada",
+        "club-atletico-temperley",
+        "club-atletico-tigre",
+        "club-atletico-union-santa-fe",
+        "villa-dalmine"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+      ],
+      "notes": "RP-10: 23 clubs, 46 fechas (two rounds of 23, one club rests each fecha), 506 rows, dates printed for some fechas only (first and last match of a fecha block). Colon champions and Quilmes runners-up, both promoted to the Primera Division (1966); no relegation (suspended per the page). Central Cordoba (Rosario) had 10 points deducted (page footnote). The printed table disagrees with the printed results for Deportivo Italiano and Central Cordoba (see table_exceptions_RP-10.json)."
+    },
+    {
+      "id": "argentine-primera-c-1965",
+      "competition": "argentine-primera-c",
+      "name": "1965 Argentine Primera C (Asociacion del Futbol Argentino)",
+      "participants": [
+        "club-almirante-brown",
+        "estudiantes-buenos-aires",
+        "club-atletico-colegiales-argentina",
+        "fenix-buenos-aires-1965",
+        "lujan-1965",
+        "liniers-1965",
+        "leandro-n-alem-1965",
+        "defensores-de-cambaceres-1965",
+        "arsenal-de-llavallol-1965",
+        "flandria-1965",
+        "deportivo-riestra",
+        "comunicaciones-buenos-aires-1965",
+        "sacachispas-1965",
+        "barracas-central",
+        "jj-urquiza-1965",
+        "brown-de-adrogue-1965",
+        "porteno-ac-1965",
+        "sportivo-palermo-villa-lynch-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)"
+      ],
+      "notes": "RP-11: 18 clubs, 34 fechas. Almirante Brown champions and promoted to Primera B (1966). Arsenal de Llavallol up from the Division Superior (Primera Aficionados) 1964; no relegation printed. The page also mentions a 'reducido' winner taking a second promotion, with a broken note marker and no club named (not inferred)."
+    },
+    {
+      "id": "argentine-primera-d-1965",
+      "competition": "argentine-primera-d",
+      "name": "1965 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+      "participants": [
+        "9-de-julio-merlo-1965",
+        "club-atletico-acassuso",
+        "atlas-buenos-aires-1965",
+        "central-argentino-san-martin-1965",
+        "centro-espanol-villa-sarmiento-1965",
+        "defensores-de-almagro-1965",
+        "defensores-de-corrientes-1965",
+        "deportivo-paraguayo-1965",
+        "club-atletico-ferrocarril-midland",
+        "general-lamadrid-1965",
+        "general-mitre-sarandi-1965",
+        "general-san-martin-avellaneda-1965",
+        "ituzaingo-1965",
+        "juventud-de-bernal-1965",
+        "juventud-unida-san-miguel-1965",
+        "la-paternal-1965",
+        "luz-y-fuerza-villa-udaondo-1965",
+        "macabi-buenos-aires-1965",
+        "pirana-buenos-aires-1965",
+        "club-tristan-suarez",
+        "victoriano-arenas-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965"
+      ],
+      "notes": "RP-11: 21 clubs in the first stage; the page prints only the final-stage Torneo Octogonal table (8 clubs, 7 fechas) and the title playoff: General Mitre 3-0 Centro Espanol (11 Dec 1965), Pirana 4-2 Centro Espanol (18 Dec), General Mitre 3-2 Pirana (23 Dec). General Mitre champions, promoted to Primera C. Atlas and Luz y Fuerza joined; Muniz and Pilar disaffiliated."
+    }
+  ],
+  "countryTiers": {
+    "argentina": "T1"
+  }
+}

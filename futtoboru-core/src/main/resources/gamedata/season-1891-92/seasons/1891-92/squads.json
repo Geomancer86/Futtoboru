@@ -5230,5 +5230,66 @@
       }
     },
     "ground": "cowlairs-ground"
+  },
+  {
+    "club": "kilmarnock",
+    "ground": "rugby-park-1877",
+    "players": [
+      "james-campbell-1869",
+      "david-mcpherson-1872",
+      "james-orr-1871"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.",
+    "positions": {
+      "james-campbell-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "david-mcpherson-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-orr-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "montrose",
+    "ground": "links-park-1887",
+    "players": [
+      "alexander-keiller-1867",
+      "george-bowman-1872"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.",
+    "positions": {
+      "alexander-keiller-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-bowman-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "broxburn-shamrock",
+    "players": [
+      "john-mccabe-1865",
+      "james-mccabe-1865"
+    ],
+    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1891-92 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/189112191.html",
+    "positions": {
+      "john-mccabe-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mccabe-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
   }
 ]

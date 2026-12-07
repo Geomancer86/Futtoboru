@@ -93,7 +93,8 @@ public final class LeagueFoundingDay {
      * START-1892 (D31, the Scotland gap): at a new career's start, every league the data founded on or before the start
      * day (the Scottish League of 30 April 1890 in an 1892-93 start) that the start season does not open by its own
      * edition: it exists from the start, with its founders and its edition for the start season. No letter (it is
-     * old news). An 1888-89 start has none, so nothing is read or drawn there.
+     * old news). An 1888-89 start has none, so nothing is read or drawn there. PLAY65-01: only a league founded
+     * within {@link #FOUNDING_REACH_YEARS} of the start ({@link #withinReach}).
      */
     public static List<League> atStart(Context ctx) {
         List<League> out = new ArrayList<>();
@@ -106,7 +107,8 @@ public final class LeagueFoundingDay {
             if (f.founded().isAfter(start) || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
                     || opensByEdition(ctx.database(), f.competitionDataId())
                     || replacedBy(ctx.database(), f.competitionDataId(), start)
-                    || f.replaces() != null) { // FOUND-DIV3: a take-over is a day of play, never a start
+                    || f.replaces() != null // FOUND-DIV3: a take-over is a day of play, never a start
+                    || !withinReach(f, start)) { // PLAY65-01: its founders no longer stand for it
                 continue;
             }
             League league = found(new Context(ctx.game(), ctx.database(), ctx.random(), null), f, start);
@@ -116,6 +118,20 @@ public final class LeagueFoundingDay {
         }
         com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database()); // SCO-CUP
         return out;
+    }
+
+    /**
+     * PLAY65-01 (placeholder, D30): how long after its founding a league can still be built at a start from its
+     * founders. Within it the founders stand for the league (the Scottish League of 1890 in an 1892-93 start, the 1894
+     * Southern League in a 1919-20 one, every start before 1930 as before); beyond it they do not: a 1965-66 start
+     * built the Third Division North of 1921 (gone in 1958), the 1894 Southern League and the 1890 Irish League from
+     * their founders, playing beside the four divisions of the pack. Such a league waits for an edition of its own.
+     */
+    static final int FOUNDING_REACH_YEARS = 40;
+
+    /** PLAY65-01: true when the league was founded no more than {@link #FOUNDING_REACH_YEARS} before {@code start} */
+    static boolean withinReach(FoundedLeague f, LocalDateTime start) {
+        return !f.founded().plusYears(FOUNDING_REACH_YEARS).isBefore(start);
     }
 
     /**

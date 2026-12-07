@@ -114,15 +114,38 @@ public final class GatePrice {
                 : pence(club, economy, matchType), day);
     }
 
-    /** {@code pence} (a step of the club's standing) on the dated League table of {@code day}, or null without one */
+    /**
+     * FIX-GATE65: the one rule for what a home crowd pays from 1946, the same for every club. The price is the club's
+     * own step on its season's ladder ({@code economy.json}: {@code pence}, relative to the standing's League price),
+     * and never below the League's dated minimum ({@code admission.json}). The standing's League price is anchored at
+     * the dearer of the table's minimum and its own ladder price ({@link #leagueAnchor}), so a ladder in the season's
+     * real money (1965-66: 4s) is paid as it is, while a carried-over cheap ladder is priced by the table; the other
+     * steps keep their ratio to it. Null without a table (before 1946: the club's pence, untouched).
+     */
     private static BigDecimal onTable(Club club, ClubEconomy economy, double pence, LocalDate day) {
         BigDecimal table = AdmissionTables.leaguePounds(club, day);
         double base = table == null || economy == null ? 0 : economy.admissionPence(Match.LEAGUE_MATCH);
         if (table == null || base <= 0) {
             return null;
         }
-        return pence == base ? table
-                : table.multiply(BigDecimal.valueOf(pence / base)).setScale(6, java.math.RoundingMode.HALF_UP);
+        BigDecimal anchor = leagueAnchor(table, base);
+        BigDecimal price = pence == base ? anchor
+                : anchor.multiply(BigDecimal.valueOf(pence / base)).setScale(6, java.math.RoundingMode.HALF_UP);
+        return price.max(table);
+    }
+
+    /** FIX-GATE65: the standing's League price in engine pounds: the dearer of the table's minimum and its ladder price */
+    private static BigDecimal leagueAnchor(BigDecimal table, double basePence) {
+        return table.max(ClubEconomy.pounds(basePence).setScale(6, java.math.RoundingMode.HALF_UP));
+    }
+
+    /**
+     * FIX-GATE65: the League admission in pence the club's {@code matchType}-independent League price comes to on
+     * {@code day} (what estimates of a season's gates read): the same price the gate charges, never the raw ladder.
+     */
+    public static double leaguePence(Club club, ClubEconomy economy, LocalDate day) {
+        BigDecimal pounds = onTable(club, economy, pence(club, economy, Match.LEAGUE_MATCH), day);
+        return pounds != null ? pounds.doubleValue() * 240.0 : economy.getLeagueAdmissionPence();
     }
 
     /** GATE-02: does the club charge a step dearer on a Cup tie or holiday? Yes by default (every AI club). */
