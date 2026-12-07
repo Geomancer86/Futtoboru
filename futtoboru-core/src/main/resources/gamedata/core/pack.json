@@ -64,6 +64,7 @@
     "grounds.json",
     "health/influenza.json",
     "health/tuning.json",
+    "health/treatments.json",
     "ids.json",
     "internationals/home_championship.json",
     "internationals/competitions.json",
