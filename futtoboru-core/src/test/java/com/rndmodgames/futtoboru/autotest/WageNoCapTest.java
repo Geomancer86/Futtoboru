@@ -106,6 +106,17 @@ class WageNoCapTest extends BaseTest {
             int mid = ContractBand.shillings(b.getSeasonWageMin()) + ContractBand.shillings(b.getSeasonWageMax());
             assertTrue(mid / 2 > 100, "the offer midpoint is above the floor and follows no 200s cap: " + mid / 2);
         }
+        // WAGE-NOCAP-SCO: the day-one contracts were priced from the Scottish band, not capped at `other`'s 200s
+        BigDecimal top = BigDecimal.ZERO;
+        for (Club c : sl.getLeagueClubs()) {
+            for (com.rndmodgames.futtoboru.data.PlayerContract pc : c.getPlayerContracts()) {
+                if (pc != null && !pc.isAmateur() && pc.getWeeklyWage() != null && pc.getWeeklyWage().compareTo(top) > 0) {
+                    top = pc.getWeeklyWage();
+                }
+            }
+        }
+        System.out.println("WAGE-NOCAP-SCO top Scottish League wage " + top);
+        assertTrue(ContractBand.shillings(top) > 200, "a Scottish League man earns above the 200s `other` cap: " + top);
         for (Club c : run.game.getAllClubs()) {
             if (com.rndmodgames.futtoboru.engine.season.Leagues.of(run.game, c) == null && c.getDataId() != null) {
                 ContractBand b = ContractManager.bandOf(run.game, c, 1965);

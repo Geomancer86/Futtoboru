@@ -1940,6 +1940,14 @@ public class DatabaseLoader {
             Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            // the club's money (economy, starting balance) stays that of its standing, whatever band its wages read
+            String economyStanding = band.getStanding();
+            // WAGE-NOCAP-SCO: a club of a Scottish league starts on the Scottish band (same as ContractManager.bandOf)
+            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null
+                    && "scotland".equals(club.getCountry().getDataId())) {
+                band = com.rndmodgames.futtoboru.data.ContractBand.forStanding(getContractBands(startYear),
+                        club.getDataId(), band.getStanding(), "scotland");
+            }
             // WAGE-NOCAP: a band with no maximum starts on the wage band of an ordinary League club (the bill fits it)
             band = com.rndmodgames.futtoboru.engine.contracts.UncappedWages.resolve(band, "middling",
                     start.toLocalDate(), null);
@@ -1981,7 +1989,7 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
-                applyFame(person, band.getStanding(), rating, fameOf.get(personId)); // RG-2
+                applyFame(person, economyStanding, rating, fameOf.get(personId)); // RG-2
                 if (rating != null) {
                     ratedMen.put(player, personId);
                     player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
@@ -2059,7 +2067,7 @@ public class DatabaseLoader {
             } else {
                 com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
                         com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
-                                band.getStanding()),
+                                economyStanding),
                         league ? leagueClubs.size() - 1 : 0);
             }
 
