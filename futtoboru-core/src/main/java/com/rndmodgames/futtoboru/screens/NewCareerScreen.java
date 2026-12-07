@@ -427,86 +427,168 @@ public class NewCareerScreen implements Screen {
         return new WrapLabel(text(key), skin.smallAccentStyle);
     }
 
-    // step 1: a card per season
+    // step 1: a card per calendar year, a row per country start inside it (FIX-SEASON-YEARS)
     private void buildSeason(Table content) {
         intro(content, "newcareer_intro_season");
         // PT1-02: as many columns as the step's width gives, more rows when narrow
         FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.season.w"), UiTheme.size("newcareer.season.h"),
                 UiTheme.space("md"));
         grid.setName("card-grid");
-        for (SeasonOption option : seasons) {
-            Button card = card(option.season(), () -> {
-                if (option.season() != choices.season()) {
-                    pickSeason(option.season()); // a new season: its countries again
+        for (NewCareerBuilder.SeasonGroup group : NewCareerBuilder.groupByYear(seasons)) {
+            final SeasonOption first = group.options().get(0);
+            Button card = card(group, () -> {
+                if (!isChosen(group)) {
+                    pickSeason(first.season()); // the card picks its first row
                 }
                 refresh();
             });
             card.top().left();
-            card.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its card
+            card.setName("year:" + group.year());
             VisTable head = new VisTable();
-            head.add(new WrapLabel(option.name(), skin.headingTextStyle)).left().expandX();
+            head.add(new WrapLabel(Integer.toString(group.year()), skin.headingTextStyle)).left().expandX();
             Label selected = new WrapLabel(text("newcareer_selected"), skin.smallAccentStyle);
             selected.setName("selected-mark");
             head.add(selected).right();
             card.add(head).growX().row();
-            String about = description(option);
-            if (about != null) {
-                Label description = new WrapLabel(about, skin.dimStyle);
-                description.setName("season-description");
-                description.setWrap(true);
-                card.add(description).growX().left().padTop(UiTheme.space("xs")).row();
-            }
-            // NG-WORLD (DIV-03): how well the season is researched, a word + stars and one "why" line
-            if (option.research() != null) {
-                ResearchDepth.Counts research = option.research();
-                VisTable depth = new VisTable();
-                depth.setName("research-depth");
-                Label word = new WrapLabel(text(research.wordKey()), skin.smallTextStyle);
-                word.setName("research-word");
-                depth.add(word).left().padRight(UiTheme.space("sm"));
-                if (research.stars() > 0) {
-                    depth.add(new StarRating(research.rating())).left();
+            for (SeasonOption option : group.options()) {
+                final SeasonOption row = option;
+                Button line = card(option.season(), () -> {
+                    if (row.season() != choices.season()) {
+                        pickSeason(row.season()); // a new season: its countries again
+                    }
+                    refresh();
+                });
+                line.top().left();
+                line.setName("season:" + option.season().getDataId()); // START-1892: tests pick a season by its row
+                ownClick(line);
+                String where = startCountriesLine(option);
+                if (!where.isEmpty()) {
+                    Label country = new WrapLabel(where, skin.smallAccentStyle);
+                    country.setName("season-country");
+                    line.add(country).growX().left().minWidth(WrapLabel.narrowest()).row();
                 }
-                card.add(depth).left().padTop(UiTheme.space("sm")).row();
-                if (research.clubs() > 0) {
-                    Label why = new WrapLabel(LanguageModLoader.format("research_depth_why",
-                            Integer.toString(research.squadsNamed()), Integer.toString(research.clubs()),
-                            Integer.toString(research.sourcedPercent()), Integer.toString(research.birthsPercent())),
-                            skin.smallDimStyle);
-                    why.setName("research-why");
-                    why.setWrap(true);
-                    card.add(why).growX().left().padTop(UiTheme.space("xxs")).row();
-                }
+                Label name = new WrapLabel(option.name(), skin.textStyle);
+                name.setName("season-name");
+                line.add(name).growX().left().minWidth(WrapLabel.narrowest()).row();
+                Label sub = new WrapLabel(rowLine(option), skin.smallDimStyle);
+                sub.setName("season-row-line");
+                line.add(sub).growX().left().minWidth(WrapLabel.narrowest()).row();
+                card.add(line).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs")).row();
             }
-            // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
-            int[] shape = builder.leagueShape(option.season());
-            if (shape[0] > 0) {
-                Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
-                        Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
-                league.setName("season-league");
-                league.setWrap(true);
-                card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
-            }
-            // START65-13: the laws of the season, from EraRules (nothing for an era without substitutes: 1888)
-            Label laws = lawsLine(option);
-            if (laws != null) {
-                card.add(laws).growX().left().padTop(UiTheme.space("xxs")).row();
-            }
-            StringBuilder line = new StringBuilder();
-            if (option.startDate() != null) {
-                line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
-            }
-            if (option.urlSource() != null && !option.urlSource().isEmpty()) {
-                line.append(line.length() > 0 ? " · " : "")
-                        .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
-            }
-            card.add().expandY().row();
-            card.add(new WrapLabel(line.toString(), skin.smallDimStyle)).left().padTop(UiTheme.space("sm")).row();
-            carryOnChoice(card, option);
             grid.addActor(card);
         }
-        content.add(grid).growX().left();
+        content.add(grid).growX().left().row();
+        seasonDetails = new VisTable();
+        seasonDetails.setName("season-details");
+        seasonDetails.top().left();
+        content.add(seasonDetails).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("md"));
+        fillSeasonDetails();
     }
+
+    /** FIX-SEASON-YEARS: the countries that start on this row (the start countries, else the season's first one) */
+    private String startCountriesLine(SeasonOption option) {
+        List<String> names = new ArrayList<>();
+        List<Country> only = builder.startCountries(option.season());
+        if (only.isEmpty() && option.season().getCountries() != null && !option.season().getCountries().isEmpty()) {
+            only = List.of(option.season().getCountries().get(0));
+        }
+        for (Country c : only) {
+            names.add(nameOf(c));
+        }
+        return String.join(", ", names);
+    }
+
+    /** FIX-SEASON-YEARS: the row's one short line, league shape and start date */
+    private String rowLine(SeasonOption option) {
+        List<String> parts = new ArrayList<>();
+        int[] shape = builder.leagueShape(option.season());
+        if (shape[0] > 0) {
+            parts.add(LanguageModLoader.format("newcareer_season_league", Integer.toString(shape[0]),
+                    Integer.toString(shape[1])));
+        }
+        if (option.startDate() != null) {
+            parts.add(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
+        }
+        return String.join(" · ", parts);
+    }
+
+    /** FIX-SEASON-YEARS: the picked row's details under the cards, so the year card stays short */
+    private void fillSeasonDetails() {
+        if (seasonDetails == null) {
+            return;
+        }
+        seasonDetails.clearChildren();
+        Season chosen = choices.season();
+        SeasonOption option = null;
+        for (SeasonOption o : seasons) {
+            if (chosen != null && o.season().getDataId() != null && o.season().getDataId().equals(chosen.getDataId())) {
+                option = o;
+            }
+        }
+        if (option == null) {
+            return;
+        }
+        Table into = seasonDetails;
+        into.add(new WrapLabel(LanguageModLoader.format("newcareer_season_picked", option.name()),
+                skin.smallAccentStyle)).growX().left().minWidth(WrapLabel.narrowest()).row();
+        String about = description(option);
+        if (about != null) {
+            Label description = new WrapLabel(about, skin.dimStyle);
+            description.setName("season-description");
+            description.setWrap(true);
+            into.add(description).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+        }
+        // NG-WORLD (DIV-03): how well the season is researched, a word + stars and one "why" line
+        if (option.research() != null) {
+            ResearchDepth.Counts research = option.research();
+            VisTable depth = new VisTable();
+            depth.setName("research-depth");
+            Label word = new WrapLabel(text(research.wordKey()), skin.smallTextStyle);
+            word.setName("research-word");
+            depth.add(word).left().padRight(UiTheme.space("sm"));
+            if (research.stars() > 0) {
+                depth.add(new StarRating(research.rating())).left();
+            }
+            into.add(depth).left().padTop(UiTheme.space("sm")).row();
+            if (research.clubs() > 0) {
+                Label why = new WrapLabel(LanguageModLoader.format("research_depth_why",
+                        Integer.toString(research.squadsNamed()), Integer.toString(research.clubs()),
+                        Integer.toString(research.sourcedPercent()), Integer.toString(research.birthsPercent())),
+                        skin.smallDimStyle);
+                why.setName("research-why");
+                why.setWrap(true);
+                into.add(why).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+            }
+        }
+        // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
+        int[] shape = builder.leagueShape(option.season());
+        if (shape[0] > 0) {
+            Label league = new WrapLabel(LanguageModLoader.format("newcareer_season_league",
+                    Integer.toString(shape[0]), Integer.toString(shape[1])), skin.smallTextStyle);
+            league.setName("season-league");
+            league.setWrap(true);
+            into.add(league).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
+        // START65-13: the laws of the season, from EraRules (nothing for an era without substitutes: 1888)
+        Label laws = lawsLine(option);
+        if (laws != null) {
+            into.add(laws).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
+        StringBuilder line = new StringBuilder();
+        if (option.startDate() != null) {
+            line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
+        }
+        if (option.urlSource() != null && !option.urlSource().isEmpty()) {
+            line.append(line.length() > 0 ? " · " : "")
+                    .append(LanguageModLoader.format("newcareer_season_sources", text("newgame_source_wikipedia")));
+        }
+        into.add(new WrapLabel(line.toString(), skin.smallDimStyle)).growX().left().minWidth(WrapLabel.narrowest())
+                .padTop(UiTheme.space("sm")).row();
+        carryOnChoice(into, option);
+    }
+
+    /** FIX-SEASON-YEARS: the season step's details area (null on the other steps) */
+    private VisTable seasonDetails;
 
     // step 2: saved managers on the left, the form on the right
     private void buildManager(Table content) {
@@ -1363,7 +1445,7 @@ public class NewCareerScreen implements Screen {
      * CARRY-89b: a season that follows another start season offers two starts on its card, "Fresh start" (the season
      * as New Game builds it) and "Carry on my 1888-89 career" (the save picker), and says what a carry-on keeps.
      */
-    private void carryOnChoice(Button card, SeasonOption option) {
+    private void carryOnChoice(Table card, SeasonOption option) {
         SeasonOption from = NewCareerBuilder.carryFrom(seasons, option);
         // SCOT-PLAY-1: a career is carried on in its own country; a card for another country's start offers none
         if (from == null || !builder.startCountries(option.season()).isEmpty()) {
@@ -1847,6 +1929,15 @@ public class NewCareerScreen implements Screen {
         if (item instanceof Season) {
             return item == choices.season();
         }
+        if (item instanceof NewCareerBuilder.SeasonGroup) {
+            for (SeasonOption o : ((NewCareerBuilder.SeasonGroup) item).options()) {
+                if (choices.season() != null && o.season().getDataId() != null
+                        && o.season().getDataId().equals(choices.season().getDataId())) {
+                    return true;
+                }
+            }
+            return false;
+        }
         if (item instanceof SavedManager) {
             return !creatingManager && item == selectedManager;
         }
@@ -2193,6 +2284,9 @@ public class NewCareerScreen implements Screen {
         if (detailRows != null && detailRows.getStage() != null) { // LD-06: a country ticked or not adds or drops its levels
             detailPlan = builder.leagueDetailPlan(choices, this::nameOf);
             fillLeagueDetail();
+        }
+        if (seasonDetails != null && seasonDetails.getStage() != null) { // FIX-SEASON-YEARS
+            fillSeasonDetails();
         }
         fillSummary();
     }
