@@ -365,34 +365,6 @@
     "note": "RP-09b: Independiente 1958-1968; printed as right-back. Caps: Total 18, 1962-66, undated. Birth date and club years as printed on his own en.wikipedia article."
   },
   {
-    "person": "ruben-marino-navarro-1933",
-    "season": "1965",
-    "capsTo": 32,
-    "capsAsOf": "1965-12-31",
-    "honours": [
-      {
-        "kind": "champion",
-        "competition": "primera-division-argentina",
-        "season": "1960"
-      },
-      {
-        "kind": "cup-winner",
-        "competition": "copa-libertadores",
-        "season": "1964"
-      },
-      {
-        "kind": "cup-winner",
-        "competition": "copa-libertadores",
-        "season": "1965"
-      }
-    ],
-    "source": [
-      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)"
-    ],
-    "confidence": "medium",
-    "note": "RP-09b: Independiente 1954-1966. The page's second Primera title is 1962 in the honours list but 1963 in the text: not recorded. Caps: Total 32, span 1960-1963, so all before 1965. Birth date and club years as printed on his own en.wikipedia article."
-  },
-  {
     "person": "oscar-calics-1939",
     "season": "1965",
     "capsTo": 0,
@@ -502,17 +474,5 @@
     ],
     "confidence": "medium",
     "note": "RP-09b: Velez 1964-1965 (page table). Honours as printed on his page; the 1951 title was with Racing. Caps: Total 58, span 1951-1963, so all before 1965. Birth date and club years as printed on his own en.wikipedia article."
-  },
-  {
-    "person": "anibal-tarabini-1941",
-    "season": "1965",
-    "capsTo": null,
-    "capsAsOf": null,
-    "honours": [],
-    "source": [
-      "https://en.wikipedia.org/wiki/An%C3%ADbal_Tarabini"
-    ],
-    "confidence": "medium",
-    "note": "RP-09b: Temperley 1962-1965 (infobox; prose says joined 1961). Not clear Temperley was in the Primera in 1965. Caps: Page prints no cap count or dates. Birth date and club years as printed on his own en.wikipedia article."
   }
 ]

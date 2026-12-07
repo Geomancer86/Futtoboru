@@ -178,17 +178,6 @@
       "note": "RP-09b: career position as printed on his own en.wikipedia article"
     },
     {
-      "person": "ruben-marino-navarro-1933",
-      "club": "club-atletico-independiente",
-      "season": "1965",
-      "position": "defender",
-      "printedAs": "defender",
-      "source": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "RP-09b: career position as printed on his own en.wikipedia article"
-    },
-    {
       "person": "oscar-calics-1939",
       "club": "banfield-athletic-club",
       "season": "1965",
@@ -239,17 +228,6 @@
       "position": "goalkeeper",
       "printedAs": "goalkeeper",
       "source": "https://en.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez",
-      "confidence": "low",
-      "idMatch": "exact",
-      "note": "RP-09b: career position as printed on his own en.wikipedia article"
-    },
-    {
-      "person": "anibal-tarabini-1941",
-      "club": "club-atletico-temperley",
-      "season": "1965",
-      "position": "forward",
-      "printedAs": "forward",
-      "source": "https://en.wikipedia.org/wiki/An%C3%ADbal_Tarabini",
       "confidence": "low",
       "idMatch": "exact",
       "note": "RP-09b: career position as printed on his own en.wikipedia article"

@@ -22,3 +22,21 @@ Caps rule (as RP-41): capsTo only where the article proves it: caps span startin
 - Not reached (time): 1962 squad men Ramos Delgado, Sacchi, Paez, Facundo, Belen, Rossi, Mariotti, Cap, R. Sosa, Oleniak; Copa America 1963 squad, other 1960-66 internationals (e.g. Rosendo Hernandez ... any not in the two World Cup squads).
 - Mismatch to note: the 1966 squads page and the staged id for Navarro differ (`ruben-navarro-1933` born 11 Mar 1933 vs `ruben-marino-navarro-1933` 30 Mar 1933 printed on his own article); the latter was used. `ruben-navarro-club-atletico-independiente-1865` (30 Mar 1933) is a placeholder duplicate of the same man: run `placeholder_born_dupes.py` at fold. The Independiente 1965 squad on develop lists `ruben-navarro-1933`.
 - Gatti is outside "full international 1960-66" (debut 1967); staged anyway with capsTo 0 as he was in the 1966 squad.
+
+
+## PM at fold (2026-12-06)
+Dropped Tarabini (no caps printed; Temperley's 1965 league not sourced) and the new ruben-marino-navarro-1933 rows (Independiente 1965 already lists ruben-navarro-1933 with a different birth date: a correction must decide which record is right).
+
+## Fold (RP-09b, 2026-12-06)
+- `incoming/RP-09b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_honours_RP-09b.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-09b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965/squads.json`: 0 new, 0 identical, 7 differing, 6 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1965/squads.json: `boca-juniors` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `river-plate-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `racing-club-avellaneda` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `club-atletico-independiente` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `banfield-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `club-atletico-lanus` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `velez-sarsfield` differs from the top-level record (top-level kept, sources/notes merged)
