@@ -26,7 +26,7 @@ class MenuEntriesTests {
         assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
                 GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
                 GameScreenId.HISTORY, GameScreenId.LAWS, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
-                GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.CANDIDATES,
+                GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.STAFF, GameScreenId.CANDIDATES,
                 GameScreenId.REGISTRATIONS,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
                 screens(MenuEntries.forProfession(true)));
