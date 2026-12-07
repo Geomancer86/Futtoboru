@@ -84,3 +84,13 @@ def test_idempotent_and_position_spread(tmp_path):
     for _ in range(20):
         given[f.next_slot(given)] += 1
     assert given == {s: float(w) for s, w in f.TEMPLATE.items()}
+
+
+def test_every_1965_squad_row_has_the_ground_of_the_setup_file():
+    """fill_grounds.py --season 1965-66 --write owns this: row ground = club_setup_START65-05.json."""
+    clubs, squads, _p, _s = _state()
+    setup = {r["club"]: r for r in _read(STG / "proposed" / "club_setup_START65-05.json")}
+    grounds = {g["id"] for g in _read(STG / "grounds.json")} | {g["id"] for g in _read(fill_squad.CORE / "grounds.json")}
+    for c in clubs:
+        g = squads[c].get("ground")
+        assert g and g == setup[c]["ground"] and g in grounds, c

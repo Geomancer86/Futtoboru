@@ -112,6 +112,12 @@ def calendar_seasons(staging: Path = STAGING) -> list[str]:
     return out
 
 
+def staged_seasons(staging: Path = STAGING) -> list[str]:
+    """Every season folder of staging with a season.json (START65-03: a start season such as 1965-66 is outside
+    pack_ready.SEASONS but is measured the same way)."""
+    return sorted(d.name for d in (staging / "seasons").glob("*") if (d / "season.json").exists())
+
+
 def _rows(path: Path) -> list:
     d = _json(path, [])
     if isinstance(d, dict) and isinstance(d.get("rows"), list):  # sidecars written as {"_comment": ..., "rows": [...]}
@@ -397,10 +403,10 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.all:
         seasons = pack_ready.SEASONS
-    elif a.season in pack_ready.SEASONS or a.season in calendar_seasons(a.staging):
+    elif a.season in pack_ready.SEASONS or a.season in calendar_seasons(a.staging) or a.season in staged_seasons(a.staging):
         seasons = [a.season]
     else:
-        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]}, a staged calendar-year season, or --all")
+        ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]}, a staged season folder, or --all")
     results = [evaluate(s, a.staging, a.core_root, a.profile) for s in seasons]
     if a.json:
         print(json.dumps(results if a.all else results[0], indent=2))

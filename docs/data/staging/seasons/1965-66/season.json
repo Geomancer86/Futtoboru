@@ -258,7 +258,23 @@
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
       ],
-      "notes": "Participants are the clubs of round 3 proper as printed (Sat 22 January 1966, 32 ties), except the non-league clubs without a club id (Folkestone Town, Altrincham, Corby Town, Bedford Town, Hereford United), listed in RESEARCH.md. Round 1 proper Sat 13 November 1965 (80 clubs). Semi-finals Sat 23 April 1966 (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park). Final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000)."
+      "notes": "Participants are the clubs of round 3 proper as printed (Sat 22 January 1966, 32 ties), except the non-league clubs without a club id (Folkestone Town, Altrincham, Corby Town, Bedford Town, Hereford United), listed in RESEARCH.md. Round 1 proper Sat 13 November 1965 (80 clubs). Semi-finals Sat 23 April 1966 (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park). Final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000).",
+      "format": {
+        "qualifyingRounds": 4,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R3",
+          "plusLeague": true,
+          "count": 44,
+          "confidence": "placeholder",
+          "notes": "The 64 clubs of round 3 proper were 20 winners of round 2 and 44 entering there (the 22 First and 22 Second Division clubs; the Third and Fourth Division clubs entered at round 1). Derived from the counts in this edition's notes (80 clubs in round 1 proper, 40 ties; 40 in round 2, 20 ties), not stated on a page. Placeholder (D30), START65-03."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+        ],
+        "notes": "Placeholder format (D30, START65-03, closes the pack-ready blocker): round 1 proper 80 clubs, round 3 proper 64 clubs (32 ties) as in this edition's notes; the qualifying-round count 4 is an assumption pending the calendar research RP-37 (START65-10)."
+      }
     },
     {
       "id": "campeonato-de-primera-fuerza-mexico-1965-66",

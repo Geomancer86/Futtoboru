@@ -56,6 +56,7 @@ SEASON65 = "1965-66"
 SEED65 = 1965
 SETUP65 = "club_setup_START65-05.json"
 RP30 = "grounds_1965_RP-30.json"
+ROW_MARK = "(START65-05 ground)"
 SRC65 = "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
 # band, min percentile_world, capacity centre, floodlight chance (bands 1-2 always on)
 BANDS65 = ((1, 75.0, 40_000, 1.0), (2, 50.0, 28_000, 1.0), (3, 25.0, 17_000, 0.5), (4, 0.0, 8_000, 0.25))
@@ -76,11 +77,44 @@ def _lights_from(row: dict):
     return int(m.group()) <= 1965 if m else None
 
 
+def _write_rows(staging: Path, out: list):
+    """Set `ground` on each 1965-66 squad row that has none (a row's own ground is never replaced), noted so the gate
+    reads a carried or generated ground as such (gen_fill.ground_generated). The capacity the gate reads is the ground's
+    own record in grounds.json (written above for new grounds); the capacity of an old shared record is never edited."""
+    path = staging / "seasons" / SEASON65 / "squads.json"
+    if not path.exists():
+        return
+    rows = _read(path, [])
+    by = {r["club"]: r for r in rows}
+    for o in out:
+        r = by.get(o["club"])
+        if r is None:
+            r = by[o["club"]] = {"club": o["club"], "players": []}
+            rows.append(r)
+        marked = ROW_MARK in str(r.get("notes") or "")
+        if r.get("ground") and not marked:
+            continue
+        r["ground"] = o["ground"]
+        if marked:
+            continue
+        src = o["groundSource"]
+        if src["kind"] == "sourced" or src.get("fromSeason") == "RP-30":
+            note = f"Ground {ROW_MARK}: RP-30."
+        elif src["kind"] == "reused":
+            note = f"{gen_fill.ground_note(src['fromSeason'], SEASON65)} {ROW_MARK}"
+        else:
+            note = f"{gen_fill.GROUND_GEN_NOTE} {ROW_MARK}"
+        r["notes"] = (str(r.get("notes") or "") + " " + note).strip()
+    path.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
 def fill_1965(staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.CORE_ROOT, write: bool = False) -> list:
     proposed = staging / "proposed"
     strength = _read(proposed / "club_strength_1965-66.json")["clubs"]
     by_season = {p.name: pack_gate._rows(p / "squads.json") for p in (staging / "seasons").iterdir()
                  if p.is_dir() and (p / "squads.json").exists()}
+    if SEASON65 in by_season:  # rows this tool wrote itself (marker) are its output, not a source: keeps reruns identical
+        by_season[SEASON65] = [r for r in by_season[SEASON65] if ROW_MARK not in str(r.get("notes") or "")]
     for f in sorted(proposed.glob("squad_grounds_*.json")):
         for g in pack_gate._rows(f):
             if isinstance(g, dict) and g.get("season") in by_season and g.get("club") and g.get("ground"):
@@ -132,6 +166,7 @@ def fill_1965(staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.COR
     if write:
         if changed:
             grounds_path.write_text(json.dumps(grounds, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        _write_rows(staging, out)
         (proposed / SETUP65).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     return out
 
