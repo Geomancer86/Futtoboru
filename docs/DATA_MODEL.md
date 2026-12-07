@@ -648,6 +648,20 @@ Who founded or carried a club. Two kinds, files `institutions.json` and `club_li
   `until` not before `from`), `channels` (ground, members, money, standing, jobs), `strength` 0-3 (a placeholder until
   tuned), `endReason` (lapsed, quarrel, unknown), `confidence`, `sources` (non-empty), `notes`. Refs must resolve.
 
+## Regen archives (RG-11, D75)
+Profiles a regen may take after (REGENS.md §3 source C), never men placed in the world and never in `gamedata/`. One
+file `archive.json` in `<game folder>/mods/data/<archive id>/` (a folder of its own needs no `pack.json`; beside a mod
+pack's files it needs no `files` entry). The folder name is the archive id (lower-case, `author.slug`). Read by
+`engine/regen/RegenArchives`; a career opts in per archive on the New Game World step (world option `regenArchives`),
+and the chosen archives' profiles join the career's pool once at start (saved with it, ids `C:<archive>:<profile id>`).
+- top level: `format` (1; a newer number is refused), `title` (shown on New Game), `source` (free text), `profiles`.
+- profile: `id` (lower-case, unique in the file), `label` (the name the press compares to), `era` (season first year,
+  1850-2100), `country` (country data id), `peakR` (0-1), `shape` (at least 3 attributes, name → value less his mean,
+  within ±20; names as `RegenProfiles.SHAPE_ATTRIBUTES`); optional `birthArea`, `position` (enum name or data id, e.g.
+  `full-back`), `roles` (strings), `peakAge` (15-45), `arc` (early, prime, late; else from `peakAge`), `temperament`,
+  `constitution`, `fame` (0-100), `dataId` (a sourced person: shares his cooldown and is skipped while he plays or when
+  the world holds his own profile). A bad profile is skipped with a warning; the rest load.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|

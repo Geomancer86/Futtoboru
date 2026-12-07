@@ -145,6 +145,8 @@ public class NewCareerScreen implements Screen {
     private ShellChoice regensChoice;
     private ShellChoice regenShareChoice;
     private Label regenWhy;
+    /** RG-11: the archive boxes of the World step, by archive id */
+    private final java.util.Map<String, VisCheckBox> regenArchiveBoxes = new java.util.LinkedHashMap<>();
     private ShellChoice hypeChoice; // RG-7b
     private Label hypeWhy;
     /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
@@ -794,6 +796,34 @@ public class NewCareerScreen implements Screen {
         regenWhy.setName("regen-why");
         regenWhy.setWrap(true);
         shareWidth(content.add(regenWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-11 (REGENS Q3): the archives of the mod folder, each opt-in for this career (shown only when installed)
+        regenArchiveBoxes.clear();
+        java.util.List<com.rndmodgames.futtoboru.engine.regen.RegenArchives.Archive> archives =
+                com.rndmodgames.futtoboru.engine.regen.RegenArchives.installed();
+        if (!archives.isEmpty()) {
+            content.add(caption("regen_archives")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"))
+                    .row();
+            for (com.rndmodgames.futtoboru.engine.regen.RegenArchives.Archive a : archives) {
+                final String id = a.id();
+                final VisCheckBox box = new VisCheckBox(com.rndmodgames.localization.LanguageModLoader
+                        .format("regen_archive_item", a.title(), a.profiles().size()));
+                box.setName("regen-archive-" + id);
+                box.setProgrammaticChangeEvents(false);
+                box.setChecked(choices.regenArchives().contains(id));
+                box.setUserObject(a.profiles().isEmpty()); // an archive that loaded no profile stays greyed
+                box.setDisabled(!choices.regens() || a.profiles().isEmpty());
+                box.addListener(changed(() -> pickRegenArchive(id, box.isChecked())));
+                regenArchiveBoxes.put(id, box);
+                box.getLabel().setWrap(true); // a long modder's title wraps inside the column
+                box.getLabelCell().growX();
+                shareWidth(content.add(box), UiTheme.size("newcareer.content.w")).left().row();
+            }
+            Label archivesHint = new WrapLabel(text("regen_archives_hint"), skin.smallDimStyle);
+            archivesHint.setName("regen-archives-hint");
+            archivesHint.setWrap(true);
+            shareWidth(content.add(archivesHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
+                    .row();
+        }
         // RG-7b (REGENS section 7): press hype, On by default
         content.add(caption("hype_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
         hypeChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.hype() ? 0 : 1,
@@ -1447,9 +1477,20 @@ public class NewCareerScreen implements Screen {
         }
     }
 
+    /** RG-11: an archive of the mod folder opted into (or out of) for the new career */
+    void pickRegenArchive(String id, boolean on) {
+        choices.regenArchive(id, on);
+        showRegens();
+    }
+
     private void showRegens() {
         if (regensChoice != null) {
             regensChoice.select(choices.regens() ? 0 : 1);
+        }
+        java.util.List<String> chosen = choices.regenArchives();
+        for (java.util.Map.Entry<String, VisCheckBox> e : regenArchiveBoxes.entrySet()) {
+            e.getValue().setChecked(chosen.contains(e.getKey()));
+            e.getValue().setDisabled(!choices.regens() || Boolean.TRUE.equals(e.getValue().getUserObject()));
         }
         if (regenShareChoice != null) {
             regenShareChoice.select(choices.regenShare().ordinal());

@@ -999,6 +999,9 @@ public class GameData {
     /** MOD-01b: the data packs folder under the game folder (next to {@code savegames/} and {@code mods/language}) */
     public static final String MODS_FOLDER = "mods/data";
 
+    /** RG-11: a regen archive in a mod folder (REGENS.md source C); never read as data records */
+    public static final String ARCHIVE_FILE = "archive.json";
+
     /** MOD-01b: the folder {@link #loadDefault} reads mod packs from; null = none (tests, before the game starts) */
     private static volatile File modsFolder;
 
@@ -1678,6 +1681,9 @@ public class GameData {
         for (File dir : dirs) {
             String pack = dir.getName();
             if (!new File(dir, "pack.json").isFile()) {
+                if (new File(dir, ARCHIVE_FILE).isFile()) {
+                    continue; // RG-11: a folder holding a regen archive only (engine.regen.RegenArchives)
+                }
                 report.warn(MODS_FOLDER + "/" + pack, "no pack.json: not a data pack, ignored");
                 continue;
             }
@@ -1783,6 +1789,7 @@ public class GameData {
         if (present != null) {
             Set<String> extra = new TreeSet<>(present);
             extra.remove("pack.json");
+            extra.remove(ARCHIVE_FILE); // RG-11: a regen archive is read by RegenArchives, not as data
             extra.removeAll(listed);
             for (String f : extra) {
                 report.error(manifestWhere, "`" + f + "` exists but is not listed in `files` (it would never load)");
@@ -1802,6 +1809,9 @@ public class GameData {
             if (f.equals("ids.json")) {
                 readRegistry(data, where, pack);
                 continue;
+            }
+            if (f.equals(ARCHIVE_FILE)) {
+                continue; // RG-11: a regen archive (engine.regen.RegenArchives reads it from the mod folder)
             }
             if (f.startsWith("era/")) {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs

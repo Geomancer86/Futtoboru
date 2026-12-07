@@ -171,6 +171,12 @@ AI slot's position ×3 (placeholder); an AI squad's regen keeps his slot, stores
 takes the template's shape only when his club is raised to live records. `CareerCarryOver`'s local men stay plain (a
 fresh career has no B pool yet; their position is the lost man's).
 
+RG-11 as built (`engine/regen/RegenArchives`, no save bump): `mods/data/<id>/archive.json` (schema in DATA_MODEL
+"Regen archives"); New Game lists installed archives as opt-in boxes under the regen rows (greyed while regens are off),
+the ids go to world option `regenArchives`, and the chosen profiles join the pool at career start as source C, then
+every door (pools, squad fill, AI squads, D31) draws them under the record's rules. An archive profile carrying a
+`dataId` the world already holds is drawn through that man's own profile. Settings shows the chosen ids.
+
 ## 9. Decided (producer, 2026-12-06, D75)
 
 Q1-Q7 as recommended; **Q8: design only for now** (no cards on the board; RG-1 waits with the rest).
