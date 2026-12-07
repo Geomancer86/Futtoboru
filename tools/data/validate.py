@@ -863,7 +863,9 @@ PLAYOFF_FORMATS = {"bracket", "mini-league"}
 ASSIGN_BY = {"latitude", "area", "data"}
 EXEMPT_WHO = {"holder", "level", "previous-run", "data"}
 QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER", "INVITATION", "NOMINEE",
-                         "PYRAMID", "STAGE"}
+                         "PYRAMID", "STAGE",
+                         # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
+                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
@@ -958,7 +960,9 @@ SPECS.update({
                            # C2-13: down the table to the cap, the round its clubs enter, its own fallback and day
                            "fill": ("bool", False), "round": ("str", False),
                            "fallback": ("enum:qualification_fallback", False),
-                           "qualificationDay": ("monthday", False)},
+                           "qualificationDay": ("monthday", False),
+                           # CONT-05: the day a WITHDRAWAL row was announced (the news line)
+                           "date": ("date", False)},
 })
 
 # MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
@@ -1528,6 +1532,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
                 rep.error(where, "a `LEAGUE_PLACE` edge on a pyramid needs `level`")
         elif src in ("CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE") and rec.get("competition") is None:
             rep.error(where, f"a `{src}` edge needs `competition`")
+        elif src in ("CHAMPION", "RUNNER_UP"):  # CONT-05: a league's place 1 / 2
+            if (rec.get("competition") is None) == (rec.get("pyramid") is None):
+                rep.error(where, f"a `{src}` edge names exactly one of `competition` / `pyramid`")
+            if rec.get("pyramid") is not None and rec.get("level") is None:
+                rep.error(where, f"a `{src}` edge on a pyramid needs `level`")
+        elif src == "WINNER_OF" and rec.get("competition") is None:
+            rep.error(where, "a `WINNER_OF` edge needs `competition`")
+        elif src == "WITHDRAWAL" and not rec.get("clubs") and rec.get("competition") is None:
+            rep.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
@@ -4899,9 +4912,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 rep.error("aliases.json", f"{kind} alias `{old}` is still a live id")
             if resolve(kind, new, aliases, ids) is None:
                 rep.error("aliases.json", f"{kind} alias `{old}` -> `{new}`: target does not exist")
+    # CONT-05: a qualification record's competition may be a continental one (continental/<id>.json)
+    continental_ids = {d.get("id") for d, _ in continental}
     for kind, rid, where in refs:
         soft = kind.endswith("?")  # FOUND-DIV3: refs?: a founder only a later pack holds (core-only tree)
         kind = kind.rstrip("?")
+        if kind == "competition" and rid in continental_ids:
+            continue
         if resolve(kind, rid, aliases, ids) is None:
             (rep.warn if soft else rep.error)(where, f"unknown {kind} `{rid}`" + (" (in no loaded pack)" if soft else ""))
     check_rivals(s)
