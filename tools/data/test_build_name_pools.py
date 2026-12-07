@@ -71,6 +71,33 @@ def test_barred_names_any_country_case_insensitive():
     assert pool["barRule"] == bnp.BAR_RULE
 
 
+def test_extras_fold_into_listed_decades_weight_one_never_barred():
+    """RG-1b: a hand-made era pool (tools/data/name_pools) adds weight 1 per name to its country's listed decades."""
+    packs = [man("a", "Juan", "Diaz", "1935", "argentina"), man("b", "Thomas", "Hogg", "1865", "argentina")]
+    extra = {"country": "argentina", "birthDecades": [1930, 1950], "firstNames": ["Juan Carlos", "Juan", "J."],
+             "lastNames": ["Diaz", "Bianchi"]}
+    other = {"country": "scotland", "birthDecades": [1930], "firstNames": ["Ian"], "lastNames": ["Ross"]}
+    pool = bnp.build(packs, [], COUNTRIES, min_people=1, min_bucket=0, extras=[extra, other])["argentina"]
+    d = {r["decade"]: r for r in pool["decades"]}
+    assert d[1930]["origin"] == "packs+staging" and d[1930]["people"] == 1
+    assert d[1930]["firstNames"] == {"Juan": 2, "Juan Carlos": 1}  # an initial is never a name
+    assert d[1930]["lastNames"] == {"Diaz": 2, "Bianchi": 1}
+    assert d[1950] == {"decade": 1950, "origin": "staging", "people": 0, "firstNames": {"Juan": 1, "Juan Carlos": 1},
+                       "lastNames": {"Bianchi": 1, "Diaz": 1}}
+    assert d[1860]["origin"] == "packs" and "Juan Carlos" not in d[1860]["firstNames"]
+    assert [b.casefold() for b in pool["barred"]] == ["juan diaz", "thomas hogg"]
+
+
+def test_shipped_argentine_extra_is_folded():
+    """argentina_1960s.json reaches the shipped pool: one source of names for the game and the fillers."""
+    extra = json.loads((bnp.EXTRA / "argentina_1960s.json").read_text(encoding="utf-8"))
+    arg = json.loads((bnp.GAMEDATA / "core" / "names" / "argentina.json").read_text(encoding="utf-8"))[0]
+    d = {r["decade"]: r for r in arg["decades"]}
+    for dec in extra["birthDecades"]:
+        assert set(extra["firstNames"]) <= set(d[dec]["firstNames"])
+        assert set(extra["lastNames"]) <= set(d[dec]["lastNames"])
+
+
 def write_tree(root: Path, people: dict, staging: list):
     gd = root / "gamedata"
     (gd / "core").mkdir(parents=True)
@@ -93,12 +120,12 @@ def test_run_is_deterministic_and_lists_files(tmp_path):
     gd, st = write_tree(tmp_path, people, staging)
     bnp.MIN_PEOPLE, keep = 1, bnp.MIN_PEOPLE
     try:
-        first = bnp.run(gd, st)
+        first = bnp.run(gd, st, extra=tmp_path / "no-extras")
         names = gd / "core" / "names"
         snapshot = {p.name: p.read_bytes() for p in names.iterdir()}
         assert sorted(snapshot) == ["argentina.json", "scotland.json"]
-        assert bnp.run(gd, st, check=True) == []
-        assert bnp.run(gd, st) == []
+        assert bnp.run(gd, st, check=True, extra=tmp_path / "no-extras") == []
+        assert bnp.run(gd, st, extra=tmp_path / "no-extras") == []
         assert {p.name: p.read_bytes() for p in names.iterdir()} == snapshot
         manifest = json.loads((gd / "core" / "pack.json").read_text(encoding="utf-8"))
         assert manifest["files"] == ["countries.json", "names.json", "names/argentina.json", "names/scotland.json",
@@ -108,8 +135,8 @@ def test_run_is_deterministic_and_lists_files(tmp_path):
         assert len(rec) == 1 and rec[0]["country"] == "scotland"
         # a stale country file goes, and --check reports it
         (names / "wales.json").write_text("[]", encoding="utf-8")
-        assert bnp.run(gd, st, check=True) == [names / "wales.json"]
-        bnp.run(gd, st)
+        assert bnp.run(gd, st, check=True, extra=tmp_path / "no-extras") == [names / "wales.json"]
+        bnp.run(gd, st, extra=tmp_path / "no-extras")
         assert not (names / "wales.json").exists()
     finally:
         bnp.MIN_PEOPLE = keep

@@ -12,8 +12,12 @@ when it has at least MIN_PEOPLE usable men in all.
 pools could draw (first name in some decade's firstNames, last name in some decade's lastNames): a generator must
 re-draw a name equal to one of them, compared case-insensitively (D72 Q3, REGENS §5.5).
 
+RG-1b: hand-made era pools in tools/data/name_pools/*.json (`country`, `birthDecades`, `firstNames`, `lastNames`; invented
+combinations, no real men) are folded in as staging sources: each name adds weight 1 to its country's listed decades
+(`origin` becomes packs+staging over a packs bucket; a decade they open alone has `people` 0). They never enter `barred`.
+
 Writes gamedata/core/names/<country>.json (one record) and lists the files in core/pack.json. Output is deterministic:
-the same inputs give byte-identical files. NameGenerator does not read them yet (RG-1b).
+the same inputs give byte-identical files. NameGenerator (game) and tools/data/name_pool.py (fillers) read them.
 Usage: python tools/data/build_name_pools.py [--check]
 """
 import json
@@ -25,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 GAMEDATA = ROOT / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
 STAGING = ROOT / "docs" / "data" / "staging" / "people.json"
+EXTRA = Path(__file__).resolve().parent / "name_pools"  # RG-1b: hand-made era pools folded in (staging sources)
 MIN_PEOPLE = 25
 MIN_BUCKET = 30
 TOOL = "tools/data/build_name_pools.py"
@@ -99,7 +104,13 @@ def pack_people(gamedata: Path = GAMEDATA) -> list:
     return out
 
 
-def build(packs: list, staging: list, countries: set, min_people: int = MIN_PEOPLE, min_bucket: int = MIN_BUCKET) -> dict:
+def read_extras(folder: Path = EXTRA) -> list:
+    """The hand-made era pools, file-name order."""
+    return [json.loads(f.read_text(encoding="utf-8")) for f in sorted(folder.glob("*.json"))] if folder.exists() else []
+
+
+def build(packs: list, staging: list, countries: set, min_people: int = MIN_PEOPLE, min_bucket: int = MIN_BUCKET,
+          extras: list = ()) -> dict:
     """country -> name_pool record."""
     buckets = {"packs": defaultdict(list), "staging": defaultdict(list)}
     everyone = []  # (first, last) of every sourced man, for the bar
@@ -131,10 +142,21 @@ def build(packs: list, staging: list, countries: set, min_people: int = MIN_PEOP
         decs = chosen[c]
         if sum(len(m) for _o, m in decs.values()) < min_people:
             continue
+        added = defaultdict(lambda: (Counter(), Counter()))  # decade -> extra (firsts, lasts)
+        for x in extras:
+            if x.get("country") != c:
+                continue
+            for d in x.get("birthDecades", []):
+                added[d][0].update(n for n in x.get("firstNames", []) if NAME.match(n))
+                added[d][1].update(n for n in x.get("lastNames", []) if NAME.match(n))
         firsts, lasts, rows = set(), set(), []
-        for d in sorted(decs):
-            origin, men = decs[d]
+        for d in sorted(set(decs) | set(added)):
+            origin, men = decs.get(d, ("staging", []))
             fc, lc = Counter(f for f, _l in men), Counter(l for _f, l in men)
+            if d in added:
+                fc.update(added[d][0])
+                lc.update(added[d][1])
+                origin = "packs+staging" if origin == "packs" else origin
             firsts.update(fc)
             lasts.update(lc)
             rows.append({"decade": d, "origin": origin, "people": len(men),
@@ -166,11 +188,11 @@ def update_manifest(manifest: dict, names: list) -> dict:
     return manifest
 
 
-def run(gamedata: Path = GAMEDATA, staging: Path = STAGING, check: bool = False) -> list:
+def run(gamedata: Path = GAMEDATA, staging: Path = STAGING, check: bool = False, extra: Path = EXTRA) -> list:
     """Writes (or with check compares) the pools; returns the stale/written paths."""
     countries = {c["id"] for c in read_people(gamedata / "core" / "countries.json")}
     pools = build(pack_people(gamedata), read_people(staging) if staging.exists() else [], countries,
-                  min_people=MIN_PEOPLE, min_bucket=MIN_BUCKET)
+                  min_people=MIN_PEOPLE, min_bucket=MIN_BUCKET, extras=read_extras(extra))
     outdir = gamedata / "core" / "names"
     changed = []
     wanted = {outdir / f"{c}.json": dump(r) for c, r in pools.items()}

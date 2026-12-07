@@ -207,7 +207,7 @@ def free_agents(season: str, league: set, taken: set, root: Path, staging: Path)
             (r for r in pools if any(x.lower().replace(" ", "-") in club for x in r.get("places", []))), None)
         area = region.get("area") if region else None
         country = (region or {}).get("country") or crec.get("country", "england")
-        firsts, lasts = _name_pool(country)
+        firsts, lasts = _name_pool(country, year)
         rng = random.Random(f"free_agents|{season}|{FILL_SEED}|{club}|{i}")
         while True:
             first, last = rng.choice(firsts), rng.choice(lasts)
@@ -962,12 +962,12 @@ def number_block(taken: list, pack: str | None = None) -> tuple:
     return first, last - first + 1
 
 
-def _name_pool(country: str):
-    """fill_squad's pool for the country; the England pool when the game has none for it (names.json: England only)."""
+def _name_pool(country: str, season_year: int = 1888):
+    """fill_squad's pool for the country (RG-1b: core/names, England's when the country has none)."""
     try:
-        return _POOL(country)
+        return _POOL(country, season_year)
     except SystemExit:
-        return _POOL("england")
+        return _POOL("england", season_year)
 
 
 _POOL = fill_squad.name_pool
