@@ -71,6 +71,8 @@ class StartSeason1890ArgentinaTests extends BaseTest {
     static CommitteeHoliday.End secondEnd;
     static LocalDate afterSecondJump;
     static boolean leagueMatchToday;
+    static String firstLetter;
+    static String secondLetter;
     static int friendliesBeforeFounding;
     static boolean dissolvedBy1893;
     static boolean notDissolvedAtFounding;
@@ -131,6 +133,7 @@ class StartSeason1890ArgentinaTests extends BaseTest {
             // one day a step
         }
         afterFirstJump = game.getGameDate().toLocalDate();
+        firstLetter = jump.finish().getPlainTextMessage(); // ARG-PLAY-8b: the digest letter
         friendliesBeforeFounding = friendlies(game, LocalDate.of(1891, 3, 7));
         // the founding day itself: Continue once, as the player would
         for (int i = 0; i < 6 && Leagues.byDataId(game, "argentine-first-league") == null; i++) {
@@ -159,6 +162,7 @@ class StartSeason1890ArgentinaTests extends BaseTest {
             // one day a step
         }
         afterSecondJump = game.getGameDate().toLocalDate();
+        secondLetter = jump2.finish().getPlainTextMessage();
         for (Match m : game.getCurrentClub().getScheduledMatches()) {
             if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH && m.getMatchDateTime() != null
                     && m.getMatchDateTime().toLocalDate().equals(afterSecondJump)) {
@@ -212,6 +216,15 @@ class StartSeason1890ArgentinaTests extends BaseTest {
         assertTrue(paid.isEmpty(), "amateur clubs pay no wage: " + paid);
         assertFalse(strict.containsValue(false), "strictly amateur before the league: " + strict);
         assertFalse(leverOpen.containsValue(false), "the under-the-table lever, AI clubs too: " + leverOpen);
+    }
+
+    @Test
+    void theDigestLetterNamesTheMilestoneReached() {
+        assertTrue(firstLetter.contains("was founded on") && firstLetter.contains("1891")
+                && firstLetter.contains(first.name()), "founding named: " + firstLetter);
+        assertTrue(secondLetter.contains("first") && secondLetter.contains("match of"),
+                "first League match named: " + secondLetter);
+        assertFalse(secondLetter.contains("was founded on"), secondLetter);
     }
 
     @Test
