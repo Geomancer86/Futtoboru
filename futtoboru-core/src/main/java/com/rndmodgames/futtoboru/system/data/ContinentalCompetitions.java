@@ -48,11 +48,13 @@ public final class ContinentalCompetitions {
      * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
      * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}. CONT-09:
      * {@code ties} the dated tie blocks ({@code TieRules} shape: legs, aggregate, away goals, play-off, coin), or null.
+     * CONT-14: {@code gate} the gate rule (organiser's {@code levy}, {@code neutral} split), or null
+     * ({@code engine/cup/ContinentalGate}).
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
             ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
-            JsonValue ties) {
+            JsonValue ties, JsonValue gate) {
 
         /** The edition of {@code season}, or null. */
         public Edition edition(String season) {
@@ -122,7 +124,7 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
                 Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
-                v.get("ties"));
+                v.get("ties"), v.get("gate"));
     }
 
     /** CONT-08: the {@code calendar} block, or null when the file has none. */

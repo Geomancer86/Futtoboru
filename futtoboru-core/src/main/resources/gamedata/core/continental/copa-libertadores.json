@@ -11,6 +11,7 @@
     "https://en.wikipedia.org/wiki/Copa_Libertadores"
   ],
   "notes": "CONT-03 (CONTINENTAL_CUPS 2.1, D75): the organiser link only (CONMEBOL, era/bodies.json); a calendar-year competition (`1966` follows the 1965 domestic season, CONTINENTAL_CUPS 3.2). No editions yet: the 1960-65 winners wait for CONT-R3 (no staged rows); no entries, no fixtures.",
+  "gate": {"levy": 0.05, "neutral": "shared", "confidence": "placeholder", "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home gate; a play-off on a neutral ground is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources CONMEBOL's rule."},
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",

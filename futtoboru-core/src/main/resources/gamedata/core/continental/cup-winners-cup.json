@@ -16,6 +16,7 @@
     {"from": "1965-66", "legs": 2, "awayGoalsFrom": "1965-66", "tie": ["AGGREGATE", "AWAY_GOALS", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Away_goals_rule"], "notes": "CONT-09 (CONTINENTAL_CUPS 2.2, D30): away goals count in the Cup Winners' Cup from 1965-66 (its first season); a play-off and the coin after level away goals (verify, CONT-R1)."},
     {"from": "1960-61", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "placeholder", "sources": [], "notes": "CONT-09 (D30): one final; level after extra time, replayed (1962 and 1964 finals were replayed)."}
   ],
+  "gate": {"levy": 0.05, "neutral": "shared", "confidence": "placeholder", "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home leg's gate; a play-off or the one-match final is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources who kept the gate and UEFA's levy."},
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",

@@ -225,6 +225,30 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** CONT-14: a continental cup's gates have their own line, by the cup's name, out of the domestic cup row. */
+    @Test
+    void aContinentalCupHasItsOwnIncomeLineByName() {
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.CUP_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "40"));
+        com.rndmodgames.futtoboru.data.MatchIncome ec = income(2L, com.rndmodgames.futtoboru.data.Match.CUP_MATCH,
+                LocalDateTime.of(1888, 9, 22, 15, 0), "95");
+        ec.setCompetitionName("European Champion Clubs' Cup");
+        club.getMatchIncomes().add(ec);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertEquals(List.of("European Champion Clubs' Cup"), screen.continentalNames(club), where);
+                assertTrue(text(screen).contains("European Champion Clubs' Cup"), where + ": the line names the cup");
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /**
      * FIX-INCOME (playtest 4 Dec, bug 8): an away cup tie counts in Matches ("0 + 1 away") with the note that the home
      * club keeps the gate; whatever the club booked and no line names shows as its own line, so each table adds up.

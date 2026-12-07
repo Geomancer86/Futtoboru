@@ -3231,7 +3231,10 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties"}
+                      "notes", "calendar", "ties", "gate"}
+# CONT-14 (CONTINENTAL_CUPS 6.2): the gate rule, the organiser's levy (a fraction) and how a neutral gate is split
+CONTINENTAL_GATE_FIELDS = {"levy", "neutral", "confidence", "notes", "sources"}
+CONTINENTAL_GATE_NEUTRAL = {"shared", "organiser", "home"}
 # CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
 CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
@@ -3297,6 +3300,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
     if "ties" in data:  # CONT-09: dated tie blocks, the competitions.json `ties` shape (TieRules)
         check_value(data["ties"], "list:tie_block", f"{where}.ties", rep, refs)
+    if "gate" in data:
+        check_continental_gate(data["gate"], f"{where}.gate", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3356,6 +3361,23 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+def check_continental_gate(gate, where: str, rep: Report):
+    """CONT-14: a continental competition's gate rule: a levy fraction in [0, 1), a neutral split, a confidence."""
+    if not isinstance(gate, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in gate:
+        if k not in CONTINENTAL_GATE_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    levy = gate.get("levy", 0)
+    if isinstance(levy, bool) or not isinstance(levy, (int, float)) or not 0 <= levy < 1:
+        rep.error(f"{where}.levy", "expected a fraction of the gate, 0 to under 1")
+    if "neutral" in gate and gate["neutral"] not in CONTINENTAL_GATE_NEUTRAL:
+        rep.error(f"{where}.neutral", f"expected one of {sorted(CONTINENTAL_GATE_NEUTRAL)}")
+    if gate.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
 
 
 def check_continental_calendar(cal, where: str, rep: Report):

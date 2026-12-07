@@ -156,3 +156,19 @@ def test_tie_blocks_cont09():
     assert any("ties[0].tie" in e and "BOGUS" in e for e in errs)
     assert any("ties[1].tie" in e and "AGGREGATE" in e for e in errs)
     assert any("ties[2].rounds" in e for e in errs)
+
+
+def test_gate_rule_cont14():
+    """CONT-14: the gate block: a levy fraction, a neutral split, a confidence; closed fields."""
+    for name in ("european-cup", "cup-winners-cup", "copa-libertadores"):
+        gate = shipped(f"continental/{name}.json")["gate"]
+        assert 0 <= gate["levy"] < 1 and gate["neutral"] == "shared" and gate["confidence"] == "placeholder"
+    rec = copy.deepcopy(EC)
+    rec["gate"] = {"levy": 1.5, "neutral": "everyone", "extra": 1}
+    errs = errors(rec)[0]
+    assert any(".gate.levy" in e for e in errs)
+    assert any(".gate.neutral" in e for e in errs)
+    assert any(".gate.extra" in e and "unknown field" in e for e in errs)
+    assert any(".gate.confidence" in e for e in errs)
+    rec["gate"] = {"levy": 0, "neutral": "organiser", "confidence": "placeholder"}
+    assert not [e for e in errors(rec)[0] if ".gate" in e]

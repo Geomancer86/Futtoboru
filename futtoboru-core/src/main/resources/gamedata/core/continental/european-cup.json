@@ -15,6 +15,7 @@
     {"from": "1955-56", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"], "notes": "CONT-09, from the staged competitions.json european-cup (C2-11): two legs on aggregate; level, a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, 1964-65). Away goals from 1967-68 (later block, a later card)."},
     {"from": "1955-56", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1974_European_Cup_final"], "notes": "CONT-09: one final on a neutral ground; level after extra time, replayed."}
   ],
+  "gate": {"levy": 0.05, "neutral": "shared", "confidence": "placeholder", "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home leg's gate; a play-off or the one-match final is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources who kept the gate and UEFA's levy."},
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",
