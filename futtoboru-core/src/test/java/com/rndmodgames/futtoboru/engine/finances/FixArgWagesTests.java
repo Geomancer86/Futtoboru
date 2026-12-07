@@ -74,7 +74,7 @@ class FixArgWagesTests extends BaseTest {
         argentine(club);
         club.getPlayerContracts().add(contract("2000", "1000"));
         club.getPlayerContracts().add(contract("3000", "0"));
-        PackBooks.scaleWages(club, new BigDecimal("2600000"));
+        PackBooks.scaleWages(club, new BigDecimal("2600000"), null); // no band: the opening factor
         return club;
     }
 
@@ -114,12 +114,17 @@ class FixArgWagesTests extends BaseTest {
         int set = PackBooks.apply(world.game, Map.of(ai.getDataId(),
                 new PackBooks.Row("ars-mn", new BigDecimal("500000"), new BigDecimal("520000"), 0, null)), null);
         assertEquals(1, set);
-        assertEquals(0, BigDecimal.TEN.compareTo(ai.getWageScale()), "520,000 / 52 over 1,000 a week");
+        assertEquals(0, new BigDecimal("10000").compareTo(ContractTerms.wageBill(ai, false)), "520,000 / 52 a week");
         assertNull(other.getWageScale(), "a club the pack states nothing for keeps the plain rate");
         ContractBand ownAi = ContractManager.bandOf(world.game, ai, 1965);
         ContractBand ownOther = ContractManager.bandOf(world.game, other, 1965);
         assertTrue(ownOther.getSeasonWageMax().signum() > 0, "a paid band");
-        assertEquals(0, ownOther.getSeasonWageMax().multiply(BigDecimal.TEN).setScale(2, RoundingMode.HALF_UP)
+        // FIX-ARG-LONG: the later band is scaled so its middle is the pack's average week (one man: m$n 10,000)
+        BigDecimal mid = ownAi.getSeasonWageMin().add(ownAi.getSeasonWageMax()).divide(BigDecimal.valueOf(2), 2,
+                RoundingMode.HALF_UP);
+        assertEquals(0, new BigDecimal("10000").compareTo(mid.setScale(0, RoundingMode.HALF_UP)),
+                "the band's middle is the pack's week per man: " + mid);
+        assertEquals(0, ownOther.getSeasonWageMax().multiply(ai.getWageScale()).setScale(2, RoundingMode.HALF_UP)
                 .compareTo(ownAi.getSeasonWageMax()), "the AI club's band is scaled as the player's would be");
     }
 

@@ -179,26 +179,42 @@ final class Career1965 {
         countPlayed();
     }
 
+    /**
+     * FIX-ARG-LONG: the competitions by id, read again whenever a played match names one not met yet (a cup the game
+     * creates later, the 1966 Copa Libertadores, was counted as "type-3-..." and the bot saw no Libertadores match)
+     */
+    private void mapCompetitions() {
+        List<Competition> all = new ArrayList<>(game.getAllLeagues());
+        all.addAll(game.getAllCups());
+        for (Competition c : all) {
+            competitionDataIds.put(c.getId(), c.getDataId());
+            for (CompetitionEdition e : c.getEditions()) {
+                competitionDataIds.put(e.getId(), c.getDataId());
+            }
+        }
+    }
+
+    private String competitionOf(Match m) {
+        String comp = m.getCompetitionEditionId() != null ? competitionDataIds.get(m.getCompetitionEditionId()) : null;
+        if (comp == null && m.getCompetitionId() != null) {
+            comp = competitionDataIds.get(m.getCompetitionId());
+        }
+        return comp;
+    }
+
     private void countPlayed() {
         if (competitionDataIds.isEmpty()) {
-            List<Competition> all = new ArrayList<>(game.getAllLeagues());
-            all.addAll(game.getAllCups());
-            for (Competition c : all) {
-                competitionDataIds.put(c.getId(), c.getDataId());
-                for (CompetitionEdition e : c.getEditions()) {
-                    competitionDataIds.put(e.getId(), c.getDataId());
-                }
-            }
+            mapCompetitions();
         }
         for (Club c : game.getAllClubs()) {
             for (Match m : c.getPlayedMatches()) {
                 if (!countedMatches.add(m.getId())) {
                     continue;
                 }
-                String comp = m.getCompetitionEditionId() != null ? competitionDataIds.get(m.getCompetitionEditionId())
-                        : null;
-                if (comp == null && m.getCompetitionId() != null) {
-                    comp = competitionDataIds.get(m.getCompetitionId());
+                String comp = competitionOf(m);
+                if (comp == null && (m.getCompetitionEditionId() != null || m.getCompetitionId() != null)) {
+                    mapCompetitions(); // a competition created since the map was read
+                    comp = competitionOf(m);
                 }
                 if (comp == null) {
                     comp = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH ? "friendly"
