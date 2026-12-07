@@ -378,7 +378,7 @@ public class TeamSheetEditor extends VisTable {
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Position slot = sheet.position(s);
             Player p = sheet.getPlayerId(s) != null ? squad.get(sheet.getPlayerId(s)) : null;
-            places.add(new WrapLabel(LanguageModLoader.getValue(slot.labelKey()))).left();
+            places.add(new WrapLabel(LanguageModLoader.getValue(slot.labelKey(lawsDay())))).left(); // TAC65-04
             if (editable) {
                 places.add(manBox(s, squad)).left().width(UiTheme.size("col.wide"));
             } else {
@@ -418,7 +418,7 @@ public class TeamSheetEditor extends VisTable {
             }
         }
         rest.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
-                : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
+                : p.getPosition().displayOrder()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         VisTable restRows = new VisTable(true);
         for (Player p : rest) {
             restRows.add(com.rndmodgames.futtoboru.ui.FillerMark.beside( // FILLER-MARK
@@ -782,6 +782,12 @@ public class TeamSheetEditor extends VisTable {
         return line;
     }
 
+    /** The day whose laws and words the sheet shows: the laws date given, else the game's date (null: none). */
+    private java.time.LocalDate lawsDay() {
+        return lawsDate != null ? lawsDate : game != null && game.getGameDate() != null
+                ? game.getGameDate().toLocalDate() : null;
+    }
+
     private VisSelectBox<TeamShape> shapeBox() {
         VisSelectBox<TeamShape> box = new VisSelectBox<TeamShape>() {
             @Override
@@ -790,11 +796,11 @@ public class TeamSheetEditor extends VisTable {
             }
         };
         // ERA-25: only the shapes the laws of the day allow (the W-M from 1926-27), and the sheet's own
-        java.time.LocalDate shapeDay = lawsDate != null ? lawsDate : game != null && game.getGameDate() != null
-                ? game.getGameDate().toLocalDate() : null;
+        java.time.LocalDate shapeDay = lawsDay();
         box.setItems(com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapesOffered(
                 shapeDay != null ? com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(shapeDay.atStartOfDay())
                         : 1888,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.countryOf(game, sheet.getClubId()),
                 com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game), sheet.getShape()));
         box.setSelected(sheet.getShape());
         UiTooltips.tip(box, sheet.getShape().tipKey());

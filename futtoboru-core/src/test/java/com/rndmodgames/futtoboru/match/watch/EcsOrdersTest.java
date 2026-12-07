@@ -40,9 +40,10 @@ class EcsOrdersTest {
 
     @Test
     void theBreakOffersEveryOrderAndPlayOnlyTheInstructions() {
-        // ERA-25: the W-M is not an in-match order (it comes from the tactic)
+        // ERA-25: the W-M is not an in-match order (it comes from the tactic); TAC65-02: nor the modern shapes yet
         int shapes = (int) java.util.Arrays.stream(Shape.values()).filter(Shape::inMatchOrder).count();
-        assertEquals(Shape.values().length - 1, shapes);
+        int modern = (int) java.util.Arrays.stream(Shape.values()).filter(Shape::modern).count();
+        assertEquals(Shape.values().length - 1 - modern, shapes);
         int all = shapes + TeamStyle.values().length + TeamInstruction.values().length;
         assertEquals(all, OrderMenu.all().size());
         assertEquals(all, OrderMenu.open(true, true).size());

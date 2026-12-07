@@ -370,7 +370,7 @@ def test_a_squad_position_may_be_the_forward_line_with_a_link_source():
     validate.check_record({"position": "forward", "source": "https://en.wikipedia.org/wiki/X"}, "squad_position",
                           "ok", rep, [])
     assert rep.errors == []
-    validate.check_record({"position": "striker", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
+    validate.check_record({"position": "wizard", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
                           "bad", rep, [])
     assert len(rep.errors) == 2, rep.errors
 

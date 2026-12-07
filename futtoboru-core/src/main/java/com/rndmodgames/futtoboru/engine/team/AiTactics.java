@@ -113,23 +113,54 @@ public final class AiTactics {
             }
             club.setIdentityBasis(ClubIdentities.SOURCED);
         } else {
-            TeamSheet best = TeamSelector.bestSheet(club.getId(), TeamSheets.available(club), null);
+            TeamSheet best = TeamSheets.committeeSheet(club, TeamSheets.available(club), null, today); // TAC65-04
             identity = Tactic.fromLegacy(IDENTITY_ID, best.getShape(), best.getStyle(), today);
             club.setIdentityBasis(ClubIdentities.DERIVED);
         }
         club.getTactics().removeIf(t -> t.getId() != null && t.getId().startsWith(IDENTITY_ID));
         club.getTactics().add(identity);
         int season = today != null ? TacticContext.seasonOf(today) : 1888;
+        String country = countryOf(club);
         for (TeamShape shape : TeamShape.values()) {
             // ERA-25: no variant in a shape the laws of the day do not allow yet (the W-M before 1926-27)
-            if (shape != identity.getShape()
-                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, false) == shape) {
+            // TAC65-04: the reshape candidates of the era (no 2-3-5 variant on a modern sheet)
+            if (shape != identity.getShape() && reshapeCandidate(shape, season, country)) {
                 club.getTactics().add(variant(identity, shape));
             }
         }
         club.setIdentityTacticId(IDENTITY_ID);
         TacticLibrary.setActive(club, IDENTITY_ID);
         return identity;
+    }
+
+    /** TAC65-04: the club's country data id (null: unknown, the general era gates). */
+    static String countryOf(Club club) {
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+    }
+
+    /**
+     * TAC65-04: true when an AI committee may reshape into {@code shape} in {@code season}: before the 1958-70 shapes
+     * are offered, every shape the laws of the day allow (ERA-25, as before); once they are, only the committee's
+     * era shapes ({@link com.rndmodgames.futtoboru.engine.tactics.TacticEra#committeeShapes}).
+     */
+    static boolean reshapeCandidate(TeamShape shape, int season, String country) {
+        if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            return com.rndmodgames.futtoboru.engine.tactics.TacticEra.committeeShapes(season, country).contains(shape);
+        }
+        return !shape.modern()
+                && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, country, false) == shape;
+    }
+
+    /**
+     * TAC65-04: true when the identity's {@code shape} is still played in {@code season}: always before the modern
+     * sheet (the old rule); on it, a 1958-70 shape the gates allow or a W-M holdover (producer Q3), never a 2-3-5.
+     */
+    static boolean baseKept(TeamShape shape, int season, String country) {
+        if (!com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            return true;
+        }
+        return (shape.modern() || shape == TeamShape.W_M)
+                && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, country, false) == shape;
     }
 
     /** @return the club's identity tactic, or null when it has none */
@@ -184,17 +215,21 @@ public final class AiTactics {
         // the shape for the men available
         boolean shortSide = fit.size() < TeamShape.SLOTS;
         double margin = shortSide ? TeamSelector.USUAL_SHAPE_MARGIN : RESHAPE_MARGIN;
+        String country = countryOf(club);
+        // TAC65-04: the identity's shape is kept only while the era plays it (a 2-3-5 identity on a 1965 sheet
+        // reshapes into the era's shapes; a W-M identity is a holdover and stays)
+        boolean keepBase = baseKept(base.getShape(), season, country);
         TeamSheet best = null;
-        TeamShape bestShape = base.getShape();
+        TeamShape bestShape = keepBase ? base.getShape()
+                : com.rndmodgames.futtoboru.engine.tactics.TacticEra.usualShape(season, country);
         double bestOverall = -1;
         for (TeamShape shape : TeamShape.values()) {
-            if (shape != base.getShape()
-                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, false) != shape) {
-                continue; // ERA-25: not a shape of the day (the W-M before 1926-27)
+            if (!(keepBase && shape == base.getShape()) && !reshapeCandidate(shape, season, country)) {
+                continue; // ERA-25 / TAC65-04: not a shape of the day for a committee
             }
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
             double overall = TeamStrength.of(sheet, squad).overall();
-            if (shape == base.getShape()) {
+            if (keepBase && shape == base.getShape()) {
                 overall *= 1 + margin;
             }
             if (overall > bestOverall + 1e-9) {

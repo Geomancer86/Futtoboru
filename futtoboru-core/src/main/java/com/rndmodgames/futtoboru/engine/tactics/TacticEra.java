@@ -122,17 +122,64 @@ public final class TacticEra {
      */
     public static com.rndmodgames.futtoboru.data.TeamShape[] shapesOffered(int season, boolean anachronism,
             com.rndmodgames.futtoboru.data.TeamShape current) {
+        return shapesOffered(season, null, anachronism, current);
+    }
+
+    /**
+     * TAC65-03: {@link #shapesOffered(int, boolean, com.rndmodgames.futtoboru.data.TeamShape)} in {@code country} (a
+     * country data id, null: unknown): the shape steps' {@code fromSeason}, or their {@code countryFrom} entry for that
+     * country, decide (the 1958-70 shapes included).
+     */
+    public static com.rndmodgames.futtoboru.data.TeamShape[] shapesOffered(int season, String country,
+            boolean anachronism, com.rndmodgames.futtoboru.data.TeamShape current) {
         TacticCatalogue catalogue = TacticCatalogue.loadDefault();
         Setting setting = catalogue.setting(TacticCatalogue.SHAPE);
         List<com.rndmodgames.futtoboru.data.TeamShape> out = new ArrayList<>();
         for (com.rndmodgames.futtoboru.data.TeamShape shape : com.rndmodgames.futtoboru.data.TeamShape.values()) {
             Step step = catalogue.shapeStep(shape);
             if (shape == current || step == null || setting == null
-                    || checkStep(setting, step.id(), step, season, anachronism).allowed()) {
+                    || checkStep(setting, step.id(), step, season, country, anachronism).allowed()) {
                 out.add(shape);
             }
         }
         return out.toArray(new com.rndmodgames.futtoboru.data.TeamShape[0]);
+    }
+
+    /**
+     * TAC65-04 (producer Q3): the shapes an AI committee picks by itself in {@code season} in {@code country}, era
+     * gates in force. Before any 1958-70 shape is offered there (every career before 1958): the old committee shapes
+     * ({@link com.rndmodgames.futtoboru.data.TeamShape#usualPick()}: 2-3-5, 2-2-6, 1-2-7), so old careers pick exactly
+     * as before. Once one is offered: only the 1958-70 shapes the gates offer (1965 England: 4-2-4 and 4-3-3; the
+     * 4-4-2 from 1966-67), never a 2-3-5; the W-M stays a holdover by identity ({@code AiTactics}), not a pick of its
+     * own. Enum order; the first is the committee's usual shape ({@link #usualShape}).
+     */
+    public static List<com.rndmodgames.futtoboru.data.TeamShape> committeeShapes(int season, String country) {
+        List<com.rndmodgames.futtoboru.data.TeamShape> modern = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.TeamShape shape : shapesOffered(season, country, false, null)) {
+            if (shape.modern()) {
+                modern.add(shape);
+            }
+        }
+        if (!modern.isEmpty()) {
+            return modern;
+        }
+        List<com.rndmodgames.futtoboru.data.TeamShape> old = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.TeamShape shape : com.rndmodgames.futtoboru.data.TeamShape.values()) {
+            if (shape.usualPick()) {
+                old.add(shape);
+            }
+        }
+        return old;
+    }
+
+    /** TAC65-04: true once the gates offer a 1958-70 shape in {@code season} in {@code country} (the modern sheet). */
+    public static boolean modernSheet(int season, String country) {
+        return committeeShapes(season, country).get(0).modern();
+    }
+
+    /** TAC65-04: the committee's usual shape (the 2-3-5 of 1888; the 4-2-4 once the modern shapes are offered). */
+    public static com.rndmodgames.futtoboru.data.TeamShape usualShape(int season, String country) {
+        return committeeShapes(season, country).get(0);
     }
 
     /**
@@ -141,30 +188,52 @@ public final class TacticEra {
      */
     public static com.rndmodgames.futtoboru.data.TeamShape shapePlayed(com.rndmodgames.futtoboru.data.TeamShape shape,
             int season, boolean anachronism) {
+        return shapePlayed(shape, season, null, anachronism);
+    }
+
+    /** TAC65-03: {@link #shapePlayed(com.rndmodgames.futtoboru.data.TeamShape, int, boolean)} in {@code country}. */
+    public static com.rndmodgames.futtoboru.data.TeamShape shapePlayed(com.rndmodgames.futtoboru.data.TeamShape shape,
+            int season, String country, boolean anachronism) {
         TacticCatalogue catalogue = TacticCatalogue.loadDefault();
         Setting setting = catalogue.setting(TacticCatalogue.SHAPE);
         Step step = shape == null ? null : catalogue.shapeStep(shape);
-        if (step == null || setting == null || checkStep(setting, step.id(), step, season, anachronism).allowed()) {
+        if (step == null || setting == null
+                || checkStep(setting, step.id(), step, season, country, anachronism).allowed()) {
             return shape;
         }
         Step def = setting.defaultStep();
         return def != null && def.shape() != null ? def.shape() : com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE;
     }
 
+    /** TAC65-03: the country data id of club {@code clubId} in {@code game}, or null when unknown. */
+    public static String countryOf(SaveGame game, Long clubId) {
+        com.rndmodgames.futtoboru.data.Club club = game == null || clubId == null ? null : game.getClubById(clubId);
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+    }
+
     /** One step of the catalogue against a season (an unknown step: {@link Verdict#UNKNOWN}). */
     public static Check checkStep(Setting setting, String stepId, Step step, int season, boolean anachronism) {
+        return checkStep(setting, stepId, step, season, null, anachronism);
+    }
+
+    /**
+     * TAC65-03: {@link #checkStep(Setting, String, Step, int, boolean)} in {@code country} (a country data id, null:
+     * unknown, the step's general {@code fromSeason} applies).
+     */
+    public static Check checkStep(Setting setting, String stepId, Step step, int season, String country,
+            boolean anachronism) {
         String def = setting.defaultId();
         if (step == null) {
             return new Check(setting.id(), stepId, Verdict.UNKNOWN, TacticCompiler.REASON_UNKNOWN, null, null, def);
         }
-        boolean in = step.allowedIn(season);
+        boolean in = step.allowedIn(season, country);
         Verdict verdict = Verdict.ALLOWED;
         if (!in) {
             if (!anachronism) {
                 boolean late = step.untilSeason() != null && season > step.untilSeason();
                 return new Check(setting.id(), step.id(), late ? Verdict.TOO_LATE : Verdict.TOO_EARLY,
                         late ? TacticCompiler.REASON_UNTIL : TacticCompiler.REASON_FROM, step.gateKey(),
-                        late ? step.untilSeason() : step.fromSeason(), def);
+                        late ? step.untilSeason() : step.fromSeason(country), def);
             }
             verdict = Verdict.ANACHRONISM;
         }
