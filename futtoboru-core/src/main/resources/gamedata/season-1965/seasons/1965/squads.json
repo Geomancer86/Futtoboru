@@ -144,7 +144,18 @@
     "wageBill": 43631000,
     "socios": 58200,
     "manager": "manuel-giudice-1919",
-    "president": "jose-luis-palacios-1902"
+    "president": "jose-luis-palacios-1902",
+    "fame": {
+      "roberto-ferreiro-1935": {
+        "honours": [
+          "champion",
+          "champion",
+          "cup-winner",
+          "cup-winner"
+        ],
+        "source": "RG-2 caps/honours: https://en.wikipedia.org/wiki/Roberto_Ferreiro"
+      }
+    }
   },
   {
     "club": "argentinos-juniors",

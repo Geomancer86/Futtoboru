@@ -44,7 +44,7 @@ class England1965StartPackLoadTests {
         JsonValue tiers = data.get("season", SEASON).raw("countryTiers");
         assertEquals("T1", tiers.getString("england"));
         assertEquals("T1", tiers.getString("scotland"));
-        assertEquals(2, data.get("season", SEASON).raw("countryCalendars").size);
+        assertEquals(1, data.get("season", SEASON).raw("countryCalendars").size); // START65-10: Scotland's own; England's is the default
     }
 
     @Test

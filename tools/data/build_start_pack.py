@@ -520,6 +520,64 @@ def apply_evidence(squads: list, season: str, staging: Path) -> dict:
     return n
 
 
+def apply_honours(squads: list, season: str, staging: Path) -> dict:
+    """START65-15 (RG-2 fame): carry the season's sourced caps and honours (`proposed/evidence_honours_*.json`, rows
+    {person, season, capsTo, honours[{kind,...}], source}) into the rating entry of each named man as
+    `evidence {caps, honours}`, so PlayerFame scores him. `capsTo` null writes no `caps` field (never 0 by default). A
+    man with no rating entry, or only a generated one, gets his RAT-E1 evidence rating first (R, never invented); a man
+    with neither goes to the squad's `fame` table (caps and honours only) and is listed under `skipped`, a man in no squad of the pack under `absent`. The row's
+    source links are appended to the entry's source. Never adds a man to a squad."""
+    import ratings_from_evidence as rfe
+    prop = staging / "proposed"
+    rows = [r for f in sorted(prop.glob("evidence_honours_*.json")) for r in rfe._rows(rfe._load(f, []))
+            if isinstance(r, dict) and r.get("season") == season and r.get("person")]
+    rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
+             if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}
+    facts = {(r.get("person"), r.get("club")): r for r in rfe.merged_evidence(prop) if r.get("season") == season}
+    out = {"wired": 0, "skipped": [], "absent": []}
+    for row in rows:
+        pid = row["person"]
+        placed = [sq for sq in squads if pid in (sq.get("players") or [])]
+        if not placed:
+            out["absent"].append(pid)
+            continue
+        for sq in placed:
+            ratings = sq.get("ratings") or {}
+            entry = ratings.get(pid)
+            rr = rated.get((pid, sq.get("club")))
+            if rr and (entry is None or str(entry.get("source", "")).startswith("generated")):
+                links = [e for e in rr.get("evidence") or [] if _is_url(e)]
+                entry = {"R": rr["R"], "confidence": rr["confidence"], "roles": list(rr.get("roles") or []),
+                         "source": f"RAT-E1 ratings from evidence ({rr.get('method', 'RATINGS_FROM_EVIDENCE')}): "
+                                   + ", ".join(links or rr.get("evidence") or [])}
+                ev = facts.get((pid, sq.get("club"))) or {}
+                counted = {k: ev[k] for k in ("leagueApps", "leagueGoals", "cupApps")
+                           if isinstance(ev.get(k), int) and not isinstance(ev.get(k), bool)}
+                if ev.get("captain") is True:
+                    counted["captain"] = True
+                entry["evidence"] = counted
+                ratings[pid] = entry
+                sq["ratings"] = ratings
+            if entry is not None:
+                target = entry.setdefault("evidence", {})
+            else:  # no rating to attach to, none invented: the `fame` table sets reputation only
+                out["skipped"].append(pid)
+                target = sq.setdefault("fame", {}).setdefault(pid, {})
+            caps = row.get("capsTo")
+            if isinstance(caps, int) and not isinstance(caps, bool):
+                target["caps"] = caps
+            kinds = [h["kind"] for h in row.get("honours") or [] if isinstance(h, dict) and h.get("kind")]
+            if kinds:
+                target["honours"] = kinds
+            links = [x for x in row.get("source") or [] if _is_url(x)]
+            note = "RG-2 caps/honours: " + ", ".join(links)
+            holder = entry if entry is not None else target
+            if links and note not in holder.get("source", ""):
+                holder["source"] = (holder.get("source", "") + "; " + note).lstrip("; ")
+            out["wired"] += 1
+    return out
+
+
 # POS-91: men whose staged id and source disagree on the birth year (R-866 ties on exact name and club only): their
 # evidence stays staged until the tie is checked
 HELD = {"1891-92": ("joe-lofthouse-1864", "george-haworth-1863", "john-mclellan-1863", "james-tattersall-1864",
@@ -838,6 +896,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         evidence = carries_evidence(prev_squads)
     if evidence:
         print("evidence: " + ", ".join(f"{v} {k}" for k, v in apply_evidence(squads, season, staging).items()))
+
+    h = apply_honours(squads, season, staging)  # START65-15: sourced caps and honours, so the famous start famous
+    if h["wired"] or h["skipped"] or h["absent"]:
+        print(f"honours: {h['wired']} wired; no rating row: {h['skipped']}; not in a squad: {h['absent']}")
 
     # every man has a slot: one no source placed takes the slot his squad is shortest of (the rule the game applies at
     # load, PositionAssigner.fillMissing), written as a placeholder so the data says so
