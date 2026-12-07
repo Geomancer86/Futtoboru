@@ -31,6 +31,16 @@ def test_frequencies_and_decade_bucketing():
                 ["scotland"]["decades"][0]["lastNames"]) == ["Smith", "Brown"]
 
 
+def test_placeholder_birth_never_enters_a_decade():
+    """FIX-POOL-1865: staging's 1865 "no birth printed" year says nothing about the man."""
+    people = [man("a", "Ronald", "Rios", "1865", "argentina", confidence="placeholder"),
+              man("b", "Pedro", "Diaz", "1865-01-01", "argentina", confidence="placeholder"),
+              man("c", "Tom", "Hogg", "1865", "argentina"),  # a sourced 1865 birth still counts
+              man("e", "Will", "Hogg", "1866", "argentina", confidence="placeholder")]  # a real year, stale flag
+    pool = bnp.build([], people, COUNTRIES, min_people=1, min_bucket=0)["argentina"]
+    assert pool["decades"][0]["firstNames"] == {"Tom": 1, "Will": 1}
+
+
 def test_generated_initials_and_unknown_skipped():
     packs = [man("a", "Evan", "Smith", "1861", "england", generated=True),
              man("b", "J.", "Jones", "1861", "england"), man("c", "(unknown)", "Hall", "1861", "england"),

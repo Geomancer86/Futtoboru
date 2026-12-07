@@ -5,21 +5,6 @@
     "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
     "decades": [
       {
-        "decade": 1860,
-        "origin": "staging",
-        "people": 3,
-        "firstNames": {
-          "Kader": 1,
-          "Mamadou": 1,
-          "Mohammed": 1
-        },
-        "lastNames": {
-          "Al Yazeedi": 1,
-          "Keïta": 1,
-          "Niang": 1
-        }
-      },
-      {
         "decade": 1970,
         "origin": "staging",
         "people": 1,
@@ -175,20 +160,16 @@
       "Ismaeel Mohammad",
       "Issa Laye",
       "Jassem Gaber",
-      "Kader Keïta",
       "Karim Boudiaf",
       "Khalfan Ibrahim",
       "Khalid Muneer",
       "Lucas Mendes",
       "Mahmud Abunada",
-      "Mamadou Niang",
       "Mesaad Al-Hamad",
       "Meshaal Barsham",
-      "Mohamed Gaber",
       "Mohamed Ibrahim",
       "Mohamed Manai",
       "Mohamed Saqr",
-      "Mohammed Al Yazeedi",
       "Mohammed Hassan",
       "Mohammed Kasola",
       "Mohammed Muntari",
