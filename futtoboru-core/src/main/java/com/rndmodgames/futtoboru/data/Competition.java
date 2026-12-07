@@ -51,6 +51,12 @@ public class Competition implements Serializable {
     private Long countryId;
     private Integer level;
     private LocalDateTime creationDate;
+
+    /**
+     * CONT-07: {@code CONTINENTAL} for a cross-border club competition (European Cup, Libertadores); null for a
+     * country's own competition and in older saves (read as domestic, no save version bump).
+     */
+    private String kind;
     
     public static final String COMPETITION_CUP = "CUP";
     public static final String COMPETITION_LEAGUE = "LEAGUE";
@@ -145,6 +151,21 @@ public class Competition implements Serializable {
 
     public void setLevel(Integer level) {
         this.level = level;
+    }
+
+    /** CONT-07: the competition's kind; {@link CompetitionKind#DOMESTIC} when unset (older saves). */
+    public CompetitionKind getKind() {
+        return CompetitionKind.of(kind);
+    }
+
+    /** CONT-07: sets the kind (domestic is stored as null). */
+    public void setKind(CompetitionKind kind) {
+        this.kind = kind == null ? null : kind.saved();
+    }
+
+    /** CONT-07: true for a continental club competition. */
+    public boolean isContinental() {
+        return getKind() == CompetitionKind.CONTINENTAL;
     }
 
     public LocalDateTime getCreationDate() {

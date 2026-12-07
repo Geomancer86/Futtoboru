@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.system.data;
 
+import java.time.DayOfWeek;
 import java.time.LocalDate;
+import java.time.MonthDay;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
@@ -15,7 +17,8 @@ import com.badlogic.gdx.utils.JsonValue;
  * competition in every pack (a later pack's file of the same id replaces it). History only: each edition may hold its
  * final (winner, runner-up, score, venue); no entries, no fixtures yet. CONT-03: {@link #organiser} resolves the
  * organising body (a confederation such as UEFA or CONMEBOL) through the era bodies. Schema checked by
- * {@code tools/data/validate.py}; nothing in gameplay reads it yet.
+ * {@code tools/data/validate.py}. CONT-09: a playable competition's calendar and tie blocks build its editions
+ * ({@code engine/cup/ContinentalCups}).
  */
 public final class ContinentalCompetitions {
 
@@ -28,14 +31,28 @@ public final class ContinentalCompetitions {
     public record Edition(String season, Final fin, String confidence, List<String> sources) {
     }
 
+    /** CONT-08: one round's reserved weeks: each month-day names the week of one leg (or match day) of the round. */
+    public record RoundWeeks(String round, List<MonthDay> weeks) {
+    }
+
+    /**
+     * CONT-08 (CONTINENTAL_CUPS 4): the competition's round windows, placeholder dates (D30) until the record lands.
+     * Each leg's week is the one holding the first {@code weekday} on or after its month-day in the edition's season
+     * ({@link com.rndmodgames.futtoboru.engine.temporal.ContinentalCalendar}).
+     */
+    public record Calendar(DayOfWeek weekday, List<RoundWeeks> rounds, String confidence) {
+    }
+
     /**
      * One competition. Scope is one of {@code continents}, {@code countries} (ids) or {@code holdersOf} (competition
      * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
-     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}.
+     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}. CONT-09:
+     * {@code ties} the dated tie blocks ({@code TieRules} shape: legs, aggregate, away goals, play-off, coin), or null.
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
-            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence) {
+            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
+            JsonValue ties) {
 
         /** The edition of {@code season}, or null. */
         public Edition edition(String season) {
@@ -104,7 +121,26 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("countries")),
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
-                Collections.unmodifiableList(editions), v.getString("confidence", null));
+                Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
+                v.get("ties"));
+    }
+
+    /** CONT-08: the {@code calendar} block, or null when the file has none. */
+    private static Calendar calendar(JsonValue c) {
+        if (c == null) {
+            return null;
+        }
+        List<RoundWeeks> rounds = new ArrayList<>();
+        JsonValue rs = c.get("rounds");
+        for (JsonValue r = rs == null ? null : rs.child; r != null; r = r.next) {
+            List<MonthDay> weeks = new ArrayList<>();
+            for (String w : strings(r.get("weeks"))) {
+                weeks.add(MonthDay.parse("--" + w));
+            }
+            rounds.add(new RoundWeeks(r.getString("round"), Collections.unmodifiableList(weeks)));
+        }
+        return new Calendar(DayOfWeek.valueOf(c.getString("weekday", "wednesday").toUpperCase(java.util.Locale.ROOT)),
+                Collections.unmodifiableList(rounds), c.getString("confidence", null));
     }
 
     private static List<String> strings(JsonValue list) {

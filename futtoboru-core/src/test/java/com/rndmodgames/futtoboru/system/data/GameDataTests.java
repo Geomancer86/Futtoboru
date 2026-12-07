@@ -38,7 +38,7 @@ class GameDataTests {
 
         assertEquals("", data.getReport().errorsText());
         // CONT-01/03: the continental files load as history and their organisers resolve to confederation bodies
-        assertEquals(List.of("copa-libertadores", "european-cup"),
+        assertEquals(List.of("copa-libertadores", "cup-winners-cup", "european-cup"), // CONT-05: + cup-winners-cup
                 data.continental().all().stream().map(ContinentalCompetitions.Competition::id).toList());
         assertEquals(10, data.continental().get("european-cup").editions().size());
         assertEquals("uefa", data.continentalOrganiser("european-cup").id());
