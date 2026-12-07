@@ -59,7 +59,7 @@ pipeline {
                 // -Dtest runs the named slow classes whatever their tier; EcsSeasonSoakTests also needs futtoboru.soak=true.
                 // The Maven log is kept in long65.log so the post step can lift the LONG65 report lines out of it.
                 bat '''
-                    mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest="Season1965BotTest,Argentina1965SeasonBotTest,Season1965TwoSeasonBotTest,Season1965EcsBotTest,Season1965SaveRoundTripBotTest,EcsSeasonSoakTests" -Dsurefire.failIfNoSpecifiedTests=false -Dfuttoboru.soak=true "-Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" "-DargLine=-Xmx4g -Dfuttoboru.soak=true -Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" > long65.log 2>&1
+                    mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest="Season1965BotTest,Argentina1965SeasonBotTest,Argentina1965MultiSeasonBotTest,Argentina1965SmallClubBotTest,ArgentinaEarlyCareerBotTest,Season1965TwoSeasonBotTest,Season1965EcsBotTest,Season1965SaveRoundTripBotTest,EcsSeasonSoakTests" -Dsurefire.failIfNoSpecifiedTests=false -Dfuttoboru.soak=true "-Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" "-DargLine=-Xmx4g -Dfuttoboru.soak=true -Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" > long65.log 2>&1
                     set RC=%ERRORLEVEL%
                     type long65.log
                     exit /b %RC%
