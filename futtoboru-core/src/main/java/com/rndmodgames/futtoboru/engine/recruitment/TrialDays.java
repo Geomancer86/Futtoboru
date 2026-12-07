@@ -52,6 +52,8 @@ public final class TrialDays {
     /** days between two trial days for the same man at the same club (placeholder, D30) */
     public static final int GAP_DAYS = 7;
     private static final int TICK_HZ = 30;
+    /** FU-PRACTICEWATCH: halves of the watched practice game, so its two halves are {@link PracticeGame#MINUTES} */
+    private static final int GAME_HALF_MINUTES = 15;
     private static final String[] PLACES = { "trialday_place_1", "trialday_place_2", "trialday_place_3" };
 
     /** A trial day held now: its record, its scenes and what they gave. */
@@ -193,10 +195,37 @@ public final class TrialDays {
                 case DRIBBLE_DUEL -> List.of(trialist, back, ourKeeper);
                 case HEADING -> List.of(trialist, server, ourKeeper);
                 case KEEPER_TRIAL -> List.of(trialist, server, forward);
+                case PRACTICE_GAME -> practiceSides(club, man, day);
                 default -> List.of(trialist);
             };
-            out.add(new SceneInput(t, "scene:" + session + ":" + i, pitch, men, SceneParams.defaults(t, TICK_HZ), 0));
+            SceneParams params = t == SceneType.PRACTICE_GAME
+                    ? new SceneParams(2 * GAME_HALF_MINUTES * 60 * TICK_HZ, 0, 0, GAME_HALF_MINUTES)
+                    : SceneParams.defaults(t, TICK_HZ);
+            out.add(new SceneInput(t, "scene:" + session + ":" + i, pitch, men, params, 0));
         }
+        return out;
+    }
+
+    /**
+     * FU-PRACTICEWATCH: the watched practice game's small sides: the trialist first on side B with two of our men,
+     * three of ours on side A (our five outfield men, {@link PracticeGame#ourMen}, dealt in turn; short of men, stand-ins
+     * make up the numbers). All outfield: no keeper on either side.
+     */
+    private static List<SceneParticipant> practiceSides(Club club, Player man, LocalDateTime day) {
+        List<Player> ours = PracticeGame.ourMen(club, man);
+        List<SceneParticipant> a = new ArrayList<>();
+        List<SceneParticipant> b = new ArrayList<>();
+        b.add(participant(man, man.getPosition() != null ? man.getPosition() : Position.CENTRE_FORWARD, day, Side.B,
+                Role.TRIALIST));
+        for (int i = 0; i < Math.max(ours.size(), 2); i++) {
+            SceneParticipant p = i < ours.size()
+                    ? participant(ours.get(i), ours.get(i).getPosition(), day, i % 2 == 0 ? Side.A : Side.B, Role.MATE)
+                    : new SceneParticipant(0, "", AthleteInputs.stub(Position.HALF_BACK), i % 2 == 0 ? Side.A : Side.B,
+                            Role.MATE);
+            (p.side() == Side.A ? a : b).add(p);
+        }
+        List<SceneParticipant> out = new ArrayList<>(a);
+        out.addAll(b);
         return out;
     }
 
@@ -271,11 +300,22 @@ public final class TrialDays {
     /** As {@link #hold(SaveGame, Club, Player, LocalDateTime, RandomSource)}, drills or a practice game (TS-01). */
     public static Session hold(SaveGame game, Club club, Player man, LocalDateTime today, RandomSource root,
             Kind kind) {
+        return hold(game, club, man, today, root, kind, false);
+    }
+
+    /**
+     * As above; {@code watched} (FU-PRACTICEWATCH) makes a practice game a scene the human can watch: the small-sided
+     * game is played headless on its own forked stream, the report and what the observers saw come from what happened
+     * in it ({@link PracticeGame#read}), and {@link #replay} shows the same game. The unwatched game stays the cheap
+     * resolver. Only the human's club watches (AI clubs call the shorter form).
+     */
+    public static Session hold(SaveGame game, Club club, Player man, LocalDateTime today, RandomSource root,
+            Kind kind, boolean watched) {
         if (root == null || whyNot(game, club, man, today) != null) {
             return null;
         }
         if (kind == Kind.GAME) {
-            return holdGame(game, club, man, today, root);
+            return watched ? holdWatchedGame(game, club, man, today, root) : holdGame(game, club, man, today, root);
         }
         String session = sessionKey(club, man, today);
         List<SceneType> types = drillsFor(man);
@@ -332,6 +372,34 @@ public final class TrialDays {
         return new Session(day, man, List.of(), List.of());
     }
 
+    /**
+     * FU-PRACTICEWATCH: the practice game as a scene (small sides on the ECS match, {@link #practiceSides}): played
+     * headless now, so the report and the observers' knowledge do not wait on the viewer; watching replays it from the
+     * same stream. The observers see the same {@link PracticeGame#MINUTES} and the same focus as the cheap game.
+     */
+    private static Session holdWatchedGame(SaveGame game, Club club, Player man, LocalDateTime today,
+            RandomSource root) {
+        String session = sessionKey(club, man, today);
+        List<SceneInput> scenes = scenes(club, man, today, session, List.of(SceneType.PRACTICE_GAME));
+        SceneResult result = TrialScenes.play(scenes.get(0), root);
+        TrialDay day = new TrialDay(club.getId(), man.getId(), today, session);
+        day.setKind(Kind.GAME.name());
+        day.getScenes().add(SceneType.PRACTICE_GAME.name());
+        day.getObservers().addAll(Perception.present(game, club, true, null));
+        day.setMinutes(PracticeGame.MINUTES);
+        for (String key : day.getObservers()) {
+            Perception.watch(game, key, man, PracticeGame.MINUTES);
+            Perception.watchFocus(game, key, man, focusOf(Kind.GAME, man), PracticeGame.MINUTES);
+        }
+        com.rndmodgames.futtoboru.engine.team.Familiarity.practiceMatch(game, club, PracticeGame.MINUTES);
+        day.getReport().addAll(gameReport(man, PracticeGame.read(result)));
+        game.getTrialDays().add(day);
+        if (Shortlists.isHuman(game, club)) {
+            letter(game, club, man, day, today);
+        }
+        return new Session(day, man, scenes, List.of(result));
+    }
+
     /** The trainer's report on a practice game, in period words from the counts. */
     static List<String> gameReport(Player man, PracticeGame.Result r) {
         String who = surname(man).isEmpty() ? fullName(man) : surname(man);
@@ -364,7 +432,7 @@ public final class TrialDays {
 
     /** True when the day's scenes can be watched again: the same game day, the men as they were. */
     public static boolean canWatch(TrialDay day, LocalDateTime today) {
-        return day != null && !day.isGame() && day.getDate() != null && today != null
+        return day != null && day.getDate() != null && today != null
                 && day.getDate().toLocalDate().equals(today.toLocalDate()) && !day.getScenes().isEmpty();
     }
 
