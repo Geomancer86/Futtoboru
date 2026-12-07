@@ -17,6 +17,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
 | POL-02 (bug, B3 next v2 #2): GroundRent / StartingTerms estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | BOOK3PRO | `b3/POL-02` | 2026-12-06 |
 | POL-03 (bug, B3 next v2 #3, Opus/save): news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | BOOK3PRO | `b3/POL-03` | 2026-12-06 |
+| POL-04 (bug, B3 next v2 #4): dfb-1950 body becomes germany after 1990 (dated successor via aliases), no 1965 change | BOOK3PRO | `b3/POL-04` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -27,7 +28,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 4 | POL-04 (bug) | `dfb-1950` body becomes `germany` after 1990 (dated successor via aliases), no 1965 change | Sonnet | review §7 |
 | 5 | POL-05 (QoL) | transfer deadline and windows on the calendar strip and Fixtures (Candidates only today), with a why line | Sonnet | review §3; TRF-06 |
 | 6 | POL-06 (QoL) | "Laws of this season" page (Club/Info menu, any era): rules in force from `EraRules`/`PostwarRules` in words, mid-season changes dated; START65-13's letter links to it later | Sonnet | review §1 |
 | 7 | POL-07 (UI) | money: converted sum inline (ours, theirs in small type) where hover is the only way today: market, offers, books | Sonnet | review §3-4 |
