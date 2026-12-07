@@ -127,6 +127,10 @@ public final class AiTactics {
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape,
                     com.rndmodgames.futtoboru.data.ClubStyle.COMBINATION, fit, null);
             identity = Tactic.fromLegacy(IDENTITY_ID, shape, TeamStrength.bestStyle(sheet, byId(fit)), today);
+            if (shape == TeamShape.FOUR_THREE_THREE) {
+                // TAC65-11 (placeholder, D30): a 4-3-3 has a winger fewer, so its full-backs overlap for width
+                identity.setStep("fullBacks", "overlap");
+            }
             club.setIdentityBasis(ClubIdentities.DERIVED);
         } else {
             TeamSheet best = TeamSheets.committeeSheet(club, TeamSheets.available(club), null, today); // TAC65-04
