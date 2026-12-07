@@ -19,9 +19,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| POL-08 (QoL, B3 next v2 #8): Abroad list - 'will not sell' up front (word + why) and a 'willing only' filter | BOOK3PRO | `b3/POL-08` | 2026-12-07 |
 | VIEW-NIGHT (B3 next v2 #12; ECS view, B3-owned): floodlit evening matches in the viewer - pylons from the ground's floodlight flag (1956+), light pools, night sky; dusk grade by clock and date (E-21i rest) | BOOK3PRO | `b3/VIEW-NIGHT` | 2026-12-07 |
 | ENG-PITCH65 (B3 next v2 #14; ECS): ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | BOOK3PRO | `b3/ENG-PITCH65` | 2026-12-07 |
+| FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
