@@ -3,7 +3,7 @@
     890000,
     899999
   ],
-  "next": 890005,
+  "next": 890009,
   "ids": {
     "continent": {},
     "country": {},
@@ -16,7 +16,11 @@
       "charles-bridge-1858": 890000,
       "tomas-saliadarre-1869": 890001,
       "roberto-susan-1866": 890002,
-      "carlos-loayza-1858": 890003
+      "carlos-loayza-1858": 890003,
+      "bob-mcleod-1858": 890005,
+      "david-craik-1867": 890006,
+      "thomas-murison-1866": 890007,
+      "john-munro-1858": 890008
     },
     "region": {},
     "season": {
@@ -54,5 +58,12 @@
     "pyramid": {},
     "currency": {}
   },
-  "retired": {}
+  "retired": {
+    "person": [
+      "carlos-loayza-1858",
+      "charles-bridge-1858",
+      "roberto-susan-1866",
+      "tomas-saliadarre-1869"
+    ]
+  }
 }

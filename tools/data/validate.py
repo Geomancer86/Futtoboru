@@ -401,6 +401,9 @@ SPECS = {
              # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)
              "foundedOn": ("date", False),
              "notes": ("str", False),
+             # ARG-PLAY-8b: the country whose name pool draws this club's generated men, when a community other than
+             # the country's founded it (British clubs in Argentina); the club's `notes` say who
+             "namePool": ("ref:country", False),
              # H-05: identity facts (the prose is in text/<lang>/history.json)
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),
              "rivals": ("refs:club", False), "nameHistory": ("list:club_name", False),

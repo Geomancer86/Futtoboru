@@ -6,12 +6,13 @@
   "seasons": [
     "1890"
   ],
+  "level": "L2",
   "squadTarget": 16,
   "sources": [
     "https://www.rsssf.org/tablesa/arg1891.html",
     "https://en.wikipedia.org/wiki/Argentine_Association_Football_League"
   ],
-  "notes": "ARG-PLAY-8b (D71): the pre-league Argentina 1890 start; no `level`: tools/data/pack_gate.py 1890 reaches none because the gate counts a league's members, reference table and results, and 1890 has no league (two clubs in friendlies; the league of 7 March 1891 is founded by the 1891 pack's data). Squads of 16, the 1891 men standing for the 1890 side (placeholder, D30).",
+  "notes": "ARG-PLAY-8b (D71): the pre-league Argentina 1890 start; L2 by tools/data/pack_gate.py 1890 --level L2 under the leagueless-season rule (a season with no league edition is judged on its clubs, grounds, squads, economy provenance and era rule events, not on league members, tables or results). Two clubs in friendlies; the league of 7 March 1891 is founded by the 1891 pack's data. Squads of 16, the 1891 men standing for the 1890 side (placeholder, D30); the generated fillers of the two Scots clubs draw from the Scottish name pool (`namePool`).",
   "startSeasons": [
     "1890"
   ],

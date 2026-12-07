@@ -17,16 +17,16 @@
       "w-brown-st-andrews-1865",
       "h-barnes-1865",
       "james-buchanan-1865",
-      "charles-bridge-1858",
-      "tomas-saliadarre-1869"
+      "bob-mcleod-1858",
+      "david-craik-1867"
     ],
     "notes": "ARG-PLAY-8 (placeholder, D30): no 1890 line-up is staged; the men R-16 names for the club's 1891 side stand for its 1890 side (the club was formed in 1890). 1891 note: Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "charles-bridge-1858": {
+      "bob-mcleod-1858": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "tomas-saliadarre-1869": {
+      "david-craik-1867": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -88,12 +88,12 @@
       }
     },
     "ratings": {
-      "charles-bridge-1858": {
-        "tier": 3,
+      "bob-mcleod-1858": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "tomas-saliadarre-1869": {
+      "david-craik-1867": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -119,16 +119,16 @@
       "w-gibson-old-caledonians-1865",
       "j-clark-old-caledonians-1865",
       "finnarty-1865",
-      "roberto-susan-1866",
-      "carlos-loayza-1858"
+      "thomas-murison-1866",
+      "john-munro-1858"
     ],
     "notes": "ARG-PLAY-8 (placeholder, D30): no 1890 line-up is staged; the men R-16 names for the club's 1891 side stand for its 1890 side (the club was formed in 1890). 1891 note: Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "roberto-susan-1866": {
+      "thomas-murison-1866": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "carlos-loayza-1858": {
+      "john-munro-1858": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -190,12 +190,12 @@
       }
     },
     "ratings": {
-      "roberto-susan-1866": {
+      "thomas-murison-1866": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "carlos-loayza-1858": {
+      "john-munro-1858": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"

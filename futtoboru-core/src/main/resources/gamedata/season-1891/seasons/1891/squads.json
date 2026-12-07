@@ -17,16 +17,16 @@
       "w-brown-st-andrews-1865",
       "h-barnes-1865",
       "james-buchanan-1865",
-      "andrew-edwards-1862",
-      "amos-king-1867"
+      "william-keay-1871",
+      "robert-wark-1865"
     ],
     "notes": "Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "andrew-edwards-1862": {
+      "william-keay-1871": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "amos-king-1867": {
+      "robert-wark-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -88,13 +88,13 @@
       }
     },
     "ratings": {
-      "andrew-edwards-1862": {
-        "tier": 3,
+      "william-keay-1871": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "amos-king-1867": {
-        "tier": 2,
+      "robert-wark-1865": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -119,16 +119,16 @@
       "w-gibson-old-caledonians-1865",
       "j-clark-old-caledonians-1865",
       "finnarty-1865",
-      "anthony-brown-1867",
-      "isaiah-brown-1865"
+      "billy-sharp-1866",
+      "tommy-andrews-1870"
     ],
     "notes": "Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "anthony-brown-1867": {
+      "billy-sharp-1866": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "isaiah-brown-1865": {
+      "tommy-andrews-1870": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -190,12 +190,12 @@
       }
     },
     "ratings": {
-      "anthony-brown-1867": {
+      "billy-sharp-1866": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "isaiah-brown-1865": {
+      "tommy-andrews-1870": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -223,7 +223,8 @@
       "josiah-thompson-1865",
       "joseph-shaw-1865"
     ],
-    "notes": "Only the league's top scorer is named. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "Only the league's top scorer is named. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893 (RSSSF prints only 'Campana' as the club's venue). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "ground": "buenos-aires-and-rosario-railway-ground",
     "positions": {
       "jonas-edwards-1868": {
         "position": "full-back",
@@ -367,8 +368,7 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
-    "balance": 30,
-    "ground": "buenos-aires-and-rosario-railway-ground"
+    "balance": 30
   },
   {
     "club": "buenos-aires-football-club",

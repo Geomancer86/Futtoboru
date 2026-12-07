@@ -706,3 +706,27 @@ def test_a_name_pool_change_between_builds_keeps_generated_men_and_new_slots_dra
     # without the reuse (the old behaviour) the new pool gives other men
     redrawn, _ = build(pool_b, 6, [], {})
     assert {r["id"] for r in redrawn} != {r["id"] for r in men1}
+
+
+def test_a_british_founded_club_keeps_only_men_of_its_name_pool_and_other_clubs_do_not_churn(open_pool):
+    """ARG-PLAY-8b: a staged `namePool` (St. Andrew's, Old Caledonians: Scots in Argentina) redraws men of another pool
+    (they retire); a club without one keeps its men exactly as FIX-BUILD-CHURN says."""
+    prev_people = {i: {**_gen(i), "country": "argentina"} for i in ("ann-1940", "bob-1941")}
+    prev_squads = [{"club": "c", "players": ["ann-1940", "bob-1941"]}]
+    gen = set(prev_people)
+    sq = {"club": "c", "players": []}
+    assert bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, set(), set())["players"] == ["ann-1940", "bob-1941"]
+    assert bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, set(), set(), name_pool="argentina")["players"] == ["ann-1940", "bob-1941"]
+    assert bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, set(), set(), name_pool="scotland")["players"] == []
+
+
+def test_fillers_of_a_club_with_a_name_pool_draw_that_countrys_names(tmp_path):
+    staging = tmp_path / "staging"
+    (staging / "seasons" / "1890").mkdir(parents=True)
+    (staging / "clubs.json").write_text(json.dumps([{"id": "kirk-fc", "country": "argentina", "namePool": "scotland"},
+                                                    {"id": "plain-fc", "country": "argentina"}]), encoding="utf-8")
+    (staging / "people.json").write_text("[]", encoding="utf-8")
+    (staging / "seasons" / "1890" / "squads.json").write_text("[]", encoding="utf-8")
+    kirk = bsp._fill({"club": "kirk-fc", "players": []}, "1890", 6, staging, set())["people"]
+    plain = bsp._fill({"club": "plain-fc", "players": []}, "1890", 6, staging, set())["people"]
+    assert {p["country"] for p in kirk} == {"scotland"} and {p["country"] for p in plain} == {"argentina"}

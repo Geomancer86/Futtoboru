@@ -442,3 +442,26 @@ def test_main_takes_a_staged_start_season_outside_the_pack_list(tmp_path, capsys
     assert "1965-66" in pack_gate.staged_seasons(staging)
     assert pack_gate.main(["1965-66", "--profile", "T1", "--json", "--staging", str(staging), "--core-root", str(core_root)]) == 0
     assert json.loads(capsys.readouterr().out)["season"] == "1965-66"
+
+
+def test_a_leagueless_season_is_judged_on_its_clubs_not_league_members_tables_or_results(tmp_path):
+    """ARG-PLAY-8b: a season whose editions hold no league (Argentina 1890) fields the clubs with a squad; no league
+    table, results or edition is asked for, news-only press notes are not rules to code; a league season is unchanged."""
+    staging, core_root = _fixture(tmp_path, positions=True, economy=True)
+    _w(core_root / "core" / "clubs.json", [{"id": "blackburn-rovers", "name": "Blackburn Rovers"}])
+    sj = staging / "seasons" / SEASON / "season.json"
+    league = pack_gate.pack_ready.season_report(SEASON, staging, core_root)
+    assert not league["leagueless"] and any("league_table" in b or "reference table" in b for b in league["blockers"])
+    _w(sj, {"editions": [], "countryCalendars": [{"country": "england", "inverted": True, "league": {"opens": {"onOrAfter": "04-12"}}}]})
+    _w(staging / "era" / "events.json", [
+        {"id": "r1", "kind": "rule", "effective": "1892-09-01", "effects": [{"param": "p"}]},
+        {"id": "press", "kind": "rule", "effective": "1892-10-01", "effects": [], "message": {"newsOnly": True}}])
+    rep = pack_gate.pack_ready.season_report(SEASON, staging, core_root)
+    assert rep["leagueless"] and rep["divisions"] == [] and rep["members"] == ["blackburn-rovers"]
+    assert rep["blockers"] == [] and rep["missing_in_core"] == []
+    m = pack_gate.measure(SEASON, staging, core_root)
+    assert m["G1.core"] == 100.0 and m["G1.grounds"] == 100.0 and m["G3.rules"] == 100.0 and m["_detail"]["rule_events"] == 1
+    # cups only is leagueless too; a season.json without `editions`, or with a league edition, is not
+    assert pack_gate.pack_ready.is_leagueless({"editions": [{"competition": "fa-cup"}]})
+    assert not pack_gate.pack_ready.is_leagueless({}) and not pack_gate.pack_ready.is_leagueless(None)
+    assert not pack_gate.pack_ready.is_leagueless({"editions": [{"competition": "football-league"}]})

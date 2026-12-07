@@ -463,25 +463,27 @@
     "fullName": "St. Andrew's Athletic Club",
     "founded": 1890,
     "country": "argentina",
+    "namePool": "scotland",
     "origin": "school",
     "sources": [
       "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
       "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Team of St Andrew's Scots School, formed 1890 with railway workers; Alec Lamont (railway employee) was a player. Ground Montes de Oca 1336, Barracas. 1891 league joint champion, won the 13 September playoff 3-1 a.e.t.; 1894 fifth of six. Dissolved c. 1894. Origin 'school' follows the English article (founded by the school)."
+    "notes": "ARG-PLAY-8b: namePool scotland (generated men draw Scottish names, not the Argentine pool): Founded by the Scots school's community (St Andrew's Scots School, Buenos Aires): its men were Scots. | Team of St Andrew's Scots School, formed 1890 with railway workers; Alec Lamont (railway employee) was a player. Ground Montes de Oca 1336, Barracas. 1891 league joint champion, won the 13 September playoff 3-1 a.e.t.; 1894 fifth of six. Dissolved c. 1894. Origin 'school' follows the English article (founded by the school)."
   },
   {
     "id": "old-caledonians",
     "name": "Old Caledonians",
     "founded": 1890,
     "country": "argentina",
+    "namePool": "scotland",
     "origin": "works",
     "sources": [
       "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
       "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Founded 1890 in Barracas by Scots working for Batman, Parsons & Bateman, contractors of the Palacio de Aguas Corrientes; 1891 league joint champion (13 points; lost the playoff). Friendlies in 1892-93; dissolved 1894 when the works ended. Officials named: H. G. Caird, T. Mac Ewen."
+    "notes": "ARG-PLAY-8b: namePool scotland (generated men draw Scottish names, not the Argentine pool): Founded by Scots working for Batman, Parsons & Bateman: its men were Scots. | Founded 1890 in Barracas by Scots working for Batman, Parsons & Bateman, contractors of the Palacio de Aguas Corrientes; 1891 league joint champion (13 points; lost the playoff). Friendlies in 1892-93; dissolved 1894 when the works ended. Officials named: H. G. Caird, T. Mac Ewen."
   },
   {
     "id": "buenos-aires-football-club",
