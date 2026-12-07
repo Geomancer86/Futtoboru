@@ -72,6 +72,13 @@ public final class CommitteeHoliday {
         this.desk = new CommitteeDesk(app, Futtoboru.randomOf(app).fork("committee-holiday"));
         desk.skipExisting();
         this.summary = new HolidaySummary(g);
+        if (kind == Until.MILESTONE) { // ARG-PLAY-8b: the digest letter names the milestone the jump runs to
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = app.getSession() == null ? null
+                    : app.getSession().database();
+            Milestones.Milestone m = db == null ? null : Milestones.next(g, db.getFoundedLeagues(),
+                    db::getCompetitionByDataId, today);
+            summary.milestone = m != null && m.day().equals(this.until) ? m : null;
+        }
         this.rolloversBefore = rollovers();
         this.totalDays = (int) Math.max(0, this.until.toEpochDay() - today.toEpochDay());
         Log.info(Log.ENGINE_GAME, "CommitteeHoliday", "The committee runs the club from " + today + " until "

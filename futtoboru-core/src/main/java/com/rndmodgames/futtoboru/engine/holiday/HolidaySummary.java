@@ -44,6 +44,8 @@ public final class HolidaySummary {
     /** the latest table line seen while the table had games (the final place survives the rollover's reset) */
     String table;
     int rollovers;
+    /** ARG-PLAY-8b: the milestone a MILESTONE jump ran to (null for every other holiday) */
+    Milestones.Milestone milestone;
 
     /** editions already closed (final table written) when the holiday began */
     private final Set<CompetitionEdition> closedAtStart = new HashSet<>();
@@ -163,6 +165,9 @@ public final class HolidaySummary {
             case STUCK -> "holiday_end_stuck";
             default -> "holiday_end_day_cap";
         }));
+        if (milestone != null && end == CommitteeHoliday.End.REACHED) {
+            out.add(milestoneLine(game));
+        }
         out.add("");
         out.add(LanguageModLoader.getValue("holiday_summary_results"));
         if (results.isEmpty()) {
@@ -206,6 +211,16 @@ public final class HolidaySummary {
             }
         }
         return out;
+    }
+
+    /** ARG-PLAY-8b: the line naming the milestone reached, from the Milestones result alone (no results read, D17). */
+    private String milestoneLine(SaveGame game) {
+        Club c = game.getCurrentClub();
+        String club = c != null ? c.getName() : "";
+        String name = milestone.name() != null ? milestone.name() : "";
+        return LanguageModLoader.format(milestone.kind() == Milestones.Kind.LEAGUE_FOUNDED
+                ? "holiday_summary_milestone_founded" : "holiday_summary_milestone_match",
+                GameFormat.longDate(milestone.day()), name, club);
     }
 
     /** The letter itself (not yet delivered). */
