@@ -378,31 +378,15 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
                 continue;
             }
             orders.remove(k);
-            Refusal why = null;
-            Substitution.Reason reason = Substitution.Reason.TACTICAL;
-            if (benchEntity == null || benchEntity.getComponent(BenchComponent.class).active) {
-                why = Refusal.NO_MAN;
-            } else if (i < 0 || replaced(t, o.slot()) || play.sentOff(players.index[i])) {
-                why = Refusal.ALREADY_OFF;
-            } else if (used(t) >= rules.maxSubstitutes()) {
-                why = Refusal.LIMIT;
-            } else {
-                InjuryComponent inj = players.injury[i];
-                boolean hurt = inj != null && InstantSubstitutes.replaceable(inj.carriedOff,
-                        inj.state == InjuryComponent.PASSENGER, hurtAt(t, o.slot(), minute));
-                switch (rules.substituteReason()) {
-                    case GOALKEEPER_INJURY -> {
-                        why = hurt && o.slot() == 0 ? null : Refusal.NOT_INJURED;
-                        reason = Substitution.Reason.KEEPER;
-                    }
-                    case INJURY -> {
-                        why = hurt ? null : Refusal.NOT_INJURED;
-                        reason = Substitution.Reason.INJURY;
-                    }
-                    case ANY -> reason = hurt ? Substitution.Reason.INJURY : Substitution.Reason.TACTICAL;
-                    default -> why = Refusal.NO_SUBSTITUTES;
-                }
-            }
+            boolean onField = i >= 0 && !replaced(t, o.slot()) && !play.sentOff(players.index[i]);
+            boolean hurt = onField && hurt(t, i, o.slot(), minute);
+            Refusal why = check(rules, benchEntity != null && !benchEntity.getComponent(BenchComponent.class).active,
+                    onField, used(t), hurt, o.slot() == 0);
+            Substitution.Reason reason = switch (rules.substituteReason()) {
+                case GOALKEEPER_INJURY -> Substitution.Reason.KEEPER;
+                case INJURY -> Substitution.Reason.INJURY;
+                default -> hurt ? Substitution.Reason.INJURY : Substitution.Reason.TACTICAL;
+            };
             if (why != null) {
                 refuse(o, why);
                 continue;
@@ -412,6 +396,100 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
             int gloves = o.slot() == 0 && sub.inputs.position() != Position.GOALKEEPER ? bestHandler(t, i) : -1;
             takeOver(t, i, benchEntity, reason, gloves);
         }
+    }
+
+    /** The referee's injury check of slice member {@code i} (original slot {@code slot}) at {@code minute}. */
+    private boolean hurt(Team t, int i, int slot, int minute) {
+        InjuryComponent inj = players.injury[i];
+        return inj != null && InstantSubstitutes.replaceable(inj.carriedOff, inj.state == InjuryComponent.PASSENGER,
+                hurtAt(t, slot, minute));
+    }
+
+    /**
+     * TAC65-08/09: the referee's check of a manager's substitute order, pure: null when he allows it, else why not.
+     * Shared by the engine at the dead ball ({@link #managerOrders}) and the watch screen's Substitute button
+     * ({@link #checkOrder}), so the button greys out for exactly the orders the referee would refuse.
+     *
+     * @param benchManFree the bench place names a man who has not come on
+     * @param onField      the man named is on the field (not replaced, not sent off)
+     * @param used         substitutes the side has used
+     * @param hurt         the man named passes the injury check ({@link InstantSubstitutes#replaceable})
+     * @param keeperSlot   the man named holds the keeper's original slot
+     */
+    public static Refusal check(RulesProfile rules, boolean benchManFree, boolean onField, int used, boolean hurt,
+            boolean keeperSlot) {
+        if (!rules.substitutesAllowed()) {
+            return Refusal.NO_SUBSTITUTES;
+        }
+        if (!benchManFree) {
+            return Refusal.NO_MAN;
+        }
+        if (!onField) {
+            return Refusal.ALREADY_OFF;
+        }
+        if (used >= rules.maxSubstitutes()) {
+            return Refusal.LIMIT;
+        }
+        return switch (rules.substituteReason()) {
+            case GOALKEEPER_INJURY -> hurt && keeperSlot ? null : Refusal.NOT_INJURED;
+            case INJURY -> hurt ? null : Refusal.NOT_INJURED;
+            case ANY -> null;
+            default -> Refusal.NO_SUBSTITUTES;
+        };
+    }
+
+    /**
+     * TAC65-09, read only (no sim change, nothing drawn): the referee's {@link #check} of an order of {@code team} to
+     * send bench place {@code benchIndex} on for original slot {@code slot}, as it stands now.
+     */
+    public Refusal checkOrder(Team team, int slot, int benchIndex) {
+        RulesProfile rules = world.params().rules;
+        if (!rules.substitutesAllowed() || players == null || balls.size() == 0) {
+            return check(rules, false, false, 0, false, false);
+        }
+        PlayStateComponent play = balls.get(0).getComponent(PlayStateComponent.class);
+        Entity benchEntity = benchEntity(team, benchIndex);
+        int i = member(team, slot);
+        boolean onField = i >= 0 && !replaced(team, slot) && !play.sentOff(players.index[i]);
+        // a man lying hurt where he fell: the engine holds the order until he is helped off, then he passes the check
+        boolean hurt = onField && (hurt(team, i, slot, minute(play))
+                || players.injury[i] != null && players.injury[i].liesOnField());
+        return check(rules, benchEntity != null && !benchEntity.getComponent(BenchComponent.class).active, onField,
+                used(team), hurt, slot == 0);
+    }
+
+    /** TAC65-09, read only: the bench places of {@code team} named on the sheet, in order (empty: no bench). */
+    public List<Integer> benchPlaces(Team team) {
+        List<Integer> out = new ArrayList<>();
+        if (bench == null) {
+            return out;
+        }
+        for (int i = 0; i < bench.size(); i++) {
+            BenchComponent b = bench.get(i).getComponent(BenchComponent.class);
+            if (b.team == team) {
+                out.add(b.benchIndex);
+            }
+        }
+        out.sort(null);
+        return out;
+    }
+
+    /** TAC65-09, read only: the original slots of {@code team}'s men on the field now (not replaced, not sent off). */
+    public List<Integer> onField(Team team) {
+        List<Integer> out = new ArrayList<>();
+        if (players == null || balls.size() == 0) {
+            return out;
+        }
+        PlayStateComponent play = balls.get(0).getComponent(PlayStateComponent.class);
+        int n = players.refresh();
+        for (int i = 0; i < n; i++) {
+            BodyComponent b = players.body[i];
+            if (b.team == team && b.slot >= 0 && !replaced(team, b.slot) && !play.sentOff(players.index[i])) {
+                out.add(b.slot);
+            }
+        }
+        out.sort(null);
+        return out;
     }
 
     private void refuse(Order o, Refusal why) {
