@@ -1853,12 +1853,6 @@ public class DatabaseLoader {
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
 
-            if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
-                packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(
-                        sq.ref("currency"), sq.decimal("balance"), sq.has("wageBill") ? sq.decimal("wageBill") : null,
-                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president")));
-            }
-
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
             if (sq.ref("manager") != null || sq.ref("president") != null) {
                 squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),

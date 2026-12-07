@@ -1261,16 +1261,6 @@ public class NewCareerScreen implements Screen {
         return laws;
     }
 
-    /** ARG65-08: a start whose books are kept in its own money says so on its card (the second line, when the language has it) */
-    private static String books(String seasonId) {
-        String key = SEASON_BOOKS_KEY + seasonId;
-        String line = LanguageModLoader.getValue(key);
-        return line == null || line.isEmpty() || line.equals(key) ? "" : "\n" + line;
-    }
-
-    /** the bundle key of a start season's books line ({@code newcareer_season_books_1965}) */
-    static final String SEASON_BOOKS_KEY = "newcareer_season_books_";
-
     /** START-89: the season cards in order (what the season step shows) */
     List<SeasonOption> seasonOptions() {
         return seasons;
