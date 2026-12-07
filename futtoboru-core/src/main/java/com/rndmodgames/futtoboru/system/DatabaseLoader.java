@@ -108,6 +108,8 @@ public class DatabaseLoader {
     /** People already given to a squad at load (a second listing gets a copy), over both squad passes */
     private Set<String> squadListed = new HashSet<>();
     private Set<String> squadGrounds = new HashSet<>();
+    /** ARG65-08: the books a pack's squad entries state in their own money, by club data id */
+    private Map<String, com.rndmodgames.futtoboru.engine.finances.PackBooks.Row> packBooks = new HashMap<>();
     private HashMap<String, Season> seasonsByDataId = new HashMap<>();
     private HashMap<String, Continent> continentsByDataId = new HashMap<>();
     private HashMap<String, PlayerProfession> playerProfessionsByDataId = new HashMap<>();
@@ -503,6 +505,7 @@ public class DatabaseLoader {
         laterClubs = new HashSet<>();
         squadListed = new HashSet<>();
         squadGrounds = new HashSet<>();
+        packBooks = new HashMap<>();
         competitions = new ArrayList<>();
         continents = new ArrayList<>();
         countries = new ArrayList<>();
@@ -1772,6 +1775,12 @@ public class DatabaseLoader {
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
 
+            if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
+                packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(
+                        sq.ref("currency"), sq.decimal("balance"), sq.has("wageBill") ? sq.decimal("wageBill") : null,
+                        sq.has("socios") ? sq.integer("socios") : 0, sq.ref("president")));
+            }
+
             // Ground
             if (sq.ref("ground") != null) {
                 DataRecord g = data.get(GameData.GROUND, sq.ref("ground"));
@@ -2286,6 +2295,11 @@ public class DatabaseLoader {
     /** @return a Club by data id (aliases followed) or null */
     public Club getClubByDataId(String dataId) {
         return clubsByDataId.get(canonical(GameData.CLUB, dataId));
+    }
+
+    /** ARG65-08: the books the loaded pack's squads state in their own money, by club data id */
+    public Map<String, com.rndmodgames.futtoboru.engine.finances.PackBooks.Row> getPackBooks() {
+        return packBooks;
     }
 
     /** @return the canonical Person with this data id (aliases followed) or null */

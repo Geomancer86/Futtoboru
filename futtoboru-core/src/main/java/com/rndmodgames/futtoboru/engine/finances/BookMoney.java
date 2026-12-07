@@ -352,6 +352,13 @@ public final class BookMoney {
         }
     }
 
+    /** ARG65-08: the club's contract money fields times {@code factor}, exactly (a pack's wage bill set over the opening terms) */
+    static void scaleContracts(Club club, BigDecimal factor) {
+        for (Object o : club.getPlayerContracts()) {
+            scaleObject(o, LIST_FIELDS.get(CONTRACTS), factor, false);
+        }
+    }
+
     /** ECO-15: the money fields of a club's membership books and of each month's dues */
     static final Set<String> MEMBERSHIP_FIELDS = Set.of("directorsLoans", "dividendBase", "lastDividend");
     static final Set<String> DUES_FIELDS = Set.of("amount");

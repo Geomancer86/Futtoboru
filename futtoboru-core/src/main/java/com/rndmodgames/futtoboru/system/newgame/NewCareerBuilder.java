@@ -1015,6 +1015,10 @@ public final class NewCareerBuilder {
         // ECO-05 (D31): every club, the player's and the AI's, keeps its books in its country's money on the day
         com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(currentGame.getAllClubs(),
                 currentGame.getGameDate());
+        // ARG65-08: a pack that states its clubs' books in their own money (1965 Argentina, m$n) has them set as written
+        DatabaseLoader packDb = DatabaseLoader.getInstance();
+        com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
+                packDb::getPersonByDataId);
 
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
