@@ -68,6 +68,28 @@
       "note": "Club list page prints the position next to his club years"
     },
     {
+      "person": "alick-jeffrey-1939",
+      "nameAsPrinted": "Alick Jeffrey",
+      "club": "doncaster-rovers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "fred-potter-1940",
+      "nameAsPrinted": "Fred Potter",
+      "club": "doncaster-rovers",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
       "person": "alfie-biggs-1936",
       "nameAsPrinted": "Alfie Biggs",
       "club": "bristol-rovers",
@@ -153,6 +175,193 @@
       "source": "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players",
       "confidence": "medium",
       "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "david-best-1943",
+      "nameAsPrinted": "David Best",
+      "club": "afc-bournemouth",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "roger-jones-1946",
+      "nameAsPrinted": "Roger Jones",
+      "club": "afc-bournemouth",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "wilf-humble-1936",
+      "nameAsPrinted": "Wilf Humble",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "brian-macready-1942",
+      "nameAsPrinted": "Brian Macready",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "bill-curry-1935",
+      "nameAsPrinted": "Bill Curry",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "harry-middleton-1937",
+      "nameAsPrinted": "Harry Middleton",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "bill-richardson-1943",
+      "nameAsPrinted": "Bill Richardson",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "colin-toon-1940",
+      "nameAsPrinted": "Colin Toon",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "colin-treharne-1937",
+      "nameAsPrinted": "Colin Treharne",
+      "club": "mansfield-town",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "john-bollands-1935",
+      "nameAsPrinted": "John Bollands",
+      "club": "oldham-athletic",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "chic-brodie-1937",
+      "nameAsPrinted": "Chic Brodie",
+      "club": "brentford",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "allan-jones-1940",
+      "nameAsPrinted": "Allan Jones",
+      "club": "brentford",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "gordon-phillips-1946",
+      "nameAsPrinted": "Gordon Phillips",
+      "club": "brentford",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "norman-wilkinson-1931",
+      "nameAsPrinted": "Norman Wilkinson",
+      "club": "york-city",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_York_City_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "paul-aimson-1943",
+      "nameAsPrinted": "Paul Aimson",
+      "club": "york-city",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_York_City_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "billy-rudd-1941",
+      "nameAsPrinted": "Billy Rudd",
+      "club": "york-city",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_York_City_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "dave-dunmore-1934",
+      "nameAsPrinted": "Dave Dunmore",
+      "club": "york-city",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_York_City_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
       "note": "Club list page prints the position next to his club years"
     }
   ]
