@@ -2624,6 +2624,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 SeasonCalendar.forSeason(nextYear - 1, league.getCountryDataId()).rolloverDay())) {
             return false;
         }
+        // ARG65-07: every level of a promotion-only pyramid has its final table first
+        if (!com.rndmodgames.futtoboru.engine.season.PyramidRollCall.ready(currentGame, league, nextYear)) {
+            return false;
+        }
 
         for (CompetitionEdition edition : league.getEditions()) {
             // LOAD-02: a data edition of a season other than the start season is reference (D17), never the
@@ -2658,6 +2662,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // members: newcomers join, movers change division, clubs gone leave; no edition for the season: nothing changes
         com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
                 league, startYear, currentDate, Futtoboru.randomOf(game));
+        // ARG65-07: a pyramid whose links promote without relegating (Argentina 1965: the Primera 18 to 20) moves its clubs
+        com.rndmodgames.futtoboru.engine.season.PyramidRollCall.apply(currentGame, league, startYear);
         // LD-11: a detail change asked for this league in a running game applies now, before the LD-10 crossing
         com.rndmodgames.futtoboru.engine.foreign.DetailChanges.atRollover(currentGame, league, startYear,
                 Futtoboru.randomOf(game), currentDate.toLocalDate());
