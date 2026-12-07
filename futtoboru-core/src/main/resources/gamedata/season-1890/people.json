@@ -13,10 +13,10 @@
     "notes": "Generated man for st-andrews-athletic-ar 1890 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "david-craik-1867",
-    "firstName": "David",
-    "lastName": "Craik",
-    "born": "1867",
+    "id": "jack-ramsay-1858",
+    "firstName": "Jack",
+    "lastName": "Ramsay",
+    "born": "1858",
     "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
@@ -26,10 +26,10 @@
     "notes": "Generated man for st-andrews-athletic-ar 1890 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "thomas-murison-1866",
-    "firstName": "Thomas",
-    "lastName": "Murison",
-    "born": "1866",
+    "id": "john-munro-1858",
+    "firstName": "John",
+    "lastName": "Munro",
+    "born": "1858",
     "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
@@ -39,10 +39,10 @@
     "notes": "Generated man for old-caledonians 1890 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-munro-1858",
-    "firstName": "John",
-    "lastName": "Munro",
-    "born": "1858",
+    "id": "tom-reynolds-1866",
+    "firstName": "Tom",
+    "lastName": "Reynolds",
+    "born": "1866",
     "country": "scotland",
     "confidence": "placeholder",
     "generated": true,

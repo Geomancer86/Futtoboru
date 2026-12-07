@@ -5,17 +5,6 @@
     "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
     "decades": [
       {
-        "decade": 1860,
-        "origin": "staging",
-        "people": 1,
-        "firstNames": {
-          "Luka": 1
-        },
-        "lastNames": {
-          "Ivanušec": 1
-        }
-      },
-      {
         "decade": 1900,
         "origin": "staging",
         "people": 2,
