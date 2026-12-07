@@ -6,7 +6,7 @@ Visibility: **A** the secretary reads the number on screen; **B** a rule or rate
 
 Rows are ranked by visibility, then by area (money first). Research (RP-31) should take the A rows from the top.
 
-## A shown on screen (38 rows, 364 records)
+## A shown on screen (40 rows, 366 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
@@ -18,7 +18,9 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | economy | `core/finances/rules.json` | secretary-wage | secretary-wage=1.5 | 1 | the secretary's own pay, shown on his contract and the ledger |
 | economy | `core/finances/rules.json` | expense bands (kit, trainer, groundsman, medical, insurance, training, entertainment, admin) | kit-min=0.025, kit-max=0.06, trainer-min=1, trainer-max=2 ... | 16 | min/max shares and wages of the monthly ledger lines (gbp, scaled by the price index) |
 | economy | `core/finances/rules.json` | overdraft limits | overdraft-margin=1, overdraft-ground-share=0.1, overdraft-guarantee-le | 5 | how far the bank lets the club go below zero; shown in the finance screen |
+| contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMin (league) | 100 | 1 | lowest weekly wage in shillings on offer for a League man; contract screen and wage bill |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMax (league) | 2000 | 1 | highest weekly wage band (shillings); where the committee vote starts |
+| contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMin (league) | 100 | 1 | close-season pay floor |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMax (league) | 1600 | 1 | close-season pay ceiling |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | minimumSquad (league) | 16 | 1 | squad count the secretary is warned about |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerPayShare (league) | 1.0 | 1 | share of the season wage paid in summer |

@@ -930,10 +930,10 @@
       "neil-young-1944",
       "vic-gomersall-1942"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (Manchester City 1965-66); Champions of the Second Division (promoted). Not a full senior squad guarantee: men with no table row are absent. Ground maine-road: staged ardwick 1955-56 and 1968-69 entries (Maine Road, Manchester City ground 1923-2003). ARG65-04: balance 23700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (Manchester City 1965-66); Champions of the Second Division (promoted). Not a full senior squad guarantee: men with no table row are absent. Ground maine-road: staged ardwick 1955-56 and 1968-69 entries (Maine Road, Manchester City ground 1923-2003). ECO65-ANCHOR: balance 25200 gbp is a placeholder (D30): generated; wage bill 96200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "maine-road",
-    "balance": 23700,
-    "wageBill": 59200,
+    "balance": 25200,
+    "wageBill": 96200,
     "manager": "don-smith-1913",
     "president": "teddy-foxall-1907",
     "positions": {
@@ -1284,10 +1284,10 @@
       "derek-stokes-1939",
       "ray-veall-1943"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (Huddersfield Town 1965-66); Fourth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: don-weston-1865 left out here; both source rows print him for 1965-66 (mid-season move: Leeds United to Huddersfield Town, autumn 1965); kept in the earlier squad, leeds-united. ARG65-04: balance 16800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (Huddersfield Town 1965-66); Fourth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: don-weston-1865 left out here; both source rows print him for 1965-66 (mid-season move: Leeds United to Huddersfield Town, autumn 1965); kept in the earlier squad, leeds-united. ECO65-ANCHOR: balance 17600 gbp is a placeholder (D30): generated; wage bill 55400 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "leeds-road",
-    "balance": 16800,
-    "wageBill": 34100,
+    "balance": 17600,
+    "wageBill": 55400,
     "manager": "tom-johnston-1910",
     "president": "archie-harris-1915",
     "positions": {
@@ -1622,10 +1622,10 @@
       "johnny-vincent-u",
       "geoff-vowden-1941"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (Birmingham City 1965-66); Tenth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. Ground st-andrews-birmingham: staged small-heath 1955-56 entry (St Andrew's, Birmingham City ground since 1906). FOLD65: trevor-hockey-small-heath-1865 left out here; both source rows print him for 1965-66 (mid-season move: Newcastle United to Birmingham City, Nov 1965); kept in the earlier squad, newcastle-united. ARG65-04: balance 17700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (Birmingham City 1965-66); Tenth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. Ground st-andrews-birmingham: staged small-heath 1955-56 entry (St Andrew's, Birmingham City ground since 1906). FOLD65: trevor-hockey-small-heath-1865 left out here; both source rows print him for 1965-66 (mid-season move: Newcastle United to Birmingham City, Nov 1965); kept in the earlier squad, newcastle-united. ECO65-ANCHOR: balance 18500 gbp is a placeholder (D30): generated; wage bill 57900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "st-andrews-birmingham",
-    "balance": 17700,
-    "wageBill": 35600,
+    "balance": 18500,
+    "wageBill": 57900,
     "manager": "joe-mallett-1920",
     "president": "bill-andrews-1905",
     "positions": {
@@ -5259,7 +5259,7 @@
       "billy-woodfield-1944",
       "bert-dobing-1936"
     ],
-    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Southampton_F.C._players, https://en.wikipedia.org/wiki/List_of_Southampton_F.C._players_(25%E2%80%9399_appearances), club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 25300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Southampton_F.C._players, https://en.wikipedia.org/wiki/List_of_Southampton_F.C._players_(25%E2%80%9399_appearances), club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 26500 gbp is a placeholder (D30): generated; wage bill 86200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "alan-wilson-1944": {
         "position": "full-back",
@@ -5365,8 +5365,8 @@
       }
     },
     "ground": "the-dell-southampton",
-    "balance": 25300,
-    "wageBill": 53000,
+    "balance": 26500,
+    "wageBill": 86200,
     "manager": "ted-bates-1910",
     "president": "ernest-oxley-1901",
     "fame": {
@@ -5399,7 +5399,7 @@
       "les-colman-1935",
       "barry-bickle-1946"
     ],
-    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 22900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 23600 gbp is a placeholder (D30): generated; wage bill 72100 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ray-hartle-1937": {
         "position": "full-back",
@@ -5520,8 +5520,8 @@
       }
     },
     "ground": "highfield-road-coventry",
-    "balance": 22900,
-    "wageBill": 44400,
+    "balance": 23600,
+    "wageBill": 72100,
     "manager": "jimmy-hill-1914",
     "president": "stan-kay-1898"
   },
@@ -5549,7 +5549,7 @@
       "john-kirkup-1938",
       "rodney-gilliver-1942"
     ],
-    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 21000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 21800 gbp is a placeholder (D30): generated; wage bill 83200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "gerry-dinsdale-1933": {
         "position": "full-back",
@@ -5665,8 +5665,8 @@
       }
     },
     "ground": "ashton-gate",
-    "balance": 21000,
-    "wageBill": 51200,
+    "balance": 21800,
+    "wageBill": 83200,
     "manager": "fred-ford-1923",
     "president": "peter-smith-1915"
   },
@@ -5694,7 +5694,7 @@
       "harry-barrowcliffe-1935",
       "bob-mallender-1943"
     ],
-    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1959-60; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 27300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1959-60; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 28000 gbp is a placeholder (D30): generated; wage bill 66900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "rodney-malone-1946": {
         "position": "full-back",
@@ -5845,8 +5845,8 @@
       }
     },
     "ground": "molineux",
-    "balance": 27300,
-    "wageBill": 41200,
+    "balance": 28000,
+    "wageBill": 66900,
     "manager": "andy-beattie-1921",
     "president": "arthur-drinnan-1908",
     "fame": {
@@ -5885,7 +5885,7 @@
       "chris-mulvaney-1947",
       "john-huxford-1935"
     ],
-    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 17200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 17900 gbp is a placeholder (D30): generated; wage bill 59500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "roy-hughes-1936": {
         "position": "full-back",
@@ -6036,8 +6036,8 @@
       }
     },
     "ground": "millmoor",
-    "balance": 17200,
-    "wageBill": 36600,
+    "balance": 17900,
+    "wageBill": 59500,
     "manager": "jack-mansell-1917",
     "president": "alex-sullivan-1902"
   },
@@ -6065,7 +6065,7 @@
       "peter-pointer-1933",
       "john-sims-1938"
     ],
-    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1945-46; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 13000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1945-46; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13600 gbp is a placeholder (D30): generated; wage bill 57000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "george-hennin-1939": {
         "position": "full-back",
@@ -6171,8 +6171,8 @@
       }
     },
     "ground": "baseball-ground-derby",
-    "balance": 13000,
-    "wageBill": 35100,
+    "balance": 13600,
+    "wageBill": 57000,
     "manager": "tim-ward-1926",
     "president": "george-pringle-1907"
   },
@@ -6200,7 +6200,7 @@
       "fred-towers-1946",
       "clive-mitchinson-1947"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1957-58; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 19000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1957-58; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 19600 gbp is a placeholder (D30): generated; wage bill 50700 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "mick-pearson-1947": {
         "position": "full-back",
@@ -6316,8 +6316,8 @@
       }
     },
     "ground": "burnden-park",
-    "balance": 19000,
-    "wageBill": 31200,
+    "balance": 19600,
+    "wageBill": 50700,
     "manager": "bill-ridding-1922",
     "president": "william-dixon-1903"
   },
@@ -6345,7 +6345,7 @@
       "alex-harland-1944",
       "pat-brooking-1945"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 12500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13100 gbp is a placeholder (D30): generated; wage bill 56500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "gerry-parr-1932": {
         "position": "full-back",
@@ -6486,8 +6486,8 @@
       }
     },
     "ground": "selhurst-park",
-    "balance": 12500,
-    "wageBill": 34700,
+    "balance": 13100,
+    "wageBill": 56500,
     "manager": "dick-graham-1923",
     "president": "billy-woodcock-1895"
   },
@@ -6515,7 +6515,7 @@
       "john-peters-1943",
       "gordon-jenkins-1946"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. PM 2026-12-06: ray-crawford-1936 removed: his own article prints Ipswich spells 1958-63 and 1966-69 (not 1965-66); the list page aggregates them as 1958-69. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 15100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. PM 2026-12-06: ray-crawford-1936 removed: his own article prints Ipswich spells 1958-63 and 1966-69 (not 1965-66); the list page aggregates them as 1958-69. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 15800 gbp is a placeholder (D30): generated; wage bill 51700 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "don-quigley-1935": {
         "position": "full-back",
@@ -6671,8 +6671,8 @@
       }
     },
     "ground": "portman-road",
-    "balance": 15100,
-    "wageBill": 31800,
+    "balance": 15800,
+    "wageBill": 51700,
     "manager": "bill-mcgarry-1920",
     "president": "freddie-carter-1911"
   },
@@ -6700,7 +6700,7 @@
       "ray-stokoe-1938",
       "wilf-reeves-1941"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 20800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 21500 gbp is a placeholder (D30): generated; wage bill 54500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "nigel-woods-1936": {
         "position": "full-back",
@@ -6821,8 +6821,8 @@
       }
     },
     "ground": "carrow-road",
-    "balance": 20800,
-    "wageBill": 33500,
+    "balance": 21500,
+    "wageBill": 54500,
     "manager": "ron-ashman-1920",
     "president": "jimmy-woodcock-1896"
   },
@@ -6850,7 +6850,7 @@
       "tony-parry-1936",
       "fred-osborne-1940"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1946-47; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 20100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1946-47; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 20700 gbp is a placeholder (D30): generated; wage bill 55500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "alec-huxford-1937": {
         "position": "full-back",
@@ -6996,8 +6996,8 @@
       }
     },
     "ground": "the-valley-charlton",
-    "balance": 20100,
-    "wageBill": 34200,
+    "balance": 20700,
+    "wageBill": 55500,
     "manager": "bob-stokoe-1920",
     "president": "george-potts-1912"
   },
@@ -7025,7 +7025,7 @@
       "joe-buxton-1940",
       "ian-west-1947"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1963-64; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 17600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1963-64; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 18500 gbp is a placeholder (D30): generated; wage bill 54100 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "gerry-nicholls-1939": {
         "position": "full-back",
@@ -7166,8 +7166,8 @@
       }
     },
     "ground": "deepdale",
-    "balance": 17600,
-    "wageBill": 33300,
+    "balance": 18500,
+    "wageBill": 54100,
     "manager": "jimmy-milne-1918",
     "president": "bill-roseboom-1897"
   },
@@ -7195,7 +7195,7 @@
       "brian-dyson-1935",
       "bobby-newman-1939"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: stan-anderson-1933 left out here; both source rows print him for 1965-66 (mid-season move: Newcastle United to Middlesbrough, Nov 1965); kept in the earlier squad, newcastle-united. ARG65-04: balance 12200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: stan-anderson-1933 left out here; both source rows print him for 1965-66 (mid-season move: Newcastle United to Middlesbrough, Nov 1965); kept in the earlier squad, newcastle-united. ECO65-ANCHOR: balance 13000 gbp is a placeholder (D30): generated; wage bill 49200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jim-ashurst-1939": {
         "position": "full-back",
@@ -7321,8 +7321,8 @@
       }
     },
     "ground": "ayresome-park",
-    "balance": 12200,
-    "wageBill": 30300,
+    "balance": 13000,
+    "wageBill": 49200,
     "manager": "raich-carter-1929",
     "president": "sam-ruffell-1905"
   },
@@ -7350,7 +7350,7 @@
       "mel-allchurch-1936",
       "trevor-jones-1939"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 11600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 12500 gbp is a placeholder (D30): generated; wage bill 47800 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ken-charles-1938": {
         "position": "full-back",
@@ -7491,8 +7491,8 @@
       }
     },
     "ground": "ninian-park",
-    "balance": 11600,
-    "wageBill": 29400,
+    "balance": 12500,
+    "wageBill": 47800,
     "manager": "jimmy-scoular-1916",
     "president": "bobby-gray-1909"
   },
@@ -7520,7 +7520,7 @@
       "mick-downsborough-1943",
       "ray-thompson-1940"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 20700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 21400 gbp is a placeholder (D30): generated; wage bill 55000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "peter-hitchens-1933": {
         "position": "full-back",
@@ -7651,8 +7651,8 @@
       }
     },
     "ground": "home-park-plymouth",
-    "balance": 20700,
-    "wageBill": 33800,
+    "balance": 21400,
+    "wageBill": 55000,
     "manager": "derek-ufton-1919",
     "president": "billy-oakes-1904"
   },
@@ -7680,7 +7680,7 @@
       "bob-cherry-1940",
       "norman-gibson-1934"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 13200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13700 gbp is a placeholder (D30): generated; wage bill 50900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "alun-lampard-1945": {
         "position": "full-back",
@@ -7846,8 +7846,8 @@
       }
     },
     "ground": "gigg-lane",
-    "balance": 13200,
-    "wageBill": 31300,
+    "balance": 13700,
+    "wageBill": 50900,
     "manager": "bert-head-1926",
     "president": "don-rowley-1915"
   },
@@ -9010,7 +9010,7 @@
       "ian-allen-1939",
       "les-mcgrath-1939"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 14000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 14600 gbp is a placeholder (D30): generated; wage bill 54500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "keith-brown-1947": {
         "position": "full-back",
@@ -9196,8 +9196,8 @@
       }
     },
     "ground": "fratton-park",
-    "balance": 14000,
-    "wageBill": 33500,
+    "balance": 14600,
+    "wageBill": 54500,
     "manager": "george-smith-1927",
     "president": "billy-sillito-1902"
   },
@@ -9225,7 +9225,7 @@
       "george-quigley-1938",
       "frank-little-1933"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 17600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 18300 gbp is a placeholder (D30): generated; wage bill 55800 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ian-dwight-1939": {
         "position": "full-back",
@@ -9411,8 +9411,8 @@
       }
     },
     "ground": "brunton-park",
-    "balance": 17600,
-    "wageBill": 34300,
+    "balance": 18300,
+    "wageBill": 55800,
     "manager": "alan-ashman-1921",
     "president": "jack-chambers-1909"
   },
@@ -9440,7 +9440,7 @@
       "johnny-jones-1947",
       "john-quigley-1939"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 9700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 10300 gbp is a placeholder (D30): generated; wage bill 45200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "barry-clemence-1943": {
         "position": "full-back",
@@ -9626,8 +9626,8 @@
       }
     },
     "ground": "brisbane-road",
-    "balance": 9700,
-    "wageBill": 27800,
+    "balance": 10300,
+    "wageBill": 45200,
     "manager": "tony-wright-1928",
     "president": "thomas-dexter-1909"
   },
@@ -9655,7 +9655,7 @@
       "bert-douglas-1935",
       "john-vowden-1940"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 24900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 27000 gbp is a placeholder (D30): generated; wage bill 90900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "keith-punton-1934": {
         "position": "full-back",
@@ -9806,8 +9806,8 @@
       }
     },
     "ground": "anlaby-road-hull",
-    "balance": 24900,
-    "wageBill": 55900,
+    "balance": 27000,
+    "wageBill": 90900,
     "manager": "cliff-britton-1915",
     "president": "bob-ferrari-1904"
   },
@@ -9835,7 +9835,7 @@
       "mark-clayton-1935",
       "les-ashworth-1937"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 15900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 17100 gbp is a placeholder (D30): generated; wage bill 70600 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "barry-byrne-1938": {
         "position": "full-back",
@@ -10021,8 +10021,8 @@
       }
     },
     "ground": "the-den-1910",
-    "balance": 15900,
-    "wageBill": 43400,
+    "balance": 17100,
+    "wageBill": 70600,
     "manager": "billy-gray-1913",
     "president": "don-hurst-1916"
   },
@@ -10050,7 +10050,7 @@
       "alan-jones-1932",
       "ronnie-flowers-1937"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 12200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13200 gbp is a placeholder (D30): generated; wage bill 55800 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "duncan-connelly-1935": {
         "position": "full-back",
@@ -10176,8 +10176,8 @@
       }
     },
     "ground": "loftus-road",
-    "balance": 12200,
-    "wageBill": 34300,
+    "balance": 13200,
+    "wageBill": 55800,
     "manager": "alec-stock-1926",
     "president": "thomas-beecham-1908"
   },
@@ -10205,7 +10205,7 @@
       "phil-butler-1941",
       "derek-byrne-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 10600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ECO65-ANCHOR: balance 11400 gbp is a placeholder (D30): generated; wage bill 52300 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jimmy-tueart-1944": {
         "position": "full-back",
@@ -10391,8 +10391,8 @@
       }
     },
     "ground": "scunthorpe-united-ground-1965",
-    "balance": 10600,
-    "wageBill": 32200,
+    "balance": 11400,
+    "wageBill": 52300,
     "manager": "alec-mudie-1921",
     "president": "ted-picken-1904"
   },
@@ -10420,7 +10420,7 @@
       "phil-morrissey-1944",
       "bobby-haynes-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 13900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ECO65-ANCHOR: balance 15000 gbp is a placeholder (D30): generated; wage bill 54100 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "terry-miller-1938": {
         "position": "full-back",
@@ -10606,8 +10606,8 @@
       }
     },
     "ground": "workington-ground-1965",
-    "balance": 13900,
-    "wageBill": 33300,
+    "balance": 15000,
+    "wageBill": 54100,
     "manager": "george-ainsley-1910",
     "president": "joe-buchan-1896"
   },
@@ -10635,7 +10635,7 @@
       "geoff-robson-1943",
       "len-prentis-1939"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1937-38; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 12400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1937-38; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13200 gbp is a placeholder (D30): generated; wage bill 50200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "leonard-coates-1942": {
         "position": "full-back",
@@ -10766,8 +10766,8 @@
       }
     },
     "ground": "priestfield-new-brompton",
-    "balance": 12400,
-    "wageBill": 30900,
+    "balance": 13200,
+    "wageBill": 50200,
     "manager": "freddie-cox-1921",
     "president": "walter-kitching-1909"
   },
@@ -10795,7 +10795,7 @@
       "rodney-usher-1941",
       "kevin-harris-1936"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 12300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13200 gbp is a placeholder (D30): generated; wage bill 51200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "fred-heslop-1943": {
         "position": "full-back",
@@ -10941,8 +10941,8 @@
       }
     },
     "ground": "county-ground-swindon",
-    "balance": 12300,
-    "wageBill": 31500,
+    "balance": 13200,
+    "wageBill": 51200,
     "manager": "danny-williams-1917",
     "president": "martin-clough-1902"
   },
@@ -10970,7 +10970,7 @@
       "chris-orritt-1938",
       "len-harris-1933"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Reading_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 9500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Reading_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 10300 gbp is a placeholder (D30): generated; wage bill 52600 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "tommy-noble-1947": {
         "position": "full-back",
@@ -11141,8 +11141,8 @@
       }
     },
     "ground": "elm-park-reading",
-    "balance": 9500,
-    "wageBill": 32300,
+    "balance": 10300,
+    "wageBill": 52600,
     "manager": "roy-bentley-1912",
     "president": "james-bowser-1896"
   },
@@ -11170,7 +11170,7 @@
       "dick-hindley-1940",
       "kevin-ashurst-1938"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 17100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 18200 gbp is a placeholder (D30): generated; wage bill 48100 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "bobby-barnwell-1936": {
         "position": "full-back",
@@ -11356,8 +11356,8 @@
       }
     },
     "ground": "fellows-park-walsall",
-    "balance": 17100,
-    "wageBill": 29600,
+    "balance": 18200,
+    "wageBill": 48100,
     "manager": "ray-shaw-1922",
     "president": "tommy-britton-1914"
   },
@@ -11385,7 +11385,7 @@
       "don-joyce-1939",
       "jimmy-green-1935"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1891-92; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 8200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1891-92; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 9200 gbp is a placeholder (D30): generated; wage bill 49000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "joe-strong-1939": {
         "position": "full-back",
@@ -11566,8 +11566,8 @@
       }
     },
     "ground": "amblers-field-shrewsbury",
-    "balance": 8200,
-    "wageBill": 30100,
+    "balance": 9200,
+    "wageBill": 49000,
     "manager": "arthur-rowley-1921",
     "president": "arthur-bishop-1903"
   },
@@ -11595,7 +11595,7 @@
       "mike-ritchie-1944",
       "fred-towers-1945"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 8100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 8900 gbp is a placeholder (D30): generated; wage bill 46900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jack-joyce-1936": {
         "position": "full-back",
@@ -11751,8 +11751,8 @@
       }
     },
     "ground": "blundell-park",
-    "balance": 8100,
-    "wageBill": 28900,
+    "balance": 8900,
+    "wageBill": 46900,
     "manager": "tommy-mallett-1923",
     "president": "george-shankly-1910"
   },
@@ -11780,7 +11780,7 @@
       "johnny-matthews-1939",
       "chris-gates-1941"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Watford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 9400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Watford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 10300 gbp is a placeholder (D30): generated; wage bill 43400 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jack-huxford-1939": {
         "position": "full-back",
@@ -11926,8 +11926,8 @@
       }
     },
     "ground": "vicarage-road",
-    "balance": 9400,
-    "wageBill": 26700,
+    "balance": 10300,
+    "wageBill": 43400,
     "manager": "ken-furphy-1925",
     "president": "bill-waddington-1911"
   },
@@ -11955,7 +11955,7 @@
       "martin-sharples-1940",
       "cliff-parry-1938"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 9800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ECO65-ANCHOR: balance 10800 gbp is a placeholder (D30): generated; wage bill 49500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "bobby-venables-1944": {
         "position": "full-back",
@@ -12131,8 +12131,8 @@
       }
     },
     "ground": "peterborough-united-ground-1965",
-    "balance": 9800,
-    "wageBill": 30500,
+    "balance": 10800,
+    "wageBill": 49500,
     "manager": "gordon-clark-1911",
     "president": "roderick-whatmore-1900"
   },
@@ -12160,7 +12160,7 @@
       "john-else-1933",
       "gerry-armfield-1935"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 7600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ECO65-ANCHOR: balance 8500 gbp is a placeholder (D30): generated; wage bill 48200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "geoff-chivers-1940": {
         "position": "full-back",
@@ -12296,8 +12296,8 @@
       }
     },
     "ground": "oxford-united-ground-1965",
-    "balance": 7600,
-    "wageBill": 29600,
+    "balance": 8500,
+    "wageBill": 48200,
     "manager": "arthur-turner-1912",
     "president": "ernie-ainsley-1916"
   },
@@ -12325,7 +12325,7 @@
       "johnny-buxton-1934",
       "walter-hughes-1935"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 9300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 10300 gbp is a placeholder (D30): generated; wage bill 49000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "john-singleton-1938": {
         "position": "full-back",
@@ -12456,8 +12456,8 @@
       }
     },
     "ground": "goldstone-ground",
-    "balance": 9300,
-    "wageBill": 30200,
+    "balance": 10300,
+    "wageBill": 49000,
     "manager": "archie-macaulay-1917",
     "president": "andy-newman-1897"
   },
@@ -12485,7 +12485,7 @@
       "phil-barron-1942",
       "pat-whitefoot-1934"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 8700 gbp is a placeholder (D30): generated; wage bill 44900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "frank-jackson-1935": {
         "position": "full-back",
@@ -12606,8 +12606,8 @@
       }
     },
     "ground": "eastville-stadium-bristol",
-    "balance": 7800,
-    "wageBill": 27600,
+    "balance": 8700,
+    "wageBill": 44900,
     "manager": "bert-tann-1910",
     "president": "ted-barkas-1900"
   },
@@ -12635,7 +12635,7 @@
       "len-woosnam-1936",
       "keith-roberts-1941"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 9200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 10100 gbp is a placeholder (D30): generated; wage bill 45300 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "brian-harrington-1934": {
         "position": "full-back",
@@ -12766,8 +12766,8 @@
       }
     },
     "ground": "vetch-field",
-    "balance": 9200,
-    "wageBill": 27900,
+    "balance": 10100,
+    "wageBill": 45300,
     "manager": "glyn-davies-1924",
     "president": "louis-ballsom-1914"
   },
@@ -12795,7 +12795,7 @@
       "georges-finney-1938",
       "mick-knowles-1943"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 8400 gbp is a placeholder (D30): generated; wage bill 43600 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ken-thompson-1934": {
         "position": "full-back",
@@ -12956,8 +12956,8 @@
       }
     },
     "ground": "dean-court-bournemouth",
-    "balance": 7500,
-    "wageBill": 26800,
+    "balance": 8400,
+    "wageBill": 43600,
     "manager": "reg-flewin-1928",
     "president": "tommy-carey-1912"
   },
@@ -12985,7 +12985,7 @@
       "bobby-crowe-1939",
       "geoff-upton-1936"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 8800 gbp is a placeholder (D30): generated; wage bill 44100 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "johnny-lee-1945": {
         "position": "full-back",
@@ -13111,8 +13111,8 @@
       }
     },
     "ground": "field-mill-mansfield",
-    "balance": 7900,
-    "wageBill": 27100,
+    "balance": 8800,
+    "wageBill": 44100,
     "manager": "ernie-potts-1915",
     "president": "harold-barrington-1909"
   },
@@ -13140,7 +13140,7 @@
       "jimmy-noble-1940",
       "ray-eastham-1933"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 5800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 6400 gbp is a placeholder (D30): generated; wage bill 42200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "terry-greaves-1941": {
         "position": "full-back",
@@ -13311,8 +13311,8 @@
       }
     },
     "ground": "boundary-park",
-    "balance": 5800,
-    "wageBill": 25900,
+    "balance": 6400,
+    "wageBill": 42200,
     "manager": "gordon-hurst-1917",
     "president": "jack-shankly-1913"
   },
@@ -13340,7 +13340,7 @@
       "alan-nichols-1947",
       "bob-spraggon-1941"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 8100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 9000 gbp is a placeholder (D30): generated; wage bill 42200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ray-neale-1932": {
         "position": "full-back",
@@ -13516,8 +13516,8 @@
       }
     },
     "ground": "southend-stadium",
-    "balance": 8100,
-    "wageBill": 26000,
+    "balance": 9000,
+    "wageBill": 42200,
     "manager": "ted-fenton-1928",
     "president": "james-earle-1895"
   },
@@ -13545,7 +13545,7 @@
       "john-kettleborough-1932",
       "jeff-halom-1943"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 7900 gbp is a placeholder (D30): generated; wage bill 41900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "len-farmer-1937": {
         "position": "full-back",
@@ -13731,8 +13731,8 @@
       }
     },
     "ground": "st-james-park-exeter",
-    "balance": 7200,
-    "wageBill": 25700,
+    "balance": 7900,
+    "wageBill": 41900,
     "manager": "ellis-stuttard-1909",
     "president": "frank-phillips-1909"
   },
@@ -13760,7 +13760,7 @@
       "reg-dowd-1935",
       "rod-rimmer-1940"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 8700 gbp is a placeholder (D30): generated; wage bill 41100 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "laurie-parr-1935": {
         "position": "full-back",
@@ -13896,8 +13896,8 @@
       }
     },
     "ground": "griffin-park",
-    "balance": 7900,
-    "wageBill": 25300,
+    "balance": 8700,
+    "wageBill": 41100,
     "manager": "tommy-cavanagh-1923",
     "president": "francis-whatmore-1902"
   },
@@ -13925,7 +13925,7 @@
       "mike-saxton-1946",
       "duncan-mannion-1937"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_York_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 5400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_York_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 6100 gbp is a placeholder (D30): generated; wage bill 30900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "stan-gould-1943": {
         "position": "full-back",
@@ -14066,8 +14066,8 @@
       }
     },
     "ground": "bootham-crescent-york",
-    "balance": 5400,
-    "wageBill": 19000,
+    "balance": 6100,
+    "wageBill": 30900,
     "manager": "tom-lockie-1910",
     "president": "harry-keetley-1908"
   },
@@ -14095,7 +14095,7 @@
       "duncan-dobing-1934",
       "bert-baxter-1935"
     ],
-    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 8600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 9500 gbp is a placeholder (D30): generated; wage bill 47000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "les-robson-1946": {
         "position": "full-back",
@@ -14236,8 +14236,8 @@
       }
     },
     "ground": "belle-vue-doncaster",
-    "balance": 8600,
-    "wageBill": 28900,
+    "balance": 9500,
+    "wageBill": 47000,
     "manager": "bill-leivers-1914",
     "president": "david-webster-1896"
   },
@@ -14265,7 +14265,7 @@
       "kevin-parry-1936",
       "cliff-anderson-1935"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Darlington_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Darlington_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 8400 gbp is a placeholder (D30): generated; wage bill 47900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "steve-shaw-1943": {
         "position": "full-back",
@@ -14401,8 +14401,8 @@
       }
     },
     "ground": "feethams",
-    "balance": 7600,
-    "wageBill": 29500,
+    "balance": 8400,
+    "wageBill": 47900,
     "manager": "bert-cavanagh-1922",
     "president": "cyril-houghton-1908"
   },
@@ -14430,7 +14430,7 @@
       "mike-reynolds-1947",
       "john-widdowson-1944"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 8700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 9600 gbp is a placeholder (D30): generated; wage bill 45000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "barry-shilton-1947": {
         "position": "full-back",
@@ -14581,8 +14581,8 @@
       }
     },
     "ground": "plainmoor",
-    "balance": 8700,
-    "wageBill": 27700,
+    "balance": 9600,
+    "wageBill": 45000,
     "manager": "frank-ofarrell-1918",
     "president": "tommy-merrie-1905"
   },
@@ -14610,7 +14610,7 @@
       "roy-hore-1942",
       "geoff-thwaites-1945"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 8300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ECO65-ANCHOR: balance 9300 gbp is a placeholder (D30): generated; wage bill 48000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "jimmy-coddington-1932": {
         "position": "full-back",
@@ -14756,8 +14756,8 @@
       }
     },
     "ground": "colchester-united-ground-1965",
-    "balance": 8300,
-    "wageBill": 29500,
+    "balance": 9300,
+    "wageBill": 48000,
     "manager": "neil-franklin-1913",
     "president": "george-hagan-1917"
   },
@@ -14785,7 +14785,7 @@
       "tommy-lee-1944",
       "robert-furnell-1932"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 7900 gbp is a placeholder (D30): generated; wage bill 45000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "vic-doyle-1947": {
         "position": "full-back",
@@ -14931,8 +14931,8 @@
       }
     },
     "ground": "prenton-park",
-    "balance": 7100,
-    "wageBill": 27700,
+    "balance": 7900,
+    "wageBill": 45000,
     "manager": "dave-russell-1915",
     "president": "raich-rowley-1912"
   },
@@ -14960,7 +14960,7 @@
       "jack-hunter-1944",
       "jim-cram-1932"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 9000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 9900 gbp is a placeholder (D30): generated; wage bill 44200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "mike-mchale-1939": {
         "position": "full-back",
@@ -15096,8 +15096,8 @@
       }
     },
     "ground": "kenilworth-road",
-    "balance": 9000,
-    "wageBill": 27200,
+    "balance": 9900,
+    "wageBill": 44200,
     "manager": "george-martin-1923",
     "president": "don-ridding-1910"
   },
@@ -15125,7 +15125,7 @@
       "derek-hancock-1936",
       "ron-hall-1941"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 11100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 12100 gbp is a placeholder (D30): generated; wage bill 42000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "tommy-hancock-1938": {
         "position": "full-back",
@@ -15311,8 +15311,8 @@
       }
     },
     "ground": "sealand-road",
-    "balance": 11100,
-    "wageBill": 25800,
+    "balance": 12100,
+    "wageBill": 42000,
     "manager": "peter-hauser-1913",
     "president": "roy-jarvis-1905"
   },
@@ -15340,7 +15340,7 @@
       "ray-mannion-1936",
       "jack-kirkup-1932"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 10900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 12000 gbp is a placeholder (D30): generated; wage bill 42200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "kevin-knowles-1944": {
         "position": "full-back",
@@ -15516,8 +15516,8 @@
       }
     },
     "ground": "meadow-lane-1910",
-    "balance": 10900,
-    "wageBill": 26000,
+    "balance": 12000,
+    "wageBill": 42200,
     "manager": "eddie-lowe-1925-2",
     "president": "sidney-turner-1897"
   },
@@ -15545,7 +15545,7 @@
       "john-farrell-1947",
       "alan-lewis-1944"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Newport_County_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 4000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Newport_County_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 4600 gbp is a placeholder (D30): generated; wage bill 33400 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "colin-jones-1937": {
         "position": "full-back",
@@ -15721,8 +15721,8 @@
       }
     },
     "ground": "somerton-park",
-    "balance": 4000,
-    "wageBill": 20500,
+    "balance": 4600,
+    "wageBill": 33400,
     "manager": "billy-lucas-1922",
     "president": "tom-parry-1896"
   },
@@ -15750,7 +15750,7 @@
       "jimmy-else-1932",
       "larry-evans-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 7800 gbp is a placeholder (D30): generated; wage bill 41200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "danny-veall-1941": {
         "position": "full-back",
@@ -15936,8 +15936,8 @@
       }
     },
     "ground": "haig-avenue",
-    "balance": 7100,
-    "wageBill": 25300,
+    "balance": 7800,
+    "wageBill": 41200,
     "manager": "ray-buckingham-1922",
     "president": "john-hooper-1904"
   },
@@ -15965,7 +15965,7 @@
       "bill-glover-1947",
       "derek-vowden-1940"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Bradford_Park_Avenue_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: albert-broadbent-1934 left out here; both source rows print him for 1965-66 (mid-season move: Doncaster Rovers 1963-1966 then Bradford Park Avenue 1965-1967 on his article, no month printed); kept in the earlier squad, doncaster-rovers. ARG65-04: balance 10400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Bradford_Park_Avenue_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: albert-broadbent-1934 left out here; both source rows print him for 1965-66 (mid-season move: Doncaster Rovers 1963-1966 then Bradford Park Avenue 1965-1967 on his article, no month printed); kept in the earlier squad, doncaster-rovers. ECO65-ANCHOR: balance 11400 gbp is a placeholder (D30): generated; wage bill 40400 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "robert-vowden-1940": {
         "position": "full-back",
@@ -16151,8 +16151,8 @@
       }
     },
     "ground": "park-avenue-bradford",
-    "balance": 10400,
-    "wageBill": 24800,
+    "balance": 11400,
+    "wageBill": 40400,
     "manager": "jack-rowley-1914",
     "president": "jack-sloan-1903"
   },
@@ -16180,7 +16180,7 @@
       "don-edwards-1932",
       "fred-channon-1947"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 7200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 7900 gbp is a placeholder (D30): generated; wage bill 41800 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "arthur-jenkins-1945": {
         "position": "full-back",
@@ -16366,8 +16366,8 @@
       }
     },
     "ground": "holker-street",
-    "balance": 7200,
-    "wageBill": 25700,
+    "balance": 7900,
+    "wageBill": 41800,
     "manager": "don-mcevoy-1909",
     "president": "john-alcock-1901"
   },
@@ -16395,7 +16395,7 @@
       "brian-low-1946",
       "ray-punton-1938"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 4500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 5200 gbp is a placeholder (D30): generated; wage bill 32000 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "barry-taylor-1936": {
         "position": "full-back",
@@ -16581,8 +16581,8 @@
       }
     },
     "ground": "edgeley-park",
-    "balance": 4500,
-    "wageBill": 19700,
+    "balance": 5200,
+    "wageBill": 32000,
     "manager": "trevor-porteous-1911",
     "president": "george-lloyd-1905"
   },
@@ -16610,7 +16610,7 @@
       "graham-talbut-1941",
       "mike-harris-1938"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 3600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 4100 gbp is a placeholder (D30): generated; wage bill 31900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "peter-robson-1940": {
         "position": "full-back",
@@ -16746,8 +16746,8 @@
       }
     },
     "ground": "gresty-road",
-    "balance": 3600,
-    "wageBill": 19600,
+    "balance": 4100,
+    "wageBill": 31900,
     "manager": "ernie-tagg-1929",
     "president": "raich-potts-1911"
   },
@@ -16775,7 +16775,7 @@
       "ronald-branfoot-1947",
       "fred-furnell-1933"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Halifax_Town_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 5000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Halifax_Town_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 5600 gbp is a placeholder (D30): generated; wage bill 32400 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "ian-finney-1935": {
         "position": "full-back",
@@ -16946,8 +16946,8 @@
       }
     },
     "ground": "the-shay",
-    "balance": 5000,
-    "wageBill": 19900,
+    "balance": 5600,
+    "wageBill": 32400,
     "manager": "willie-watson-1928",
     "president": "johnny-nicholson-1913"
   },
@@ -16975,7 +16975,7 @@
       "mel-talbut-1944",
       "mike-houseman-1945"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 3700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 4300 gbp is a placeholder (D30): generated; wage bill 31200 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "denis-radford-1946": {
         "position": "full-back",
@@ -17161,8 +17161,8 @@
       }
     },
     "ground": "oakwell",
-    "balance": 3700,
-    "wageBill": 19200,
+    "balance": 4300,
+    "wageBill": 31200,
     "manager": "johnny-steele-1914",
     "president": "edwin-alcock-1902"
   },
@@ -17190,7 +17190,7 @@
       "alan-charlton-1937",
       "geoff-clayton-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 3500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 4100 gbp is a placeholder (D30): generated; wage bill 32600 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "john-callaghan-1943": {
         "position": "full-back",
@@ -17376,8 +17376,8 @@
       }
     },
     "ground": "recreation-ground-aldershot",
-    "balance": 3500,
-    "wageBill": 20000,
+    "balance": 4100,
+    "wageBill": 32600,
     "manager": "tommy-watson-1928",
     "president": "roy-cowen-1900"
   },
@@ -17405,7 +17405,7 @@
       "brian-peters-1942",
       "terry-barron-1945"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 6000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 6900 gbp is a placeholder (D30): generated; wage bill 33500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "trevor-widdowson-1944": {
         "position": "full-back",
@@ -17591,8 +17591,8 @@
       }
     },
     "ground": "victoria-ground-hartlepool",
-    "balance": 6000,
-    "wageBill": 20600,
+    "balance": 6900,
+    "wageBill": 33500,
     "manager": "geoff-twentyman-1910",
     "president": "bill-ainsley-1919"
   },
@@ -17620,7 +17620,7 @@
       "david-burkett-1942",
       "gordon-mitchinson-1947"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 5000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 5700 gbp is a placeholder (D30): generated; wage bill 32500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "colin-kerr-1947": {
         "position": "full-back",
@@ -17731,8 +17731,8 @@
       }
     },
     "ground": "old-recreation-ground-hanley",
-    "balance": 5000,
-    "wageBill": 20000,
+    "balance": 5700,
+    "wageBill": 32500,
     "manager": "jackie-mudie-1926",
     "president": "william-alford-1909"
   },
@@ -17760,7 +17760,7 @@
       "malcolm-radford-1945",
       "danny-reaney-1946"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Chesterfield_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 4300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Chesterfield_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 4900 gbp is a placeholder (D30): generated; wage bill 31500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "don-mannion-1934": {
         "position": "full-back",
@@ -17936,8 +17936,8 @@
       }
     },
     "ground": "saltergate",
-    "balance": 4300,
-    "wageBill": 19400,
+    "balance": 4900,
+    "wageBill": 31500,
     "manager": "tony-mcshane-1910",
     "president": "richard-mooney-1906"
   },
@@ -17965,7 +17965,7 @@
       "cecil-lea-1946",
       "terry-finnigan-1946"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 4400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 5000 gbp is a placeholder (D30): generated; wage bill 30900 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "terry-gauden-1940": {
         "position": "full-back",
@@ -18131,8 +18131,8 @@
       }
     },
     "ground": "spotland",
-    "balance": 4400,
-    "wageBill": 19000,
+    "balance": 5000,
+    "wageBill": 30900,
     "manager": "tony-collins-1920",
     "president": "bobby-kissock-1897"
   },
@@ -18160,7 +18160,7 @@
       "harry-chalmers-1935",
       "danny-tiler-1942"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 4500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 5200 gbp is a placeholder (D30): generated; wage bill 29500 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "robert-kinsey-1936": {
         "position": "full-back",
@@ -18311,8 +18311,8 @@
       }
     },
     "ground": "sincil-bank",
-    "balance": 4500,
-    "wageBill": 18100,
+    "balance": 5200,
+    "wageBill": 29500,
     "manager": "roy-chapman-1927",
     "president": "ian-shankly-1912"
   },
@@ -18340,7 +18340,7 @@
       "tony-dyson-1937",
       "gordon-miller-1932"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Bradford_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 4600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Bradford_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 5400 gbp is a placeholder (D30): generated; wage bill 30800 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "stan-stephenson-1945": {
         "position": "full-back",
@@ -18496,8 +18496,8 @@
       }
     },
     "ground": "valley-parade-bradford",
-    "balance": 4600,
-    "wageBill": 18900,
+    "balance": 5400,
+    "wageBill": 30800,
     "manager": "bill-harris-1917",
     "president": "george-lester-1896"
   },
@@ -18525,7 +18525,7 @@
       "john-gwyther-1945",
       "mike-jarvis-1941"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 3600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 4100 gbp is a placeholder (D30): generated; wage bill 27800 gbp is a placeholder (D30): generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "dilwyn-pring-1947": {
         "position": "full-back",
@@ -18691,8 +18691,8 @@
       }
     },
     "ground": "racecourse-ground-wrexham",
-    "balance": 3600,
-    "wageBill": 17100,
+    "balance": 4100,
+    "wageBill": 27800,
     "manager": "ken-barnes-1918",
     "president": "charlie-glover-1919"
   },

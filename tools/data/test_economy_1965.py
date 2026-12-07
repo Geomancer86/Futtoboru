@@ -108,13 +108,22 @@ def _by_league():
     return out
 
 
-def test_wage_per_player_within_tolerance_of_chester_earnings():
+# ECO65-ANCHOR (WS PM): Divisions 2-4 are priced per squad like the Everton-anchored Division 1, so their bill / 22 no longer
+# reads as Chester's per-man earnings (re-pinned old -> new mean bill: D2 36,795 -> 59,809, D3 30,446 -> 49,500, D4 22,921 ->
+# 37,279; per man over 22: +74% on Chester for each). What is checked instead is Chester's shape: Div 1 : Div 2 = 1.28
+# (2,000 / 1,560) and the D2 : D3 : D4 steps within TOL of Chester's (0.888, 0.771; the model keeps the old fit's 0.828, 0.623).
+# Context, not asserted: Chester's Fourth Division total wage bill 1963-66 (2.4m / 3 / 24 = 33.3k a club) vs the model's 37.3k.
+def test_wage_shape_follows_chester_earnings():
     by = _by_league()
-    for d in (2, 3, 4):  # ECO65-ANCHOR: Division 1 is centred on the Everton accounts (test below), no longer on Chester
-        anchor = _num(_pick("England", f"average annual earnings, all League players, Division {d}"))
-        rows = by[f"England Division {d}"]
-        model = sum(r["wageBill"] for r in rows) / len(rows) / eb.PAID_SQUAD
-        assert abs(model / anchor - 1) <= TOL, (d, model, anchor)
+    mean = {d: sum(r["wageBill"] for r in by[f"England Division {d}"]) / len(by[f"England Division {d}"]) for d in (1, 2, 3, 4)}
+    earn = {d: _num(_pick("England", f"average annual earnings, all League players, Division {d}")) for d in (1, 2, 3, 4)}
+    assert abs(mean[1] / mean[2] - earn[1] / earn[2]) <= 0.02, mean
+    for d in (3, 4):
+        assert abs((mean[d] / mean[2]) / (earn[d] / earn[2]) - 1) <= TOL, (d, mean)
+    assert mean[1] > mean[2] > mean[3] > mean[4]
+    for d in (2, 3, 4):
+        assert all("everton accounts" in r["wageBillSource"]["note"] and "1.28" in r["wageBillSource"]["note"]
+                   and r["wageBillSource"]["confidence"] == "placeholder" for r in by[f"England Division {d}"])
 
 
 # ECO65-ANCHOR (D79): Division 1 is centred on Everton's 1964-65 accounts (RP-31c, Liverpool Echo 6 Jul 1965): Everton's own
