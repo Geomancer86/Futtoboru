@@ -4,7 +4,6 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
 
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -46,10 +45,11 @@ public final class SeasonLaws {
         }
         int subs = era.getInt("rules.maxSubstitutes");
         out.add(subs <= 0 ? LanguageModLoader.getValue("laws_subs_none")
-                : LanguageModLoader.format("laws_subs_" + reason.toLowerCase(Locale.ROOT), Integer.toString(subs)));
+                : LanguageModLoader.format(substituteKey(reason), Integer.toString(subs)));
         out.add(LanguageModLoader.format("laws_points", Integer.toString(era.getInt("league.pointsWin")),
                 Integer.toString(era.getInt("league.pointsDraw")),
-                LanguageModLoader.getValue("laws_tiebreak_" + era.getString("league.tieBreak").toLowerCase(Locale.ROOT))));
+                LanguageModLoader.getValue(era.getString("league.tieBreak").endsWith("DIFFERENCE")
+                        ? "laws_tiebreak_goal_difference" : "laws_tiebreak_goal_average")));
         out.add(LanguageModLoader.format("laws_offside", Integer.toString(era.getInt("rules.offsideOpponents"))));
         int wage = era.getInt("league.maxWagePerWeek");
         out.add(wage > 0 ? LanguageModLoader.format("laws_wage_cap", Integer.toString(wage))
@@ -63,6 +63,17 @@ public final class SeasonLaws {
             out.add(LanguageModLoader.getValue("laws_cup_final_two_legs"));
         }
         return out;
+    }
+
+    private static String substituteKey(String reason) {
+        switch (reason) {
+        case "GOALKEEPER_INJURY":
+            return "laws_subs_goalkeeper_injury";
+        case "ANY":
+            return "laws_subs_any";
+        default:
+            return "laws_subs_injury";
+        }
     }
 
     /** "1965-66" for the season a date opens. */
