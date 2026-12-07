@@ -127,6 +127,9 @@ public final class TacticEra {
         List<com.rndmodgames.futtoboru.data.TeamShape> out = new ArrayList<>();
         for (com.rndmodgames.futtoboru.data.TeamShape shape : com.rndmodgames.futtoboru.data.TeamShape.values()) {
             Step step = catalogue.shapeStep(shape);
+            if (shape != current && shape.modern() && step == null) {
+                continue; // TAC65-02: a modern shape is offered only once the catalogue gates it (TAC65-03)
+            }
             if (shape == current || step == null || setting == null
                     || checkStep(setting, step.id(), step, season, anachronism).allowed()) {
                 out.add(shape);
@@ -144,7 +147,10 @@ public final class TacticEra {
         TacticCatalogue catalogue = TacticCatalogue.loadDefault();
         Setting setting = catalogue.setting(TacticCatalogue.SHAPE);
         Step step = shape == null ? null : catalogue.shapeStep(shape);
-        if (step == null || setting == null || checkStep(setting, step.id(), step, season, anachronism).allowed()) {
+        // TAC65-02: a modern shape the catalogue does not gate yet plays the default step's shape (until TAC65-03)
+        boolean ungated = step == null && shape != null && shape.modern() && setting != null;
+        if (!ungated && (step == null || setting == null
+                || checkStep(setting, step.id(), step, season, anachronism).allowed())) {
             return shape;
         }
         Step def = setting.defaultStep();

@@ -418,7 +418,7 @@ public class TeamSheetEditor extends VisTable {
             }
         }
         rest.sort(Comparator.comparing((Player p) -> p.getPosition() == null ? Integer.MAX_VALUE
-                : p.getPosition().ordinal()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
+                : p.getPosition().displayOrder()).thenComparing(TeamSheetEditor::name).thenComparing(Player::getId));
         VisTable restRows = new VisTable(true);
         for (Player p : rest) {
             restRows.add(com.rndmodgames.futtoboru.ui.FillerMark.beside( // FILLER-MARK
