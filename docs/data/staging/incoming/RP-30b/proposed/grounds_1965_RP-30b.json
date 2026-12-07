@@ -1,0 +1,456 @@
+{
+  "_comment": "RP-30b: 1965 ground facts from stadium articles for clubs RP-30 did not cover. capacity only where a 1960-1969 year is printed (capacityYear; a later-1960s year is noted). The 1966 World Cup venue pages (and Villa Park, Hillsborough, Ayresome Park) print no per-ground 1966 capacity. floodlightsFrom as printed.",
+  "rows": [
+    {
+      "club": "ardwick",
+      "ground": "maine-road",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "84569 on 3 March 1934 (FA Cup 6th round v Stoke City)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maine_Road"
+      ],
+      "note": "No 1960s capacity printed (1963: benches installed at Platt Lane end). Floodlights: installed 1953 (year only). Club id ardwick = Manchester City.",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "bristol-city",
+      "ground": "ashton-gate",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "43335 on 16 February 1935 (v Preston North End)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+      ],
+      "note": "No 1960s capacity; 26,462 is a modern figure. Floodlights not mentioned.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "hull-city",
+      "ground": "boothferry-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "55019 on 26 February 1949 (FA Cup v Manchester United)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boothferry_Park"
+      ],
+      "note": "No capacity dated to the 1960s (15,160 'at close' is undated). Floodlights: new lights first used 1964. South Stand built 1965 (no capacity printed).",
+      "floodlightsFrom": 1964
+    },
+    {
+      "club": "huddersfield-town",
+      "ground": "leeds-road",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "67037 on 27 February 1932 (FA Cup 6th round v Arsenal)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leeds_Road"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "millwall-athletic",
+      "ground": "the-den-1910",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "48672 v Derby County in 1937",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Old_Den"
+      ],
+      "note": "Capacity 22,000 / 4,536 seated printed with no year (not used). Floodlights: opened 5 October 1953 v Manchester United.",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "rotherham-united",
+      "ground": "millmoor",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "25170 on 13 December 1952 (v Sheffield United)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Millmoor"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "derby-county",
+      "ground": "baseball-ground-derby",
+      "capacity": 42000,
+      "capacityYear": 1969,
+      "recordAttendance": "41826 v Tottenham Hotspur in 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baseball_Ground"
+      ],
+      "note": "Infobox: '42,000 (highest capacity, 1969-1980)', so the figure is dated from 1969, not 1965. No floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "crystal-palace",
+      "ground": "selhurst-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "51482 in 1979 (v Burnley)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Selhurst_Park"
+      ],
+      "note": "No whole-ground 1960s capacity (Arthur Wait Stand, opened 1969, holds 9,574: stand figure). Floodlights: 'In 1953, the stadium's first floodlights were installed'.",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "small-heath",
+      "ground": "st-andrews-birmingham",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "66844 or 67341 on 11 February 1939 (FA Cup 5th round v Everton)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+      ],
+      "note": "No 1960s capacity (a 1960 rugby crowd of about 17,000 is attendance). Floodlights officially switched on October 1956 v Borussia Dortmund. Club id small-heath = Birmingham City.",
+      "floodlightsFrom": 1956
+    },
+    {
+      "club": "norwich-city",
+      "ground": "carrow-road",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "43984 on 30 March 1963 (FA Cup 6th round v Leicester City)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carrow_Road"
+      ],
+      "note": "No 1960s capacity (figures printed for 1935, 1971, 1979 only). Floodlights erected 1956.",
+      "floodlightsFrom": 1956
+    },
+    {
+      "club": "portsmouth",
+      "ground": "fratton-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "51385 on 26 February 1949 (FA Cup quarter-final v Derby County)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fratton_Park"
+      ],
+      "note": "No 1960s capacity. Floodlights: 22 February 1956, first Football League First Division match under floodlights (v Newcastle United).",
+      "floodlightsFrom": 1956
+    },
+    {
+      "club": "preston-north-end",
+      "ground": "deepdale",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "42684 on 23 April 1938 (v Arsenal, record league attendance)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "charlton-athletic",
+      "ground": "the-valley-charlton",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "75031 on 12 February 1938 (v Aston Villa)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Valley_(London)"
+      ],
+      "note": "No 1960s capacity (stand figures are modern); floodlights not mentioned.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "plymouth-argyle",
+      "ground": "home-park-plymouth",
+      "capacity": 40000,
+      "capacityYear": 1969,
+      "recordAttendance": "43596 on 10 October 1936 (v Aston Villa); infobox prints 43587",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Park"
+      ],
+      "note": "Printed: seats behind the Mayflower Terrace 'took the seating capacity to 4,100 and the overall capacity to 40,000' (season 1969-70 per the page), hence capacityYear 1969, after 1965. Floodlights installed October 1953.",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "ipswich-town",
+      "ground": "portman-road",
+      "capacity": 31500,
+      "capacityYear": 1963,
+      "recordAttendance": "38010 on 8 March 1975 (FA Cup 6th round v Leeds United)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portman_Road"
+      ],
+      "note": "'an increase in capacity to 31,500 by 1963'. First floodlit match: friendly v Arsenal, February 1960.",
+      "floodlightsFrom": 1960
+    },
+    {
+      "club": "bolton-wanderers",
+      "ground": "burnden-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "69912 on 18 February 1933",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burnden_Park"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "queens-park-rangers",
+      "ground": "loftus-road",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "35353 (including standing) on 27 April 1974 (v Leeds United)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Loftus_Road"
+      ],
+      "note": "No 1960s capacity. Floodlights: 'On 5 October 1953 floodlights were used at Loftus Road for the first time'.",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "carlisle-united",
+      "ground": "brunton-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "27603 on 7 February 1970 (v Middlesbrough)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brunton_Park"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "cardiff-city",
+      "ground": "ninian-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "62634 on 17 October 1959 (Wales v England)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ninian_Park"
+      ],
+      "note": "No 1960s capacity (46,000 reduced to 10,000 in 1977 is not 1960s). Floodlights added for the first time in 1960.",
+      "floodlightsFrom": 1960
+    },
+    {
+      "club": "swansea-town",
+      "ground": "vetch-field",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "32796 on 17 February 1968 (FA Cup 4th round v Arsenal)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vetch_Field"
+      ],
+      "note": "No 1960s capacity. First floodlit match: friendly v Hibernian in 1960-61 (year inferred as 1961 from the season).",
+      "floodlightsFrom": 1961
+    },
+    {
+      "club": "luton-town",
+      "ground": "kenilworth-road",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "30069 on 4 March 1959 (FA Cup 6th round replay v Blackpool)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kenilworth_Road"
+      ],
+      "note": "No 1960s capacity. Floodlights first used 7 October 1953 (friendly v Fenerbahce).",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "watford",
+      "ground": "vicarage-road",
+      "capacity": null,
+      "capacityYear": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vicarage_Road"
+      ],
+      "note": "No 1960s capacity. First game under floodlights played in 1953. No record attendance printed.",
+      "floodlightsFrom": 1953
+    },
+    {
+      "club": "brighton-and-hove-albion",
+      "ground": "goldstone-ground",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "36747 on 27 December 1958 (v Fulham)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goldstone_Ground"
+      ],
+      "note": "No capacity dated to the 1960s (18,203 'at closure'). Floodlights first installed 1961.",
+      "floodlightsFrom": 1961
+    },
+    {
+      "club": "bury",
+      "ground": "gigg-lane",
+      "capacity": 35000,
+      "capacityYear": 1960,
+      "recordAttendance": "35000 at an FA Cup tie on 9 January 1960 (v Bolton Wanderers)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gigg_Lane"
+      ],
+      "note": "Printed: the club 'raised the capacity to 35,000' with extra crush barriers before the 9 January 1960 FA Cup tie. Floodlight text prints only 5 November 1889 (friendly v Heywood Central), not a permanent installation, so floodlightsFrom left null.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "oldham-athletic",
+      "ground": "boundary-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "47671 in 1930 (FA Cup v Sheffield Wednesday)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boundary_Park"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "bradford-city",
+      "ground": "valley-parade-bradford",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "39146 on 11 March 1911 (FA Cup v Burnley)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valley_Parade"
+      ],
+      "note": "No 1960s capacity. Floodlights first used 20 December 1954 v Hull City.",
+      "floodlightsFrom": 1954
+    },
+    {
+      "club": "lincoln-city",
+      "ground": "sincil-bank",
+      "capacity": null,
+      "capacityYear": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sincil_Bank"
+      ],
+      "note": "No 1960s capacity (11,400 is modern); no floodlight date or football record printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "clyde",
+      "ground": "shawfield-stadium",
+      "capacity": null,
+      "capacityYear": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shawfield_Stadium"
+      ],
+      "note": "No 1960s capacity, floodlight date or official record printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "ayr-united",
+      "ground": "somerset-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "25225 on 13 September 1969 (v Rangers)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Somerset_Park"
+      ],
+      "note": "No 1960s capacity. Floodlights officially opened 18 November 1970 (after 1965); first floodlit game a Second XI match v Partick Thistle, undated.",
+      "floodlightsFrom": 1970
+    },
+    {
+      "club": "st-johnstone",
+      "ground": "muirton-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "29972 on 10 February 1951 (v Dundee)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muirton_Park"
+      ],
+      "note": "No 1960s capacity. Floodlights first used 28 November 1964 (v Hearts).",
+      "floodlightsFrom": 1964
+    },
+    {
+      "club": "greenock-morton",
+      "ground": "cappielow",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "23500 in 1922 (v Celtic)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cappielow"
+      ],
+      "note": "No 1960s capacity. Floodlights first used November 1958 (friendly v Third Lanark).",
+      "floodlightsFrom": 1958
+    },
+    {
+      "club": "hamilton-academical",
+      "ground": "douglas-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "28690 v Hearts in 1937",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Douglas_Park"
+      ],
+      "note": "No 1960s capacity or floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "raith-rovers",
+      "ground": "starks-park",
+      "capacity": null,
+      "capacityYear": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Starks_Park"
+      ],
+      "note": "Capacities printed (8,867 / 10,700 / 8,473 / 11,198) have no 1960s year. Floodlight match v Aston Villa undated.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "queen-of-the-south",
+      "ground": "palmerston-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "26552 on 23 February 1952 (Scottish Cup v Hearts)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Palmerston_Park"
+      ],
+      "note": "No capacity; main stand built 1965 (1,185 seats, stand figure). Floodlights first used October 1958 v Preston North End.",
+      "floodlightsFrom": 1958
+    },
+    {
+      "club": "third-lanark",
+      "ground": "cathkin-park-old",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "51518 (infobox, undated)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cathkin_Park"
+      ],
+      "note": "Infobox capacity 50,000 has no year (not used). No floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "arbroath",
+      "ground": "gayfield-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "13510 on 23 February 1952 (v Rangers)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gayfield_Park"
+      ],
+      "note": "Capacity 6,600 undated (not used). Floodlights first installed 1955.",
+      "floodlightsFrom": 1955
+    },
+    {
+      "club": "falkirk",
+      "ground": "brockville-park",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "23100 on 21 February 1953 (v Celtic)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brockville_Park"
+      ],
+      "note": "Capacity '7,500 - 8,000' has no year (not used). No floodlight date printed.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "partick-thistle",
+      "ground": "firhill-stadium",
+      "capacity": null,
+      "capacityYear": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firhill_Stadium"
+      ],
+      "note": "No 1960s capacity. Floodlights first used in a friendly v Tottenham Hotspur in November 1955. Printed record attendances date from 1922 and 1928.",
+      "floodlightsFrom": 1955
+    }
+  ]
+}
