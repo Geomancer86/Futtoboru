@@ -147,6 +147,8 @@ public class NewCareerScreen implements Screen {
     private Label regenWhy;
     /** RG-11: the archive boxes of the World step, by archive id */
     private final java.util.Map<String, VisCheckBox> regenArchiveBoxes = new java.util.LinkedHashMap<>();
+    private ShellChoice youthChoice; // RG-19
+    private Label youthWhy;
     private ShellChoice hypeChoice; // RG-7b
     private Label hypeWhy;
     /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
@@ -824,6 +826,17 @@ public class NewCareerScreen implements Screen {
             shareWidth(content.add(archivesHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
                     .row();
         }
+        // RG-19 (REGENS section 12): the youth dates, placeholder dates by default (Q-P5-5)
+        content.add(caption("rg19_youth_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        youthChoice = skin.segmented(new String[] { text("rg19_youth_placeholder"), text("rg19_youth_sourced") },
+                choices.youthSourcedOnly() ? 1 : 0, index -> pickYouthDates(index == 1));
+        youthChoice.setName("youth-dates-choice");
+        youthChoice.setDisabled(!choices.regens());
+        content.add(youthChoice).left().row();
+        youthWhy = new WrapLabel(text("rg19_youth_why"), skin.smallDimStyle);
+        youthWhy.setName("youth-dates-why");
+        youthWhy.setWrap(true);
+        shareWidth(content.add(youthWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // RG-7b (REGENS section 7): press hype, On by default
         content.add(caption("hype_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
         hypeChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.hype() ? 0 : 1,
@@ -1459,6 +1472,14 @@ public class NewCareerScreen implements Screen {
         showRegens();
     }
 
+    /** RG-19: only sourced youth dates (true) or placeholder dates too (false, the default) */
+    void pickYouthDates(boolean sourcedOnly) {
+        choices.youthSourcedOnly(sourcedOnly);
+        if (youthChoice != null) {
+            youthChoice.select(sourcedOnly ? 1 : 0);
+        }
+    }
+
     /** RG-7b: press hype on or off for the new world */
     void pickHype(boolean on) {
         choices.hype(on);
@@ -1494,6 +1515,9 @@ public class NewCareerScreen implements Screen {
         }
         if (regenShareChoice != null) {
             regenShareChoice.select(choices.regenShare().ordinal());
+        }
+        if (youthChoice != null) {
+            youthChoice.setDisabled(!choices.regens()); // RG-19: greyed while regens are off
         }
         if (regenWhy != null) {
             regenWhy.setText(regenWhyText());

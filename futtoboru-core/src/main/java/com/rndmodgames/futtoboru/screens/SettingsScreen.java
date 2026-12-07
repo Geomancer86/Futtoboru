@@ -723,6 +723,9 @@ public class SettingsScreen implements Screen {
         } else if (WorldOptions.regenShare(current).nonDefault()) {
             worldRow(pane, text("regen_share"), text(WorldOptions.regenShare(current).labelKey()), help);
         }
+        if (WorldOptions.regens(current) && WorldOptions.youthSourcedOnly(current)) { // RG-19
+            worldRow(pane, text("rg19_youth_title"), text("rg19_youth_sourced"), help);
+        }
         if (WorldOptions.regens(current) && !WorldOptions.regenArchives(current).isEmpty()) { // RG-11
             worldRow(pane, text("regen_archives"), String.join(", ", WorldOptions.regenArchives(current)), help);
         }

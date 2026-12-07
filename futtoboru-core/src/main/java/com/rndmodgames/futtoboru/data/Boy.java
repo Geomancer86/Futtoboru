@@ -36,6 +36,17 @@ public class Boy implements Serializable {
      */
     private double schoolmasterBonus;
 
+    /** RG-19: true when the date his region's intake opened on is a placeholder, not sourced (false in older saves) */
+    private boolean placeholderDate;
+
+    public boolean isPlaceholderDate() {
+        return placeholderDate;
+    }
+
+    public void setPlaceholderDate(boolean placeholderDate) {
+        this.placeholderDate = placeholderDate;
+    }
+
     /** the save codec (libGDX Json) builds it empty */
     public Boy() {
     }

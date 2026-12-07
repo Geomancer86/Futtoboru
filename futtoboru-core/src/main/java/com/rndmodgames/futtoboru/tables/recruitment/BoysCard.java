@@ -36,6 +36,7 @@ public final class BoysCard {
     public static final String ROOT = "rg16-boys";
     public static final String EMPTY = "rg16-empty";
     public static final String ROW = "rg16-boy";
+    public static final String DATE_NOTE = "rg19-date-note";
     public static final String EYE_BUTTON = "rg16-eye";
     public static final String LETTER_BUTTON = "rg16-letter";
     public static final String LEAVE_BUTTON = "rg16-leave";
@@ -81,6 +82,13 @@ public final class BoysCard {
                 + b.getPlayer().getPerson().getLastname(), b.getAge(), area(b.getHomeArea()), position));
         who.setWrap(true);
         row.add(who).left().colspan(2).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+
+        if (b.isPlaceholderDate()) {
+            VisLabel note = new WrapLabel(text("rg19_date_not_sourced"));
+            note.setName(DATE_NOTE);
+            note.setColor(UiTheme.color("text.muted"));
+            row.add(note).left().colspan(2).row();
+        }
 
         Perception.Range promise = BoyWatch.promise(save, club, b, root);
         VisTable view = new VisTable(true);
