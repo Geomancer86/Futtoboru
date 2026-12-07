@@ -729,7 +729,8 @@ public class FuttoboruGameEngine {
         // no bench named: the rule still shows, with nobody to send on (the panel's "why" line)
         com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Rule rule =
                 com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.rule(
-                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition());
+                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition(),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(f.home()));
         return rule.allows() ? new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval(rule, 0,
                 java.util.Set.of(), java.util.Set.of(),
                 rule.reason() == com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.GOALKEEPER_INJURY)

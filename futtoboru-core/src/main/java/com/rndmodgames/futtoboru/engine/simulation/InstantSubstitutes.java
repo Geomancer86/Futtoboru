@@ -106,12 +106,18 @@ public final class InstantSubstitutes {
 
     /** The fixture's scoped era read (its date and competition, ER65-01). */
     static Rule rule(MatchFixture fixture) {
-        return rule(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition());
+        return rule(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition(),
+                EraRules.countryOf(fixture.home())); // POL-01: a friendly reads the home club's era default
     }
 
     /** SUB-04: the rule of a day for a competition data id (null: a friendly), the scoped era read (ER65-01). */
     public static Rule rule(java.time.LocalDate date, String competition) {
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.at(date, null, competition);
+        return rule(date, competition, null);
+    }
+
+    /** POL-01: as {@link #rule(java.time.LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static Rule rule(java.time.LocalDate date, String competition, String homeCountry) {
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.matchAt(date, competition, homeCountry);
         return new Rule(PostwarRules.substituteReason(r), PostwarRules.maxSubstitutes(r));
     }
 

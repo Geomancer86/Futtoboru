@@ -136,6 +136,31 @@ public final class EraRules {
                 id -> competitionScope(id)[0]), competition, day);
     }
 
+    /**
+     * POL-01: every parameter on {@code date} for one match. A match of a competition reads that competition's own
+     * scope ({@link #at(LocalDate, String)}); a friendly (null competition) reads the era default of
+     * {@code homeCountry}, the home club's country (null: none), never a competition-only rule such as the League's
+     * substitute rule. Both engines read matches through this scope.
+     */
+    public static EraProfile.Resolved matchAt(LocalDate date, String competition, String homeCountry) {
+        if (competition != null) {
+            return at(date, competition);
+        }
+        EraProfile p = profile();
+        return p.friendly(date == null ? p.baselineDate() : date, homeCountry);
+    }
+
+    /** POL-01: the club's country data id for a friendly's scope (null when unknown). */
+    public static String countryOf(com.rndmodgames.futtoboru.data.Club club) {
+        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+    }
+
+    /** POL-01: the country data id of {@code match}'s home club in {@code save} (null when unknown). */
+    public static String homeCountryOf(SaveGame save, com.rndmodgames.futtoboru.data.Match match) {
+        Long id = match != null ? match.getHomeClubId() : null;
+        return id == null || save == null ? null : countryOf(save.getClubById(id));
+    }
+
     /** ER65-01: the competition's {@code country} and {@code family} from the loaded data, else the shipped core. */
     public static String[] competitionScope(String competition) {
         if (competition == null) {
@@ -214,6 +239,17 @@ public final class EraRules {
      */
     public static boolean goalNets(LocalDate date, String competition) {
         return at(date, competition).getBoolean("rules.goalNets");
+    }
+
+    /** POL-01: as {@link #goalNets(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static boolean goalNets(LocalDate date, String competition, String homeCountry) {
+        return matchAt(date, competition, homeCountry).getBoolean("rules.goalNets");
+    }
+
+    /** POL-01: as {@link #refereeOnField(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static boolean refereeOnField(LocalDate date, String competition, String homeCountry) {
+        return date != null
+                && !"UMPIRES_AND_REFEREE".equals(matchAt(date, competition, homeCountry).getString("rules.officials"));
     }
 
     /**

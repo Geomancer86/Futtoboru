@@ -133,6 +133,19 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      */
     static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
             String competition) {
+        return scopedEra(date, competition, null);
+    }
+
+    /**
+     * POL-01: as {@link #scopedEra(java.time.LocalDate, String)}; a friendly (null competition) reads the era default
+     * of {@code homeCountry} (the home club's), never a competition-only rule: the same scope as the instant result's
+     * {@code EraRules.matchAt}.
+     */
+    static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
+            String competition, String homeCountry) {
+        if (competition == null) {
+            return era().friendly(date, homeCountry);
+        }
         String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
         // CONT-12: the competition's own rule block (no substitutes in UEFA cups 1965-66) holds over the events
         return com.rndmodgames.futtoboru.engine.era.CompetitionRules.apply(
@@ -166,7 +179,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
         // ER65-01: the Laws, ball and kit for the fixture's country and competition (scoped read)
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition());
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home()));
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,
@@ -396,7 +410,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
             date = java.time.LocalDate.of(1888, 7, 1);
         }
-        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition()), p.lengthYd(),
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())), p.lengthYd(),
                 p.widthYd());
     }
 

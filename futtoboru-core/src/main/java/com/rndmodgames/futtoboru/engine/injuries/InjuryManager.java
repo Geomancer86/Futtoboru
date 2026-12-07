@@ -237,7 +237,8 @@ public final class InjuryManager {
         }
         java.time.LocalDate date = day != null ? day.toLocalDate() : null;
         boolean allowed = com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes
-                .rule(date, com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match)).allows();
+                .rule(date, com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.homeCountryOf(game, match)).allows();
         return LanguageModLoader.getValue(allowed ? "msg_injury_sub_none" : "msg_injury_no_substitutes");
     }
 

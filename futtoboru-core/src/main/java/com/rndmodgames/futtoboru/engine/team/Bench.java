@@ -45,7 +45,8 @@ public final class Bench {
     public static EraProfile.Resolved rules(Match match, SaveGame game) {
         LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
                 : game != null ? game.getGameDate() : null;
-        return EraRules.at(when != null ? when.toLocalDate() : null, null, EraRules.competitionOf(game, match));
+        return EraRules.matchAt(when != null ? when.toLocalDate() : null, EraRules.competitionOf(game, match),
+                EraRules.homeCountryOf(game, match)); // POL-01: a friendly reads the home club's era default
     }
 
     /** Men named on the bench for {@code match}: {@code rules.substitutesNamed} of its era read (0 before 1965). */

@@ -124,7 +124,8 @@ public final class MatchOfficials {
         Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
         Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
         boolean linesmen = match.getMatchDateTime() != null
-                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match));
+                && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match),
+                        EraRules.countryOf(home)); // POL-01: a friendly reads the home club's default
         return recorded(new Crew(referee, homeUmpire, awayUmpire, linesmen), match.getOfficials());
     }
 
