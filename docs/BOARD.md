@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-BUILD-ATOMIC (build_start_pack builds into temp, swaps on success) / REBUILD65 (season-1965-66 from current staging) (research PM slots); SND-07 (crowd playback, WS) | WORKSTATION | `ws/FIX-BUILD-ATOMIC`, `ws/REBUILD65`, `ws/SND-07` | 2026-12-07 |
 | SND-05 (match sound wiring in MatchWatchView, on SND-09/10/06/04b) | WORKSTATION | `ws/SND-05` | 2026-12-07 |
 | LC65-SF (League Cup semi-final legs on separate days) / CONT-SRC (UEFA 1965 subs rule + Fairs/Mitropa organisers, sourced) (research PM slots) | WORKSTATION | `ws/LC65-SF`, `ws/CONT-SRC` | 2026-12-07 |
 | SND-11 (instant-result ticker sounds, on SND-08/06/10) | WORKSTATION | `ws/SND-11` | 2026-12-07 |
