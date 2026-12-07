@@ -54,6 +54,9 @@ public final class WorldOptions {
     /** RG-7: the {@link RegenShare} id when not the default (Some); absent = Some */
     public static final String REGEN_SHARE = "regenShare";
 
+    /** RG-19: "sourced" when only sourced youth dates count; absent = placeholder dates on (Q-P5-5) */
+    public static final String YOUTH_DATES = "youthDates";
+
     /** RG-11: the regen archives the career opted into, ids comma-separated in order; absent = none (REGENS Q3) */
     public static final String REGEN_ARCHIVES = "regenArchives";
 
@@ -331,6 +334,23 @@ public final class WorldOptions {
         return out;
     }
 
+    /** RG-19: writes the youth dates option (placeholder dates on, the default, leaves no mark). */
+    public static void recordYouthDates(SaveGame game, boolean sourcedOnly) {
+        if (game == null) {
+            return;
+        }
+        if (sourcedOnly) {
+            game.getWorld().put(YOUTH_DATES, "sourced");
+        } else {
+            game.getWorld().remove(YOUTH_DATES);
+        }
+    }
+
+    /** RG-19: true when only sourced youth dates count (a null game or an older save: placeholder dates on). */
+    public static boolean youthSourcedOnly(SaveGame game) {
+        return game != null && game.getWorld() != null && "sourced".equals(game.getWorld().get(YOUTH_DATES));
+    }
+
     /** RG-7: writes the regen options of a new career (on and Some, the defaults, leave no mark). */
     public static void recordRegens(SaveGame game, boolean on, RegenShare share) {
         if (game == null) {
@@ -481,6 +501,9 @@ public final class WorldOptions {
         }
         if (regenShare(game).nonDefault()) {
             out.put(REGEN_SHARE, regenShare(game).id());
+        }
+        if (youthSourcedOnly(game)) {
+            out.put(YOUTH_DATES, "sourced");
         }
         if (!regenArchives(game).isEmpty()) {
             out.put(REGEN_ARCHIVES, String.join(",", regenArchives(game)));

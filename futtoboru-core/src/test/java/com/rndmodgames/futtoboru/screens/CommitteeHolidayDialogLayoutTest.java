@@ -93,6 +93,10 @@ class CommitteeHolidayDialogLayoutTest {
                 assertTrue(dialog.getWidth() <= stage.getWidth() + 1, "fits the width at " + size[0]);
                 assertTrue(dialog.getHeight() <= stage.getHeight() + 1, "fits the height at " + size[1]);
                 for (CommitteeHoliday.Until u : CommitteeHoliday.Until.values()) {
+                    if (u == CommitteeHoliday.Until.MILESTONE) {
+                        assertNull(dialog.findActor(CommitteeHolidayDialog.CHOICE + u.name()), "no milestone, no jump");
+                        continue;
+                    }
                     VisRadioButton b = dialog.findActor(CommitteeHolidayDialog.CHOICE + u.name());
                     assertNotNull(b, u.name());
                     assertFalse(b.getText().toString().contains("holiday_"), "a text, not a key: " + b.getText());
@@ -134,6 +138,46 @@ class CommitteeHolidayDialogLayoutTest {
             assertEquals(LocalDate.of(1889, 1, 5), got.get());
         } finally {
             stage.dispose();
+        }
+    }
+
+    /**
+     * ARG-PLAY-8 (D71 Q5): with a milestone (the founding of the 1891 league in an Argentina 1890 start) the jump ahead
+     * is a fourth choice, ticked first, its line naming the league and the day; it fits at 1280x720 and 960x540 and
+     * Hand over gives the milestone's day.
+     */
+    @Test
+    void theJumpAheadToTheNextMilestoneIsOfferedFirstAndFits() {
+        LocalDate today = LocalDate.of(1890, 1, 1);
+        com.rndmodgames.futtoboru.engine.holiday.Milestones.Milestone m =
+                new com.rndmodgames.futtoboru.engine.holiday.Milestones.Milestone(LocalDate.of(1891, 3, 7),
+                        com.rndmodgames.futtoboru.engine.holiday.Milestones.Kind.LEAGUE_FOUNDED,
+                        "Argentine Association Football League");
+        for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+            Stage stage = stageOf(size);
+            try {
+                AtomicReference<CommitteeHoliday.Until> kind = new AtomicReference<>();
+                AtomicReference<LocalDate> day = new AtomicReference<>();
+                CommitteeHolidayDialog dialog = new CommitteeHolidayDialog(today, m, (u, d) -> {
+                    kind.set(u);
+                    day.set(d);
+                });
+                dialog.show(stage);
+                stage.act(0f);
+                assertTrue(dialog.getWidth() <= stage.getWidth() + 1, "fits the width at " + size[0]);
+                assertTrue(dialog.getHeight() <= stage.getHeight() + 1, "fits the height at " + size[1]);
+                VisRadioButton jump = dialog.findActor(CommitteeHolidayDialog.CHOICE + "MILESTONE");
+                assertNotNull(jump, "the jump ahead is offered");
+                assertTrue(jump.isChecked(), "and ticked first");
+                String text = jump.getText().toString();
+                assertFalse(text.contains("holiday_"), "a text, not a key: " + text);
+                assertTrue(text.contains("Argentine Association Football League") && text.contains("1891"), text);
+                dialog.findActor(CommitteeHolidayDialog.START).fire(new ChangeListener.ChangeEvent());
+                assertEquals(CommitteeHoliday.Until.MILESTONE, kind.get());
+                assertEquals(LocalDate.of(1891, 3, 7), day.get());
+            } finally {
+                stage.dispose();
+            }
         }
     }
 

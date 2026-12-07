@@ -377,6 +377,9 @@ final class MonthView {
             return text("calendar_deadline_retained_closes");
         case TRANSFER_DEADLINE:
             return text("pol05_chip");
+        case TRIAL_MATCH: // TS-02a
+            return entry.played() ? FriendlyArranger.fill(text("trialmatch_calendar_played"), entry.own(), entry.other())
+                    : text("trialmatch_calendar");
         case DRAW:
             return FriendlyArranger.fill(text("calendar_deadline_draw"), entry.opponent() != null ? entry.opponent() : "");
         case REPLY_DUE:
@@ -447,6 +450,8 @@ final class MonthView {
             return "calendar_kind_county_cup";
         case TEST_MATCH:
             return "calendar_kind_test_match";
+        case TRIAL_MATCH:
+            return "trialmatch_calendar";
         case TRAINING:
             return "calendar_legend_training";
         case MESSAGE:

@@ -9,19 +9,18 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-BUILD-CHURN (builder redraws its own generated men each build) → ECO65-ANCHOR (D79: RP-31c money into the 1965 economy) → FA-QUAL65 (research PM slot, sequential) | WORKSTATION | `ws/FIX-BUILD-CHURN`, `ws/ECO65-ANCHOR`, `ws/FA-QUAL65` | 2026-12-07 |
-| RG-18 (P5: hype lines for boys) (research PM slot); CAL65-FIXb (ECS 1965 scoring) (WS lane) | WORKSTATION | `ws/RG-18`, `ws/CAL65-FIXb` | 2026-12-07 |
-| RG-15 / FIX-PACK96-BLOCK (research PM slots); FIX-GATE65 (1965 gate under the League minimum, D31, WS lane) | WORKSTATION | `ws/RG-15`, `ws/FIX-PACK96-BLOCK`, `ws/FIX-GATE65` | 2026-12-07 |
+| ER66-02+03 (rule params + England 1966-72 events: League Cup Wembley final, Fairs place passes on, re-election swaps) / ER66-05 (Italy 1966-80 + Spain to 1973 foreign-signing bans, oriundi by registration) (WS lanes) | WORKSTATION | `ws/ER66-03`, `ws/ER66-05` | 2026-12-07 |
+| PACK-CHAIN (FIX-SOUTHERN-ROLL → PACK-96 → PACK-97) / FA-QUAL65 / ARG-PLAY-8b2 / FIX-REUSE-POOL (research PM slots); ER66-02.. next (WS) | WORKSTATION | `ws/FIX-SOUTHERN-ROLL`, `ws/PACK-96`, `ws/PACK-97`, `ws/FA-QUAL65`, `ws/ARG-PLAY-8b2`, `ws/FIX-REUSE-POOL` | 2026-12-07 |
+| ARG-PLAY-8b part A (milestone digest letter, season-1890 manifest + pack_gate L2) (research PM slot); ER66-01 (FA Cup any-reason sub date aligned with the League, D31) (WS lane) | WORKSTATION | `ws/ARG-PLAY-8b`, `ws/ER66-01` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
-| ARG-PLAY-8 (ARG-PRE: Argentina pre-league beginnings start, D71) (research PM slot) | WORKSTATION | `ws/ARG-PLAY-8` | 2026-12-07 |
-| FOLD65 (research fold RP-17d/e, 07c, 13/13b, 40, DATES-c2/c3 + REBUILD65b chairmen) (research PM slot) | WORKSTATION | `ws/FOLD65` | 2026-12-07 |
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | ENG-PITCH65 (B3 next v2 #14; ECS): ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | BOOK3PRO | `b3/ENG-PITCH65` | 2026-12-07 |
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
+| FU-FLOODLIT (B3 next #1): grounds with floodlights start with GroundWorks.FLOODLIGHTS built, so they show pylons and host evening games | BOOK3PRO | `b3/FU-FLOODLIT` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -32,7 +31,9 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 17 | TS-03 | trial scenes on the ground's own pitch, weather and turf; hired field plain | Sonnet | PITCH-01b; §5.4b |
+| 2 | FU-SUCCESSOR | LivingHistoryData.owner and AuthorityOverview.countryOf follow StatesByDate.countryIdOn (dfb-1950 reads germany after 3 Oct 1990 everywhere, POL-04 gap) | Sonnet | POL-04 log |
+| 3 | FU-LEVYTAG | ECO-12's levy share gets its own ledger tag, so the POL-09 pools/TV forecast excludes it | Sonnet | POL-09 log |
+| 4 | FU-PRACTICEWATCH | the TS-01 practice game can be watched: resolve it through TrialScenes PRACTICE_GAME (both sides built in scenes()) on the TS-03 ground | Sonnet | TS-01/TS-03 logs |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**

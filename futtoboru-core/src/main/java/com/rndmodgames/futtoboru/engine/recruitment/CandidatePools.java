@@ -248,7 +248,7 @@ public final class CandidatePools {
             int over = inRegion(game, region.dataId()).size() - region.size();
             for (Iterator<Candidate> it = game.getCandidates().iterator(); it.hasNext() && over > 0;) {
                 Candidate c = it.next();
-                if (region.dataId().equals(c.getRegion()) && !c.isReal()
+                if (region.dataId().equals(c.getRegion()) && !c.isReal() && c.getFollowedSince() == null
                         && (c.getPlayer() == null || !held.contains(c.getPlayer().getId()))) {
                     it.remove();
                     over--;
@@ -284,6 +284,24 @@ public final class CandidatePools {
         Candidate c = base(region, poolSeason(game, now.toLocalDate()), now, p, "released");
         c.setReal(p.getPerson() != null && p.getPerson().getDataId() != null);
         game.getCandidates().add(c);
+    }
+
+    /**
+     * RG-17: a boy of the youth list at 17 as a candidate of his region: the same man (his player and person, so his id
+     * and {@code regenOf} are kept, nothing re-rolled), kind {@code local-junior}, with the clubs that followed him, the
+     * year he was first noted and the bonus of the club that wrote to his schoolmaster.
+     */
+    public static Candidate fromBoy(com.rndmodgames.futtoboru.data.Boy boy, PoolRegion region, int season,
+            LocalDateTime now, Long bonusClub) {
+        Candidate c = base(region, season, now, boy.getPlayer(), "local-junior");
+        c.setReal(false);
+        c.setFollowedBy(new ArrayList<>(boy.getFollowedBy()));
+        c.setFollowedSince(boy.getYearNoted());
+        if (bonusClub != null && boy.getSchoolmasterBonus() > 0) {
+            c.setBonusClub(bonusClub);
+            c.setSchoolmasterBonus(boy.getSchoolmasterBonus());
+        }
+        return c;
     }
 
     /** @return the pool region of a club, or null */

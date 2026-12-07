@@ -1299,6 +1299,9 @@ public class FuttoboruGameEngine {
         // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
         step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        // TS-02a: the August trial match: the secretary's offer, the matches due today, the AI clubs' own
+        step("recruitment.trialmatch", () -> com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // OPP-WATCH: men sent to watch the next opponent come back with what they saw; AI clubs may send one
         step("matchday.watch", () -> com.rndmodgames.futtoboru.engine.matchday.OppositionWatch.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
@@ -1324,6 +1327,11 @@ public class FuttoboruGameEngine {
             com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
                     messageManager);
         });
+        // RG-15: on 1 May the regions and the AI clubs note their boys of 14-16 (era-gated by youth/intake.json)
+        if (com.rndmodgames.futtoboru.engine.regen.YouthIntake.intakeDay(newDate.toLocalDate())) {
+            step("regen.boys", () -> com.rndmodgames.futtoboru.engine.regen.YouthIntake.daily(
+                    gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        }
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));

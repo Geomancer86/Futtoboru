@@ -882,6 +882,9 @@ public class FriendlyArranger {
         if (com.rndmodgames.futtoboru.engine.travel.Tours.awayOn(club, day)) {
             return true; // TOUR-01: the first team is abroad
         }
+        if (club.hasTrialMatchOn(day)) {
+            return true; // TS-02b: the August trial match takes the evening (the player's and the AI's alike)
+        }
         if (club.getScheduledMatches() == null) {
             return false;
         }

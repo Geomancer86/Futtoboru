@@ -107,10 +107,26 @@ public class CandidatesScreenTable extends VisTable {
             this.add(new WrapLabel(text("finances_no_club"))).pad(UiTheme.space("lg"));
             return;
         }
-        // TRF-07: once the club's league allows loans (1966-67 on) the screen has two tabs, Candidates and Loans
+        // TRF-07: once the club's league allows loans (1966-67 on) the screen has a Loans tab; RG-16: with regens on,
+        // a "Boys worth watching" tab. Candidates is always the first.
         LocalDate onDay = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
-        if (onDay != null && com.rndmodgames.futtoboru.engine.recruitment.Loans.cap(save, currentClub, onDay) > 0) {
-            this.add(tabs()).left().padBottom(UiTheme.space("sm")).row();
+        boolean loansOn = onDay != null
+                && com.rndmodgames.futtoboru.engine.recruitment.Loans.cap(save, currentClub, onDay) > 0;
+        boolean boysOn = com.rndmodgames.futtoboru.engine.regen.Regens.Door.of(save) != null;
+        if (!loansOn) {
+            loansTab = false;
+        }
+        if (!boysOn) {
+            boysTab = false;
+        }
+        if (loansOn || boysOn) {
+            this.add(tabs(loansOn, boysOn)).left().padBottom(UiTheme.space("sm")).row();
+            if (boysTab) {
+                this.add(BoysCard.card(save, currentClub, Futtoboru.randomOf(game), this::updateDynamicComponents))
+                        .grow().left().top().row();
+                this.align(Align.top);
+                return;
+            }
             if (loansTab) {
                 VisLabel heading = new WrapLabel(LanguageModLoader.format("trf07_title", currentClub.getName()));
                 heading.setFontScale(UiTheme.fontScale("heading"));
@@ -120,8 +136,6 @@ public class CandidatesScreenTable extends VisTable {
                 this.align(Align.top);
                 return;
             }
-        } else {
-            loansTab = false;
         }
         // BUG-07a: the screen only reads; the posts and pools are set up when the career is built (JobManager)
         // ARG-POOL: the regions this career builds (the Argentine ones only with Argentina)
@@ -358,24 +372,46 @@ public class CandidatesScreenTable extends VisTable {
     /** TRF-07: open the Loans tab (true) or the candidate pools (false). */
     public void showLoans(boolean loans) {
         this.loansTab = loans;
+        if (loans) {
+            this.boysTab = false;
+        }
     }
 
-    private VisTable tabs() {
+    /** RG-16: the Boys worth watching tab is open (only with regens on) */
+    private boolean boysTab;
+
+    public static final String TAB_BOYS = "rg16-tab-boys";
+
+    /** RG-16: open the Boys worth watching tab (true) or the candidate pools (false). */
+    public void showBoys(boolean boys) {
+        this.boysTab = boys;
+        if (boys) {
+            this.loansTab = false;
+        }
+    }
+
+    private VisTable tabs(boolean loans, boolean boys) {
         VisTable bar = new VisTable(true);
-        bar.add(tab(TAB_CANDIDATES, "trf07_tab_candidates", false)).left();
-        bar.add(tab(TAB_LOANS, "trf07_tab_loans", true)).left();
+        bar.add(tab(TAB_CANDIDATES, "trf07_tab_candidates", false, false)).left();
+        if (boys) {
+            bar.add(tab(TAB_BOYS, "rg16_tab_boys", false, true)).left();
+        }
+        if (loans) {
+            bar.add(tab(TAB_LOANS, "trf07_tab_loans", true, false)).left();
+        }
         return bar;
     }
 
-    private VisTextButton tab(String name, String key, boolean loans) {
+    private VisTextButton tab(String name, String key, boolean loans, boolean boys) {
         VisTextButton b = new VisTextButton(text(key));
         b.setName(name);
-        b.setDisabled(loansTab == loans); // the open tab is the one that cannot be pressed
+        b.setDisabled(loansTab == loans && boysTab == boys); // the open tab is the one that cannot be pressed
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 if (!b.isDisabled()) {
                     loansTab = loans;
+                    boysTab = boys;
                     updateDynamicComponents();
                 }
             }
@@ -630,6 +666,7 @@ public class CandidatesScreenTable extends VisTable {
             t.add(said).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         }
         RG10bTalkHint.add(t, save, currentClub, p, game.random(), inner);
+        FollowedLine.add(t, c, currentClub, inner); // RG-17
         // the committee
         t.add(panelHead("candidates_col_committee")).left().padTop(UiTheme.space("sm")).row();
         VisLabel committee = new WrapLabel(CandidateSourcesText.committeeLine(v.committee())
@@ -715,7 +752,7 @@ public class CandidatesScreenTable extends VisTable {
             boolean tipped = entry != null && entry.getSuggestedBy() != null;
             out.add(new Row(c, report, new CandidateOpinions.Verdict(trainer, favour, tipped,
                     CandidateOpinions.score(trainer, favour, tipped,
-                            CandidateOpinions.talk(save, currentClub, p, game.random())), false), entry,
+                            CandidateOpinions.talk(save, currentClub, p, c, game.random())), false), entry,
                     CandidateOpinions.judges(report, keeper), false));
         }
         double[] scores = new double[out.size()];

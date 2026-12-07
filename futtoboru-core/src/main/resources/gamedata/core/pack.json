@@ -186,6 +186,7 @@
     "training/weeks.json",
     "transfers/markets.json",
     "transfers/anchors.json",
-    "travel/tuning.json"
+    "travel/tuning.json",
+    "youth/intake.json"
   ]
 }

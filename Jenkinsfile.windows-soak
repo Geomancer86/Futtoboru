@@ -23,11 +23,7 @@ pipeline {
         jdk 'OpenJDK 17'
     }
 
-    // fires every 20 min; disableConcurrentBuilds keeps one run going and at most one waiting, so runs go back to back.
-    // The 1-executor agent alternates them with "Futtoboru Windows" builds, which never wait more than one soak run.
-    triggers {
-        cron('H/20 * * * *')
-    }
+    // LONG-65 (producer 5 Dec: soak manual-only): no cron trigger; start it by hand with Build with Parameters.
 
     options {
         buildDiscarder(logRotator(numToKeepStr: '60', artifactNumToKeepStr: '20'))

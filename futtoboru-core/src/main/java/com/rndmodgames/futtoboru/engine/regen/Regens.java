@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.regen;
 
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -8,10 +9,13 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.Predicate;
 
+import com.rndmodgames.futtoboru.data.Boy;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.RegenProfile;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.engine.discipline.Temperament;
@@ -19,8 +23,11 @@ import com.rndmodgames.futtoboru.engine.injuries.Constitution;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.season.Ceiling;
 import com.rndmodgames.futtoboru.engine.training.TrainingDrift;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
+import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
@@ -84,6 +91,15 @@ public final class Regens {
     static final double AREA_CHANCE = 0.6; // placeholder (D30)
     /** re-draws of a name equal to the template's before giving up the regen's likeness name check */
     public static final int NAME_REDRAWS = 8;
+
+    /** RG-14, REGENS.md §12 / Q-P5-1 default: the ages a boy is noted at */
+    public static final int BOY_YOUNGEST = 14; // placeholder (D30)
+    public static final int BOY_OLDEST = 16; // placeholder (D30)
+    /** the age a boy reaches the pools (Q-P5-6: 17 stays the signing age) */
+    public static final int BOY_PRO_AGE = 17;
+    /** placeholder (D30): how much of the man's body a boy of 14 has, and what he gains each year */
+    static final double BOY_SCALE_AT_14 = 0.6; // placeholder (D30)
+    static final double BOY_SCALE_STEP = 0.1; // placeholder (D30)
 
     /** the derived attributes the door re-derives after the body (never blended) */
     static final Set<String> DERIVED = Set.of("dribbling", "footballIq");
@@ -168,6 +184,55 @@ public final class Regens {
             }
             int age = lo + fork.fork("age").nextInt(hi - lo + 1);
             return new Pick(t, age, fork);
+        }
+
+        /**
+         * RG-14 (REGENS.md §12): makes a boy of {@link #BOY_YOUNGEST}-{@link #BOY_OLDEST} of {@code country}/{@code area}:
+         * the template pick, body, traits, ceiling, area and label of any regen ({@link Regens#become}), his current
+         * attributes then scaled to his age. No share roll (the intake, RG-15, decides who is noted). Every draw is on
+         * the {@code "regen"} fork of {@code own}, so nothing else in the stream moves. The boy is not added to the game:
+         * the caller stores him ({@code SaveGame.getBoys()}).
+         *
+         * @return the boy, or null when no template fits
+         */
+        public Boy boy(SaveGame game, String country, String area, int season, LocalDateTime now, RandomSource own) {
+            RandomSource fork = own.fork("regen");
+            RegenProfile t = pick(country, area, season, fork.fork("pick"));
+            if (t == null) {
+                return null;
+            }
+            int age = BOY_YOUNGEST + fork.fork("age").nextInt(BOY_OLDEST - BOY_YOUNGEST + 1);
+            Pick regen = new Pick(t, age, fork);
+            Country home = DatabaseLoader.getInstance().getCountryByDataId(country);
+            String[] name = NameGenerator.generateName(home, now.getYear() - age, fork.fork("name"));
+            for (int i = 0; i < NAME_REDRAWS && sameName(name[0], name[1], t); i++) {
+                name = NameGenerator.generateName(home, now.getYear() - age, fork.fork("name:" + i));
+            }
+            Person person = new Person();
+            person.setName(name[0]);
+            person.setLastname(name[1]);
+            person.setCountry(home);
+            person.setCurrentCountry(home);
+            person.setBirthDate(now.minusYears(age).minusDays(fork.fork("birth").nextInt(365)).toLocalDate()
+                    .atStartOfDay());
+            person.setBirthArea(area);
+            person.setPrimaryProfession(DatabaseLoader.getInstance().getProfessionByDataId(Profession.PLAYER));
+            game.assignId(person);
+            Player player = new Player();
+            player.setId(person.getId()); // shares the person's id
+            player.setPerson(person);
+            new PlayerAttributeGenerator().generatePlayerAttributes(player, person, now, fork.fork("attributes"));
+            rederive(player);
+            player.setPosition(PositionAssigner.forGenerated(player));
+            become(player, regen, season, now.getYear());
+            scaleToAge(player, age);
+            Boy boy = new Boy();
+            boy.setPlayer(player);
+            boy.setAge(age);
+            boy.setYearNoted(now.getYear());
+            boy.setHomeCountry(country);
+            boy.setHomeArea(person.getBirthArea() != null ? person.getBirthArea() : area);
+            return boy;
         }
 
         /** @return a template for a man of {@code country}/{@code area} in {@code season}, or null when none fits */
@@ -446,6 +511,46 @@ public final class Regens {
             }
             label(p.getPerson(), t, season);
         }
+    }
+
+    /**
+     * RG-14: scales a regen's attributes (the shape's, the derived ones aside, then re-derived) to a boy of {@code age}:
+     * {@code 3 + (v - 3) * f}, f from {@link #BOY_SCALE_AT_14} rising {@link #BOY_SCALE_STEP} a year, whole numbers.
+     * His ceiling is untouched (the man he may become).
+     */
+    public static void scaleToAge(Player p, int age) {
+        double f = Math.min(1.0, BOY_SCALE_AT_14 + BOY_SCALE_STEP * (age - BOY_YOUNGEST));
+        for (String a : RegenProfiles.SHAPE_ATTRIBUTES) {
+            Float v = RegenProfiles.attribute(p, a);
+            if (v != null && !DERIVED.contains(a)) {
+                set(p, a, (float) Math.max(3, Math.round(3 + (v - 3) * f)));
+            }
+        }
+        rederive(p);
+    }
+
+    /**
+     * RG-15: a year older on 1 May. His age rises (17 at most here: RG-17 takes a boy of 17 to the pools) and his
+     * attributes follow the age scale of {@link #scaleToAge}: each moves from the old factor to the new one.
+     */
+    public static void growBoy(Boy boy) {
+        int old = boy.getAge();
+        int age = Math.min(BOY_PRO_AGE, old + 1);
+        if (age == old || boy.getPlayer() == null) {
+            boy.setAge(age);
+            return;
+        }
+        double from = Math.min(1.0, BOY_SCALE_AT_14 + BOY_SCALE_STEP * (old - BOY_YOUNGEST));
+        double to = Math.min(1.0, BOY_SCALE_AT_14 + BOY_SCALE_STEP * (age - BOY_YOUNGEST));
+        Player p = boy.getPlayer();
+        for (String a : RegenProfiles.SHAPE_ATTRIBUTES) {
+            Float v = RegenProfiles.attribute(p, a);
+            if (v != null && !DERIVED.contains(a)) {
+                set(p, a, (float) Math.max(3, Math.round(3 + (v - 3) * to / from)));
+            }
+        }
+        rederive(p);
+        boy.setAge(age);
     }
 
     /** the derived attributes again after a body (dribbling, football sense) */

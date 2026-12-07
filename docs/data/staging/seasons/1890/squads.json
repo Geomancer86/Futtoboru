@@ -1,0 +1,44 @@
+[
+  {
+    "club": "st-andrews-athletic-ar",
+    "ground": "montes-de-oca-barracas",
+    "players": [
+      "charles-douglas-moffatt-1870",
+      "alec-lamont-1865",
+      "fv-carter-1865",
+      "nc-penman-1865",
+      "william-a-waters-1865",
+      "f-francis-1865",
+      "alexander-buchanan-1865",
+      "wyke-smith-1865",
+      "john-younger-caldwell-1865",
+      "h-downes-1865",
+      "edward-morgan-1865",
+      "w-brown-st-andrews-1865",
+      "h-barnes-1865",
+      "james-buchanan-1865"
+    ],
+    "notes": "ARG-PLAY-8 (placeholder, D30): no 1890 line-up is staged; the men R-16 names for the club's 1891 side stand for its 1890 side (the club was formed in 1890). 1891 note: Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html"
+  },
+  {
+    "club": "old-caledonians",
+    "ground": "estacion-sola-barracas",
+    "players": [
+      "e-wilson-old-caledonians-1865",
+      "f-edmonds-1865",
+      "edward-reloar-gifford-1865",
+      "m-scott-1865",
+      "w-angus-1865",
+      "r-phillips-1865",
+      "r-smith-old-caledonians-1865",
+      "r-cordner-1865",
+      "h-white-1865",
+      "r-sutherland-1865",
+      "j-riggs-1865",
+      "w-gibson-old-caledonians-1865",
+      "j-clark-old-caledonians-1865",
+      "finnarty-1865"
+    ],
+    "notes": "ARG-PLAY-8 (placeholder, D30): no 1890 line-up is staged; the men R-16 names for the club's 1891 side stand for its 1890 side (the club was formed in 1890). 1891 note: Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html"
+  }
+]

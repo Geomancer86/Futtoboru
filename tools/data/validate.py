@@ -4593,6 +4593,56 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, "a counter between two default steps would change today's game")
 
 
+def check_youth_intake(data, where: str, rep: Report):
+    """RG-15 (REGENS.md section 12): youth/intake.json. Each entry has a unique id, a region (a pool region id of
+    recruitment/pools.json or `*`, once each), a start year `from`, a status `sourced` or `placeholder`, and a source
+    text; `*` is present so every region has a date. Same rules as YouthIntake.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "entries"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    entries = data.get("entries")
+    if not isinstance(entries, list) or not entries:
+        rep.error(where, "`entries` must be a non-empty list")
+        return
+    ids, regions = set(), set()
+    for i, e in enumerate(entries):
+        w = f"{where}.entries[{i}]"
+        if not isinstance(e, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in e:
+            if k not in ("id", "region", "from", "status", "source"):
+                rep.error(w, f"unknown field `{k}`")
+        if not isinstance(e.get("id"), str) or not e.get("id"):
+            rep.error(w, "`id` must be a non-empty string")
+        elif e["id"] in ids:
+            rep.error(w, f"id `{e['id']}` is listed twice")
+        else:
+            ids.add(e["id"])
+        region = e.get("region")
+        if not isinstance(region, str) or not region:
+            rep.error(w, "`region` must be a pool region id or `*`")
+        elif region in regions:
+            rep.error(w, f"region `{region}` is listed twice")
+        else:
+            regions.add(region)
+        if not is_int(e.get("from")) or not 1800 <= e["from"] <= 2100:
+            rep.error(w, "`from` must be a year")
+        if e.get("status") not in ("sourced", "placeholder"):
+            rep.error(w, "`status` must be `sourced` or `placeholder`")
+        if not isinstance(e.get("source"), str) or not e.get("source").strip():
+            rep.error(w, "`source` must say where the date comes from")
+    if "*" not in regions:
+        rep.error(where, "needs an entry for region `*` (every other region)")
+
+
 def check_tactics_presets(data, where: str, rep: Report, options, root: Path | None = None):
     """TAC-09 (Tactics Core section 10): tactics/presets.json, the sourced period presets. Each preset has a unique id,
     a name and a description text key, a shape step of the catalogue's `shape` setting, steps naming real
@@ -5125,6 +5175,12 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_tactics_presets(data, where, rep, options, root)
                 else:
                     rep.error(where, "unknown tactics file (options.json, presets.json, identities.json)")
+                continue
+            if parts[0] == "youth":
+                if f == "youth/intake.json":
+                    check_youth_intake(data, where, rep)
+                else:
+                    rep.error(where, "unknown youth file (intake.json)")
                 continue
             if parts[0] == "engine":
                 if f == "engine/ticks.json":
