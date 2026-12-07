@@ -52,11 +52,11 @@ public class MessageManager {
     }
     
     /**
-     * Message ids come from the game's allocator (P2-4); null when there is no game yet
+     * Message ids come from the game's letter allocator (P2-4, POL-03: never a game id); null when there is no game yet
      */
     private Long nextId() {
         SaveGame game = getCurrentGame();
-        return game != null ? game.getIdAllocator().nextId() : null;
+        return game != null ? game.nextLetterId() : null;
     }
     
     /**

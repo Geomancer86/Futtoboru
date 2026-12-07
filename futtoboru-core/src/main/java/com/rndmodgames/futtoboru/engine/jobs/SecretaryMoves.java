@@ -228,7 +228,7 @@ public final class SecretaryMoves {
         String why = former != null ? "secretary_move_why_former" : "secretary_move_why_rival";
         Club about = former != null ? former : rival;
         Message message = new Message();
-        message.setId(game.getIdAllocator().nextId());
+        message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(MessagePriority.NORMAL);
