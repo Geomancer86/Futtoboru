@@ -37,6 +37,7 @@ public final class SeasonLaws {
         if (date == null) {
             return out;
         }
+        date = lawsDay(date, country);
         String league = "england".equals(country) ? "football-league" : null;
         EraProfile.Resolved era = EraRules.at(date, country, league);
         String reason = era.has("rules.substituteReason") ? era.getString("rules.substituteReason") : "NONE";
@@ -63,6 +64,24 @@ public final class SeasonLaws {
             out.add(LanguageModLoader.getValue("laws_cup_final_two_legs"));
         }
         return out;
+    }
+
+    /**
+     * START65-14: the day the season's laws are read on: its League opening day when {@code date} falls before it. A
+     * career starts on 1 April (the season being prepared), but a rule of the season takes effect on its first match
+     * day (the 1965 substitute on 21 August), so the start's card and letter list what the season will be played under.
+     */
+    static LocalDate lawsDay(LocalDate date, String country) {
+        LocalDate opening = null;
+        try {
+            int year = SeasonCalendar.defaultStartYearOf(date);
+            SeasonCalendar calendar = country != null ? SeasonCalendar.forSeason(year, country)
+                    : SeasonCalendar.forSeason(year);
+            opening = calendar != null ? calendar.leagueOpening() : null;
+        } catch (RuntimeException e) {
+            opening = null; // no calendar for the country: the start day itself
+        }
+        return opening != null && date.isBefore(opening) ? opening : date;
     }
 
     private static String substituteKey(String reason) {
