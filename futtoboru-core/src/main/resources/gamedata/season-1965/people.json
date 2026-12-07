@@ -1990,19 +1990,6 @@
     "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
   },
   {
-    "id": "anibal-menendez-1938",
-    "firstName": "Aníbal",
-    "lastName": "Quiroga",
-    "born": "1938-04-21",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "anibal-montenegro-1945",
     "firstName": "Aníbal",
     "lastName": "Montenegro",
@@ -5078,19 +5065,6 @@
     "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "domingo-artime-1938",
-    "firstName": "Domingo",
-    "lastName": "Ledesma",
-    "born": "1938-12-06",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "domingo-bertoni-1937",
     "firstName": "Domingo",
     "lastName": "Bertoni",
@@ -6882,6 +6856,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
+  },
+  {
+    "id": "enrique-prieto-1943",
+    "firstName": "Enrique",
+    "lastName": "Prieto",
+    "born": "1943-02-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "enrique-roldan-1912",
@@ -11444,6 +11431,19 @@
     ],
     "notes": "Generated president of the comision directiva of racing-club-avellaneda 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "jorge-dominguez-1944",
+    "firstName": "Jorge",
+    "lastName": "Domínguez",
+    "born": "1944-10-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "jorge-giordano-1940",

@@ -81,6 +81,8 @@ class CommitteeHolidaySaveTest extends BaseTest {
         assertFalse(Boolean.TRUE.equals(letter.getIsRead()));
         String text = letter.getPlainTextMessage();
         assertTrue(text.contains("Preston"), "the results are told: " + text);
+        assertFalse(text.contains("first ") && text.contains("jump ended"), "a normal holiday names no milestone: " + text);
+        assertFalse(text.contains("was founded on"), "a normal holiday names no milestone: " + text);
         assertFalse(text.contains("holiday_"), "every key is in the bundle: " + text);
         // the season closed while he was away: the final table, all 22 games (the live counters reset that day)
         assertTrue(text.contains("from 22 games"), "the final table of 1888-89: " + text);
