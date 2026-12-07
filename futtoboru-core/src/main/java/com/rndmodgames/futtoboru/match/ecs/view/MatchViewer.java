@@ -68,9 +68,13 @@ public final class MatchViewer {
             throw new IllegalStateException("MatchSystems.installDrawPasses must install the InterpolationPass");
         }
         interpolation.setCelebration(frame.celebration());
+        SoundCuePass sounds = world.engine().getSystem(SoundCuePass.class);
         this.step = () -> {
             tick.run();
             interpolation.capture();
+            if (sounds != null) {
+                sounds.capture(world.tickCount()); // SND-04a: every tick, so fast-forward misses no shot
+            }
             recorder.record(interpolation, world.tickCount(), frame);
         };
     }
