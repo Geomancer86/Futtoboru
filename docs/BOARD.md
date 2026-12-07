@@ -9,6 +9,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-ROLL-TABLE (D31: First Division 1966-67 final table not stored at the rollover, found by FIX-LONG1) (WS lane) | WORKSTATION | `ws/FIX-ROLL-TABLE` | 2026-12-07 |
+| FIX-HISTORY / FIX-TREAT65 / FIX-LANG-SELECT (WS) · FIX-ARG65-POOLS (research PM slot) · next: FIX-LOADING, WORLD-AIONLY (producer Argentina 1965 sheet, D31) | WORKSTATION | `ws/FIX-HISTORY`, `ws/FIX-TREAT65`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
+| FIX-START-LEAGUES (CRITICAL D31: Argentina 1965 has no leagues until 17 Apr) / FIX-ARG65-WORLD (Argentina 1965 + British countries ticked brings 1888 core clubs, empty FA Cup) (WS lanes) | WORKSTATION | `ws/FIX-START-LEAGUES`, `ws/FIX-ARG65-WORLD` | 2026-12-07 |
 | ER66-06c (Argentina 1967+ interzonal, interior clubs, promotion if sourced) / ER66-10 + ES fragments (research PM slots) | WORKSTATION | `ws/ER66-06c`, `ws/ER66-10` | 2026-12-07 |
 | FIX-SEASON-YEARS (D31, producer-approved: New Career seasons chronological, one card per start year with country rows) (WS lane) | WORKSTATION | `ws/FIX-SEASON-YEARS` | 2026-12-07 |
 | FIX-LONG1 (D31: Long #1 red - player clubless after 1966-67 in Season1965TwoSeasonBotTest; null-safe long reports; empty soak seeds) (WS lane) | WORKSTATION | `ws/FIX-LONG1` | 2026-12-07 |
