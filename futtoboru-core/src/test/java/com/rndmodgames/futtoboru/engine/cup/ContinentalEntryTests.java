@@ -21,7 +21,7 @@ import com.rndmodgames.futtoboru.system.data.ContinentalSeasonKeys.Kind;
 class ContinentalEntryTests {
 
     /** History by hand: tables and finals keyed {@code competition@season}; calendar-year competitions listed. */
-    static final class Fake implements ContinentalEntry.History {
+    static class Fake implements ContinentalEntry.History {
         final Map<String, List<String>> tables = new HashMap<>();
         final Map<String, List<String>> finals = new HashMap<>();
         final Map<String, Kind> kinds = new HashMap<>();

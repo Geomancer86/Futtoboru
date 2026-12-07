@@ -480,7 +480,11 @@ public class GameData {
                 "fill", "bool", "round", "str", "fallback", "enum:qualification_fallback",
                 "qualificationDay", "monthday",
                 // CONT-05: the day a WITHDRAWAL row was announced (the news line)
-                "date", "date");
+                "date", "date",
+                // CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
+                "country", "ref:country", "cities", "list:qualification_city");
+        // CONT-06: a city's clubs are soft refs (a club only a later pack holds, as a founder in a core-only tree)
+        spec("qualification_city", "id", "str!", "name", "str", "clubs", "refs?:club!", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",

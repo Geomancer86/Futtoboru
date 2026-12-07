@@ -76,7 +76,9 @@ final class CompetitionsV2Checks {
         enums.put("qualification_source", set("LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER",
                 "INVITATION", "NOMINEE", "PYRAMID", "STAGE",
                 // CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
-                "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"));
+                "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL",
+                // CONT-06: the Mitropa Cup's national slots
+                "REGIONAL"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
         enums.put("structure_who", set("holder")); // C2-11
@@ -353,6 +355,22 @@ final class CompetitionsV2Checks {
         case "WITHDRAWAL":
             if (!nonEmpty(v, "clubs") && !has(v, "competition")) {
                 report.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`");
+            }
+            break;
+        case "INVITATION": // CONT-06: named clubs, or a city list read down one table
+            if (!nonEmpty(v, "clubs") && !nonEmpty(v, "cities")) {
+                report.error(where, "an `INVITATION` edge names `clubs` or `cities`");
+            }
+            if (nonEmpty(v, "cities") && has(v, "competition") == has(v, "pyramid")) {
+                report.error(where, "an `INVITATION` edge with `cities` names exactly one of `competition` / `pyramid`");
+            }
+            break;
+        case "REGIONAL": // CONT-06
+            if (!has(v, "country")) {
+                report.error(where, "a `REGIONAL` edge needs `country`");
+            }
+            if (has(v, "competition") && has(v, "pyramid")) {
+                report.error(where, "a `REGIONAL` edge names at most one of `competition` / `pyramid`");
             }
             break;
         case "PYRAMID":

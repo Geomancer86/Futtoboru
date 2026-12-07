@@ -27,6 +27,10 @@ import com.rndmodgames.futtoboru.system.data.ContinentalSeasonKeys.Kind;
  * the cup is in the EC only and the CWC slot falls to the cup's runner-up (the edge's {@code RUNNER_UP} fallback). The
  * player's club and AI clubs pass the same edges (D31): clubs are data ids, nothing here knows which one is the
  * player's.
+ *
+ * <p>CONT-06: the Fairs Cup is last in that order, so its city invitations ({@code INVITATION} with {@code cities})
+ * skip every European Cup and Cup Winners' Cup entrant; the Mitropa Cup's {@code REGIONAL} slots read a country's top
+ * flight ({@link History#topFlight}).
  */
 public final class ContinentalEntry {
 
@@ -50,6 +54,14 @@ public final class ContinentalEntry {
         /** A club's town (the Fairs Cup's one club per city), or null. */
         default String town(String club) {
             return null;
+        }
+
+        /**
+         * CONT-06: a country's top-flight final table of {@code seasonKey}, top first (the Mitropa Cup's national
+         * slots for a country whose league is no competition of the game); empty: none.
+         */
+        default List<String> topFlight(String country, String seasonKey) {
+            return List.of();
         }
     }
 
@@ -252,6 +264,11 @@ public final class ContinentalEntry {
         @Override
         public String town(Long club) {
             return history.town(name(club));
+        }
+
+        @Override
+        public List<Long> topFlight(String country, LocalDate by) {
+            return country == null ? List.of() : ids(history.topFlight(country, feeding(country)));
         }
     }
 }

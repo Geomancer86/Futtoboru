@@ -104,8 +104,8 @@ class CompetitionsV2SchemaTests {
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
         assertEquals(6, fl.raw("levels").size); // C2-18a: the national Third and the Fourth from 1958-59
         // C2-13: FA Cup 1888-1926 and from 1927-28; C2-18a: League Cup and Charity Shield from 1965-66;
-        // C2-18b: the Scottish League Cup from 1965-66; CONT-05: European Cup and Cup Winners' Cup from 1965-66
-        assertEquals(7, shipped.records("qualification", null).size());
+        // C2-18b: the Scottish League Cup from 1965-66; CONT-05: European Cup and CWC 1965-66; CONT-06: Fairs, Mitropa
+        assertEquals(9, shipped.records("qualification", null).size());
         assertEquals(2, shipped.get(GameData.PYRAMID, "scotland-sl").raw("levels").size); // C2-18b: Second Division
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
