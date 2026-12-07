@@ -63,7 +63,8 @@ public final class ExhibitionGate {
     /** The crowd factor of {@code match} (1.0 for an ordinary match or without rules). */
     public static double crowdFactorOf(SaveGame game, Match match, boolean wet) {
         Rules rules = rulesOf(match);
-        return rules == null ? 1.0 : crowdFactor(rules, priorAtGround(game, rules, match), wet);
+        double lamps = rules == null ? 1.0 : crowdFactor(rules, priorAtGround(game, rules, match), wet);
+        return lamps * com.rndmodgames.futtoboru.engine.temporal.GalaArranger.crowdFactor(match); // GALA-01
     }
 
     /** The admission multiplier of {@code match} (1.0 for an ordinary match or without rules). */

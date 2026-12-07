@@ -21,6 +21,8 @@ import com.rndmodgames.futtoboru.engine.grounds.Floodlights;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionArranger;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
+import com.rndmodgames.futtoboru.engine.temporal.GalaArranger;
+import com.rndmodgames.futtoboru.engine.temporal.GalaKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyMotive;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -64,6 +66,13 @@ public class ArrangeFriendlyTable extends VisTable {
     private final VisLabel lampsLabel = new WrapLabel("", UiTheme.style("label.small"));
     private final List<ExhibitionKinds.Kind> lampKinds = new ArrayList<>();
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> lampsCell;
+    /** GALA-01: "Gala and display": shown only when every gate of {@link GalaArranger#check} passes for the day */
+    private final VisTable galaTable = new VisTable();
+    private final VisCheckBox galaBox = new VisCheckBox(text("friendly_gala_label"));
+    private final VisSelectBox<String> galaKindBox = new VisSelectBox<>();
+    private final VisLabel galaLabel = new WrapLabel("", UiTheme.style("label.small"));
+    private final List<GalaKinds.Kind> galaKinds = new ArrayList<>();
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> galaCell;
     private final VisTextButton sendButton = new VisTextButton(text("friendly_send"),
             UiTheme.style("button.primary"));
 
@@ -167,6 +176,22 @@ public class ArrangeFriendlyTable extends VisTable {
         this.row();
         lampsCell = this.add(lampsTable).colspan(2).left().growX().height(UiTheme.space("none"));
 
+        galaBox.setName("friendly-gala-box");
+        galaKindBox.setName("friendly-gala-kind");
+        galaLabel.setName("friendly-gala-note");
+        galaTable.setName("friendly-gala");
+        galaTable.add(galaBox).left();
+        galaTable.add(galaKindBox).growX().padLeft(UiTheme.space("sm")).minWidth(UiTheme.space("none"));
+        galaTable.row();
+        galaLabel.setWrap(true);
+        galaLabel.setColor(UiTheme.color("text.secondary"));
+        galaTable.add(galaLabel).colspan(2).left().growX().minWidth(UiTheme.space("none"));
+        galaBox.addListener(validate);
+        galaKindBox.addListener(validate);
+        galaTable.setVisible(false);
+        this.row();
+        galaCell = this.add(galaTable).colspan(2).left().growX().height(UiTheme.space("none"));
+
         expectedLabel.setWrap(true);
         expectedLabel.setColor(UiTheme.color("text.secondary"));
         this.row();
@@ -247,7 +272,70 @@ public class ArrangeFriendlyTable extends VisTable {
     private void updateSendButton() {
         sendButton.setDisabled(currentClub == null || selectedDate == null || selectedOpponent() == null);
         updateLamps();
+        updateGala();
         updateExpected();
+    }
+
+    private GalaKinds.Kind pickedGala() {
+        return galaBox.isChecked() && galaTable.isVisible() && !galaKinds.isEmpty()
+                ? galaKinds.get(Math.max(0, galaKindBox.getSelectedIndex())) : null;
+    }
+
+    /**
+     * GALA-01: the "Gala and display" line. It shows only when a kind passes every gate of
+     * {@link GalaArranger#check} for the picked day and the club at home (era window and months, a Saturday, notice, one
+     * a season, the League cap, the cost in the purse); the why line gives the cost, the bonus at the gate and a word
+     * with stars on whether the day pays for itself.
+     */
+    private void updateGala() {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        com.rndmodgames.futtoboru.system.data.GameData data = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .getInstance().getGameData();
+        List<GalaKinds.Kind> now = new ArrayList<>();
+        if (save != null && data != null && currentClub != null && selectedDate != null
+                && groundSelectBox.getSelectedIndex() == 0) {
+            now.addAll(GalaArranger.offered(save, data, currentClub, selectedDate.toLocalDate()));
+        }
+        boolean same = now.size() == galaKinds.size();
+        for (int i = 0; same && i < now.size(); i++) {
+            same = now.get(i).id().equals(galaKinds.get(i).id());
+        }
+        if (!same) {
+            galaKinds.clear();
+            galaKinds.addAll(now);
+            String[] names = new String[now.size()];
+            for (int i = 0; i < names.length; i++) {
+                names[i] = now.get(i).name();
+            }
+            galaKindBox.setItems(names);
+        }
+        boolean show = !galaKinds.isEmpty();
+        if (!show) {
+            galaBox.setChecked(false);
+        }
+        galaTable.setVisible(show);
+        galaCell.height(show ? galaTable.getPrefHeight() : UiTheme.space("none"));
+        if (show) {
+            GalaKinds.Kind kind = galaKinds.get(Math.max(0, galaKindBox.getSelectedIndex()));
+            galaLabel.setText(galaWhy(save, kind));
+        }
+        invalidateHierarchy();
+    }
+
+    /** The why line of a gala kind: its cost, what it should add at the gate and the word with stars (D46). */
+    private String galaWhy(com.rndmodgames.futtoboru.system.SaveGame save, GalaKinds.Kind kind) {
+        String cost = com.rndmodgames.futtoboru.engine.finances.Money.format(GalaArranger.costPounds(kind));
+        GalaArranger.Outlook outlook = GalaArranger.outlook(save, currentClub, selectedDate.toLocalDate(), kind);
+        if (outlook == null) {
+            return FriendlyArranger.fill(text("friendly_gala_cost"), cost);
+        }
+        int stars = GalaArranger.starsOf(outlook.worth());
+        String word = com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                text(stars >= 5 ? "friendly_gala_word_5" : stars == 4 ? "friendly_gala_word_4" : stars == 3 ? "friendly_gala_word_3" : stars == 2 ? "friendly_gala_word_2" : "friendly_gala_word_1"),
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(stars));
+        return FriendlyArranger.fill(text("friendly_gala_why"), cost,
+                com.rndmodgames.futtoboru.engine.finances.Money.format(outlook.extra()),
+                Math.round(kind.gateBonus() * 100), word);
     }
 
     /**
@@ -303,7 +391,9 @@ public class ArrangeFriendlyTable extends VisTable {
         Club home = groundSelectBox.getSelectedIndex() == 0 ? currentClub : selectedOpponent();
         ExhibitionKinds.Kind lamps = lampsBox.isChecked() && lampsTable.isVisible() && !lampKinds.isEmpty()
                 ? lampKinds.get(Math.max(0, lampsKindBox.getSelectedIndex())) : null;
+        GalaKinds.Kind gala = groundSelectBox.getSelectedIndex() == 0 ? pickedGala() : null;
         com.rndmodgames.futtoboru.data.ExpectedGate gate = selectedDate == null ? null
+                : gala != null && home != null ? GateBook.forecastGala(save, home, selectedDate.toLocalDate(), gala)
                 : lamps != null && home != null
                         ? GateBook.forecastExhibition(save, home, selectedDate.toLocalDate(), lamps)
                         : GateBook.forecastFriendly(save, home, selectedDate.toLocalDate());
@@ -344,9 +434,11 @@ public class ArrangeFriendlyTable extends VisTable {
         boolean atHome = groundSelectBox.getSelectedIndex() == 0;
         ExhibitionKinds.Kind lamps = atHome && lampsBox.isChecked() && lampsTable.isVisible() && !lampKinds.isEmpty()
                 ? lampKinds.get(Math.max(0, lampsKindBox.getSelectedIndex())) : null;
+        GalaKinds.Kind gala = atHome ? pickedGala() : null;
         Match match = lamps != null
                 ? arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome, lamps)
-                : arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome);
+                : gala != null ? arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome, gala)
+                        : arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome);
         if (match == null) {
             return;
         }

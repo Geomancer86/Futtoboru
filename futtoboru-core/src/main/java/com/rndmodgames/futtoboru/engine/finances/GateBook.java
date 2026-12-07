@@ -46,7 +46,11 @@ public final class GateBook {
      */
     public record Row(Long matchId, LocalDateTime date, String opponent, boolean home, ExpectedGate expected,
             BigDecimal taken, BigDecimal visitors, BigDecimal net, BigDecimal charged, int matchType,
-            Long competitionId) {
+            Long competitionId, String galaKind, BigDecimal galaCost, BigDecimal galaBonus) {
+
+        public boolean gala() {
+            return galaKind != null;
+        }
 
         public boolean played() {
             return net != null;
@@ -143,6 +147,18 @@ public final class GateBook {
         return LanguageModLoader.format("gate_book_expected", Money.format(gate.getLow()), Money.format(gate.getHigh()));
     }
 
+    /** GALA-01: "Gala: athletic sports. Cost £50.00; the bonus brought £12.00 at the gate", from the language bundle. */
+    public static String galaLine(Row row) {
+        com.rndmodgames.futtoboru.system.data.GameData data = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .getInstance().getGameData();
+        var kind = data != null ? data.galas().kind(row.galaKind()) : null;
+        String name = kind != null ? kind.name() : row.galaKind();
+        String cost = row.galaCost() != null ? Money.format(row.galaCost()) : "-";
+        return row.galaBonus() != null
+                ? LanguageModLoader.format("gate_book_gala_played", name, cost, Money.format(row.galaBonus()))
+                : LanguageModLoader.format("gate_book_gala", name, cost);
+    }
+
     /** The sentence the offer letter adds to its body (a space first), or empty without a forecast. */
     public static String expectedLine(Match match) {
         String text = match != null ? describe(match.getExpectedGate()) : "";
@@ -174,6 +190,29 @@ public final class GateBook {
         probe.setExhibition(new com.rndmodgames.futtoboru.data.ExhibitionPlan(kind.id(), kind.lampCount(),
                 kind.hireShillings()));
         return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+    }
+
+    /** GALA-01: the same forecast for a gala (the kind's gate bonus in the crowd) at the ground of {@code home} on {@code day}. */
+    public static ExpectedGate forecastGala(SaveGame game, Club home, LocalDate day,
+            com.rndmodgames.futtoboru.engine.temporal.GalaKinds.Kind kind) {
+        if (game == null || home == null || day == null || kind == null) {
+            return null;
+        }
+        Match probe = new Match();
+        probe.setMatchType(Match.FRIENDLY_MATCH);
+        probe.setHomeClubId(home.getId());
+        probe.setMatchDateTime(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
+        probe.setGalaKind(kind.id());
+        return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+    }
+
+    /** GALA-01: what the gala cost the home club in pounds (engine pounds), null for no gala or the visitors' book. */
+    private static BigDecimal galaCostOf(Match m, boolean home) {
+        if (m.getGalaKind() == null || !home || m.getGalaCostShillings() == null) {
+            return null;
+        }
+        return BigDecimal.valueOf(m.getGalaCostShillings()).divide(BigDecimal.valueOf(20), 2,
+                java.math.RoundingMode.HALF_UP);
     }
 
     /**
@@ -252,7 +291,7 @@ public final class GateBook {
             rows.add(new Row(m.getId(), m.getMatchDateTime(), other != null ? other.getName() : "", home,
                     m.getExpectedGate(), taken, visitors, net, charged,
                     friendly || m.getMatchType() == null ? Match.FRIENDLY_MATCH : m.getMatchType(),
-                    friendly ? null : m.getCompetitionId()));
+                    friendly ? null : m.getCompetitionId(), m.getGalaKind(), galaCostOf(m, home), m.getGalaBonusTaken()));
         }
         rows.sort(Comparator.comparing(Row::date).reversed());
         return new Page(rows);

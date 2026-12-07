@@ -1219,6 +1219,41 @@ def test_exhibition_bad_rules_are_errors(pack):
     assert "months 1..12" in out and "weekdays" in out and "adding to 1" in out and "failure minutes" in out
 
 
+# GALA-01 gala kinds and rules (era/occasions.json)
+def occ_edit(pack, fn):
+    edit(pack / "core" / "era" / "occasions.json", fn)
+
+
+def test_occasion_bad_kind_fields_are_errors(pack):
+    def f(d):
+        d["kinds"][0].update({"months": [13], "costShillings": -1, "gateBonus": 3})
+    occ_edit(pack, f)
+    out = errors(pack)
+    assert "months 1..12" in out and "must be 0 or more" in out and "must be between 0 and 2" in out
+
+
+def test_occasion_duplicate_kind_and_reversed_years_are_errors(pack):
+    def f(d):
+        d["kinds"].append(dict(d["kinds"][0]))
+        d["kinds"][0].update({"from": 1900, "to": 1888})
+    occ_edit(pack, f)
+    out = errors(pack)
+    assert "duplicate kind id" in out and "`to` is before `from`" in out
+
+
+def test_occasion_bad_rules_are_errors(pack):
+    def f(d):
+        d["rules"].update({"weekdays": [], "aiChance": 1.5, "noticeDays": -2})
+    occ_edit(pack, f)
+    out = errors(pack)
+    assert "weekdays" in out and "aiChance" in out and "noticeDays" in out
+
+
+def test_occasion_unsourced_confident_kind_is_an_error(pack):
+    occ_edit(pack, lambda d: d["kinds"][0].update({"confidence": "high", "sources": []}))
+    assert "no source" in errors(pack)
+
+
 def test_brains_profile_coverage_and_known_names(pack):
     """B-06H S1-07: engine/brains.json needs a profile per slot line and club style, known plans, roles and knobs."""
     path = pack / "core" / "engine" / "brains.json"

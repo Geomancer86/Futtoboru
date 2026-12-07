@@ -59,17 +59,20 @@ public final class GraphicsQuality {
     /** C-15: milliseconds per frame the new light and particle effects may add at each level (low, medium, high, ultra). */
     private static final float[] DEFAULT_BUDGET_MS = { 0f, 0.5f, 1.5f, 3f };
 
-    private static final Set<String> TOP_LEVEL_FIELDS = Set.of("schemaVersion", "default", "budgetMs", "modules");
+    private static final Set<String> TOP_LEVEL_FIELDS = Set.of("schemaVersion", "default", "budgetMs", "autoPick",
+            "modules");
 
     // module -> knob -> one value per level
     private final Map<String, Map<String, float[]>> knobs;
     private final VfxSwitches switches;
     private final String fileDefault;
     private final float[] budgetMs;
+    private final QualityPick.Thresholds autoPick;
     private String quality;
 
     private GraphicsQuality(Map<String, Map<String, float[]>> knobs, String fileDefault, float[] budgetMs,
-            VfxSwitches switches) {
+            VfxSwitches switches, QualityPick.Thresholds autoPick) {
+        this.autoPick = autoPick;
         this.knobs = knobs;
         this.budgetMs = budgetMs;
         this.fileDefault = fileDefault;
@@ -136,7 +139,10 @@ public final class GraphicsQuality {
             }
             parsed.put(module.name, moduleKnobs);
         }
-        return new GraphicsQuality(parsed, byDefault, budgetMs, new VfxSwitches(parsed.keySet(), forcedOff));
+        JsonValue pick = root.get("autoPick");
+        QualityPick.Thresholds autoPick = pick == null ? QualityPick.Thresholds.DEFAULTS
+                : QualityPick.Thresholds.parse(pick);
+        return new GraphicsQuality(parsed, byDefault, budgetMs, new VfxSwitches(parsed.keySet(), forcedOff), autoPick);
     }
 
     /** One number for every level, or one number per level in the order of {@link #QUALITIES}. */
@@ -191,6 +197,11 @@ public final class GraphicsQuality {
      */
     public float budgetMs() {
         return budgetMs[QUALITIES.indexOf(quality)];
+    }
+
+    /** VIEW-QPICK: the thresholds of the first-open benchmark (placeholders in the file). */
+    public QualityPick.Thresholds autoPick() {
+        return autoPick;
     }
 
     public String quality() {
