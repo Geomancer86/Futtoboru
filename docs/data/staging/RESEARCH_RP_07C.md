@@ -20,3 +20,10 @@ Not reached (time): albion-rovers, alloa-athletic, montrose, cowdenbeath, berwic
 
 Thin (list page truncated or few usable men): hamilton-academical (1 man), st-johnstone (2), dumbarton (3).
 
+## Fold (RP-07c, 2026-12-07)
+- `incoming/RP-07c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 31 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-07c.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 8 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1965-66/squads.json: `aberdeen` differs from the top-level record (top-level kept, sources/notes merged)
