@@ -199,5 +199,76 @@
     ],
     "confidence": "medium",
     "notes": "C2-18b: Scottish League clubs only (closed), every club of both divisions (37 in 1965-66)."
+  },
+  {
+    "to": "european-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1964-65: Internazionale), entered on top of their country's champion slot"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "football-league",
+        "fallback": "NONE",
+        "notes": "the First Division champions of the feeding season (1964-65: Manchester United); a champion already in as holders leaves the slot empty, it is not passed down the table"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "scottish-league",
+        "fallback": "NONE",
+        "notes": "the Scottish Division One champions (1964-65: Kilmarnock)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): the holders and one champion per association, read in the feeding season (ContinentalSeasonKeys: England and Scotland 1964-65 into UEFA 1965-66). Only the leagues the game holds as competitions are listed; the other UEFA champions join with their leagues (WORLD_1965 / CONT-02). Highest UEFA cup: a club here is out of the Cup Winners' Cup and the Fairs Cup (their excludeIfIn)."
+  },
+  {
+    "to": "cup-winners-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1964-65: West Ham United)"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "fa-cup",
+        "fallback": "RUNNER_UP",
+        "notes": "the FA Cup winners (1965: Liverpool); a winner already in the European Cup (a double) or in as holders passes the slot to the beaten finalist"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "scottish-cup",
+        "fallback": "RUNNER_UP",
+        "notes": "the Scottish Cup winners (1965: Celtic), same fallback"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): the holders and each association's cup winner; the one-UEFA-cup rule (EC > CWC > Fairs) is `excludeIfIn` (ContinentalEntry resolves the European Cup first). The runner-up fallback when the winner did the double is the design's reading (verify the 1965-66 regulation, CONT-R1). The Fairs Cup's invitation edges come with CONT-06."
   }
 ]

@@ -34,8 +34,8 @@ def organiser_errors(rec):
 
 def test_shipped_files_are_clean_and_listed():
     assert [f for f in shipped("pack.json")["files"] if f.startswith("continental/")] == [
-        "continental/copa-libertadores.json", "continental/european-cup.json"]
-    for name in ("european-cup", "copa-libertadores"):
+        "continental/copa-libertadores.json", "continental/cup-winners-cup.json", "continental/european-cup.json"]
+    for name in ("european-cup", "copa-libertadores", "cup-winners-cup"):
         rec = shipped(f"continental/{name}.json")
         errs, refs = errors(rec, name)
         assert errs == [] and organiser_errors(rec) == [], (name, errs)

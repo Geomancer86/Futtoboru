@@ -464,7 +464,9 @@ public class GameData {
                 "perAssociation", "int", "stage", "str", "count", "int", "clubs", "refs:club", "notes", "str",
                 // C2-13: down the table to the cap, the round its clubs enter, its own fallback and day
                 "fill", "bool", "round", "str", "fallback", "enum:qualification_fallback",
-                "qualificationDay", "monthday");
+                "qualificationDay", "monthday",
+                // CONT-05: the day a WITHDRAWAL row was announced (the news line)
+                "date", "date");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
         spec("authority", "id", "str!", "name", "str!", "shortName", "str", "country", "ref:country!", "parent", "str",
                 "level", "int", "founded", "datetime!", "sources", "strs!",
@@ -3607,7 +3609,9 @@ public class GameData {
                     if (ref.dropped) {
                         continue;
                     }
-                    if (resolve(ref.kind, ref.id) == null) {
+                    // CONT-05: a qualification record's competition may be a continental one (continental/<id>.json)
+                    boolean continentalId = COMPETITION.equals(ref.kind) && continental.get(ref.id) != null;
+                    if (!continentalId && resolve(ref.kind, ref.id) == null) {
                         if (ref.soft) { // FOUND-DIV3: left out of the list, as validate.py warns
                             report.warn(ref.where, ref.kind + " `" + ref.id + "` is in no loaded pack");
                             ref.dropped = true;
