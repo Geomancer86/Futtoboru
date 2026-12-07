@@ -20,6 +20,9 @@ import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
  */
 public class ScheduleScreenTable extends VisTable {
 
+    /** POL-05: the name of the deadline line over the upcoming card (tests) */
+    public static final String DEADLINE_STRIP = "pol05.fixtures.strip";
+
     private final Futtoboru game;
     private Club currentClub;
     private ShellSkin skin;
@@ -63,6 +66,21 @@ public class ScheduleScreenTable extends VisTable {
         }
         VisTable right = new VisTable();
         right.top();
+        // POL-05: the league's transfer deadline (days to it) and why, once the rule exists
+        LocalDate today = save.getGameDate().toLocalDate();
+        String strip = currentClub != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.stripLine(save, currentClub, today) : null;
+        com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.Marker marker = currentClub != null
+                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.marker(save, currentClub, today) : null;
+        if (strip != null && marker != null) {
+            com.kotcrab.vis.ui.widget.VisLabel line = new com.rndmodgames.futtoboru.ui.WrapLabel(
+                    marker.why() + " " + strip);
+            line.setName(DEADLINE_STRIP);
+            line.setWrap(true);
+            line.setColor(UiTheme.color("state.warning"));
+            right.add(line).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"))
+                    .padBottom(UiTheme.space("sm")).row();
+        }
         right.add(MonthView.upcomingCard(save, skin, this::open)).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
         if (currentClub != null) { // TOUR-01: the close-season tour (shows only when there is one to show)

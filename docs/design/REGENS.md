@@ -158,7 +158,7 @@ man moves to a playable level; Scores/Names = no regens (no men are simulated).
 | **P2 regen core** | RG-4 profile extraction (source A at load, source B at retirement) · RG-5 template pick + body + label in `CandidatePools` · RG-6 same in `ContractManager` fill and `AiSquads` · RG-7 man page provenance line + New Game controls | regens appear |
 | **P3 hype** | RG-8 hype record + observer rule on Perception · RG-9 WeeklyPaper and scout report lines, stars · RG-10 fame/wage/AI interest effects, settle + bust lines | "the next X" |
 | **P4 archives** | RG-11 `archive.json` schema + loader via mod folders · RG-12 "Export this world's archive" from a save (retired men + fame) · RG-13 `tools/data/export_archive.py` from packs and from old databases | reuse past databases and other careers |
-| **P5 youth (era-gated)** | schoolboy notes become tracked boys who reach the pools at 17 (1890s); youth sides / intake day when sourced per country; academy post-1.0 (CLUB_GROWTH) | a regen can be found before 17 |
+| **P5 youth (era-gated)** | schoolboy notes become tracked boys who reach the pools at 17; youth sides / intake day only where sourced; academy post-1.0 (CLUB_GROWTH). Design and cards RG-14..19 in §12 | a regen can be found before 17 |
 
 Tests: each lane its own unit tests + headless screen test where it touches a screen (D46/D40). One determinism test
 (same seed, same regens) and one distribution check (share of "next X" claims that reach the template's peak sits in
@@ -170,6 +170,26 @@ and `AiSquads`' generated men roll through the same `Regens.Door`; the local man
 AI slot's position ×3 (placeholder); an AI squad's regen keeps his slot, stores `regenOf` + ceiling on the squad man, and
 takes the template's shape only when his club is raised to live records. `CareerCarryOver`'s local men stay plain (a
 fresh career has no B pool yet; their position is the lost man's).
+
+RG-11 as built (`engine/regen/RegenArchives`, no save bump): `mods/data/<id>/archive.json` (schema in DATA_MODEL
+"Regen archives"); New Game lists installed archives as opt-in boxes under the regen rows (greyed while regens are off),
+the ids go to world option `regenArchives`, and the chosen profiles join the pool at career start as source C, then
+every door (pools, squad fill, AI squads, D31) draws them under the record's rules. An archive profile carrying a
+`dataId` the world already holds is drawn through that man's own profile. Settings shows the chosen ids.
+
+RG-12 as built (`engine/regen/RegenArchiveExport`, no save bump, nothing in the save changes): Settings, World tab,
+"Export this world's archive" writes the career's source B profiles (retired men of every club, D31) with their fame
+to `mods/data/world-<club>-<season>-<seed>/archive.json` in the RG-11 schema; a sourced man keeps `dataId`. A and C stay
+out; a profile the loader would refuse is left out, a peak age outside 15-45 dropped, traits/fame clamped. Exporting
+the same world again replaces the file. Off (with the reason) while nobody has retired.
+
+RG-13 as built (`tools/data/export_archive.py`, no game code, no save change): `packs [SOURCE]` reads a data tree (this
+repo's gamedata, an older release's jar/zip, a pack or a mod folder of packs) and writes one profile per rated sourced man
+at his best season (highest R, earliest on a tie; generated men never; the tree's person aliases followed; `dataId` kept),
+shape = his rating's attributes without the dice (RatingProfile), fame = PlayerFame with the League band base; `csv FILE`
+reads another database's table (name, era/season, country, peakR/tier/ability, optional attribute columns rescaled from
+`--attr-range`). Profiles go through the loader's checks (refused ones listed on stderr) into
+`mods/data/<id>/archive.json`; same input, byte-identical file. `ExportArchiveToolTests` loads the tool's committed sample.
 
 ## 9. Decided (producer, 2026-12-06, D75)
 
@@ -240,3 +260,68 @@ wage/interest effects, settle and bust → RG-11..13 archives → P5 youth (era-
   widens to the country's whole record (same country, still never cross-country).
 - RP-15 offline fill stays labelled `generated` (D65) but takes RG-1 names and an era archetype shape; runtime regens
   start at the first rollover. Packs never hold regens (rule §4.7).
+
+## 12. P5 youth (design, 7 Dec; cards RG-14..19, no code yet)
+
+Today a regen first exists the day he reaches a door at 17-19 (§4.3). P5 lets the secretary meet him earlier: as a
+schoolboy or local lad he is **noted** at 14-16 (D28 Q9: signings 17+, schoolboys only "noted"), followed for a year or
+two, and walks into the same pool at 17. Nobody is signed younger than 17 in this phase.
+
+**What the player sees and decides.** A "Boys worth watching" list (a tab on the existing scouting/candidates screen,
+not a new screen): name, age, home town, school or works side, words + stars (D46), and a hype line if RG-8 gave him one.
+Decisions: keep an eye on him (costs a visit day, nothing else), write to his schoolmaster or father to say the club is
+interested (raises his chance to choose us at 17, small), or leave him. At 17 he appears in `CandidatePools` as an
+ordinary candidate with a "followed since {year}" line. A man we followed is easier to judge (his sigma is smaller, see
+Perception) and may accept a lower first wage. Ignoring a boy costs nothing; he may go to a rival.
+
+**Era gating (dates are sourced where the research has them, else `placeholder` and listed in PLACEHOLDERS).**
+
+| Era | What exists | Source state |
+|---|---|---|
+| 1888-1890s | schoolboys and local lads are noted (RECRUITMENT_AND_TRIALS `schoolboy` row: Sheffield from 1889, London 1892, wider from 1904); tracked to 17, then the pools. No club youth side | sourced (D28) for the city dates; the rest placeholder |
+| 1900s-1950s | works, church and boys' club sides in the home region; reserve sides where a pack's club record shows one; an **intake day** (trial day for boys) only for a club/year with a source | per club and country, else off; any generic date is `placeholder` and marked |
+| 1960s (1965 start) | youth sides and an apprentice intake at the sourced clubs; the rest as above | off until a source is found; placeholder otherwise |
+| after 1.0 | academies (club-run, cost, coaches, scouting network) | CLUB_GROWTH; **not built in P5** |
+
+Where a club has no sourced youth side or intake day, it simply has the lads-and-schoolboys rule above. Nothing is
+invented as history: a placeholder date changes only when the boy can be spotted, never what a club "had".
+
+**Feeds the existing doors, no second generator.** A boy is made by `Regens.Door` exactly as today (profile, template,
+ceiling, name pool), only at age 14-16 with his *current* attributes scaled to his age, and stored on the world's
+`boys` list. At 17 the stored man (same id, same body) is handed to `CandidatePools` instead of a fresh draw: the pool
+takes boys first and fills the rest as now. The share dial (§7) counts boys as regens; turning regens off turns the
+list off. Boys' ceilings use RG-3a's field; growth to 17 uses `Ageing` as is.
+
+**AI parity (D31).** AI clubs get the same boys: each AI club in a Full/Quick league notes its own local boys by the same
+rule, and a boy we ignore may be taken at 17 by the club nearest his home (seeded, one line in the paper if he was
+hyped). Squads/Scores/Names leagues keep §7 (no boys).
+
+**Saved.** The `boys` list (id, regen fields, age, home area, followed-by club ids, our status: noted / written to /
+none, year noted) is saved in full like every invented record, optional in the save (old saves start with an empty list
+and fill from the next 1 May). No packs change.
+
+**Shown (D46).** Boys carry words + stars from the observer's judgment (`PerceptionStars`, spread follows the
+observer), never numbers by default; "believed better than Y" lines reuse RG-9 wording.
+
+| Card | What | Model | Done (player / test) |
+|---|---|---|---|
+| RG-14 | `Boy` record + `boys` list in the save (optional field); `Regens.Door` can make a 14-16 boy, scaled current attributes, same fork scheme | Sonnet | test: same seed same boys; save/load round trip; old save loads empty |
+| RG-15 | yearly intake of boys per region on 1 May (era table gate; `placeholder` dates in one data file, listed in PLACEHOLDERS) incl. AI clubs' own lists | Sonnet | test: no boys before the 1889 Sheffield date, boys after; every Full/Quick AI club has a list |
+| RG-16 | "Boys worth watching" tab: list, words + stars, keep-an-eye / write-to-schoolmaster / leave actions (visit-day cost) | Sonnet | player: sees a boy and acts on him; headless layout test of the tab |
+| RG-17 | at 17 the boy becomes a `CandidatePools` candidate (same man, "followed since" line, smaller sigma, interest bonus); an ignored boy may go to the nearest AI club | Sonnet | player: the boy we followed is in the pool; test: followed sigma < unfollowed, id continuity, AI take |
+| RG-18 | paper and man-page lines for a hyped boy ("a schoolmaster's letter names him the next {label}") reusing RG-8/9 | Sonnet | player: reads the line with stars; test: line printed only from a stored hype fact |
+| RG-19 | era gate for youth/reserve sides and intake day: data file per club/year `sourced` or `placeholder`; New Game World row "Youth: sourced only / with placeholder dates" | Sonnet | player: New Game shows the switch; test: sourced-only mode never spots a boy at a club without a source |
+
+Order: RG-14, 15, 16, 17 (playable), then 18, 19. Needs RG-3a, RG-5, RG-6; RG-18 needs RG-8/9. Academies stay out.
+
+**Open questions (producer decides; default first).**
+- **Q-P5-1 Age of noting.** 14-16 (schoolboy range, D28) · 12-16 · 15-16 only. Default: 14-16.
+- **Q-P5-2 Boys before the sourced dates.** None before Sheffield 1889 / London 1892, other regions use the placeholder
+  1904 date · none before 1904 anywhere · same from 1888. Default: first.
+- **Q-P5-3 Writing to a schoolmaster.** Small seeded bonus to choose us at 17, no money · costs a small fee · not in P5.
+  Default: bonus, no money.
+- **Q-P5-4 Share of boys among regens.** All regens come as boys where the era allows · only a third (the rest still
+  arrive at 17 by the old path) · all. Default: a third at first (placeholder), so nothing breaks if the tab is ignored.
+- **Q-P5-5 Intake day / youth sides before sourced.** Placeholder dates marked, off in "sourced only" · off until
+  sourced. Default: off until sourced; the switch in RG-19 exists so the producer can turn placeholders on.
+- **Q-P5-6 Younger signings for 1965.** Keep 17 · allow apprentice 16 from 1965 where sourced. Default: keep 17.

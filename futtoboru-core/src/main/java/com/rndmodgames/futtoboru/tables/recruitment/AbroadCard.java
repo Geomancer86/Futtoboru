@@ -126,7 +126,8 @@ public final class AbroadCard {
         double spread = MarketVerdict.spread(MarketVerdict.seenMinutes(save, club, p, root));
         Integer fee = Poaching.abroadFee(save, club, m.club(), p, day, root);
         t.add(MarketWords.line(v, spread, feeText(club, m.club(), fee, day), fee != null && fee >= 0
-                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null)).left().colspan(4)
+                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null, feeTheirs(club, m.club(), fee, day)))
+                .left().colspan(4)
                 .padBottom(UiTheme.space("xs")).row();
     }
 
@@ -139,6 +140,13 @@ public final class AbroadCard {
             return text("trf18_fee_beyond");
         }
         return LanguageModLoader.format("trf18_fee", TransferMoney.buyerText(mine, seller, fee, day));
+    }
+
+    /** POL-07: the same fee in the other club's money (small, after ours), or null in one money or without a fee */
+    static String feeTheirs(Club mine, Club seller, Integer fee, LocalDate day) {
+        com.rndmodgames.futtoboru.engine.finances.ForeignMoney pair = fee == null || fee < 0 ? null
+                : TransferMoney.buyerPair(mine, seller, fee, day);
+        return pair == null ? null : pair.theirs();
     }
 
     private static VisLabel head(String key) {

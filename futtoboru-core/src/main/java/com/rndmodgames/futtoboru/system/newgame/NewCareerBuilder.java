@@ -877,6 +877,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
         WorldOptions.recordRegens(currentGame, choices.regens(), choices.regenShare()); // RG-7
+        WorldOptions.recordRegenArchives(currentGame, choices.regens() ? choices.regenArchives() : null); // RG-11
         WorldOptions.recordHype(currentGame, choices.hype()); // RG-7b
         WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),
                 choices.leagueDetailPlayable()); // LD-02, LD-06
@@ -1037,8 +1038,27 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
                 packDb::getPersonByDataId);
 
+        // MGR65-DESK (D78): a manager's first week opens with the chairman's letter on the wage budget and the squad
+        try {
+            if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
+                Message chairman = com.rndmodgames.futtoboru.engine.club.ChairmanLetter.letter(currentGame,
+                        currentGame.getCurrentClub(), startRung);
+                if (chairman != null) {
+                    app.getGameEngine().getMessageManager().deliverMessage(chairman);
+                }
+            }
+        } catch (Exception e) {
+            Log.error(Log.UI_MENU, TAG, "ERROR creating the chairman's letter:", e);
+        }
+
         // RG-4 (D75): the regen profile pool starts with the record, one profile of every sourced man (source A)
         com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(currentGame, packDb.getGameData());
+        // RG-11: then the archives the career opted into (source C), read from the mod folder once, saved with the pool
+        if (!WorldOptions.regenArchives(currentGame).isEmpty()) {
+            com.rndmodgames.futtoboru.engine.regen.RegenArchives.addTo(currentGame,
+                    com.rndmodgames.futtoboru.engine.regen.RegenArchives.chosen(currentGame,
+                            com.rndmodgames.futtoboru.engine.regen.RegenArchives.installed()));
+        }
 
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;

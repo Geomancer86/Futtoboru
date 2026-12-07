@@ -123,6 +123,25 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** RG-11: the regen archives (mod folder ids) the career opts into; none by default (REGENS Q3) */
+    private final java.util.TreeSet<String> regenArchives = new java.util.TreeSet<>();
+
+    /** @return the chosen archive ids, sorted (a copy) */
+    public java.util.List<String> regenArchives() {
+        return new java.util.ArrayList<>(regenArchives);
+    }
+
+    public NewCareerChoices regenArchive(String id, boolean on) {
+        if (id != null) {
+            if (on) {
+                regenArchives.add(id);
+            } else {
+                regenArchives.remove(id);
+            }
+        }
+        return this;
+    }
+
     /** W-11: the Sandbox rule book picks of the new career (only read when the world setting is Sandbox) */
     private final com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks sandboxPicks =
             new com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks();

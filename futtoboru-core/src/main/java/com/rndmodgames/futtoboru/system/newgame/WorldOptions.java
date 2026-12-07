@@ -54,6 +54,9 @@ public final class WorldOptions {
     /** RG-7: the {@link RegenShare} id when not the default (Some); absent = Some */
     public static final String REGEN_SHARE = "regenShare";
 
+    /** RG-11: the regen archives the career opted into, ids comma-separated in order; absent = none (REGENS Q3) */
+    public static final String REGEN_ARCHIVES = "regenArchives";
+
     /** RG-7b: "off" when the world was made without press hype; absent = hype on (older saves load unchanged) */
     public static final String HYPE = "hype";
 
@@ -345,6 +348,40 @@ public final class WorldOptions {
         }
     }
 
+    /** RG-11: writes the archives a new career opted into (none, the default, leaves no mark). */
+    public static void recordRegenArchives(SaveGame game, java.util.Collection<String> ids) {
+        if (game == null) {
+            return;
+        }
+        java.util.TreeSet<String> clean = new java.util.TreeSet<>();
+        if (ids != null) {
+            for (String id : ids) {
+                if (id != null && !id.isBlank() && !id.contains(",")) {
+                    clean.add(id.trim());
+                }
+            }
+        }
+        if (clean.isEmpty()) {
+            game.getWorld().remove(REGEN_ARCHIVES);
+        } else {
+            game.getWorld().put(REGEN_ARCHIVES, String.join(",", clean));
+        }
+    }
+
+    /** RG-11: the archive ids the game opted into, sorted (none for a null game or an older save). */
+    public static java.util.List<String> regenArchives(SaveGame game) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        String v = game == null || game.getWorld() == null ? null : game.getWorld().get(REGEN_ARCHIVES);
+        if (v != null) {
+            for (String id : v.split(",")) {
+                if (!id.isBlank()) {
+                    out.add(id.trim());
+                }
+            }
+        }
+        return out;
+    }
+
     /** RG-7b: writes the press hype option of a new career (on, the default, leaves no mark). */
     public static void recordHype(SaveGame game, boolean on) {
         if (game == null) {
@@ -444,6 +481,9 @@ public final class WorldOptions {
         }
         if (regenShare(game).nonDefault()) {
             out.put(REGEN_SHARE, regenShare(game).id());
+        }
+        if (!regenArchives(game).isEmpty()) {
+            out.put(REGEN_ARCHIVES, String.join(",", regenArchives(game)));
         }
         if (!hype(game)) {
             out.put(HYPE, "off");

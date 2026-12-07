@@ -43,12 +43,17 @@ public final class Guarantors {
 
     /** @return what the guarantors pay in for the club now: their generosity's worth, at most its debt (book money) */
     public static BigDecimal amount(Club club, String standing) {
+        return amount(club, standing, BigDecimal.ONE);
+    }
+
+    /** ECO65-WALK: as above, their pounds (figures of 1888) carried to the day's price level by {@code level} */
+    public static BigDecimal amount(Club club, String standing, BigDecimal level) {
         BigDecimal debt = BudgetManager.debt(club);
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         if (debt.signum() <= 0 || committee == null) {
             return BigDecimal.ZERO;
         }
-        BigDecimal each = ContractBand.LEAGUE.equals(standing) ? LEAGUE_POUNDS : OTHER_POUNDS;
+        BigDecimal each = (ContractBand.LEAGUE.equals(standing) ? LEAGUE_POUNDS : OTHER_POUNDS).multiply(level);
         double generosity = 0;
         for (CommitteeMember m : committee.getMembers()) {
             if (m != null) {

@@ -4,6 +4,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.engine.recruitment.MarketVerdict;
 import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.tables.ForeignMoneyCell;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -38,6 +39,12 @@ public final class MarketWords {
      * @param feeTip  its hover (the original), or null
      */
     public static VisTable line(MarketVerdict.Verdict v, double spread, String feeText, String feeTip) {
+        return line(v, spread, feeText, feeTip, null);
+    }
+
+    /** POL-07: as {@link #line(MarketVerdict.Verdict, double, String, String)} with the fee in their money after it, small */
+    public static VisTable line(MarketVerdict.Verdict v, double spread, String feeText, String feeTip,
+            String feeTheirs) {
         VisTable t = new VisTable();
         t.setName(NAME);
         float gap = UiTheme.space("sm");
@@ -59,7 +66,10 @@ public final class MarketWords {
             VisLabel fee = new WrapLabel(feeText);
             fee.setName(FEE);
             fee.setColor(UiTheme.color("text.secondary"));
-            t.add(feeTip != null ? UiTooltips.tipText(fee, feeTip) : fee).left();
+            if (feeTip != null) {
+                UiTooltips.tipText(fee, feeTip);
+            }
+            t.add(ForeignMoneyCell.of(fee, feeTheirs, UiTheme.size("text.wrap"))).left();
         }
         return t;
     }

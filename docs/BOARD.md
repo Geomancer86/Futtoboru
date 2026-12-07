@@ -9,33 +9,19 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| RG-11 / RG-12 / RG-13 (regen lane, D75) (research PM slots) | WORKSTATION | `ws/RG-11`, `ws/RG-12`, `ws/RG-13` | 2026-12-07 |
+| PH65-LIST (D78: scripted 1965 first month lists every placeholder number the player meets, feeds RP-31) (WS lane) | WORKSTATION | `ws/PH65-LIST` | 2026-12-07 |
+| CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
+| CONT-16a (Copa Libertadores 1966 for the Argentine career: groups, semi groups, final; Boca/River enter Feb 1966; AI too) (WS lane) | WORKSTATION | `ws/CONT-16a` | 2026-12-07 |
+| REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
+| RG-14 (P5 youth: Boy record + save list + Door 14-16, on Q-P5 defaults) (research PM slot) | WORKSTATION | `ws/RG-14` | 2026-12-07 |
+| ARG-PLAY-8 (ARG-PRE: Argentina pre-league beginnings start, D71) (research PM slot) | WORKSTATION | `ws/ARG-PLAY-8` | 2026-12-07 |
 | FOLD65 (research fold RP-17d/e, 07c, 13/13b, 40, DATES-c2/c3 + REBUILD65b chairmen) (research PM slot) | WORKSTATION | `ws/FOLD65` | 2026-12-07 |
-| RG-7b (press hype control + LEAGUE_DETAIL squads rule) / RG-9 / RG-10 (regen lane) (research PM slots) | WORKSTATION | `ws/RG-7b`, `ws/RG-9`, `ws/RG-10` | 2026-12-07 |
-| FIX-PLAYERPAGE-960 (player page overflows at 960x540, root fix in shared widgets, D31) (research PM slot) | WORKSTATION | `ws/FIX-PLAYERPAGE-960` | 2026-12-07 |
-| RG-5 / RG-6 / RG-7 / RG-8 (regen lane, D75) (research PM slots) | WORKSTATION | `ws/RG-5`, `ws/RG-6`, `ws/RG-7`, `ws/RG-8` | 2026-12-07 |
-| RG-4 (regen profile extraction, D75 standing regen lane; research slot reassigned while 1965 research sits at the Wikipedia ceiling) (research PM slot) | WORKSTATION | `ws/RG-4` | 2026-12-07 |
-| FIX-CARRYOVER (develop red: CarryOverFlowTest 1889 carry-on 'only the save's men', D31, Opus) (research PM slot) | WORKSTATION | `ws/FIX-CARRYOVER` | 2026-12-07 |
-| FIX-SETTINGS-960 (Settings 8 px sideways scroll at 960x540, root fix) (research PM slot) | WORKSTATION | `ws/FIX-SETTINGS-960` | 2026-12-07 |
-| TAC65-12 (CAL-65 advisory report) / PEN-WHISTLE (penalty award whistle, ECS) (research PM slots) | WORKSTATION | `ws/TAC65-12`, `ws/PEN-WHISTLE` | 2026-12-07 |
-| FIX-BUILD-ATOMIC (build_start_pack builds into temp, swaps on success) / REBUILD65 (season-1965-66 from current staging) (research PM slots); SND-07 (crowd playback, WS) | WORKSTATION | `ws/FIX-BUILD-ATOMIC`, `ws/REBUILD65`, `ws/SND-07` | 2026-12-07 |
-| SND-05 (match sound wiring in MatchWatchView, on SND-09/10/06/04b) | WORKSTATION | `ws/SND-05` | 2026-12-07 |
-| LC65-SF (League Cup semi-final legs on separate days) / CONT-SRC (UEFA 1965 subs rule + Fairs/Mitropa organisers, sourced) (research PM slots) | WORKSTATION | `ws/LC65-SF`, `ws/CONT-SRC` | 2026-12-07 |
-| SND-11 (instant-result ticker sounds, on SND-08/06/10) | WORKSTATION | `ws/SND-11` | 2026-12-07 |
-| SND-04b (whistle/event cues + replay ring, Opus, on SND-04a) | WORKSTATION | `ws/SND-04b` | 2026-12-07 |
-| SND-09 (crowd SFX, research PM slot, on SND-08) / SND-06 (crowd sound model, WS lane, on SND-03) | WORKSTATION | `ws/SND-09`, `ws/SND-06` | 2026-12-07 |
-| GATE65-01 (1965 gate income: receipts, away share, levy, m$n; AI too) (research PM slot) | WORKSTATION | `ws/GATE65-01` | 2026-12-07 |
-| SND-03 (audio manifests + checks) / SND-04a (ECS ball cue tap, Opus) / SND-10 (volume settings) (WS lanes); SND-08 (ball + whistle SFX, research PM slot) | WORKSTATION | `ws/SND-03`, `ws/SND-04a`, `ws/SND-10`, `ws/SND-08` | 2026-12-07 |
-| ARG65-02b (RP-09b/09c Argentine stars into the 1965 squads) / ARG65-07b (2 new Primera D affiliates + 1966 calendar) (research PM lanes) | WORKSTATION | `ws/ARG65-02b`, `ws/ARG65-07b` | 2026-12-07 |
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
-| ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
-| PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
-| POL-04 (bug, B3 next v2 #4): dfb-1950 body becomes germany after 1990 (dated successor via aliases), no 1965 change | BOOK3PRO | `b3/POL-04` | 2026-12-07 |
-| FIX-REDDEV (D31): develop red: SeasonWindowGuardTest (DetailMaterialiser:544 English contract window) + TurnProfessionalTests x2 (a second save differs) | BOOK3PRO | `b3/FIX-REDDEV` | 2026-12-07 |
-| POL-05 (QoL, B3 next v2 #5): transfer deadline and windows on the calendar strip and Fixtures, with a why line | BOOK3PRO | `b3/POL-05` | 2026-12-07 |
+| POL-08 (QoL, B3 next v2 #8): Abroad list - 'will not sell' up front (word + why) and a 'willing only' filter | BOOK3PRO | `b3/POL-08` | 2026-12-07 |
+| POL-11 (UI, B3 next v2 #11): two-leg ties - aggregate in preview, result and cup page; penalties lot / extra time shown as such | BOOK3PRO | `b3/POL-11` | 2026-12-07 |
+| VIEW-NIGHT (B3 next v2 #12; ECS view, B3-owned): floodlit evening matches in the viewer - pylons from the ground's floodlight flag (1956+), light pools, night sky; dusk grade by clock and date (E-21i rest) | BOOK3PRO | `b3/VIEW-NIGHT` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -46,13 +32,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 6 | POL-06 (QoL) | "Laws of this season" page (Club/Info menu, any era): rules in force from `EraRules`/`PostwarRules` in words, mid-season changes dated; START65-13's letter links to it later | Sonnet | review §1 |
-| 7 | POL-07 (UI) | money: converted sum inline (ours, theirs in small type) where hover is the only way today: market, offers, books | Sonnet | review §3-4 |
-| 8 | POL-08 (QoL) | Abroad list: "will not sell" up front (word + why) and a "willing only" filter, so the list stops being refusals | Sonnet | review §3; TRF-11 |
-| 9 | POL-09 (QoL) | pools/TV distribution forecast line on Finances before season end (last year's figure, `placeholder`) | Sonnet | review §4; ECO-12/13 |
-| 10 | POL-10 (UI) | staff overview screen for a multi-post club: posts, holders, effects in words + stars, vacancies | Sonnet | review §8; MGR posts |
-| 11 | POL-11 (UI) | two-leg ties: aggregate in preview, result and cup page; penalties lot / extra time shown as such | Sonnet | review §5; C2 sections |
-| 12 | VIEW-NIGHT | floodlit evening matches in the viewer: pylons from the ground's floodlight flag (1956+), light pools, night sky; dusk grade by clock and date (E-21i rest) | Sonnet | MATCH_VIEWER_PLAN E-21i; ECO-14 |
 | 13 | VIEW-65 | the 1950s-60s look by date: white ball (era rule), shirt numbers, kits and terraces by era; screenshot scenes re-pinned (E-21l) | Sonnet | MATCH_ERA_ATMOSPHERE; ER65 |
 | 14 | ENG-PITCH65 | ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | Sonnet | review §1 |
 | 15 | TS-01 | trial day offers drills or a practice game (our men + trialist, small sides); AI picks by position | Sonnet | RECRUITMENT_AND_TRIALS §5.4b |

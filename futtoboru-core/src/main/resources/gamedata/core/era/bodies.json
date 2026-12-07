@@ -1229,7 +1229,7 @@
       "sources": [
         "https://en.wikipedia.org/wiki/German_Football_Association"
       ],
-      "notes": "W65-04 (D73, WORLD_1965 4.2): legally refounded in Stuttgart on 21 January 1950 by the West German regional associations; full FIFA membership again 22 September 1950 (sourced). Its country is `west-germany` (D73 Q1 B), so its edges end with that state on 2 October 1990; after reunification it is Germany's association again (a country move for bodies is a later card). T2: powers, seats and majority are D30 placeholders."
+      "notes": "W65-04 (D73, WORLD_1965 4.2): legally refounded in Stuttgart on 21 January 1950 by the West German regional associations; full FIFA membership again 22 September 1950 (sourced). Its country is `west-germany` (D73 Q1 B), so its edges end with that state on 2 October 1990; after reunification it is Germany's association again (POL-04: from 3 Oct 1990 the body reads as `germany`, the country successor of `west-germany`, via `StatesByDate.countryIdOn`; its id stays). T2: powers, seats and majority are D30 placeholders."
     },
     {
       "id": "knvb",

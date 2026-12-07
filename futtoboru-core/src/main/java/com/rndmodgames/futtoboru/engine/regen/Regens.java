@@ -205,6 +205,7 @@ public final class Regens {
             boolean sandbox = mode == WorldMode.SANDBOX;
             int window = mode == WorldMode.LIVING_HISTORY ? LIVING_WINDOW : HISTORICAL_WINDOW;
             Set<String> withCareer = new HashSet<>();
+            Set<String> known = new HashSet<>(); // RG-11: men with a record or career profile in this world
             Map<String, Integer> lastRegen = new HashMap<>();
             for (RegenProfile r : pool) {
                 String k = original(r);
@@ -213,6 +214,9 @@ public final class Regens {
                 }
                 if (RegenProfile.CAREER.equals(r.getSource())) {
                     withCareer.add(k);
+                }
+                if (!RegenProfile.ARCHIVE.equals(r.getSource())) {
+                    known.add(k);
                 }
                 if (r.getLastRegenSeason() != null) {
                     lastRegen.merge(k, r.getLastRegenSeason(), Math::max);
@@ -236,6 +240,9 @@ public final class Regens {
                 }
                 if (RegenProfile.RECORD.equals(r.getSource()) && withCareer.contains(k)) {
                     continue; // drawn through his career profile
+                }
+                if (RegenProfile.ARCHIVE.equals(r.getSource()) && known.contains(k)) {
+                    continue; // RG-11: an archived man this world knows is drawn through its own profile
                 }
                 Integer last = lastRegen.get(k);
                 if (last != null && season - last < COOLDOWN_SEASONS) {
@@ -330,12 +337,18 @@ public final class Regens {
         return r.getEra() == null || (r.getEra() <= season && season - r.getEra() <= window);
     }
 
-    /** @return the man a profile came from: {@code d:<data id>} or {@code p<person id>} */
+    /**
+     * @return the man a profile came from: {@code d:<data id>} or {@code p<person id>}; RG-11: an archive profile with
+     *         neither is its own man ({@code c:<profile id>})
+     */
     static String original(RegenProfile r) {
         if (r.getPersonDataId() != null) {
             return "d:" + r.getPersonDataId();
         }
-        return r.getPersonId() != null ? "p" + r.getPersonId() : null;
+        if (r.getPersonId() != null) {
+            return "p" + r.getPersonId();
+        }
+        return RegenProfile.ARCHIVE.equals(r.getSource()) && r.getId() != null ? "c:" + r.getId() : null;
     }
 
     static String key(Person person) {
