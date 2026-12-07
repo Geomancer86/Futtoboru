@@ -146,4 +146,18 @@ class RegenOptionsTests extends BaseTest {
         assertTrue(Regens.likenessStars(like, true).exact());
         assertFalse(Regens.likenessStars(0.5, false).exact(), "an outsider is not sure");
     }
+
+    @Test
+    void pressHypeDefaultsOnLeavesNoMarkAndSurvivesASave() {
+        SaveGame g = game();
+        WorldOptions.recordHype(g, true);
+        assertTrue(WorldOptions.hype(g) && WorldOptions.hype(new SaveGame()) && g.getWorld().get(WorldOptions.HYPE) == null);
+        assertFalse(WorldOptions.nonDefault(g).containsKey(WorldOptions.HYPE));
+        WorldOptions.recordHype(g, false);
+        assertEquals("off", WorldOptions.nonDefault(g).get(WorldOptions.HYPE));
+        LoadResult back = SaveCodec.decode(SaveCodec.encode(g, "RG-7b", LocalDateTime.of(2000, 1, 1, 0, 0)));
+        assertTrue(back.isLoaded(), back.toString());
+        assertFalse(WorldOptions.hype(back.getGame()));
+        assertFalse(Hype.enabled(back.getGame()));
+    }
 }

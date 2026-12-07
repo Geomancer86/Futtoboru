@@ -54,6 +54,9 @@ public final class WorldOptions {
     /** RG-7: the {@link RegenShare} id when not the default (Some); absent = Some */
     public static final String REGEN_SHARE = "regenShare";
 
+    /** RG-7b: "off" when the world was made without press hype; absent = hype on (older saves load unchanged) */
+    public static final String HYPE = "hype";
+
     /** the key {@link #nonDefault} gives a typed seed under (its value is the seed) */
     public static final String SEED = "seed";
 
@@ -342,6 +345,23 @@ public final class WorldOptions {
         }
     }
 
+    /** RG-7b: writes the press hype option of a new career (on, the default, leaves no mark). */
+    public static void recordHype(SaveGame game, boolean on) {
+        if (game == null) {
+            return;
+        }
+        if (on) {
+            game.getWorld().remove(HYPE);
+        } else {
+            game.getWorld().put(HYPE, "off");
+        }
+    }
+
+    /** RG-7b: true unless the game was made with press hype off (a null game or an older save: on). */
+    public static boolean hype(SaveGame game) {
+        return game == null || game.getWorld() == null || !"off".equals(game.getWorld().get(HYPE));
+    }
+
     /** RG-7: true unless the game was made with regens off (a null game or an older save: on). */
     public static boolean regens(SaveGame game) {
         return game == null || game.getWorld() == null || !"off".equals(game.getWorld().get(REGENS));
@@ -424,6 +444,9 @@ public final class WorldOptions {
         }
         if (regenShare(game).nonDefault()) {
             out.put(REGEN_SHARE, regenShare(game).id());
+        }
+        if (!hype(game)) {
+            out.put(HYPE, "off");
         }
         if (anachronism(game)) {
             out.put(ANACHRONISM, "true");

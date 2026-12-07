@@ -27,7 +27,11 @@ import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Attr;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
 import com.rndmodgames.futtoboru.engine.season.Ceiling;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
 /**
@@ -252,13 +256,48 @@ public final class Hype {
 
     // ------------------------------------------------------------------------------------------------ the week
 
-    /** RG-7 wires the World "Press hype" control here; on until then (REGENS.md §7 default On). */
+    /** RG-7b: the World "Press hype" control (REGENS.md §7, default On; an older save reads On). */
     public static boolean enabled(SaveGame game) {
-        return game != null;
+        return game != null && WorldOptions.hype(game);
+    }
+
+    /**
+     * RG-7b, REGENS.md §7 "per league detail": Full/Quick = everything; Squads = regens with ceiling, no hype unless
+     * the man moves to a playable level (his club's level then builds); Scores/Names/Off simulate no men.
+     */
+    public static boolean levelAllows(Detail detail) {
+        return detail != null && detail.canBePlayable();
+    }
+
+    /** RG-7b: true when the club's league level may carry hype (a club with no league and no country is not gated). */
+    static boolean speaksAbout(SaveGame game, Club club) {
+        if (club.getCountry() == null && Leagues.of(game, club) == null) {
+            return true;
+        }
+        return levelAllows(LeagueDetail.of(game, club).detail());
+    }
+
+    /** Hype is off: every live claim loses ground each Monday and fades at 0; nothing new is raised. */
+    static void fadeAll(SaveGame game, LocalDate day) {
+        for (HypeClaim c : game.getHypeClaims()) {
+            if (!c.live()) {
+                continue;
+            }
+            double conf = (c.getConfidence() == null ? START_CONFIDENCE : c.getConfidence()) - 2 * FADE;
+            conf = Math.round(Math.max(0, conf) * 1000) / 1000.0;
+            c.setConfidence(conf);
+            if (conf <= 0) {
+                c.setFadedOn(day);
+            }
+        }
     }
 
     /** Mondays: every live claim re-read, grown, faded or settled; then every voice may raise new ones. */
     public static void weekly(SaveGame game, LocalDateTime today, RandomSource root) {
+        if (game != null && today != null && today.getDayOfWeek() == DayOfWeek.MONDAY && !enabled(game)) {
+            fadeAll(game, today.toLocalDate());
+            return;
+        }
         if (!enabled(game) || today == null || root == null || today.getDayOfWeek() != DayOfWeek.MONDAY
                 || game.getAllClubs() == null) {
             return;
@@ -331,7 +370,7 @@ public final class Hype {
         int season = ContractCalendar.seasonOf(day);
         Map<String, Voice> papers = new LinkedHashMap<>();
         for (Club club : clubs) {
-            List<Player> young = young(club, day);
+            List<Player> young = young(game, club, day);
             String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
             papers.computeIfAbsent(country == null ? "world" : country, Hype::paper);
             if (young.isEmpty()) {
@@ -357,7 +396,7 @@ public final class Hype {
                 if (club == rival) {
                     continue;
                 }
-                for (Player p : young(club, day)) {
+                for (Player p : young(game, club, day)) {
                     for (Voice v : voices) {
                         consider(game, day, season, root, v, p, club, judges);
                     }
@@ -367,7 +406,7 @@ public final class Hype {
         for (Club club : clubs) {
             String country = club.getCountry() != null ? club.getCountry().getDataId() : "world";
             Voice paper = papers.get(country);
-            for (Player p : young(club, day)) {
+            for (Player p : young(game, club, day)) {
                 consider(game, day, season, root, paper, p, club, judges);
             }
         }
@@ -547,9 +586,9 @@ public final class Hype {
         return null; // the man who said it has left the club: nobody keeps it up
     }
 
-    static List<Player> young(Club club, LocalDate day) {
+    static List<Player> young(SaveGame game, Club club, LocalDate day) {
         List<Player> out = new ArrayList<>();
-        if (club.getPlayers() == null) {
+        if (club.getPlayers() == null || !speaksAbout(game, club)) {
             return out;
         }
         for (Player p : club.getPlayers()) {

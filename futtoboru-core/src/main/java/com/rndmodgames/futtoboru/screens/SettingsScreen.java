@@ -720,6 +720,9 @@ public class SettingsScreen implements Screen {
         } else if (WorldOptions.regenShare(current).nonDefault()) {
             worldRow(pane, text("regen_share"), text(WorldOptions.regenShare(current).labelKey()), help);
         }
+        if (!WorldOptions.hype(current)) { // RG-7b
+            worldRow(pane, text("hype_title"), text("regen_off"), help);
+        }
         // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
     }
 

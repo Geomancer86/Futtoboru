@@ -145,6 +145,8 @@ public class NewCareerScreen implements Screen {
     private ShellChoice regensChoice;
     private ShellChoice regenShareChoice;
     private Label regenWhy;
+    private ShellChoice hypeChoice; // RG-7b
+    private Label hypeWhy;
     /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
     private VisTable ruleBook;
     // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
@@ -792,6 +794,16 @@ public class NewCareerScreen implements Screen {
         regenWhy.setName("regen-why");
         regenWhy.setWrap(true);
         shareWidth(content.add(regenWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-7b (REGENS section 7): press hype, On by default
+        content.add(caption("hype_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        hypeChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.hype() ? 0 : 1,
+                index -> pickHype(index == 0));
+        hypeChoice.setName("hype-choice");
+        content.add(hypeChoice).left().row();
+        hypeWhy = new WrapLabel(text("hype_why"), skin.smallDimStyle);
+        hypeWhy.setName("hype-why");
+        hypeWhy.setWrap(true);
+        shareWidth(content.add(hypeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
         content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         VisTable seedRow = new VisTable();
@@ -1415,6 +1427,24 @@ public class NewCareerScreen implements Screen {
     void pickRegenShare(RegenShare share) {
         choices.regenShare(share);
         showRegens();
+    }
+
+    /** RG-7b: press hype on or off for the new world */
+    void pickHype(boolean on) {
+        choices.hype(on);
+        if (hypeChoice != null) {
+            hypeChoice.select(on ? 0 : 1);
+        }
+        if (hypeWhy != null) {
+            if (on) {
+                hypeWhy.setText(text("hype_why"));
+            } else {
+                hypeWhy.setText(text("hype_why_off"));
+            }
+        }
+        if (summary != null) {
+            refresh();
+        }
     }
 
     private void showRegens() {
