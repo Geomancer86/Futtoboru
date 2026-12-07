@@ -654,8 +654,8 @@ public class GameData {
                 "strs!", "clubs", "refs:club!", "size", "int!", "monthly", "int!", "sourceKinds", "enums:source_kind!",
                 "originClubs", "refs:origin-club", "localClubs", "strs!", "foreignBorn", "shares:country",
                 "upbringing", "obj:upbringing!", "people", "list:pool_person", "community", "ref:country",
-                "careerCountries", "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
-                "str");
+                "careerCountries", "refs:country", "from", "int", "until", "int", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper to advertise in, an agent who sells names
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
@@ -669,8 +669,8 @@ public class GameData {
                 "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
-                "int!", "names", "int!", "inflate", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "int!", "names", "int!", "inflate", "int!", "from", "int", "until", "int", "clubCountries",
+                "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // G-09: a training session, an intensity, an era's default week, a special week away, a scalar rule
         spec("training_activity", "id", "str!", "group", "enum:training_group!", "attributes", "strs!", "condition",
                 "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");

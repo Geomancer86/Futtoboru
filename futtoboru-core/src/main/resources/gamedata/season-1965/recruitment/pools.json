@@ -1,0 +1,385 @@
+[
+  {
+    "id": "arg-capital-gba",
+    "name": "Capital Federal and Gran Buenos Aires",
+    "country": "argentina",
+    "careerCountries": [
+      "argentina"
+    ],
+    "from": 1931,
+    "places": [
+      "Buenos Aires",
+      "Avellaneda",
+      "Lanús",
+      "Quilmes",
+      "Banfield",
+      "Lomas de Zamora",
+      "Morón",
+      "San Martín",
+      "Vicente López",
+      "Tigre",
+      "San Isidro",
+      "Sarandí",
+      "Bernal",
+      "Merlo"
+    ],
+    "clubs": [
+      "9-de-julio-merlo-1965",
+      "all-boys",
+      "argentino-de-quilmes",
+      "argentinos-juniors",
+      "arsenal-de-llavallol-1965",
+      "arsenal-de-sarandi",
+      "atlas-buenos-aires-1965",
+      "banfield-athletic-club",
+      "barracas-central",
+      "boca-juniors",
+      "brown-de-adrogue-1965",
+      "central-argentino-san-martin-1965",
+      "centro-espanol-villa-sarmiento-1965",
+      "chacarita-juniors",
+      "club-almagro",
+      "club-almirante-brown",
+      "club-atletico-acassuso",
+      "club-atletico-atlanta",
+      "club-atletico-colegiales-argentina",
+      "club-atletico-defensores-de-belgrano",
+      "club-atletico-defensores-unidos",
+      "club-atletico-ferrocarril-midland",
+      "club-atletico-huracan",
+      "club-atletico-independiente",
+      "club-atletico-lanus",
+      "club-atletico-los-andes",
+      "club-atletico-san-telmo",
+      "club-atletico-temperley",
+      "club-atletico-tigre",
+      "club-deportivo-moron",
+      "club-el-porvenir",
+      "club-tristan-suarez",
+      "comunicaciones-buenos-aires-1965",
+      "defensores-de-almagro-1965",
+      "defensores-de-corrientes-1965",
+      "deportivo-espanol-buenos-aires",
+      "deportivo-italiano-buenos-aires",
+      "deportivo-paraguayo-1965",
+      "deportivo-riestra",
+      "estudiantes-buenos-aires",
+      "excursionistas-buenos-aires",
+      "fenix-buenos-aires-1965",
+      "ferro-carril-oeste",
+      "general-lamadrid-1965",
+      "general-mitre-sarandi-1965",
+      "general-san-martin-avellaneda-1965",
+      "ituzaingo-1965",
+      "jj-urquiza-1965",
+      "juventud-de-bernal-1965",
+      "juventud-unida-san-miguel-1965",
+      "la-paternal-1965",
+      "leandro-n-alem-1965",
+      "liniers-1965",
+      "luz-y-fuerza-villa-udaondo-1965",
+      "macabi-buenos-aires-1965",
+      "nueva-chicago",
+      "pilar-1965",
+      "pirana-buenos-aires-1965",
+      "platense",
+      "porteno-ac-1965",
+      "quilmes-cricket-club",
+      "racing-club-avellaneda",
+      "river-plate-buenos-aires",
+      "sacachispas-1965",
+      "san-lorenzo-de-almagro",
+      "sportivo-dock-sud",
+      "sportivo-palermo-villa-lynch-1965",
+      "talleres-remedios-de-escalada",
+      "velez-sarsfield",
+      "victoriano-arenas-1965"
+    ],
+    "size": 80,
+    "monthly": 4,
+    "sourceKinds": [
+      "local-junior",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "Club Atlético {place}",
+      "Sportivo {place}",
+      "Juventud de {place}",
+      "Defensores de {place}",
+      "{place} Juniors",
+      "Unión de {place}"
+    ],
+    "foreignBorn": {
+      "italy": 0.03,
+      "spain": 0.02,
+      "uruguay": 0.04,
+      "paraguay": 0.03
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "teamwork": 1
+      },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%BAtbol_en_Argentina"
+      ],
+      "notes": "FIX-ARG65-POOLS: the potrero game of short passing and dribbling; values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+    ],
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30)."
+  },
+  {
+    "id": "arg-la-plata",
+    "name": "La Plata and Ensenada",
+    "country": "argentina",
+    "careerCountries": [
+      "argentina"
+    ],
+    "from": 1931,
+    "places": [
+      "La Plata",
+      "Ensenada",
+      "Berisso"
+    ],
+    "clubs": [
+      "estudiantes-la-plata",
+      "gimnasia-y-esgrima-la-plata",
+      "defensores-de-cambaceres-1965"
+    ],
+    "size": 16,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "Club Atlético {place}",
+      "Sportivo {place}",
+      "Juventud de {place}",
+      "Defensores de {place}",
+      "{place} Juniors",
+      "Unión de {place}"
+    ],
+    "foreignBorn": {
+      "italy": 0.03,
+      "spain": 0.02,
+      "uruguay": 0.04,
+      "paraguay": 0.03
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "teamwork": 1
+      },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%BAtbol_en_Argentina"
+      ],
+      "notes": "FIX-ARG65-POOLS: the potrero game of short passing and dribbling; values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+    ],
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30)."
+  },
+  {
+    "id": "arg-rosario-santa-fe",
+    "name": "Rosario and Santa Fe",
+    "country": "argentina",
+    "careerCountries": [
+      "argentina"
+    ],
+    "from": 1931,
+    "places": [
+      "Rosario",
+      "Santa Fe",
+      "Villa Gobernador Gálvez",
+      "San Lorenzo"
+    ],
+    "clubs": [
+      "central-cordoba-rosario",
+      "newells-old-boys",
+      "rosario-central",
+      "club-atletico-union-santa-fe",
+      "colon-santa-fe"
+    ],
+    "size": 24,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "Club Atlético {place}",
+      "Sportivo {place}",
+      "Juventud de {place}",
+      "Defensores de {place}",
+      "{place} Juniors",
+      "Unión de {place}"
+    ],
+    "foreignBorn": {
+      "italy": 0.03,
+      "spain": 0.02,
+      "uruguay": 0.04,
+      "paraguay": 0.03
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "teamwork": 1
+      },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%BAtbol_en_Argentina"
+      ],
+      "notes": "FIX-ARG65-POOLS: the potrero game of short passing and dribbling; values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+    ],
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30)."
+  },
+  {
+    "id": "arg-cordoba",
+    "name": "Córdoba",
+    "country": "argentina",
+    "careerCountries": [
+      "argentina"
+    ],
+    "from": 1931,
+    "places": [
+      "Córdoba",
+      "Río Cuarto",
+      "Villa María"
+    ],
+    "clubs": [],
+    "size": 14,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "Club Atlético {place}",
+      "Sportivo {place}",
+      "Juventud de {place}",
+      "Defensores de {place}",
+      "{place} Juniors",
+      "Unión de {place}"
+    ],
+    "foreignBorn": {
+      "italy": 0.03,
+      "spain": 0.02,
+      "uruguay": 0.04,
+      "paraguay": 0.03
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "teamwork": 1
+      },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%BAtbol_en_Argentina"
+      ],
+      "notes": "FIX-ARG65-POOLS: the potrero game of short passing and dribbling; values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+    ],
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30)."
+  },
+  {
+    "id": "arg-interior",
+    "name": "Buenos Aires province and the interior",
+    "country": "argentina",
+    "careerCountries": [
+      "argentina"
+    ],
+    "from": 1931,
+    "places": [
+      "Junín",
+      "Campana",
+      "Luján",
+      "Pergamino",
+      "Mar del Plata",
+      "Bahía Blanca",
+      "Tucumán",
+      "Mendoza"
+    ],
+    "clubs": [
+      "club-atletico-sarmiento-junin",
+      "villa-dalmine",
+      "lujan-1965",
+      "flandria-1965"
+    ],
+    "size": 18,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "Club Atlético {place}",
+      "Sportivo {place}",
+      "Juventud de {place}",
+      "Defensores de {place}",
+      "{place} Juniors",
+      "Unión de {place}"
+    ],
+    "foreignBorn": {
+      "italy": 0.03,
+      "spain": 0.02,
+      "uruguay": 0.04,
+      "paraguay": 0.03
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "teamwork": 1
+      },
+      "chance": 0.35,
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/F%C3%BAtbol_en_Argentina"
+      ],
+      "notes": "FIX-ARG65-POOLS: the potrero game of short passing and dribbling; values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+    ],
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30)."
+  }
+]

@@ -23,6 +23,8 @@
     "grounds.json",
     "people.json",
     "qualification.json",
+    "recruitment/agents.json",
+    "recruitment/pools.json",
     "seasons/1965/contracts.json",
     "seasons/1965/economy.json",
     "seasons/1965/results.json",

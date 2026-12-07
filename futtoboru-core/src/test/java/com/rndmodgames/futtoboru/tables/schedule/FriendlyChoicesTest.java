@@ -12,6 +12,7 @@ import java.util.Map;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
@@ -105,5 +106,31 @@ class FriendlyChoicesTest {
                 regions::get);
         assertEquals(1, near.size());
         assertEquals(sameRegionOtherLeague, near.get(0).club());
+    }
+
+    private static Club inCountry(long id, String name, String country) {
+        Club c = club(id, name, null);
+        Country k = new Country();
+        k.setDataId(country);
+        c.setCountry(k);
+        return c;
+    }
+
+    @Test
+    void aClubWithNoRegionIsNearItsCountryAndTheRegionListFallsBack() {
+        // FIX-ARG65-POOLS: no pool region for anyone: same country is COUNTRY, else FAR
+        Club own = inCountry(1, "Own", "argentina");
+        Club local = inCountry(2, "Local", "argentina");
+        Club abroad = inCountry(3, "Abroad", "uruguay");
+        List<Club> all = List.of(own, local, abroad);
+        java.util.function.Function<Club, PoolRegion> none = c -> null;
+        List<FriendlyChoices.Opponent> list = FriendlyChoices.opponents(own, all, FriendlyChoices.Filter.ALL, none);
+        assertEquals(FriendlyChoices.COUNTRY, list.get(0).nearness());
+        assertEquals(local, list.get(0).club());
+        assertEquals(FriendlyChoices.FAR, list.get(1).nearness());
+        List<FriendlyChoices.Opponent> region = FriendlyChoices.opponents(own, all, FriendlyChoices.Filter.REGION,
+                none);
+        assertEquals(List.of(local), region.stream().map(FriendlyChoices.Opponent::club).toList());
+        assertTrue(FriendlyChoices.regionFallsBack(own, all, none));
     }
 }

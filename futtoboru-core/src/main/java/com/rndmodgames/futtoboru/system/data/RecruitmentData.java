@@ -88,7 +88,7 @@ public final class RecruitmentData {
             out.pools.put(r.id(), new PoolRegion(r.id(), r.runtimeId(), r.str("name"), r.ref("country"), r.ref("area"),
                     r.strs("places"), r.refs("clubs"), r.integer("size"), r.integer("monthly"), r.strs("sourceKinds"),
                     r.refs("originClubs"), r.strs("localClubs"), foreign, upbringing, people, r.ref("community"),
-                    r.refs("careerCountries")));
+                    r.refs("careerCountries"), r.integer("from"), r.integer("until")));
         }
         // R-05 candidate sources
         for (DataRecord r : data.all(GameData.NEWSPAPER)) {
@@ -98,7 +98,8 @@ public final class RecruitmentData {
         }
         for (DataRecord r : data.all(GameData.AGENT)) {
             out.agents.put(r.id(), new Agent(r.id(), r.runtimeId(), r.str("name"), r.str("place"), r.ref("region"),
-                    r.integer("feePence"), r.integer("names"), r.integer("inflate")));
+                    r.integer("feePence"), r.integer("names"), r.integer("inflate"), r.integer("from"),
+                    r.integer("until"), r.refs("clubCountries")));
         }
         return out;
     }
