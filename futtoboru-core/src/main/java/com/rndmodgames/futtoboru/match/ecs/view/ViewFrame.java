@@ -89,6 +89,7 @@ public final class ViewFrame implements FrameContext {
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
+    private final SoundCues soundCues = new SoundCues();
     private long vfxSeed = DEFAULT_COSMETIC_SEED;
     private ActorLabels.Names names;
     private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
@@ -504,6 +505,11 @@ public final class ViewFrame implements FrameContext {
     /** VFX-01: the view events waiting for the particle pass, and the last woodwork strike (the frame's shudder). */
     public VfxEvents vfx() {
         return vfx;
+    }
+
+    /** SND-04a: the sound cues waiting for the match screen's player (pure data; nothing plays here). */
+    public SoundCues soundCues() {
+        return soundCues;
     }
 
     /**

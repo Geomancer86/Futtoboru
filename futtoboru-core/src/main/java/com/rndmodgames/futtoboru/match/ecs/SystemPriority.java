@@ -34,6 +34,8 @@ public final class SystemPriority {
     public static final int DRAW_SKY = 1004;
     /** Match events turned into view events (particles, camera kicks, crowd reactions). */
     public static final int DRAW_EVENTS = 1010;
+    /** SND-04a: match facts turned into sound cues (pure data, output only). */
+    public static final int DRAW_SOUND_CUES = 1011;
     /** Light sources gathered for the light map. */
     public static final int DRAW_LIGHTS = 1015;
     /** Skyline backdrop behind the far side of the ground (K1), with chimney smoke. */
