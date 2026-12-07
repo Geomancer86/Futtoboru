@@ -939,6 +939,10 @@ public class GameData {
     private String livingHistoryFile;
     private String livingHistoryWhere;
     private LivingHistoryData livingHistory;
+    /** CONT-01: continental/<id>.json of every pack in load order, parsed after them. */
+    private final List<String> continentalFiles = new ArrayList<>();
+    private final List<String> continentalWhere = new ArrayList<>();
+    private ContinentalCompetitions continental = ContinentalCompetitions.EMPTY;
 
     /** Continues after the last data record, for runtime copies made at load (still below GAME_START). */
     private IdAllocator dataIds;
@@ -1572,6 +1576,7 @@ public class GameData {
         }
         readMods(mods);
         buildEra();
+        buildContinental();
         checkAliases();
         resolveReferences();
         resolveTexts();
@@ -1727,6 +1732,10 @@ public class GameData {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
                 continue;
             }
+            if (parts[0].equals("continental")) {
+                readContinental(source, parts, where, data); // CONT-01: parsed into ContinentalCompetitions after all packs
+                continue;
+            }
             if (f.equals("engine/ticks.json") || f.equals("engine/brains.json") || f.startsWith("engine/trees/")) {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
@@ -1830,6 +1839,52 @@ public class GameData {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
                     + "era/exhibitions.json, era/bodies.json, era/livinghistory.json)");
         }
+    }
+
+    /** CONT-01: a {@code continental/<id>.json} file; its id must match the file name (validate.py says the same). */
+    private void readContinental(Source source, String[] parts, String where, JsonValue v) {
+        if (parts.length != 2 || !parts[1].endsWith(".json")) {
+            report.error(where, "a continental file is continental/<id>.json");
+            return;
+        }
+        String text = source.read(where);
+        String name = parts[1].substring(0, parts[1].length() - ".json".length());
+        if (text != null) {
+            if (!v.isObject() || !name.equals(v.getString("id", null))) {
+                report.error(where, "expected one competition object whose id is the file name `" + name + "`");
+                return;
+            }
+            continentalFiles.add(text);
+            continentalWhere.add(where);
+        }
+    }
+
+    private void buildContinental() {
+        if (continentalFiles.isEmpty()) {
+            return;
+        }
+        try {
+            continental = ContinentalCompetitions.parse(continentalFiles);
+        } catch (RuntimeException e) {
+            report.error(String.join(", ", continentalWhere), "continental competitions: " + e.getMessage());
+            return;
+        }
+        // CONT-03: each organiser is an era body (validate.py also checks its kind and founding date)
+        for (ContinentalCompetitions.Competition c : continental.all()) {
+            if (continentalOrganiser(c.id()) == null) {
+                report.error("continental/" + c.id() + ".json", "organiser `" + c.organiser() + "` is not an era body");
+            }
+        }
+    }
+
+    /** CONT-01: the continental competitions of the loaded packs (history only); empty when none or failed to load. */
+    public ContinentalCompetitions continental() {
+        return continental;
+    }
+
+    /** CONT-03: the body that organises continental competition {@code id} (e.g. UEFA), or null. */
+    public LivingHistoryData.Body continentalOrganiser(String id) {
+        return continental.organiser(id, livingHistory);
     }
 
     private void buildEra() {
