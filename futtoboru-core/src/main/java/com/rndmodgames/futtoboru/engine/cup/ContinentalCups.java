@@ -639,6 +639,26 @@ public final class ContinentalCups {
         return new ArrayList<>(chain);
     }
 
+    /** POL-11: the rules, the season and the chain of the tie {@code match} belongs to, or null when it has none. */
+    static TieState.Setting tieSetting(SaveGame game, Match match) {
+        if (game == null || match == null) {
+            return null;
+        }
+        Competition comp = ContinentalCalendar.competitionOf(game, match.getCompetitionId());
+        CompetitionEdition e = comp != null ? editionById(comp, match.getCompetitionEditionId()) : null;
+        ContinentalCompetitions data = data();
+        ContinentalCompetitions.Competition c = data != null && comp != null ? data.get(comp.getDataId()) : null;
+        if (e == null || c == null || !playable(c) || e.getStartDate() == null) {
+            return null;
+        }
+        int start = startYearOf(e.getStartDate().toLocalDate(), c.seasonKey());
+        int rounds = c.calendar().rounds().size();
+        List<Match> chain = tieChain(game, match);
+        Match root = chain.get(0);
+        int round = root.getRound() != null ? root.getRound() : rounds;
+        return new TieState.Setting(tieRules(c, start, TieRules.roundToken(round, rounds)), start, chain);
+    }
+
     /** The tie's matches from side A's (the first match's home side's) point of view. */
     static List<TieResolver.Played> played(List<Match> chain) {
         Long a = chain.get(0).getHomeClubId();
