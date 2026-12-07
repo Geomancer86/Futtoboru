@@ -646,6 +646,24 @@ SETUP_FILES = {"1965": ["club_setup_ARG65-03.json"],
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
+
+
+def setup_money_note(row: dict) -> str:
+    """The squad note of a club setup row's money. ECO65-ANCHOR: a row that names where its balance and wage bill come
+    from (START65-06 `balanceSource` / `wageBillSource`) says so per figure: a sourced figure is `sourced`, an anchored
+    estimate names its anchor; a row without them keeps the ARG65-04 line (both generated placeholders)."""
+    cur = row.get("currency", "gbp")
+    bs, ws = row.get("balanceSource"), row.get("wageBillSource")
+    if not (isinstance(bs, dict) and isinstance(ws, dict) and (bs.get("note") or ws.get("note") or "sourced" in (bs.get("kind"), ws.get("kind")))):
+        return (f"ARG65-04: balance {row['balance']} {cur} and the two posts are generated placeholders (D30) unless the "
+                f"post is sourced (RP-17a).")
+
+    def one(label, value, src):
+        if src.get("kind") == "sourced":
+            return f"{label} {value} {cur} is sourced ({src.get('note') or ', '.join(src.get('sources') or [])})"
+        return f"{label} {value} {cur} is a placeholder (D30): {src.get('note') or 'generated'}"
+    return (f"ECO65-ANCHOR: {one('balance', row['balance'], bs)}; {one('wage bill', row['wageBill'], ws)}. The two posts "
+            f"are generated placeholders (D30) unless the post is sourced (RP-17a).")
 FA_CUP_SOURCE = "docs/data/staging/proposed/formats_C2-18R.json"
 MANIFEST_EXTRA = {"1965-66": {
     "level": "L1", "squadTarget": 20,
@@ -1023,8 +1041,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                     sq[f] = row[f]
             if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
                 sq["president"] = row["chairman"]
-            sq["notes"] = (str(sq.get("notes", "")) + f" ARG65-04: balance {row['balance']} {row.get('currency', 'gbp')} and "
-                           f"the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).").strip()
+            sq["notes"] = (str(sq.get("notes", "")) + " " + setup_money_note(row)).strip()
             continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "

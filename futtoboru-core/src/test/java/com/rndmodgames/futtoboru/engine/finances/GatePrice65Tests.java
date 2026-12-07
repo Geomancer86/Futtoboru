@@ -21,7 +21,7 @@ import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 class GatePrice65Tests extends BaseTest {
 
     private static final LocalDate DAY = LocalDate.of(1965, 10, 2);
-    private static final BigDecimal MINIMUM = new BigDecimal("0.15");
+    private static final BigDecimal MINIMUM = new BigDecimal("0.125"); // ECO65-ANCHOR: 2s 6d, the nearest printed minimum (1960)
 
     @AfterEach
     void clear() {
@@ -47,18 +47,18 @@ class GatePrice65Tests extends BaseTest {
         Club home = world.club(0);
         Match match = world.leagueMatch(home, world.club(1));
         match.setMatchDateTime(DAY.atTime(15, 0));
-        ClubEconomy economy = ladder(48, 36, 42, 48, 60); // 1965-66: 3s, 3s 6d, 4s, 5s
-        assertEquals(0, MINIMUM.compareTo(AdmissionTables.leaguePounds(home, DAY)), "the League's 3s");
+        ClubEconomy economy = ladder(48, 30, 36, 48, 54, 60); // 1965-66: 2s 6d, 3s, 4s, 4s 6d, 5s
+        assertEquals(0, MINIMUM.compareTo(AdmissionTables.leaguePounds(home, DAY)), "the League's 2s 6d");
         assertEquals(0, new BigDecimal("0.2").compareTo(GatePrice.tablePounds(home, economy, match, DAY)),
-                "the club's own 4s, not the 3s minimum");
+                "the club's own 4s, not the 2s 6d minimum");
         assertEquals(0, new BigDecimal("0.2").compareTo(
                 GatePrice.kindTablePounds(home, economy, Match.LEAGUE_MATCH, false, DAY)), "the price panel agrees");
         for (double step : economy.getAdmissionSteps()) {
             choose(home, step);
             assertTrue(GatePrice.tablePounds(home, economy, match, DAY).compareTo(MINIMUM) >= 0, "step " + step);
         }
-        choose(home, 36);
-        assertEquals(0, MINIMUM.compareTo(GatePrice.tablePounds(home, economy, match, DAY)), "3s is the cheapest");
+        choose(home, 30);
+        assertEquals(0, MINIMUM.compareTo(GatePrice.tablePounds(home, economy, match, DAY)), "2s 6d is the cheapest");
     }
 
     @Test
@@ -80,7 +80,7 @@ class GatePrice65Tests extends BaseTest {
         Club home = world.club(0);
         Match match = world.leagueMatch(home, world.club(1));
         match.setMatchDateTime(DAY.atTime(15, 0));
-        ClubEconomy economy = ladder(48, 36, 42, 48, 60);
+        ClubEconomy economy = ladder(48, 30, 36, 48, 54, 60);
         double pence = GatePrice.leaguePence(home, economy, DAY);
         assertEquals(48.0, pence, 1e-6, "the estimates read the sale's 4s");
         assertEquals(ClubEconomy.pounds(pence).setScale(4, RoundingMode.HALF_UP),

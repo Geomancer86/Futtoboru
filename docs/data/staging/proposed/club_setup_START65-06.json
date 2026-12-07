@@ -3,21 +3,25 @@
     "club": "liverpool",
     "band": 1,
     "percentileWorld": 100.0,
-    "balance": 83400,
+    "balance": 63300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 59600,
+    "wageBill": 94700,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -32,21 +36,25 @@
     "club": "leeds-united",
     "band": 1,
     "percentileWorld": 99.2,
-    "balance": 82700,
+    "balance": 63400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 61200,
+    "wageBill": 97200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -61,21 +69,25 @@
     "club": "burnley",
     "band": 1,
     "percentileWorld": 98.4,
-    "balance": 99200,
+    "balance": 75500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 56800,
+    "wageBill": 90300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -90,21 +102,25 @@
     "club": "newton-heath",
     "band": 1,
     "percentileWorld": 97.7,
-    "balance": 88200,
+    "balance": 67300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 58200,
+    "wageBill": 92500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -119,21 +135,25 @@
     "club": "chelsea",
     "band": 1,
     "percentileWorld": 96.9,
-    "balance": 85500,
+    "balance": 65900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 58000,
+    "wageBill": 92100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -148,21 +168,25 @@
     "club": "west-bromwich-albion",
     "band": 1,
     "percentileWorld": 96.1,
-    "balance": 132000,
+    "balance": 98800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 54500,
+    "wageBill": 86700,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -235,21 +259,25 @@
     "club": "leicester-fosse",
     "band": 1,
     "percentileWorld": 93.8,
-    "balance": 85600,
+    "balance": 65100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 51800,
+    "wageBill": 82300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -264,21 +292,25 @@
     "club": "stoke",
     "band": 1,
     "percentileWorld": 93.0,
-    "balance": 77700,
+    "balance": 59000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 53400,
+    "wageBill": 84900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -322,21 +354,25 @@
     "club": "tottenham-hotspur",
     "band": 1,
     "percentileWorld": 91.4,
-    "balance": 95500,
+    "balance": 72000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 52200,
+    "wageBill": 83000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -351,21 +387,25 @@
     "club": "sheffield-united",
     "band": 1,
     "percentileWorld": 90.6,
-    "balance": 89800,
+    "balance": 67200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 50200,
+    "wageBill": 79800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -380,21 +420,25 @@
     "club": "west-ham-united",
     "band": 1,
     "percentileWorld": 89.8,
-    "balance": 94700,
+    "balance": 71000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 50900,
+    "wageBill": 80900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -409,21 +453,24 @@
     "club": "everton",
     "band": 1,
     "percentileWorld": 89.1,
-    "balance": 94300,
+    "balance": 71600,
     "balanceSource": {
-      "kind": "generated",
+      "kind": "estimate",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30)"
     },
-    "wageBill": 48200,
+    "wageBill": 76687,
     "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "confidence": "unverified",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)"
     },
     "contractBand": {
       "standing": "leading",
@@ -467,21 +514,25 @@
     "club": "sheffield-wednesday",
     "band": 1,
     "percentileWorld": 87.5,
-    "balance": 79100,
+    "balance": 59300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 47100,
+    "wageBill": 74900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -525,21 +576,25 @@
     "club": "newcastle-united",
     "band": 1,
     "percentileWorld": 85.9,
-    "balance": 89000,
+    "balance": 66600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 47000,
+    "wageBill": 74700,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -554,21 +609,25 @@
     "club": "sunderland",
     "band": 1,
     "percentileWorld": 85.2,
-    "balance": 99100,
+    "balance": 74100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 42900,
+    "wageBill": 68300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -612,21 +671,25 @@
     "club": "blackpool",
     "band": 1,
     "percentileWorld": 83.6,
-    "balance": 96100,
+    "balance": 72500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 43700,
+    "wageBill": 69500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -670,21 +733,25 @@
     "club": "fulham",
     "band": 1,
     "percentileWorld": 82.0,
-    "balance": 90900,
+    "balance": 67700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 43000,
+    "wageBill": 68300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -728,21 +795,25 @@
     "club": "nottingham-forest",
     "band": 1,
     "percentileWorld": 80.5,
-    "balance": 99400,
+    "balance": 73600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 41400,
+    "wageBill": 65900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -786,21 +857,25 @@
     "club": "royal-arsenal",
     "band": 1,
     "percentileWorld": 78.9,
-    "balance": 73200,
+    "balance": 54500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 37700,
+    "wageBill": 59900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -815,21 +890,25 @@
     "club": "aston-villa",
     "band": 1,
     "percentileWorld": 78.1,
-    "balance": 81300,
+    "balance": 60100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 38100,
+    "wageBill": 60500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -873,21 +952,25 @@
     "club": "northampton-town",
     "band": 1,
     "percentileWorld": 76.6,
-    "balance": 91300,
+    "balance": 67400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 36600,
+    "wageBill": 58300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
@@ -1453,21 +1536,25 @@
     "club": "blackburn-rovers",
     "band": 2,
     "percentileWorld": 60.9,
-    "balance": 55500,
+    "balance": 41200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
-    "wageBill": 27200,
+    "wageBill": 43300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "note": "generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",

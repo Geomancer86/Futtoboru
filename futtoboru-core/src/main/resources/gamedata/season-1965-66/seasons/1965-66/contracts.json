@@ -2,9 +2,9 @@
   {
     "standing": "league",
     "professionalShare": 1.0,
-    "seasonWageMin": 240,
+    "seasonWageMin": 100,
     "seasonWageMax": 2000,
-    "summerWageMin": 200,
+    "summerWageMin": 100,
     "summerWageMax": 1600,
     "summerPayShare": 1.0,
     "amateurExpenses": 40,
@@ -12,10 +12,9 @@
     "squadSize": 30,
     "confidence": "placeholder",
     "sources": [
-      "https://bluecorrespondent.co.uk/1888-89/august1888.html",
-      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+      "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
     ],
-    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Shillings a week. The maximum wage went in January 1961, so a League man's wage is the club's own: 12-100 pounds a week (240-2000s), every man of the squad a full-time professional paid all year (summer pay at four fifths of the band). A squad's own wageBill (squads.json) scales its men's wages to that bill at the start (StartingTerms.fitToBill). Amateur expenses 2 pounds a week. Replaces the 1888-89 values carried over by START-89."
+    "notes": "1965-66: sourced fields seasonWageMin, summerWageMin; the rest placeholder (D30). Shillings a week. ECO65-ANCHOR: the floor is the Football League's minimum wage for young players, 5 pounds a week for an apprentice (100s), at least 8 pounds at 18 (160s) and 9 pounds at 19 (180s) (Chester Report 1968, paras 222 and 230, the rule as it stood by 1967; unverified, no earlier printing found), paid all year, so the close-season floor is the same. The maximum wage went in January 1961, so a League man's wage above the floor is the club's own: up to 100 pounds a week (2000s, placeholder; Haynes 100 pounds in 1961), every man of the squad a full-time professional paid all year. A squad's own wageBill (squads.json) scales its men's wages to that bill at the start (StartingTerms.fitToBill). Amateur expenses 2 pounds a week (placeholder)."
   },
   {
     "standing": "other",

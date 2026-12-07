@@ -31,9 +31,9 @@
       "george-heslop-u"
     ],
     "ground": "goodison-park",
-    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm ARG65-04: balance 94300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "balance": 94300,
-    "wageBill": 48200,
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm ECO65-ANCHOR: balance 71600 gbp is a placeholder (D30): estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30); wage bill 76687 gbp is sourced (the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "balance": 71600,
+    "wageBill": 76687,
     "manager": "harry-catterick-1917",
     "president": "george-forster-1909",
     "positions": {
@@ -474,9 +474,9 @@
       "brian-hill-1937"
     ],
     "ground": "owlerton-hillsborough",
-    "notes": "R-175: the XI of the 1966 FA Cup final only (Alan Brown; Don Megson captain). Beaten finalists 2-3. The page prints this XI without a heading; event fa-1966-cup-final-everton-sheffield-wednesday. RP-02: the 22 men of the StatsCrew 1965-66 Sheffield Wednesday stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SHEWE286/y-1965 FOLD65: jim-mccalliog-1946 left out here; both source rows print him for 1965-66 (mid-season move: Chelsea to Sheffield Wednesday, Oct 1965); kept in the earlier squad, chelsea. ARG65-04: balance 79100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "balance": 79100,
-    "wageBill": 47100,
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Alan Brown; Don Megson captain). Beaten finalists 2-3. The page prints this XI without a heading; event fa-1966-cup-final-everton-sheffield-wednesday. RP-02: the 22 men of the StatsCrew 1965-66 Sheffield Wednesday stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SHEWE286/y-1965 FOLD65: jim-mccalliog-1946 left out here; both source rows print him for 1965-66 (mid-season move: Chelsea to Sheffield Wednesday, Oct 1965); kept in the earlier squad, chelsea. ECO65-ANCHOR: balance 59300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 74900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "balance": 59300,
+    "wageBill": 74900,
     "manager": "alan-brown-1922",
     "president": "andrew-stephen-1906",
     "positions": {
@@ -596,7 +596,7 @@
       "ron-stobart-1933",
       "alan-venables-1947"
     ],
-    "notes": "R-180: the XI of the 1966 Cup Winners' Cup final only (not the whole squad); manager Bill Shankly, Ron Yeats captain. Lost 1-2 to Borussia Dortmund after extra time. Source: https://en.wikipedia.org/wiki/1966_European_Cup_Winners%27_Cup_final R-809: the 15 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season ARG65-04: balance 83400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-180: the XI of the 1966 Cup Winners' Cup final only (not the whole squad); manager Bill Shankly, Ron Yeats captain. Lost 1-2 to Borussia Dortmund after extra time. Source: https://en.wikipedia.org/wiki/1966_European_Cup_Winners%27_Cup_final R-809: the 15 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season ECO65-ANCHOR: balance 63300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 94700 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "anfield",
     "positions": {
       "phil-barnett-1947": {
@@ -900,8 +900,8 @@
         }
       }
     },
-    "balance": 83400,
-    "wageBill": 59600,
+    "balance": 63300,
+    "wageBill": 94700,
     "manager": "bill-shankly-1923",
     "president": "albert-porter-1904"
   },
@@ -1981,10 +1981,10 @@
       "jimmy-ryan-u",
       "david-sadler-1946"
     ],
-    "notes": "R-809: the 20 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 88200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 20 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 92500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "old-trafford",
-    "balance": 88200,
-    "wageBill": 58200,
+    "balance": 67300,
+    "wageBill": 92500,
     "manager": "matt-busby-1911",
     "president": "louis-edwards-1914",
     "positions": {
@@ -2349,10 +2349,10 @@
       "roy-vernon-1937",
       "dennis-viollet-u"
     ],
-    "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 77700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 59000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 84900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "victoria-ground-stoke",
-    "balance": 77700,
-    "wageBill": 53400,
+    "balance": 59000,
+    "wageBill": 84900,
     "manager": "tony-waddington-1923",
     "president": "cliff-hurst-1916",
     "positions": {
@@ -2755,10 +2755,10 @@
       "ken-leek-u",
       "charlie-livesey-u"
     ],
-    "notes": "R-809: the 29 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 91300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 29 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67400 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 58300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "county-ground-northampton",
-    "balance": 91300,
-    "wageBill": 36600,
+    "balance": 67400,
+    "wageBill": 58300,
     "manager": "dave-bowen-1924",
     "president": "clem-pape-1899",
     "positions": {
@@ -3178,10 +3178,10 @@
       "eddie-presland-u",
       "trevor-dawkins-u"
     ],
-    "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season ARG65-04: balance 94700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season ECO65-ANCHOR: balance 71000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 80900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "boleyn-ground-upton-park",
-    "balance": 94700,
-    "wageBill": 50900,
+    "balance": 71000,
+    "wageBill": 80900,
     "manager": "ron-greenwood-1922",
     "president": "reg-pratt-1905",
     "positions": {
@@ -3334,10 +3334,10 @@
       "tommy-baldwin-u",
       "joe-baker-royal-arsenal-u"
     ],
-    "notes": "R-809: the 22 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1951-52; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 73200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 22 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1951-52; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 54500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 59900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "highbury",
-    "balance": 73200,
-    "wageBill": 37700,
+    "balance": 54500,
+    "wageBill": 59900,
     "manager": "billy-wright-1925",
     "president": "denis-hill-wood-1906",
     "positions": {
@@ -3462,10 +3462,10 @@
       "phil-woosnam-u",
       "tony-hateley-u"
     ],
-    "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 81300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 60100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 60500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "villa-park",
-    "balance": 81300,
-    "wageBill": 38100,
+    "balance": 60100,
+    "wageBill": 60500,
     "manager": "dick-taylor-1919",
     "president": "charlie-broadhouse-1899",
     "positions": {
@@ -3581,10 +3581,10 @@
       "bobby-collins-1931",
       "gary-sprake-1945"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Leeds United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1964-65; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 82700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Leeds United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1964-65; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 63400 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 97200 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "elland-road",
-    "balance": 82700,
-    "wageBill": 61200,
+    "balance": 63400,
+    "wageBill": 97200,
     "manager": "don-revie-1915",
     "president": "fred-lees-1896",
     "positions": {
@@ -3722,10 +3722,10 @@
       "sammy-todd-1945",
       "adam-blacklaw-1937"
     ],
-    "notes": "RP-02: the 20 men of the StatsCrew 1965-66 Burnley stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-BURFC518/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1961-62; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 99200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 20 men of the StatsCrew 1965-66 Burnley stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-BURFC518/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1961-62; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 75500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 90300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "turf-moor",
-    "balance": 99200,
-    "wageBill": 56800,
+    "balance": 75500,
+    "wageBill": 90300,
     "manager": "harry-potts-1914",
     "president": "robert-lord-1908",
     "positions": {
@@ -3836,10 +3836,10 @@
       "peter-bonetti-1941",
       "marvin-hinton-1940"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Chelsea stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: joe-kirkup-1939 left out here; both source rows print him for 1965-66 (mid-season move: West Ham United to Chelsea, Mar 1966); kept in the earlier squad, west-ham-united. ARG65-04: balance 85500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Chelsea stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: joe-kirkup-1939 left out here; both source rows print him for 1965-66 (mid-season move: West Ham United to Chelsea, Mar 1966); kept in the earlier squad, west-ham-united. ECO65-ANCHOR: balance 65900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 92100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "stamford-bridge",
-    "balance": 85500,
-    "wageBill": 58000,
+    "balance": 65900,
+    "wageBill": 92100,
     "manager": "tommy-docherty-1929",
     "president": "joe-mears-1905",
     "positions": {
@@ -3963,10 +3963,10 @@
       "ray-fairfax-1941",
       "stan-jones-1938"
     ],
-    "notes": "RP-02: the 21 men of the StatsCrew 1965-66 West Bromwich Albion stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1953-54; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 132000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 21 men of the StatsCrew 1965-66 West Bromwich Albion stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-WESAL204/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1953-54; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 98800 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 86700 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "the-hawthorns",
-    "balance": 132000,
-    "wageBill": 54500,
+    "balance": 98800,
+    "wageBill": 86700,
     "manager": "jimmy-hagan-1922",
     "president": "frank-denoon-1899",
     "positions": {
@@ -4082,10 +4082,10 @@
       "gordon-banks-1937",
       "richie-norman-1935"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Leicester City stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-LEICI134/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 85600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Leicester City stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-LEICI134/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 65100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 82300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "filbert-street",
-    "balance": 85600,
-    "wageBill": 51800,
+    "balance": 65100,
+    "wageBill": 82300,
     "manager": "matt-gillies-1911",
     "president": "tommy-gillies-1916",
     "positions": {
@@ -4216,10 +4216,10 @@
       "phil-beal-1945",
       "pat-jennings-1945"
     ],
-    "notes": "RP-02: the 24 men of the StatsCrew 1965-66 Tottenham Hotspur stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 95500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 24 men of the StatsCrew 1965-66 Tottenham Hotspur stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 72000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 83000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "white-hart-lane",
-    "balance": 95500,
-    "wageBill": 52200,
+    "balance": 72000,
+    "wageBill": 83000,
     "manager": "bill-nicholson-1909",
     "president": "billy-crisp-1895",
     "positions": {
@@ -4363,10 +4363,10 @@
       "joe-shaw-1928",
       "alan-hodgkinson-1936"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Sheffield United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SHEUN282/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 89800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Sheffield United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SHEUN282/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67200 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 79800 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "bramall-lane",
-    "balance": 89800,
-    "wageBill": 50200,
+    "balance": 67200,
+    "wageBill": 79800,
     "manager": "john-harris-1920",
     "president": "jimmy-rowley-1913",
     "positions": {
@@ -4486,10 +4486,10 @@
       "john-mcphee-1937",
       "tony-waiters-1937"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Blackpool stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-BLAFC299/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1952-53; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 96100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Blackpool stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-BLAFC299/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1952-53; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 72500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 69500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "bloomfield-road",
-    "balance": 96100,
-    "wageBill": 43700,
+    "balance": 72500,
+    "wageBill": 69500,
     "manager": "ron-suart-1924",
     "president": "john-ruffell-1908",
     "positions": {
@@ -4617,10 +4617,10 @@
       "frank-clark-1943",
       "david-craig-1944"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Newcastle United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-NEWUN757/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1954-55; replace when research finds the ground for this season. (START65-05 ground) FOLD65: keith-kettleborough-1935 left out here; both source rows print him for 1965-66 (mid-season move: Sheffield United to Newcastle United, Jan 1966); kept in the earlier squad, sheffield-united. ARG65-04: balance 89000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Newcastle United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-NEWUN757/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1954-55; replace when research finds the ground for this season. (START65-05 ground) FOLD65: keith-kettleborough-1935 left out here; both source rows print him for 1965-66 (mid-season move: Sheffield United to Newcastle United, Jan 1966); kept in the earlier squad, sheffield-united. ECO65-ANCHOR: balance 66600 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 74700 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "st-james-park-newcastle",
-    "balance": 89000,
-    "wageBill": 47000,
+    "balance": 66600,
+    "wageBill": 74700,
     "manager": "joe-harvey-1912",
     "president": "billy-relph-1900",
     "positions": {
@@ -4738,10 +4738,10 @@
       "bob-mckinlay-1932",
       "jeff-whitefoot-1933"
     ],
-    "notes": "RP-02: the 24 men of the StatsCrew 1965-66 Nottingham Forest stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1958-59; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 99400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 24 men of the StatsCrew 1965-66 Nottingham Forest stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1958-59; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 73600 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 65900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "city-ground-nottingham",
-    "balance": 99400,
-    "wageBill": 41400,
+    "balance": 73600,
+    "wageBill": 65900,
     "manager": "johnny-carey-1917",
     "president": "billy-shelley-1897",
     "positions": {
@@ -4867,10 +4867,10 @@
       "john-parke-1937",
       "len-ashurst-1939"
     ],
-    "notes": "RP-02: the 21 men of the StatsCrew 1965-66 Sunderland stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SUNAF825/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: neil-martin-1940 left out here; both source rows print him for 1965-66 (mid-season move: Hibernian to Sunderland, Oct 1965); kept in the earlier squad, hibernian. ARG65-04: balance 99100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 21 men of the StatsCrew 1965-66 Sunderland stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SUNAF825/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: neil-martin-1940 left out here; both source rows print him for 1965-66 (mid-season move: Hibernian to Sunderland, Oct 1965); kept in the earlier squad, hibernian. ECO65-ANCHOR: balance 74100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 68300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "roker-park",
-    "balance": 99100,
-    "wageBill": 42900,
+    "balance": 74100,
+    "wageBill": 68300,
     "manager": "ian-mccoll-1922",
     "president": "george-hughes-1901",
     "positions": {
@@ -5001,10 +5001,10 @@
       "brian-nichols-1945",
       "george-cohen-1939"
     ],
-    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Fulham stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 90900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Fulham stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67700 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 68300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "craven-cottage",
-    "balance": 90900,
-    "wageBill": 43000,
+    "balance": 67700,
+    "wageBill": 68300,
     "manager": "vic-buckingham-1920",
     "president": "tommy-trinder-1909",
     "positions": {
@@ -5134,10 +5134,10 @@
       "fred-else-1933",
       "ronnie-clayton-1934"
     ],
-    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Blackburn Rovers stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-BLARO297/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1959-60; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 55500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Blackburn Rovers stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-BLARO297/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1959-60; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 41200 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 43300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "ewood-park",
-    "balance": 55500,
-    "wageBill": 27200,
+    "balance": 41200,
+    "wageBill": 43300,
     "manager": "jack-marshall-1929",
     "president": "robert-oxley-1905",
     "positions": {

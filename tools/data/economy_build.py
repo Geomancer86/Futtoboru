@@ -408,6 +408,40 @@ LEAGUE_FIT = {
 }
 
 
+# ECO65-ANCHOR (producer D79): a league whose anchor club printed its accounts for 1964-65 (`proposed/economy_1965_RP-31c.json`)
+# is centred on them. The anchor club's wage bill is its printed players' wages line (sourced); every other generated bill of the
+# league is the formula's figure times the one share that brings the anchor club's formula figure to that line (club band and
+# jitter keep their ratios). The opening balance has no printed cash figure, so the anchor club's balance is an estimate:
+# ANCHOR_BALANCE_SHARE of its printed year's income (gates + cup/other + season tickets), and the league's other balances take
+# the share that brings the anchor club's formula balance to it. Everything derived stays `placeholder` with a note naming the
+# anchor (D30).
+RP31C = "economy_1965_RP-31c.json"
+ACCOUNTS_ANCHOR = {"England Division 1": "everton"}
+ANCHOR_WAGES = "club annual accounts 1964-65: players' wages"
+ANCHOR_INCOME = ("club annual accounts 1964-65: League gate receipts", "club annual accounts 1964-65: cup-tie and other match receipts",
+                 "club annual accounts 1964-65: season ticket sales")
+ANCHOR_BALANCE_SHARE = 0.25  # placeholder (D30): a quarter of a year's income in hand at the start, as the D2-D4 test cap reads it
+
+
+def _accounts65(prop: Path) -> dict:
+    """{club: {"wages": pounds, "income": pounds, "sources": [...], "note": str}} of the clubs with a 1964-65 accounts anchor."""
+    raw = _json(prop / RP31C, {})
+    anchors = raw.get("anchors", []) if isinstance(raw, dict) else []
+    out = {}
+    for club in sorted(set(ACCOUNTS_ANCHOR.values())):
+        mine = [a for a in anchors if isinstance(a, dict) and a.get("club") == club]
+        wages = next((a for a in mine if str(a.get("fact", "")).startswith(ANCHOR_WAGES)), None)
+        income = [a for a in mine if a.get("fact") in ANCHOR_INCOME]
+        if wages is None or len(income) != len(ANCHOR_INCOME):
+            continue
+        srcs = sorted({a["source"] for a in [wages] + income if a.get("source")})
+        total = sum(float(a["decimalPounds"]) for a in income)
+        out[club] = {"wages": float(wages["decimalPounds"]), "income": total, "sources": srcs,
+                     "note": (f"{club} accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages {int(wages['decimalPounds']):,} pounds, "
+                              f"income {int(total):,} pounds (League gates, cup/other, season tickets)")}
+    return out
+
+
 def _band65(pct: float) -> int:
     return 1 if pct >= 75.0 else 2 if pct >= 50.0 else 3 if pct >= 25.0 else 4
 
@@ -429,7 +463,8 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
     raw = _json(prop / RP31, [])
     raw = raw.get("rows", []) if isinstance(raw, dict) else raw
     rp = {r["club"]: r for r in raw if isinstance(r, dict) and r.get("club")}
-    out = []
+    acc = _accounts65(prop)
+    out, raw_rows = [], []
     for s in strength:
         club, pct = s["club"], s["percentile_world"]
         _lo, standing, plo, phi = next(x for x in STAND65 if pct >= x[0])
@@ -440,14 +475,41 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
         t =(pct - plo) / (phi - plo)
         rng = random.Random(f"economy_build|{club}|1965")
         avg = (wb["minWeeklyPence"] + (wb["maxWeeklyPence"] - wb["minWeeklyPence"]) * (0.15 + 0.35 * t)) * rng.uniform(0.95, 1.05)
-        bill = int(round(PAID_SQUAD * avg * 52 / 240.0 / 100.0)) * 100
-        bal = int(round((0.25 * bill + SEAT_POUNDS * caps.get(club, 0)) * rng.uniform(0.8, 1.2) * fit.get("balance", 1.0) / 100.0)) * 100
+        raw_rows.append((s, club, pct, standing, wb, fit, PAID_SQUAD * avg * 52 / 240.0, rng.uniform(0.8, 1.2)))
+    # ECO65-ANCHOR: the shares that bring each anchored league's anchor club to its printed accounts
+    wage_k, bal_k = {}, {}
+    for s, club, _pct, _st, _wb, fit, bill_raw, jitter in raw_rows:
+        lg = s.get("league")
+        if ACCOUNTS_ANCHOR.get(lg) == club and club in acc:
+            wage_k[lg] = acc[club]["wages"] / bill_raw
+            bal_raw = (0.25 * acc[club]["wages"] + SEAT_POUNDS * caps.get(club, 0)) * jitter * fit.get("balance", 1.0)
+            bal_k[lg] = ANCHOR_BALANCE_SHARE * acc[club]["income"] / bal_raw
+    for s, club, pct, standing, wb, fit, bill_raw, jitter in raw_rows:
+        lg = s.get("league")
+        bill = int(round(bill_raw * wage_k.get(lg, 1.0) / 100.0)) * 100
+        bal = int(round((0.25 * bill + SEAT_POUNDS * caps.get(club, 0)) * jitter * fit.get("balance", 1.0)
+                        * bal_k.get(lg, 1.0) / 100.0)) * 100
         gen = {"kind": "generated", "confidence": "placeholder", "sources": [SRC65]}
+        bill_src, bal_src = gen, gen
+        anchor = ACCOUNTS_ANCHOR.get(lg) if lg in wage_k else None
+        if anchor:
+            a = acc[anchor]
+            bill_src = {**gen, "sources": [SRC65] + a["sources"],
+                        "note": f"generated, scaled to the {lg} anchor: {a['note']} (placeholder estimate, D30)"}
+            bal_src = bill_src
+            if club == anchor:
+                bill = int(round(a["wages"]))
+                bill_src = {"kind": "sourced", "confidence": "unverified", "sources": list(a["sources"]),
+                            "note": f"the printed players' wages line: {a['note']}"}
+                bal = int(round(ANCHOR_BALANCE_SHARE * a["income"] / 100.0)) * 100
+                bal_src = {"kind": "estimate", "confidence": "placeholder", "sources": [SRC65] + a["sources"],
+                           "note": (f"estimate: {ANCHOR_BALANCE_SHARE:g} of the year's income, {a['note']}; the accounts "
+                                    f"print no cash balance (placeholder, D30)")}
         r = rp.get(club, {})
         sourced = {"kind": "sourced", "sources": list(r.get("sources") or [])}
         out.append({"club": club, "band": _band65(pct), "percentileWorld": pct,
-                    "balance": int(r["balance"]) if r.get("balance") else bal, "balanceSource": sourced if r.get("balance") else gen,
-                    "wageBill": int(r["wageBill"]) if r.get("wageBill") else bill, "wageBillSource": sourced if r.get("wageBill") else gen,
+                    "balance": int(r["balance"]) if r.get("balance") else bal, "balanceSource": sourced if r.get("balance") else bal_src,
+                    "wageBill": int(r["wageBill"]) if r.get("wageBill") else bill, "wageBillSource": sourced if r.get("wageBill") else bill_src,
                     "contractBand": {"standing": standing, "currency": "gbp", "minWeeklyPence": wb["minWeeklyPence"],
                                      "maxWeeklyPence": wb["maxWeeklyPence"], "bandId": wb["id"],
                                      "confidence": wb.get("confidence", "placeholder")}})
@@ -466,8 +528,12 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     if a.season == SEASON65:
         rows = build_1965(a.staging, a.core_root, a.write)
-        gen = sum(1 for r in rows if r["balanceSource"]["kind"] == "generated")
-        print(f"{a.season}: {len(rows)} clubs; balances generated {gen}, sourced {len(rows) - gen}")
+        kinds = {}
+        for r in rows:
+            for f in ("balance", "wageBill"):
+                k = (f, r[f + "Source"]["kind"])
+                kinds[k] = kinds.get(k, 0) + 1
+        print(f"{a.season}: {len(rows)} clubs; " + ", ".join(f"{f} {k} {n}" for (f, k), n in sorted(kinds.items())))
         return 0
     if not a.all and a.season not in seasons(a.staging):
         print("give a built season (see seasons()) or --all", file=sys.stderr)

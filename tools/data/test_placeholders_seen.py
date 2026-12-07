@@ -18,7 +18,10 @@ def test_rows_ranked_and_short():
     assert 40 < len(rows) < 150
     assert {r["tier"] for r in rows} == {"A", "B", "C"}
     fields = {(r["file"], r["field"]) for r in rows}
-    assert any("economy.json" in f and "leagueAdmissionPence" in n for f, n in fields)
-    assert any("contracts.json" in f and "seasonWageMin" in n for f, n in fields)
+    # ECO65-ANCHOR: the 4s League price (Everton, Manchester United) and the Chester young-player wage floor are sourced now
+    assert not any("economy.json" in f and "leagueAdmissionPence" in n for f, n in fields)
+    assert not any("contracts.json" in f and "seasonWageMin" in n for f, n in fields)
+    assert any("economy.json" in f and "subscriptions" in n for f, n in fields)
+    assert any("contracts.json" in f and "seasonWageMax" in n for f, n in fields)
     assert any(r["field"] == "secretary-wage" for r in rows)
 

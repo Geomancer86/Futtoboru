@@ -67,6 +67,12 @@ def unsourced(rec):
     return rec.get("confidence") in UNSOURCED
 
 
+def sourced_fields(rec):
+    """ECO65-ANCHOR: the fields a mixed record names as sourced in its notes ('<season>: sourced fields a, b; the rest ...')."""
+    m = re.search(r"sourced fields ([^;.]+)[;.]", rec.get("notes") or "")
+    return {x.strip() for x in m.group(1).split(",")} if m else set()
+
+
 def fmt(v):
     s = json.dumps(v, ensure_ascii=False)
     return s if len(s) <= 60 else s[:57] + "..."
@@ -126,7 +132,8 @@ def build():
     for k in ("leagueAdmissionPence", "admissionSteps", "subscriptions", "friendlyGuarantee", "friendlyAdmissionPence",
               "cupAdmissionPence", "friendlyChance", "friendlyGateShare", "friendlyCrowd", "friendlyCrowdMax",
               "overheads", "startingBalance"):
-        out.append(row(tier_of.get(k, "A"), "economy", f, k + " (league)", eco[k], notes[k]))
+        if k not in sourced_fields(eco):
+            out.append(row(tier_of.get(k, "A"), "economy", f, k + " (league)", eco[k], notes[k]))
     others = [r for r in load(PACK / "seasons/1965-66/economy.json") if r["standing"] != "league" and unsourced(r)]
     out.append(row("C", "economy", f, "other, amateur standings", "%d rows" % len(others),
                    "same fields for non-League and amateur opponents (friendly guests, cup draws)", len(others)))
@@ -142,6 +149,8 @@ def build():
           "professionalShare": "share of the squad on professional terms"}
     for k in ("seasonWageMin", "seasonWageMax", "summerWageMin", "summerWageMax", "minimumSquad", "squadSize",
               "amateurExpenses", "summerPayShare", "professionalShare"):
+        if k in sourced_fields(con):
+            continue
         out.append(row("A" if k.startswith(("season", "summer", "minimum")) else "B", "contracts", f, k + " (league)", con[k], cn[k]))
 
     # ---- squads: balance and wage bill, posts
@@ -149,12 +158,14 @@ def build():
            and "placeholder" in squads[c].get("notes", "")]
     if bal:
         b = [s["balance"] for _, s in bal if s.get("balance") is not None]
-        w = [s["wageBill"] for _, s in bal if s.get("wageBill") is not None]
+        # ECO65-ANCHOR: a club whose note says its wage bill is sourced (Everton's printed accounts) is not a placeholder
+        w = [s["wageBill"] for _, s in bal if s.get("wageBill") is not None
+             and "wage bill %s gbp is sourced" % s["wageBill"] not in s.get("notes", "")]
         f = "season-1965-66/seasons/1965-66/squads.json"
         out.append(row("A", "economy", f, "balance (per club)", "%d..%d gbp" % (min(b), max(b)) if b else "n/a",
                        "opening bank balance of %d of the 22 Div 1 clubs is a generated placeholder (D30)" % len(bal), len(bal)))
         out.append(row("A", "economy", f, "wageBill (per club)", "%d..%d gbp" % (min(w), max(w)) if w else "n/a",
-                       "weekly wage bill; StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures", len(w)))
+                       "yearly wage bill (pounds; Div 1 centred on the Everton 1964-65 accounts); StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures", len(w)))
     gen_posts = sum(1 for c in div1 if c in squads and "generated" in squads[c].get("notes", "").lower() and "post" in squads[c].get("notes", "").lower())
     if gen_posts:
         out.append(row("A", "contracts", "season-1965-66/seasons/1965-66/squads.json", "manager, president (per club)", "%d clubs" % gen_posts,
