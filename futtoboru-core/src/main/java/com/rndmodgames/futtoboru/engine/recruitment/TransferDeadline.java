@@ -258,6 +258,69 @@ public final class TransferDeadline {
                 : LanguageModLoader.format("trf06_strip_ahead", GameFormat.mediumDate(d), days);
     }
 
+    /**
+     * POL-05: the year the deadline rule of {@code competition} took effect (the effective year of the era event that
+     * last set it as of {@code day}), or null when there is no deadline then.
+     */
+    public static Integer ruleYear(String competition, LocalDate day) {
+        if (monthDay(competition, day) == null) {
+            return null;
+        }
+        EraProfile profile = EraRules.profile();
+        List<String> applied = EraRules.at(day, null, competition).appliedEvents();
+        for (int i = applied.size() - 1; i >= 0; i--) {
+            for (EraProfile.Event e : profile.events()) {
+                if (e.id().equals(applied.get(i)) && e.effective() != null) {
+                    for (EraProfile.Effect f : e.effects()) {
+                        if (PostwarRules.TRANSFER_DEADLINE.equals(f.param())) {
+                            return e.effective().getYear();
+                        }
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * POL-05: the deadline of {@code club}'s league in the season holding {@code day}, with the year its rule began,
+     * for the calendar and the Fixtures screen; null before the rule exists (no deadline, no line).
+     */
+    public static Marker marker(SaveGame game, Club club, LocalDate day) {
+        String competition = leagueOf(game, club);
+        LocalDate d = day != null ? deadline(competition, day) : null;
+        if (d == null) {
+            return null;
+        }
+        Integer year = ruleYear(competition, day);
+        int since = year != null ? year : d.getYear();
+        return new Marker(d, since, whyOf(d, since));
+    }
+
+    /** POL-05: a deadline day, the year its rule began and its why line in words. */
+    public record Marker(LocalDate date, int sinceYear, String why) {
+    }
+
+    /** "Registrations close 17 Mar: the League's deadline (1965)". */
+    public static String whyOf(LocalDate deadline, int sinceYear) {
+        return LanguageModLoader.format("pol05_why", GameFormat.mediumDate(deadline), sinceYear);
+    }
+
+    /** POL-05: the deadline markers of the season holding {@code today} and the next one (none before the rule). */
+    public static List<Marker> markers(SaveGame game, Club club, LocalDate today) {
+        List<Marker> out = new ArrayList<>();
+        if (today == null) {
+            return out;
+        }
+        for (int years = 0; years <= 1; years++) {
+            Marker m = marker(game, club, today.plusYears(years));
+            if (m != null && out.stream().noneMatch(o -> o.date().equals(m.date()))) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
     private static LocalDate dayOf(Match match, SaveGame game) {
         LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
                 : game != null ? game.getGameDate() : null;

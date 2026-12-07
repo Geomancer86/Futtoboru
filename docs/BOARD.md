@@ -18,7 +18,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | POL-04 (bug, B3 next v2 #4): dfb-1950 body becomes germany after 1990 (dated successor via aliases), no 1965 change | BOOK3PRO | `b3/POL-04` | 2026-12-07 |
 | FIX-REDDEV (D31): develop red: SeasonWindowGuardTest (DetailMaterialiser:544 English contract window) + TurnProfessionalTests x2 (a second save differs) | BOOK3PRO | `b3/FIX-REDDEV` | 2026-12-07 |
-| POL-05 (QoL, B3 next v2 #5): transfer deadline and windows on the calendar strip and Fixtures, with a why line | BOOK3PRO | `b3/POL-05` | 2026-12-07 |
+| POL-06 (QoL, B3 next v2 #6): 'Laws of this season' page (Club/Info menu, any era): rules in force from EraRules/PostwarRules in words, mid-season changes | BOOK3PRO | `b3/POL-06` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -29,7 +29,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 6 | POL-06 (QoL) | "Laws of this season" page (Club/Info menu, any era): rules in force from `EraRules`/`PostwarRules` in words, mid-season changes dated; START65-13's letter links to it later | Sonnet | review §1 |
 | 7 | POL-07 (UI) | money: converted sum inline (ours, theirs in small type) where hover is the only way today: market, offers, books | Sonnet | review §3-4 |
 | 8 | POL-08 (QoL) | Abroad list: "will not sell" up front (word + why) and a "willing only" filter, so the list stops being refusals | Sonnet | review §3; TRF-11 |
 | 9 | POL-09 (QoL) | pools/TV distribution forecast line on Finances before season end (last year's figure, `placeholder`) | Sonnet | review §4; ECO-12/13 |
