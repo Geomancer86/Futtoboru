@@ -9,6 +9,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| SND-05 (match sound wiring in MatchWatchView, on SND-09/10/06/04b) | WORKSTATION | `ws/SND-05` | 2026-12-07 |
+| LC65-SF (League Cup semi-final legs on separate days) / CONT-SRC (UEFA 1965 subs rule + Fairs/Mitropa organisers, sourced) (research PM slots) | WORKSTATION | `ws/LC65-SF`, `ws/CONT-SRC` | 2026-12-07 |
+| SND-11 (instant-result ticker sounds, on SND-08/06/10) | WORKSTATION | `ws/SND-11` | 2026-12-07 |
+| SND-04b (whistle/event cues + replay ring, Opus, on SND-04a) | WORKSTATION | `ws/SND-04b` | 2026-12-07 |
+| SND-09 (crowd SFX, research PM slot, on SND-08) / SND-06 (crowd sound model, WS lane, on SND-03) | WORKSTATION | `ws/SND-09`, `ws/SND-06` | 2026-12-07 |
+| GATE65-01 (1965 gate income: receipts, away share, levy, m$n; AI too) (research PM slot) | WORKSTATION | `ws/GATE65-01` | 2026-12-07 |
+| SND-03 (audio manifests + checks) / SND-04a (ECS ball cue tap, Opus) / SND-10 (volume settings) (WS lanes); SND-08 (ball + whistle SFX, research PM slot) | WORKSTATION | `ws/SND-03`, `ws/SND-04a`, `ws/SND-10`, `ws/SND-08` | 2026-12-07 |
+| ARG65-02b (RP-09b/09c Argentine stars into the 1965 squads) / ARG65-07b (2 new Primera D affiliates + 1966 calendar) (research PM lanes) | WORKSTATION | `ws/ARG65-02b`, `ws/ARG65-07b` | 2026-12-07 |
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
 | ARG-PLAY-5: Argentina New Game card line, Buenos Aires press + officials, sourced 1885-1900 gold premium (R-ARG-GOLD) replaces the placeholder | WORKSTATION | `ws/ARG-PLAY-5` | 2026-12-06 |
 | PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |

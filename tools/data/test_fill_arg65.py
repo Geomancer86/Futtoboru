@@ -71,11 +71,11 @@ def test_sourced_1965_men_kept_no_1966_only_men_and_second_run_adds_nothing():
     clubs, squads, people, _s = _state()
     res = fill_arg65.fill(write=False)
     assert all(added == 0 for _k, added in res.values())
-    assert "antonio-roma-1932" not in squads["boca-juniors"]["players"]  # sourced for 1966 only
+    assert "antonio-roma-1932" in squads["boca-juniors"]["players"]  # ARG65-02b: RP-09b sourced the 1965 stars
     ind = squads["club-atletico-independiente"]["players"]
     assert "miguel-angel-santoro-1942" in ind and not gen_fill.is_generated(people["miguel-angel-santoro-1942"])
     boca = squads["boca-juniors"]["players"]
-    assert len(boca) == 20 and all(gen_fill.is_generated(people[m]) for m in boca)  # no 1965-sourced Boca man staged
+    assert len(boca) == 20 and any(not gen_fill.is_generated(people[m]) for m in boca)  # sourced stars + fillers to 20
     assert "1966" not in squads["boca-juniors"].get("notes", "")
 
 

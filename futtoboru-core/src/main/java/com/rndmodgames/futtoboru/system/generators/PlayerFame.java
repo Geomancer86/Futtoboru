@@ -27,6 +27,10 @@ public final class PlayerFame {
     static final double HONOURS_MAX = 16;
     static final double CAPTAIN = 2;
     static final double RATING_MAX = 26;
+    /** ARG65-02b (placeholder, D30): strength and bonus credited to a man known only by caps and honours (the squad `fame` table, no
+     *  sourced R): a capped international is a player of standing, so he is not scored as a man of no rating */
+    public static final double FAME_ONLY_STRENGTH = 1.0; // placeholder (D30)
+    public static final int FAME_ONLY_BONUS = 4; // placeholder (D30)
 
     /** value of one honour toward the cap of 1.0 (placeholder) */
     static double honourValue(String kind) {
