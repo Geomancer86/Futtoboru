@@ -15,3 +15,19 @@ Method and rules as RP-09b (own en.wikipedia article prints a full birth date an
 - No club years on the article: Mariotti, Norberto Bautista, Nestor Cardoso, Roque Ditro, Jorge Hugo Fernandez, Enrique Santiago Fernandez, Ernesto Juarez, Jose Mesiano, Jose Vazquez (born 7 Dec 1940, staged jose-vazquez-1942 differs anyway), Alberto Rendo (club table garbled).
 - Abroad or not at a 1965 Primera club: Oscar Rossi (Atletico Nacional 1965), Oleniak (Universidad de Chile), Prospitti (Nacional 1965-66, country not given), Pizzuti (career ended 1963).
 - Not reached: Abel Vieitez and Miguel Angel Vidal (1964 line-up; en articles not found under the guessed titles), other 1960-66 caps beyond these lists.
+
+## Fold (RP-09c, 2026-12-07)
+- `incoming/RP-09c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_honours_RP-09c.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-09c.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965/squads.json`: 0 new, 0 identical, 9 differing, 9 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1965/squads.json: `river-plate-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `boca-juniors` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `san-lorenzo-de-almagro` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `club-atletico-huracan` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `newells-old-boys` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `racing-club-avellaneda` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `rosario-central` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `club-atletico-independiente` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1965/squads.json: `banfield-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
