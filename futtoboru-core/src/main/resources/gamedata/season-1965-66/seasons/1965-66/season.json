@@ -578,7 +578,7 @@
         "weekday": "saturday",
         "confidence": "unverified",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
-        "notes": "Not printed on the Wikipedia League page; the opening Saturday (21 August 1965) is from general knowledge and needs a club season page: left unverified."
+        "notes": "START65-10 (RP-37 anchor league_opening_day_div1_div2, medium): Sat 21 August 1965 is the earliest date printed in the staged Division One and Two results; an earlier day cannot be excluded. Used as the opening rule only; the staged results are never read to schedule (D17)."
       },
       "closes": {
         "onOrBefore": "05-07",
@@ -588,11 +588,24 @@
         "notes": "Not printed on the Wikipedia League page; unverified placeholder. Two Manchester City dates are printed on its club season page: 13 November 1965 and 8 January 1966."
       },
       "midweek": "wednesday",
-      "noMatchOn": [],
-      "sources": [
-        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+      "noMatchOn": [
+        "12-25",
+        "12-26"
       ],
-      "notes": "R-808: four divisions on one calendar; dates not printed on the League page."
+      "extraDays": [
+        "12-27",
+        "12-28",
+        "01-01",
+        "04-08",
+        "04-09",
+        "04-11",
+        "04-12"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+        "docs/data/staging/proposed/calendar_anchors_RP-37.json"
+      ],
+      "notes": "R-808: four divisions on one calendar. START65-10 (RP-37 anchors, dates as printed): no League match on 25-26 December (a Saturday and a Sunday); matches on Mon 27, Tue 28 December, Sat 1 January, Good Friday 8 April, Easter Saturday 9, Monday 11 and Tuesday 12 April 1966 (`extraDays`, each played by every division, high confidence). `midweek` stays the Wednesday: Tuesday and Wednesday were the modal midweek days (medium), no printed rule (placeholder, D30). The generated dates are placeholders; the closing Saturday (7 May) is not printed (the last printed dates are 18-19 May, low). Division sizes 22/22/24/24 give 42/42/46/46 games per club."
     },
     "cups": [
       {
@@ -613,6 +626,16 @@
         "drawDaysAfterRound": 2,
         "properFrom": "11-13",
         "daysBetweenRounds": 14,
+        "roundDays": [
+          "11-13",
+          "12-04",
+          "01-22",
+          "02-12",
+          "03-05",
+          "03-26",
+          "04-23",
+          "05-14"
+        ],
         "final": {
           "onOrBefore": "05-14",
           "weekday": "saturday",
@@ -623,19 +646,47 @@
         "sources": [
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
         ],
-        "notes": "Round 1 proper Sat 13 November 1965, round 3 proper Sat 22 January 1966 (replays 24-26 January), semi-finals Sat 23 April 1966."
+        "notes": "Round 1 proper Sat 13 November 1965, round 3 proper Sat 22 January 1966 (replays 24-26 January), semi-finals Sat 23 April 1966. START65-10 (RP-37, high): `roundDays` are the round Saturdays as printed: 13 Nov, 4 Dec, 22 Jan, 12 Feb, 5 Mar, 26 Mar, semi-finals 23 Apr, final 14 May; the League keeps them and the four days after them free for every club (the generator's cup rule)."
       }
     ],
-    "notes": "League Cup not staged: no participants or dates fetched in R-808."
+    "rollover": "06-01",
+    "notes": "League Cup not staged: no participants or dates fetched in R-808. START65-10: the season rolls over on 1 June (the League runs to early May, the FA Cup final is 14 May)."
   },
   "countryCalendars": [
     {
-      "country": "england",
-      "notes": "W65-11 shell: calendar AM (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced)."
-    },
-    {
       "country": "scotland",
-      "notes": "C2-18b: the Scottish League Cup's dates (sections 14 August to 4 September, final 23 October 1965) are not in the calendar yet (later card), as England's League Cup.",
+      "rollover": "06-01",
+      "league": {
+        "opens": {
+          "onOrAfter": "08-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "docs/data/staging/proposed/calendar_anchors_RP-37.json",
+          "notes": "START65-10: the first printed League day is Wednesday 25 August 1965 (RP-37, medium; in `extraDays`); the Saturday rhythm starts on the 28th (placeholder)."
+        },
+        "closes": {
+          "onOrBefore": "05-07",
+          "weekday": "saturday",
+          "confidence": "unverified",
+          "source": "docs/data/staging/proposed/calendar_anchors_RP-37.json",
+          "notes": "RP-37 (high): the last printed Division One day is Sat 7 May 1966 (one match); the last full Saturday 30 April."
+        },
+        "midweek": "wednesday",
+        "noMatchOn": [],
+        "extraDays": [
+          "08-25",
+          "12-25",
+          "01-01",
+          "01-03",
+          "04-11",
+          "04-13"
+        ],
+        "sources": [
+          "docs/data/staging/proposed/calendar_anchors_RP-37.json"
+        ],
+        "notes": "START65-10: Christmas Day (a Saturday) and 1 January are played (RP-37, high), so no day is barred; extra days: Wed 25 August (opening), Sat 25 December, Sat 1 January, Mon 3 January, Easter Monday 11 April, Wed 13 April 1966. 18 clubs play 34, 19 clubs 36 (one free each round). Generated dates are placeholders (D30)."
+      },
+      "notes": "C2-18b: the Scottish League Cup's dates (sections 14 August to 4 September, final 23 October 1965) are not in the calendar yet (later card), as England's League Cup. START65-10 added the League calendar; the season turns on 1 April as England's (the game starts 1 April 1965), rolls over on 1 June.",
       "cups": [
         {
           "competition": "scottish-cup",
@@ -655,6 +706,15 @@
           "drawDaysAfterRound": 2,
           "properFrom": "01-08",
           "daysBetweenRounds": 14,
+          "roundDays": [
+            "01-08",
+            "01-22",
+            "02-05",
+            "02-19",
+            "03-05",
+            "03-26",
+            "04-23"
+          ],
           "final": {
             "onOrBefore": "04-23",
             "weekday": "saturday",
