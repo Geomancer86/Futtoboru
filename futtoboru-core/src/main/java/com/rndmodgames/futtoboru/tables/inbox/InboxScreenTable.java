@@ -924,6 +924,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(election).left().pad(UiTheme.space("xs")).row();
         }
 
+        // CONT-15: a continental entry letter (competition, why, field) or draw letter (the opponent's card)
+        VisTable continental = ContinentalLetterCard.of(currentGame, message);
+        if (continental != null) {
+            messageDetailTable.add(continental).left().pad(UiTheme.space("xs")).row();
+        }
+
         // CHARITY-01: a local charity cup's invitation (Accept / Decline)
         VisTable charity = CharityLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (charity != null) {

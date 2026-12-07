@@ -753,6 +753,12 @@ public class MessageManager {
         // Match type
         content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
         content.append("\n\n");
+        // CONT-15: a continental tie names its round and leg; after the last match, the aggregate and who goes through
+        String continental = reportGame != null
+                ? com.rndmodgames.futtoboru.engine.cup.ContinentalPress.reportLine(reportGame, match) : null;
+        if (continental != null) {
+            content.append(continental).append("\n\n");
+        }
 
         // Result summary
         if (match.getHomeGoals() > match.getAwayGoals()) {

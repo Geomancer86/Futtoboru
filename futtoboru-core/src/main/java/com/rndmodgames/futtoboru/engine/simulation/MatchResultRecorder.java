@@ -210,6 +210,9 @@ public class MatchResultRecorder {
             }
         }
 
+        // CONT-15: after an away leg abroad, the home paper's line about the player's club (once per match)
+        com.rndmodgames.futtoboru.engine.cup.ContinentalPress.afterMatch(game, match);
+
         // BUG-02: men of the player's sheet who could not play were replaced at kick-off: a letter names both men
         // (asked before this match's injuries change anyone's availability)
         if (messageManager != null && manager != null) {
