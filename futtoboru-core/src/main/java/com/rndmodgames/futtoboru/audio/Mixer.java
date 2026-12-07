@@ -74,6 +74,8 @@ public final class Mixer {
     private final List<Voice> voices = new ArrayList<>();
     private final List<Duck> ducks = new ArrayList<>();
     private final Map<String, Long> lastStart = new LinkedHashMap<>();
+    /** SND-11: loaded one-shot handles by path (a missing file stays negative: loaded and logged once). */
+    private final Map<String, Integer> handles = new LinkedHashMap<>();
 
     /** A mixer that is always focused. */
     public Mixer(AudioBackend backend, LongSupplier clock) {
@@ -178,6 +180,11 @@ public final class Mixer {
         }
         ducks.add(new Duck(bus, Math.min(1f, dbToGain(db)), clock.getAsLong() + ms));
         refresh();
+    }
+
+    /** SND-11: the handle of a one-shot sample, loaded on first use and kept; negative when the file is missing. */
+    public int load(String path) {
+        return handles.computeIfAbsent(path, backend::load);
     }
 
     // ---- voices ----------------------------------------------------------------------------------------------

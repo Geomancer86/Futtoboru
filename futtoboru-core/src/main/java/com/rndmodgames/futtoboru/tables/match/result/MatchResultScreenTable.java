@@ -85,6 +85,7 @@ public class MatchResultScreenTable extends VisTable {
         this.selectedMatch = match;
         this.olderEngineNote = false;
         this.tickerFlow.select();
+        this.tickerSounds = null;
     }
 
     // ------------------------------------------------------------------ CMP-01: the minute ticker
@@ -101,6 +102,48 @@ public class MatchResultScreenTable extends VisTable {
     /** MD-01g: the newest lines the ticker keeps on screen (older ones roll off the top) */
     static final int TICKER_LINES = 12;
 
+    /** SND-11: the sounds of the running ticker (null: none; "Result only" plays nothing, D77 Q5 A) */
+    private TickerSounds tickerSounds;
+    /** SND-11: the season start year of the ticker's match (the manifest's era entries) */
+    private int tickerSoundYear;
+    /** SND-11: the shipped sound manifest, read once */
+    private static com.rndmodgames.futtoboru.audio.AudioManifest soundManifest;
+
+    private static synchronized com.rndmodgames.futtoboru.audio.AudioManifest soundManifest() {
+        if (soundManifest == null) {
+            soundManifest = com.rndmodgames.futtoboru.audio.AudioManifest.loadShipped();
+        }
+        return soundManifest;
+    }
+
+    /** SND-11: plays the ticker's cues through the game's mixer */
+    private void playTickerSounds(List<String> cues) {
+        if (!cues.isEmpty()) {
+            TickerSounds.play(cues, com.rndmodgames.futtoboru.audio.GameAudio.mixer(), soundManifest(),
+                    tickerSoundYear);
+        }
+    }
+
+    /** SND-11: the season start year of a match (August to July; 1888 when the date is unknown) */
+    static int seasonYear(Match match) {
+        if (match == null || match.getMatchDateTime() == null) {
+            return 1888;
+        }
+        java.time.LocalDateTime d = match.getMatchDateTime();
+        return d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
+    }
+
+    /** SND-11: the sounds since the last frame; the full-time whistle ends them */
+    private void pollTickerSounds() {
+        if (tickerSounds != null) {
+            List<String> cues = tickerSounds.poll();
+            playTickerSounds(cues);
+            if (cues.contains(com.rndmodgames.futtoboru.audio.AudioCues.WHISTLE_FULL)) {
+                tickerSounds = null;
+            }
+        }
+    }
+
     /** CMP-01: the next build (the match just played) starts with the minute ticker. */
     public void playTickerNext() {
         tickerFlow.playNext();
@@ -113,7 +156,12 @@ public class MatchResultScreenTable extends VisTable {
 
     /** CMP-01: one press: the final score and the report (MATCH-02: a match at the interval keeps its standing order). */
     public void skipTicker() {
+        TickerSounds sounds = tickerSounds;
         if (tickerFlow.skip()) {
+            if (sounds != null) {
+                playTickerSounds(sounds.skip()); // SND-11: straight to the full-time whistle
+            }
+            tickerSounds = null;
             com.rndmodgames.futtoboru.engine.FuttoboruGameEngine engine = game.getGameEngine();
             if (engine != null) {
                 engine.settleInterval();
@@ -741,7 +789,9 @@ public class MatchResultScreenTable extends VisTable {
     @Override
     public void act(float delta) {
         super.act(delta);
-        if (tickerFlow.advance(TickerFeed.scaled(delta, GameOptions.tickerSpeed()))) {
+        boolean ended = tickerFlow.advance(TickerFeed.scaled(delta, GameOptions.tickerSpeed()));
+        pollTickerSounds(); // SND-11: goals, half time, full time
+        if (ended) {
             updateDynamicComponents(); // the final score is the report's header
         } else if (tickerFlow.running()) {
             refreshTicker();
@@ -808,8 +858,13 @@ public class MatchResultScreenTable extends VisTable {
         // after this build, which took the stage away and dropped the ticker: Skip and Space found nothing to skip)
         if (tickerFlow.build(() -> report.isMinutesKnown() ? intervalTicker(match, tickerGoals(report)) : null)) {
             buildTicker(homeClub, awayClub, match);
+            // SND-11: the ticker's sounds, the kick-off whistle at once
+            tickerSoundYear = seasonYear(match);
+            tickerSounds = new TickerSounds(tickerFlow.ticker());
+            pollTickerSounds();
             return;
         }
+        tickerSounds = null;
 
         // Format date
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's
