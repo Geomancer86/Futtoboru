@@ -58,7 +58,34 @@ public final class TrialDays {
     public record Session(TrialDay day, Player man, List<SceneInput> scenes, List<SceneResult> results) {
     }
 
+    /** TS-01: what the trial day is: the drills, or a practice game of small sides. */
+    public enum Kind {
+        DRILLS, GAME
+    }
+
+    private static final java.util.Set<String> DRILL_ATTRS = java.util.Set.of("speed", "acceleration", "dribbling",
+            "kicking", "long_shots", "trick_shots", "heading", "jumping", "strength");
+    private static final java.util.Set<String> DRILL_KEEPER_ATTRS = java.util.Set.of("speed", "acceleration",
+            "shot_stopping", "hand_to_hand", "punching", "rushing_out");
+    private static final java.util.Set<String> GAME_ATTRS = java.util.Set.of("perception", "positioning", "footballIq",
+            "concentration", "teamwork", "passing", "one_twos", "marking", "tackling", "courage");
+    private static final java.util.Set<String> GAME_KEEPER_ATTRS = java.util.Set.of("area_positioning", "area_control",
+            "positioning", "concentration", "footballIq");
+
     private TrialDays() {
+    }
+
+    /** @return the attributes this kind of day shows him in (ids of {@link Perception#ATTRIBUTES}), on top of the minutes */
+    public static java.util.Set<String> focusOf(Kind kind, Player man) {
+        boolean k = keeper(man);
+        return kind == Kind.GAME ? (k ? GAME_KEEPER_ATTRS : GAME_ATTRS) : (k ? DRILL_KEEPER_ATTRS : DRILL_ATTRS);
+    }
+
+    /** The AI's choice (D31, placeholder D30): keepers and backs get the drills, halves and forwards a game. */
+    public static Kind preferred(Player man) {
+        Position pos = man.getPosition();
+        return pos == Position.GOALKEEPER || (pos != null && pos.getLine() == Position.Line.BACK) ? Kind.DRILLS
+                : Kind.GAME;
     }
 
     /** @return the club's latest trial day for this man, or null */
@@ -222,8 +249,17 @@ public final class TrialDays {
      * @return the session, or null when {@link #whyNot} says no
      */
     public static Session hold(SaveGame game, Club club, Player man, LocalDateTime today, RandomSource root) {
+        return hold(game, club, man, today, root, Kind.DRILLS);
+    }
+
+    /** As {@link #hold(SaveGame, Club, Player, LocalDateTime, RandomSource)}, drills or a practice game (TS-01). */
+    public static Session hold(SaveGame game, Club club, Player man, LocalDateTime today, RandomSource root,
+            Kind kind) {
         if (root == null || whyNot(game, club, man, today) != null) {
             return null;
+        }
+        if (kind == Kind.GAME) {
+            return holdGame(game, club, man, today, root);
         }
         String session = sessionKey(club, man, today);
         List<SceneType> types = drillsFor(man);
@@ -248,6 +284,7 @@ public final class TrialDays {
         day.setMinutes(minutes);
         for (String key : day.getObservers()) {
             Perception.watch(game, key, man, minutes);
+            Perception.watchFocus(game, key, man, focusOf(Kind.DRILLS, man), minutes);
         }
         day.getReport().addAll(report(man, scenes, results));
         game.getTrialDays().add(day);
@@ -257,9 +294,61 @@ public final class TrialDays {
         return new Session(day, man, scenes, results);
     }
 
+    /** TS-01: the practice game, resolved without scenes (nothing to watch): the report says what he did in it. */
+    private static Session holdGame(SaveGame game, Club club, Player man, LocalDateTime today, RandomSource root) {
+        String session = sessionKey(club, man, today);
+        PracticeGame.Result r = PracticeGame.play(man, PracticeGame.ourMen(club, man),
+                root.fork("scene:" + session + ":game"));
+        TrialDay day = new TrialDay(club.getId(), man.getId(), today, session);
+        day.setKind(Kind.GAME.name());
+        day.getObservers().addAll(Perception.present(game, club, true, null));
+        day.setMinutes(PracticeGame.MINUTES);
+        for (String key : day.getObservers()) {
+            Perception.watch(game, key, man, PracticeGame.MINUTES);
+            Perception.watchFocus(game, key, man, focusOf(Kind.GAME, man), PracticeGame.MINUTES);
+        }
+        com.rndmodgames.futtoboru.engine.team.Familiarity.practiceMatch(game, club, PracticeGame.MINUTES);
+        day.getReport().addAll(gameReport(man, r));
+        game.getTrialDays().add(day);
+        if (Shortlists.isHuman(game, club)) {
+            letter(game, club, man, day, today);
+        }
+        return new Session(day, man, List.of(), List.of());
+    }
+
+    /** The trainer's report on a practice game, in period words from the counts. */
+    static List<String> gameReport(Player man, PracticeGame.Result r) {
+        String who = surname(man).isEmpty() ? fullName(man) : surname(man);
+        List<String> lines = new ArrayList<>();
+        lines.add(LanguageModLoader.format("trialday_report_game_head", who));
+        if (r.involved() == 0) {
+            lines.add(LanguageModLoader.format("trialday_report_game_quiet", who));
+            return lines;
+        }
+        lines.add(LanguageModLoader.format("trialday_report_game_read", who, r.involved(), r.reads(),
+                LanguageModLoader.getValue(wordKey(r.reads(), r.involved()))));
+        if (r.passes() > 0) {
+            lines.add(LanguageModLoader.format("trialday_report_game_pass", who, r.passesOk(), r.passes()));
+        }
+        if (PracticeGame.attacker(man)) {
+            lines.add(LanguageModLoader.format("trialday_report_game_shots", who, r.shots(), r.goals()));
+        } else {
+            lines.add(LanguageModLoader.format("trialday_report_game_duels", who, r.duels(), r.duelsWon()));
+        }
+        lines.add(LanguageModLoader.format(r.ourGoals() > r.theirGoals() ? "trialday_report_game_won"
+                : r.ourGoals() < r.theirGoals() ? "trialday_report_game_lost" : "trialday_report_game_drawn",
+                r.ourGoals(), r.theirGoals()));
+        return lines;
+    }
+
+    private static String wordKey(int good, int of) {
+        double f = of == 0 ? 0 : good / (double) of;
+        return f >= 0.6 ? "trialday_word_quick" : f >= 0.4 ? "trialday_word_fair" : "trialday_word_slow";
+    }
+
     /** True when the day's scenes can be watched again: the same game day, the men as they were. */
     public static boolean canWatch(TrialDay day, LocalDateTime today) {
-        return day != null && day.getDate() != null && today != null
+        return day != null && !day.isGame() && day.getDate() != null && today != null
                 && day.getDate().toLocalDate().equals(today.toLocalDate()) && !day.getScenes().isEmpty();
     }
 
@@ -333,8 +422,9 @@ public final class TrialDays {
         m.setMessageType(MSG_TRIAL_DAY);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("trialday_letter_title", fullName(man)));
-        m.setPlainTextMessage(LanguageModLoader.format("trialday_letter_body", fullName(man),
-                String.join(" ", day.getReport())));
+        String body = day.isGame() ? LanguageModLoader.getValue("trialday_letter_body_game")
+                : LanguageModLoader.getValue("trialday_letter_body");
+        m.setPlainTextMessage(java.text.MessageFormat.format(body, fullName(man), String.join(" ", day.getReport())));
         m.setMessageTime(today);
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.SHORTLIST);
@@ -365,7 +455,7 @@ public final class TrialDays {
         }
         for (Observers.Observer o : WatchTrips.watchers(game, club, root)) {
             if (Observers.TRAINER.equals(o.role())) {
-                return !judges.hasSeen(o, man) && hold(game, club, man, now, root) != null;
+                return !judges.hasSeen(o, man) && hold(game, club, man, now, root, preferred(man)) != null;
             }
         }
         return false;
