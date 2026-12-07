@@ -136,6 +136,21 @@ class SoundCueEventsTests {
     }
 
     @Test
+    void aPenaltyAwardIsWhistledOnItsTickOnItsOwnAndOnceWithItsFoul() {
+        ViewFrame f = frame();
+        SoundCuePass p = pass(f, true);
+        p.beginTick(400);
+        p.event(event(400, MatchEventType.PENALTY_AWARDED, Team.AWAY, -45, 5)); // PEN-WHISTLE: no FOUL event needed
+        SoundCues c = f.soundCues();
+        assertEquals(1, c.count(SoundCue.WHISTLE_SHORT), "the award alone is whistled");
+        assertEquals(400, c.tick(indexOf(c, SoundCue.WHISTLE_SHORT)));
+        assertFalse(c.touchline(indexOf(c, SoundCue.WHISTLE_SHORT)));
+        p.event(event(2000, MatchEventType.FOUL, Team.HOME, -45, given(true)));
+        p.event(event(2000, MatchEventType.PENALTY_AWARDED, Team.AWAY, -45, 5));
+        assertEquals(2, c.count(SoundCue.WHISTLE_SHORT), "a foul and its award: one whistle");
+    }
+
+    @Test
     void from1891KickOffsRestartsAndAppealsAreWhistledButAFoulAndItsFreeKickOnce() {
         ViewFrame f = frame();
         SoundCuePass p = pass(f, true);

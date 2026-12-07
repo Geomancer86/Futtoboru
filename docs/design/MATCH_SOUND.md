@@ -35,7 +35,7 @@ runs once per new sim tick, reads the tick's records and the event log, and push
 | `woodwork` (post / bar) | `BallSystem.frameContacts()` delta (same tick as the hit; `WOODWORK` event names post or bar) | `0.5 + speed / 25` | effects |
 | `net` (1891 on) | `GOAL` event when the season has nets (`RulesProfile`) | 1 | effects |
 | `charge` / `fall` | `ContactSystem` record with a charger; `DOWN` outcome | `0.3 + closingSpeed / 8` | effects |
-| `whistle_short` | `KICK_OFF`, `FREE_KICK`, `CORNER`, `FOUL` given, `OFFSIDE_APPEAL` given, `PENALTY` awarded, `SUBSTITUTION` (1965) | 1 | whistle |
+| `whistle_short` | `KICK_OFF`, `FREE_KICK`, `CORNER`, `FOUL` given, `OFFSIDE_APPEAL` given, `PENALTY_AWARDED` (the award tick, PEN-WHISTLE), `SUBSTITUTION` (1965) | 1 | whistle |
 | `whistle_goal` | `GOAL` (one firm blast, delayed 0.6 s) | 1 | whistle |
 | `whistle_half` | `HALF_TIME` (one long) | 1 | whistle |
 | `whistle_full` | `FULL_TIME` (era pattern: three blasts) | 1 | whistle |
