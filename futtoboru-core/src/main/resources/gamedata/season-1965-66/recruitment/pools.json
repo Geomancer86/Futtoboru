@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "north-east-65",
+    "name": "The North East and Cumberland",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Newcastle",
+      "Sunderland",
+      "Middlesbrough",
+      "Darlington",
+      "Hartlepool",
+      "Carlisle",
+      "Workington",
+      "Gateshead",
+      "Ashington",
+      "Durham"
+    ],
+    "clubs": [
+      "newcastle-united",
+      "sunderland",
+      "middlesbrough",
+      "darlington",
+      "hartlepools-united",
+      "carlisle-united",
+      "workington"
+    ],
+    "size": 30,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI",
+      "{place} Colliery Welfare",
+      "{place} Works"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched. The North East's pit villages bred men for the whole League (colliery welfare sides)."
+  },
+  {
+    "id": "lancashire-65",
+    "name": "Manchester and Lancashire",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "lancashire",
+    "places": [
+      "Manchester",
+      "Salford",
+      "Bolton",
+      "Blackburn",
+      "Burnley",
+      "Preston",
+      "Blackpool",
+      "Bury",
+      "Oldham",
+      "Rochdale",
+      "Stockport",
+      "Barrow",
+      "Wigan"
+    ],
+    "clubs": [
+      "newton-heath",
+      "ardwick",
+      "burnley",
+      "blackburn-rovers",
+      "blackpool",
+      "bolton-wanderers",
+      "preston-north-end",
+      "bury",
+      "oldham-athletic",
+      "rochdale",
+      "stockport-county",
+      "barrow"
+    ],
+    "size": 40,
+    "monthly": 3,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI",
+      "{place} Colliery Welfare",
+      "{place} Works"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.04,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.06,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "merseyside-65",
+    "name": "Merseyside and Cheshire",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "liverpool",
+    "places": [
+      "Liverpool",
+      "Bootle",
+      "Birkenhead",
+      "Wallasey",
+      "Southport",
+      "Chester",
+      "Crewe",
+      "Ellesmere Port"
+    ],
+    "clubs": [
+      "liverpool",
+      "everton",
+      "tranmere-rovers",
+      "southport-central",
+      "chester",
+      "crewe-alexandra"
+    ],
+    "size": 28,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.05,
+      "wales": 0.03,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.08,
+      "scotland": 0.03,
+      "jamaica": 0.002
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "yorkshire-65",
+    "name": "Yorkshire",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Leeds",
+      "Sheffield",
+      "Bradford",
+      "Huddersfield",
+      "Hull",
+      "York",
+      "Doncaster",
+      "Rotherham",
+      "Barnsley",
+      "Halifax",
+      "Wakefield"
+    ],
+    "clubs": [
+      "leeds-united",
+      "sheffield-united",
+      "sheffield-wednesday",
+      "huddersfield-town",
+      "rotherham-united",
+      "hull-city",
+      "york-city",
+      "doncaster-rovers",
+      "bradford-park-avenue",
+      "bradford-city",
+      "halifax-town",
+      "barnsley"
+    ],
+    "size": 40,
+    "monthly": 3,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI",
+      "{place} Colliery Welfare",
+      "{place} Works"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "west-midlands-65",
+    "name": "Birmingham and the West Midlands",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Birmingham",
+      "West Bromwich",
+      "Wolverhampton",
+      "Walsall",
+      "Coventry",
+      "Stoke",
+      "Burslem",
+      "Shrewsbury",
+      "Dudley",
+      "Smethwick"
+    ],
+    "clubs": [
+      "aston-villa",
+      "west-bromwich-albion",
+      "wolverhampton-wanderers",
+      "small-heath",
+      "walsall",
+      "coventry-city",
+      "stoke",
+      "burslem-port-vale",
+      "shrewsbury-town"
+    ],
+    "size": 34,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI",
+      "{place} Colliery Welfare",
+      "{place} Works"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03,
+      "jamaica": 0.003
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "east-midlands-65",
+    "name": "The East Midlands and Lincolnshire",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Leicester",
+      "Nottingham",
+      "Derby",
+      "Mansfield",
+      "Chesterfield",
+      "Lincoln",
+      "Scunthorpe",
+      "Grimsby",
+      "Northampton",
+      "Loughborough"
+    ],
+    "clubs": [
+      "leicester-fosse",
+      "nottingham-forest",
+      "notts-county",
+      "derby-county",
+      "mansfield-town",
+      "chesterfield-fc",
+      "lincoln-city",
+      "scunthorpe-united",
+      "grimsby-town",
+      "northampton-town"
+    ],
+    "size": 34,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI",
+      "{place} Colliery Welfare",
+      "{place} Works"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "london-65",
+    "name": "London",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Islington",
+      "Tottenham",
+      "West Ham",
+      "Fulham",
+      "Chelsea",
+      "Charlton",
+      "Millwall",
+      "Leyton",
+      "Shepherd's Bush",
+      "Brentford",
+      "Croydon",
+      "Hackney",
+      "Walthamstow",
+      "Dagenham"
+    ],
+    "clubs": [
+      "royal-arsenal",
+      "tottenham-hotspur",
+      "chelsea",
+      "west-ham-united",
+      "fulham",
+      "crystal-palace",
+      "charlton-athletic",
+      "clapton-orient",
+      "millwall-athletic",
+      "queens-park-rangers",
+      "brentford"
+    ],
+    "size": 40,
+    "monthly": 3,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.04,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003,
+      "jamaica": 0.004,
+      "trinidad-and-tobago": 0.002
+    },
+    "communities": {
+      "republic-of-ireland": 0.06,
+      "scotland": 0.03,
+      "jamaica": 0.004
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "south-east-65",
+    "name": "The Home Counties and the South Coast",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Watford",
+      "Luton",
+      "Reading",
+      "Oxford",
+      "Aldershot",
+      "Southend",
+      "Gillingham",
+      "Brighton",
+      "Southampton",
+      "Portsmouth",
+      "Bournemouth",
+      "Chatham"
+    ],
+    "clubs": [
+      "watford",
+      "luton-town",
+      "reading",
+      "oxford-united",
+      "aldershot",
+      "southend-united",
+      "new-brompton",
+      "brighton-and-hove-albion",
+      "southampton",
+      "portsmouth",
+      "afc-bournemouth"
+    ],
+    "size": 34,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI"
+    ],
+    "foreignBorn": {
+      "scotland": 0.05,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "south-west-65",
+    "name": "The West Country",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Bristol",
+      "Plymouth",
+      "Exeter",
+      "Torquay",
+      "Swindon",
+      "Bath",
+      "Taunton"
+    ],
+    "clubs": [
+      "bristol-city",
+      "bristol-rovers",
+      "plymouth-argyle",
+      "exeter-city",
+      "torquay-united",
+      "swindon-town"
+    ],
+    "size": 24,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI"
+    ],
+    "foreignBorn": {
+      "scotland": 0.03,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "east-anglia-65",
+    "name": "East Anglia",
+    "country": "england",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "england-other",
+    "places": [
+      "Norwich",
+      "Ipswich",
+      "Colchester",
+      "Peterborough",
+      "Cambridge",
+      "Lowestoft",
+      "King's Lynn"
+    ],
+    "clubs": [
+      "norwich-city",
+      "ipswich-town",
+      "colchester-united",
+      "peterborough-united"
+    ],
+    "size": 20,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Youth Club",
+      "{place} Amateurs",
+      "{place} Old Boys",
+      "{place} Town Juniors",
+      "{place} Athletic",
+      "{place} Sunday League XI"
+    ],
+    "foreignBorn": {
+      "scotland": 0.03,
+      "republic-of-ireland": 0.03,
+      "wales": 0.02,
+      "ireland": 0.01,
+      "south-africa": 0.003
+    },
+    "communities": {
+      "republic-of-ireland": 0.04,
+      "scotland": 0.03
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the English game of the 1960s: wingers and the long ball giving way to Ramsey's 4-4-2 and workrate. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "south-wales-65",
+    "name": "South Wales",
+    "country": "wales",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "glamorgan",
+    "places": [
+      "Cardiff",
+      "Swansea",
+      "Newport",
+      "Merthyr",
+      "Llanelli",
+      "Pontypridd",
+      "Barry"
+    ],
+    "clubs": [
+      "cardiff-city",
+      "swansea-town",
+      "newport-county"
+    ],
+    "size": 22,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Amateurs",
+      "{place} Athletic",
+      "{place} Youth",
+      "{place} Corinthians",
+      "{place} Colliery Welfare"
+    ],
+    "foreignBorn": {
+      "england": 0.05,
+      "republic-of-ireland": 0.01,
+      "scotland": 0.01
+    },
+    "communities": {
+      "republic-of-ireland": 0.03,
+      "italy": 0.005
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the Welsh league clubs played the English game. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched. Italian family share: the Welsh valleys' Italian cafe families (placeholder)."
+  },
+  {
+    "id": "north-wales-65",
+    "name": "North Wales",
+    "country": "wales",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "denbighshire",
+    "places": [
+      "Wrexham",
+      "Rhyl",
+      "Bangor",
+      "Colwyn Bay",
+      "Flint",
+      "Caernarfon"
+    ],
+    "clubs": [
+      "wrexham"
+    ],
+    "size": 14,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Amateurs",
+      "{place} Athletic",
+      "{place} Youth",
+      "{place} Corinthians"
+    ],
+    "foreignBorn": {
+      "england": 0.06,
+      "scotland": 0.01
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "stamina": 1,
+        "teamwork": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the Welsh league clubs played the English game. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "west-scotland-65",
+    "name": "Glasgow and the West of Scotland",
+    "country": "scotland",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "scotland-lowlands",
+    "places": [
+      "Glasgow",
+      "Paisley",
+      "Greenock",
+      "Motherwell",
+      "Hamilton",
+      "Airdrie",
+      "Coatbridge",
+      "Kilmarnock",
+      "Ayr",
+      "Dumbarton",
+      "Dumfries",
+      "Stranraer",
+      "Clydebank"
+    ],
+    "clubs": [
+      "celtic",
+      "rangers",
+      "clyde",
+      "partick-thistle",
+      "queens-park",
+      "third-lanark",
+      "motherwell",
+      "hamilton-academical",
+      "airdrieonians",
+      "albion-rovers",
+      "kilmarnock",
+      "ayr-united",
+      "st-mirren",
+      "greenock-morton",
+      "dumbarton",
+      "queen-of-the-south",
+      "stranraer-fc"
+    ],
+    "size": 44,
+    "monthly": 3,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Juniors",
+      "{place} Amateurs",
+      "{place} Boys' Club",
+      "{place} Thistle",
+      "{place} United Juniors",
+      "{place} Rob Roy",
+      "{place} Star"
+    ],
+    "foreignBorn": {
+      "england": 0.02,
+      "republic-of-ireland": 0.01,
+      "ireland": 0.01
+    },
+    "communities": {
+      "republic-of-ireland": 0.1
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "perception": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the Scottish tanner-ba' tradition of close control and short passing. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched. The Irish family share is the west of Scotland's Catholic-Irish community (placeholder)."
+  },
+  {
+    "id": "east-scotland-65",
+    "name": "Edinburgh, Fife and the Forth",
+    "country": "scotland",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "scotland-lowlands",
+    "places": [
+      "Edinburgh",
+      "Leith",
+      "Falkirk",
+      "Stirling",
+      "Alloa",
+      "Dunfermline",
+      "Kirkcaldy",
+      "Methil",
+      "Cowdenbeath",
+      "Larbert",
+      "Berwick"
+    ],
+    "clubs": [
+      "heart-of-midlothian",
+      "hibernian",
+      "falkirk",
+      "east-stirlingshire",
+      "stenhousemuir",
+      "stirling-albion-fc",
+      "alloa-athletic",
+      "dunfermline-athletic",
+      "raith-rovers",
+      "east-fife",
+      "cowdenbeath",
+      "berwick-rangers"
+    ],
+    "size": 34,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Juniors",
+      "{place} Amateurs",
+      "{place} Boys' Club",
+      "{place} Thistle",
+      "{place} United Juniors",
+      "{place} Rob Roy",
+      "{place} Star",
+      "{place} Miners Welfare"
+    ],
+    "foreignBorn": {
+      "england": 0.02,
+      "republic-of-ireland": 0.01,
+      "ireland": 0.01
+    },
+    "communities": {
+      "republic-of-ireland": 0.05
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "perception": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the Scottish tanner-ba' tradition of close control and short passing. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "north-scotland-65",
+    "name": "Tayside and the North East of Scotland",
+    "country": "scotland",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "scotland-other",
+    "places": [
+      "Aberdeen",
+      "Dundee",
+      "Perth",
+      "Arbroath",
+      "Montrose",
+      "Brechin",
+      "Forfar",
+      "Inverness",
+      "Elgin"
+    ],
+    "clubs": [
+      "aberdeen",
+      "dundee",
+      "dundee-united",
+      "st-johnstone",
+      "arbroath",
+      "montrose",
+      "brechin-city",
+      "forfar-athletic"
+    ],
+    "size": 26,
+    "monthly": 2,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "released",
+      "amateur",
+      "veteran"
+    ],
+    "localClubs": [
+      "{place} Juniors",
+      "{place} Amateurs",
+      "{place} Boys' Club",
+      "{place} Thistle",
+      "{place} United Juniors",
+      "{place} Rob Roy",
+      "{place} Star"
+    ],
+    "foreignBorn": {
+      "england": 0.02,
+      "republic-of-ireland": 0.005
+    },
+    "communities": {
+      "republic-of-ireland": 0.02
+    },
+    "upbringing": {
+      "style": "dribbling",
+      "tendencies": {
+        "dexterity": 1,
+        "perception": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the Scottish tanner-ba' tradition of close control and short passing. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched."
+  },
+  {
+    "id": "northern-ireland-65",
+    "name": "Northern Ireland",
+    "country": "ireland",
+    "careerCountries": [
+      "england",
+      "scotland",
+      "wales",
+      "ireland"
+    ],
+    "from": 1940,
+    "area": "ulster",
+    "places": [
+      "Belfast",
+      "Lurgan",
+      "Portadown",
+      "Coleraine",
+      "Ballymena",
+      "Derry",
+      "Newry",
+      "Larne",
+      "Lisburn"
+    ],
+    "clubs": [],
+    "size": 24,
+    "monthly": 1,
+    "sourceKinds": [
+      "local-junior",
+      "schoolboy",
+      "works-team",
+      "released",
+      "amateur"
+    ],
+    "localClubs": [
+      "{place} Boys' Club",
+      "{place} Olympic",
+      "{place} Rangers",
+      "{place} Celtic",
+      "{place} Swifts"
+    ],
+    "foreignBorn": {
+      "republic-of-ireland": 0.03,
+      "scotland": 0.02,
+      "england": 0.01
+    },
+    "upbringing": {
+      "style": "combination",
+      "tendencies": {
+        "teamwork": 1,
+        "stamina": 1
+      },
+      "chance": 0.3,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_association_football"
+      ],
+      "notes": "ENG65-POOLS: the Irish League game, much like the English one. Values are gameplay tuning (D30)."
+    },
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League"
+    ],
+    "notes": "ENG65-POOLS: a 1960s pool region (from 1940, placeholder: the first season after the 1888 regions' last, 1939); its clubs are the 1965-66 League members here (sourced, the league tables). Born-abroad and family (communities) shares, size, arrivals, kinds and junior-club patterns: placeholder (D30): not yet researched. No Irish League club is in the 1965-66 game: a pool English and Scottish clubs recruit from."
+  }
+]

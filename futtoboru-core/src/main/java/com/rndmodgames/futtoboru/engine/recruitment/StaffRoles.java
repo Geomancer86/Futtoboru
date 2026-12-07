@@ -301,7 +301,7 @@ public final class StaffRoles {
         List<String> out = new ArrayList<>();
         RecruitmentData data = DatabaseLoader.getInstance().getRecruitmentData();
         if (club != null && data != null) {
-            PoolRegion region = data.poolOfClub(club.getDataId());
+            PoolRegion region = CandidatePools.regionOf(club); // ENG65-POOLS: the era's region
             if (region != null) {
                 out.add(region.dataId());
             }

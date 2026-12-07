@@ -661,7 +661,8 @@ SPECS = {
     # country (D28 Q13), `upbringing` = the football culture he learned the game in (Q14), `people` = real men first (Q2);
     # ARG-POOL: `community` = the country a man born here takes his names and home language from (a British community
     # abroad), `careerCountries` = the region is built only in careers that include one of them (absent: every career);
-    # FIX-ARG65-POOLS: `from`/`until` = the seasons (start years) the region is built in (absent: always)
+    # FIX-ARG65-POOLS: `from`/`until` = the seasons (start years) the region is built in (absent: always);
+    # ENG65-POOLS: `communities` = share of the men born here who take that country's names (a family from there)
     "pool_region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
                     "area": ("ref:area", False), "places": ("strs", True), "clubs": ("refs:club", True),
                     "size": ("int", True), "monthly": ("int", True), "sourceKinds": ("enums:source_kind", True),
@@ -669,7 +670,7 @@ SPECS = {
                     "foreignBorn": ("shares:country", False), "upbringing": ("obj:upbringing", True),
                     "people": ("list:pool_person", False), "community": ("ref:country", False),
                     "careerCountries": ("refs:country", False), "from": ("int", False), "until": ("int", False),
-                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+                    "communities": ("shares:country", False), "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper the secretary may advertise in (cost in pence, expected replies,
     # replies arriving replyMinDays..replyMaxDays later) and an agent who sells names (fee per man, men a letter, how
     # many attribute points he talks them up)
@@ -2884,6 +2885,9 @@ def check_pools(data, where: str, rep: Report):
         fb = r.get("foreignBorn")
         if isinstance(fb, dict) and sum(x for x in fb.values() if is_num(x)) >= 1:
             rep.error(f"{w}.foreignBorn", "the shares must add up to less than 1")
+        cm = r.get("communities")
+        if isinstance(cm, dict) and sum(x for x in cm.values() if is_num(x)) >= 1:
+            rep.error(f"{w}.communities", "the shares must add up to less than 1")
         if is_int(r.get("from")) and is_int(r.get("until")) and r["until"] < r["from"]:
             rep.error(w, f"`until` {r['until']} is before `from` {r['from']}")
         up = r.get("upbringing")

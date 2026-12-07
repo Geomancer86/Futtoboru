@@ -61,7 +61,7 @@ public final class WatchTrips {
 
     /** @return the fare in pence from the club to where the man plays */
     public static int farePence(SaveGame game, Club club, Player man) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         String id = man != null ? Perception.regionOfPlayer(game, man) : null;
         PoolRegion there = id == null || DatabaseLoader.getInstance().getRecruitmentData() == null ? null
                 : DatabaseLoader.getInstance().getRecruitmentData().getPools().get(id);

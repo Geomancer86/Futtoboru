@@ -552,7 +552,7 @@ public final class Perception {
         if (p.getPerson() == null || p.getPerson().getCurrentClubId() == null) {
             return null;
         }
-        PoolRegion r = CandidatePools.regionOf(game.getClubById(p.getPerson().getCurrentClubId()));
+        PoolRegion r = CandidatePools.regionOf(game, game.getClubById(p.getPerson().getCurrentClubId()));
         return r != null ? r.dataId() : null;
     }
 

@@ -112,10 +112,10 @@ public final class OppositionWatch {
 
     /** @return the fare in pence from the club to the ground of {@code watched}: near, same country, far */
     public static int farePence(SaveGame game, Club club, Match watched) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         Club host = watched != null && game != null && watched.getHomeClubId() != null
                 ? game.getClubById(watched.getHomeClubId()) : null;
-        PoolRegion there = host != null ? CandidatePools.regionOf(host) : null;
+        PoolRegion there = host != null ? CandidatePools.regionOf(game, host) : null;
         if (own == null || there == null) {
             return WatchTrips.FARE_COUNTRY;
         }

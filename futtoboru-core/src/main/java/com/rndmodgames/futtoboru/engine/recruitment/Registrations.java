@@ -101,7 +101,7 @@ public final class Registrations {
      * from abroad and is not a Scottish import; a free agent whose late club is of the same region.
      */
     public static boolean isLocal(SaveGame game, Club club, Player p) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         if (own == null || p == null) {
             return false;
         }
@@ -112,7 +112,7 @@ public final class Registrations {
         }
         Long late = p.getPerson() != null ? p.getPerson().getPreviousClubId() : null;
         Club lateClub = late != null ? game.getClubById(late) : null;
-        PoolRegion region = lateClub != null ? CandidatePools.regionOf(lateClub) : null;
+        PoolRegion region = lateClub != null ? CandidatePools.regionOf(game, lateClub) : null;
         return region != null && own.dataId().equals(region.dataId());
     }
 
