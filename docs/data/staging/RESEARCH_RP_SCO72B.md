@@ -20,3 +20,16 @@ Fetch tool summarised tables, figures as relayed.
 
 ## Next
 Check 1977-78 to 1980-81 (Premier/First/Second); GD may have arrived with the 1977-78 reconstruction or later.
+
+## Fold (RP-SCO72b, 2026-12-07)
+- `incoming/RP-SCO72b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/rules_scotland_gd_RP-SCO72b.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72b.json: an incoming record has no id (appended unchanged)
