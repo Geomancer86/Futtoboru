@@ -44,10 +44,15 @@ public final class MatchInjuries {
      * rules only; null: a friendly, no country-scoped rule).
      */
     public static double lawKnockFactor(java.time.LocalDate date, String competition) {
+        return lawKnockFactor(date, competition, null);
+    }
+
+    /** POL-01: as {@link #lawKnockFactor(java.time.LocalDate, String)}; a friendly takes the home country's default. */
+    public static double lawKnockFactor(java.time.LocalDate date, String competition, String homeCountry) {
         if (date == null) {
             return 1.0;
         }
-        return lawKnockFactor(com.rndmodgames.futtoboru.engine.era.EraRules.at(date, competition));
+        return lawKnockFactor(com.rndmodgames.futtoboru.engine.era.EraRules.matchAt(date, competition, homeCountry));
     }
 
     /** As {@link #lawKnockFactor(java.time.LocalDate)} for one resolved day of the era data. */

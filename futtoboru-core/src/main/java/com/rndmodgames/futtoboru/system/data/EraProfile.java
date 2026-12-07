@@ -345,6 +345,15 @@ public final class EraProfile {
         return resolve(date, country, competition, family, true, competitionCountry);
     }
 
+    /**
+     * POL-01: the parameters on {@code date} for a friendly (a match in no competition): the era default for
+     * {@code country} (the home club's; null: none). An event scoped to competitions never applies (the League's
+     * substitute rule stays out of a friendly); an event scoped to countries applies when it names {@code country}.
+     */
+    public Resolved friendly(LocalDate date, String country) {
+        return resolve(date, country, null, null, true, null, true);
+    }
+
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry) {
         return resolve(date, country, competition, family, strictCountry, null);
@@ -352,11 +361,20 @@ public final class EraProfile {
 
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry, java.util.function.Function<String, String> competitionCountry) {
+        return resolve(date, country, competition, family, strictCountry, competitionCountry, false);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry, java.util.function.Function<String, String> competitionCountry,
+            boolean friendly) {
         Map<String, Object> values = new LinkedHashMap<>(baseline);
         List<String> applied = new ArrayList<>();
         for (Event e : events) {
             if (e.effective().isAfter(date)) {
                 break; // sorted
+            }
+            if (friendly && !e.competitions().isEmpty()) {
+                continue; // POL-01: a competition's own rule never reaches a friendly
             }
             if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)
                     || !competitionsInCountry(e, country, competition, competitionCountry)) {
