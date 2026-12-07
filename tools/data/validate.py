@@ -3836,7 +3836,7 @@ TACTIC_SOURCE_TAGS = ("H", "M", "L")
 
 def check_tactics_identities(data, where: str, rep: Report, refs: list, options: dict | None):
     """TAC-11 (Tactics Core 5.6): tactics/identities.json, each club's starting way of playing. One entry per club
-    (a club ref); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
+    (a club ref; TAC65-07: one per dated `from`); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
     shape, steps or source: the game takes them from the club's eleven; an optional `note`). Same reading as
     ClubIdentities.java."""
     if not isinstance(data, dict):
@@ -3865,11 +3865,15 @@ def check_tactics_identities(data, where: str, rep: Report, refs: list, options:
             continue
         w = f"{w} `{c['club']}`"
         refs.append(("club", c["club"], w))
-        if c["club"] in seen:
-            rep.error(w, "club listed twice")
-        seen.add(c["club"])
+        # TAC65-07: a dated `from` (YYYY-MM-DD) lets a club have one entry per day it changes (none: from the start)
+        frm = c.get("from")
+        if frm is not None and (not isinstance(frm, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", frm)):
+            rep.error(w, "`from` must be a day YYYY-MM-DD")
+        if (c["club"], frm) in seen:
+            rep.error(w, "club listed twice" + (f" from {frm}" if frm else ""))
+        seen.add((c["club"], frm))
         for k in c:
-            if k not in ("club", "basis", "name", "shape", "settings", "source", "note"):
+            if k not in ("club", "from", "basis", "name", "shape", "settings", "source", "note"):
                 rep.error(w, f"unknown field `{k}`")
         basis = c.get("basis")
         if basis == "derived":
