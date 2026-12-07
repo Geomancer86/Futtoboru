@@ -938,3 +938,4 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | RP-31b | Argentina 1965 money: player wages, ticket prices, socio dues (with RP-39), club balances where printed (newspaper archives, club histories) | todo | |
 | RP-17d | ENG/SCO 1965 chairmen from club history sites / official club histories (RP-17c found none on Wikipedia) | todo | |
 | RP-DATES-c2 | ENG D3-D4 1965-66 match dates from club history sites / programme archives (Wikipedia season pages mostly absent) | todo | |
+| ARG65-02b | gameplay (after RP-09c folds): bring RP-09b/09c Argentine 1965 stars from research into develop, re-run fill_arg65 (sourced first, fillers only to 20), rebuild season-1965 + apply_honours; Rattin/Roma/Dominguez must rank near the top (START65-15 found only Ferreiro wired) | todo | |
