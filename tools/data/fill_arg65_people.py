@@ -182,7 +182,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                     "balance": int(round(balance * j, -3)), "wageBill": int(round(wages * j, -3)), "socios": int(round(socios * j, -2)),
                     "confidence": "placeholder", "generated": True, "sources": [SOURCE], "notes": TAG_SETUP})
     if write:
-        st.write(staging / "people.json", people)
+        st.write_people(staging / "people.json", people)
         st.write(staging / "grounds.json", grounds)
         st.write(sq_path, squads)
         st.write(setup_path, out)
