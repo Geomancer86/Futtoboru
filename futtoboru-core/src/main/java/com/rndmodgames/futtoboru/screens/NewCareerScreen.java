@@ -1243,8 +1243,14 @@ public class NewCareerScreen implements Screen {
         if (option.startDate() == null) {
             return null;
         }
+        // ARG65-09: the laws of the card's own country (Argentina 1965 plays the AFA's rules, not England's)
+        String country = "england";
+        if (option.season() != null && option.season().getCountries() != null
+                && !option.season().getCountries().isEmpty() && option.season().getCountries().get(0) != null) {
+            country = option.season().getCountries().get(0).getDataId();
+        }
         java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
-                option.startDate().toLocalDate());
+                option.startDate().toLocalDate(), country);
         if (rules.isEmpty()) {
             return null;
         }

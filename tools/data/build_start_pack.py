@@ -631,14 +631,14 @@ MANIFEST_EXTRA = {"1965-66": {
               "League Cup editions; the real 1965-66 results are reference data only (D17). Listed on New Game since "
               "START65-UNHIDE (the START65-14 + TAC65-04 gate, producer Q4 A)."),
 }, "1965": {
-    "level": "L1", "squadTarget": 20, "hiddenStart": True,
+    "level": "L1", "squadTarget": 20,
     "sources": ["https://www.rsssf.org/tablesa/arg65.html",
                 "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"],
     "notes": ("ARG65-04 (START_1965): 80 clubs of the AFA pyramid, Primera A 18 + B 23 + C 18 + D 21, every squad 20+ "
               "men (sourced men first, banded generated fillers D65, ARG65-02: L2 for the Primera A gaps, L1 for B, C "
               "and D, so the pack is L1); calendar-year season; director tecnico and comision president per club "
               "(7 sourced RP-17a, the rest generated placeholders); balance, wage bill and socios in m$n (ars-mn), "
-              "placeholders (D30)."),
+              "placeholders (D30). Listed on New Game since ARG65-09 (first kick-off, instant + ECS)."),
 }}
 
 
@@ -1024,7 +1024,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                             else f"{only_country.title()} {season} (start season)")
         manifest.update(MANIFEST_EXTRA[season])
         manifest = {k: manifest[k] for k in ("id", "name", "version", "dataVersion", "seasons", "startSeasons", "hiddenStart",
-                                             "level", "squadTarget", "sources", "notes", "files")}
+                                             "level", "squadTarget", "sources", "notes", "files") if k in manifest}
     if follow_on:
         manifest["name"] = f"Season {season} (follow-on season)"
         manifest["startSeasons"] = []

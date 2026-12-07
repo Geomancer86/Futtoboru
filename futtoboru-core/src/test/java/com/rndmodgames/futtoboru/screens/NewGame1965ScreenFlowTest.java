@@ -42,9 +42,9 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 
 /**
- * START65-UNHIDE, headless (no window, no GL): New Game lists the 1965-66 England/Scotland start (Argentina's 1965
- * stays hidden); its card carries the laws line in era words and fits at 1280x720 and 960x540; a click builds the 1965
- * world, the start step offers clubs of all six divisions (Liverpool among them), and the career built from the
+ * START65-UNHIDE, headless (no window, no GL): New Game lists the 1965-66 England/Scotland start (and, since ARG65-09,
+ * Argentina 1965: card, Boca, a career in m$n); its card carries the laws line in era words and fits at 1280x720
+ * and 960x540; a click builds the 1965 world, the start step offers clubs of all six divisions (Liverpool among them), and the career built from the
  * screen's choices has the laws letter on its desk from day 1.
  */
 @Tag("slow")
@@ -120,7 +120,7 @@ class NewGame1965ScreenFlowTest extends BaseTest {
                 listed.add(o.season().getDataId());
             }
             assertTrue(listed.contains(SEASON), "New Game lists 1965-66: " + listed);
-            assertFalse(listed.contains("1965"), "Argentina 1965 stays hidden until ARG65-09");
+            assertTrue(listed.contains("1965"), "Argentina 1965 is listed since ARG65-09");
 
             for (int[] size : SIZES) {
                 String where = size[0] + "x" + size[1];
@@ -190,6 +190,65 @@ class NewGame1965ScreenFlowTest extends BaseTest {
             assertTrue(lawsLetter, "the Laws of 1965-66 letter is on the desk on day 1");
             Club mine = game.getCurrentClub();
             assertTrue(mine.getPlayers() != null && mine.getPlayers().size() >= 20, "Liverpool has its squad");
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    /**
+     * ARG65-09: the Argentine 1965 card is listed, fits, words its books in m$n and its laws line in the AFA's rules; a
+     * click builds the Argentine world, the start step offers Boca Juniors, and the career keeps its books in m$n.
+     */
+    @Test
+    void theArgentine1965CardStartsABocaCareerInPesos() {
+        application.prepareNewGame();
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : SIZES) {
+                String where = size[0] + "x" + size[1];
+                screen.buildStepNow(NewCareerScreen.SEASON, false);
+                fits(screen.stage(), size, where);
+                Group card = screen.stage().getRoot().findActor("season:1965");
+                assertNotNull(card, where + ": the Argentina 1965 card");
+                Label about = card.findActor("season-description");
+                assertNotNull(about, where + ": the card's description");
+                assertTrue(about.getText().toString().contains("m$n"), where + ": the books line: " + about.getText());
+                Label laws = card.findActor("season-laws");
+                assertNotNull(laws, where + ": the AFA's laws line (the 1959 injured-keeper substitute)");
+                assertTrue(laws.getPrefHeight() <= laws.getHeight() + EPS, where + ": the laws line is not clipped");
+            }
+
+            Group card = screen.stage().getRoot().findActor("season:1965");
+            card.fire(new ChangeListener.ChangeEvent());
+            assertEquals("1965", screen.choices().season().getDataId());
+            assertEquals("1965", DatabaseLoader.getInstance().getStartSeason(), "the Argentine 1965 world is built");
+            assertEquals("argentina", screen.choices().startingCountry().getDataId(), "starts in Argentina");
+
+            for (int[] size : SIZES) {
+                String where = size[0] + "x" + size[1] + " start step";
+                screen.buildStepNow(NewCareerScreen.START, false);
+                fits(screen.stage(), size, where);
+                assertNotNull(screen.stage().getRoot().findActor("club:boca-juniors"), where + ": Boca Juniors can be picked");
+            }
+            Group boca = screen.stage().getRoot().findActor("club:boca-juniors");
+            boca.fire(new ChangeListener.ChangeEvent());
+            assertEquals("boca-juniors", screen.choices().club().getDataId());
+
+            Person manager = new Person();
+            manager.setName("Test");
+            manager.setLastname("Manager");
+            manager.setBirthDate(LocalDateTime.of(1925, 7, 14, 0, 0));
+            manager.setCountry(DatabaseLoader.getInstance().getCountryByDataId("argentina"));
+            screen.choices().manager(manager);
+            SaveGame game = new NewCareerBuilder(application).start(screen.choices());
+            assertNotNull(game, "the career is built");
+            Club mine = game.getCurrentClub();
+            assertEquals("boca-juniors", mine.getDataId());
+            assertEquals(1965, game.getGameDate().getYear(), "the career opens in 1965");
+            assertEquals("ars-mn", mine.getBookCurrency(), "the books are kept in m$n");
+            String books = com.rndmodgames.futtoboru.engine.finances.BookMoney.text(mine, mine.getClubBalance());
+            assertTrue(books.contains("m$n"), "the balance reads in m$n: " + books);
+            assertTrue(mine.getPlayers() != null && mine.getPlayers().size() >= 20, "Boca has its squad");
         } finally {
             screen.dispose();
         }

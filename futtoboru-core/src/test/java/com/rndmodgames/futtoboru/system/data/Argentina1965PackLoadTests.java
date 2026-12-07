@@ -37,8 +37,8 @@ class Argentina1965PackLoadTests {
         GameData data = GameData.loadDefault();
         assertFalse(data.getReport().hasErrors(), data.getReport().errorsText());
         assertTrue(data.getStartSeasons().contains(SEASON), "declared as a start season");
-        assertFalse(data.startableSeasons().contains(SEASON), "Q4 A: New Game does not offer 1965 (Argentina) yet");
-        assertTrue(m.getBoolean("hiddenStart", false), "the manifest hides the start");
+        assertTrue(data.startableSeasons().contains(SEASON), "ARG65-09: New Game lists 1965 (Argentina)");
+        assertFalse(m.getBoolean("hiddenStart", false), "ARG65-09: the start is listed");
         assertEquals("1888-89", data.startSeason(), "the default start stays 1888-89");
         DataRecord season = data.get("season", SEASON);
         assertEquals("1965 (Argentina)", season.str("name"));

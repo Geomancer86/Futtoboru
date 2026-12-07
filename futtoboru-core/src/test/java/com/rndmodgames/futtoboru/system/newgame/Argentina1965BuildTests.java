@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.system.newgame;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -34,7 +35,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
- * ARG65-05 (START_1965): a career started from the hidden season-1965 pack (by id) builds the AFA's four divisions
+ * ARG65-05 (START_1965): a career started from the season-1965 pack (by id; listed since ARG65-09) builds the AFA's four divisions
  * (A 18, B 23, C 18, D 21) with the pack's 80 clubs each in its level, all four Full (W65-13 T1, no digest: one
  * source per league), the AFA live, and a Primera A club the player manages.
  */
@@ -129,7 +130,7 @@ class Argentina1965BuildTests extends BaseTest {
     @Test
     void builtFromTheHiddenPackById() {
         assertEquals(SEASON, startSeason);
-        assertTrue(hidden, "New Game does not list 1965 (Argentina) yet (Q4 A)");
+        assertFalse(hidden, "New Game lists 1965 (Argentina) since ARG65-09");
     }
 
     @Test
