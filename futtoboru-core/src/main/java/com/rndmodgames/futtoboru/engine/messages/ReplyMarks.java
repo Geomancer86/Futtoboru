@@ -63,6 +63,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.cup.CupOptIn.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.cup.CupOptIn.answered(game, m); // START65-12: enter / decline
         }
+        if (com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.MSG_OFFER.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.answered(game, m); // TS-02a: hold / decline
+        }
         if (Poaching.MSG_APPROACH.equals(type)) {
             for (Approach a : game.getApproaches()) {
                 if (m.getId() != null && m.getId().equals(a.getLetter())) {

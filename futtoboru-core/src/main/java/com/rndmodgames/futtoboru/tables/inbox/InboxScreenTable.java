@@ -942,6 +942,12 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(optIn).left().pad(UiTheme.space("xs")).row();
         }
 
+        // TS-02a: the August trial match (Hold / Decline, then the trialists and their sides)
+        VisTable trialMatch = TrialMatchLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (trialMatch != null) {
+            messageDetailTable.add(trialMatch).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // CONT-13: the travel choice before a continental away leg (fly the day before / two days before)
         VisTable airTravel = AirTravelLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (airTravel != null) {

@@ -1,0 +1,83 @@
+// Futtoboru 1965 long tier (LONG-65, producer D79 gate: "the 1965 long tier must be green on a nightly before the playtest").
+// Job "Futtoboru 1965 Long", Pipeline script from SCM, script path "Jenkinsfile.long". Runs on TOSHIBA (Windows) every
+// night, develop only, and only the 1965 long bots by name (all tagged slow, so -Dtest includes them, pom profile
+// single-test). No PlaythroughIT, no smoke, no full suite: Jenkinsfile (nightly daily verdict) keeps those.
+//   Season1965BotTest             England 1965-66 to the 1966 rollover (PLAY65-01)
+//   Argentina1965SeasonBotTest    Argentina 1965 calendar year through the 1966 rollover
+//   Season1965TwoSeasonBotTest    England 1965-66 and 1966-67 through the 1967 rollover
+//   Season1965EcsBotTest          the 1965-66 season on the ECS engine
+//   Season1965SaveRoundTripBotTest save -> load -> continue mid-season 1965, save checked identical
+//   EcsSeasonSoakTests            ECS season soak with the seeds in ECS_SOAK_SEEDS (futtoboru.soak.seeds)
+// Each bot prints one "LONG65 <name>: ..." line (positions, goals/game, problems); they go to the build description.
+pipeline {
+
+    agent {
+        label 'TOSHIBA'
+    }
+
+    parameters {
+        string(name: 'BUILD_BRANCH', defaultValue: 'develop', description: 'Branch to check')
+        string(name: 'ECS_SOAK_SEEDS', defaultValue: '1965,1966', description: 'EcsSeasonSoakTests seeds (comma list; futtoboru.soak.seeds)')
+    }
+
+    tools {
+        jdk 'OpenJDK 17'
+    }
+
+    triggers {
+        cron('H 1 * * *')
+    }
+
+    options {
+        buildDiscarder(logRotator(numToKeepStr: '30', artifactNumToKeepStr: '10'))
+        timeout(time: 360, unit: 'MINUTES')
+        timestamps()
+        disableConcurrentBuilds()
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout([
+                    $class: 'GitSCM',
+                    branches: [[name: "*/${params.BUILD_BRANCH}"]],
+                    extensions: [[$class: 'CleanBeforeCheckout']],
+                    userRemoteConfigs: [[
+                        credentialsId: 'GITHUB_GEOMANCER86',
+                        url: 'https://github.com/Geomancer86/Futtoboru.git'
+                    ]]
+                ])
+                script {
+                    env.GIT_COMMIT_SHORT = bat(script: '@git rev-parse --short HEAD', returnStdout: true).trim()
+                    currentBuild.displayName = "#${env.BUILD_NUMBER} long65 ${params.BUILD_BRANCH} @ ${env.GIT_COMMIT_SHORT}"
+                }
+            }
+        }
+
+        stage('1965 long tier') {
+            steps {
+                // -Dtest runs the named slow classes whatever their tier; EcsSeasonSoakTests also needs futtoboru.soak=true.
+                // The Maven log is kept in long65.log so the post step can lift the LONG65 report lines out of it.
+                bat '''
+                    mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest="Season1965BotTest,Argentina1965SeasonBotTest,Season1965TwoSeasonBotTest,Season1965EcsBotTest,Season1965SaveRoundTripBotTest,EcsSeasonSoakTests" -Dsurefire.failIfNoSpecifiedTests=false -Dfuttoboru.soak=true "-Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" "-DargLine=-Xmx4g -Dfuttoboru.soak=true -Dfuttoboru.soak.seeds=%ECS_SOAK_SEEDS%" > long65.log 2>&1
+                    set RC=%ERRORLEVEL%
+                    type long65.log
+                    exit /b %RC%
+                '''
+            }
+        }
+    }
+
+    post {
+        always {
+            junit testResults: '**/target/surefire-reports/TEST-*.xml', allowEmptyResults: true
+            archiveArtifacts artifacts: 'long65.log', allowEmptyArchive: true
+            script {
+                if (fileExists('long65.log')) {
+                    def lines = bat(script: '@findstr /C:"LONG65 " long65.log & exit /b 0', returnStdout: true).trim()
+                    currentBuild.description = lines.replace('\r', '').replace('\n', '<br>')
+                }
+            }
+        }
+    }
+}

@@ -60,7 +60,9 @@ public final class TrialDays {
 
     /** TS-01: what the trial day is: the drills, or a practice game of small sides. */
     public enum Kind {
-        DRILLS, GAME
+        DRILLS, GAME,
+        /** TS-02a: the August trial match, First XI v Reserves ({@link TrialMatches}): the whole match is seen */
+        MATCH
     }
 
     private static final java.util.Set<String> DRILL_ATTRS = java.util.Set.of("speed", "acceleration", "dribbling",
@@ -71,6 +73,17 @@ public final class TrialDays {
             "concentration", "teamwork", "passing", "one_twos", "marking", "tackling", "courage");
     private static final java.util.Set<String> GAME_KEEPER_ATTRS = java.util.Set.of("area_positioning", "area_control",
             "positioning", "concentration", "footballIq");
+    /** TS-02a: a full match shows his game and his pace, shooting and heading in it (placeholder, D30) */
+    private static final java.util.Set<String> MATCH_ATTRS = union(GAME_ATTRS, "speed", "acceleration", "stamina",
+            "dribbling", "kicking", "heading", "strength");
+    private static final java.util.Set<String> MATCH_KEEPER_ATTRS = union(GAME_KEEPER_ATTRS, "shot_stopping",
+            "punching", "hand_to_hand", "rushing_out", "courage");
+
+    private static java.util.Set<String> union(java.util.Set<String> base, String... more) {
+        java.util.Set<String> out = new java.util.TreeSet<>(base);
+        out.addAll(java.util.List.of(more));
+        return java.util.Collections.unmodifiableSet(out);
+    }
 
     private TrialDays() {
     }
@@ -78,6 +91,9 @@ public final class TrialDays {
     /** @return the attributes this kind of day shows him in (ids of {@link Perception#ATTRIBUTES}), on top of the minutes */
     public static java.util.Set<String> focusOf(Kind kind, Player man) {
         boolean k = keeper(man);
+        if (kind == Kind.MATCH) {
+            return k ? MATCH_KEEPER_ATTRS : MATCH_ATTRS;
+        }
         return kind == Kind.GAME ? (k ? GAME_KEEPER_ATTRS : GAME_ATTRS) : (k ? DRILL_KEEPER_ATTRS : DRILL_ATTRS);
     }
 

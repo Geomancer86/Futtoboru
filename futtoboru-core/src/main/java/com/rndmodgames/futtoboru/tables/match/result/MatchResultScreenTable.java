@@ -130,7 +130,7 @@ public class MatchResultScreenTable extends VisTable {
             return 1888;
         }
         java.time.LocalDateTime d = match.getMatchDateTime();
-        return d.getMonthValue() >= 7 ? d.getYear() : d.getYear() - 1;
+        return com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.yearOf(d, java.time.Month.JULY);
     }
 
     /** SND-11: the sounds since the last frame; the full-time whistle ends them */

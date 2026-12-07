@@ -1299,6 +1299,9 @@ public class FuttoboruGameEngine {
         // R-07: registrations due, answers to offers, close-season approaches, AI clubs' offers
         step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
+        // TS-02a: the August trial match: the secretary's offer, the matches due today, the AI clubs' own
+        step("recruitment.trialmatch", () -> com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.daily(
+                gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // OPP-WATCH: men sent to watch the next opponent come back with what they saw; AI clubs may send one
         step("matchday.watch", () -> com.rndmodgames.futtoboru.engine.matchday.OppositionWatch.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
