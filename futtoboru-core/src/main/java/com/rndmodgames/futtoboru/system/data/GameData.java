@@ -460,7 +460,7 @@ public class GameData {
                 "points", "nums", "order", "enums:table_order", "then", "str");
         spec("structure_exempt", "round", "str!", "level", "int", "league", "ref:competition",
                 "who", "enum:structure_who", "notes", "str");
-        spec("structure_opt_in", "levels", "nums", "decline", "int", "notes", "str");
+        spec("structure_opt_in", "levels", "nums", "decline", "int", "declined", "strs", "notes", "str");
         spec("qualification", "to", "ref:competition!", "from", "seasonkey!", "until", "seasonkey",
                 "qualificationDay", "monthday", "edges", "list:qualification_edge!",
                 "constraints", "enums:qualification_constraint", "excludeIfIn", "refs:competition",

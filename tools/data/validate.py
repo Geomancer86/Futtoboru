@@ -940,7 +940,8 @@ SPECS.update({
                         "order": ("enums:table_order", False), "then": ("str", False)},
     "structure_exempt": {"round": ("str", True), "level": ("int", False), "league": ("ref:competition", False),
                          "who": ("enum:structure_who", False), "notes": ("str", False)},
-    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "notes": ("str", False)},
+    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "declined": ("strs", False),
+                         "notes": ("str", False)},
     # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
     "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
                       "edges": ("list:qualification_edge", True),
