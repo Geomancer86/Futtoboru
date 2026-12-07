@@ -63,6 +63,8 @@ public final class CandidatePools {
 
     /** The youngest man a pool holds (D28 Q9: the youngest sourced debut, R§5.3). */
     public static final int MIN_AGE = 17;
+    /** The country of a game with no countries chosen. */
+    static final String ENGLAND = "england";
     /** A foreign-born man came over as a child (age 0..12) this often, else as a man (placeholder). */
     static final double ARRIVED_AS_CHILD = 0.7;
     static final int CHILD_MAX_AGE = 12;
@@ -168,7 +170,7 @@ public final class CandidatePools {
                 inSquads.add(c.getPlayer().getPerson().getDataId()); // a kept real man is not drawn twice
             }
         }
-        List<PoolRegion> regions = regions(game);
+        List<PoolRegion> regions = regions(game, season);
         Regens.Door door = Regens.Door.of(game); // RG-5: after last season's men left, before this season's arrive
         for (PoolRegion region : regions) {
             game.getCandidates().addAll(buildRegion(game, region, season, now, root, inSquads, door));
@@ -181,14 +183,38 @@ public final class CandidatePools {
 
     /**
      * ARG-POOL: the pool regions this career builds, in file order: a region with {@code careerCountries} only when
-     * the game's countries include one of them (the Argentine regions only in a career with Argentina).
+     * the game's countries include one of them (the Argentine regions only in a career with Argentina; a game with no
+     * countries is the England game). FIX-ARG65-POOLS: and only a region whose era ({@code from}/{@code until}) holds
+     * the pools' season (the game's pool season, else the season of its date; neither: no era filter).
      */
     public static List<PoolRegion> regions(SaveGame game) {
+        Integer season = null;
+        if (game != null && game.getCandidatePoolSeason() != null) {
+            season = game.getCandidatePoolSeason();
+        } else if (game != null && game.getGameDate() != null) {
+            season = poolSeason(game, game.getGameDate().toLocalDate());
+        }
+        return regions(game, season);
+    }
+
+    /** The pool regions this career builds in {@code season} (null: any season), in file order. */
+    public static List<PoolRegion> regions(SaveGame game, Integer season) {
         RecruitmentData data = data();
         List<PoolRegion> out = new ArrayList<>();
         if (data == null) {
             return out;
         }
+        Set<String> countries = careerCountries(game);
+        for (PoolRegion r : data.getPools().values()) {
+            if (r.builtFor(countries) && (season == null || r.inSeason(season))) {
+                out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /** The data ids of the career's countries; none chosen: England (the 1888-89 game, old saves). */
+    static Set<String> careerCountries(SaveGame game) {
         Set<String> countries = new HashSet<>();
         if (game != null && game.getSelectedCountries() != null) {
             for (Country c : game.getSelectedCountries()) {
@@ -197,12 +223,10 @@ public final class CandidatePools {
                 }
             }
         }
-        for (PoolRegion r : data.getPools().values()) {
-            if (r.builtFor(countries)) {
-                out.add(r);
-            }
+        if (countries.isEmpty()) {
+            countries.add(ENGLAND);
         }
-        return out;
+        return countries;
     }
 
     /** One region's pool: its real men first, then generated men up to its size. */
@@ -240,7 +264,7 @@ public final class CandidatePools {
         String month = month(now.toLocalDate());
         Set<Long> held = Shortlists.held(game); // R-05: a man some club is looking at does not leave
         Regens.Door door = Regens.Door.of(game); // RG-5
-        for (PoolRegion region : regions(game)) {
+        for (PoolRegion region : regions(game, season)) {
             for (int n = 0; n < region.monthly(); n++) {
                 game.getCandidates().add(generated(game, region, season, now,
                         root.fork("recruit:cand:" + season + ":" + region.dataId() + ":" + month + ":" + n), door));

@@ -385,10 +385,14 @@ public class ArrangeFriendlyTable extends VisTable {
         days.add(text("friendly_open_choose"));
         if (currentClub != null && game.getSession().getGame() != null) {
             FriendlyChoices.Filter filter = FriendlyChoices.Filter.values()[Math.max(filterSelectBox.getSelectedIndex(), 0)];
-            for (FriendlyChoices.Opponent o : FriendlyChoices.opponents(currentClub,
-                    new FriendlyArranger(game).possibleOpponents(currentClub), filter)) {
+            List<Club> possible = new FriendlyArranger(game).possibleOpponents(currentClub);
+            for (FriendlyChoices.Opponent o : FriendlyChoices.opponents(currentClub, possible, filter)) {
                 opponents.add(o.club());
                 names.add(describe(o));
+            }
+            // FIX-ARG65-POOLS: no club in the club's region: say the list is its country's
+            if (filter == FriendlyChoices.Filter.REGION && FriendlyChoices.regionFallsBack(currentClub, possible)) {
+                names.set(0, text("friendly_region_fallback"));
             }
             openDays.addAll(FriendlyChoices.openSaturdays(currentClub, game.getSession().getGame().getGameDate().toLocalDate()));
             for (LocalDate day : openDays) {

@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212023,
+  "next": 212032,
   "ids": {
     "continent": {},
     "country": {},
@@ -2057,9 +2057,20 @@
     "discipline-rule": {},
     "finance-rule": {},
     "advice-rule": {},
-    "pool-region": {},
+    "pool-region": {
+      "arg-capital-gba": 212027,
+      "arg-la-plata": 212028,
+      "arg-rosario-santa-fe": 212029,
+      "arg-cordoba": 212030,
+      "arg-interior": 212031
+    },
     "newspaper": {},
-    "agent": {},
+    "agent": {
+      "agent-buenos-aires-bianchi": 212023,
+      "agent-avellaneda-dominguez": 212024,
+      "agent-rosario-ferreyra": 212025,
+      "agent-la-plata-lopez": 212026
+    },
     "press-paper": {},
     "training-activity": {},
     "training-intensity": {},
