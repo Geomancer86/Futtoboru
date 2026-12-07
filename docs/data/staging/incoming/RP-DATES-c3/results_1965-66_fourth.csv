@@ -3,7 +3,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,aldershot,barrow,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,bradford-city,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,bradford-park-avenue,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-10-09,aldershot,chester,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,aldershot,chester,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,aldershot,chesterfield-fc,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-11-20,aldershot,colchester-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,aldershot,crewe-alexandra,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -26,7 +26,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barnsley,barrow,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,bradford-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-11-23,barnsley,chester,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,barnsley,chester,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barnsley,chesterfield-fc,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-02-26,barnsley,colchester-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,barnsley,crewe-alexandra,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -49,7 +49,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,barrow,barnsley,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,bradford-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,bradford-park-avenue,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-11-20,barrow,chester,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,barrow,chester,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,barrow,chesterfield-fc,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-10-09,barrow,colchester-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,barrow,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -72,7 +72,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,barrow,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-03-05,bradford-city,chester,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,bradford-city,chester,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-city,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-09-04,bradford-city,colchester-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,bradford-city,crewe-alexandra,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -95,7 +95,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-park-avenue,barnsley,7,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,barrow,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,bradford-city,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-04-12,bradford-park-avenue,chester,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,bradford-park-avenue,chester,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,chesterfield-fc,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-01-08,bradford-park-avenue,colchester-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,bradford-park-avenue,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -114,35 +114,35 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,bradford-park-avenue,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,tranmere-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,bradford-park-avenue,wrexham,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-01-01,chester,aldershot,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-10-06,chester,barnsley,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-04-16,chester,barrow,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-02-12,chester,bradford-city,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-04-08,chester,bradford-park-avenue,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-10-30,chester,chesterfield-fc,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,chester,aldershot,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,barnsley,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,barrow,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,bradford-city,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,bradford-park-avenue,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,chesterfield-fc,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-12-28,chester,colchester-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
-1965-10-27,chester,crewe-alexandra,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-02-05,chester,darlington,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-04-30,chester,doncaster-rovers,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-09-25,chester,halifax-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-11-27,chester,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-09-04,chester,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-05-28,chester,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-10-16,chester,newport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-02-26,chester,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,chester,crewe-alexandra,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,darlington,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,doncaster-rovers,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,halifax-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,hartlepools-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+1965-10-16,chester,newport-county,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
+,chester,notts-county,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-03-26,chester,burslem-port-vale,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Port_Vale_F.C._season
-1966-04-02,chester,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-12-11,chester,southport-central,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-08-21,chester,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1966-01-15,chester,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-09-15,chester,tranmere-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
-1965-09-18,chester,wrexham,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+1966-04-02,chester,rochdale,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
+,chester,southport-central,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,torquay-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,tranmere-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
+,chester,wrexham,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,aldershot,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,barnsley,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,barrow,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,bradford-park-avenue,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-03-28,chesterfield-fc,chester,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,chesterfield-fc,chester,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-05-07,chesterfield-fc,colchester-united,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,chesterfield-fc,crewe-alexandra,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,chesterfield-fc,darlington,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -188,7 +188,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,crewe-alexandra,barrow,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,bradford-city,7,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,bradford-park-avenue,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-05-18,crewe-alexandra,chester,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,crewe-alexandra,chester,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,crewe-alexandra,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-02-05,crewe-alexandra,colchester-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,crewe-alexandra,darlington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -211,7 +211,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,darlington,barrow,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,bradford-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,bradford-park-avenue,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-08-28,darlington,chester,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,darlington,chester,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,darlington,chesterfield-fc,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-05-16,darlington,colchester-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,darlington,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -234,7 +234,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,doncaster-rovers,barrow,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,bradford-park-avenue,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-04-09,doncaster-rovers,chester,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,doncaster-rovers,chester,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,doncaster-rovers,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-12-04,doncaster-rovers,colchester-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,doncaster-rovers,crewe-alexandra,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -257,7 +257,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,halifax-town,barrow,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,bradford-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-03-18,halifax-town,chester,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,halifax-town,chester,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,halifax-town,chesterfield-fc,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-09-14,halifax-town,colchester-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,halifax-town,crewe-alexandra,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -280,7 +280,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,hartlepools-united,barrow,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-04-23,hartlepools-united,chester,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,hartlepools-united,chester,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,hartlepools-united,chesterfield-fc,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-12-18,hartlepools-united,colchester-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,hartlepools-united,crewe-alexandra,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -303,7 +303,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,barrow,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,bradford-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-02-19,lincoln-city,chester,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,lincoln-city,chester,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,lincoln-city,chesterfield-fc,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-02-12,lincoln-city,colchester-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,lincoln-city,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -326,7 +326,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,luton-town,barrow,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,bradford-city,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-01-08,luton-town,chester,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,luton-town,chester,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,luton-town,chesterfield-fc,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-04-11,luton-town,colchester-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,luton-town,crewe-alexandra,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -349,7 +349,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1965-09-11,newport-county,barrow,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1966-05-07,newport-county,bradford-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1966-03-07,newport-county,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
-1966-05-23,newport-county,chester,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+1966-05-23,newport-county,chester,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1966-01-31,newport-county,chesterfield-fc,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
 1966-05-28,newport-county,colchester-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 1966-03-21,newport-county,crewe-alexandra,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Newport_County_A.F.C._season
@@ -372,7 +372,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,notts-county,barrow,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,bradford-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-09-11,notts-county,chester,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,notts-county,chester,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,notts-county,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-10-07,notts-county,colchester-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,notts-county,crewe-alexandra,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -418,7 +418,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 1966-03-25,rochdale,barrow,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 1965-10-08,rochdale,bradford-city,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 1965-09-14,rochdale,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
-1965-11-05,rochdale,chester,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+1965-11-05,rochdale,chester,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 1966-02-26,rochdale,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
 1966-03-11,rochdale,colchester-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 1965-12-18,rochdale,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Rochdale_A.F.C._season
@@ -441,7 +441,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,southport-central,barrow,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,bradford-city,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-05-07,southport-central,chester,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,southport-central,chester,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,colchester-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,southport-central,crewe-alexandra,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -464,7 +464,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,stockport-county,barrow,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,bradford-park-avenue,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-01-28,stockport-county,chester,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,stockport-county,chester,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,stockport-county,chesterfield-fc,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-03-25,stockport-county,colchester-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,stockport-county,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -487,7 +487,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,torquay-united,barrow,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,bradford-city,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-10-23,torquay-united,chester,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,torquay-united,chester,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,torquay-united,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1966-04-09,torquay-united,colchester-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,torquay-united,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -510,7 +510,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,tranmere-rovers,barrow,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,bradford-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1965-08-23,tranmere-rovers,chester,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,tranmere-rovers,chester,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,tranmere-rovers,chesterfield-fc,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-09-24,tranmere-rovers,colchester-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,tranmere-rovers,crewe-alexandra,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
@@ -533,7 +533,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,wrexham,barrow,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,bradford-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,bradford-park-avenue,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
-1966-03-12,wrexham,chester,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Chester_F.C._season
+,wrexham,chester,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 ,wrexham,chesterfield-fc,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
 1965-11-06,wrexham,colchester-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Colchester_United_F.C._season
 ,wrexham,crewe-alexandra,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Fourth_Division
