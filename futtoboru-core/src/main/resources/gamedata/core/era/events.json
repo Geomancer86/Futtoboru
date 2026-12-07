@@ -335,7 +335,12 @@
         "football-league",
         "fa-cup",
         "scottish-league",
-        "scottish-cup"
+        "scottish-cup",
+        "european-cup",
+        "cup-winners-cup",
+        "fairs-cup",
+        "mitropa-cup",
+        "copa-libertadores"
       ]
     },
     "effects": [
@@ -356,7 +361,7 @@
       "https://en.wikipedia.org/wiki/John_Alexander_Brodie",
       "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
     ],
-    "notes": "ER65-01b: the scope is the League (its family: the Second and Third Divisions) and the FA Cup, since by the start of 1891-92 \"every major team were using them\" (Metcalf, after first official use at North v South, 12 January 1891). The Scottish League and Cup keep nets from the same day as before the scope (placeholder, D30: no source yet for Scotland's first season with nets); the Irish League and the Argentine leagues (season-pack records, which a core event cannot name) get theirs from press-1891-goal-nets-ireland-argentina. A friendly (no competition) is not filtered. A new competition needs adding here to get nets."
+    "notes": "ER65-01b: the scope is the League (its family: the Second and Third Divisions) and the FA Cup, since by the start of 1891-92 \"every major team were using them\" (Metcalf, after first official use at North v South, 12 January 1891). The Scottish League and Cup keep nets from the same day as before the scope (placeholder, D30: no source yet for Scotland's first season with nets); the Irish League and the Argentine leagues (season-pack records, which a core event cannot name) get theirs from press-1891-goal-nets-ireland-argentina. A friendly (no competition) is not filtered. ENG-PITCH65: the countryless continental cups are named here too; every other English, Scottish or Welsh competition (League Cup, Charity Shield, Southern League, the Football Alliance by its league's country...) and every friendly of those countries gets nets from the country event below."
   },
   {
     "id": "press-1891-goal-nets-ireland-argentina",
@@ -368,7 +373,10 @@
     "scope": {
       "countries": [
         "ireland",
-        "argentina"
+        "argentina",
+        "england",
+        "scotland",
+        "wales"
       ]
     },
     "effects": [
@@ -389,7 +397,7 @@
     "sources": [
       "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
     ],
-    "notes": "no source; keeps pre-ER65-01b behaviour. ER65-01b scoped league-1891-goal-nets to named competitions; the Irish League and the Argentine leagues live in season packs, so this country-scoped placeholder (D30) keeps their nets from 1891-92 until a source dates them. The listed page dates the English adoption only, not the Irish or Argentine."
+    "notes": "no source; keeps pre-ER65-01b behaviour. ER65-01b scoped league-1891-goal-nets to named competitions; the Irish League and the Argentine leagues live in season packs, so this country-scoped placeholder (D30) keeps their nets from 1891-92 until a source dates them. ENG-PITCH65: England, Scotland and Wales are listed too, so a competition of those countries not named in league-1891-goal-nets, and a friendly with a home club there, has nets from the same day (placeholder, D30). The listed page dates the English adoption only, not the Irish or Argentine."
   },
   {
     "id": "press-1891-league-meeting-nets-levy-blackburn-fine",
