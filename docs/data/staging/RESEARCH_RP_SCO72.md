@@ -24,3 +24,13 @@ No page states the rule in words with a season. The pages print a GD column, but
 
 ## Conclusion
 Goal difference is not shown deciding any Scottish table through 1973-74; the Berwick/Raith 1973-74 pair shows goal average still used then. The first GD season is therefore later than 1973-74 (next: 1974-75 to 1976-77, with londonhearts and a second page). The "introduced 1972" claim is not borne out by these tables. Caveat: the evidence is the printed order, from one source family.
+
+## Fold (RP-SCO72, 2026-12-07)
+- `incoming/RP-SCO72/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/rules_scotland_gd_RP-SCO72.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/rules_scotland_gd_RP-SCO72.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72.json: an incoming record has no id (appended unchanged)
+  - proposed/rules_scotland_gd_RP-SCO72.json: an incoming record has no id (appended unchanged)
