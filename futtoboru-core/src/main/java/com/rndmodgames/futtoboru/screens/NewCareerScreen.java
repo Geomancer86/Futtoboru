@@ -1441,7 +1441,8 @@ public class NewCareerScreen implements Screen {
         int years = com.rndmodgames.futtoboru.engine.regen.Regens.windowYears(mode);
         String window = years == 0 ? ""
                 : " " + com.rndmodgames.localization.LanguageModLoader.format("regen_window_years", years);
-        return text("regen_why") + " " + text("regen_window_" + mode.id()) + window;
+        return text("regen_why") + " " + text(mode == WorldMode.SANDBOX ? "regen_window_sandbox"
+                : mode == WorldMode.LIVING_HISTORY ? "regen_window_living" : "regen_window_historical") + window;
     }
 
     void pickAnachronism(boolean on) {

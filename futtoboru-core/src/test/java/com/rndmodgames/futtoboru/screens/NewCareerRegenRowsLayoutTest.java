@@ -23,11 +23,13 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
     private static void layout(NewCareerScreen screen, int w, int h) {
         screen.stage().getViewport().update(w, h, true);
         screen.stage().getRoot().setSize(w, h);
-        if (screen.stage().getRoot() instanceof Layout l) {
-            l.invalidateHierarchy();
+        for (Actor a : screen.stage().getRoot().getChildren()) {
+            if (a instanceof Layout l) {
+                l.invalidateHierarchy();
+                l.validate();
+            }
         }
         screen.stage().act(0);
-        screen.stage().getRoot().validate();
     }
 
     private static float right(Actor a) {

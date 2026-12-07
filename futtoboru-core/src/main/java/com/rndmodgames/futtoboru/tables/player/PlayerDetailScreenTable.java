@@ -576,6 +576,9 @@ public class PlayerDetailScreenTable extends VisTable {
      * and how alike the two are, a word and stars by the observer (never a number). Nothing for a man who is no regen
      * or whose template is not in the pool.
      */
+    private static final String[] ALIKE_WORDS = { "regen_alike_1", "regen_alike_2", "regen_alike_3", "regen_alike_4",
+            "regen_alike_5" };
+
     private void addRegenRows(VisTable infoTable) {
         String id = currentPlayer.getPerson().getRegenOf();
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
@@ -603,7 +606,7 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(Cards.dim(LanguageModLoader.getValue("regen_page_alike"))).left()
                     .width(UiTheme.size("col.label"));
             infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
-                    LanguageModLoader.getValue("regen_alike_" + com.rndmodgames.futtoboru.engine.regen.Regens.likenessBand(like)),
+                    LanguageModLoader.getValue(ALIKE_WORDS[com.rndmodgames.futtoboru.engine.regen.Regens.likenessBand(like) - 1]),
                     com.rndmodgames.futtoboru.engine.regen.Regens.likenessStars(like, own), null, false)).left();
             infoTable.row();
         }

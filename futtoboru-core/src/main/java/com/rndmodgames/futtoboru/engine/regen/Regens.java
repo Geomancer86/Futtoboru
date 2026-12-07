@@ -286,7 +286,7 @@ public final class Regens {
     /** the four cuts between the five likeness words, on the -1..1 scale of {@link #likeness} */
     public static final double[] LIKE_CUTS = { 0.2, 0.4, 0.6, 0.8 }; // placeholder (D30)
     /** the doubt (attribute points) of an observer who does not know the man well; his own club's judges: none */
-    static final double LIKE_SPREAD_OTHER = 2.0; // placeholder (D30)
+    static final double LIKE_SPREAD_OTHER = 3.0; // placeholder (D30)
 
     /** RG-7: the likeness word's band, 1 (hardly alike) to 5 (his very image) */
     public static int likenessBand(double likeness) {
