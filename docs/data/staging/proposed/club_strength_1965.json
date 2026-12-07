@@ -1,5 +1,5 @@
 {
- "_comment": "ARG65-01: proposed club strength Argentina 1965 (A, B, C, D), Elo-style points, Primera A mean 1500 + offset. percentile_world is over the Argentine clubs rated here. Primera D rated only for the 8 Octogonal clubs (method table); other D clubs get method placeholder when named (--extra-d). Gaps/offsets marked placeholder are not researched (D30). Proposal only, never gamedata. Regenerate: python tools/data/club_strength.py --country argentina",
+ "_comment": "ARG65-01: proposed club strength Argentina 1965 (A, B, C, D), Elo-style points, Primera A mean 1500 + offset. percentile_world is over the Argentine clubs rated here. Primera D rated only for the 8 Octogonal clubs (method table); every other participant of the staged edition gets method placeholder at its league floor (--extra-d adds more). Gaps/offsets marked placeholder are not researched (D30). Proposal only, never gamedata. Regenerate: python tools/data/club_strength.py --country argentina",
  "season": "1965",
  "params": {
   "K": 20,
@@ -54,7 +54,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 98.5,
+   "percentile_world": 98.7,
    "percentile_league": 94.1
   },
   {
@@ -67,7 +67,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 97.0,
+   "percentile_world": 97.5,
    "percentile_league": 88.2
   },
   {
@@ -80,7 +80,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 95.5,
+   "percentile_world": 96.2,
    "percentile_league": 82.4
   },
   {
@@ -93,7 +93,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 93.9,
+   "percentile_world": 94.9,
    "percentile_league": 76.5
   },
   {
@@ -106,7 +106,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 92.4,
+   "percentile_world": 93.7,
    "percentile_league": 100.0
   },
   {
@@ -119,7 +119,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 90.9,
+   "percentile_world": 92.4,
    "percentile_league": 70.6
   },
   {
@@ -132,7 +132,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 89.4,
+   "percentile_world": 91.1,
    "percentile_league": 95.5
   },
   {
@@ -145,7 +145,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 87.9,
+   "percentile_world": 89.9,
    "percentile_league": 64.7
   },
   {
@@ -158,7 +158,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 86.4,
+   "percentile_world": 88.6,
    "percentile_league": 58.8
   },
   {
@@ -171,7 +171,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 84.8,
+   "percentile_world": 87.3,
    "percentile_league": 90.9
   },
   {
@@ -184,7 +184,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 83.3,
+   "percentile_world": 86.1,
    "percentile_league": 52.9
   },
   {
@@ -197,7 +197,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 81.8,
+   "percentile_world": 84.8,
    "percentile_league": 86.4
   },
   {
@@ -210,7 +210,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 80.3,
+   "percentile_world": 83.5,
    "percentile_league": 47.1
   },
   {
@@ -223,7 +223,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 78.8,
+   "percentile_world": 82.3,
    "percentile_league": 41.2
   },
   {
@@ -236,7 +236,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 77.3,
+   "percentile_world": 81.0,
    "percentile_league": 81.8
   },
   {
@@ -249,7 +249,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 75.8,
+   "percentile_world": 79.7,
    "percentile_league": 35.3
   },
   {
@@ -262,7 +262,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 74.2,
+   "percentile_world": 78.5,
    "percentile_league": 100.0
   },
   {
@@ -275,7 +275,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 72.7,
+   "percentile_world": 77.2,
    "percentile_league": 100.0
   },
   {
@@ -288,7 +288,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 71.2,
+   "percentile_world": 75.9,
    "percentile_league": 29.4
   },
   {
@@ -301,7 +301,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 69.7,
+   "percentile_world": 74.7,
    "percentile_league": 23.5
   },
   {
@@ -314,7 +314,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 68.2,
+   "percentile_world": 73.4,
    "percentile_league": 17.6
   },
   {
@@ -327,7 +327,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 66.7,
+   "percentile_world": 72.2,
    "percentile_league": 77.3
   },
   {
@@ -340,7 +340,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 65.2,
+   "percentile_world": 70.9,
    "percentile_league": 72.7
   },
   {
@@ -353,7 +353,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 63.6,
+   "percentile_world": 69.6,
    "percentile_league": 11.8
   },
   {
@@ -366,7 +366,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 62.1,
+   "percentile_world": 68.4,
    "percentile_league": 68.2
   },
   {
@@ -379,7 +379,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 60.6,
+   "percentile_world": 67.1,
    "percentile_league": 94.1
   },
   {
@@ -392,7 +392,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 59.1,
+   "percentile_world": 65.8,
    "percentile_league": 63.6
   },
   {
@@ -405,7 +405,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 57.6,
+   "percentile_world": 64.6,
    "percentile_league": 59.1
   },
   {
@@ -418,7 +418,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 56.1,
+   "percentile_world": 63.3,
    "percentile_league": 5.9
   },
   {
@@ -431,7 +431,7 @@
    "sources": [
     "docs/data/results_1965_argentina.csv"
    ],
-   "percentile_world": 54.5,
+   "percentile_world": 62.0,
    "percentile_league": 0.0
   },
   {
@@ -444,7 +444,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 52.3,
+   "percentile_world": 60.1,
    "percentile_league": 85.3
   },
   {
@@ -457,7 +457,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 52.3,
+   "percentile_world": 60.1,
    "percentile_league": 85.3
   },
   {
@@ -470,7 +470,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 50.0,
+   "percentile_world": 58.2,
    "percentile_league": 54.5
   },
   {
@@ -483,7 +483,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 48.5,
+   "percentile_world": 57.0,
    "percentile_league": 76.5
   },
   {
@@ -496,7 +496,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 47.0,
+   "percentile_world": 55.7,
    "percentile_league": 50.0
   },
   {
@@ -509,7 +509,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 45.5,
+   "percentile_world": 54.4,
    "percentile_league": 70.6
   },
   {
@@ -522,7 +522,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 43.9,
+   "percentile_world": 53.2,
    "percentile_league": 45.5
   },
   {
@@ -535,7 +535,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 42.4,
+   "percentile_world": 51.9,
    "percentile_league": 40.9
   },
   {
@@ -548,7 +548,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 40.9,
+   "percentile_world": 50.6,
    "percentile_league": 36.4
   },
   {
@@ -561,7 +561,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 39.4,
+   "percentile_world": 49.4,
    "percentile_league": 31.8
   },
   {
@@ -574,8 +574,8 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 37.9,
-   "percentile_league": 85.7
+   "percentile_world": 48.1,
+   "percentile_league": 95.0
   },
   {
    "club": "liniers-1965",
@@ -587,7 +587,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 36.4,
+   "percentile_world": 46.8,
    "percentile_league": 64.7
   },
   {
@@ -600,7 +600,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 34.8,
+   "percentile_world": 45.6,
    "percentile_league": 58.8
   },
   {
@@ -613,8 +613,8 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 33.3,
-   "percentile_league": 71.4
+   "percentile_world": 44.3,
+   "percentile_league": 90.0
   },
   {
    "club": "flandria-1965",
@@ -626,7 +626,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 31.8,
+   "percentile_world": 43.0,
    "percentile_league": 52.9
   },
   {
@@ -639,7 +639,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 30.3,
+   "percentile_world": 41.8,
    "percentile_league": 27.3
   },
   {
@@ -652,7 +652,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 28.8,
+   "percentile_world": 40.5,
    "percentile_league": 22.7
   },
   {
@@ -665,7 +665,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 27.3,
+   "percentile_world": 39.2,
    "percentile_league": 18.2
   },
   {
@@ -678,7 +678,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 25.8,
+   "percentile_world": 38.0,
    "percentile_league": 13.6
   },
   {
@@ -691,7 +691,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 24.2,
+   "percentile_world": 36.7,
    "percentile_league": 9.1
   },
   {
@@ -704,7 +704,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 22.7,
+   "percentile_world": 35.4,
    "percentile_league": 47.1
   },
   {
@@ -717,7 +717,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 21.2,
+   "percentile_world": 34.2,
    "percentile_league": 41.2
   },
   {
@@ -730,7 +730,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 19.7,
+   "percentile_world": 32.9,
    "percentile_league": 35.3
   },
   {
@@ -743,7 +743,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 18.2,
+   "percentile_world": 31.6,
    "percentile_league": 29.4
   },
   {
@@ -756,7 +756,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 16.7,
+   "percentile_world": 30.4,
    "percentile_league": 4.5
   },
   {
@@ -769,7 +769,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 15.2,
+   "percentile_world": 29.1,
    "percentile_league": 23.5
   },
   {
@@ -782,7 +782,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 13.6,
+   "percentile_world": 27.8,
    "percentile_league": 17.6
   },
   {
@@ -795,7 +795,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 12.1,
+   "percentile_world": 26.6,
    "percentile_league": 11.8
   },
   {
@@ -808,8 +808,8 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 10.6,
-   "percentile_league": 57.1
+   "percentile_world": 25.3,
+   "percentile_league": 85.0
   },
   {
    "club": "argentino-de-quilmes",
@@ -821,7 +821,7 @@
    "sources": [
     "docs/data/results_1965_argentina-b.csv"
    ],
-   "percentile_world": 9.1,
+   "percentile_world": 24.1,
    "percentile_league": 0.0
   },
   {
@@ -834,8 +834,8 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 7.6,
-   "percentile_league": 42.9
+   "percentile_world": 22.8,
+   "percentile_league": 80.0
   },
   {
    "club": "porteno-ac-1965",
@@ -847,7 +847,7 @@
    "sources": [
     "docs/data/league_table_1965_argentina-c.csv"
    ],
-   "percentile_world": 6.1,
+   "percentile_world": 21.5,
    "percentile_league": 5.9
   },
   {
@@ -860,8 +860,8 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 4.5,
-   "percentile_league": 28.6
+   "percentile_world": 20.3,
+   "percentile_league": 75.0
   },
   {
    "club": "club-tristan-suarez",
@@ -873,8 +873,8 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 3.0,
-   "percentile_league": 14.3
+   "percentile_world": 19.0,
+   "percentile_league": 70.0
   },
   {
    "club": "la-paternal-1965",
@@ -886,8 +886,177 @@
    "sources": [
     "docs/data/league_table_1965_argentina-d.csv"
    ],
-   "percentile_world": 1.5,
-   "percentile_league": 0.0
+   "percentile_world": 17.7,
+   "percentile_league": 65.0
+  },
+  {
+   "club": "9-de-julio-merlo-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "atlas-buenos-aires-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "central-argentino-san-martin-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "club-atletico-acassuso",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "defensores-de-almagro-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "defensores-de-corrientes-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "deportivo-paraguayo-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "general-lamadrid-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "general-san-martin-avellaneda-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "ituzaingo-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "juventud-de-bernal-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "macabi-buenos-aires-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "victoriano-arenas-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: edition participant without a 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
   },
   {
    "club": "sportivo-palermo-villa-lynch-1965",

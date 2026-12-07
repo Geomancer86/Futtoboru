@@ -150,10 +150,27 @@ def test_argentina_real_1965_shape_and_england_unchanged():
     for c in d["clubs"]:
         n[(c["league"], c["method"])] = n.get((c["league"], c["method"]), 0) + 1
     assert n == {("argentine-primera-division", "results"): 18, ("argentine-primera-b", "results"): 23,
-                 ("argentine-primera-c", "table"): 18, ("argentine-primera-d", "table"): 8}
+                 ("argentine-primera-c", "table"): 18, ("argentine-primera-d", "table"): 8,
+                 ("argentine-primera-d", "placeholder"): 13}
     assert d == cs.build_argentina("1965")
     eng = cs.build("1965-66")  # START65-01 output pinned: the Argentina mode must not move it
     assert (len(eng["clubs"]), eng["clubs"][0]["club"], eng["clubs"][0]["rating"],
             eng["clubs"][-1]["club"], eng["clubs"][-1]["rating"]) == (129, "liverpool", 1705.8, "lincoln-city", 1273.2)
     assert eng["params"]["country_offset"]["england"]["offset"] == 90.0
     assert eng["params"]["country_offset"]["scotland"]["offset"] == -10.0
+
+
+def test_every_1965_edition_participant_has_a_row():
+    parts = cs.edition_participants("1965")
+    assert {k: len(v) for k, v in parts.items()} == {"argentine-primera-division": 18, "argentine-primera-b": 23,
+                                                     "argentine-primera-c": 18, "argentine-primera-d": 21}
+    d = cs.build_argentina("1965")
+    by = {(c["league"], c["club"]): c for c in d["clubs"]}
+    for league, plist in parts.items():
+        for club in plist:
+            assert (league, club) in by, (league, club)
+    assert len(d["clubs"]) == 80 == len(by)
+    floor = d["params"]["d_placeholder_rating"]
+    ph = [c for c in d["clubs"] if c["method"] == "placeholder"]
+    assert len(ph) == 13 and all(c["rating"] == floor and c["games"] == 0 for c in ph)
+    assert floor < min(c["rating"] for c in d["clubs"] if c["league"] == "argentine-primera-d" and c["method"] == "table")

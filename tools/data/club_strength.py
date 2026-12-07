@@ -388,7 +388,19 @@ ARG_DIVS = [
 ]
 ARG_PLACEHOLDER_GAPS = {"argentina": [90.0, 80.0, 70.0]}
 ARG_ANCHOR_FILES = ["copalibertadores_1965"]
+ARG_SEASON_FILE = "staging/seasons/{s}/season.json"  # staged edition lists (RP-11), under docs/data
+ARG_EDITION_IDS = {"argentine-primera-division": "argentine-primera-division-{s}", "argentine-primera-b": "argentine-primera-b-{s}",
+                   "argentine-primera-c": "argentine-primera-c-{s}", "argentine-primera-d": "argentine-primera-d-{s}"}
 ARG_D_PLACEHOLDER_BELOW = 30.0  # placeholder band: this far under the weakest rated D club (D30, not researched)
+
+
+def edition_participants(season: str) -> dict[str, list[str]]:
+    """league key -> participants of the staged 1965 edition (empty when the season file is not staged)."""
+    path = DATA / ARG_SEASON_FILE.format(s=season)
+    if not path.exists():
+        return {}
+    editions = {e["id"]: e.get("participants", []) for e in json.loads(path.read_text(encoding="utf-8")).get("editions", [])}
+    return {k: editions[v.format(s=season)] for k, v in ARG_EDITION_IDS.items() if v.format(s=season) in editions}
 
 
 def build_argentina(season: str = "1965", extra_d: list[str] | None = None) -> dict:
@@ -440,10 +452,21 @@ def build_argentina(season: str = "1965", extra_d: list[str] | None = None) -> d
                      "games": games[key].get(c, 0), "method": m, "sources": [f"docs/data/{stem}.csv"]})
     d_rated = [x["rating"] for x in rows if x["league"] == ARG_DIVS[3][0]]
     d_floor = round((min(d_rated) if d_rated else START + level + off) - ARG_D_PLACEHOLDER_BELOW, 1)
-    for c in sorted(set(extra_d or []) - {x["club"] for x in rows}):
-        rows.append({"club": c, "league": ARG_DIVS[3][0], "league_label": ARG_DIVS[3][3], "rating": d_floor,
-                     "games": 0, "method": "placeholder",
-                     "sources": ["placeholder: bottom band of Primera D, no 1965 table row (D30)"]})
+    # edition participants without a rated row (the 13 Primera D clubs outside the Octogonal) -> placeholder at the
+    # floor of their league: D floor as above, B/C floor 30 under the weakest rated club of that league
+    missing: dict[str, list[str]] = {k: [] for k, *_ in ARG_DIVS}
+    for key, plist in edition_participants(season).items():
+        missing[key] += [c for c in plist if c not in rel]
+    missing[ARG_DIVS[3][0]] += list(extra_d or [])  # --extra-d override / addition
+    for key, label in ((d[0], d[3]) for d in ARG_DIVS):
+        have = {x["club"] for x in rows}
+        fl = d_floor if key == ARG_DIVS[3][0] else round(
+            min([x["rating"] for x in rows if x["league"] == key] or [START]) - ARG_D_PLACEHOLDER_BELOW, 1)
+        for c in sorted(set(missing[key]) - have):
+            rows.append({"club": c, "league": key, "league_label": label, "rating": fl, "games": 0,
+                         "method": "placeholder",
+                         "sources": [f"placeholder: edition participant without a {season} table row, "
+                                     "bottom band of its league (D30)"]})
     allr = [x["rating"] for x in rows]
     for x in rows:
         same = [y2["rating"] for y2 in rows if y2["league"] == x["league"]]
@@ -462,8 +485,8 @@ def build_argentina(season: str = "1965", extra_d: list[str] | None = None) -> d
     return {
         "_comment": ("ARG65-01: proposed club strength Argentina 1965 (A, B, C, D), Elo-style points, Primera A mean "
                      "1500 + offset. percentile_world is over the Argentine clubs rated here. Primera D rated only for "
-                     "the 8 Octogonal clubs (method table); other D clubs get method placeholder when named "
-                     "(--extra-d). Gaps/offsets marked placeholder are not researched (D30). Proposal only, never "
+                     "the 8 Octogonal clubs (method table); every other participant of the staged edition gets method "
+                     "placeholder at its league floor (--extra-d adds more). Gaps/offsets marked placeholder are not researched (D30). Proposal only, never "
                      "gamedata. Regenerate: python tools/data/club_strength.py --country argentina"),
         "season": season, "params": params, "clubs": rows,
     }
@@ -473,7 +496,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--season", default=None)
     ap.add_argument("--country", default="england-scotland", choices=["england-scotland", "argentina"])
-    ap.add_argument("--extra-d", default="", help="argentina: comma-separated Primera D club ids without a table row")
+    ap.add_argument("--extra-d", default="", help="argentina: extra Primera D club ids (placeholder), on top of the staged edition list")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     if a.country == "argentina":
