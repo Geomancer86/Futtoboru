@@ -46,6 +46,15 @@ class ContinentalCupsTests {
 
     static final LocalDate OPENS = LocalDate.of(1965, 7, 1);
 
+    @Test
+    void aForeignEntrantJoinsWithBooksOfNothingNeverNull() {
+        // PLAY65-01 (D31): Internazionale joined the 1965 world with a null balance and stopped the season slice
+        SaveGame game = world(new SaveGame(), OPENS);
+        Club inter = ContinentalCups.foreignClub(game, "internazionale", "Internazionale", OPENS, RandomSource.seeded(1965L));
+        assertEquals(java.math.BigDecimal.ZERO, inter.getClubBalance());
+        assertTrue(game.getAllClubs().contains(inter));
+    }
+
     private ContinentalCompetitions data;
 
     @BeforeEach
