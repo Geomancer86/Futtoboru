@@ -18,7 +18,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| POL-06 (QoL, B3 next v2 #6): 'Laws of this season' page (Club/Info menu, any era): rules in force from EraRules/PostwarRules in words, mid-season changes | BOOK3PRO | `b3/POL-06` | 2026-12-07 |
 | POL-08 (QoL, B3 next v2 #8): Abroad list - 'will not sell' up front (word + why) and a 'willing only' filter | BOOK3PRO | `b3/POL-08` | 2026-12-07 |
 | POL-09 (QoL, B3 next v2 #9): pools/TV distribution forecast line on Finances before season end (last year's figure, placeholder) | BOOK3PRO | `b3/POL-09` | 2026-12-07 |
 
