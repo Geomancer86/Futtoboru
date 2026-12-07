@@ -17,6 +17,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
 | POL-03 (bug, B3 next v2 #3, Opus/save): news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | BOOK3PRO | `b3/POL-03` | 2026-12-06 |
 | POL-04 (bug, B3 next v2 #4): dfb-1950 body becomes germany after 1990 (dated successor via aliases), no 1965 change | BOOK3PRO | `b3/POL-04` | 2026-12-07 |
+| FIX-REDDEV (D31): develop red: SeasonWindowGuardTest (DetailMaterialiser:544 English contract window) + TurnProfessionalTests x2 (a second save differs) | BOOK3PRO | `b3/FIX-REDDEV` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
