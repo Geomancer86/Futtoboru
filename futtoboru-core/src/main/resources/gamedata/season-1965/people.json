@@ -39,6 +39,24 @@
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
   },
   {
+    "id": "alberto-gonzalez-1941",
+    "firstName": "Alberto",
+    "lastName": "González",
+    "born": "1941-08-21",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
+      "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+      "https://www.wikidata.org/wiki/Q980161",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 22), club as printed Boca Juniors; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate alberto-mario-gonzalez-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
     "id": "alberto-herrera-1940",
     "firstName": "Alberto",
     "lastName": "Herrera",
@@ -297,6 +315,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
+  },
+  {
+    "id": "alberto-sainz-1937",
+    "firstName": "Alberto",
+    "lastName": "Sainz",
+    "born": "1937-12-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 4), club as printed River Plate; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "alberto-salinas-1939",
@@ -884,6 +914,18 @@
     "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
   },
   {
+    "id": "alfredo-rojas-1937",
+    "firstName": "Alfredo",
+    "lastName": "Rojas",
+    "born": "1937-02-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q972193"
+    ],
+    "notes": "R-164: birth 1937-02-20 from Wikidata Q972193 (exact English label, footballer, club in his Wikidata club list); Lanús (1958, 22 goals)."
+  },
+  {
     "id": "alfredo-santillan-1938",
     "firstName": "Alfredo",
     "lastName": "Santillán",
@@ -947,6 +989,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for sacachispas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
+  },
+  {
+    "id": "amadeo-carrizo-1926",
+    "firstName": "Amadeo",
+    "lastName": "Carrizo",
+    "born": "1926-06-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-167: 1958 World Cup squad (shirt 1, Argentina); birth date as printed on the squads page, caps and club as printed."
   },
   {
     "id": "amadeo-carrizo-1945",
@@ -1558,19 +1612,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for deportivo-riestra 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
-  },
-  {
-    "id": "anibal-ernesto-bravo-1937",
-    "firstName": "Aníbal Ernesto",
-    "lastName": "Bravo",
-    "born": "1937-10-22",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "anibal-ernesto-caceres-1937",
@@ -2249,19 +2290,6 @@
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "antonio-rafael-tapia-1945",
-    "firstName": "Antonio Rafael",
-    "lastName": "Tapia",
-    "born": "1945-06-24",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
-  },
-  {
     "id": "antonio-rafael-zarate-1914",
     "firstName": "Antonio Rafael",
     "lastName": "Zárate",
@@ -2273,6 +2301,30 @@
     ],
     "notes": "Generated director tecnico of defensores-de-almagro-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "antonio-rattin-1937",
+    "firstName": "Antonio",
+    "lastName": "Rattín",
+    "born": "1937-05-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: 1959 South American Championship (Ecuador, extra edition) squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "antonio-roma-1932",
+    "firstName": "Antonio",
+    "lastName": "Roma",
+    "born": "1932-07-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1957 South American Championship squad of argentina (club printed 'Ferro Carril Oeste'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "antonio-sequeira-1945",
@@ -2377,32 +2429,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for talleres-remedios-de-escalada 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 49.4 (START65-02)."
-  },
-  {
-    "id": "armando-gatti-1937",
-    "firstName": "Armando",
-    "lastName": "Gatti",
-    "born": "1937-02-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
-  },
-  {
-    "id": "armando-gatti-1944",
-    "firstName": "Armando",
-    "lastName": "Gatti",
-    "born": "1944-10-27",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-independiente 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
   },
   {
     "id": "armando-giordano-1938",
@@ -2600,19 +2626,6 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
-    "id": "armando-jose-rossi-1941",
-    "firstName": "Armando José",
-    "lastName": "Rossi",
-    "born": "1941-09-25",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
-  },
-  {
     "id": "armando-jose-suarez-1939",
     "firstName": "Armando José",
     "lastName": "Suárez",
@@ -2715,19 +2728,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
-  },
-  {
-    "id": "armando-roldan-1942",
-    "firstName": "Armando",
-    "lastName": "Roldán",
-    "born": "1942-07-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "armando-romero-1937",
@@ -3131,19 +3131,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
-  },
-  {
-    "id": "atilio-zubiria-1938",
-    "firstName": "Atilio",
-    "lastName": "Zubiría",
-    "born": "1938-08-13",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
   },
   {
     "id": "bartolome-barbieri-1943",
@@ -3848,19 +3835,6 @@
     "notes": "Generated filler for lujan-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
   },
   {
-    "id": "carlos-alberto-campos-1939",
-    "firstName": "Carlos Alberto",
-    "lastName": "Campos",
-    "born": "1939-12-08",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
-  },
-  {
     "id": "carlos-alberto-cardozo-1942",
     "firstName": "Carlos Alberto",
     "lastName": "Cardozo",
@@ -4030,30 +4004,16 @@
     "notes": "Generated filler for chacarita-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 62.0 (START65-02)."
   },
   {
-    "id": "carlos-juarez-1945",
-    "firstName": "Carlos",
-    "lastName": "Juárez",
-    "born": "1945-12-13",
+    "id": "carmelo-simeone-1934",
+    "firstName": "Carmelo",
+    "lastName": "Simeone",
+    "born": "1934-09-22",
     "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
+    "confidence": "unverified",
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
     ],
-    "notes": "Generated filler for club-atletico-lanus 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
-    "id": "carlos-pizarro-1937",
-    "firstName": "Carlos",
-    "lastName": "Pizarro",
-    "born": "1937-08-22",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
+    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Vélez Sarsfield'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "cayetano-barrios-1941",
@@ -4197,6 +4157,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
+  },
+  {
+    "id": "cesar-luis-menotti-1938",
+    "firstName": "César Luis",
+    "lastName": "Menotti",
+    "born": "1938-10-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "dante-acosta-1941",
@@ -5485,6 +5457,18 @@
     "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
   },
   {
+    "id": "edgardo-norberto-andrada-1939",
+    "firstName": "Edgardo Norberto",
+    "lastName": "Andrada",
+    "born": "1939-01-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "edgardo-petrovic-1945",
     "firstName": "Edgardo",
     "lastName": "Petrovic",
@@ -6252,19 +6236,6 @@
     "notes": "Generated filler for club-atletico-sarmiento-junin 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
   },
   {
-    "id": "emilio-reynoso-1941",
-    "firstName": "Emilio",
-    "lastName": "Reynoso",
-    "born": "1941-06-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
-  },
-  {
     "id": "emilio-rinaldi-1944",
     "firstName": "Emilio",
     "lastName": "Rinaldi",
@@ -6746,6 +6717,21 @@
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
   },
   {
+    "id": "ermindo-onega-1940",
+    "firstName": "Ermindo",
+    "lastName": "Onega",
+    "born": "1940-04-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 20), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate ermindo-onega-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
     "id": "ernesto-arias-1941",
     "firstName": "Ernesto",
     "lastName": "Arias",
@@ -6939,19 +6925,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
-  },
-  {
-    "id": "fabian-giordano-1938",
-    "firstName": "Fabián",
-    "lastName": "Giordano",
-    "born": "1938-05-07",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "fabian-morales-1919",
@@ -7292,6 +7265,18 @@
     "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
   },
   {
+    "id": "federico-jorge-sacchi-1936",
+    "firstName": "Federico",
+    "lastName": "Sacchi",
+    "born": "1936-09-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://historiadeboca.com.ar/jugadores/federico-jorge-sacchi/345/1966/1966/9.html"
+    ],
+    "notes": "RP-09: birth date as printed on his Historia de Boca player page (born Rosario (Santa Fe)); nationality not printed, country is that of his club."
+  },
+  {
     "id": "fermin-acosta-1944",
     "firstName": "Fermín",
     "lastName": "Acosta",
@@ -7420,19 +7405,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-independiente 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
-  },
-  {
-    "id": "fermin-paez-1937",
-    "firstName": "Fermín",
-    "lastName": "Páez",
-    "born": "1937-09-23",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-lanus 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
   },
   {
     "id": "fermin-petrovic-1939",
@@ -7979,19 +7951,6 @@
     ],
     "notes": "Generated president of the comision directiva of club-atletico-union-santa-fe 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
-  },
-  {
-    "id": "gabriel-sandoval-1940",
-    "firstName": "Gabriel",
-    "lastName": "Sandoval",
-    "born": "1940-01-18",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "gabriel-weber-1943",
@@ -8657,6 +8616,18 @@
     "notes": "Generated filler for pirana-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
   },
   {
+    "id": "hector-facundo-1937",
+    "firstName": "Héctor",
+    "lastName": "Facundo",
+    "born": "1937-11-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: 1959 South American Championship (Ecuador, extra edition) squad of argentina (club printed 'San Lorenzo'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
     "id": "hector-ferrari-1938",
     "firstName": "Héctor",
     "lastName": "Ferrari",
@@ -9164,19 +9135,6 @@
     "notes": "Generated filler for sportivo-dock-sud 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
   },
   {
-    "id": "hilario-mancini-1942",
-    "firstName": "Hilario",
-    "lastName": "Mancini",
-    "born": "1942-03-20",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
-  },
-  {
     "id": "hilario-nieva-1944",
     "firstName": "Hilario",
     "lastName": "Nieva",
@@ -9448,19 +9406,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "horacio-dufour-1945",
-    "firstName": "Horacio",
-    "lastName": "Dufour",
-    "born": "1945-07-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
   },
   {
     "id": "horacio-gonzalez-1943",
@@ -10009,6 +9954,18 @@
     "notes": "Generated filler for general-san-martin-avellaneda-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "hugo-gatti-1944",
+    "firstName": "Hugo",
+    "lastName": "Gatti",
+    "born": "1944-08-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 3), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "hugo-lombardi-1943",
     "firstName": "Hugo",
     "lastName": "Lombardi",
@@ -10425,19 +10382,6 @@
     "generated": true
   },
   {
-    "id": "ignacio-garcia-1943",
-    "firstName": "Ignacio",
-    "lastName": "García",
-    "born": "1943-06-27",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
-  },
-  {
     "id": "ignacio-godoy-1939",
     "firstName": "Ignacio",
     "lastName": "Godoy",
@@ -10813,19 +10757,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for flandria-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
-  },
-  {
-    "id": "isidro-rossi-1945",
-    "firstName": "Isidro",
-    "lastName": "Rossi",
-    "born": "1945-09-11",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
   },
   {
     "id": "isidro-sandoval-1945",
@@ -11477,19 +11408,6 @@
     "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
   },
   {
-    "id": "jorge-omar-tapia-1944",
-    "firstName": "Jorge Omar",
-    "lastName": "Tapia",
-    "born": "1944-05-08",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
-  },
-  {
     "id": "jorge-omar-valdez-1940",
     "firstName": "Jorge Omar",
     "lastName": "Valdez",
@@ -11566,6 +11484,21 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for talleres-remedios-de-escalada 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 49.4 (START65-02)."
+  },
+  {
+    "id": "jorge-solari-1941",
+    "firstName": "Jorge",
+    "lastName": "Solari",
+    "born": "1941-11-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 15), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate jorge-solari-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "jose-avila-1937",
@@ -11946,6 +11879,20 @@
     "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
   },
   {
+    "id": "jose-pastoriza-1942",
+    "firstName": "José",
+    "lastName": "Pastoriza",
+    "born": "1942-05-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Pastoriza",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg. Merged duplicate jose-omar-pastoriza-1942. R-179: 1966 World Cup squad of Argentina (shirt 11), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "jose-peralta-1939",
     "firstName": "José",
     "lastName": "Peralta",
@@ -11970,6 +11917,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "jose-ramos-delgado-1935",
+    "firstName": "José",
+    "lastName": "Ramos Delgado",
+    "born": "1935-08-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-167: 1958 World Cup squad (shirt 17, Argentina); birth date as printed on the squads page, caps and club as printed."
   },
   {
     "id": "jose-russo-1945",
@@ -12009,6 +11968,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
+    "id": "jose-varacka-1932",
+    "firstName": "José",
+    "lastName": "Varacka",
+    "born": "1932-05-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "jose-vazquez-1942",
@@ -12171,6 +12142,18 @@
     "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
   },
   {
+    "id": "juan-carlos-lallana-1938",
+    "firstName": "Juan Carlos",
+    "lastName": "Lallana",
+    "born": "1938-12-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Argentinos Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "juan-carlos-mansilla-1944",
     "firstName": "Juan Carlos",
     "lastName": "Mansilla",
@@ -12247,6 +12230,23 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
+  },
+  {
+    "id": "juan-carlos-sarnari-1942",
+    "firstName": "Juan Carlos",
+    "lastName": "Sarnari",
+    "born": "1942-01-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Juan_Carlos_Sarnari",
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate). R-179: 1966 World Cup squad of Argentina (shirt 17), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "juan-gutierrez-1945",
@@ -12453,19 +12453,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
-  },
-  {
-    "id": "julio-cesar-gomez-1937",
-    "firstName": "Julio César",
-    "lastName": "Gómez",
-    "born": "1937-08-03",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
   },
   {
     "id": "julio-cesar-iturralde-1944",
@@ -13391,19 +13378,6 @@
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
   },
   {
-    "id": "luis-franco-1944",
-    "firstName": "Luis",
-    "lastName": "Franco",
-    "born": "1944-08-26",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
-  },
-  {
     "id": "luis-garcia-1943",
     "firstName": "Luis",
     "lastName": "García",
@@ -14145,6 +14119,18 @@
     "notes": "Generated filler for club-atletico-ferrocarril-midland 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 22.8 (START65-02)."
   },
   {
+    "id": "mario-chaldu-1942",
+    "firstName": "Mario",
+    "lastName": "Chaldú",
+    "born": "1942-06-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 14), club as printed 'San Lorenzo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "mario-colombo-1944",
     "firstName": "Mario",
     "lastName": "Colombo",
@@ -14288,6 +14274,22 @@
     "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
   },
   {
+    "id": "mario-rodriguez-1937",
+    "firstName": "Mario",
+    "lastName": "Rodríguez",
+    "born": "1937-10-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10326478",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+    ],
+    "notes": "R-176: birth 1937-10-20 from Wikidata Q10326478 (exact English label 'Mario Rodríguez', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Mario Rodríguez. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate mario-rodriguez-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
     "id": "mario-valdez-1941",
     "firstName": "Mario",
     "lastName": "Valdez",
@@ -14312,6 +14314,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
+  },
+  {
+    "id": "martin-pando-1934",
+    "firstName": "Martín",
+    "lastName": "Pando",
+    "born": "1934-12-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 8), club as printed River Plate; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "mauricio-arce-1941",
@@ -14866,19 +14880,6 @@
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
   },
   {
-    "id": "miguel-reynoso-1941",
-    "firstName": "Miguel",
-    "lastName": "Reynoso",
-    "born": "1941-05-28",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
-  },
-  {
     "id": "miguel-rios-1941",
     "firstName": "Miguel",
     "lastName": "Ríos",
@@ -15204,19 +15205,6 @@
     "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
   },
   {
-    "id": "nestor-navarro-1939",
-    "firstName": "Néstor",
-    "lastName": "Navarro",
-    "born": "1939-04-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for san-lorenzo-de-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
-  },
-  {
     "id": "nestor-novak-1943",
     "firstName": "Néstor",
     "lastName": "Novak",
@@ -15370,19 +15358,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "nicolas-funes-1938",
-    "firstName": "Nicolás",
-    "lastName": "Funes",
-    "born": "1938-08-05",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
   },
   {
     "id": "nicolas-herrera-1938",
@@ -16334,6 +16309,18 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
+    "id": "oscar-calics-1939",
+    "firstName": "Oscar",
+    "lastName": "Calics",
+    "born": "1939-11-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 6), club as printed 'San Lorenzo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "oscar-colombo-1944",
     "firstName": "Oscar",
     "lastName": "Colombo",
@@ -16425,6 +16412,21 @@
     "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
   },
   {
+    "id": "oscar-mas-1946",
+    "firstName": "Oscar",
+    "lastName": "Más",
+    "born": "1946-10-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 21), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate oscar-mas-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder)."
+  },
+  {
     "id": "oscar-morales-1939",
     "firstName": "Oscar",
     "lastName": "Morales",
@@ -16436,6 +16438,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
+  },
+  {
+    "id": "oscar-raimundo-martin-1934",
+    "firstName": "Óscar Raimundo",
+    "lastName": "Martín",
+    "born": "1934-06-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "oscar-reynoso-1943",
@@ -16592,19 +16606,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
-  },
-  {
-    "id": "osvaldo-ariel-suarez-1942",
-    "firstName": "Osvaldo Ariel",
-    "lastName": "Suárez",
-    "born": "1942-07-10",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
   },
   {
     "id": "osvaldo-bazan-1941",
@@ -16816,19 +16817,6 @@
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
     ],
     "notes": "Director tecnico of estudiantes-la-plata at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata ('Osvaldo Zubeldía', 1965 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1926: placeholder (D30)."
-  },
-  {
-    "id": "ovidio-alvarez-1945",
-    "firstName": "Ovidio",
-    "lastName": "Álvarez",
-    "born": "1945-09-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
   },
   {
     "id": "ovidio-barrionuevo-1937",
@@ -17050,19 +17038,6 @@
     ],
     "notes": "Generated president of the comision directiva of deportivo-espanol-buenos-aires 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
-  },
-  {
-    "id": "pascual-benitez-1941",
-    "firstName": "Pascual",
-    "lastName": "Benítez",
-    "born": "1941-09-26",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "pascual-bravo-1943",
@@ -17648,19 +17623,6 @@
     ],
     "notes": "Generated president of the comision directiva of central-argentino-san-martin-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
-  },
-  {
-    "id": "pedro-pablo-roldan-1938",
-    "firstName": "Pedro Pablo",
-    "lastName": "Roldán",
-    "born": "1938-01-12",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for san-lorenzo-de-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
   },
   {
     "id": "pedro-pablo-ruiz-1938",
@@ -18651,6 +18613,19 @@
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "raul-belen-1931",
+    "firstName": "Raúl",
+    "lastName": "Belén",
+    "born": "1931-07-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
     "id": "raul-benitez-1943",
     "firstName": "Raúl",
     "lastName": "Benítez",
@@ -18796,6 +18771,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
+  },
+  {
+    "id": "raul-paez-1937",
+    "firstName": "Raúl",
+    "lastName": "Páez",
+    "born": "1937-05-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 6), club as printed San Lorenzo; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "raul-pellegrini-1944",
@@ -19096,19 +19083,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
-  },
-  {
-    "id": "ricardo-daniel-vidal-1939",
-    "firstName": "Ricardo Daniel",
-    "lastName": "Vidal",
-    "born": "1939-11-10",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "ricardo-daniel-zubiria-1939",
@@ -19634,6 +19608,18 @@
     "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "roberto-perfumo-1942",
+    "firstName": "Roberto",
+    "lastName": "Perfumo",
+    "born": "1942-10-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 4), club as printed 'Racing Club'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "roberto-reynoso-1938",
     "firstName": "Roberto",
     "lastName": "Reynoso",
@@ -19699,6 +19685,18 @@
     "notes": "Generated filler for deportivo-riestra 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
   },
   {
+    "id": "roberto-telch-1943",
+    "firstName": "Roberto",
+    "lastName": "Telch",
+    "born": "1943-11-06",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-195: 1974 FIFA World Cup squad of Argentina (shirt 18), club as printed 'San Lorenzo'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
     "id": "roberto-weber-1937",
     "firstName": "Roberto",
     "lastName": "Weber",
@@ -19710,6 +19708,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "roberto-zarate-1932",
+    "firstName": "Roberto",
+    "lastName": "Zárate",
+    "born": "1932-12-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://www.wikidata.org/wiki/Q2403202"
+    ],
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). Wikidata Q2403202 confirms the birth date 1932-12-15."
   },
   {
     "id": "roberto-zarate-1939",
@@ -19959,19 +19970,6 @@
     "notes": "Generated filler for club-el-porvenir 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
   },
   {
-    "id": "rodolfo-godoy-1941",
-    "firstName": "Rodolfo",
-    "lastName": "Godoy",
-    "born": "1941-10-16",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for velez-sarsfield 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 97.5 (START65-02)."
-  },
-  {
     "id": "rodolfo-gonzalez-1945",
     "firstName": "Rodolfo",
     "lastName": "González",
@@ -20024,19 +20022,6 @@
     "notes": "Generated filler for jj-urquiza-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
   },
   {
-    "id": "rodolfo-romano-1941",
-    "firstName": "Rodolfo",
-    "lastName": "Romano",
-    "born": "1941-11-10",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
-  },
-  {
     "id": "rodolfo-sandoval-1937",
     "firstName": "Rodolfo",
     "lastName": "Sandoval",
@@ -20074,6 +20059,32 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "rogelio-dominguez-1931",
+    "firstName": "Rogelio",
+    "lastName": "Domínguez",
+    "born": "1931-03-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+    ],
+    "notes": "R-170: in the XI printed for the 1960 Intercontinental Cup (ic60-rma); country is the country of his club career, nationality not read on the pages. Birth from Wikidata (query.wikidata.org, exact label + footballer). Merged duplicate rogelio-antonio-dominguez-1931. R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "rolando-irusta-1938",
+    "firstName": "Rolando",
+    "lastName": "Irusta",
+    "born": "1938-03-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 2), club as printed 'Lanús'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
     "id": "roque-antonio-escobar-1941",
@@ -20564,19 +20575,6 @@
     "generated": true
   },
   {
-    "id": "ruben-dario-rios-1939",
-    "firstName": "Rubén Darío",
-    "lastName": "Ríos",
-    "born": "1939-12-11",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
-  },
-  {
     "id": "ruben-dario-vidal-1937",
     "firstName": "Rubén Darío",
     "lastName": "Vidal",
@@ -20691,6 +20689,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for chacarita-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 62.0 (START65-02)."
+  },
+  {
+    "id": "ruben-sosa-1936",
+    "firstName": "Rubén",
+    "lastName": "Sosa",
+    "born": "1936-11-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "salvador-alvarez-1941",
@@ -21148,6 +21159,18 @@
     "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
   },
   {
+    "id": "silvio-marzolini-1940",
+    "firstName": "Silvio",
+    "lastName": "Marzolini",
+    "born": "1940-10-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-173: 1962 World Cup squad of Argentina (shirt 3), club as printed Boca Juniors; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
     "id": "silvio-novak-1938",
     "firstName": "Silvio",
     "lastName": "Novak",
@@ -21562,19 +21585,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
-  },
-  {
-    "id": "tomas-nunez-1940",
-    "firstName": "Tomás",
-    "lastName": "Núñez",
-    "born": "1940-11-11",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
   },
   {
     "id": "tomas-petrovic-1945",
@@ -22475,19 +22485,6 @@
     "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
   },
   {
-    "id": "victor-nunez-1943",
-    "firstName": "Víctor",
-    "lastName": "Núñez",
-    "born": "1943-09-17",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
-  },
-  {
     "id": "victor-olmos-1924",
     "firstName": "Víctor",
     "lastName": "Olmos",
@@ -22512,19 +22509,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for barracas-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 31.6 (START65-02)."
-  },
-  {
-    "id": "victor-prieto-1939",
-    "firstName": "Víctor",
-    "lastName": "Prieto",
-    "born": "1939-08-05",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
   },
   {
     "id": "victor-ruiz-1943",
@@ -22564,6 +22548,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for argentinos-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 69.6 (START65-02)."
+  },
+  {
+    "id": "vladislao-cap-1934",
+    "firstName": "Vladislao",
+    "lastName": "Cap",
+    "born": "1934-07-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
     "id": "walter-avila-1940",
