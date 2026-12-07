@@ -3,7 +3,7 @@
     "club": "liverpool",
     "band": 1,
     "percentileWorld": 100.0,
-    "balance": 85700,
+    "balance": 83400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -11,7 +11,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 71000,
+    "wageBill": 59600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -22,8 +22,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -32,7 +32,7 @@
     "club": "leeds-united",
     "band": 1,
     "percentileWorld": 99.2,
-    "balance": 85300,
+    "balance": 82700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -40,7 +40,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 72800,
+    "wageBill": 61200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -51,8 +51,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -61,7 +61,7 @@
     "club": "burnley",
     "band": 1,
     "percentileWorld": 98.4,
-    "balance": 102100,
+    "balance": 99200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -69,7 +69,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 67600,
+    "wageBill": 56800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -80,8 +80,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -90,7 +90,7 @@
     "club": "newton-heath",
     "band": 1,
     "percentileWorld": 97.7,
-    "balance": 90800,
+    "balance": 88200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -98,7 +98,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 69300,
+    "wageBill": 58200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -109,8 +109,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -119,7 +119,7 @@
     "club": "chelsea",
     "band": 1,
     "percentileWorld": 96.9,
-    "balance": 88300,
+    "balance": 85500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -127,7 +127,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 69000,
+    "wageBill": 58000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -138,8 +138,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -148,7 +148,7 @@
     "club": "west-bromwich-albion",
     "band": 1,
     "percentileWorld": 96.1,
-    "balance": 113000,
+    "balance": 110000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -156,7 +156,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 64900,
+    "wageBill": 54500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -167,8 +167,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -177,7 +177,7 @@
     "club": "celtic",
     "band": 1,
     "percentileWorld": 95.3,
-    "balance": 87100,
+    "balance": 36600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -206,7 +206,7 @@
     "club": "rangers",
     "band": 1,
     "percentileWorld": 94.5,
-    "balance": 100800,
+    "balance": 42400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -235,7 +235,7 @@
     "club": "leicester-fosse",
     "band": 1,
     "percentileWorld": 93.8,
-    "balance": 88000,
+    "balance": 85600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -243,7 +243,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 61600,
+    "wageBill": 51800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -254,8 +254,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -264,7 +264,7 @@
     "club": "ardwick",
     "band": 1,
     "percentileWorld": 93.0,
-    "balance": 91200,
+    "balance": 23700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -293,7 +293,7 @@
     "club": "stoke",
     "band": 1,
     "percentileWorld": 92.2,
-    "balance": 79700,
+    "balance": 77600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -301,7 +301,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 62600,
+    "wageBill": 52600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -312,8 +312,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -322,7 +322,7 @@
     "club": "tottenham-hotspur",
     "band": 1,
     "percentileWorld": 91.4,
-    "balance": 98000,
+    "balance": 95500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -330,7 +330,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 62200,
+    "wageBill": 52200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -341,8 +341,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -351,7 +351,7 @@
     "club": "sheffield-united",
     "band": 1,
     "percentileWorld": 90.6,
-    "balance": 91800,
+    "balance": 89800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -359,7 +359,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 59800,
+    "wageBill": 50200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -370,8 +370,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -380,7 +380,7 @@
     "club": "west-ham-united",
     "band": 1,
     "percentileWorld": 89.8,
-    "balance": 96900,
+    "balance": 94700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -388,7 +388,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 60600,
+    "wageBill": 50900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -399,8 +399,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -409,7 +409,7 @@
     "club": "everton",
     "band": 1,
     "percentileWorld": 89.1,
-    "balance": 96900,
+    "balance": 94300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -417,7 +417,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 57400,
+    "wageBill": 48200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -428,8 +428,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -438,7 +438,7 @@
     "club": "southampton",
     "band": 1,
     "percentileWorld": 88.3,
-    "balance": 98600,
+    "balance": 25600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -467,7 +467,7 @@
     "club": "bristol-city",
     "band": 1,
     "percentileWorld": 87.5,
-    "balance": 81800,
+    "balance": 21300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -496,7 +496,7 @@
     "club": "hull-city",
     "band": 1,
     "percentileWorld": 86.7,
-    "balance": 124500,
+    "balance": 24900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -525,7 +525,7 @@
     "club": "kilmarnock",
     "band": 1,
     "percentileWorld": 85.9,
-    "balance": 107800,
+    "balance": 45300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -554,7 +554,7 @@
     "club": "sheffield-wednesday",
     "band": 1,
     "percentileWorld": 85.2,
-    "balance": 80400,
+    "balance": 78600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -562,7 +562,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 53400,
+    "wageBill": 44800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -573,8 +573,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -583,7 +583,7 @@
     "club": "newcastle-united",
     "band": 1,
     "percentileWorld": 84.4,
-    "balance": 90600,
+    "balance": 88600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -591,7 +591,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 54100,
+    "wageBill": 45500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -602,8 +602,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -612,7 +612,7 @@
     "club": "sunderland",
     "band": 1,
     "percentileWorld": 83.6,
-    "balance": 87100,
+    "balance": 85000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -620,7 +620,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 49300,
+    "wageBill": 41400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -631,8 +631,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -641,7 +641,7 @@
     "club": "coventry-city",
     "band": 1,
     "percentileWorld": 82.8,
-    "balance": 89500,
+    "balance": 23300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -670,7 +670,7 @@
     "club": "blackpool",
     "band": 1,
     "percentileWorld": 82.0,
-    "balance": 98000,
+    "balance": 95700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -678,7 +678,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 50100,
+    "wageBill": 42100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -689,8 +689,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -699,7 +699,7 @@
     "club": "fulham",
     "band": 1,
     "percentileWorld": 81.2,
-    "balance": 92600,
+    "balance": 90800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -707,7 +707,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 50200,
+    "wageBill": 42200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -718,8 +718,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -728,7 +728,7 @@
     "club": "dunfermline-athletic",
     "band": 1,
     "percentileWorld": 80.5,
-    "balance": 94600,
+    "balance": 39700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -757,7 +757,7 @@
     "club": "nottingham-forest",
     "band": 1,
     "percentileWorld": 79.7,
-    "balance": 101000,
+    "balance": 99200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -765,7 +765,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 48300,
+    "wageBill": 40600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -776,8 +776,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -786,7 +786,7 @@
     "club": "dundee-united",
     "band": 1,
     "percentileWorld": 78.9,
-    "balance": 103300,
+    "balance": 43400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -815,7 +815,7 @@
     "club": "wolverhampton-wanderers",
     "band": 1,
     "percentileWorld": 78.1,
-    "balance": 105900,
+    "balance": 27500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -844,7 +844,7 @@
     "club": "royal-arsenal",
     "band": 1,
     "percentileWorld": 77.3,
-    "balance": 74300,
+    "balance": 72800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -852,7 +852,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 43000,
+    "wageBill": 36100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -863,8 +863,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -873,7 +873,7 @@
     "club": "aston-villa",
     "band": 1,
     "percentileWorld": 76.6,
-    "balance": 82400,
+    "balance": 81000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -881,7 +881,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 43500,
+    "wageBill": 36600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -892,8 +892,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -902,7 +902,7 @@
     "club": "huddersfield-town",
     "band": 1,
     "percentileWorld": 75.8,
-    "balance": 89100,
+    "balance": 23200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -931,7 +931,7 @@
     "club": "northampton-town",
     "band": 1,
     "percentileWorld": 75.0,
-    "balance": 92500,
+    "balance": 91000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -939,7 +939,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 41700,
+    "wageBill": 35000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -950,8 +950,8 @@
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 6000,
-      "maxWeeklyPence": 24000,
+      "minWeeklyPence": 5040,
+      "maxWeeklyPence": 20160,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -960,7 +960,7 @@
     "club": "millwall-athletic",
     "band": 2,
     "percentileWorld": 74.2,
-    "balance": 57400,
+    "balance": 11500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -989,7 +989,7 @@
     "club": "rotherham-united",
     "band": 2,
     "percentileWorld": 73.4,
-    "balance": 66300,
+    "balance": 17300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1018,7 +1018,7 @@
     "club": "heart-of-midlothian",
     "band": 2,
     "percentileWorld": 72.7,
-    "balance": 83700,
+    "balance": 35200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1047,7 +1047,7 @@
     "club": "derby-county",
     "band": 2,
     "percentileWorld": 71.9,
-    "balance": 50000,
+    "balance": 13000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1076,7 +1076,7 @@
     "club": "ayr-united",
     "band": 2,
     "percentileWorld": 71.1,
-    "balance": 64000,
+    "balance": 4800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1084,7 +1084,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 33700,
+    "wageBill": 16800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1095,8 +1095,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1105,7 +1105,7 @@
     "club": "hibernian",
     "band": 2,
     "percentileWorld": 70.3,
-    "balance": 78600,
+    "balance": 33000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1134,7 +1134,7 @@
     "club": "aberdeen",
     "band": 2,
     "percentileWorld": 69.5,
-    "balance": 54100,
+    "balance": 22700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1163,7 +1163,7 @@
     "club": "crystal-palace",
     "band": 2,
     "percentileWorld": 68.8,
-    "balance": 48100,
+    "balance": 12500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1192,7 +1192,7 @@
     "club": "small-heath",
     "band": 2,
     "percentileWorld": 68.0,
-    "balance": 67900,
+    "balance": 17700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1221,7 +1221,7 @@
     "club": "norwich-city",
     "band": 2,
     "percentileWorld": 67.2,
-    "balance": 80000,
+    "balance": 20800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1250,7 +1250,7 @@
     "club": "portsmouth",
     "band": 2,
     "percentileWorld": 66.4,
-    "balance": 54000,
+    "balance": 14000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1279,7 +1279,7 @@
     "club": "airdrieonians",
     "band": 2,
     "percentileWorld": 65.6,
-    "balance": 63800,
+    "balance": 4800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1287,7 +1287,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 34600,
+    "wageBill": 17300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1298,8 +1298,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1308,7 +1308,7 @@
     "club": "carlisle-united",
     "band": 2,
     "percentileWorld": 64.8,
-    "balance": 67800,
+    "balance": 17600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1337,7 +1337,7 @@
     "club": "falkirk",
     "band": 2,
     "percentileWorld": 64.1,
-    "balance": 56700,
+    "balance": 23800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1366,7 +1366,7 @@
     "club": "preston-north-end",
     "band": 2,
     "percentileWorld": 63.3,
-    "balance": 68000,
+    "balance": 17700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1395,7 +1395,7 @@
     "club": "charlton-athletic",
     "band": 2,
     "percentileWorld": 62.5,
-    "balance": 77400,
+    "balance": 20100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1424,7 +1424,7 @@
     "club": "plymouth-argyle",
     "band": 2,
     "percentileWorld": 61.7,
-    "balance": 79800,
+    "balance": 20700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1453,7 +1453,7 @@
     "club": "ipswich-town",
     "band": 2,
     "percentileWorld": 60.9,
-    "balance": 58400,
+    "balance": 15200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1482,7 +1482,7 @@
     "club": "dundee",
     "band": 2,
     "percentileWorld": 60.2,
-    "balance": 53100,
+    "balance": 22300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1511,7 +1511,7 @@
     "club": "partick-thistle",
     "band": 2,
     "percentileWorld": 59.4,
-    "balance": 79900,
+    "balance": 33600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1540,7 +1540,7 @@
     "club": "bolton-wanderers",
     "band": 2,
     "percentileWorld": 58.6,
-    "balance": 73300,
+    "balance": 19100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1569,7 +1569,7 @@
     "club": "queens-park-rangers",
     "band": 2,
     "percentileWorld": 57.8,
-    "balance": 60800,
+    "balance": 12200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1598,7 +1598,7 @@
     "club": "clyde",
     "band": 2,
     "percentileWorld": 57.0,
-    "balance": 72000,
+    "balance": 30200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1627,7 +1627,7 @@
     "club": "motherwell",
     "band": 2,
     "percentileWorld": 56.2,
-    "balance": 70800,
+    "balance": 29700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1656,7 +1656,7 @@
     "club": "east-fife",
     "band": 2,
     "percentileWorld": 55.5,
-    "balance": 79900,
+    "balance": 6000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1664,7 +1664,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 30700,
+    "wageBill": 15300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1675,8 +1675,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1685,7 +1685,7 @@
     "club": "blackburn-rovers",
     "band": 2,
     "percentileWorld": 54.7,
-    "balance": 56300,
+    "balance": 55200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1693,7 +1693,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 31100,
+    "wageBill": 26100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1704,8 +1704,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 3629,
+      "maxWeeklyPence": 9072,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1714,7 +1714,7 @@
     "club": "scunthorpe-united",
     "band": 2,
     "percentileWorld": 53.9,
-    "balance": 52800,
+    "balance": 10600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1743,7 +1743,7 @@
     "club": "queen-of-the-south",
     "band": 2,
     "percentileWorld": 53.1,
-    "balance": 71600,
+    "balance": 5400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1751,7 +1751,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 30800,
+    "wageBill": 15400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1762,8 +1762,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1772,7 +1772,7 @@
     "club": "workington",
     "band": 2,
     "percentileWorld": 52.3,
-    "balance": 69300,
+    "balance": 13900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1801,7 +1801,7 @@
     "club": "bury",
     "band": 2,
     "percentileWorld": 51.6,
-    "balance": 50600,
+    "balance": 13200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1830,7 +1830,7 @@
     "club": "new-brompton",
     "band": 2,
     "percentileWorld": 50.8,
-    "balance": 61600,
+    "balance": 12300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1859,7 +1859,7 @@
     "club": "reading",
     "band": 2,
     "percentileWorld": 50.0,
-    "balance": 47300,
+    "balance": 9500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1888,7 +1888,7 @@
     "club": "cardiff-city",
     "band": 3,
     "percentileWorld": 49.2,
-    "balance": 44700,
+    "balance": 11600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1917,7 +1917,7 @@
     "club": "stirling-albion-fc",
     "band": 3,
     "percentileWorld": 48.4,
-    "balance": 41600,
+    "balance": 17500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1946,7 +1946,7 @@
     "club": "middlesbrough",
     "band": 3,
     "percentileWorld": 47.7,
-    "balance": 46900,
+    "balance": 12200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1975,7 +1975,7 @@
     "club": "swindon-town",
     "band": 3,
     "percentileWorld": 46.9,
-    "balance": 40000,
+    "balance": 8000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2004,7 +2004,7 @@
     "club": "walsall",
     "band": 3,
     "percentileWorld": 46.1,
-    "balance": 55200,
+    "balance": 11000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2033,7 +2033,7 @@
     "club": "doncaster-rovers",
     "band": 3,
     "percentileWorld": 45.3,
-    "balance": 38900,
+    "balance": 9700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2062,7 +2062,7 @@
     "club": "darlington",
     "band": 3,
     "percentileWorld": 44.5,
-    "balance": 34800,
+    "balance": 8700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2091,7 +2091,7 @@
     "club": "albion-rovers",
     "band": 3,
     "percentileWorld": 43.4,
-    "balance": 44300,
+    "balance": 3200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2099,7 +2099,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 29500,
+    "wageBill": 14800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2110,8 +2110,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2120,7 +2120,7 @@
     "club": "raith-rovers",
     "band": 3,
     "percentileWorld": 43.4,
-    "balance": 42500,
+    "balance": 3100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2128,7 +2128,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 30600,
+    "wageBill": 15300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2139,8 +2139,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2149,7 +2149,7 @@
     "club": "st-johnstone",
     "band": 3,
     "percentileWorld": 42.2,
-    "balance": 40500,
+    "balance": 17000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2178,7 +2178,7 @@
     "club": "oxford-united",
     "band": 3,
     "percentileWorld": 41.4,
-    "balance": 37900,
+    "balance": 7600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2207,7 +2207,7 @@
     "club": "shrewsbury-town",
     "band": 3,
     "percentileWorld": 40.6,
-    "balance": 40700,
+    "balance": 8100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2236,7 +2236,7 @@
     "club": "grimsby-town",
     "band": 3,
     "percentileWorld": 39.8,
-    "balance": 40200,
+    "balance": 8000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2265,7 +2265,7 @@
     "club": "peterborough-united",
     "band": 3,
     "percentileWorld": 39.1,
-    "balance": 48500,
+    "balance": 9700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2294,7 +2294,7 @@
     "club": "colchester-united",
     "band": 3,
     "percentileWorld": 38.3,
-    "balance": 37900,
+    "balance": 9500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2323,7 +2323,7 @@
     "club": "luton-town",
     "band": 3,
     "percentileWorld": 37.5,
-    "balance": 40700,
+    "balance": 10200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2352,7 +2352,7 @@
     "club": "brighton-and-hove-albion",
     "band": 3,
     "percentileWorld": 36.7,
-    "balance": 46400,
+    "balance": 9300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2381,7 +2381,7 @@
     "club": "alloa-athletic",
     "band": 3,
     "percentileWorld": 35.9,
-    "balance": 35200,
+    "balance": 2600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2389,7 +2389,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 28300,
+    "wageBill": 14200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2400,8 +2400,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2410,7 +2410,7 @@
     "club": "arbroath",
     "band": 3,
     "percentileWorld": 35.2,
-    "balance": 43700,
+    "balance": 3200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2418,7 +2418,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 26100,
+    "wageBill": 13000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2429,8 +2429,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2439,7 +2439,7 @@
     "club": "st-mirren",
     "band": 3,
     "percentileWorld": 34.4,
-    "balance": 52000,
+    "balance": 21900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2468,7 +2468,7 @@
     "club": "cowdenbeath",
     "band": 3,
     "percentileWorld": 33.2,
-    "balance": 42400,
+    "balance": 3100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2476,7 +2476,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 26000,
+    "wageBill": 13000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2487,8 +2487,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2497,7 +2497,7 @@
     "club": "tranmere-rovers",
     "band": 3,
     "percentileWorld": 33.2,
-    "balance": 32000,
+    "balance": 8000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2526,7 +2526,7 @@
     "club": "torquay-united",
     "band": 3,
     "percentileWorld": 32.0,
-    "balance": 39200,
+    "balance": 9800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2555,7 +2555,7 @@
     "club": "bristol-rovers",
     "band": 3,
     "percentileWorld": 31.2,
-    "balance": 38700,
+    "balance": 7700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2584,7 +2584,7 @@
     "club": "swansea-town",
     "band": 3,
     "percentileWorld": 30.5,
-    "balance": 45200,
+    "balance": 9000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2613,7 +2613,7 @@
     "club": "montrose",
     "band": 3,
     "percentileWorld": 29.7,
-    "balance": 47900,
+    "balance": 3600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2621,7 +2621,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 25300,
+    "wageBill": 12600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2632,8 +2632,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2642,7 +2642,7 @@
     "club": "greenock-morton",
     "band": 3,
     "percentileWorld": 28.9,
-    "balance": 34300,
+    "balance": 14400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2671,7 +2671,7 @@
     "club": "afc-bournemouth",
     "band": 3,
     "percentileWorld": 28.1,
-    "balance": 37000,
+    "balance": 7400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2700,7 +2700,7 @@
     "club": "chester",
     "band": 3,
     "percentileWorld": 27.3,
-    "balance": 50000,
+    "balance": 12500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2729,7 +2729,7 @@
     "club": "watford",
     "band": 3,
     "percentileWorld": 26.6,
-    "balance": 46600,
+    "balance": 9300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2758,7 +2758,7 @@
     "club": "notts-county",
     "band": 3,
     "percentileWorld": 25.8,
-    "balance": 49400,
+    "balance": 12300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2787,7 +2787,7 @@
     "club": "queens-park",
     "band": 3,
     "percentileWorld": 25.0,
-    "balance": 46400,
+    "balance": 3400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2795,7 +2795,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 25200,
+    "wageBill": 12600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2806,8 +2806,8 @@
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 4320,
-      "maxWeeklyPence": 10800,
+      "minWeeklyPence": 2160,
+      "maxWeeklyPence": 5400,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2816,7 +2816,7 @@
     "club": "mansfield-town",
     "band": 4,
     "percentileWorld": 24.2,
-    "balance": 21200,
+    "balance": 4200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2845,7 +2845,7 @@
     "club": "clapton-orient",
     "band": 4,
     "percentileWorld": 23.4,
-    "balance": 19200,
+    "balance": 5000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2874,7 +2874,7 @@
     "club": "oldham-athletic",
     "band": 4,
     "percentileWorld": 22.7,
-    "balance": 15400,
+    "balance": 3100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2903,7 +2903,7 @@
     "club": "berwick-rangers",
     "band": 4,
     "percentileWorld": 21.9,
-    "balance": 22300,
+    "balance": 1600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2911,7 +2911,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 20000,
+    "wageBill": 10000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2922,8 +2922,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -2932,7 +2932,7 @@
     "club": "dumbarton",
     "band": 4,
     "percentileWorld": 21.1,
-    "balance": 26100,
+    "balance": 1800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2940,7 +2940,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 20400,
+    "wageBill": 10200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2951,8 +2951,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -2961,7 +2961,7 @@
     "club": "southend-united",
     "band": 4,
     "percentileWorld": 20.3,
-    "balance": 20500,
+    "balance": 4100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2990,7 +2990,7 @@
     "club": "barrow",
     "band": 4,
     "percentileWorld": 19.5,
-    "balance": 17400,
+    "balance": 4400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3019,7 +3019,7 @@
     "club": "southport-central",
     "band": 4,
     "percentileWorld": 18.8,
-    "balance": 16700,
+    "balance": 4200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3048,7 +3048,7 @@
     "club": "bradford-park-avenue",
     "band": 4,
     "percentileWorld": 18.0,
-    "balance": 24500,
+    "balance": 6100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3077,7 +3077,7 @@
     "club": "exeter-city",
     "band": 4,
     "percentileWorld": 17.2,
-    "balance": 18900,
+    "balance": 3800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3106,7 +3106,7 @@
     "club": "third-lanark",
     "band": 4,
     "percentileWorld": 16.4,
-    "balance": 19100,
+    "balance": 1300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3114,7 +3114,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 19900,
+    "wageBill": 9900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3125,8 +3125,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3135,7 +3135,7 @@
     "club": "brentford",
     "band": 4,
     "percentileWorld": 15.6,
-    "balance": 19800,
+    "balance": 4000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3164,7 +3164,7 @@
     "club": "newport-county",
     "band": 4,
     "percentileWorld": 14.8,
-    "balance": 17800,
+    "balance": 4500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3193,7 +3193,7 @@
     "club": "stockport-county",
     "band": 4,
     "percentileWorld": 14.1,
-    "balance": 19900,
+    "balance": 5000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3222,7 +3222,7 @@
     "club": "brechin-city",
     "band": 4,
     "percentileWorld": 13.3,
-    "balance": 20300,
+    "balance": 1500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3230,7 +3230,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 17800,
+    "wageBill": 8900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3241,8 +3241,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3251,7 +3251,7 @@
     "club": "stranraer-fc",
     "band": 4,
     "percentileWorld": 12.5,
-    "balance": 18900,
+    "balance": 1300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3259,7 +3259,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 19000,
+    "wageBill": 9500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3270,8 +3270,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3280,7 +3280,7 @@
     "club": "hamilton-academical",
     "band": 4,
     "percentileWorld": 11.7,
-    "balance": 16200,
+    "balance": 6800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3309,7 +3309,7 @@
     "club": "halifax-town",
     "band": 4,
     "percentileWorld": 10.9,
-    "balance": 22100,
+    "balance": 5500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3338,7 +3338,7 @@
     "club": "chesterfield-fc",
     "band": 4,
     "percentileWorld": 10.2,
-    "balance": 19200,
+    "balance": 4800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3367,7 +3367,7 @@
     "club": "burslem-port-vale",
     "band": 4,
     "percentileWorld": 9.4,
-    "balance": 22000,
+    "balance": 5500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3396,7 +3396,7 @@
     "club": "hartlepools-united",
     "band": 4,
     "percentileWorld": 8.6,
-    "balance": 26800,
+    "balance": 6700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3425,7 +3425,7 @@
     "club": "rochdale",
     "band": 4,
     "percentileWorld": 7.8,
-    "balance": 19500,
+    "balance": 4900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3454,7 +3454,7 @@
     "club": "crewe-alexandra",
     "band": 4,
     "percentileWorld": 7.0,
-    "balance": 15700,
+    "balance": 3900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3483,7 +3483,7 @@
     "club": "east-stirlingshire",
     "band": 4,
     "percentileWorld": 6.2,
-    "balance": 16200,
+    "balance": 1200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3491,7 +3491,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 16900,
+    "wageBill": 8400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3502,8 +3502,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3512,7 +3512,7 @@
     "club": "aldershot",
     "band": 4,
     "percentileWorld": 5.5,
-    "balance": 15700,
+    "balance": 3900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3541,7 +3541,7 @@
     "club": "barnsley",
     "band": 4,
     "percentileWorld": 4.7,
-    "balance": 16600,
+    "balance": 4200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3570,7 +3570,7 @@
     "club": "bradford-city",
     "band": 4,
     "percentileWorld": 3.9,
-    "balance": 20600,
+    "balance": 5200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3599,7 +3599,7 @@
     "club": "york-city",
     "band": 4,
     "percentileWorld": 3.1,
-    "balance": 26200,
+    "balance": 5200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3628,7 +3628,7 @@
     "club": "stenhousemuir",
     "band": 4,
     "percentileWorld": 2.3,
-    "balance": 18600,
+    "balance": 1300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3636,7 +3636,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 16600,
+    "wageBill": 8300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3647,8 +3647,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3657,7 +3657,7 @@
     "club": "wrexham",
     "band": 4,
     "percentileWorld": 1.6,
-    "balance": 16200,
+    "balance": 4100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3686,7 +3686,7 @@
     "club": "forfar-athletic",
     "band": 4,
     "percentileWorld": 0.8,
-    "balance": 18900,
+    "balance": 1400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3694,7 +3694,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 16300,
+    "wageBill": 8200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3705,8 +3705,8 @@
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 2880,
-      "maxWeeklyPence": 6000,
+      "minWeeklyPence": 1440,
+      "maxWeeklyPence": 3000,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3715,7 +3715,7 @@
     "club": "lincoln-city",
     "band": 4,
     "percentileWorld": 0.0,
-    "balance": 20000,
+    "balance": 5000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",

@@ -61,3 +61,87 @@ def test_earlier_season_output_unchanged(tmp_path):
     before = json.dumps(built["1893-94"], sort_keys=True)
     eb.build_1965()
     assert json.dumps(eb.build_all()["1893-94"], sort_keys=True) == before
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# START65-16: the generated 1965-66 money against the RP-31 anchors (Chester Report 1968; every anchor `unverified`).
+# Tolerance 25%. Per division: anchor | model before the re-band | model after.
+#   wage per player per year (anchor = 1964 all-players average earnings, NOT inflated to 1965-66; model = wage bill / 22):
+#     Eng D1 2,000 | 2,569 (+28%, out) | 2,158 (+8%)      Eng D2 1,560 | 1,727 (+11%) | unchanged
+#     Eng D3 1,386 | 1,267 (-9%)  | unchanged              Eng D4 1,203 | 959 (-20%) | unchanged
+#   balance (anchors are 1963-64..1965-66 sums and the accumulated position at 1966; the model balance is cash, never < 0):
+#     Eng D1 accumulated +1.7m | total 1.97m (+16%) | 1.92m (+13%)
+#     Eng D2/D3/D4 accumulated -140k/-260k/-518k, so no positive balance matches; set so the mean balance is at most a quarter of
+#       a year's income per club (D2 76k, D3 38k, D4 29k): 68.6k/44.7k/26.4k (90%/116%/92% of income, out) -> 17.8k/8.9k/6.6k
+#     Scot D1: no accumulated anchor; income 883k over 14 clubs = 63k a club; at most half of it: 68.2k (out) -> 28.6k
+#     Scot D2: receipts 179k over 15 clubs = 11.9k a club; at most a quarter: 39.1k (out) -> 2.9k
+#   Scotland wages: only an expense anchor (D2 expenses 275k / 15 = 18.3k a club, no wage split): wage bill at most 75% of it
+#     (Scot D2 24.6k, out -> 12.3k; Scot D1 has no expense figure, model 37.6k = 60% of its income, kept). Scottish pay "up to 5 pounds
+#     a week" is late 1960s and part-time: not used as a 1965 value.
+#   Gaps: the model has no gate income, so the attendance and admission anchors (27.2m, average gates, prices) are not checked;
+#     anchors dated 1966-67/1967 (pools, break-even gates) are context, not 1965-66 values.
+# ---------------------------------------------------------------------------------------------------------------------
+TOL = 0.25
+ANCH = eb.STAGING / "proposed" / eb.RP31
+
+
+def _anchors():
+    return json.loads(ANCH.read_text(encoding="utf-8"))["anchors"]
+
+
+def _num(s):
+    return float(s.replace(",", ""))
+
+
+def _pick(country, fact):
+    hit = [a for a in _anchors() if a["country"] == country and a["fact"] == fact]
+    assert len(hit) == 1, fact
+    return hit[0]["value"]
+
+
+def _by_league():
+    lg = {c["club"]: c["league"] for c in json.loads(
+        (eb.STAGING / "proposed" / "club_strength_1965-66.json").read_text(encoding="utf-8"))["clubs"]}
+    out = {}
+    for r in _live():
+        out.setdefault(lg[r["club"]], []).append(r)
+    return out
+
+
+def test_wage_per_player_within_tolerance_of_chester_earnings():
+    by = _by_league()
+    for d in (1, 2, 3, 4):
+        anchor = _num(_pick("England", f"average annual earnings, all League players, Division {d}"))
+        rows = by[f"England Division {d}"]
+        model = sum(r["wageBill"] for r in rows) / len(rows) / eb.PAID_SQUAD
+        assert abs(model / anchor - 1) <= TOL, (d, model, anchor)
+
+
+def _income_per_club(div, clubs):
+    v = _pick("England", f"Football League clubs gross profit/loss, Division {div}")
+    return _num(v.split("income ")[1].split(";")[0]) / 3 / clubs
+
+
+def test_balance_against_accumulated_position_and_income():
+    by = _by_league()
+    d1 = sum(r["balance"] for r in by["England Division 1"])
+    assert abs(d1 / 1_700_000 - 1) <= TOL, d1  # Div 1 accumulated surplus "nearly 1.7 million"
+    for d, clubs in ((2, 22), (3, 24), (4, 24)):  # accumulated positions are losses: the game balance is positive and small
+        rows = by[f"England Division {d}"]
+        assert sum(r["balance"] for r in rows) / len(rows) <= 0.25 * _income_per_club(d, clubs)
+
+
+def test_scotland_against_receipts_and_expenses():
+    by = _by_league()
+    d1 = by["Scotland Division 1"]
+    income = (638_000 + 84_000 + 161_000) / 14  # match+misc receipts, transfers, supporters' income over the anchor's 14 clubs
+    assert sum(r["balance"] for r in d1) / len(d1) <= 0.5 * income
+    d2 = by["Scotland Division 2"]
+    assert sum(r["balance"] for r in d2) / len(d2) <= 0.25 * 179_000 / 15
+    assert sum(r["wageBill"] for r in d2) / len(d2) <= 0.75 * 275_000 / 15
+
+
+def test_every_league_row_positive_and_build_is_deterministic():
+    for rows in _by_league().values():
+        assert all(r["balance"] > 0 and r["wageBill"] > 0 for r in rows)
+    assert json.dumps(_live(), sort_keys=True) == json.dumps(_live(), sort_keys=True)
