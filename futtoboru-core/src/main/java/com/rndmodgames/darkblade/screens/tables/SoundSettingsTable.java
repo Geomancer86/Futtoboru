@@ -18,7 +18,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  */
 public class SoundSettingsTable extends VisTable {
 
-	public static final float DEFAULT_MASTER_SOUND = 100f;
+	public static final float DEFAULT_MASTER_SOUND = com.rndmodgames.futtoboru.audio.AudioSettings.DEFAULT_MASTER; // SND-02: 70
 		
 	public SoundSettingsTable(Game game) {
 
