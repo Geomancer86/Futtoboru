@@ -435,6 +435,8 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   leg, second leg...: the days of the two-legged rounds' second legs). A `roundDays` date that is not a Saturday is a
   midweek round: the League keeps only that day free, its replay goes to the next free midweek, and a tie whose club
   has a League fixture that day moves to the next free midweek (`CupClashes`; the League fixture never moves).
+  **LC65-SF:** `tieDays` = extra first-leg days of a round's ties (a day that is not a `roundDays` entry belongs to the latest round
+  day before it; the round's ties take [round day, extra days...] in bracket order), with its own `legPairs` pair.
 - **Neutral grounds:** the cup rounds (`final`, `semi-final`, `quarter-final`, counted back from the final) played
   at a neutral ground, with the candidate grounds; the game draws one per tie when its clubs are known
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:

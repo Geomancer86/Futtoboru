@@ -1747,6 +1747,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: Matches by round BEFORE adding to clubs: " + matchesByRound);
         
+        com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator.applyTieDays(allMatches,
+                cupCalendar(cup, edition, currentDate)); // LC65-SF
         com.rndmodgames.futtoboru.engine.cup.CupClashes.resolve(currentGame, allMatches); // START65-11: a League day gives way
 
         MessageManager messageManager = game.getGameEngine().getMessageManager();

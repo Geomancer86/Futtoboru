@@ -681,8 +681,13 @@
         "legPairs": [
           "12-01",
           "12-15",
+          "12-20",
+          "02-02",
           "03-09",
           "03-23"
+        ],
+        "tieDays": [
+          "12-20"
         ],
         "final": {
           "onOrBefore": "03-23",
@@ -695,7 +700,7 @@
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
           "docs/data/staging/proposed/calendar_anchors_RP-37.json"
         ],
-        "notes": "START65-11 (RP-37): midweek rounds on the printed main dates: R2 22 Sep, R3 13 Oct, R4 3 Nov, R5 17 Nov (medium), semi-final first legs 1 Dec, second legs 15 Dec, final legs 9 and 23 Mar 1966 (high). R1 PLACEHOLDER: the page prints 1 Sep, the staged CSV 6-8 Sep (sources disagree, low); the earlier, Wed 1 Sep, is used (the second semi-final's real 20 Dec / 2 Feb legs are not modelled: both semi-finals play on the one pair of days). `legPairs` = first leg, second leg of each two-legged round. A replay goes to the next free midweek; the League keeps every one of these days free (D17: the dates are the rule, never the real fixture list)."
+        "notes": "START65-11 (RP-37): midweek rounds on the printed main dates: R2 22 Sep, R3 13 Oct, R4 3 Nov, R5 17 Nov (medium), semi-final first legs 1 Dec, second legs 15 Dec, final legs 9 and 23 Mar 1966 (high). R1 PLACEHOLDER: the page prints 1 Sep, the staged CSV 6-8 Sep (sources disagree, low); the earlier, Wed 1 Sep, is used (LC65-SF: the semi-final round is split over two pairs of days, `tieDays` 20 Dec for its second tie: first semi-final legs 1 and 15 Dec, second semi-final legs 20 Dec and 2 Feb, RP-37 league_cup_SF_legs, high). `legPairs` = first leg, second leg of each two-legged round. A replay goes to the next free midweek; the League keeps every one of these days free (D17: the dates are the rule, never the real fixture list)."
       },
       {
         "competition": "fa-charity-shield",
