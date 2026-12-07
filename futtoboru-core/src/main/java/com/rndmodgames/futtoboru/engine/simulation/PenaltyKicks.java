@@ -76,15 +76,21 @@ public final class PenaltyKicks {
 
     /** True when the laws of the game on {@code date} have the penalty kick (false for a null date: 1888-89). */
     public static boolean inForce(LocalDate date, String competition) {
+        return inForce(date, competition, null);
+    }
+
+    /** POL-01: as {@link #inForce(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static boolean inForce(LocalDate date, String competition, String homeCountry) {
         if (date == null) {
             return false;
         }
-        return EraRules.at(date, competition).getBoolean("rules.penaltyKick");
+        return EraRules.matchAt(date, competition, homeCountry).getBoolean("rules.penaltyKick");
     }
 
     /** True when the fixture is played under laws with the penalty kick. */
     public static boolean inForce(MatchFixture fixture) {
-        return fixture.kickOff() != null && inForce(fixture.kickOff().toLocalDate(), fixture.competition());
+        return fixture.kickOff() != null
+                && inForce(fixture.kickOff().toLocalDate(), fixture.competition(), EraRules.countryOf(fixture.home()));
     }
 
     /**
@@ -93,10 +99,15 @@ public final class PenaltyKicks {
      * nothing here: a kick is one draw with no rebound, which is already the 1892 law.
      */
     public static double awardPerHalf(LocalDate date, String competition) {
+        return awardPerHalf(date, competition, null);
+    }
+
+    /** POL-01: as {@link #awardPerHalf(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static double awardPerHalf(LocalDate date, String competition, String homeCountry) {
         if (date == null) {
             return AWARD_PER_HALF;
         }
-        return awardPerHalf(EraRules.at(date, competition));
+        return awardPerHalf(EraRules.matchAt(date, competition, homeCountry));
     }
 
     /** As {@link #awardPerHalf(LocalDate, String)} for one resolved day of the era data. */
@@ -108,7 +119,7 @@ public final class PenaltyKicks {
     /** As {@link #awardPerHalf(LocalDate, String)} for the fixture's day. */
     public static double awardPerHalf(MatchFixture fixture) {
         return awardPerHalf(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null,
-                fixture.competition());
+                fixture.competition(), EraRules.countryOf(fixture.home()));
     }
 
     /** A man's skill from the spot: penalty kicks first, his nerve (concentration) a little. */
