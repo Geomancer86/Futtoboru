@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) / MGR65-DESK (D78: manager-voiced first week, finances line, staff overview) (WS lanes) | WORKSTATION | `ws/CAL65-FIX`, `ws/MGR65-DESK` | 2026-12-07 |
+| CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | CONT-16a (Copa Libertadores 1966 for the Argentine career: groups, semi groups, final; Boca/River enter Feb 1966; AI too) (WS lane) | WORKSTATION | `ws/CONT-16a` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
 | RG-14 (P5 youth: Boy record + save list + Door 14-16, on Q-P5 defaults) (research PM slot) | WORKSTATION | `ws/RG-14` | 2026-12-07 |
