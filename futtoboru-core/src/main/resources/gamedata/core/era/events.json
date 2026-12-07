@@ -3304,8 +3304,8 @@
     "id": "sfl-1971-goal-difference",
     "kind": "rule",
     "authority": "press",
-    "announced": "1974-08-10",
-    "effective": "1974-08-10",
+    "announced": "1976-08-14",
+    "effective": "1976-08-14",
     "dateCertainty": "season",
     "scope": {
       "countries": [
@@ -3334,7 +3334,7 @@
       "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_Division_One",
       "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_One"
     ],
-    "notes": "ER66-06, corrected by RP-SCO72 (docs/data/staging/RESEARCH_RP_SCO72.md): the Scottish League parts clubs level on points by goal average through 1973-74 and by goal difference from a PLACEHOLDER date, the start of 1974-75 (D30). Evidence: the printed 1973-74 Division Two table (en Wikipedia) has Berwick Rangers (53-35, GD +18) above Raith Rovers (69-48, GD +21) on 45 points, which only goal average explains; the 1970-71 Division One table likewise has Airdrieonians (average 0.923, GD -5) above Motherwell (0.915, GD -4). The first goal-difference season is pending RP-SCO72b (1974-77 check); londonhearts 'introduced in 1972' is unconfirmed. The event id keeps its old 1971 name (ids are stable, DATA_MODEL). Both divisions take it (Division Two follows the First)."
+    "notes": "goal average through at least 1975-76 (1973-74 D2 Berwick/Raith; 1975-76 First Division Falkirk/Airdrie, Wikipedia + RSSSF agree); first goal-difference season unknown (1976-77 onward undecided); outside the 1966-72 era"
   },
   {
     "id": "ifab-1993-technical-area",
