@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| RG-14 (P5 youth: Boy record + save list + Door 14-16, on Q-P5 defaults) (research PM slot) | WORKSTATION | `ws/RG-14` | 2026-12-07 |
 | ARG-PLAY-8 (ARG-PRE: Argentina pre-league beginnings start, D71) (research PM slot) | WORKSTATION | `ws/ARG-PLAY-8` | 2026-12-07 |
 | RG-11 / RG-12 / RG-13 (regen lane, D75) (research PM slots) | WORKSTATION | `ws/RG-11`, `ws/RG-12`, `ws/RG-13` | 2026-12-07 |
 | FOLD65 (research fold RP-17d/e, 07c, 13/13b, 40, DATES-c2/c3 + REBUILD65b chairmen) (research PM slot) | WORKSTATION | `ws/FOLD65` | 2026-12-07 |
