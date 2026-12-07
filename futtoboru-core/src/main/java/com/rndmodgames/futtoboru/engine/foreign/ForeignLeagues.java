@@ -200,6 +200,15 @@ public final class ForeignLeagues {
                 return false;
             }
         }
+        // ARG65-05: a career that builds the league itself (its competition is in the game, its founding script
+        // not yet run on day one) is not shown the digest of the same league: one source per league
+        if (game.getAllLeagues() != null) {
+            for (com.rndmodgames.futtoboru.data.Competition c : game.getAllLeagues()) {
+                if (c != null && league.equals(c.getDataId())) {
+                    return false;
+                }
+            }
+        }
         return LeagueDepth.of(league, seasonOn(league, game.getGameDate().toLocalDate())) == LeagueDepth.DIGEST;
     }
 
