@@ -94,9 +94,50 @@ public final class CareerCarryOver {
     private CareerCarryOver() {
     }
 
-    /** What the carry-over did (for the New Game screen's summary and the tests). */
+    /**
+     * What the carry-over did (for the New Game screen's summary and the tests). {@code seasonEndSignings}: the men
+     * (their ids in the new world) the committee engaged for the club while it finished the save's season (the
+     * rollover fills a squad left short, BUG-12): carried as the club's men, like the save's own.
+     */
     public record Result(SaveGame game, Club club, Map<Long, Long> remapped, List<Long> takenFromAi,
-            List<Long> releasedToFreeAgents, List<Long> generatedForAi, int editionsCarried) {
+            List<Long> releasedToFreeAgents, List<Long> generatedForAi, int editionsCarried,
+            List<Long> seasonEndSignings) {
+
+        public Result(SaveGame game, Club club, Map<Long, Long> remapped, List<Long> takenFromAi,
+                List<Long> releasedToFreeAgents, List<Long> generatedForAi, int editionsCarried) {
+            this(game, club, remapped, takenFromAi, releasedToFreeAgents, generatedForAi, editionsCarried, List.of());
+        }
+
+        /** This result with the men the committee engaged while it finished the save's season */
+        public Result withSeasonEndSignings(List<Long> signed) {
+            return new Result(game, club, remapped, takenFromAi, releasedToFreeAgents, generatedForAi,
+                    editionsCarried, List.copyOf(signed));
+        }
+    }
+
+    /**
+     * FIX-CARRYOVER: the club's men in {@code club} whose person is not one of {@code before} (the club's men before
+     * the committee finished the season), by their id in {@code club}'s world, in squad order.
+     */
+    public static List<Long> joinedSince(Set<Person> before, Club club) {
+        List<Long> out = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getPerson() != null && !before.contains(p.getPerson())) {
+                out.add(p.getPerson().getId());
+            }
+        }
+        return out;
+    }
+
+    /** The persons of {@code club}'s men, by identity (the carry-over moves these very objects) */
+    public static Set<Person> menOf(Club club) {
+        Set<Person> out = java.util.Collections.newSetFromMap(new IdentityHashMap<>());
+        for (Player p : club.getPlayers()) {
+            if (p != null && p.getPerson() != null) {
+                out.add(p.getPerson());
+            }
+        }
+        return out;
     }
 
     // ------------------------------------------------------------------------------------------------ the whole path
@@ -107,10 +148,13 @@ public final class CareerCarryOver {
      * is left bound to the save; the caller binds the returned game (as New Game does).
      */
     public static Result carryOver(Futtoboru app, SaveGame played, SaveGame fresh) {
+        Club mine = played.getCurrentClub();
+        Set<Person> before = mine != null ? menOf(mine) : Set.of();
         if (needsSeasonEnd(played, fresh)) {
             finishSeason(app, played);
         }
-        return transplant(played, fresh);
+        Result result = transplant(played, fresh);
+        return mine != null ? result.withSeasonEndSignings(joinedSince(before, result.club())) : result;
     }
 
     /**
