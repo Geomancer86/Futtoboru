@@ -3349,10 +3349,14 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties", "field"}
+                      "notes", "calendar", "ties", "field", "rules"}
 # CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries
 CONTINENTAL_FIELD_FIELDS = {"from", "confidence", "placeholderName", "rating", "slots", "notes", "sources"}
 CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
+# CONT-12 (D76 Q5): a competition's own dated match rules; the era parameters a block may set and their values
+CONTINENTAL_RULE_FIELDS = {"from", "set", "confidence", "sources", "notes"}
+CONTINENTAL_RULE_PARAMS = {"rules.maxSubstitutes": "count", "rules.substitutesNamed": "count",
+                           "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY")}
 # CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
 CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
@@ -3420,6 +3424,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_value(data["ties"], "list:tie_block", f"{where}.ties", rep, refs)
     if "field" in data:
         check_continental_field(data["field"], f"{where}.field", rep, refs)
+    if "rules" in data:  # CONT-12: the competition's own dated match rules
+        check_continental_rules(data["rules"], first_start, f"{where}.rules", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3545,6 +3551,50 @@ def check_continental_entries(entries, where: str, rep: Report, refs: list):
             refs.append(("country", e["country"], f"{w}.country"))
         if "rating" in e and not isinstance(e["rating"], (int, float)):
             rep.error(f"{w}.rating", "expected a number")
+
+
+def check_continental_rules(blocks, first_start, where: str, rep: Report):
+    """CONT-12: dated rule blocks: `from` a season key not before the competition's first and ascending, `set` a
+    non-empty object of the allowed era parameters (counts >= 0, a substitute reason word), a confidence, and a
+    source unless placeholder."""
+    if not isinstance(blocks, list):
+        rep.error(where, "expected a list of rule blocks")
+        return
+    last = None
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in CONTINENTAL_RULE_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        start = season_start(b.get("from"))
+        if start is None:
+            rep.error(f"{w}.from", "expected a season key")
+        else:
+            if first_start is not None and start < first_start:
+                rep.error(f"{w}.from", "before the competition's first season")
+            if last is not None and start <= last:
+                rep.error(f"{w}.from", "rule blocks must be in ascending season order")
+            last = start
+        st = b.get("set")
+        if not isinstance(st, dict) or not st:
+            rep.error(f"{w}.set", "expected a non-empty object of era parameters")
+        else:
+            for param, val in st.items():
+                kind = CONTINENTAL_RULE_PARAMS.get(param)
+                if kind is None:
+                    rep.error(f"{w}.set.{param}", f"not a competition rule (one of {sorted(CONTINENTAL_RULE_PARAMS)})")
+                elif kind == "count":
+                    if not isinstance(val, int) or isinstance(val, bool) or val < 0:
+                        rep.error(f"{w}.set.{param}", "expected a whole number >= 0")
+                elif val not in kind:
+                    rep.error(f"{w}.set.{param}", f"expected one of {list(kind)}")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
 
 
 def check_continental_calendar(cal, where: str, rep: Report):

@@ -70,11 +70,14 @@ public final class ContinentalCompetitions {
      * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
      * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}. CONT-09:
      * {@code ties} the dated tie blocks ({@code TieRules} shape: legs, aggregate, away goals, play-off, coin), or null.
+     * CONT-12: {@code rules} the dated match-rule blocks ({@code from} a season key, {@code set} era parameter values
+     * that hold in this competition whatever the clubs' countries allow, e.g. no substitutes in UEFA cups 1965-66);
+     * empty when none ({@code engine/era/CompetitionRules}).
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
             ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
-            JsonValue ties, List<Field> fields) {
+            JsonValue ties, List<Field> fields, List<RuleBlock> rules) {
 
         /** CONT-11: the field block of the edition starting in {@code startYear} (the latest one from before), or null. */
         public Field field(int startYear) {
@@ -96,6 +99,13 @@ public final class ContinentalCompetitions {
             }
             return null;
         }
+    }
+
+    /**
+     * CONT-12: one dated rule block: from season {@code from} (the competition's own key) the era parameters of
+     * {@code set} hold in the competition's matches (numbers as Double, words as String, true/false as Boolean).
+     */
+    public record RuleBlock(String from, int fromStart, Map<String, Object> set, String confidence) {
     }
 
     public static final ContinentalCompetitions EMPTY = new ContinentalCompetitions(Map.of());
@@ -155,7 +165,7 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
                 Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
-                v.get("ties"), fields(v.get("field")));
+                v.get("ties"), fields(v.get("field")), rules(v.get("rules")));
     }
 
     /** CONT-11: an edition's staged entrants: each a club name (string) or {@code {club, country, rating}}. */
@@ -183,6 +193,23 @@ public final class ContinentalCompetitions {
             }
             out.add(new Field(f.getString("from"), Collections.unmodifiableList(slots),
                     f.getString("placeholderName", "{0}"), f.getFloat("rating", 1500f), f.getString("confidence", null)));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** CONT-12: the {@code rules} blocks in file order (empty when the file has none). */
+    private static List<RuleBlock> rules(JsonValue list) {
+        List<RuleBlock> out = new ArrayList<>();
+        for (JsonValue b = list == null ? null : list.child; b != null; b = b.next) {
+            Map<String, Object> set = new LinkedHashMap<>();
+            JsonValue s = b.get("set");
+            for (JsonValue p = s == null ? null : s.child; p != null; p = p.next) {
+                set.put(p.name, p.isNumber() ? (Object) p.asDouble() : p.isBoolean() ? (Object) p.asBoolean()
+                        : p.asString());
+            }
+            String from = b.getString("from");
+            out.add(new RuleBlock(from, ContinentalSeasonKeys.startYear(from), Collections.unmodifiableMap(set),
+                    b.getString("confidence", null)));
         }
         return Collections.unmodifiableList(out);
     }

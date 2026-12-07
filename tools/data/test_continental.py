@@ -191,3 +191,26 @@ def test_field_and_entries_cont11():
                  ".field[0].extra", "slots[1].country", "slots[1].seed", "entries[2]", "entries[3].pot"):
         assert any(part in e for e in errs), part
     assert ("country", "france", "core/continental/x.json.editions[0].entries[1].country") in refs
+
+
+def test_rule_blocks_cont12():
+    """CONT-12: a UEFA cup's own dated match rules: no substitutes through 1965-66; blocks checked by validate.py."""
+    for name in ("european-cup", "cup-winners-cup"):
+        rec = shipped(f"continental/{name}.json")
+        first = rec["rules"][0]
+        assert first["set"]["rules.maxSubstitutes"] == 0 and first["set"]["rules.substituteReason"] == "NONE"
+        assert errors(rec, name)[0] == []
+    rec = copy.deepcopy(EC)
+    rec["rules"] = [{"from": "1950-51", "set": {"rules.maxSubstitutes": -1}, "confidence": "placeholder", "sources": []},
+                    {"from": "1960-61", "set": {"rules.substituteReason": "SOMETIMES", "kit.colour": 1},
+                     "confidence": "high", "sources": []},
+                    {"from": "1958-59", "set": {}, "confidence": "placeholder", "sources": [], "bogus": 1}]
+    errs, _ = errors(rec)
+    assert any("rules[0].from" in e and "first season" in e for e in errs)
+    assert any("rules[0].set.rules.maxSubstitutes" in e for e in errs)
+    assert any("rules[1].set.rules.substituteReason" in e for e in errs)
+    assert any("rules[1].set.kit.colour" in e for e in errs)
+    assert any("rules[1].sources" in e for e in errs)
+    assert any("rules[2].from" in e and "ascending" in e for e in errs)
+    assert any("rules[2].set" in e for e in errs)
+    assert any("rules[2].bogus" in e for e in errs)

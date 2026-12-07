@@ -302,6 +302,9 @@ public final class MatchWatchView {
         this.homeClub = session.prepared().homeClub();
         this.awayClub = session.prepared().awayClub();
         this.managerSide = game.getCurrentGame().getCurrentClub() == awayClub ? Team.AWAY : Team.HOME;
+        // CONT-12: the competition's own why when its rules allow no substitute (a UEFA cup tie of 1965-66)
+        this.competitionSubWhy = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(match,
+                game.getCurrentGame());
         MatchFixture fixture = session.prepared().fixture();
         this.orderSeason = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
                 fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
@@ -1003,11 +1006,19 @@ public final class MatchWatchView {
         int team = managerSide.ordinal();
         SubstituteMenu.State st = SubstituteMenu.of(live, managerSide,
                 slot -> surnameOf.apply(MatchEvent.ref(team, slot)), this::benchName);
+        st = SubstituteMenu.competition(st, competitionSubWhy()); // CONT-12: greyed with the competition's why
         if (pendingSub != null && !st.off().stream().anyMatch(m -> m.index() == pendingSub.subSlot())) {
             pendingSub = null; // the man named has left the field
         }
         subPanel.refresh(st, pendingSub != null ? "watch_sub_waiting" : null);
     }
+
+    /** CONT-12: the competition's why line when its own rules allow no substitute, else null. */
+    private String competitionSubWhy() {
+        return competitionSubWhy;
+    }
+
+    private final String competitionSubWhy;
 
     /** TAC65-09: the surname of the manager's bench man at {@code place} (the frozen sheet's bench order). */
     private String benchName(int place) {

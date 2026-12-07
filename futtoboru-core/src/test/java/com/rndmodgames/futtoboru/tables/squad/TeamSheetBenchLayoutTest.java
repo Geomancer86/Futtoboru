@@ -121,6 +121,45 @@ class TeamSheetBenchLayoutTest extends BaseTest {
     }
 
     @Test
+    void aEuropeanTieSaysItsCompetitionAllowsNoSubstitute() {
+        // CONT-12: the next match is a 1965-66 European Cup tie: no bench slots, the competition's why in their place
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        TeamSheet sheet = TeamSheets.standing(club);
+        com.rndmodgames.futtoboru.data.Competition cup = new com.rndmodgames.futtoboru.data.Competition();
+        cup.setId(990_001L);
+        cup.setDataId("european-cup");
+        cup.setName("European Champion Clubs' Cup");
+        cup.setCompetitionType(com.rndmodgames.futtoboru.data.Competition.COMPETITION_CUP);
+        cup.setKind(com.rndmodgames.futtoboru.data.CompetitionKind.CONTINENTAL);
+        game.getAllCups().add(cup);
+        Stage stage = stage();
+        try {
+            TeamSheetEditor editor = new TeamSheetEditor();
+            editor.setFillParent(true);
+            stage.addActor(editor);
+            editor.setLawsDate(LocalDate.of(1965, 10, 20));
+            editor.setGame(game);
+            com.rndmodgames.futtoboru.data.Match tie = new com.rndmodgames.futtoboru.data.Match();
+            tie.setCompetitionId(cup.getId());
+            tie.setMatchDateTime(java.time.LocalDateTime.of(1965, 10, 20, 19, 30));
+            editor.setBenchMatch(tie);
+            editor.show(club, sheet, true, null);
+            validate(stage.getRoot());
+            assertEquals(0, editor.benchSize(), "no substitute in the tie");
+            assertNull(stage.getRoot().findActor(BenchSlots.TABLE_NAME));
+            com.kotcrab.vis.ui.widget.VisLabel why = stage.getRoot().findActor(TeamSheetEditor.BENCH_RULE_NAME);
+            assertNotNull(why, "the competition's why where the bench would be");
+            assertTrue(String.valueOf(why.getText()).contains("European Champion Clubs' Cup"), "" + why.getText());
+            inWindow(why);
+        } finally {
+            game.getAllCups().remove(cup);
+            stage.dispose();
+        }
+    }
+
+    @Test
     void benchSlotsShowOnlyWhenTheEraNamesSubstitutes() {
         application.setSeed(1888L);
         SaveGame game = NewGameFixture.newGame(application);

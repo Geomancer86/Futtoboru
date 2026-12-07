@@ -55,6 +55,9 @@
       ]
     }
   ],
+  "rules": [
+    {"from": "1960-61", "set": {"rules.maxSubstitutes": 0, "rules.substitutesNamed": 0, "rules.substituteReason": "NONE"}, "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Substitute_(association_football)"], "notes": "CONT-12 (D76 Q5, D30): no substitute in UEFA club ties through 1965-66, whatever the clubs' own leagues allow (the Football League's injury substitute of 1965-66 does not reach a European tie). The season UEFA first allowed one is not sourced here: a later block when it is (CONT-R)."}
+  ],
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",
