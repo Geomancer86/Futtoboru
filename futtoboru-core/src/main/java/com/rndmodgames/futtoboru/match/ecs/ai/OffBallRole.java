@@ -357,7 +357,20 @@ final class OffBallRole {
         int s = tc.attackSign;
         double bxT = s * ballX;
         double byT = s * ballY;
-        double baseX = -hl + Math.min(sl.depth(), 1) * hl;
+        double depth = sl.depth();
+        double lateral = sl.lateral();
+        boolean overlap = false;
+        Shape.Anchors anchors = tc.anchors();
+        if (anchors != null) {
+            // TAC65-05: a 1958-70 shape: the slot's own spot in this phase, from its duty
+            Shape.Phase phase = c.phaseOf(i) == com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase.LOST_BALL.ordinal()
+                    ? Shape.Phase.TRANSITION : (attacking ? Shape.Phase.ATTACK : Shape.Phase.DEFEND);
+            depth = anchors.depth(slot, sl, phase);
+            lateral = anchors.lateral(slot, sl, phase);
+            Shape.Duty duty = anchors.duty(slot);
+            overlap = attacking && duty != null && duty.overlaps();
+        }
+        double baseX = -hl + Math.min(depth, 1) * hl;
         Position.Line line = sl.position().getLine();
         TacticKnobs tk = c.tacticOf(c.side[i]);
         boolean centreHalf = line == Position.Line.HALF && Math.abs(sl.lateral()) < CENTRE_LATERAL;
@@ -422,7 +435,7 @@ final class OffBallRole {
                 break;
             case BACK:
                 lo = -hl + 5;
-                hi = attacking ? 12 : 0;
+                hi = overlap ? hl - 22 : (attacking ? 12 : 0); // TAC65-05: an overlapping full back goes up as a half
                 break;
             case HALF:
                 lo = -hl + 9;
@@ -448,7 +461,7 @@ final class OffBallRole {
         if (thirdBack && line == Position.Line.BACK && !stopper) {
             spread *= 1 + THIRD_BACK_WIDEN; // ERA-25: with a third back the full backs go out to the wingers
         }
-        double y = sl.lateral() * hw * spread + k[BrainProfiles.K_LATERAL] * byT + confusedDy;
+        double y = lateral * hw * spread + k[BrainProfiles.K_LATERAL] * byT + confusedDy;
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;
         c.ay = s * y;

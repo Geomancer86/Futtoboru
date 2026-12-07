@@ -71,7 +71,7 @@ public final class CandidateListData {
             case PICK -> Comparator.comparingDouble(Item::score);
             case NAME -> byName;
             case AGE -> Comparator.comparingInt(Item::age);
-            case POSITION -> Comparator.comparingInt(i -> i.position() == null ? 99 : i.position().ordinal());
+            case POSITION -> Comparator.comparingInt(i -> i.position() == null ? 99 : i.position().displayOrder());
             case TRAINER -> Comparator.comparingInt(Item::trainerLevel);
             // descending puts the man who costs least (amateur) first
             case COMMITTEE -> Comparator.comparingInt((Item<T> i) -> -i.committeeRank());

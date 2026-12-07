@@ -245,12 +245,14 @@ class MatchEngineContractTests {
             sheet.reshape(shape);
             sheet.setStyle(ClubStyle.COMBINATION);
             EcsMatchEngineAdapter.Eleven xi = EcsMatchEngineAdapter.Eleven.of(sheet, f.home(), f);
-            // ERA-25: an 1888 fixture plays the W-M (from 1926-27) as the 2-3-5, the same men in the same places
-            assertEquals(shape == TeamShape.W_M ? TeamShape.TWO_THREE_FIVE.label() : shape.label(),
-                    xi.sheet.shape().label());
+            // ERA-25: an 1888 fixture plays the W-M (from 1926-27) as the 2-3-5, the same men in the same places;
+            // TAC65-03/05: the 1958-70 shapes too (their ECS anchors only from their season), the men in the 2-3-5's
+            boolean early = shape == TeamShape.W_M || shape.modern();
+            TeamShape played = early ? TeamShape.TWO_THREE_FIVE : shape;
+            assertEquals(played.label(), xi.sheet.shape().label());
             assertEquals(TeamStyle.COMBINATION, xi.style);
             for (int s = 0; s < TeamShape.SLOTS; s++) {
-                assertEquals(shape.slot(s), xi.sheet.players().get(s).position(), shape + " slot " + s);
+                assertEquals(played.slot(s), xi.sheet.players().get(s).position(), shape + " slot " + s);
                 Long playerId = sheet.getPlayerId(s);
                 Long expected = null;
                 for (Player p : f.home().getPlayers()) {
