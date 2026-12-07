@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| RG-4 (regen profile extraction, D75 standing regen lane; research slot reassigned while 1965 research sits at the Wikipedia ceiling) (research PM slot) | WORKSTATION | `ws/RG-4` | 2026-12-07 |
 | FIX-CARRYOVER (develop red: CarryOverFlowTest 1889 carry-on 'only the save's men', D31, Opus) (research PM slot) | WORKSTATION | `ws/FIX-CARRYOVER` | 2026-12-07 |
 | FIX-SETTINGS-960 (Settings 8 px sideways scroll at 960x540, root fix) (research PM slot) | WORKSTATION | `ws/FIX-SETTINGS-960` | 2026-12-07 |
 | TAC65-12 (CAL-65 advisory report) / PEN-WHISTLE (penalty award whistle, ECS) (research PM slots) | WORKSTATION | `ws/TAC65-12`, `ws/PEN-WHISTLE` | 2026-12-07 |
