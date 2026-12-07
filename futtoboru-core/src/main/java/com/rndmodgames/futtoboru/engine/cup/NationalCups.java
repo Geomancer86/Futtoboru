@@ -122,7 +122,12 @@ public final class NationalCups {
                 }
             }
         }
-        return ownCalendar(cup) ? calendarOf(cup, date) : SeasonCalendar.forCupDate(date);
+        if (ownCalendar(cup)) {
+            return calendarOf(cup, date);
+        }
+        // START65-11: a cup listed in England's calendar after the FA Cup (the League Cup) reads its own rules
+        return cup != null && cup.getDataId() != null ? SeasonCalendar.forCupDate(date).withCup(cup.getDataId())
+                : SeasonCalendar.forCupDate(date);
     }
 
     /** The season label of a start year for the cup ("1890-91") */

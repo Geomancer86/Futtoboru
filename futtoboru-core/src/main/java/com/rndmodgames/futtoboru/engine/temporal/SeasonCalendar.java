@@ -271,6 +271,38 @@ public final class SeasonCalendar {
         return dates;
     }
 
+    /** START65-11: the match days of the cup's groups stage (the Scottish League Cup's sections), earliest first */
+    public List<LocalDate> cupGroupDays() {
+        List<LocalDate> out = new ArrayList<>();
+        for (MonthDay day : cup.groupDays) {
+            out.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
+        }
+        Collections.sort(out);
+        return out;
+    }
+
+    /** START65-11: first-leg day to second-leg day of the cup's two-legged rounds (SF and final; supplementary and QF) */
+    public java.util.Map<LocalDate, LocalDate> cupSecondLegs() {
+        java.util.Map<LocalDate, LocalDate> out = new java.util.LinkedHashMap<>();
+        for (int i = 0; i + 1 < cup.legPairs.size(); i += 2) {
+            MonthDay first = cup.legPairs.get(i);
+            MonthDay second = cup.legPairs.get(i + 1);
+            out.put(first.atYear(rules.yearIn(first.getMonth(), startYear)),
+                    second.atYear(rules.yearIn(second.getMonth(), startYear)));
+        }
+        return out;
+    }
+
+    /** START65-11: the second leg's day of a tie whose first leg is on {@code firstLeg}, or null */
+    public LocalDate secondLegOf(LocalDate firstLeg) {
+        return cupSecondLegs().get(firstLeg);
+    }
+
+    /** START65-11: true when the cup's rounds are dated on days of its own, a round played on a weekday other than Saturday */
+    public boolean midweekRound(LocalDate day) {
+        return cupSaturdays().contains(day) && day.getDayOfWeek() != DayOfWeek.SATURDAY;
+    }
+
     /** Midweek dates of the rounds before the proper window, earliest first (Wednesdays, two weeks apart) */
     List<LocalDate> earlyCupWednesdays(int count) {
         List<LocalDate> dates = new ArrayList<>();
@@ -373,10 +405,15 @@ public final class SeasonCalendar {
             blocked.addAll(c.cupSaturdays());
             blocked.addAll(c.earlyCupWednesdays(c.cup.maxEarlyRounds));
             for (LocalDate saturday : c.cupSaturdays()) {
+                if (saturday.getDayOfWeek() != DayOfWeek.SATURDAY) {
+                    continue; // START65-11: a midweek round keeps its own day (its replays go to the next free midweek)
+                }
                 for (int d = 2; d <= 5; d++) { // Monday to Thursday after the tie
                     blocked.add(saturday.plusDays(d));
                 }
             }
+            blocked.addAll(c.cupGroupDays());
+            blocked.addAll(c.cupSecondLegs().values());
         }
         for (MonthDay day : rules.noLeagueOn) {
             blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
@@ -476,9 +513,18 @@ public final class SeasonCalendar {
      * never on or after {@code before} (the next round, may be null) nor before {@code today}.
      */
     public static LocalDateTime replayDate(SaveGame game, Match tie, LocalDate today, LocalDate before) {
+        return replayDate(game, tie, today, before, false);
+    }
+
+    /**
+     * START65-11: as above; a {@code midweek} tie (a League Cup round) is replayed on the next free midweek day: the
+     * same weekday a week later, else the day before or after it, else two weeks on.
+     */
+    public static LocalDateTime replayDate(SaveGame game, Match tie, LocalDate today, LocalDate before,
+            boolean midweek) {
         LocalDate tieDay = tie.getMatchDateTime() != null ? tie.getMatchDateTime().toLocalDate() : today;
         LocalDate base = tieDay.isBefore(today) ? today : tieDay;
-        int[] offsets = { 7, 4, 5, 3, 2, 6 };
+        int[] offsets = midweek ? new int[] { 7, 6, 8, 13, 14, 15 } : new int[] { 7, 4, 5, 3, 2, 6 };
         for (int offset : offsets) {
             LocalDate d = base.plusDays(offset);
             if (before != null && !d.isBefore(before)) {

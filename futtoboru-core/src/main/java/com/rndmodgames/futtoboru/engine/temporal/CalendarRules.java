@@ -71,6 +71,10 @@ public final class CalendarRules {
         final int maxEarlyRounds;
         /** START65-10: the proper rounds' own days (month-days, earliest first); empty = fortnightly back from the final */
         final List<MonthDay> roundDays;
+        /** START65-11: a groups stage's match days (the Scottish League Cup's sections), earliest first */
+        final List<MonthDay> groupDays;
+        /** START65-11: first leg, second leg, first leg, second leg...: the two-legged rounds' own second-leg days */
+        final List<MonthDay> legPairs;
 
         Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
                 DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
@@ -82,6 +86,15 @@ public final class CalendarRules {
         Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
                 DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
                 int maxEarlyRounds, List<MonthDay> roundDays) {
+            this(competition, opens, firstDraw, openDraw, drawDaysAfterRound, finalDay, properFrom, daysBetweenRounds,
+                    earlyRoundsOn, maxEarlyRounds, roundDays, List.of(), List.of());
+        }
+
+        Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
+                DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
+                int maxEarlyRounds, List<MonthDay> roundDays, List<MonthDay> groupDays, List<MonthDay> legPairs) {
+            this.groupDays = List.copyOf(groupDays);
+            this.legPairs = List.copyOf(legPairs);
             this.roundDays = List.copyOf(roundDays);
             this.competition = competition;
             this.opens = opens;
@@ -368,7 +381,8 @@ public final class CalendarRules {
                     c.getInt("drawDaysAfterRound", d.drawDaysAfterRound), dayRule(c.get("final"), d.finalDay),
                     c.has("properFrom") ? monthDay(c.getString("properFrom")) : d.properFrom,
                     c.getInt("daysBetweenRounds", d.daysBetweenRounds), weekday(early, d.earlyRoundsOn),
-                    c.getInt("maxEarlyRounds", d.maxEarlyRounds), monthDays(c.get("roundDays"))));
+                    c.getInt("maxEarlyRounds", d.maxEarlyRounds), monthDays(c.get("roundDays")),
+                    monthDays(c.get("groupDays")), monthDays(c.get("legPairs"))));
         }
         if (list == null) {
             cups.addAll(DEFAULTS.cups.values());
