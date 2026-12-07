@@ -154,10 +154,14 @@ def fit_slope(elo: dict[str, float], table: dict[str, float]) -> float:
     return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sxx if sxx else 0.0
 
 
-def division_gaps(country: str, divs: list, season: str, slope: float) -> tuple[list[float], list[str], list[int]]:
-    """Per adjacent pair: the mean first-season rating change of moved clubs, or the placeholder."""
+def division_gaps(country: str, divs: list, season: str, slope: float, seasons: list[str] | None = None,
+                  placeholders: dict | None = None) -> tuple[list[float], list[str], list[int]]:
+    """Per adjacent pair: the mean first-season rating change of moved clubs, or the placeholder.
+
+    `seasons` (oldest first) and `placeholders` default to England/Scotland's (four seasons ending in `season`)."""
     gaps, kinds, counts = [], [], []
-    seasons = [prev_season(season, b) for b in (3, 2, 1)] + [season]
+    seasons = seasons or [prev_season(season, b) for b in (3, 2, 1)] + [season]
+    placeholders = placeholders or PLACEHOLDER_GAPS
     for d in range(len(divs) - 1):
         samples: list[float] = []
         for s0, s1 in zip(seasons, seasons[1:]):
@@ -175,16 +179,19 @@ def division_gaps(country: str, divs: list, season: str, slope: float) -> tuple[
             gaps.append(round(sum(samples) / len(samples), 1))
             kinds.append("sourced")
         else:
-            gaps.append(PLACEHOLDER_GAPS[country][d])
+            gaps.append(placeholders[country][d])
             kinds.append("placeholder")
         counts.append(len(samples))
     return gaps, kinds, counts
 
 
-def fit_anchor(clubs_abs: dict[str, tuple[str, float]], h: float) -> dict[str, tuple[float, int]]:
+def fit_anchor(clubs_abs: dict[str, tuple[str, float]], h: float, files: list[str] | None = None,
+               countries: list[str] | None = None) -> dict[str, tuple[float, int]]:
     """Fit each country's top-division offset on the continental ties; foreign clubs sit at START."""
+    files = files or EURO_FILES
+    COUNTRIES = {c: None for c in countries} if countries else globals()["COUNTRIES"]
     ties = []
-    for stem in EURO_FILES:
+    for stem in files:
         for r in read_csv(DATA / (stem + ".csv")):
             hi, ai = r["home_id"], r["away_id"]
             if hi not in clubs_abs and ai not in clubs_abs:
@@ -372,11 +379,121 @@ def build(season: str) -> dict:
     }
 
 
+# ---- ARG65-01: Argentina 1965 (calendar-year seasons) ----------------------------------------------------------
+ARG_DIVS = [
+    ("argentine-primera-division", "results_{s}_argentina", "league_table_{s}_argentina", "Argentina Primera A"),
+    ("argentine-primera-b", "results_{s}_argentina-b", "league_table_{s}_argentina-b", "Argentina Primera B"),
+    ("argentine-primera-c", "results_{s}_argentina-c", "league_table_{s}_argentina-c", "Argentina Primera C"),
+    ("argentine-primera-d", "results_{s}_argentina-d", "league_table_{s}_argentina-d", "Argentina Primera D"),
+]
+ARG_PLACEHOLDER_GAPS = {"argentina": [90.0, 80.0, 70.0]}
+ARG_ANCHOR_FILES = ["copalibertadores_1965"]
+ARG_D_PLACEHOLDER_BELOW = 30.0  # placeholder band: this far under the weakest rated D club (D30, not researched)
+
+
+def build_argentina(season: str = "1965", extra_d: list[str] | None = None) -> dict:
+    """Rate Argentina's four levels. A and B by Elo over results, C and D by table (least squares slope fitted on
+    A and B, which have both), gaps from movers (tables 1962..1966), anchor from the Copa Libertadores ties.
+    K and H come from tune() on the English divisions of 1965-66, as for England and Scotland."""
+    eng = COUNTRIES["england"]
+    k, h, _mse = tune([rows for rows in (read_csv(DATA / (d[1].format(s="1965-66") + ".csv")) for d in eng) if rows])
+    within, games, method, tables = {}, {}, {}, {}
+    arg_elo, arg_tab = {}, {}
+    for key, res, tab, _label in ARG_DIVS:
+        tables[key] = read_table(season, tab)
+        rows = [r for r in read_csv(DATA / (res.format(s=season) + ".csv"))
+                if r["home_goals"].strip() != "" and r["away_goals"].strip() != ""]  # a suspended match has no score
+        if not rows:
+            continue
+        ratings, g, _ = elo_pass(rows, k, h)
+        within[key], games[key] = {c: v - START for c, v in ratings.items()}, g
+        method[key] = {c: "results" for c in ratings}
+        gdg = {r["club"]: r["gd"] / r["played"] for r in tables[key] if r["played"]}
+        m = sum(gdg.values()) / len(gdg) if gdg else 0.0
+        arg_elo.update({c: v for c, v in within[key].items()})
+        arg_tab.update({c: v - m for c, v in gdg.items()})
+    slope = fit_slope(arg_elo, arg_tab) if len(arg_tab) >= 3 else 0.0
+    for key, *_ in ARG_DIVS:
+        if key in within:
+            continue
+        tr = table_rating(tables[key], slope)
+        within[key], games[key] = tr, {r["club"]: r["played"] for r in tables[key]}
+        method[key] = {c: "table" for c in tr}
+    y = int(season)
+    gaps, kinds, counts = division_gaps("argentina", ARG_DIVS, season, slope,
+                                        seasons=[str(y - b) for b in (3, 2, 1)] + [season, str(y + 1)],
+                                        placeholders=ARG_PLACEHOLDER_GAPS)
+    rel, level = {}, 0.0
+    for i, (key, *_r) in enumerate(ARG_DIVS):
+        if i > 0:
+            level -= gaps[i - 1]
+        for c, v in within[key].items():
+            rel[c] = ("argentina", START + level + v, key)
+    anchor = fit_anchor({c: (v[0], v[1]) for c, v in rel.items()}, h, files=ARG_ANCHOR_FILES, countries=["argentina"])
+    off, nties = anchor["argentina"]
+    rows = []
+    for c, (_country, r, key) in sorted(rel.items()):
+        label, res, tab = next((d[3], d[1], d[2]) for d in ARG_DIVS if d[0] == key)
+        m = method[key][c]
+        stem = (res if m == "results" else tab).format(s=season)
+        rows.append({"club": c, "league": key, "league_label": label, "rating": round(r + off, 1),
+                     "games": games[key].get(c, 0), "method": m, "sources": [f"docs/data/{stem}.csv"]})
+    d_rated = [x["rating"] for x in rows if x["league"] == ARG_DIVS[3][0]]
+    d_floor = round((min(d_rated) if d_rated else START + level + off) - ARG_D_PLACEHOLDER_BELOW, 1)
+    for c in sorted(set(extra_d or []) - {x["club"] for x in rows}):
+        rows.append({"club": c, "league": ARG_DIVS[3][0], "league_label": ARG_DIVS[3][3], "rating": d_floor,
+                     "games": 0, "method": "placeholder",
+                     "sources": ["placeholder: bottom band of Primera D, no 1965 table row (D30)"]})
+    allr = [x["rating"] for x in rows]
+    for x in rows:
+        same = [y2["rating"] for y2 in rows if y2["league"] == x["league"]]
+        x["percentile_world"] = percentile(allr, x["rating"])
+        x["percentile_league"] = percentile(same, x["rating"])
+    rows.sort(key=lambda x: (-x["rating"], x["club"]))
+    params = {
+        "K": k, "home_advantage": h, "table_slope_per_gd_game": round(slope, 2),
+        "division_gaps": [{"gap": g, "kind": kd, "moved_clubs": n} for g, kd, n in zip(gaps, kinds, counts)],
+        "country_offset": {"offset": off, "ties": nties,
+                           "kind": "anchor" if nties >= MIN_ANCHOR_TIES else "placeholder",
+                           "scale": "against the other Copa Libertadores 1965 clubs at 1500; not comparable with the "
+                                    "England/Scotland offsets (no cross-continent link, placeholder 0)"},
+        "d_placeholder_rating": d_floor,
+    }
+    return {
+        "_comment": ("ARG65-01: proposed club strength Argentina 1965 (A, B, C, D), Elo-style points, Primera A mean "
+                     "1500 + offset. percentile_world is over the Argentine clubs rated here. Primera D rated only for "
+                     "the 8 Octogonal clubs (method table); other D clubs get method placeholder when named "
+                     "(--extra-d). Gaps/offsets marked placeholder are not researched (D30). Proposal only, never "
+                     "gamedata. Regenerate: python tools/data/club_strength.py --country argentina"),
+        "season": season, "params": params, "clubs": rows,
+    }
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--season", default="1965-66")
+    ap.add_argument("--season", default=None)
+    ap.add_argument("--country", default="england-scotland", choices=["england-scotland", "argentina"])
+    ap.add_argument("--extra-d", default="", help="argentina: comma-separated Primera D club ids without a table row")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
+    if a.country == "argentina":
+        season = a.season or "1965"
+        doc = build_argentina(season, [c for c in a.extra_d.split(",") if c])
+        out = Path(a.out) if a.out else PROPOSED / f"club_strength_{season}.json"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        p, meth = doc["params"], {}
+        for c in doc["clubs"]:
+            key = (c["league"], c["method"])
+            meth[key] = meth.get(key, 0) + 1
+        print(f"club_strength argentina {season}: {len(doc['clubs'])} clubs, K={p['K']}, H={p['home_advantage']}")
+        for key, n in sorted(meth.items()):
+            print(f"  {key[0]} {key[1]}: {n}")
+        print("  gaps: " + ", ".join(f"{g['gap']} ({g['kind']}, n={g['moved_clubs']})" for g in p["division_gaps"]))
+        o = p["country_offset"]
+        print(f"  offset argentina: {o['offset']} ({o['kind']}, {o['ties']} ties); wrote {out}")
+        return
+    a.season = a.season or "1965-66"
     doc = build(a.season)
     out = Path(a.out) if a.out else PROPOSED / f"club_strength_{a.season}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
