@@ -1,0 +1,159 @@
+{
+  "_comment": "RP-09c: positions from each man's own en.wikipedia article (career position).",
+  "rows": [
+    {
+      "person": "jose-ramos-delgado-1935",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "Defender",
+      "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos_Delgado",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "federico-jorge-sacchi-1936",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "Central defender",
+      "source": "https://en.wikipedia.org/wiki/Federico_Sacchi",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "raul-paez-1937",
+      "club": "san-lorenzo-de-almagro",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "Defender",
+      "source": "https://en.wikipedia.org/wiki/Ra%C3%BAl_P%C3%A1ez",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "hector-facundo-1937",
+      "club": "club-atletico-huracan",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/H%C3%A9ctor_Facundo",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "raul-belen-1931",
+      "club": "newells-old-boys",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Left winger",
+      "source": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "vladislao-cap-1934",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "Defender",
+      "source": "https://en.wikipedia.org/wiki/Vladislao_Cap",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "ruben-sosa-1936",
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Rub%C3%A9n_H%C3%A9ctor_Sosa",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "edgardo-norberto-andrada-1939",
+      "club": "rosario-central",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Edgardo_Andrada",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "juan-carlos-lallana-1938",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Juan_Carlos_Lallana",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "oscar-raimundo-martin-1934",
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "Right back",
+      "source": "https://en.wikipedia.org/wiki/%C3%93scar_Raimundo_Mart%C3%ADn",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "cesar-luis-menotti-1938",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Striker",
+      "source": "https://en.wikipedia.org/wiki/C%C3%A9sar_Luis_Menotti",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "mario-rodriguez-1937",
+      "club": "club-atletico-independiente",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Mario_Rodr%C3%ADguez_(Argentine_footballer)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "raul-savoy-1940",
+      "club": "club-atletico-independiente",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "Midfielder",
+      "source": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Savoy",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "roberto-zarate-1932",
+      "club": "banfield-athletic-club",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Left winger",
+      "source": "https://en.wikipedia.org/wiki/Roberto_Z%C3%A1rate",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09c: career position as printed on his own en.wikipedia article"
+    }
+  ]
+}
