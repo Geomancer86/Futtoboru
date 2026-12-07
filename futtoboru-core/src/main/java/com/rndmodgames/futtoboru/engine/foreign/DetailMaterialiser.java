@@ -182,7 +182,7 @@ public final class DetailMaterialiser {
      * shape (his slot's position kept), on his own {@code "regen"} fork ({@code manRng} itself is not drawn). A man who
      * is not a regen, or whose template has left the pool, is unchanged.
      */
-    static void raiseRegen(SaveGame game, AiSquadMan m, Person person, Player player, RandomSource manRng) {
+    public static void raiseRegen(SaveGame game, AiSquadMan m, Person person, Player player, RandomSource manRng) {
         if (m.getRegenOf() == null) {
             return;
         }

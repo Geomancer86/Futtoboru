@@ -431,7 +431,7 @@ public final class Regens {
         double peak = t.getPeakR() != null ? t.getPeakR() : ERA_MEAN_R;
         double c = ERA_MEAN_R + CEILING_K * (peak - ERA_MEAN_R) + gauss(fork.fork("ceiling")) * Ceiling.sigma(year);
         double v = Math.max(now, Math.min(1, c));
-        return Math.round(v * 1000) / 1000.0;
+        return Math.max(Math.min(1, now), Math.round(v * 1000) / 1000.0); // RG-6: rounding never takes him under now
     }
 
     /** @return true when the drawn name is the template's own full name (never used, REGENS.md §4.5) */
