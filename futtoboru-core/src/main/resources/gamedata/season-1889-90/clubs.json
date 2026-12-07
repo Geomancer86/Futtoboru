@@ -407,6 +407,14 @@
       {
         "name": "Woolwich Arsenal",
         "from": 1893,
+        "to": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Arsenal",
+        "from": 1914,
         "sources": [
           "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
         ]
