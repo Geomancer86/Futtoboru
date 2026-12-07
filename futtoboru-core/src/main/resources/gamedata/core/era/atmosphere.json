@@ -594,6 +594,60 @@
         "D-08 restrained celebrations"
       ],
       "note": "restrained celebrations"
+    },
+    {
+      "id": "crowd-hats",
+      "effect": "crowd-hats",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [[1888,0.9],[1920,0.7],[1939,0.45],[1955,0.2],[1965,0.06]],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [
+        "bowlers and caps universal in 1880s crowds; hatless by the 1960s (general social history); curve is a placeholder estimate"
+      ],
+      "note": "share of the crowd wearing a bowler, cap or hat; thins as the years pass. Curve values placeholder (D30)"
+    },
+    {
+      "id": "crowd-scarves",
+      "effect": "crowd-scarves",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [[1888,0.0],[1920,0.03],[1939,0.1],[1955,0.2],[1965,0.3]],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [
+        "club-colour scarves and bobble hats spread from the 1920s-30s; curve is a placeholder estimate"
+      ],
+      "note": "share wearing a club-colour scarf; none in 1888. Curve values placeholder (D30)"
+    },
+    {
+      "id": "crowd-rosettes",
+      "effect": "crowd-rosettes",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [[1888,0.0],[1910,0.01],[1925,0.05],[1950,0.08],[1965,0.1]],
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [
+        "FourFourTwo (secondary): rosettes at cup ties c.1920s; curve is a placeholder estimate"
+      ],
+      "note": "share wearing a club-colour rosette; rare before the 1920s. Curve values placeholder (D30)"
     }
   ]
 }
