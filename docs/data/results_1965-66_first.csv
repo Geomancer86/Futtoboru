@@ -1,463 +1,463 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,royal-arsenal,aston-villa,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,leeds-united,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,sheffield-united,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,sheffield-wednesday,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,royal-arsenal,west-ham-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,chelsea,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,fulham,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,leeds-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,liverpool,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,newcastle-united,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,northampton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,tottenham-hotspur,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,aston-villa,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-04,royal-arsenal,aston-villa,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+royal-arsenal season page(s)
+1965-10-23,royal-arsenal,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-03-05,royal-arsenal,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-02-05,royal-arsenal,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-09-04,royal-arsenal,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+royal-arsenal season page(s)
+1966-03-12,royal-arsenal,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+royal-arsenal season page(s)
+1965-10-09,royal-arsenal,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-05-05,royal-arsenal,leeds-united,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-05-07,royal-arsenal,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-01-08,royal-arsenal,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+royal-arsenal season page(s)
+1965-09-25,royal-arsenal,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath+royal-arsenal season page(s)
+1966-03-26,royal-arsenal,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-09-28,royal-arsenal,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 northampton-town+royal-arsenal season page(s)
+1965-09-14,royal-arsenal,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-11-06,royal-arsenal,sheffield-united,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-12-28,royal-arsenal,sheffield-wednesday,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-08-21,royal-arsenal,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-04-23,royal-arsenal,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-03-08,royal-arsenal,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-04-05,royal-arsenal,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-11-20,royal-arsenal,west-ham-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-04-30,aston-villa,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+royal-arsenal season page(s)
+1966-02-19,aston-villa,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-09-11,aston-villa,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-04-16,aston-villa,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-11-27,aston-villa,chelsea,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+chelsea season page(s)
+1965-12-11,aston-villa,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-03-12,aston-villa,fulham,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-08-23,aston-villa,leeds-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-08-28,aston-villa,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-03-26,aston-villa,liverpool,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+liverpool season page(s)
+1966-04-06,aston-villa,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+newton-heath season page(s)
+1966-01-01,aston-villa,newcastle-united,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-04-02,aston-villa,northampton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+northampton-town season page(s)
+1966-01-15,aston-villa,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-01-29,aston-villa,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-10-30,aston-villa,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-11-13,aston-villa,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+stoke season page(s)
+1965-09-06,aston-villa,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-09-25,aston-villa,tottenham-hotspur,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1965-10-16,aston-villa,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-02-07,aston-villa,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
+1966-01-15,blackburn-rovers,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-09-04,blackburn-rovers,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,blackburn-rovers,blackpool,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-16,blackburn-rovers,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-10-30,blackburn-rovers,everton,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,blackburn-rovers,fulham,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,leeds-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,liverpool,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,newton-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-05,blackburn-rovers,liverpool,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-05-07,blackburn-rovers,newton-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,blackburn-rovers,newcastle-united,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,northampton-town,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,nottingham-forest,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackburn-rovers,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-15,blackburn-rovers,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,blackburn-rovers,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackburn-rovers,west-ham-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,royal-arsenal,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-16,blackpool,royal-arsenal,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-02-26,blackpool,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,blackpool,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,burnley,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-01,blackpool,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-01-15,blackpool,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,blackpool,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,leicester-fosse,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-04,blackpool,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-10-30,blackpool,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,blackpool,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,northampton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,blackpool,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-11,blackpool,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,blackpool,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,blackpool,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-28,burnley,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-11-20,burnley,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,burnley,blackburn-rovers,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-29,burnley,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-02-19,burnley,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,burnley,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-23,burnley,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-09-11,burnley,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,burnley,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,northampton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,burnley,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-28,burnley,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,burnley,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,burnley,west-ham-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,northampton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,chelsea,west-ham-united,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,northampton-town,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,everton,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,aston-villa,3,6,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-19,chelsea,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+royal-arsenal season page(s)
+1966-05-16,chelsea,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+chelsea season page(s)
+1966-05-04,chelsea,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-10-09,chelsea,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-08-21,chelsea,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-09-11,chelsea,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+everton season page(s)
+1966-02-05,chelsea,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-11-06,chelsea,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-10-23,chelsea,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-12-04,chelsea,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+liverpool season page(s)
+1966-03-12,chelsea,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+newton-heath season page(s)
+1965-09-25,chelsea,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-12-28,chelsea,northampton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+northampton-town season page(s)
+1966-04-11,chelsea,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-05-07,chelsea,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-09-15,chelsea,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-09-01,chelsea,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+stoke season page(s)
+1966-02-22,chelsea,sunderland,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-01-08,chelsea,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-04-25,chelsea,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-04-09,chelsea,west-ham-united,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-09-18,everton,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+royal-arsenal season page(s)
+1966-01-08,everton,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+everton season page(s)
+1965-10-05,everton,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-10-23,everton,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-09-04,everton,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1966-02-26,everton,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+everton season page(s)
+1965-12-18,everton,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-11-20,everton,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-11-06,everton,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1966-03-19,everton,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+liverpool season page(s)
+1966-04-25,everton,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+newton-heath season page(s)
+1966-04-11,everton,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-08-21,everton,northampton-town,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+northampton-town season page(s)
+1966-03-15,everton,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1966-04-09,everton,sheffield-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-08-31,everton,sheffield-wednesday,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1966-02-05,everton,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+stoke season page(s)
+1965-12-04,everton,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-10-09,everton,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1965-09-07,everton,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1966-01-11,everton,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
+1966-01-01,fulham,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-09-18,fulham,aston-villa,3,6,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,fulham,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,blackpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,burnley,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,chelsea,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-28,fulham,chelsea,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-10-16,fulham,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,fulham,leeds-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,leicester-fosse,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-26,fulham,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-01-15,fulham,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,fulham,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,northampton-town,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,sheffield-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,fulham,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-30,fulham,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,fulham,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,tottenham-hotspur,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,fulham,west-ham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-13,leeds-united,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-09-01,leeds-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,leeds-united,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,blackpool,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-04,leeds-united,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-04-16,leeds-united,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,leeds-united,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,leicester-fosse,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-28,leeds-united,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-01-12,leeds-united,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,leeds-united,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,northampton-town,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,sheffield-wednesday,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leeds-united,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-15,leeds-united,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,leeds-united,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leeds-united,west-ham-united,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-30,leicester-fosse,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-02-05,leicester-fosse,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,leicester-fosse,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,blackpool,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-21,leicester-fosse,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-05-04,leicester-fosse,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,leicester-fosse,fulham,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,leeds-united,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,newton-heath,0,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-21,leicester-fosse,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-11-13,leicester-fosse,newton-heath,0,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,leicester-fosse,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,leicester-fosse,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-01,leicester-fosse,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,leicester-fosse,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,leicester-fosse,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,everton,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,northampton-town,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,liverpool,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,aston-villa,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,burnley,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,fulham,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,northampton-town,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-11,liverpool,royal-arsenal,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+royal-arsenal season page(s)
+1965-10-02,liverpool,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+liverpool season page(s)
+1965-11-17,liverpool,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-02-19,liverpool,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-11-27,liverpool,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-04-30,liverpool,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+liverpool season page(s)
+1965-09-25,liverpool,everton,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+liverpool season page(s)
+1965-09-11,liverpool,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-12-27,liverpool,leeds-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-01-29,liverpool,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-01-01,liverpool,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+newton-heath season page(s)
+1965-10-16,liverpool,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-11-13,liverpool,northampton-town,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+northampton-town season page(s)
+1965-10-30,liverpool,nottingham-forest,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-08-25,liverpool,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-04-06,liverpool,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-04-16,liverpool,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+stoke season page(s)
+1966-02-12,liverpool,sunderland,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-03-12,liverpool,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-01-15,liverpool,west-bromwich-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-09-15,liverpool,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-03-19,newton-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath+royal-arsenal season page(s)
+1966-05-09,newton-heath,aston-villa,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+newton-heath season page(s)
+1965-11-06,newton-heath,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1966-04-27,newton-heath,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1966-02-26,newton-heath,burnley,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-09-18,newton-heath,chelsea,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+newton-heath season page(s)
+1965-12-15,newton-heath,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+newton-heath season page(s)
+1965-10-23,newton-heath,fulham,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1966-05-19,newton-heath,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1966-04-09,newton-heath,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-10-09,newton-heath,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+newton-heath season page(s)
+1965-09-15,newton-heath,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1966-02-05,newton-heath,northampton-town,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath+northampton-town season page(s)
+1965-09-01,newton-heath,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-11-20,newton-heath,sheffield-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-08-21,newton-heath,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-09-04,newton-heath,stoke,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath+stoke season page(s)
 ,newton-heath,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,tottenham-hotspur,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newton-heath,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-18,newton-heath,tottenham-hotspur,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-12-27,newton-heath,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-12-04,newton-heath,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
+1965-10-02,newcastle-united,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-10-09,newcastle-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,newcastle-united,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,burnley,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-19,newcastle-united,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-04-08,newcastle-united,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,newcastle-united,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,leicester-fosse,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-18,newcastle-united,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-09-08,newcastle-united,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,newcastle-united,northampton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,newcastle-united,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-02-26,newcastle-united,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,newcastle-united,sunderland,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,newcastle-united,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-08-25,northampton-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 northampton-town+royal-arsenal season page(s)
+1965-11-06,northampton-town,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+northampton-town season page(s)
 ,northampton-town,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-27,northampton-town,chelsea,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+northampton-town season page(s)
+1966-01-29,northampton-town,everton,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+northampton-town season page(s)
 ,northampton-town,fulham,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-09,northampton-town,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+northampton-town season page(s)
+1965-08-28,northampton-town,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath+northampton-town season page(s)
 ,northampton-town,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,nottingham-forest,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,northampton-town,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-12,northampton-town,stoke,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 northampton-town+stoke season page(s)
 ,northampton-town,sunderland,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,tottenham-hotspur,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,west-bromwich-albion,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,northampton-town,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-07,nottingham-forest,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-10-23,nottingham-forest,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,nottingham-forest,blackburn-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-12,nottingham-forest,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-12-27,nottingham-forest,everton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,nottingham-forest,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,leeds-united,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-05-10,nottingham-forest,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-08-24,nottingham-forest,newton-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,nottingham-forest,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,nottingham-forest,stoke,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-19,nottingham-forest,stoke,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,nottingham-forest,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,nottingham-forest,west-ham-united,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-25,sheffield-united,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-08-21,sheffield-united,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,sheffield-united,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,blackpool,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-30,sheffield-united,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-11-13,sheffield-united,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,sheffield-united,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-01,sheffield-united,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-04-16,sheffield-united,newton-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,sheffield-united,newcastle-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,northampton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-united,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-16,sheffield-united,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,sheffield-united,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,tottenham-hotspur,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-united,west-ham-united,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-27,sheffield-wednesday,royal-arsenal,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-04-27,sheffield-wednesday,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,sheffield-wednesday,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-05-02,sheffield-wednesday,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-08-25,sheffield-wednesday,everton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,sheffield-wednesday,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,leicester-fosse,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-06,sheffield-wednesday,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-01-29,sheffield-wednesday,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,sheffield-wednesday,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,northampton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sheffield-wednesday,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-03-31,sheffield-wednesday,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,sheffield-wednesday,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sheffield-wednesday,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,fulham,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,northampton-town,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,stoke,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-01-29,stoke,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal+stoke season page(s)
+1966-04-09,stoke,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa+stoke season page(s)
+1965-09-08,stoke,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-01-08,stoke,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1965-12-27,stoke,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1965-08-25,stoke,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea+stoke season page(s)
+1965-08-28,stoke,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton+stoke season page(s)
+1965-12-04,stoke,fulham,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1965-10-23,stoke,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1965-10-09,stoke,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1965-11-20,stoke,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool+stoke season page(s)
+1966-02-19,stoke,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath+stoke season page(s)
+1965-09-11,stoke,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-02-12,stoke,northampton-town,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 northampton-town+stoke season page(s)
+1965-09-25,stoke,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-03-25,stoke,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-05-04,stoke,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1965-11-06,stoke,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-04-23,stoke,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-03-12,stoke,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-05-07,stoke,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
+1966-04-20,sunderland,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1965-09-15,sunderland,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,sunderland,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,burnley,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-16,sunderland,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-04-30,sunderland,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,sunderland,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,leeds-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,leicester-fosse,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-11,sunderland,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-12-11,sunderland,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,sunderland,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,northampton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,nottingham-forest,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,sheffield-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,sheffield-wednesday,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,sunderland,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-02,sunderland,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,sunderland,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,west-bromwich-albion,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,sunderland,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,aston-villa,5,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-11,tottenham-hotspur,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-03-19,tottenham-hotspur,aston-villa,5,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,tottenham-hotspur,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,blackpool,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,chelsea,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-12-11,tottenham-hotspur,chelsea,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1966-01-01,tottenham-hotspur,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,tottenham-hotspur,fulham,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,leeds-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-18,tottenham-hotspur,liverpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1965-10-16,tottenham-hotspur,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,tottenham-hotspur,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,nottingham-forest,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,sheffield-wednesday,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,tottenham-hotspur,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-27,tottenham-hotspur,stoke,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,tottenham-hotspur,sunderland,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,tottenham-hotspur,west-ham-united,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,royal-arsenal,4,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-11,west-bromwich-albion,royal-arsenal,4,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-02-11,west-bromwich-albion,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,west-bromwich-albion,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-02,west-bromwich-albion,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-09-15,west-bromwich-albion,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,west-bromwich-albion,fulham,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,leicester-fosse,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,newton-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-23,west-bromwich-albion,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-05-04,west-bromwich-albion,newton-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,west-bromwich-albion,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,nottingham-forest,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-bromwich-albion,stoke,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-18,west-bromwich-albion,stoke,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,west-bromwich-albion,sunderland,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-bromwich-albion,west-ham-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1966-04-16,west-ham-united,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 royal-arsenal season page(s)
+1966-03-05,west-ham-united,aston-villa,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 aston-villa season page(s)
 ,west-ham-united,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,blackpool,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-11-13,west-ham-united,chelsea,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 chelsea season page(s)
+1965-11-27,west-ham-united,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 everton season page(s)
 ,west-ham-united,fulham,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,leeds-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,leicester-fosse,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,liverpool,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-09-06,west-ham-united,liverpool,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 liverpool season page(s)
+1966-04-30,west-ham-united,newton-heath,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 newton-heath season page(s)
 ,west-ham-united,newcastle-united,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,northampton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,nottingham-forest,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,sheffield-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
-,west-ham-united,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
+1965-10-30,west-ham-united,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League;date: en.wikipedia.org 1965-66 stoke season page(s)
 ,west-ham-united,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League
 ,west-ham-united,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League

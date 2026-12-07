@@ -4,7 +4,8 @@
   "version": 1,
   "dataVersion": 1,
   "seasons": [
-    "1965"
+    "1965",
+    "1966"
   ],
   "startSeasons": [
     "1965"
@@ -25,6 +26,7 @@
     "seasons/1965/results.json",
     "seasons/1965/season.json",
     "seasons/1965/squads.json",
+    "seasons/1966/season.json",
     "text/en/history.json",
     "text/es/history.json",
     "ids.json"

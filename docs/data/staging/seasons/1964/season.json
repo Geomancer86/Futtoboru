@@ -502,6 +502,29 @@
         "https://www.rsssf.org/tablesp/para64.html"
       ],
       "notes": "R-897: 10 clubs, 18 rounds (90 rows, RSSSF; dates printed as bracketed lists, not assigned to single matches). Guarani champions; Sol de America relegated. The Libertad v Sportivo Luqueno relegation playoff is not staged (Sportivo Luqueno is not a participant). Table equals the rows for all 10 clubs."
+    },
+    {
+      "id": "copa-libertadores-1964",
+      "competition": "copa-libertadores",
+      "name": "1964 Copa Libertadores",
+      "participants": [
+        "alianza-lima",
+        "aurora-cochabamba",
+        "barcelona-sc",
+        "cerro-porteno",
+        "club-atletico-independiente",
+        "colo-colo",
+        "deportivo-italia-caracas",
+        "esporte-clube-bahia",
+        "millonarios",
+        "nacional-uruguay",
+        "santos-futebol-clube"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa64.html"
+      ],
+      "notes": "RP-14in-c: 11 clubs, 26 match rows in copalibertadores_1964.csv (preliminary round PR, two legs; groups G1-G3; semi-final ties SF-A/SF-B; final F two legs). Independiente winners (0-0, then 1-0). Santos (holders) had a bye to the semi-finals. Wikipedia and RSSSF agree on every date and score; no cell conflicts. Group 2, Millonarios v Independiente (8 July) was not played (RSSSF: CONMEBOL and Colombian federation disputes; Independiente awarded the points, no goals), so the row is staged with blank goals and venue. Wikipedia notes that Alianza v Independiente (4 June, Avellaneda) and Alianza v Millonarios (28 June, Bogota) were played away from Lima (RSSSF: Lima tragedy around the Peru-Argentina Olympic qualifier); the home side is as printed. Both preliminary legs were played in Caracas; the second-leg home side follows Wikipedia (Bahia). Attendances are printed only for the final, and agree. Venues are cities from Wikipedia. Clubs: Bahia = esporte-clube-bahia; Barcelona = barcelona-sc."
     }
   ]
 }

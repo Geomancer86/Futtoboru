@@ -67,12 +67,12 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 7000,
+        "capacity": 14500,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ]
   },
@@ -224,12 +224,12 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 36000,
+        "capacity": 25500,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ]
   },
@@ -380,12 +380,12 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 8000,
+        "capacity": 17000,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ]
   },

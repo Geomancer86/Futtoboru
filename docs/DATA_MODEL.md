@@ -435,6 +435,8 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   leg, second leg...: the days of the two-legged rounds' second legs). A `roundDays` date that is not a Saturday is a
   midweek round: the League keeps only that day free, its replay goes to the next free midweek, and a tie whose club
   has a League fixture that day moves to the next free midweek (`CupClashes`; the League fixture never moves).
+  **LC65-SF:** `tieDays` = extra first-leg days of a round's ties (a day that is not a `roundDays` entry belongs to the latest round
+  day before it; the round's ties take [round day, extra days...] in bracket order), with its own `legPairs` pair.
 - **Neutral grounds:** the cup rounds (`final`, `semi-final`, `quarter-final`, counted back from the final) played
   at a neutral ground, with the candidate grounds; the game draws one per tie when its clubs are known
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
@@ -598,6 +600,8 @@ today's-value hover reads the `england` series): `id`, `country`, `currency` (th
 `index` (price level counted in that money), `sources`, `confidence`. Straight lines between records in fractional
 years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
 records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
+
+`core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
 
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
