@@ -1276,6 +1276,11 @@ public class DatabaseLoader {
         return out;
     }
 
+    /** RG-3a: the R a squad rating stands for (R, else the middle of the hand tier), for the man's ceiling. */
+    public static double ratingR(GameData.SquadRating rating) {
+        return rating.continuous() ? rating.r() : com.rndmodgames.futtoboru.engine.season.Ceiling.tierR(rating.tier());
+    }
+
     /** RAT-E8 (D46): how a squad rating was made, for the page's "why" line: a hand tier, or the counted evidence. */
     public static com.rndmodgames.futtoboru.data.RatingBasis basisOf(GameData.SquadRating rating) {
         if (!rating.continuous()) {
@@ -1680,6 +1685,7 @@ public class DatabaseLoader {
             }
             if (rating != null) {
                 player.setRatingBasis(basisOf(rating));
+                com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(player, ratingR(rating), day.toLocalDate()); // RG-3a
             }
             out.add(player);
         }
@@ -1843,6 +1849,7 @@ public class DatabaseLoader {
                 if (rating != null) {
                     ratedMen.put(player, personId);
                     player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(player, ratingR(rating), start.toLocalDate()); // RG-3a
                 }
                 if (rating == null && evidencePack) {
                     priorMen.put(player, personId); // RAT-E5: the c = 0 prior, once positions are filled
@@ -1866,6 +1873,7 @@ public class DatabaseLoader {
                 Player p = e.getKey();
                 com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
                         rng.fork("player:" + p.getId()).fork("placeholder"));
+                com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, start.toLocalDate()); // RG-3a: from his new attributes, no dice
                 if (dribbling.containsKey(e.getValue())) {
                     p.setDribbling(dribbling.get(e.getValue()).floatValue());
                 }
@@ -1895,6 +1903,7 @@ public class DatabaseLoader {
                             com.rndmodgames.futtoboru.system.generators.RatingProfile.ageOn(
                                     personRecord == null ? null : personRecord.str("born"), startYear),
                             java.util.Collections.emptyList(), rng.fork("player:" + p.getId()).fork("rating"));
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.assignSourced(p, r, start.toLocalDate()); // RG-3a
                     if (dribbling.containsKey(e.getValue())) {
                         p.setDribbling(dribbling.get(e.getValue()).floatValue());
                     }
@@ -1954,6 +1963,7 @@ public class DatabaseLoader {
         for (Player p : season.getFreeAgents()) {
             com.rndmodgames.futtoboru.system.generators.RatingProfile.applyPlaceholder(p, p.getPosition(),
                     rng.fork("player:" + p.getId()).fork("placeholder"));
+            com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, season.getStartDate() == null ? null : season.getStartDate().toLocalDate()); // RG-3a
         }
     }
 

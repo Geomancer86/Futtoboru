@@ -102,6 +102,10 @@ class DetailMaterialiserFullTests {
             bands.add(band.id());
             assertEquals(AiSquads.SQUAD_SIZE, c.getPlayers().size(), "the squad's men are people now");
             assertEquals(AiSquads.SQUAD_SIZE, c.getPlayerContracts().size(), "each with an engagement");
+            for (com.rndmodgames.futtoboru.data.Player p : c.getPlayers()) {
+                assertNotNull(p.getCeiling(), "RG-3a: a generated man has a hidden ceiling");
+                assertTrue(p.getCeiling() >= 0 && p.getCeiling() <= 1);
+            }
             for (PlayerContract k : c.getPlayerContracts()) {
                 assertTrue(k.getWeeklyWage().signum() > 0);
                 assertTrue(k.getEndDate().getYear() > DAY.getYear());

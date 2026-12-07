@@ -190,6 +190,20 @@ public class Player implements Serializable {
      */
     private Double temperament;
 
+    /**
+     * RG-3a (D75): his hidden ceiling, the best he can become, on the 0-1 R scale ({@code engine.season.Ceiling}); set
+     * by every generator, derived on load for an older save. Optional in saves. Never shown to the player.
+     */
+    private Double ceiling;
+
+    public Double getCeiling() {
+        return ceiling;
+    }
+
+    public void setCeiling(Double ceiling) {
+        this.ceiling = ceiling;
+    }
+
     public Double getConstitution() {
         return constitution;
     }

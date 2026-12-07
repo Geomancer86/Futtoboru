@@ -528,6 +528,9 @@ public final class DetailMaterialiser {
             player.setPosition(m.getPosition());
             RatingProfile.applyContinuous(player, m.getPosition(), m.getR(), RatingProfile.ageOn(m.getBorn(), year),
                     List.of(), manRng);
+            // RG-3a: a generated man's ceiling from his own "ceiling" fork (manRng itself is not drawn)
+            com.rndmodgames.futtoboru.engine.season.Ceiling.assignGenerated(player,
+                    com.rndmodgames.futtoboru.engine.contracts.ContractTerms.age(player, day), day.getYear(), manRng);
             club.getPlayers().add(player);
             game.getAllPlayers().add(player);
             row.getGeneratedMen().add(person.getId());
