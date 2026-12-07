@@ -296,6 +296,7 @@ public class PlayerDetailScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor.spiritsStars(spirits), null, false)).left();
         infoTable.row();
         addRegenRows(infoTable);
+        HypeCard.add(infoTable, futtoboru.getSession().getGame(), currentPlayer); // RG-9: the talk he is the subject of
         addMakeupRows(infoTable);
         addWordRows(infoTable);
         addIndividualWorkRow(infoTable);

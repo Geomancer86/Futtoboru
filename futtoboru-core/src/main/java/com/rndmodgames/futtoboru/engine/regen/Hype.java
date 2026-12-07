@@ -71,6 +71,7 @@ public final class Hype {
     static final double START_CONFIDENCE = 0.5; // placeholder (D30)
     static final double GROW = 0.1; // placeholder (D30)
     static final double FADE = 0.05; // placeholder (D30)
+    static final double GROWN_AT = 0.8; // placeholder (D30): RG-9, the talk is loud enough for the paper to say so
     static final double LIVED_TOLERANCE = 0.03; // placeholder (D30)
     static final double AT_PEAK = 0.005; // placeholder (D30)
 
@@ -320,6 +321,9 @@ public final class Hype {
             }
             conf = Math.round(Math.max(0, Math.min(1, conf)) * 1000) / 1000.0;
             c.setConfidence(conf);
+            if (conf >= GROWN_AT && c.getGrownOn() == null) {
+                c.setGrownOn(day);
+            }
             if (conf <= 0) {
                 c.setFadedOn(day);
             }
@@ -402,6 +406,10 @@ public final class Hype {
         c.setComparedLabel(t.getLabel());
         c.setBy(v.key());
         c.setByKind(v.kind());
+        if (!HypeClaim.BY_PRESS.equals(v.kind()) && !HypeClaim.BY_TALK.equals(v.kind())) {
+            c.setByName(v.observer().name());
+            c.setByRole(v.observer().role());
+        }
         c.setClubId(HypeClaim.BY_PRESS.equals(v.kind()) ? null : v.clubId());
         c.setDate(day);
         c.setSeason(season);
