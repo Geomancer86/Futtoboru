@@ -119,6 +119,21 @@ class KeepElevenTests extends BaseTest {
     }
 
     @Test
+    void aFreeAgentItEngagesLeavesEveryShortlist() {
+        // FIX-SHORTLIST-ELEVEN (D31): keepEleven runs after the day's prune; the man it takes left a stale entry
+        SaveGame g = world(1, 2, 3, 4, 5, 6, 7, 8, 9, 10); // no goalkeeper
+        Club c = g.getAllClubs().get(0);
+        Player free = man(g, "Freeman", Position.GOALKEEPER);
+        g.getFreeAgents().add(free);
+        Long rival = g.getIdAllocator().nextId();
+        g.getShortlist().add(new com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry(rival, free.getId(),
+                com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry.RELEASED,
+                com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry.LISTED, SEPT));
+        assertEquals(List.of(free), ContractManager.keepEleven(g, c, SEPT.toLocalDate(), RandomSource.seeded(7L)));
+        assertTrue(g.getShortlist().isEmpty(), "the not-retained man listed by another club is off its list");
+    }
+
+    @Test
     void elevenMenWhoCannotFieldASideSignTheMissingLine() {
         SaveGame g = world(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10); // eleven, no goalkeeper
         Club c = g.getAllClubs().get(0);
