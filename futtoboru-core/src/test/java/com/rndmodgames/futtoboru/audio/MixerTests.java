@@ -217,6 +217,10 @@ class MixerTests {
                     if (f.toString().replace('\\', '/').contains("match/ecs/view/")) {
                         continue;
                     }
+                    // SND-10: the application class is the composition root; it only starts and stops GameAudio
+                    if (f.toString().replace('\\', '/').endsWith("game/Futtoboru.java")) {
+                        continue;
+                    }
                     if (Files.readString(f).contains("com.rndmodgames.futtoboru.audio")) {
                         hits.add(root.relativize(f).toString());
                     }
