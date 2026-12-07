@@ -87,7 +87,7 @@ class ContinentalCalendarTests {
             assertEquals(1966, d.getYear(), "a calendar-year edition has every leg in its year: " + d);
             assertEquals(DayOfWeek.WEDNESDAY, d.getDayOfWeek());
         }
-        assertEquals(6, ContinentalCalendar.roundDays(lib, 1966).get("group").size());
+        assertEquals(10, ContinentalCalendar.roundDays(lib, 1966).get("group").size()); // CONT-16a: a group of six
     }
 
     @Test
