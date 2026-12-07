@@ -56,6 +56,7 @@ import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailPlan;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
+import com.rndmodgames.futtoboru.system.newgame.RegenShare;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -140,6 +141,10 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    // RG-7: the regen controls
+    private ShellChoice regensChoice;
+    private ShellChoice regenShareChoice;
+    private Label regenWhy;
     /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
     private VisTable ruleBook;
     // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
@@ -767,6 +772,26 @@ public class NewCareerScreen implements Screen {
         anachronismHint.setName("anachronism-hint");
         anachronismHint.setWrap(true);
         shareWidth(content.add(anachronismHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-7 (REGENS section 7): regens on or off, how many of the newcomers they are, and how far back templates reach
+        content.add(caption("regen_title")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        regensChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.regens() ? 0 : 1,
+                index -> pickRegens(index == 0));
+        regensChoice.setName("regens-choice");
+        content.add(regensChoice).left().row();
+        RegenShare[] shares = RegenShare.values();
+        String[] shareLabels = new String[shares.length];
+        for (int i = 0; i < shares.length; i++) {
+            shareLabels[i] = text(shares[i].labelKey());
+        }
+        content.add(caption("regen_share")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        regenShareChoice = skin.segmented(shareLabels, choices.regenShare().ordinal(),
+                index -> pickRegenShare(RegenShare.values()[index]));
+        regenShareChoice.setName("regen-share-dial");
+        content.add(regenShareChoice).left().row();
+        regenWhy = new WrapLabel(regenWhyText(), skin.smallDimStyle);
+        regenWhy.setName("regen-why");
+        regenWhy.setWrap(true);
+        shareWidth(content.add(regenWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
         content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         VisTable seedRow = new VisTable();
@@ -1203,6 +1228,9 @@ public class NewCareerScreen implements Screen {
         if (worldModeChoice != null) {
             worldModeChoice.select(choices.worldMode().ordinal());
         }
+        if (regenWhy != null) {
+            regenWhy.setText(regenWhyText()); // RG-7: the window follows the world setting
+        }
         fillRuleBook();
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
@@ -1377,6 +1405,46 @@ public class NewCareerScreen implements Screen {
     }
 
     /** TAC-13: the anachronism option ticked or cleared (tactic steps outside their era; fixed once the career begins) */
+    /** RG-7: regens on or off for the new world; the share dial and the why line follow */
+    void pickRegens(boolean on) {
+        choices.regens(on);
+        showRegens();
+    }
+
+    /** RG-7: the regen share picked (a share is kept even while regens are off) */
+    void pickRegenShare(RegenShare share) {
+        choices.regenShare(share);
+        showRegens();
+    }
+
+    private void showRegens() {
+        if (regensChoice != null) {
+            regensChoice.select(choices.regens() ? 0 : 1);
+        }
+        if (regenShareChoice != null) {
+            regenShareChoice.select(choices.regenShare().ordinal());
+        }
+        if (regenWhy != null) {
+            regenWhy.setText(regenWhyText());
+        }
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** RG-7: the one-line help, and the template window the world setting gives ("up to 40 years back, same country") */
+    private String regenWhyText() {
+        if (!choices.regens()) {
+            return text("regen_why_off");
+        }
+        WorldMode mode = choices.worldMode();
+        int years = com.rndmodgames.futtoboru.engine.regen.Regens.windowYears(mode);
+        String window = years == 0 ? ""
+                : " " + com.rndmodgames.localization.LanguageModLoader.format("regen_window_years", years);
+        return text("regen_why") + " " + text(mode == WorldMode.SANDBOX ? "regen_window_sandbox"
+                : mode == WorldMode.LIVING_HISTORY ? "regen_window_living" : "regen_window_historical") + window;
+    }
+
     void pickAnachronism(boolean on) {
         choices.anachronism(on);
         if (summary != null) {
