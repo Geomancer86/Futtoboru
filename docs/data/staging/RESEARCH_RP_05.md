@@ -23,3 +23,10 @@ brighton-and-hove-albion, bristol-rovers, swansea-town, afc-bournemouth, mansfie
 
 ## Same-name rule (PM)
 An article birth date 10+ years from every staged same-name record is a different man and is staged as new (name + own birth year): John Collins 1942 (QPR), John Simpson 1933 and Bill Brown 1943 (Gillingham), George Harris 1940 and Bryn Jones 1931 (Watford). A date under 10 years from a staged same-name record is listed and not staged (none occurred in this batch).
+
+## Fold (RP-05, 2026-12-07)
+- `incoming/RP-05/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 50 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-05.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
