@@ -346,6 +346,12 @@ SPECS = {
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
     "names": {"country": ("ref:country", True), "firstNames": ("strs", True), "lastNames": ("strs", True)},
+    # RG-1a (D75, REGENS.md §6.1): names/<country>.json, built by tools/data/build_name_pools.py; first/last name counts
+    # per birth decade (`origin` packs | staging | packs+staging) and the sourced full names a generator must re-draw
+    "name_pool": {"country": ("ref:country", True), "generatedBy": ("str", True), "barRule": ("str", True),
+                  "decades": ("list:name_decade", True), "barred": ("strs", True), "notes": ("str", False)},
+    "name_decade": {"decade": ("int", True), "origin": ("enum:name_origin", True), "people": ("int", True),
+                    "firstNames": ("weights", True), "lastNames": ("weights", True)},
     "competition": {"id": ("str", True), "name": ("str", True), "longName": ("str", False),
                     "type": ("enum:competition_type", True), "sources": ("strs", True), "notes": ("str", False),
                     # G-08: the bottom clubs seek re-election at the annual meeting (seasons starting in From..Until)
@@ -963,6 +969,8 @@ LADDER_POWERS = {"select", "tactics", "train", "sign", "fee", "staff", "retained
 POWER_HOLDERS = {"committee", "chairman", "top-post", "captain", "trainer", "coach"}
 ENUMS.update({"ladder_rung": set(LADDER_RUNGS), "ladder_post": LADDER_POSTS, "ladder_power": LADDER_POWERS,
               "power_holder": POWER_HOLDERS})
+# RG-1a: where a name pool's decade comes from (tools/data/build_name_pools.py)
+ENUMS.update({"name_origin": {"packs", "staging", "packs+staging"}})
 LADDER_SPECS = {"role_ladder", "ladder_rung", "ladder_country"}
 # MGR-04 (MANAGER_CAREER §2.2): the kinds of a club's governing body, dated per country in `bodies`
 LADDER_BODIES = {"members-committee", "board", "comision-directiva"}
@@ -1797,6 +1805,15 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
         season_start(v) is not None or bad("a season key like 1888-89, 1899-1900 or 1891")
     elif typ == "monthdays":
         (isinstance(v, list) and all(is_monthday(x) for x in v)) or bad("a list of month-days MM-DD")
+    elif typ == "weights":
+        # RG-1a: an object name -> whole-number weight >= 1
+        if not isinstance(v, dict) or not v:
+            return bad("a non-empty object of name -> weight")
+        for k, x in v.items():
+            if not k.strip():
+                rep.error(where, "empty name")
+            elif not isinstance(x, int) or isinstance(x, bool) or x < 1:
+                rep.error(f"{where}.{k}", "expected a whole number >= 1")
     elif typ == "attrs":
         if not isinstance(v, dict):
             return bad("an object of attribute numbers")
@@ -4802,6 +4819,11 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     continue
             else:
                 spec = PACK_FILES.get(f)
+                if spec is None and len(parts) == 2 and parts[0] == "names" and parts[1].endswith(".json"):
+                    spec = ("name_pool", None)  # RG-1a: one record, its country = the file name
+                    if not (isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict)
+                            and data[0].get("country") == parts[1][:-5]):
+                        rep.error(where, f"expected one record whose country is `{parts[1][:-5]}`")
                 if spec is None and f in RETIRED_FILES:
                     rep.error(where, f"retired data file: {RETIRED_FILES[f]}")
                     continue

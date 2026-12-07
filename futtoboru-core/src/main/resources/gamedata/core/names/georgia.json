@@ -1,0 +1,192 @@
+[
+  {
+    "country": "georgia",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1860,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Giorgi": 1
+        },
+        "lastNames": {
+          "Tavadze": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Boris": 1
+        },
+        "lastNames": {
+          "Paichadze": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Avtandil": 1,
+          "Giorgi": 1,
+          "Vladimir": 1
+        },
+        "lastNames": {
+          "Antadze": 1,
+          "Gogoberidze": 1,
+          "Margania": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Avtandil": 1
+        },
+        "lastNames": {
+          "Chkuaseli": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "origin": "staging",
+        "people": 10,
+        "firstNames": {
+          "Aleksandre": 1,
+          "David": 1,
+          "Nodar": 1,
+          "Otar": 1,
+          "Ramaz": 1,
+          "Tamaz": 1,
+          "Tengiz": 1,
+          "Vitaly": 1,
+          "Vladimir": 1,
+          "Zaur": 1
+        },
+        "lastNames": {
+          "Chivadze": 1,
+          "Daraselia": 1,
+          "Gabelia": 1,
+          "Gutsaev": 1,
+          "Khizanishvili": 1,
+          "Kipiani": 1,
+          "Kostava": 1,
+          "Shengelia": 1,
+          "Sulakvelidze": 1,
+          "Svanadze": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Nugzar": 1
+        },
+        "lastNames": {
+          "Kakilashvili": 1
+        }
+      },
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 2,
+        "firstNames": {
+          "Georgi": 1,
+          "Kakha": 1
+        },
+        "lastNames": {
+          "Kaladze": 1,
+          "Nemsadze": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Jaba": 1
+        },
+        "lastNames": {
+          "Kankava": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Budu": 1,
+          "Giorgi": 1,
+          "Luka": 1
+        },
+        "lastNames": {
+          "Gugeshashvili": 1,
+          "Kochorashvili": 1,
+          "Zivzivadze": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 8,
+        "firstNames": {
+          "Giorgi": 3,
+          "Dachi": 1,
+          "Gabriel": 1,
+          "Irakli": 1,
+          "Khvicha": 1,
+          "Saba": 1
+        },
+        "lastNames": {
+          "Abuashvili": 1,
+          "Azarovi": 1,
+          "Gocholeishvili": 1,
+          "Goglichidze": 1,
+          "Kvaratskhelia": 1,
+          "Lordkipanidze": 1,
+          "Mamardashvili": 1,
+          "Sigua": 1
+        }
+      }
+    ],
+    "barred": [
+      "Aleksandre Chivadze",
+      "Avtandil Chkuaseli",
+      "Avtandil Gogoberidze",
+      "Boris Paichadze",
+      "Budu Zivzivadze",
+      "Dachi Lordkipanidze",
+      "David Kipiani",
+      "Gabriel Sigua",
+      "Georgi Nemsadze",
+      "Giorgi Abuashvili",
+      "Giorgi Antadze",
+      "Giorgi Gocholeishvili",
+      "Giorgi Kochorashvili",
+      "Giorgi Mamardashvili",
+      "Giorgi Tavadze",
+      "Irakli Azarovi",
+      "Jaba Kankava",
+      "Kakha Kaladze",
+      "Khvicha Kvaratskhelia",
+      "Luka Gugeshashvili",
+      "Nodar Khizanishvili",
+      "Nugzar Kakilashvili",
+      "Otar Gabelia",
+      "Ramaz Shengelia",
+      "Saba Goglichidze",
+      "Tamaz Kostava",
+      "Tengiz Sulakvelidze",
+      "Vitaly Daraselia",
+      "Vladimir Gutsaev",
+      "Vladimir Margania",
+      "Zaur Svanadze"
+    ]
+  }
+]

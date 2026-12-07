@@ -48,7 +48,7 @@ def fill_pack(pack: Path, season: str, to: int, seed: int = DEFAULT_SEED, write:
         crec = clubs.get(sq["club"]) or {}
         country = crec.get("country", "england")
         rng = random.Random(f"fill_pack|{sq['club']}|{season}|{seed}")
-        firsts, lasts = fill_squad.name_pool(country) if need else ([], [])
+        firsts, lasts = fill_squad.name_pool(country, year) if need else ([], [])
         positions = sq.setdefault("positions", {})
         count = {s: 0 for s in fill_squad.ORDER}
         for spec in positions.values():

@@ -1,0 +1,180 @@
+[
+  {
+    "country": "israel",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1920,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Yehoshua": 1
+        },
+        "lastNames": {
+          "Glazer": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "origin": "staging",
+        "people": 2,
+        "firstNames": {
+          "Nahum": 1,
+          "Yair": 1
+        },
+        "lastNames": {
+          "Nossovsky": 1,
+          "Stelmach": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "origin": "staging",
+        "people": 21,
+        "firstNames": {
+          "David": 2,
+          "Itzhak": 2,
+          "Danny": 1,
+          "Eli": 1,
+          "George": 1,
+          "Giora": 1,
+          "Menachem": 1,
+          "Mordechai": 1,
+          "Moshe": 1,
+          "Rachamim": 1,
+          "Roni": 1,
+          "Shmuel": 1,
+          "Shraga": 1,
+          "Yechezekel": 1,
+          "Yechiel": 1,
+          "Yehoshua": 1,
+          "Yisha'ayahu": 1,
+          "Yochanan": 1,
+          "Zvi": 1
+        },
+        "lastNames": {
+          "Bar": 1,
+          "Bello": 1,
+          "Ben Rimoz": 1,
+          "Borba": 1,
+          "Chazom": 1,
+          "Feigenbaum": 1,
+          "Hameiri": 1,
+          "Karako": 1,
+          "Primo": 1,
+          "Romano": 1,
+          "Rosen": 1,
+          "Rosenthal": 1,
+          "Schwager": 1,
+          "Shmulevich-Rom": 1,
+          "Shum": 1,
+          "Shuruk": 1,
+          "Spiegel": 1,
+          "Spiegler": 1,
+          "Talbi": 1,
+          "Vissoker": 1,
+          "Vollach": 1
+        }
+      },
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Alon": 1
+        },
+        "lastNames": {
+          "Mizrahi": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 4,
+        "firstNames": {
+          "Beram": 1,
+          "Itay": 1,
+          "Tal": 1,
+          "Yossi": 1
+        },
+        "lastNames": {
+          "Ben Haim": 1,
+          "Benayoun": 1,
+          "Kayal": 1,
+          "Shechter": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Eli": 1,
+          "Manor": 1,
+          "Neta": 1
+        },
+        "lastNames": {
+          "Dasa": 1,
+          "Lavi": 1,
+          "Solomon": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 4,
+        "firstNames": {
+          "Liel": 1,
+          "Omri": 1,
+          "Oscar": 1,
+          "Stav": 1
+        },
+        "lastNames": {
+          "Abada": 1,
+          "Gandelman": 1,
+          "Gloukh": 1,
+          "Lemkin": 1
+        }
+      }
+    ],
+    "barred": [
+      "Alon Mizrahi",
+      "Beram Kayal",
+      "Danny Shmulevich-Rom",
+      "David Karako",
+      "David Primo",
+      "Eli Ben Rimoz",
+      "Eli Dasa",
+      "George Borba",
+      "Giora Spiegel",
+      "Itay Shechter",
+      "Itzhak Shum",
+      "Itzhak Vissoker",
+      "Liel Abada",
+      "Manor Solomon",
+      "Menachem Bello",
+      "Mordechai Spiegler",
+      "Moshe Romano",
+      "Nahum Stelmach",
+      "Neta Lavi",
+      "Omri Gandelman",
+      "Oscar Gloukh",
+      "Rachamim Talbi",
+      "Roni Shuruk",
+      "Shmuel Rosenthal",
+      "Shraga Bar",
+      "Stav Lemkin",
+      "Tal Ben Haim",
+      "Yair Nossovsky",
+      "Yechezekel Chazom",
+      "Yechiel Hameiri",
+      "Yehoshua Feigenbaum",
+      "Yehoshua Glazer",
+      "Yisha'ayahu Schwager",
+      "Yochanan Vollach",
+      "Yossi Benayoun",
+      "Zvi Rosen"
+    ]
+  }
+]

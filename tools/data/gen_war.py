@@ -45,10 +45,10 @@ def fill_season(season: str, staging: Path, core_root: Path, taken: set, people:
         crec = clubs.get(club) or {}
         country = crec.get("country", "england")
         try:
-            firsts, lasts = fill_squad.name_pool(country)
+            firsts, lasts = fill_squad.name_pool(country, int(season[:4]))
             pool_note = ""
         except SystemExit:
-            firsts, lasts = fill_squad.name_pool("england")
+            firsts, lasts = fill_squad.name_pool("england", int(season[:4]))
             pool_note = f" Name drawn from the England pool (no {country} pool)."
         rng = random.Random(f"gen_war|{club}|{season}")
         if sq is None:
