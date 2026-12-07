@@ -4,16 +4,16 @@
     "players": [
       "miguel-angel-santoro-1942",
       "ruben-navarro-1933",
-      "raul-decaria-1865",
+      "raul-decaria-u",
       "roberto-ferreiro-1935",
       "david-acevedo-1937",
       "juan-carlos-guzman-1941",
       "raul-bernao-1941",
       "osvaldo-mura-1942",
-      "luis-suarez-1865",
+      "luis-suarez-u",
       "roque-avallay-1945",
       "raul-savoy-1940",
-      "jose-paflik-1865",
+      "jose-paflik-u",
       "miguel-mori-1943",
       "vicente-de-la-mata-1944",
       "mario-rodriguez-1937",
@@ -53,7 +53,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "raul-decaria-1865": {
+      "raul-decaria-u": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -77,7 +77,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "luis-suarez-1865": {
+      "luis-suarez-u": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -89,7 +89,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jose-paflik-1865": {
+      "jose-paflik-u": {
         "position": "half-back",
         "source": "placeholder"
       },

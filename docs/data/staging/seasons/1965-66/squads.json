@@ -44,7 +44,6 @@
       "gerry-young-1936",
       "graham-pugh-1948",
       "john-fantham-1939",
-      "jim-mccalliog-1946",
       "david-ford-1945",
       "john-quinn-1938",
       "john-hickton-1944",
@@ -60,7 +59,7 @@
       "brian-hill-1937"
     ],
     "ground": "owlerton-hillsborough",
-    "notes": "R-175: the XI of the 1966 FA Cup final only (Alan Brown; Don Megson captain). Beaten finalists 2-3. The page prints this XI without a heading; event fa-1966-cup-final-everton-sheffield-wednesday. RP-02: the 22 men of the StatsCrew 1965-66 Sheffield Wednesday stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SHEWE286/y-1965"
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Alan Brown; Don Megson captain). Beaten finalists 2-3. The page prints this XI without a heading; event fa-1966-cup-final-everton-sheffield-wednesday. RP-02: the 22 men of the StatsCrew 1965-66 Sheffield Wednesday stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SHEWE286/y-1965 FOLD65: jim-mccalliog-1946 left out here; both source rows print him for 1965-66 (mid-season move: Chelsea to Sheffield Wednesday, Oct 1965); kept in the earlier squad, chelsea."
   },
   {
     "club": "madrid-fc",
@@ -310,10 +309,9 @@
       "johnny-quigley-huddersfield-town-1865",
       "steve-smith-huddersfield-town-1865",
       "derek-stokes-1865",
-      "ray-veall-1865",
-      "don-weston-1865"
+      "ray-veall-1865"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (Huddersfield Town 1965-66); Fourth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (Huddersfield Town 1965-66); Fourth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: don-weston-1865 left out here; both source rows print him for 1965-66 (mid-season move: Leeds United to Huddersfield Town, autumn 1965); kept in the earlier squad, leeds-united.",
     "ground": "leeds-road"
   },
   {
@@ -335,14 +333,13 @@
       "mickey-bullock-1865",
       "mick-darrell-1865",
       "ron-fenton-1865",
-      "trevor-hockey-small-heath-1865",
       "alec-jackson-1865",
       "bobby-thomson-small-heath-1865",
       "denis-thwaites-1865",
       "johnny-vincent-1865",
       "geoff-vowden-1865"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (Birmingham City 1965-66); Tenth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. Ground st-andrews-birmingham: staged small-heath 1955-56 entry (St Andrew's, Birmingham City ground since 1906).",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (Birmingham City 1965-66); Tenth in the Second Division. Not a full senior squad guarantee: men with no table row are absent. Ground st-andrews-birmingham: staged small-heath 1955-56 entry (St Andrew's, Birmingham City ground since 1906). FOLD65: trevor-hockey-small-heath-1865 left out here; both source rows print him for 1965-66 (mid-season move: Newcastle United to Birmingham City, Nov 1965); kept in the earlier squad, newcastle-united.",
     "ground": "st-andrews-birmingham"
   },
   {
@@ -594,7 +591,6 @@
       "bert-murray-1942",
       "ron-harris-1944",
       "john-hollins-1946",
-      "joe-kirkup-1939",
       "joe-fascione-1945",
       "jim-barron-1943",
       "jim-thomson-1946",
@@ -609,7 +605,7 @@
       "peter-bonetti-1941",
       "marvin-hinton-1940"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Chelsea stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Chelsea stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-CHEFC932/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: joe-kirkup-1939 left out here; both source rows print him for 1965-66 (mid-season move: West Ham United to Chelsea, Mar 1966); kept in the earlier squad, west-ham-united.",
     "ground": "stamford-bridge"
   },
   {
@@ -778,13 +774,12 @@
       "dave-hollins-1938",
       "willie-penman-1939",
       "alwyn-burton-1941",
-      "keith-kettleborough-1935",
       "bobby-moncur-1945",
       "gordon-marshall-1939",
       "frank-clark-1943",
       "david-craig-1944"
     ],
-    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Newcastle United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-NEWUN757/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1954-55; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-02: the 22 men of the StatsCrew 1965-66 Newcastle United stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-NEWUN757/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1954-55; replace when research finds the ground for this season. (START65-05 ground) FOLD65: keith-kettleborough-1935 left out here; both source rows print him for 1965-66 (mid-season move: Sheffield United to Newcastle United, Jan 1966); kept in the earlier squad, sheffield-united.",
     "ground": "st-james-park-newcastle"
   },
   {
@@ -821,7 +816,6 @@
   {
     "club": "sunderland",
     "players": [
-      "neil-martin-1940",
       "george-mulhall-1936",
       "jim-baxter-1939",
       "john-ohare-1946",
@@ -843,7 +837,7 @@
       "john-parke-1937",
       "len-ashurst-1939"
     ],
-    "notes": "RP-02: the 21 men of the StatsCrew 1965-66 Sunderland stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SUNAF825/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-02: the 21 men of the StatsCrew 1965-66 Sunderland stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-SUNAF825/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: neil-martin-1940 left out here; both source rows print him for 1965-66 (mid-season move: Hibernian to Sunderland, Oct 1965); kept in the earlier squad, hibernian.",
     "ground": "roker-park"
   },
   {
@@ -2258,7 +2252,6 @@
       "frank-spraggon-1945",
       "arthur-horsfield-1946",
       "jim-irvine-1940",
-      "stan-anderson-1933",
       "richard-rooks-1940",
       "derrick-downing-1945",
       "eric-mcmordie-1946",
@@ -2272,9 +2265,10 @@
       "ron-bennett-1944",
       "david-bonds-1946",
       "tommy-byrne-1939",
-      "brian-dyson-1935"
+      "brian-dyson-1935",
+      "bobby-newman-1939"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: stan-anderson-1933 left out here; both source rows print him for 1965-66 (mid-season move: Newcastle United to Middlesbrough, Nov 1965); kept in the earlier squad, newcastle-united.",
     "positions": {
       "jim-ashurst-1939": {
         "position": "full-back",
@@ -2302,6 +2296,10 @@
       },
       "brian-dyson-1935": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "bobby-newman-1939": {
+        "position": "wing-half",
         "source": "placeholder"
       }
     },
@@ -2338,6 +2336,11 @@
       },
       "brian-dyson-1935": {
         "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "bobby-newman-1939": {
+        "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -9546,7 +9549,6 @@
   {
     "club": "bradford-park-avenue",
     "players": [
-      "albert-broadbent-1934",
       "robert-vowden-1940",
       "johnny-paine-1932",
       "jimmy-clayton-1937",
@@ -9565,9 +9567,10 @@
       "rodney-martin-1943",
       "dave-hunter-1946",
       "ken-sillett-1936",
-      "bill-glover-1947"
+      "bill-glover-1947",
+      "derek-vowden-1940"
     ],
-    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Bradford_Park_Avenue_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Bradford_Park_Avenue_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) FOLD65: albert-broadbent-1934 left out here; both source rows print him for 1965-66 (mid-season move: Doncaster Rovers 1963-1966 then Bradford Park Avenue 1965-1967 on his article, no month printed); kept in the earlier squad, doncaster-rovers.",
     "positions": {
       "robert-vowden-1940": {
         "position": "full-back",
@@ -9643,6 +9646,10 @@
       },
       "bill-glover-1947": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "derek-vowden-1940": {
+        "position": "wing-half",
         "source": "placeholder"
       }
     },
@@ -9738,6 +9745,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bill-glover-1947": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "derek-vowden-1940": {
         "tier": 2,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"

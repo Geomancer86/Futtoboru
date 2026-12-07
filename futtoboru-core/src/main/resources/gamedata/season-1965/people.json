@@ -12149,10 +12149,10 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
-    "id": "jose-paflik-1865",
+    "id": "jose-paflik-u",
     "firstName": "José",
     "lastName": "Paflik",
-    "born": "1865-01-01",
+    "born": "1937-03-21",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -12160,7 +12160,7 @@
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, second leg; no birth printed on the pages read (placeholder). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder jose-paflik-1865."
   },
   {
     "id": "jose-pastoriza-1942",
@@ -13830,10 +13830,10 @@
     "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "luis-suarez-1865",
+    "id": "luis-suarez-u",
     "firstName": "Luis",
     "lastName": "Suárez",
-    "born": "1865-01-01",
+    "born": "1939-12-09",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -13841,7 +13841,7 @@
       "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder luis-suarez-1865."
   },
   {
     "id": "luis-suarez-1938",
@@ -19210,10 +19210,10 @@
     "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
   },
   {
-    "id": "raul-decaria-1865",
+    "id": "raul-decaria-u",
     "firstName": "Raúl",
     "lastName": "Decaria",
-    "born": "1865-01-01",
+    "born": "1942-03-03",
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
@@ -19221,7 +19221,7 @@
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder raul-decaria-1865."
   },
   {
     "id": "raul-escobar-1938",

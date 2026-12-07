@@ -105897,6 +105897,19 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Robert Scott Gibson Neill, born Calton, Glasgow; Liverpool 1896-97 (page title Bobby Neill)); identification by club and years, not by name alone. Country is the club's (not sourced; many of these men were Scots). Merged duplicate robert-neil-rangers-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season (name as printed, nickname forms kept). Seen in: rangers 1897-98."
   },
   {
+    "id": "bobby-newman-1939",
+    "firstName": "Bobby",
+    "lastName": "Newman",
+    "born": "1939-03-11",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for middlesbrough 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 47.7 (START65-02)."
+  },
+  {
     "id": "bobby-noble-1865",
     "firstName": "Bobby",
     "lastName": "Noble",
@@ -162812,6 +162825,19 @@
       "https://www.wikidata.org/wiki/Q5262419"
     ],
     "notes": "R-154: birth 1928-05-31, birthplace Crayford from Wikidata Q5262419 (exact English label, footballer). England international, first staged in the XI v Rest of Europe, 1953-10-21."
+  },
+  {
+    "id": "derek-vowden-1940",
+    "firstName": "Derek",
+    "lastName": "Vowden",
+    "born": "1940-02-09",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for bradford-park-avenue 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.0 (START65-02)."
   },
   {
     "id": "derek-webb-1946",

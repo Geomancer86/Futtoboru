@@ -17,6 +17,7 @@
   ],
   "notes": "START65-07 (START_1965): England and Scotland 1965-66, 129 clubs in 6 divisions (Football League 22 + 22 + 24 + 24, Scottish League 18 + 19), every squad 20+ men (sourced men first, banded generated fillers D65), manager and chairman per club (sourced where a source says so, else generated placeholders, D30), balance and wage bill in pounds (placeholders, D30); FA Cup, League Cup, Charity Shield, Scottish Cup and Scottish League Cup editions; the real 1965-66 results are reference data only (D17). Listed on New Game since START65-UNHIDE (the START65-14 + TAC65-04 gate, producer Q4 A).",
   "files": [
+    "aliases.json",
     "clubs.json",
     "grounds.json",
     "people.json",
