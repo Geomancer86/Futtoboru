@@ -514,6 +514,8 @@ public final class Signings {
             } else {
                 chance = dist <= 1.0 && ContractTerms.age(p, day) < 21 ? AMATEUR_TERMS_ACCEPTED : 0.05;
             }
+            // RG-17: the schoolmaster's letter adds to his picking the club that wrote (the boy turned candidate)
+            chance += com.rndmodgames.futtoboru.engine.regen.BoyPromotion.bonus(Perception.candidateOf(game, p), club);
             if (u < chance * talks) {
                 return new Answer(Offer.ACCEPTED, null, null);
             }
@@ -533,7 +535,8 @@ public final class Signings {
         double extras = o.getSummerPence() / 12.0 * ContractCalendar.SUMMER_WEEKS + jobYear + o.getSigningOnPence() / 12.0;
         double worth = o.getWeeklyPence() / 12.0 * ContractCalendar.SEASON_WEEKS + extras;
         double wanted = want * (double) ContractCalendar.SEASON_WEEKS;
-        double r = worth / wanted * talks;
+        double r = worth / wanted * talks
+                + com.rndmodgames.futtoboru.engine.regen.BoyPromotion.bonus(Perception.candidateOf(game, p), club); // RG-17
         if (r >= 1 - 0.1 * u) {
             // TRF-08: terms that suit him otherwise, but less on signing than he expects: he says so (no term before
             // the club's market names a signing-on limit: nothing changes)

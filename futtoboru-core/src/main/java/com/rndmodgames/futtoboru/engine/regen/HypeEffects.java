@@ -152,11 +152,17 @@ public final class HypeEffects {
     /** @return the club's estimate of a man plus the talk it has heard about him (cached per man for one decision) */
     public static java.util.function.ToDoubleFunction<Player> withTalk(SaveGame game, Club club,
             java.util.function.ToDoubleFunction<Player> estimate, RandomSource root) {
-        if (game == null || game.getHypeClaims() == null || game.getHypeClaims().isEmpty() || !Hype.enabled(game)) {
+        if (game == null || club == null) {
             return estimate;
         }
+        // RG-17: a boy turned candidate lifts the interest of the clubs that followed him (the same term for any club)
+        estimate = BoyPromotion.withFollowing(game, club, estimate);
+        if (game.getHypeClaims() == null || game.getHypeClaims().isEmpty() || !Hype.enabled(game)) {
+            return estimate;
+        }
+        final java.util.function.ToDoubleFunction<Player> base = estimate;
         Map<Long, Double> talk = new HashMap<>();
-        return p -> estimate.applyAsDouble(p) + (p == null || p.getId() == null ? 0
+        return p -> base.applyAsDouble(p) + (p == null || p.getId() == null ? 0
                 : talk.computeIfAbsent(p.getId(), id -> interest(game, club, p, root)));
     }
 

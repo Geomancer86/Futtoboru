@@ -32,7 +32,7 @@ import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
  * <p>About a third of the regens that would come ({@link #BOY_SHARE}) come as boys: each region draws
  * {@code size} slots, each slot is a regen with the world's regen share and then a boy with {@link #BOY_SHARE}; the rest
  * of regens keep arriving at 17 by the pools. Boys already on the list grow a year older first; one who was already
- * 17 is left to RG-17. Work is O(regions x slots + clubs), never clubs squared. Every draw is on a fork named by year,
+ * 17 goes to the pools (RG-17, {@link BoyPromotion}). Work is O(regions x slots + clubs), never clubs squared. Every draw is on a fork named by year,
  * region (or club) and slot, so the same seed notes the same boys. Numbers are placeholders (D30).
  */
 public final class YouthIntake {
@@ -142,7 +142,7 @@ public final class YouthIntake {
     }
 
     /**
-     * One intake: the boys on the list grow a year older (one already 17 leaves it), then every open region notes its
+     * One intake: the boys on the list grow a year older (one turning 17 goes to the pools, RG-17), then every open region notes its
      * boys and every AI club of a Full or Quick league its own.
      *
      * @param door the game's regen door, or null (regens off, no pool: nothing happens)
@@ -155,7 +155,9 @@ public final class YouthIntake {
         }
         int year = now.getYear();
         int season = ContractCalendar.seasonOf(now.toLocalDate());
-        grow(game);
+        List<Boy> up = grow(game);
+        // RG-17: the boys who are 17 now come to the pools as the same men, before this year's new boys are noted
+        BoyPromotion.promote(game, now, root.fork("boys-up:" + year), up, regions, clubs, c -> simulated(game, c));
         double share = WorldOptions.regenShare(game).share() * BOY_SHARE;
         int noted = 0;
         for (PoolRegion region : regions) {
@@ -208,16 +210,24 @@ public final class YouthIntake {
         return out;
     }
 
-    /** every boy a year older; one who was 17 already leaves the list (RG-17 takes boys at 17 into the pools) */
-    private static void grow(SaveGame game) {
-        game.getBoys().removeIf(b -> b.getAge() >= Regens.BOY_PRO_AGE);
+    /** every boy a year older; the boys of 17 (RG-17: now, or kept from an older save) leave the list and are returned */
+    private static List<Boy> grow(SaveGame game) {
         for (Boy b : game.getBoys()) {
             Regens.growBoy(b);
         }
+        List<Boy> up = new ArrayList<>();
+        for (java.util.Iterator<Boy> it = game.getBoys().iterator(); it.hasNext();) {
+            Boy b = it.next();
+            if (b.getAge() >= Regens.BOY_PRO_AGE) {
+                up.add(b);
+                it.remove();
+            }
+        }
+        return up;
     }
 
     /** a Full or Quick league's club: the levels the world simulates match by match (D31) */
-    private static boolean simulated(SaveGame game, Club club) {
+    static boolean simulated(SaveGame game, Club club) {
         Detail d = LeagueDetail.of(game, club).detail();
         return d == Detail.FULL || d == Detail.QUICK;
     }

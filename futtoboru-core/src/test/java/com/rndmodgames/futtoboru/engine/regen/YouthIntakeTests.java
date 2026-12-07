@@ -209,21 +209,30 @@ class YouthIntakeTests extends BaseTest {
     }
 
     @Test
-    void boysAgeEachYearAndOneAlready17LeavesForRg17() {
+    void boysAgeEachYearAndComeToThePoolsAt17() {
         SaveGame g = game();
         intake(g, MAY_1892, 4L, List.of(region("sheffield", 300)), List.of(), false);
         List<Boy> first = new ArrayList<>(g.getBoys());
         assertTrue(first.size() > 3);
         int[] ages = first.stream().mapToInt(Boy::getAge).toArray();
-        intake(g, LocalDateTime.of(1893, 5, 1, 0, 0), 4L, List.of(), List.of(), false);
+        intake(g, LocalDateTime.of(1893, 5, 1, 0, 0), 4L, List.of(region("sheffield", 300)), List.of(), false);
         for (int i = 0; i < first.size(); i++) {
-            assertEquals(Math.min(17, ages[i] + 1), first.get(i).getAge(), "a year older");
-            assertTrue(g.getBoys().contains(first.get(i)));
+            if (ages[i] + 1 < 17) {
+                assertEquals(ages[i] + 1, first.get(i).getAge(), "a year older");
+                assertTrue(g.getBoys().contains(first.get(i)));
+            } else {
+                Boy b = first.get(i);
+                assertFalse(g.getBoys().contains(b), "17: off the list (RG-17: he is a candidate now)");
+                assertTrue(g.getCandidates().stream().anyMatch(c -> c.getPlayer() == b.getPlayer()));
+            }
         }
-        intake(g, LocalDateTime.of(1894, 5, 1, 0, 0), 4L, List.of(), List.of(), false);
-        intake(g, LocalDateTime.of(1895, 5, 1, 0, 0), 4L, List.of(), List.of(), false);
-        intake(g, LocalDateTime.of(1896, 5, 1, 0, 0), 4L, List.of(), List.of(), false);
-        assertTrue(g.getBoys().isEmpty(), "every first boy is past 17 and gone: " + g.getBoys().size());
+        for (int year = 1894; year <= 1896; year++) {
+            intake(g, LocalDateTime.of(year, 5, 1, 0, 0), 4L, List.of(region("sheffield", 300)), List.of(), false);
+        }
+        for (Boy b : first) {
+            assertFalse(g.getBoys().contains(b), "every first boy is 17 and in the pools");
+            assertTrue(g.getCandidates().stream().anyMatch(c -> c.getPlayer() == b.getPlayer()), "as the same man");
+        }
     }
 
     @Test

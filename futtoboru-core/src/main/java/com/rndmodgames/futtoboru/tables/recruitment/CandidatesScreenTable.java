@@ -657,6 +657,7 @@ public class CandidatesScreenTable extends VisTable {
             t.add(said).left().width(inner).minWidth(WrapLabel.narrowest()).row();
         }
         RG10bTalkHint.add(t, save, currentClub, p, game.random(), inner);
+        FollowedLine.add(t, c, currentClub, inner); // RG-17
         // the committee
         t.add(panelHead("candidates_col_committee")).left().padTop(UiTheme.space("sm")).row();
         VisLabel committee = new WrapLabel(CandidateSourcesText.committeeLine(v.committee())
@@ -742,7 +743,7 @@ public class CandidatesScreenTable extends VisTable {
             boolean tipped = entry != null && entry.getSuggestedBy() != null;
             out.add(new Row(c, report, new CandidateOpinions.Verdict(trainer, favour, tipped,
                     CandidateOpinions.score(trainer, favour, tipped,
-                            CandidateOpinions.talk(save, currentClub, p, game.random())), false), entry,
+                            CandidateOpinions.talk(save, currentClub, p, c, game.random())), false), entry,
                     CandidateOpinions.judges(report, keeper), false));
         }
         double[] scores = new double[out.size()];
