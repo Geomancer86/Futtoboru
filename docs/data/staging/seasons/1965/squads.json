@@ -19,7 +19,7 @@
       "osvaldo-bianchi-1938",
       "bartolome-castro-1940"
     ],
-    "notes": "R-177: men printed in the XIs of the Copa Libertadores 1965 final, play-off; Copa Libertadores 1965 final, second leg (substitutes included) (not a full club squad). Calendar-year season 1965. R-257: Vicente de la Mata in the Independiente XI/scorer of the 1965 Copa Libertadores final.",
+    "notes": "R-177: men printed in the XIs of the Copa Libertadores 1965 final, play-off; Copa Libertadores 1965 final, second leg (substitutes included) (not a full club squad). Calendar-year season 1965. R-257: Vicente de la Mata in the Independiente XI/scorer of the 1965 Copa Libertadores final. ARG65-03: ground generated (placeholder).",
     "positions": {
       "osvaldo-bianchi-1938": {
         "position": "right-wing",
@@ -41,7 +41,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-independiente-ground"
   },
   {
     "club": "curcc",
@@ -122,7 +123,7 @@
       "lazaro-rizzo-1944",
       "dante-ernesto-kovacevich-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "victor-torres-1938": {
         "position": "goalkeeper",
@@ -270,7 +271,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "argentinos-juniors-ground"
   },
   {
     "club": "banfield-athletic-club",
@@ -292,7 +294,7 @@
       "antonio-olmos-1938",
       "jacinto-giordano-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "orlando-bazan-1942": {
         "position": "goalkeeper",
@@ -440,7 +442,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "banfield-athletic-club-ground"
   },
   {
     "club": "boca-juniors",
@@ -462,7 +465,7 @@
       "armando-jose-rossi-1941",
       "luis-franco-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "eduardo-miguel-cabrera-1937": {
         "position": "goalkeeper",
@@ -610,7 +613,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "boca-juniors-ground"
   },
   {
     "club": "chacarita-juniors",
@@ -632,7 +636,7 @@
       "roberto-zarate-1939",
       "gabriel-ferrero-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "ignacio-godoy-1943": {
         "position": "goalkeeper",
@@ -780,7 +784,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "chacarita-juniors-ground"
   },
   {
     "club": "club-atletico-atlanta",
@@ -802,7 +807,7 @@
       "miguel-aguirre-1945",
       "sergio-pizarro-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "angel-antonio-nunez-1937": {
         "position": "goalkeeper",
@@ -950,7 +955,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-atlanta-ground"
   },
   {
     "club": "club-atletico-huracan",
@@ -972,7 +978,7 @@
       "gerardo-guerrero-1941",
       "ismael-petrovic-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "faustino-paez-1941": {
         "position": "goalkeeper",
@@ -1120,7 +1126,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-huracan-ground"
   },
   {
     "club": "club-atletico-lanus",
@@ -1142,7 +1149,7 @@
       "hilario-dominguez-1938",
       "jacinto-dominguez-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "dante-ernesto-toledo-1945": {
         "position": "goalkeeper",
@@ -1290,7 +1297,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-lanus-ground"
   },
   {
     "club": "estudiantes-la-plata",
@@ -1312,7 +1320,7 @@
       "honorio-gallardo-1941",
       "ramon-eduardo-gallo-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "gerardo-gimenez-1938": {
         "position": "goalkeeper",
@@ -1460,7 +1468,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "estudiantes-la-plata-ground"
   },
   {
     "club": "ferro-carril-oeste",
@@ -1482,7 +1491,7 @@
       "juan-valdez-1939",
       "victor-aranda-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "horacio-heredia-1937": {
         "position": "goalkeeper",
@@ -1630,7 +1639,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "ferro-carril-oeste-ground"
   },
   {
     "club": "gimnasia-y-esgrima-la-plata",
@@ -1652,7 +1662,7 @@
       "roque-ferreyra-1937",
       "dante-ferrer-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "armando-jose-caceres-1945": {
         "position": "goalkeeper",
@@ -1800,7 +1810,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "gimnasia-y-esgrima-la-plata-ground"
   },
   {
     "club": "newells-old-boys",
@@ -1822,7 +1833,7 @@
       "delfor-paz-1938",
       "angel-antonio-medina-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "antonio-maldonado-1937": {
         "position": "goalkeeper",
@@ -1970,7 +1981,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "newells-old-boys-ground"
   },
   {
     "club": "platense",
@@ -1992,7 +2004,7 @@
       "elias-maldonado-1942",
       "ruben-ibanez-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "vicente-de-luca-1941": {
         "position": "goalkeeper",
@@ -2140,7 +2152,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "platense-ground"
   },
   {
     "club": "racing-club-avellaneda",
@@ -2162,7 +2175,7 @@
       "horacio-luis-caceres-1942",
       "jose-ibanez-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "horacio-luis-ruiz-1937": {
         "position": "goalkeeper",
@@ -2310,7 +2323,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "racing-club-avellaneda-ground"
   },
   {
     "club": "river-plate-buenos-aires",
@@ -2332,7 +2346,7 @@
       "victor-prieto-1939",
       "gabriel-sandoval-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "silvio-sosa-1944": {
         "position": "goalkeeper",
@@ -2480,7 +2494,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "river-plate-buenos-aires-ground"
   },
   {
     "club": "rosario-central",
@@ -2502,7 +2517,7 @@
       "bruno-costa-1944",
       "angel-vazquez-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "roque-antonio-gomez-1940": {
         "position": "goalkeeper",
@@ -2650,7 +2665,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "rosario-central-ground"
   },
   {
     "club": "san-lorenzo-de-almagro",
@@ -2672,7 +2688,7 @@
       "genaro-valdez-1941",
       "victor-sequeira-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "norberto-luis-fernandez-1937": {
         "position": "goalkeeper",
@@ -2820,7 +2836,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "san-lorenzo-de-almagro-ground"
   },
   {
     "club": "velez-sarsfield",
@@ -2842,7 +2859,7 @@
       "ramiro-soria-1943",
       "dante-ernesto-roldan-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "aldo-casas-1941": {
         "position": "goalkeeper",
@@ -2990,7 +3007,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "velez-sarsfield-ground"
   },
   {
     "club": "all-boys",
@@ -3012,7 +3030,7 @@
       "eduardo-sosa-1937",
       "roque-bertoni-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "jose-perez-1938": {
         "position": "goalkeeper",
@@ -3160,7 +3178,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "all-boys-ground"
   },
   {
     "club": "club-almagro",
@@ -3182,7 +3201,7 @@
       "isidro-barrionuevo-1942",
       "dante-ernesto-villalba-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "gabriel-luna-1942": {
         "position": "goalkeeper",
@@ -3330,7 +3349,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-almagro-ground"
   },
   {
     "club": "argentino-de-quilmes",
@@ -3352,7 +3372,7 @@
       "gregorio-sandoval-1938",
       "emilio-fabbri-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "oscar-alfredo-coronel-1940": {
         "position": "goalkeeper",
@@ -3500,7 +3520,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "argentino-de-quilmes-ground"
   },
   {
     "club": "arsenal-de-sarandi",
@@ -3522,7 +3543,7 @@
       "raul-alberto-heredia-1940",
       "leopoldo-lucero-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "nestor-guerrero-1939": {
         "position": "goalkeeper",
@@ -3670,7 +3691,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "arsenal-de-sarandi-ground"
   },
   {
     "club": "central-cordoba-rosario",
@@ -3692,7 +3714,7 @@
       "ovidio-videla-1939",
       "genaro-rodriguez-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "oscar-alfredo-marino-1944": {
         "position": "goalkeeper",
@@ -3840,7 +3862,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "central-cordoba-rosario-ground"
   },
   {
     "club": "colon-santa-fe",
@@ -3862,7 +3885,7 @@
       "fabian-cano-1941",
       "pedro-pablo-lombardi-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "jorge-omar-barbieri-1938": {
         "position": "goalkeeper",
@@ -4010,7 +4033,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "colon-santa-fe-ground"
   },
   {
     "club": "club-atletico-defensores-de-belgrano",
@@ -4032,7 +4056,7 @@
       "fabian-cardozo-1938",
       "angel-sosa-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "honorio-orellana-1942": {
         "position": "goalkeeper",
@@ -4180,7 +4204,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-defensores-de-belgrano-ground"
   },
   {
     "club": "deportivo-espanol-buenos-aires",
@@ -4202,7 +4227,7 @@
       "dante-vega-1937",
       "jose-casas-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "teodoro-ferreyra-1942": {
         "position": "goalkeeper",
@@ -4350,7 +4375,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "deportivo-espanol-buenos-aires-ground"
   },
   {
     "club": "club-deportivo-moron",
@@ -4372,7 +4398,7 @@
       "luis-alberto-barrios-1944",
       "raul-alberto-greco-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "ramon-eduardo-escobar-1939": {
         "position": "goalkeeper",
@@ -4520,7 +4546,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-deportivo-moron-ground"
   },
   {
     "club": "sportivo-dock-sud",
@@ -4542,7 +4569,7 @@
       "miguel-angel-caruso-1940",
       "vicente-marino-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "gregorio-ledesma-1942": {
         "position": "goalkeeper",
@@ -4690,7 +4717,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "sportivo-dock-sud-ground"
   },
   {
     "club": "club-el-porvenir",
@@ -4712,7 +4740,7 @@
       "carlos-alberto-contreras-1938",
       "alfredo-marcelo-dominguez-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "jacinto-toledo-1940": {
         "position": "goalkeeper",
@@ -4860,7 +4888,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-el-porvenir-ground"
   },
   {
     "club": "excursionistas-buenos-aires",
@@ -4882,7 +4911,7 @@
       "vicente-ledesma-1937",
       "norberto-luis-duarte-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "valentin-videla-1944": {
         "position": "goalkeeper",
@@ -5030,7 +5059,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "excursionistas-buenos-aires-ground"
   },
   {
     "club": "deportivo-italiano-buenos-aires",
@@ -5052,7 +5082,7 @@
       "carlos-alberto-cisneros-1937",
       "nestor-fabian-guerrero-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "norberto-lucero-1939": {
         "position": "goalkeeper",
@@ -5200,7 +5230,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "deportivo-italiano-buenos-aires-ground"
   },
   {
     "club": "club-atletico-los-andes",
@@ -5222,7 +5253,7 @@
       "francisco-ortiz-1943",
       "miguel-angel-petrovic-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "gregorio-weber-1938": {
         "position": "goalkeeper",
@@ -5370,7 +5401,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-los-andes-ground"
   },
   {
     "club": "nueva-chicago",
@@ -5392,7 +5424,7 @@
       "angel-antonio-giordano-1943",
       "orlando-garcia-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "nestor-casas-1940": {
         "position": "goalkeeper",
@@ -5540,7 +5572,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "nueva-chicago-ground"
   },
   {
     "club": "quilmes-cricket-club",
@@ -5562,7 +5595,7 @@
       "roberto-oscar-barrionuevo-1943",
       "bernardo-cabrera-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "domingo-ramon-rios-1945": {
         "position": "goalkeeper",
@@ -5710,7 +5743,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "quilmes-cricket-club-ground"
   },
   {
     "club": "club-atletico-san-telmo",
@@ -5732,7 +5766,7 @@
       "armando-jose-rodriguez-1945",
       "vicente-fernandez-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "horacio-correa-1941": {
         "position": "goalkeeper",
@@ -5880,7 +5914,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-san-telmo-ground"
   },
   {
     "club": "club-atletico-sarmiento-junin",
@@ -5902,7 +5937,7 @@
       "rodolfo-anselmo-herrera-1941",
       "alberto-ojeda-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "eduardo-miguel-mariani-1943": {
         "position": "goalkeeper",
@@ -6050,7 +6085,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-sarmiento-junin-ground"
   },
   {
     "club": "talleres-remedios-de-escalada",
@@ -6072,7 +6108,7 @@
       "humberto-pereyra-1941",
       "jorge-sandoval-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "tomas-ricci-1941": {
         "position": "goalkeeper",
@@ -6220,7 +6256,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "talleres-remedios-de-escalada-ground"
   },
   {
     "club": "club-atletico-temperley",
@@ -6242,7 +6279,7 @@
       "elias-palacios-1938",
       "hector-hugo-avila-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "norberto-luis-ferreyra-1945": {
         "position": "goalkeeper",
@@ -6390,7 +6427,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-temperley-ground"
   },
   {
     "club": "club-atletico-tigre",
@@ -6412,7 +6450,7 @@
       "honorio-ibanez-1940",
       "luis-alberto-arce-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "sergio-suarez-1944": {
         "position": "goalkeeper",
@@ -6560,7 +6598,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-tigre-ground"
   },
   {
     "club": "club-atletico-union-santa-fe",
@@ -6582,7 +6621,7 @@
       "anibal-salinas-1944",
       "horacio-videla-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "nicolas-herrera-1938": {
         "position": "goalkeeper",
@@ -6730,7 +6769,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-union-santa-fe-ground"
   },
   {
     "club": "villa-dalmine",
@@ -6752,7 +6792,7 @@
       "domingo-rizzo-1942",
       "dante-bianchi-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "pedro-vidal-1937": {
         "position": "goalkeeper",
@@ -6900,7 +6940,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "villa-dalmine-ground"
   },
   {
     "club": "club-almirante-brown",
@@ -6922,7 +6963,7 @@
       "elias-giordano-1941",
       "jorge-omar-rios-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "pedro-pablo-garcia-1940": {
         "position": "goalkeeper",
@@ -7070,7 +7111,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-almirante-brown-ground"
   },
   {
     "club": "estudiantes-buenos-aires",
@@ -7092,7 +7134,7 @@
       "domingo-vera-1938",
       "isidro-rinaldi-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "leopoldo-ayala-1940": {
         "position": "goalkeeper",
@@ -7240,7 +7282,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "estudiantes-buenos-aires-ground"
   },
   {
     "club": "club-atletico-colegiales-argentina",
@@ -7262,7 +7305,7 @@
       "norberto-palacios-1939",
       "norberto-luis-orellana-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "domingo-ricci-1939": {
         "position": "goalkeeper",
@@ -7410,7 +7453,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-colegiales-argentina-ground"
   },
   {
     "club": "fenix-buenos-aires-1965",
@@ -7432,7 +7476,7 @@
       "roque-vazquez-1941",
       "bernardo-maldonado-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "roberto-olivera-1940": {
         "position": "goalkeeper",
@@ -7580,7 +7624,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "fenix-buenos-aires-1965-ground"
   },
   {
     "club": "lujan-1965",
@@ -7602,7 +7647,7 @@
       "roberto-oscar-sosa-1943",
       "lorenzo-gallardo-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "norberto-luis-tolosa-1937": {
         "position": "goalkeeper",
@@ -7750,7 +7795,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "lujan-1965-ground"
   },
   {
     "club": "liniers-1965",
@@ -7772,7 +7818,7 @@
       "armando-coronel-1945",
       "eduardo-castro-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "primo-rinaldi-1943": {
         "position": "goalkeeper",
@@ -7920,7 +7966,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "liniers-1965-ground"
   },
   {
     "club": "leandro-n-alem-1965",
@@ -7942,7 +7989,7 @@
       "bruno-quiroga-1943",
       "jorge-omar-larrea-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "osvaldo-mariani-1938": {
         "position": "goalkeeper",
@@ -8090,7 +8137,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "leandro-n-alem-1965-ground"
   },
   {
     "club": "defensores-de-cambaceres-1965",
@@ -8112,7 +8160,7 @@
       "juan-carlos-fontana-1939",
       "pedro-aguirre-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "enrique-soria-1941": {
         "position": "goalkeeper",
@@ -8260,7 +8308,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "defensores-de-cambaceres-1965-ground"
   },
   {
     "club": "arsenal-de-llavallol-1965",
@@ -8282,7 +8331,7 @@
       "teodoro-navarro-1940",
       "ricardo-daniel-dominguez-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "hugo-moretti-1937": {
         "position": "goalkeeper",
@@ -8430,7 +8479,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "arsenal-de-llavallol-1965-ground"
   },
   {
     "club": "flandria-1965",
@@ -8452,7 +8502,7 @@
       "miguel-angel-gallardo-1938",
       "domingo-romero-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "hugo-mariani-1941": {
         "position": "goalkeeper",
@@ -8600,7 +8650,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "flandria-1965-ground"
   },
   {
     "club": "deportivo-riestra",
@@ -8622,7 +8673,7 @@
       "anibal-echeverria-1937",
       "angel-rojas-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "anibal-ernesto-longo-1942": {
         "position": "goalkeeper",
@@ -8770,7 +8821,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "deportivo-riestra-ground"
   },
   {
     "club": "comunicaciones-buenos-aires-1965",
@@ -8792,7 +8844,7 @@
       "mario-valdez-1941",
       "oscar-colombo-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "jorge-omar-bustos-1939": {
         "position": "goalkeeper",
@@ -8940,7 +8992,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "comunicaciones-buenos-aires-1965-ground"
   },
   {
     "club": "sacachispas-1965",
@@ -8962,7 +9015,7 @@
       "ovidio-rojas-1944",
       "raul-alberto-orellana-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "marcelo-dominguez-1942": {
         "position": "goalkeeper",
@@ -9110,7 +9163,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "sacachispas-1965-ground"
   },
   {
     "club": "barracas-central",
@@ -9132,7 +9186,7 @@
       "luis-alberto-prieto-1940",
       "victor-pereyra-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "hilario-barrionuevo-1942": {
         "position": "goalkeeper",
@@ -9280,7 +9334,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "barracas-central-ground"
   },
   {
     "club": "jj-urquiza-1965",
@@ -9302,7 +9357,7 @@
       "teodoro-medina-1942",
       "anibal-barrios-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "vicente-zapata-1940": {
         "position": "goalkeeper",
@@ -9450,7 +9505,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "jj-urquiza-1965-ground"
   },
   {
     "club": "brown-de-adrogue-1965",
@@ -9472,7 +9528,7 @@
       "carlos-alberto-olivera-1938",
       "dionisio-greco-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "francisco-larrea-1942": {
         "position": "goalkeeper",
@@ -9620,7 +9676,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "brown-de-adrogue-1965-ground"
   },
   {
     "club": "porteno-ac-1965",
@@ -9642,7 +9699,7 @@
       "ernesto-petrovic-1944",
       "jorge-medina-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "alfredo-marcelo-videla-1945": {
         "position": "goalkeeper",
@@ -9790,7 +9847,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "porteno-ac-1965-ground"
   },
   {
     "club": "sportivo-palermo-villa-lynch-1965",
@@ -9812,7 +9870,7 @@
       "ramon-eduardo-bustos-1944",
       "ruben-dario-colombo-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "juan-carlos-casas-1942": {
         "position": "goalkeeper",
@@ -9960,7 +10018,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "sportivo-palermo-villa-lynch-1965-ground"
   },
   {
     "club": "9-de-julio-merlo-1965",
@@ -9982,7 +10041,7 @@
       "juan-carlos-gonzalez-1941",
       "bartolome-gatti-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "victor-martinez-1943": {
         "position": "goalkeeper",
@@ -10130,7 +10189,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "9-de-julio-merlo-1965-ground"
   },
   {
     "club": "club-atletico-acassuso",
@@ -10152,7 +10212,7 @@
       "alberto-iturralde-1940",
       "gregorio-ramirez-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "ramon-eduardo-mena-1937": {
         "position": "goalkeeper",
@@ -10300,7 +10360,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-acassuso-ground"
   },
   {
     "club": "atlas-buenos-aires-1965",
@@ -10322,7 +10383,7 @@
       "osvaldo-lopez-1943",
       "amadeo-barrios-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "victor-hugo-torres-1939": {
         "position": "goalkeeper",
@@ -10470,7 +10531,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "atlas-buenos-aires-1965-ground"
   },
   {
     "club": "central-argentino-san-martin-1965",
@@ -10492,7 +10554,7 @@
       "miguel-angel-marino-1943",
       "horacio-avila-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "hilario-acosta-1939": {
         "position": "goalkeeper",
@@ -10640,7 +10702,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "central-argentino-san-martin-1965-ground"
   },
   {
     "club": "centro-espanol-villa-sarmiento-1965",
@@ -10662,7 +10725,7 @@
       "leopoldo-bertoni-1937",
       "jacinto-prieto-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "ignacio-kaufmann-1940": {
         "position": "goalkeeper",
@@ -10810,7 +10873,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "centro-espanol-villa-sarmiento-1965-ground"
   },
   {
     "club": "defensores-de-almagro-1965",
@@ -10832,7 +10896,7 @@
       "primo-bazan-1940",
       "jorge-novak-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "hugo-petrovic-1945": {
         "position": "goalkeeper",
@@ -10980,7 +11044,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "defensores-de-almagro-1965-ground"
   },
   {
     "club": "defensores-de-corrientes-1965",
@@ -11002,7 +11067,7 @@
       "ruben-avila-1941",
       "norberto-weber-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "alfredo-lombardi-1938": {
         "position": "goalkeeper",
@@ -11150,7 +11215,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "defensores-de-corrientes-1965-ground"
   },
   {
     "club": "deportivo-paraguayo-1965",
@@ -11172,7 +11238,7 @@
       "honorio-alvarez-1944",
       "jorge-omar-iturralde-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "enrique-leone-1943": {
         "position": "goalkeeper",
@@ -11320,7 +11386,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "deportivo-paraguayo-1965-ground"
   },
   {
     "club": "club-atletico-ferrocarril-midland",
@@ -11342,7 +11409,7 @@
       "dante-ernesto-sequeira-1945",
       "norberto-luis-pons-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "roque-greco-1938": {
         "position": "goalkeeper",
@@ -11490,7 +11557,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-atletico-ferrocarril-midland-ground"
   },
   {
     "club": "general-lamadrid-1965",
@@ -11512,7 +11580,7 @@
       "rodolfo-lamas-1943",
       "horacio-luis-lombardi-1937"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "roque-kaufmann-1939": {
         "position": "goalkeeper",
@@ -11660,7 +11728,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "general-lamadrid-1965-ground"
   },
   {
     "club": "general-mitre-sarandi-1965",
@@ -11682,7 +11751,7 @@
       "alfredo-santillan-1938",
       "ricardo-soler-1941"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "ramon-novak-1945": {
         "position": "goalkeeper",
@@ -11830,7 +11899,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "general-mitre-sarandi-1965-ground"
   },
   {
     "club": "general-san-martin-avellaneda-1965",
@@ -11852,7 +11922,7 @@
       "bernardo-greco-1944",
       "teodoro-costa-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "alberto-salinas-1943": {
         "position": "goalkeeper",
@@ -12000,7 +12070,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "general-san-martin-avellaneda-1965-ground"
   },
   {
     "club": "ituzaingo-1965",
@@ -12022,7 +12093,7 @@
       "mario-alfredo-ferreyra-1941",
       "fermin-ibarra-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "primo-dufour-1938": {
         "position": "goalkeeper",
@@ -12170,7 +12241,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "ituzaingo-1965-ground"
   },
   {
     "club": "juventud-de-bernal-1965",
@@ -12192,7 +12264,7 @@
       "nicolas-figueroa-1944",
       "rodolfo-gonzalez-1945"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "roberto-weber-1937": {
         "position": "goalkeeper",
@@ -12340,7 +12412,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "juventud-de-bernal-1965-ground"
   },
   {
     "club": "juventud-unida-san-miguel-1965",
@@ -12362,7 +12435,7 @@
       "alberto-ruben-cardozo-1939",
       "humberto-weber-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "jose-luis-fernandez-1942": {
         "position": "goalkeeper",
@@ -12510,7 +12583,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "juventud-unida-san-miguel-1965-ground"
   },
   {
     "club": "la-paternal-1965",
@@ -12532,7 +12606,7 @@
       "jorge-gonzalez-1943",
       "victor-hugo-duarte-1943"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "pedro-cuello-1940": {
         "position": "goalkeeper",
@@ -12680,7 +12754,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "la-paternal-1965-ground"
   },
   {
     "club": "luz-y-fuerza-villa-udaondo-1965",
@@ -12702,7 +12777,7 @@
       "ruben-dario-dominguez-1942",
       "norberto-rios-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "amadeo-soler-1937": {
         "position": "goalkeeper",
@@ -12850,7 +12925,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "luz-y-fuerza-villa-udaondo-1965-ground"
   },
   {
     "club": "macabi-buenos-aires-1965",
@@ -12872,7 +12948,7 @@
       "angel-antonio-ponce-1940",
       "norberto-luis-ayala-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "edgardo-arce-1937": {
         "position": "goalkeeper",
@@ -13020,7 +13096,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "macabi-buenos-aires-1965-ground"
   },
   {
     "club": "pirana-buenos-aires-1965",
@@ -13042,7 +13119,7 @@
       "rodolfo-anselmo-bravo-1937",
       "edgardo-morales-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "hector-fabbri-1939": {
         "position": "goalkeeper",
@@ -13190,7 +13267,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "pirana-buenos-aires-1965-ground"
   },
   {
     "club": "club-tristan-suarez",
@@ -13212,7 +13290,7 @@
       "angel-antonio-rossi-1945",
       "dante-ernesto-sosa-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "ramiro-gallo-1939": {
         "position": "goalkeeper",
@@ -13360,7 +13438,8 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "club-tristan-suarez-ground"
   },
   {
     "club": "victoriano-arenas-1965",
@@ -13382,7 +13461,7 @@
       "antonio-rafael-ponce-1945",
       "nicolas-arias-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
       "angel-ortiz-1945": {
         "position": "goalkeeper",
@@ -13530,6 +13609,7 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
-    }
+    },
+    "ground": "victoriano-arenas-1965-ground"
   }
 ]

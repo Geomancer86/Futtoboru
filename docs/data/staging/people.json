@@ -657853,5 +657853,2078 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "lorenzo-longo-1922",
+    "firstName": "Lorenzo",
+    "lastName": "Longo",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of argentinos-juniors 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "anibal-garcia-1919",
+    "firstName": "Aníbal",
+    "lastName": "García",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of argentinos-juniors 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "julio-cesar-caruso-1915",
+    "firstName": "Julio César",
+    "lastName": "Caruso",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of banfield-athletic-club 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "fermin-ayala-1922",
+    "firstName": "Fermín",
+    "lastName": "Ayala",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of banfield-athletic-club 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "nestor-rossi-1911",
+    "firstName": "Néstor",
+    "lastName": "Rossi",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "Director tecnico of boca-juniors at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Néstor Rossi', 18 de abril de 1965 to 2 de octubre de 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "teodoro-martinez-1920",
+    "firstName": "Teodoro",
+    "lastName": "Martínez",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of boca-juniors 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "nestor-fabian-pereyra-1908",
+    "firstName": "Néstor Fabián",
+    "lastName": "Pereyra",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of chacarita-juniors 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bartolome-pellegrini-1900",
+    "firstName": "Bartolomé",
+    "lastName": "Pellegrini",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of chacarita-juniors 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vicente-ledesma-1918",
+    "firstName": "Vicente",
+    "lastName": "Ledesma",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-atlanta 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "raul-alberto-costa-1901",
+    "firstName": "Raúl Alberto",
+    "lastName": "Costa",
+    "born": "1901",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-atlanta 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ruben-pereyra-1923",
+    "firstName": "Rubén",
+    "lastName": "Pereyra",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-huracan 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "atilio-barrionuevo-1912",
+    "firstName": "Atilio",
+    "lastName": "Barrionuevo",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-huracan 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "manuel-giudice-1919",
+    "firstName": "Manuel",
+    "lastName": "Giudice",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+    ],
+    "notes": "Director tecnico of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente ('Manuel Giudice', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1919: placeholder (D30)."
+  },
+  {
+    "id": "jose-luis-palacios-1902",
+    "firstName": "José Luis",
+    "lastName": "Palacios",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-independiente 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "julio-areso-1917",
+    "firstName": "Julio",
+    "lastName": "Areso",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+    ],
+    "notes": "Director tecnico of club-atletico-lanus at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús ('Julio Areso', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1917: placeholder (D30)."
+  },
+  {
+    "id": "rodolfo-schmidt-1906",
+    "firstName": "Rodolfo",
+    "lastName": "Schmidt",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-lanus 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "osvaldo-zubeldia-1926",
+    "firstName": "Osvaldo",
+    "lastName": "Zubeldía",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
+    ],
+    "notes": "Director tecnico of estudiantes-la-plata at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata ('Osvaldo Zubeldía', 1965 to 1970); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
+    "id": "mario-etchegaray-1919",
+    "firstName": "Mario",
+    "lastName": "Etchegaray",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of estudiantes-la-plata 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enrique-daniel-vera-1916",
+    "firstName": "Enrique Daniel",
+    "lastName": "Vera",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of ferro-carril-oeste 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "aldo-palumbo-1921",
+    "firstName": "Aldo",
+    "lastName": "Palumbo",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of ferro-carril-oeste 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-fontana-1911",
+    "firstName": "José",
+    "lastName": "Fontana",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "anibal-ernesto-zarate-1901",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Zárate",
+    "born": "1901",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ubaldo-ledesma-1914",
+    "firstName": "Ubaldo",
+    "lastName": "Ledesma",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of newells-old-boys 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "walter-castro-1912",
+    "firstName": "Walter",
+    "lastName": "Castro",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of newells-old-boys 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pascual-marino-1925",
+    "firstName": "Pascual",
+    "lastName": "Marino",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of platense 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "juan-carlos-montenegro-1918",
+    "firstName": "Juan Carlos",
+    "lastName": "Montenegro",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of platense 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "juan-jose-pizzuti-1911",
+    "firstName": "Juan José",
+    "lastName": "Pizzuti",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
+    ],
+    "notes": "Director tecnico of racing-club-avellaneda at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club ('Juan José Pizzuti', 1965 to None); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "jorge-contreras-1921",
+    "firstName": "Jorge",
+    "lastName": "Contreras",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of racing-club-avellaneda 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "renato-cesarini-1916",
+    "firstName": "Renato",
+    "lastName": "Cesarini",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
+    ],
+    "notes": "Director tecnico of river-plate-buenos-aires at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate ('Renato Cesarini', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1916: placeholder (D30)."
+  },
+  {
+    "id": "atilio-sosa-1906",
+    "firstName": "Atilio",
+    "lastName": "Sosa",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of river-plate-buenos-aires 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roberto-garcia-1907",
+    "firstName": "Roberto",
+    "lastName": "García",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of rosario-central 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bernardo-roldan-1906",
+    "firstName": "Bernardo",
+    "lastName": "Roldán",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of rosario-central 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hector-morales-1913",
+    "firstName": "Héctor",
+    "lastName": "Morales",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of san-lorenzo-de-almagro 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "gerardo-marino-1914",
+    "firstName": "Gerardo",
+    "lastName": "Marino",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of san-lorenzo-de-almagro 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jorge-ismael-ruiz-1911",
+    "firstName": "Jorge Ismael",
+    "lastName": "Ruiz",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+    ],
+    "notes": "Director tecnico of velez-sarsfield at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield ('Jorge Ismael Ruiz', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "hector-hugo-duarte-1919",
+    "firstName": "Héctor Hugo",
+    "lastName": "Duarte",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of velez-sarsfield 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roberto-caceres-1921",
+    "firstName": "Roberto",
+    "lastName": "Cáceres",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of all-boys 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "oscar-cuello-1899",
+    "firstName": "Oscar",
+    "lastName": "Cuello",
+    "born": "1899",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of all-boys 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "eduardo-miguel-olmos-1920",
+    "firstName": "Eduardo Miguel",
+    "lastName": "Olmos",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-almagro 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "fabian-morales-1919",
+    "firstName": "Fabián",
+    "lastName": "Morales",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-almagro 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alberto-ruben-ferrari-1921",
+    "firstName": "Alberto Rubén",
+    "lastName": "Ferrari",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of argentino-de-quilmes 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "edgardo-ayala-1916",
+    "firstName": "Edgardo",
+    "lastName": "Ayala",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of argentino-de-quilmes 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bruno-heredia-1909",
+    "firstName": "Bruno",
+    "lastName": "Heredia",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of arsenal-de-sarandi 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alfredo-marcelo-carrizo-1921",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Carrizo",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of arsenal-de-sarandi 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "mauricio-carrizo-1923",
+    "firstName": "Mauricio",
+    "lastName": "Carrizo",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of central-cordoba-rosario 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "francisco-javier-toledo-1912",
+    "firstName": "Francisco Javier",
+    "lastName": "Toledo",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of central-cordoba-rosario 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jacinto-aguirre-1919",
+    "firstName": "Jacinto",
+    "lastName": "Aguirre",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of colon-santa-fe 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-pablo-gimenez-1916",
+    "firstName": "Pedro Pablo",
+    "lastName": "Giménez",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of colon-santa-fe 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "walter-hernan-ramirez-1913",
+    "firstName": "Walter Hernán",
+    "lastName": "Ramírez",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-defensores-de-belgrano 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roberto-correa-1923",
+    "firstName": "Roberto",
+    "lastName": "Correa",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-defensores-de-belgrano 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "teodoro-moretti-1924",
+    "firstName": "Teodoro",
+    "lastName": "Moretti",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of deportivo-espanol-buenos-aires 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pascual-bazan-1904",
+    "firstName": "Pascual",
+    "lastName": "Bazán",
+    "born": "1904",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of deportivo-espanol-buenos-aires 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "mario-alfredo-aranda-1908",
+    "firstName": "Mario Alfredo",
+    "lastName": "Aranda",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-deportivo-moron 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hugo-armando-rivero-1903",
+    "firstName": "Hugo Armando",
+    "lastName": "Rivero",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-deportivo-moron 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dionisio-maldonado-1915",
+    "firstName": "Dionisio",
+    "lastName": "Maldonado",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of sportivo-dock-sud 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "luis-alberto-ponce-1915",
+    "firstName": "Luis Alberto",
+    "lastName": "Ponce",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of sportivo-dock-sud 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ruben-ibanez-1908",
+    "firstName": "Rubén",
+    "lastName": "Ibáñez",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-el-porvenir 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "gerardo-paez-1902",
+    "firstName": "Gerardo",
+    "lastName": "Páez",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-el-porvenir 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "anibal-franco-1912",
+    "firstName": "Aníbal",
+    "lastName": "Franco",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of excursionistas-buenos-aires 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "francisco-maldonado-1910",
+    "firstName": "Francisco",
+    "lastName": "Maldonado",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of excursionistas-buenos-aires 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "salvador-campos-1926",
+    "firstName": "Salvador",
+    "lastName": "Campos",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of deportivo-italiano-buenos-aires 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "atilio-luna-1905",
+    "firstName": "Atilio",
+    "lastName": "Luna",
+    "born": "1905",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of deportivo-italiano-buenos-aires 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hilario-vazquez-1927",
+    "firstName": "Hilario",
+    "lastName": "Vázquez",
+    "born": "1927",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-los-andes 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "nicolas-cisneros-1922",
+    "firstName": "Nicolás",
+    "lastName": "Cisneros",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-los-andes 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jorge-contreras-1907",
+    "firstName": "Jorge",
+    "lastName": "Contreras",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of nueva-chicago 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pascual-quiroga-1903",
+    "firstName": "Pascual",
+    "lastName": "Quiroga",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of nueva-chicago 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roque-moretti-1913",
+    "firstName": "Roque",
+    "lastName": "Moretti",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of quilmes-cricket-club 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "anibal-ernesto-iturralde-1903",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Iturralde",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of quilmes-cricket-club 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hugo-armando-longo-1913",
+    "firstName": "Hugo Armando",
+    "lastName": "Longo",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-san-telmo 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vicente-herrera-1920",
+    "firstName": "Vicente",
+    "lastName": "Herrera",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-san-telmo 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enrique-caruso-1919",
+    "firstName": "Enrique",
+    "lastName": "Caruso",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-sarmiento-junin 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roberto-oscar-bruno-1922",
+    "firstName": "Roberto Oscar",
+    "lastName": "Bruno",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-sarmiento-junin 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enrique-contreras-1921",
+    "firstName": "Enrique",
+    "lastName": "Contreras",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of talleres-remedios-de-escalada 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ramon-eduardo-ojeda-1919",
+    "firstName": "Ramón Eduardo",
+    "lastName": "Ojeda",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of talleres-remedios-de-escalada 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "victor-olmos-1924",
+    "firstName": "Víctor",
+    "lastName": "Olmos",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-temperley 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "luis-alberto-palacios-1912",
+    "firstName": "Luis Alberto",
+    "lastName": "Palacios",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-temperley 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "delfor-rizzo-1918",
+    "firstName": "Delfor",
+    "lastName": "Rizzo",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-tigre 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "raul-alberto-perez-1916",
+    "firstName": "Raúl Alberto",
+    "lastName": "Pérez",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-tigre 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ovidio-bianchi-1907",
+    "firstName": "Ovidio",
+    "lastName": "Bianchi",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-union-santa-fe 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "gabriel-romero-1921",
+    "firstName": "Gabriel",
+    "lastName": "Romero",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-union-santa-fe 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "antonio-molina-1926",
+    "firstName": "Antonio",
+    "lastName": "Molina",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of villa-dalmine 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "francisco-barbieri-1907",
+    "firstName": "Francisco",
+    "lastName": "Barbieri",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of villa-dalmine 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "rodolfo-anselmo-marino-1918",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Marino",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-almirante-brown 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bruno-carrizo-1923",
+    "firstName": "Bruno",
+    "lastName": "Carrizo",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-almirante-brown 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "fabian-perez-1910",
+    "firstName": "Fabián",
+    "lastName": "Pérez",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of estudiantes-buenos-aires 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ramon-gallo-1913",
+    "firstName": "Ramón",
+    "lastName": "Gallo",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of estudiantes-buenos-aires 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "julio-cesar-suarez-1911",
+    "firstName": "Julio César",
+    "lastName": "Suárez",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-colegiales-argentina 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-luis-cisneros-1909",
+    "firstName": "José Luis",
+    "lastName": "Cisneros",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-colegiales-argentina 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "norberto-giordano-1925",
+    "firstName": "Norberto",
+    "lastName": "Giordano",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of fenix-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "isidro-franco-1903",
+    "firstName": "Isidro",
+    "lastName": "Franco",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of fenix-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alberto-ruben-gallardo-1921",
+    "firstName": "Alberto Rubén",
+    "lastName": "Gallardo",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of lujan-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "victor-giordano-1906",
+    "firstName": "Víctor",
+    "lastName": "Giordano",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of lujan-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hilario-vera-1920",
+    "firstName": "Hilario",
+    "lastName": "Vera",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of liniers-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hector-hugo-rios-1904",
+    "firstName": "Héctor Hugo",
+    "lastName": "Ríos",
+    "born": "1904",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of liniers-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "francisco-javier-godoy-1922",
+    "firstName": "Francisco Javier",
+    "lastName": "Godoy",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of leandro-n-alem-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "atilio-santiago-castro-1913",
+    "firstName": "Atilio Santiago",
+    "lastName": "Castro",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of leandro-n-alem-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ruben-dario-pons-1926",
+    "firstName": "Rubén Darío",
+    "lastName": "Pons",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of defensores-de-cambaceres-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "francisco-leone-1922",
+    "firstName": "Francisco",
+    "lastName": "Leone",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of defensores-de-cambaceres-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "lorenzo-zubiria-1924",
+    "firstName": "Lorenzo",
+    "lastName": "Zubiría",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of arsenal-de-llavallol-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "osvaldo-cisneros-1914",
+    "firstName": "Osvaldo",
+    "lastName": "Cisneros",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of arsenal-de-llavallol-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "genaro-molina-1922",
+    "firstName": "Genaro",
+    "lastName": "Molina",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of flandria-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "antonio-rafael-correa-1910",
+    "firstName": "Antonio Rafael",
+    "lastName": "Correa",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of flandria-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hilario-carrizo-1908",
+    "firstName": "Hilario",
+    "lastName": "Carrizo",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of deportivo-riestra 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "angel-ruiz-1922",
+    "firstName": "Ángel",
+    "lastName": "Ruiz",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of deportivo-riestra 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ramon-eduardo-mancini-1917",
+    "firstName": "Ramón Eduardo",
+    "lastName": "Mancini",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of comunicaciones-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "mauricio-novak-1916",
+    "firstName": "Mauricio",
+    "lastName": "Novak",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of comunicaciones-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "dionisio-arias-1916",
+    "firstName": "Dionisio",
+    "lastName": "Arias",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of sacachispas-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "faustino-tapia-1903",
+    "firstName": "Faustino",
+    "lastName": "Tapia",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of sacachispas-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "francisco-longo-1917",
+    "firstName": "Francisco",
+    "lastName": "Longo",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of barracas-central 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "fabian-nunez-1908",
+    "firstName": "Fabián",
+    "lastName": "Núñez",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of barracas-central 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "tomas-barrionuevo-1918",
+    "firstName": "Tomás",
+    "lastName": "Barrionuevo",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of jj-urquiza-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "juan-carlos-pizarro-1915",
+    "firstName": "Juan Carlos",
+    "lastName": "Pizarro",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of jj-urquiza-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "rodolfo-echeverria-1919",
+    "firstName": "Rodolfo",
+    "lastName": "Echeverría",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of brown-de-adrogue-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ignacio-duarte-1909",
+    "firstName": "Ignacio",
+    "lastName": "Duarte",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of brown-de-adrogue-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "humberto-vega-1910",
+    "firstName": "Humberto",
+    "lastName": "Vega",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of porteno-ac-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enrique-roldan-1912",
+    "firstName": "Enrique",
+    "lastName": "Roldán",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of porteno-ac-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "edgardo-arce-1919",
+    "firstName": "Edgardo",
+    "lastName": "Arce",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of sportivo-palermo-villa-lynch-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "marcelo-bazan-1903",
+    "firstName": "Marcelo",
+    "lastName": "Bazán",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of sportivo-palermo-villa-lynch-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "alberto-ruben-ojeda-1913",
+    "firstName": "Alberto Rubén",
+    "lastName": "Ojeda",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of 9-de-julio-merlo-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "genaro-juarez-1908",
+    "firstName": "Genaro",
+    "lastName": "Juárez",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of 9-de-julio-merlo-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "faustino-paz-1924",
+    "firstName": "Faustino",
+    "lastName": "Paz",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-acassuso 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "walter-hernan-colombo-1912",
+    "firstName": "Walter Hernán",
+    "lastName": "Colombo",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-acassuso 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "nestor-morales-1907",
+    "firstName": "Néstor",
+    "lastName": "Morales",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of atlas-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "sergio-cuello-1899",
+    "firstName": "Sergio",
+    "lastName": "Cuello",
+    "born": "1899",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of atlas-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ignacio-dominguez-1910",
+    "firstName": "Ignacio",
+    "lastName": "Domínguez",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of central-argentino-san-martin-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-pablo-pons-1920",
+    "firstName": "Pedro Pablo",
+    "lastName": "Pons",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of central-argentino-san-martin-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-pablo-dufour-1918",
+    "firstName": "Pedro Pablo",
+    "lastName": "Dufour",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of centro-espanol-villa-sarmiento-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "antonio-rafael-aguirre-1912",
+    "firstName": "Antonio Rafael",
+    "lastName": "Aguirre",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of centro-espanol-villa-sarmiento-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "antonio-rafael-zarate-1914",
+    "firstName": "Antonio Rafael",
+    "lastName": "Zárate",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of defensores-de-almagro-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "atilio-santiago-dominguez-1902",
+    "firstName": "Atilio Santiago",
+    "lastName": "Domínguez",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of defensores-de-almagro-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "armando-jose-palumbo-1909",
+    "firstName": "Armando José",
+    "lastName": "Palumbo",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of defensores-de-corrientes-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ricardo-etchegaray-1911",
+    "firstName": "Ricardo",
+    "lastName": "Etchegaray",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of defensores-de-corrientes-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-colombo-1911",
+    "firstName": "José",
+    "lastName": "Colombo",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of deportivo-paraguayo-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "mario-alfredo-aguirre-1900",
+    "firstName": "Mario Alfredo",
+    "lastName": "Aguirre",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of deportivo-paraguayo-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "lazaro-sanchez-1915",
+    "firstName": "Lázaro",
+    "lastName": "Sánchez",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-atletico-ferrocarril-midland 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "sergio-echeverria-1900",
+    "firstName": "Sergio",
+    "lastName": "Echeverría",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-ferrocarril-midland 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ovidio-figueroa-1912",
+    "firstName": "Ovidio",
+    "lastName": "Figueroa",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of general-lamadrid-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "antonio-rafael-gutierrez-1918",
+    "firstName": "Antonio Rafael",
+    "lastName": "Gutiérrez",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of general-lamadrid-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "pedro-pablo-crespo-1915",
+    "firstName": "Pedro Pablo",
+    "lastName": "Crespo",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of general-mitre-sarandi-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "rodolfo-anselmo-nieva-1921",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Nieva",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of general-mitre-sarandi-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bernardo-caruso-1924",
+    "firstName": "Bernardo",
+    "lastName": "Caruso",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ruben-dario-funes-1917",
+    "firstName": "Rubén Darío",
+    "lastName": "Funes",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of general-san-martin-avellaneda-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hugo-armando-campos-1912",
+    "firstName": "Hugo Armando",
+    "lastName": "Campos",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of ituzaingo-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "julio-leiva-1913",
+    "firstName": "Julio",
+    "lastName": "Leiva",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of ituzaingo-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bartolome-sosa-1914",
+    "firstName": "Bartolomé",
+    "lastName": "Sosa",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of juventud-de-bernal-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enrique-giordano-1922",
+    "firstName": "Enrique",
+    "lastName": "Giordano",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of juventud-de-bernal-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "raul-quiroga-1925",
+    "firstName": "Raúl",
+    "lastName": "Quiroga",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roque-antonio-ferrari-1918",
+    "firstName": "Roque Antonio",
+    "lastName": "Ferrari",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "delfor-bianchi-1908",
+    "firstName": "Delfor",
+    "lastName": "Bianchi",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of la-paternal-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "bernardo-cardozo-1914",
+    "firstName": "Bernardo",
+    "lastName": "Cardozo",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of la-paternal-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "rodolfo-anselmo-caceres-1925",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Cáceres",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "anibal-ernesto-fontana-1911",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Fontana",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "faustino-soria-1920",
+    "firstName": "Faustino",
+    "lastName": "Soria",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of macabi-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ruben-fontana-1922",
+    "firstName": "Rubén",
+    "lastName": "Fontana",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of macabi-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "amadeo-soler-1925",
+    "firstName": "Amadeo",
+    "lastName": "Soler",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of pirana-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "enrique-daniel-vidal-1902",
+    "firstName": "Enrique Daniel",
+    "lastName": "Vidal",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of pirana-buenos-aires-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "gregorio-rizzo-1907",
+    "firstName": "Gregorio",
+    "lastName": "Rizzo",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of club-tristan-suarez 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "ramiro-rivero-1916",
+    "firstName": "Ramiro",
+    "lastName": "Rivero",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of club-tristan-suarez 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "miguel-angel-kaufmann-1915",
+    "firstName": "Miguel Ángel",
+    "lastName": "Kaufmann",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of victoriano-arenas-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "juan-perez-1906",
+    "firstName": "Juan",
+    "lastName": "Pérez",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of victoriano-arenas-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
   }
 ]
