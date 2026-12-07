@@ -50,6 +50,8 @@ final class MonthView {
 
     /** the actor name of the month grid (headless layout tests find it by it) */
     static final String GRID_NAME = "fixtures.month.grid";
+    /** POL-05: the name of the transfer-deadline why line in the list view (tests) */
+    static final String DEADLINE_LINE = "pol05.deadline.line";
 
     /** how many fixtures the upcoming card lists */
     static final int UPCOMING = 6;
@@ -131,6 +133,14 @@ final class MonthView {
                 if (entry.match() != null) {
                     card.add(fixtureRow(cell.date(), entry, save, onMatch)).growX().padBottom(UiTheme.space("xs"))
                             .row();
+                    any = true;
+                } else if (entry.kind() == CalendarData.Kind.TRANSFER_DEADLINE) { // POL-05: the deadline and its why
+                    VisLabel why = new WrapLabel(longText(entry), UiTheme.style("label.small"));
+                    why.setName(DEADLINE_LINE);
+                    why.setWrap(true);
+                    why.setColor(UiTheme.color(CalendarData.colorToken(entry.kind())));
+                    card.add(why).left().growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"))
+                            .padBottom(UiTheme.space("xs")).row();
                     any = true;
                 }
             }
@@ -365,6 +375,8 @@ final class MonthView {
             return text("calendar_deadline_retained_opens");
         case RETAINED_CLOSES:
             return text("calendar_deadline_retained_closes");
+        case TRANSFER_DEADLINE:
+            return text("pol05_chip");
         case DRAW:
             return FriendlyArranger.fill(text("calendar_deadline_draw"), entry.opponent() != null ? entry.opponent() : "");
         case REPLY_DUE:
@@ -379,6 +391,9 @@ final class MonthView {
 
     /** the tooltip: the competition too, and whether a friendly is fixed or waits for an answer */
     static String longText(CalendarData.Entry entry) {
+        if (entry.kind() == CalendarData.Kind.TRANSFER_DEADLINE && entry.opponent() != null) {
+            return entry.opponent(); // POL-05: the why line
+        }
         if (entry.match() == null) {
             return shortText(entry);
         }
@@ -440,6 +455,7 @@ final class MonthView {
         case RETAINED_CLOSES:
         case DRAW:
         case REPLY_DUE:
+        case TRANSFER_DEADLINE:
             return "calendar_deadline_legend";
         default:
             return "calendar_kind_friendly";
