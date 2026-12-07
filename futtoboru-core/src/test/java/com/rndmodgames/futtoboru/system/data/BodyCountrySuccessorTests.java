@@ -61,4 +61,34 @@ class BodyCountrySuccessorTests {
         assertEquals("west-germany", dfb.country());
         assertEquals(List.of("fifa", "uefa"), dfb.parentsOn(LocalDate.of(1965, 8, 21)));
     }
+
+    /** FU-SUCCESSOR: owner and AuthorityOverview read the successor from 3 Oct 1990, the stored state before. */
+    @Test
+    void ownerAndAuthorityOverviewFollowTheSuccessor() {
+        LivingHistoryData h = GameData.loadDefault().livingHistory();
+        LivingHistoryData.Body dfb = h.body("dfb-1950");
+        java.util.function.Function<String, Country> look = WORLD::get;
+        LocalDate d1965 = LocalDate.of(1965, 8, 21);
+        LocalDate d1990 = LocalDate.of(1990, 10, 2);
+        LocalDate d1991 = LocalDate.of(1990, 10, 3);
+        for (LocalDate d : List.of(d1965, d1990)) {
+            assertEquals("west-germany", com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.countryOf(h, dfb, d, look));
+            assertEquals(true, com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.bodiesFor(h, "west-germany", d, look).contains("dfb-1950"));
+            assertEquals(false, com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.bodiesFor(h, "germany", d, look).contains("dfb-1950"));
+        }
+        assertEquals("germany", com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.countryOf(h, dfb, d1991, look));
+        assertEquals(true, com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.bodiesFor(h, "germany", d1991, look).contains("dfb-1950"));
+        assertEquals(false, com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.bodiesFor(h, "west-germany", d1991, look).contains("dfb-1950"));
+        // owner: a synthetic body holding a power in west-germany
+        LivingHistoryData.Body fake = new LivingHistoryData.Body("dfb-x", "DFB", 0, 0, LocalDate.of(1950, 1, 21), List.of(),
+                "*", 20, 0.667, "west-germany", "national", null, List.of(),
+                List.of(new LivingHistoryData.Power("discipline", LocalDate.of(1950, 1, 21), null, null)), List.of(), null, null,
+                Map.of());
+        LivingHistoryData w = new LivingHistoryData(Map.of("dfb-x", fake), h.constants());
+        assertEquals(fake, w.owner("discipline", "west-germany", d1965, look));
+        assertEquals(fake, w.owner("discipline", "west-germany", d1990, look));
+        assertNull(w.owner("discipline", "germany", d1990, look));
+        assertNull(w.owner("discipline", "west-germany", d1991, look));
+        assertEquals(fake, w.owner("discipline", "germany", d1991, look));
+    }
 }
