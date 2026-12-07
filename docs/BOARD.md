@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-PLAYERPAGE-960 (player page overflows at 960x540, root fix in shared widgets, D31) (research PM slot) | WORKSTATION | `ws/FIX-PLAYERPAGE-960` | 2026-12-07 |
 | RG-5 / RG-6 / RG-7 / RG-8 (regen lane, D75) (research PM slots) | WORKSTATION | `ws/RG-5`, `ws/RG-6`, `ws/RG-7`, `ws/RG-8` | 2026-12-07 |
 | RG-4 (regen profile extraction, D75 standing regen lane; research slot reassigned while 1965 research sits at the Wikipedia ceiling) (research PM slot) | WORKSTATION | `ws/RG-4` | 2026-12-07 |
 | FIX-CARRYOVER (develop red: CarryOverFlowTest 1889 carry-on 'only the save's men', D31, Opus) (research PM slot) | WORKSTATION | `ws/FIX-CARRYOVER` | 2026-12-07 |
