@@ -289,7 +289,72 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 commands.isEmpty() ? null : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.encode(commands),
                 EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style, bare), r.stats(),
                 null,
-                null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r));
+                null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r),
+                substitutions(fixture, r.events())); // ER66-09b: the changes on the record, as the instant result's
+    }
+
+    /**
+     * ER66-09b: the substitutes the engine brought on (its SUBSTITUTION events, minute order), as the match records
+     * them ({@link com.rndmodgames.futtoboru.data.Substitution}: player ids): the man of the slot then (the sheet's, or
+     * an earlier substitute) off, the bench man on, the man who took the gloves when the keeper went off for an
+     * outfield man. Empty when nobody came on (every match before 1965). The shoot-out reads who was on the pitch at
+     * the final whistle from these, after either engine.
+     */
+    static List<com.rndmodgames.futtoboru.data.Substitution> substitutions(MatchFixture fixture,
+            com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log) {
+        List<com.rndmodgames.futtoboru.data.Substitution> out = new ArrayList<>();
+        if (fixture == null || log == null) {
+            return out;
+        }
+        Long[][] slots = new Long[2][];
+        List<List<Long>> benches = new ArrayList<>();
+        Long[] clubs = new Long[2];
+        for (int t = 0; t < 2; t++) {
+            Club club = t == 0 ? fixture.home() : fixture.away();
+            com.rndmodgames.futtoboru.data.TeamSheet sheet = t == 0 ? fixture.homeSheet() : fixture.awaySheet();
+            Map<Long, Player> squad = club != null ? TeamSheets.squadById(club) : Map.of();
+            clubs[t] = club != null ? club.getId() : null;
+            slots[t] = new Long[TeamShape.SLOTS];
+            List<Long> bench = new ArrayList<>();
+            if (sheet != null) {
+                for (int s = 0; s < TeamShape.SLOTS; s++) {
+                    Long id = sheet.getPlayerId(s);
+                    slots[t][s] = id != null && squad.containsKey(id) ? id : null;
+                }
+                for (Long id : sheet.getBench()) { // the bench as Eleven.of builds it (a man known, with a position)
+                    Player p = id != null ? squad.get(id) : null;
+                    if (p != null && p.getPosition() != null) {
+                        bench.add(id);
+                    }
+                }
+            }
+            benches.add(bench);
+        }
+        com.rndmodgames.futtoboru.data.Substitution.Reason[] reasons = com.rndmodgames.futtoboru.data.Substitution.Reason
+                .values();
+        for (MatchEvent e : log.events()) {
+            if (e.type() != MatchEventType.SUBSTITUTION || e.side() == null) {
+                continue;
+            }
+            int t = e.side().ordinal();
+            int slot = MatchEvent.refSlot(e.actor());
+            int benchIndex = e.data() & 0xFF;
+            int reason = (e.data() >> 8) & 0xFF;
+            if (slot < 0 || slot >= TeamShape.SLOTS || benchIndex >= benches.get(t).size() || clubs[t] == null) {
+                continue;
+            }
+            Long off = slots[t][slot];
+            Long on = benches.get(t).get(benchIndex);
+            int gloves = e.other() >= 0 ? MatchEvent.refSlot(e.other()) : -1;
+            Long keeper = gloves >= 0 && gloves < TeamShape.SLOTS ? slots[t][gloves] : null;
+            com.rndmodgames.futtoboru.data.Substitution.Reason why = reason < reasons.length ? reasons[reason]
+                    : com.rndmodgames.futtoboru.data.Substitution.Reason.INJURY;
+            out.add(keeper != null
+                    ? new com.rndmodgames.futtoboru.data.Substitution(clubs[t], e.minute(), off, on, why, keeper)
+                    : new com.rndmodgames.futtoboru.data.Substitution(clubs[t], e.minute(), off, on, why));
+            slots[t][slot] = on;
+        }
+        return out;
     }
 
     /**

@@ -35,7 +35,7 @@ import com.rndmodgames.futtoboru.data.Substitution;
  * the instant result), saved on the match so "watch again" replays at that rate.
  *
  * SUB-03: the substitutions the instant result made ({@code substitutions}, both sides, minute order), recorded on the
- * match; empty when the era allows none or the bench is empty (and from the ECS engine until SUB-05b).
+ * match; empty when the era allows none or the bench is empty (ER66-09b: the ECS engine gives its own too).
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,

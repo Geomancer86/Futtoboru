@@ -199,8 +199,14 @@ public class MatchSimulator {
             WatchedMatch w = start();
             w.playToEnd();
             MatchOutcome o = w.outcome();
-            return match.getHomeGoals() != null && match.getAwayGoals() != null
-                    && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals()
+            // FIX-ET-WATCH: extra time (instant, after the match: goals with no scorers or events) is not in the
+            // rebuild; its goals are the record less the ninety minutes, shown after the play (never below them)
+            boolean scoreMatches = com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.played(match)
+                    ? com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.goals(match, o.homeGoals(),
+                            o.awayGoals()) != null
+                    : match.getHomeGoals() != null && match.getAwayGoals() != null
+                            && o.homeGoals() == match.getHomeGoals() && o.awayGoals() == match.getAwayGoals();
+            return scoreMatches
                     && o.homeScorerIds().equals(match.getHomeScorerIds())
                     && o.awayScorerIds().equals(match.getAwayScorerIds())
                     && java.util.Objects.equals(o.eventLog(), match.getEventLog());

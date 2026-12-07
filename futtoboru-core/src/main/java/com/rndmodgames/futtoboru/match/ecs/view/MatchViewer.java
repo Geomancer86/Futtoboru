@@ -34,6 +34,7 @@ public final class MatchViewer {
     private long replayHeardTick;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    private ShootoutScene shootout;
     private HalfTimeScene halfTime;
     /** E-02: what the era gate needs to know about this match; null = unknown (every era-gated look stays off). */
     private AtmosphereContext atmosphere;
@@ -141,6 +142,10 @@ public final class MatchViewer {
             outro.advance(frameSeconds);
         }
         boolean halfOn = halfTime != null && halfTime.active();
+        boolean shootoutOn = shootout != null && shootout.active(); // ER66-09b
+        if (shootoutOn && replayClip == null) {
+            shootout.advance(frameSeconds);
+        }
         if (halfOn && replayClip == null) {
             halfTime.advance(frameSeconds);
         }
@@ -158,7 +163,8 @@ public final class MatchViewer {
             }
             replayHeardTick = shown;
         }
-        int steps = paused || replaying || introOn || outroOn || halfOn ? 0 : clock.runFrame(frameSeconds, step);
+        boolean scene = introOn || outroOn || halfOn || shootoutOn;
+        int steps = paused || replaying || scene ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused);
         frame.setReplaying(replaying);
@@ -171,7 +177,7 @@ public final class MatchViewer {
         if (ball != null) {
             frame.setWind(ball.physics().windX(), ball.physics().windY()); // C-12: read only, never written back
         }
-        frame.begin(frameSeconds, paused || replaying || introOn || outroOn || halfOn ? 1.0 : clock.alpha(), world.tickCount());
+        frame.begin(frameSeconds, paused || replaying || scene ? 1.0 : clock.alpha(), world.tickCount());
         world.draw(frame);
         return steps;
     }
@@ -204,6 +210,21 @@ public final class MatchViewer {
 
     public PostMatchScene outro() {
         return outro;
+    }
+
+    /**
+     * ER66-09b: shows the penalty shoot-out after a level tie: no ticks run and the scene overrides the drawn positions
+     * of the players, officials and the ball until it ends or is skipped. It never touches the simulation or the
+     * replay buffer. {@code null} for none.
+     */
+    public void setShootout(ShootoutScene scene) {
+        this.shootout = scene;
+        frame.setShootout(scene);
+        interpolation.setShootout(scene);
+    }
+
+    public ShootoutScene shootout() {
+        return shootout;
     }
 
     /**

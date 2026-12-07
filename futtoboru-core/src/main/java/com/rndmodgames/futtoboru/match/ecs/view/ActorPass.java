@@ -706,6 +706,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            if (view.shootout() != null) {
+                view.shootout().override(id.index, p); // ER66-09b
+            }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
             }
@@ -777,6 +780,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 view.intro().override(id.index, p);
             }
             view.celebration().override(id.index, p);
+            if (view.shootout() != null) {
+                view.shootout().override(id.index, p); // ER66-09b
+            }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
             }
@@ -800,6 +806,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             }
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
+            }
+            if (view.shootout() != null) {
+                view.shootout().override(id.index, p); // ER66-09b
             }
             if (view.outro() != null) {
                 view.outro().override(id.index, p);
