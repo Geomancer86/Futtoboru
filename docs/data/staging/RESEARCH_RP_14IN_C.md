@@ -12,3 +12,7 @@ Sources, one request at a time: RSSSF `sacups/copa62.html`, `copa63.html`, `copa
 - Clubs: Penarol = `curcc`; Botafogo = `botafogo-football-club` (1904 football club, merged 1942 into Botafogo de Futebol e Regatas, taken as continuous); Everest = `everest-guayaquil`; Bahia = `esporte-clube-bahia`; Deportivo Municipal La Paz = `municipal-la-paz`; Racing = `racing-club-avellaneda`. No new club records, so no `clubs.json` in this folder.
 - Editions `copa-libertadores-1962/-1963/-1964` added to incoming `seasons/<year>/season.json` (all existing content kept). Competition `copa-libertadores` already exists.
 - Next: a second RSSSF/Wikipedia read for 1960 and 1961 (first two editions) if the anchor wants them.
+
+## Fold (RP-14in-c, 2026-12-06)
+- `incoming/RP-14in-c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
