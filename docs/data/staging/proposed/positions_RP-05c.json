@@ -156,17 +156,6 @@
       "note": "Club list page prints the position next to his club years"
     },
     {
-      "person": "barrie-wheatley-1938",
-      "nameAsPrinted": "Barrie Wheatley",
-      "club": "crewe-alexandra",
-      "season": "1965-66",
-      "position": "forward",
-      "source": "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._players",
-      "confidence": "medium",
-      "idMatch": "new",
-      "note": "Club list page prints the position next to his club years"
-    },
-    {
       "person": "willie-mailey-1943",
       "nameAsPrinted": "Willie Mailey",
       "club": "crewe-alexandra",

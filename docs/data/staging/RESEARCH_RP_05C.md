@@ -32,3 +32,15 @@ A same-name staged record 10+ years apart is a different man (new id); under 10 
 
 ## Not reached
 None: all 23 clubs visited (7 have no list page or no usable men, so generated fill stays: chester, southport-central, barrow, stockport-county, barnsley, aldershot, hartlepools-united).
+
+
+## PM at fold (2026-12-07)
+Dropped Barrie Martin and Barrie Wheatley: their articles print a start year but no end year, so they do not show club years covering 1965-66 (the method needs both). Re-add from a page that prints the span.
+
+## Fold (RP-05c, 2026-12-07)
+- `incoming/RP-05c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 86 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/positions_RP-05c.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `albert-broadbent-1934` differs from the top-level record (top-level kept, sources/notes merged)
