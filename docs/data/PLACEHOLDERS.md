@@ -231,7 +231,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/club/PostAdvert.java` | 22, 28 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/ComisionElections.java` | 28, 41 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeBodies.java` | 18 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeManager.java` | 70, 84, 95, 98, 100, 478, 539, 584, 728 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeManager.java` | 70, 84, 95, 98, 100, 479, 540, 585, 729 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeNight.java` | 27, 56 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java` | 40, 64 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/FamousFriendlies.java` | 21 |
@@ -640,7 +640,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/discipline/HealthRumoursTests.java` | 113 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/EcsFourSeasonSoakTests.java` | 71 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/AmateurExpensesTests.java` | 109 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/ClubDissolutionTests.java` | 153 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/ClubDissolutionTests.java` | 196 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/DelegateTests.java` | 55 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/EraEventSchedulerTests.java` | 85 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/era/EraScopeTests.java` | 124 |
