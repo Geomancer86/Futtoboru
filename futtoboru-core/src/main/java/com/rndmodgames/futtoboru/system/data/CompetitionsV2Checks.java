@@ -74,7 +74,9 @@ final class CompetitionsV2Checks {
         enums.put("assign_by", set("latitude", "area", "data"));
         enums.put("exempt_who", set("holder", "level", "previous-run", "data"));
         enums.put("qualification_source", set("LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER",
-                "INVITATION", "NOMINEE", "PYRAMID", "STAGE"));
+                "INVITATION", "NOMINEE", "PYRAMID", "STAGE",
+                // CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
+                "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"));
         enums.put("qualification_constraint", set("oneClubPerCity", "notAlreadyIn"));
         enums.put("qualification_fallback", set("NEXT_PLACE", "RUNNER_UP", "NONE"));
         enums.put("structure_who", set("holder")); // C2-11
@@ -332,6 +334,25 @@ final class CompetitionsV2Checks {
         case "CUP_RUNNER_UP_IF_DOUBLE":
             if (!has(v, "competition")) {
                 report.error(where, "a `" + src + "` edge needs `competition`");
+            }
+            break;
+        case "CHAMPION":
+        case "RUNNER_UP": // CONT-05: a league's place 1 / 2
+            if (has(v, "competition") == has(v, "pyramid")) {
+                report.error(where, "a `" + src + "` edge names exactly one of `competition` / `pyramid`");
+            }
+            if (has(v, "pyramid") && !has(v, "level")) {
+                report.error(where, "a `" + src + "` edge on a pyramid needs `level`");
+            }
+            break;
+        case "WINNER_OF":
+            if (!has(v, "competition")) {
+                report.error(where, "a `WINNER_OF` edge needs `competition`");
+            }
+            break;
+        case "WITHDRAWAL":
+            if (!nonEmpty(v, "clubs") && !has(v, "competition")) {
+                report.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`");
             }
             break;
         case "PYRAMID":
