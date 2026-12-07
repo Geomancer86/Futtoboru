@@ -414,7 +414,7 @@ public class CompetitionsScreenTable extends VisTable {
     }
 
     /** W65-14: a country's tier as a small badge ("T2"), what the tier means on hover */
-    private static VisLabel tierBadge(String tier, String countryKey) {
+    public static VisLabel tierBadge(String tier, String countryKey) {
         VisLabel badge = new WrapLabel(tier, UiTheme.style("label.small"));
         badge.setWrap(false);
         badge.setName(TIER_PREFIX + countryKey);
