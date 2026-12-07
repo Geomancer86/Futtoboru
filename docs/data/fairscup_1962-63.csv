@@ -1,0 +1,67 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,valencia-cf,celtic,4,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,celtic,valencia-cf,2,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,everton,dunfermline-athletic,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,dunfermline-athletic,everton,2,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,utrecht-xi-1962,tasmania-berlin-1965,3,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,tasmania-berlin-1965,utrecht-xi-1962,1,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,hibernian,staevnet-copenhagen-xi-1963,4,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,staevnet-copenhagen-xi-1963,hibernian,2,3,,,https://www.rsssf.org/ec/ec196263.html
+R1,,sk-rapid-wien,red-star-belgrade,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,red-star-belgrade,sk-rapid-wien,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,clube-de-futebol-os-belenenses,fc-barcelona,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,fc-barcelona,clube-de-futebol-os-belenenses,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1-PO,,clube-de-futebol-os-belenenses,fc-barcelona,2,3,,Barcelona,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+R1,,glentoran,real-zaragoza,0,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,real-zaragoza,glentoran,6,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,altay-sk,as-roma,2,3,,Istanbul,https://www.rsssf.org/ec/ec196263.html ; first leg played in Istanbul
+R1,,as-roma,altay-sk,10,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,viktoria-koeln-1962,ferencvarosi-tc,4,3,,,https://www.rsssf.org/ec/ec196263.html
+R1,,ferencvarosi-tc,viktoria-koeln-1962,4,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,uc-sampdoria,fc-aris-bonnevoie,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,fc-aris-bonnevoie,uc-sampdoria,0,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,fk-vojvodina,leipzig-xi-1962,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,leipzig-xi-1962,fk-vojvodina,2,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,petrolul-ploiesti,fc-zbrojovka-brno,4,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,fc-zbrojovka-brno,petrolul-ploiesti,0,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,basle-xi-1962,fc-bayern-muenchen,0,3,,,https://www.rsssf.org/ec/ec196263.html ; second leg not played (printed as w/o)
+R1,,drumcondra,staevnet-odense-xi-1962,4,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,staevnet-odense-xi-1962,drumcondra,4,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,olympique-de-marseille,union-saint-gilloise,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,union-saint-gilloise,olympique-de-marseille,4,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,futebol-clube-do-porto,dinamo-zagreb,1,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,dinamo-zagreb,futebol-clube-do-porto,0,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,valencia-cf,dunfermline-athletic,4,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,dunfermline-athletic,valencia-cf,6,2,,,https://www.rsssf.org/ec/ec196263.html
+R2-PO,,valencia-cf,dunfermline-athletic,1,0,,Lisbon,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+R2,,utrecht-xi-1962,hibernian,0,1,,,https://www.rsssf.org/ec/ec196263.html
+R2,,hibernian,utrecht-xi-1962,2,1,,,https://www.rsssf.org/ec/ec196263.html
+R2,,red-star-belgrade,fc-barcelona,3,2,,,https://www.rsssf.org/ec/ec196263.html
+R2,,fc-barcelona,red-star-belgrade,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R2-PO,,red-star-belgrade,fc-barcelona,1,0,,Nice,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+R2,,real-zaragoza,as-roma,2,4,,,https://www.rsssf.org/ec/ec196263.html
+R2,,as-roma,real-zaragoza,1,2,,,https://www.rsssf.org/ec/ec196263.html
+R2,,uc-sampdoria,ferencvarosi-tc,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,ferencvarosi-tc,uc-sampdoria,6,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,petrolul-ploiesti,leipzig-xi-1962,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,leipzig-xi-1962,petrolul-ploiesti,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R2-PO,,petrolul-ploiesti,leipzig-xi-1962,1,0,,Budapest,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+R2,,fc-bayern-muenchen,drumcondra,6,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,drumcondra,fc-bayern-muenchen,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R2,,dinamo-zagreb,union-saint-gilloise,2,1,,,https://www.rsssf.org/ec/ec196263.html
+R2,,union-saint-gilloise,dinamo-zagreb,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R2-PO,,dinamo-zagreb,union-saint-gilloise,3,2,,Linz,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+QF,,valencia-cf,hibernian,5,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,hibernian,valencia-cf,2,1,,,https://www.rsssf.org/ec/ec196263.html
+QF,,as-roma,red-star-belgrade,3,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,red-star-belgrade,as-roma,2,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,ferencvarosi-tc,petrolul-ploiesti,2,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,petrolul-ploiesti,ferencvarosi-tc,1,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,fc-bayern-muenchen,dinamo-zagreb,1,4,,,https://www.rsssf.org/ec/ec196263.html
+QF,,dinamo-zagreb,fc-bayern-muenchen,0,0,,,https://www.rsssf.org/ec/ec196263.html
+SF,,valencia-cf,as-roma,3,0,,,https://www.rsssf.org/ec/ec196263.html
+SF,,as-roma,valencia-cf,1,0,,,https://www.rsssf.org/ec/ec196263.html
+SF,,ferencvarosi-tc,dinamo-zagreb,0,1,,,https://www.rsssf.org/ec/ec196263.html
+SF,,dinamo-zagreb,ferencvarosi-tc,2,1,,,https://www.rsssf.org/ec/ec196263.html
+F,1963-06-12,dinamo-zagreb,valencia-cf,1,2,,"Dinamo Stadium, Zagreb",https://www.rsssf.org/ec/ec196263.html ; attendance 40000 on RSSSF
+F,1963-06-26,valencia-cf,dinamo-zagreb,2,0,,"Luis Casanova Stadium, Valencia",https://www.rsssf.org/ec/ec196263.html ; attendance 55000 on RSSSF
