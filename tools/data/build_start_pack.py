@@ -850,6 +850,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     prev, prev_text = {}, {}
     keep_prev = follow_on or bool(only_country)  # START65-07: a rebuilt country start pack keeps its held records too
     prev_hist = _read(out / "seasons" / season / "history.json") if keep_prev else None
+    # ER66-06c (FIX-POOL-1865): the competitions the pack held last build, whatever the flags
+    held_comps = {r.get("id") for r in _read(out / "competitions.json") or [] if isinstance(r, dict)} \
+        if out.exists() else set()
     prev_results = _read(out / "seasons" / season / "results.json") if keep_prev else None
     if keep_prev and out.exists():
         for kind, fname in promote_season.KIND_FILE.items():
@@ -973,7 +976,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # ER66-06c (FIX-POOL-1865, D31): a staged competition the pack already held stays in it (season-1893's Argentine
     # levels 2-4 and the 1967 Metropolitano and Nacional are no 1893 edition's competition; a rebuild dropped them)
     staged_comps = {r.get("id") for r in _read(staging / "competitions.json") or [] if isinstance(r, dict)}
-    need["competition"] |= {c for c in prev.get("competition", {}) if c in staged_comps}
+    need["competition"] |= {c for c in held_comps if c in staged_comps}
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
