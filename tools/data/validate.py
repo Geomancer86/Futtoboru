@@ -493,7 +493,7 @@ SPECS = {
                  "notes": ("str", False), "country": ("ref:country", False), "inverted": ("bool", False),
                  "seasonTurns": ("monthday", False), "rollover": ("monthday", False)},
     "calendar_league": {"opens": ("obj:day_rule", True), "closes": ("obj:day_rule", True),
-                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "extraDays": ("monthdays", False), "founding": ("monthday", False),
+                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "extraDays": ("monthdays", False), "breakFrom": ("monthday", False), "breakTo": ("monthday", False), "founding": ("monthday", False),
                         "sources": ("strs", True), "notes": ("str", False)},
     "calendar_cup": {"competition": ("ref:competition", True), "opens": ("obj:day_rule", True),
                      "firstDraw": ("obj:day_rule", True), "laterDraws": ("enum:later_draws", True),

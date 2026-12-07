@@ -164,10 +164,20 @@ public final class ContractTerms {
         if (c.getEndDate() != null && day.isAfter(c.getEndDate().toLocalDate())) {
             return BigDecimal.ZERO;
         }
-        if (ContractCalendar.isCloseSeason(club, day)) {
+        if (!yearRoundPay(club) && ContractCalendar.isCloseSeason(club, day)) {
             return c.getSummerWage();
         }
         return c.getWeeklyWage().add(c.getWeeklyExpenses());
+    }
+
+    /**
+     * FIX-ARG-WAGES: true for a club whose start pack stated its wage bill (1965 Argentina, {@code PackBooks}): that
+     * bill is a year's pay over 52 weeks, so its men draw the playing wage the year round, the weeks outside the
+     * league (January to March of a calendar-year season: the pre-season) included (placeholder, D30). False for
+     * every other club (1888-1893, England 1965): summer pay in the close season as before.
+     */
+    public static boolean yearRoundPay(Club club) {
+        return club != null && club.getWageScale() != null && club.getWageScale().signum() > 0;
     }
 
     /**
@@ -183,7 +193,7 @@ public final class ContractTerms {
             if (c == null || !Boolean.TRUE.equals(c.getIsActive())) {
                 continue;
             }
-            total = total.add(summer ? c.getSummerWage() : c.getWeeklyWage().add(c.getWeeklyExpenses()));
+            total = total.add(summer && !yearRoundPay(club) ? c.getSummerWage() : c.getWeeklyWage().add(c.getWeeklyExpenses()));
         }
         return total;
     }
