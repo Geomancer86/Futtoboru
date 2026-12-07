@@ -16,11 +16,17 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * {@link CaptainBook#CHASING}, {@link CaptainBook#HOLDING}); appended last, so every saved log decodes as before.
  *
  * @param arg ordinal of the {@link Shape}, {@link TeamStyle} or {@link TeamInstruction} or {@link TeamTalk} chosen, or
- *            the book slot of a {@link Kind#TACTIC}
+ *            the book slot of a {@link Kind#TACTIC}, or {@code benchPlace * SUB_SLOTS + slot} of a
+ *            {@link Kind#SUBSTITUTE} (see {@link #subSlot()}, {@link #subBench()})
  */
 public record MatchCommand(long tick, Team side, Kind kind, int arg) {
 
-    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK, TACTIC }
+    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK, TACTIC, SUBSTITUTE }
+
+    /** TAC65-08: original slots a SUBSTITUTE order can name (its arg packs the slot below this). */
+    public static final int SUB_SLOTS = 32;
+    /** TAC65-08: bench places a SUBSTITUTE order can name. */
+    public static final int SUB_BENCH = 32;
 
     public MatchCommand {
         if (tick < 0 || side == null || kind == null || arg < 0) {
@@ -32,6 +38,7 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
             case INSTRUCTION -> TeamInstruction.values().length;
             case TALK -> TeamTalk.values().length;
             case TACTIC -> CaptainBook.SLOTS;
+            case SUBSTITUTE -> SUB_SLOTS * SUB_BENCH;
         };
         if (arg >= max) {
             throw new IllegalArgumentException(kind + " has no choice " + arg);
@@ -58,6 +65,27 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
     /** TAC-05: the captain switches to a plan of his book (a book slot), as the era allows. */
     public static MatchCommand tactic(long tick, Team side, int bookSlot) {
         return new MatchCommand(tick, side, Kind.TACTIC, bookSlot);
+    }
+
+    /**
+     * TAC65-08: the manager sends bench place {@code benchPlace} (0-based, the sheet's bench order) on for the man of
+     * original slot {@code slot}, at the next dead ball the rules allow it.
+     */
+    public static MatchCommand substitute(long tick, Team side, int slot, int benchPlace) {
+        if (slot < 0 || slot >= SUB_SLOTS || benchPlace < 0 || benchPlace >= SUB_BENCH) {
+            throw new IllegalArgumentException("bad substitute " + slot + " " + benchPlace);
+        }
+        return new MatchCommand(tick, side, Kind.SUBSTITUTE, benchPlace * SUB_SLOTS + slot);
+    }
+
+    /** TAC65-08: the original slot a SUBSTITUTE order takes off. */
+    public int subSlot() {
+        return arg % SUB_SLOTS;
+    }
+
+    /** TAC65-08: the bench place a SUBSTITUTE order sends on. */
+    public int subBench() {
+        return arg / SUB_SLOTS;
     }
 
     /** Compact saved form: {@code tick:side:kind:arg}, commands joined by {@code ;}. */

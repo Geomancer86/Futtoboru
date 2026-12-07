@@ -23,7 +23,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * place"; the keeper's case and a change for any reason have their own sentence, and a keeper replaced by an outfield
  * substitute names the man who went in goal (SUB-05d: "Smith went in goal; Jones came on for Rose 43'"); a man whose substitute the
  * foreigners-per-sheet limit refused has one too (FIX-UI65), and so has a tactical order given at the interval and not
- * carried out (FIX-SUBORDER).</li>
+ * carried out (FIX-SUBORDER), and so has the manager's order in the watched match the referee would not allow
+ * (TAC65-08, a {@code SUB_REFUSED} event of the stored log: {@code SubstitutionSystem.Refusal.key()}).</li>
  * </ul>
  * A match with no bench on either sheet (every match before 1965) has no lines at all, so nothing older changes.
  */
@@ -143,6 +144,42 @@ public final class SubstituteWords {
             }
             lines.add(fill(text.apply(used ? "match_sub_report_order_used" : "match_sub_report_order_refused"),
                     name(club, d.getOnId()), name(club, d.getOffId()),
+                    club != null ? String.valueOf(club.getName()) : "?"));
+        }
+        lines.addAll(refusedOrderLines(game, match, text));
+        return lines;
+    }
+
+    /**
+     * TAC65-08: one line per manager's substitute order the referee would not allow in the ECS match (its
+     * {@code SUB_REFUSED} events), in the order refused; empty for a match without one (every instant result).
+     */
+    public static List<String> refusedOrderLines(SaveGame game, Match match, Function<String, String> text) {
+        List<String> lines = new ArrayList<>();
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log = match == null || match.getEventLog() == null
+                ? null : MatchEvents.of(match);
+        if (log == null) {
+            return lines;
+        }
+        com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem.Refusal[] whys =
+                com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem.Refusal.values();
+        for (int i = 0; i < log.size(); i++) {
+            if (log.type(i) != com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.SUB_REFUSED) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.match.ecs.events.MatchEvent e = log.get(i);
+            int why = e.data() >> 8;
+            if (e.side() == null || why < 0 || why >= whys.length) {
+                continue;
+            }
+            boolean home = e.side() == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME;
+            Long clubId = home ? match.getHomeClubId() : match.getAwayClubId();
+            Club club = game != null && clubId != null ? game.getClubById(clubId) : null;
+            List<Long> named = bench(home ? match.getHomeSheet() : match.getAwaySheet());
+            int place = e.data() & 0xFF;
+            String off = MatchEvents.surname(game, match, e.actor());
+            lines.add(fill(text.apply(whys[why].key()), off != null ? off : "?",
+                    name(club, place < named.size() ? named.get(place) : null),
                     club != null ? String.valueOf(club.getName()) : "?"));
         }
         return lines;
