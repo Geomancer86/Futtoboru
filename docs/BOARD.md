@@ -23,7 +23,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | ENG-SIGHT-b: turn fog and exhibition dark zones on in ECS perception (weights, lamp reach), ENGINE_VERSION bump, goldens re-pinned, E-20/CAL-E bands hold | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
-| FIX-PACKFILES (D31): develop red GameDataTests.shippedDataLoadsWithZeroErrors - season-1898-99 keeps unlisted seasons/1894-95.. files after PACK-94..97 | BOOK3PRO | `b3/FIX-PACKFILES` | 2026-12-07 |
+| GALA-02 (B3 next #7): gala-day viewer dressing - bunting, flags and the band on occasion=gala | BOOK3PRO | `b3/GALA-02` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -35,7 +35,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 3 | VIEW-SUBS | substitutes in the viewer (1965+): bench/dugout per side, the sub walks on and the replaced man off at a dead ball, caption; view only (MatchWatchView hook: ask WS, TAC65 lock) | Sonnet | START_1965 TAC65; MATCH_VIEWER_PLAN 3 rows 25/27 |
-| 7 | GALA-02 | gala-day viewer dressing: bunting, flags and the band placed by TouchlinePass on occasion=gala; fireworks on galas stay off until sourced | Sonnet | GALA-01 follow-up; ATMOSPHERE 4.3 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
