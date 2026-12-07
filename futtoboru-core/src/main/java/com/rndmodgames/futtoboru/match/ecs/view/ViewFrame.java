@@ -100,6 +100,7 @@ public final class ViewFrame implements FrameContext {
     static final int FALLBACK_AWAY = 0x963430;
     private PreMatchScene intro;
     private PostMatchScene outro;
+    private ShootoutScene shootout;
     private HalfTimeScene halfTime;
     private final GoalCelebration celebration;
     private boolean exhibition;
@@ -174,6 +175,15 @@ public final class ViewFrame implements FrameContext {
 
     void setOutro(PostMatchScene outro) {
         this.outro = outro;
+    }
+
+    /** ER66-09b: the shoot-out scene being drawn, or null. */
+    public ShootoutScene shootout() {
+        return shootout;
+    }
+
+    void setShootout(ShootoutScene shootout) {
+        this.shootout = shootout;
     }
 
     /** ANIM-05: the half-time scene being drawn, or null. */

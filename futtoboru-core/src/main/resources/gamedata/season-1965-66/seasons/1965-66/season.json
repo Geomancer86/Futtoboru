@@ -274,6 +274,7 @@
         "south-shields-1965",
         "burton-albion-1965",
         "corinthian-casuals-1965",
+        "cambridge-united",
         "nl65-alnwick",
         "nl65-morpeth",
         "nl65-hexham",
@@ -400,13 +401,12 @@
         "nl65-woking",
         "nl65-barnstaple",
         "nl65-bideford",
-        "nl65-minehead",
-        "nl65-bridgwater"
+        "nl65-minehead"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
       ],
-      "notes": "Participants are the clubs of round 3 proper as printed (Sat 22 January 1966, 32 ties), except the non-league clubs without a club id (Folkestone Town, Altrincham, Corby Town, Bedford Town, Hereford United), listed in RESEARCH.md. Round 1 proper Sat 13 November 1965 (80 clubs). Semi-finals Sat 23 April 1966 (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park). Final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000).",
+      "notes": "Participants are the clubs of round 3 proper as printed (Sat 22 January 1966, 32 ties), except the non-league clubs without a club id (Folkestone Town, Altrincham, Corby Town, Bedford Town, Hereford United), listed in RESEARCH.md. Round 1 proper Sat 13 November 1965 (80 clubs). Semi-finals Sat 23 April 1966 (Everton 1-0 Manchester United at Burnden Park; Sheffield Wednesday 2-0 Chelsea at Villa Park). Final Sat 14 May 1966, Wembley: Everton 3-2 Sheffield Wednesday (100,000). PROMO-CAMB-HER: cambridge-united (Southern League in 1965-66) is listed as a non-League entrant of the qualifying rounds only so the club exists in the pack for the 1970 re-election vote (ER66-07); its real entry round is not printed in the data held (placeholder, D30).",
       "format": {
         "qualifyingRounds": 4,
         "properClubs": 64,
@@ -433,6 +433,7 @@
           {
             "round": "Q2",
             "clubs": [
+              "nl65-rugby",
               "nl65-lichfield",
               "nl65-rugeley",
               "nl65-stafford",
@@ -463,8 +464,7 @@
               "nl65-st-albans",
               "nl65-aylesbury",
               "nl65-chesham",
-              "nl65-slough",
-              "nl65-maidenhead"
+              "nl65-slough"
             ],
             "confidence": "placeholder",
             "notes": "FA-QUAL65: 32 generated clubs enter at Q2 (placeholder, D30)."
@@ -472,6 +472,7 @@
           {
             "round": "Q3",
             "clubs": [
+              "nl65-maidenhead",
               "nl65-banbury",
               "nl65-witney",
               "nl65-newbury",
@@ -502,8 +503,7 @@
               "nl65-woking",
               "nl65-barnstaple",
               "nl65-bideford",
-              "nl65-minehead",
-              "nl65-bridgwater"
+              "nl65-minehead"
             ],
             "confidence": "placeholder",
             "notes": "FA-QUAL65: 32 generated clubs enter at Q3 (placeholder, D30)."

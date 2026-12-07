@@ -104,4 +104,38 @@ public class RewatchTests extends BaseTest {
         match.setSeed(null);
         assertTrue(sim.replay(match).matchesRecord(), "an old match falls back to the root's fork");
     }
+
+    /**
+     * FIX-ET-WATCH: extra time is played after the match on the instant result (goals with no scorers or events), so
+     * the rebuild plays the ninety minutes to the record and the extra time's goals (record less ninety) follow as a
+     * card; a record below the ninety minutes, or a changed score without extra time, stays report only.
+     */
+    @Test
+    void aMatchThatWentToExtraTimeCanBeWatchedAgain() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), new EcsMatchEngineAdapter());
+        Match match = played(world, sim);
+        int home90 = match.getHomeGoals();
+        int away90 = match.getAwayGoals();
+        match.setHomeGoals(home90 + 1); // the tie's resolver: a goal in extra time
+        match.setExtraTime(Boolean.TRUE);
+
+        MatchSimulator.Replay replay = sim.replay(match);
+        assertNotNull(replay);
+        assertTrue(replay.matchesRecord(), "the ninety minutes play to the record");
+        WatchedMatch w = replay.start();
+        w.playToEnd();
+        MatchOutcome o = w.outcome();
+        assertEquals(home90, o.homeGoals());
+        assertEquals(away90, o.awayGoals());
+        int[] et = com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore.goals(match, o.homeGoals(), o.awayGoals());
+        assertEquals(1, et[0]);
+        assertEquals(0, et[1]);
+
+        match.setHomeGoals(home90 - 1);
+        assertFalse(replay.matchesRecord(), "a record below the ninety minutes is another match");
+        match.setHomeGoals(home90 + 1);
+        match.setExtraTime(null);
+        assertFalse(replay.matchesRecord(), "without extra time a different score is a different match");
+    }
 }

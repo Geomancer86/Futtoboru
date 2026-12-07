@@ -29883,5 +29883,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated ground for pilar-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
-  }
-]
+  },
+  {
+    "id": "cambridge-united-ground",
+    "name": "Abbey Stadium",
+    "description": "Cambridge United's ground on Newmarket Road, used since 1932.",
+    "sources": ["https://en.wikipedia.org/wiki/Cambridge_United_F.C."],
+    "notes": "PROMO-CAMB-HER: opening match a friendly v Cambridge University Press on 31 August 1932 (Wikipedia). No 1960s capacity printed (modern figures 7,953 infobox, 8,127 stadium section; see abbey-stadium-cambridge), so no capacity here: the builder gives the placeholder band (D30, D67).",
+    "opened": 1932
+  },
+  {
+    "id": "hereford-united-ground",
+    "name": "Edgar Street",
+    "description": "Hereford United's ground throughout its history.",
+    "sources": ["https://en.wikipedia.org/wiki/Hereford_United_F.C."],
+    "notes": "PROMO-CAMB-HER: Edgar Street, played at throughout (Wikipedia; no opening year printed). No 1960s capacity printed (modern infobox 5,250; see edgar-street-hereford), so no capacity here: the builder gives the placeholder band (D30, D67)."
+  }]

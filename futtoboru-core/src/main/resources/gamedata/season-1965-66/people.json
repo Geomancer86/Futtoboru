@@ -37051,6 +37051,318 @@
     "notes": "Generated filler for cardiff-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's wales pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
+    "id": "ronnie-glover-1939",
+    "firstName": "Ronnie",
+    "lastName": "Glover",
+    "born": "1939",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ron-skeels-1939",
+    "firstName": "Ron",
+    "lastName": "Skeels",
+    "born": "1939",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-hancock-1939",
+    "firstName": "Peter",
+    "lastName": "Hancock",
+    "born": "1939",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ralph-parsons-1942",
+    "firstName": "Ralph",
+    "lastName": "Parsons",
+    "born": "1942",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-grummett-1944",
+    "firstName": "Peter",
+    "lastName": "Grummett",
+    "born": "1944",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dennis-bonetti-1940",
+    "firstName": "Dennis",
+    "lastName": "Bonetti",
+    "born": "1940",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gerry-matthewson-1937",
+    "firstName": "Gerry",
+    "lastName": "Matthewson",
+    "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eddie-conmy-1933",
+    "firstName": "Eddie",
+    "lastName": "Conmy",
+    "born": "1933",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mike-fisher-1946",
+    "firstName": "Mike",
+    "lastName": "Fisher",
+    "born": "1946",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "maurice-lea-1944",
+    "firstName": "Maurice",
+    "lastName": "Lea",
+    "born": "1944",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bobby-thompson-1941",
+    "firstName": "Bobby",
+    "lastName": "Thompson",
+    "born": "1941",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mark-stokes-1933",
+    "firstName": "Mark",
+    "lastName": "Stokes",
+    "born": "1933",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated man for cambridge-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ron-sanderson-1944",
+    "firstName": "Ron",
+    "lastName": "Sanderson",
+    "born": "1944",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mel-mannion-1939",
+    "firstName": "Mel",
+    "lastName": "Mannion",
+    "born": "1939",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "doug-springett-1938",
+    "firstName": "Doug",
+    "lastName": "Springett",
+    "born": "1938",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "terry-leighton-1934",
+    "firstName": "Terry",
+    "lastName": "Leighton",
+    "born": "1934",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alf-brown-1946",
+    "firstName": "Alf",
+    "lastName": "Brown",
+    "born": "1946",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "terry-atkins-1937",
+    "firstName": "Terry",
+    "lastName": "Atkins",
+    "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "terry-bellamy-1940",
+    "firstName": "Terry",
+    "lastName": "Bellamy",
+    "born": "1940",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "clive-sinclair-1941",
+    "firstName": "Clive",
+    "lastName": "Sinclair",
+    "born": "1941",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "colin-wood-1946",
+    "firstName": "Colin",
+    "lastName": "Wood",
+    "born": "1946",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "doug-ripley-1939",
+    "firstName": "Doug",
+    "lastName": "Ripley",
+    "born": "1939",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wilf-bacuzzi-1944",
+    "firstName": "Wilf",
+    "lastName": "Bacuzzi",
+    "born": "1944",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ron-mcneil-1941",
+    "firstName": "Ron",
+    "lastName": "McNeil",
+    "born": "1941",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+    ],
+    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "david-haselden-1943",
     "firstName": "David",
     "lastName": "Haselden",
@@ -37673,162 +37985,6 @@
       "https://en.wikipedia.org/wiki/1934%E2%80%9335_FA_Cup"
     ],
     "notes": "Generated man for bedford-town 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ron-sanderson-1944",
-    "firstName": "Ron",
-    "lastName": "Sanderson",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "mel-mannion-1939",
-    "firstName": "Mel",
-    "lastName": "Mannion",
-    "born": "1939",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "doug-springett-1938",
-    "firstName": "Doug",
-    "lastName": "Springett",
-    "born": "1938",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "terry-leighton-1934",
-    "firstName": "Terry",
-    "lastName": "Leighton",
-    "born": "1934",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "alf-brown-1946",
-    "firstName": "Alf",
-    "lastName": "Brown",
-    "born": "1946",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "terry-atkins-1937",
-    "firstName": "Terry",
-    "lastName": "Atkins",
-    "born": "1937",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "terry-bellamy-1940",
-    "firstName": "Terry",
-    "lastName": "Bellamy",
-    "born": "1940",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "clive-sinclair-1941",
-    "firstName": "Clive",
-    "lastName": "Sinclair",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "colin-wood-1946",
-    "firstName": "Colin",
-    "lastName": "Wood",
-    "born": "1946",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "doug-ripley-1939",
-    "firstName": "Doug",
-    "lastName": "Ripley",
-    "born": "1939",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "wilf-bacuzzi-1944",
-    "firstName": "Wilf",
-    "lastName": "Bacuzzi",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ron-mcneil-1941",
-    "firstName": "Ron",
-    "lastName": "McNeil",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C."
-    ],
-    "notes": "Generated man for hereford-united 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "joe-thwaites-1944",
@@ -61853,162 +62009,6 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "Generated man for nl65-minehead 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "les-hickton-1941",
-    "firstName": "Les",
-    "lastName": "Hickton",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "dave-legg-1941",
-    "firstName": "Dave",
-    "lastName": "Legg",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "peter-brown-1941",
-    "firstName": "Peter",
-    "lastName": "Brown",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "mike-jones-1941",
-    "firstName": "Mike",
-    "lastName": "Jones",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "brian-tambling-1940",
-    "firstName": "Brian",
-    "lastName": "Tambling",
-    "born": "1940",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "georges-hudson-1939",
-    "firstName": "Georges",
-    "lastName": "Hudson",
-    "born": "1939",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "frank-hudson-1933",
-    "firstName": "Frank",
-    "lastName": "Hudson",
-    "born": "1933",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "dave-bentley-1945",
-    "firstName": "Dave",
-    "lastName": "Bentley",
-    "born": "1945",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "fred-clish-1944",
-    "firstName": "Fred",
-    "lastName": "Clish",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "clint-brown-1946",
-    "firstName": "Clint",
-    "lastName": "Brown",
-    "born": "1946",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "roy-greener-1936",
-    "firstName": "Roy",
-    "lastName": "Greener",
-    "born": "1936",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "john-neale-1939",
-    "firstName": "John",
-    "lastName": "Neale",
-    "born": "1939",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bridgwater 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "willie-forrest-1941",

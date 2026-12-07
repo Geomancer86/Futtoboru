@@ -82,3 +82,20 @@ def test_positions_only_tables_unpositioned_rows_and_undated_matches_are_left_ou
     assert [l for l in text.splitlines() if not l.startswith("#")] == [
         "n,a,A", "n,c,C", "t,1931,1,a,2,2,0,0,5,1,4", "t,1931,2,c,1,0,0,1,1,2,0"]
     assert bf.first_year(text) == 1931
+
+
+# ER66-06b: from 1967 Argentina's year is the Metropolitano (m/p/t) and the Nacional (nm/np/nt); a plain file is not read
+
+
+def test_a_split_year_reads_both_tournaments_and_never_the_plain_file(tmp_path):
+    _write(tmp_path / "results_1966_argentina.csv", RES + "1966-03-06,a,b,1,0,,S\n")
+    _write(tmp_path / "results_1967_argentina.csv", RES + "1967-03-05,a,b,9,9,,S;not read\n")
+    _write(tmp_path / "results_1967_argentina-metropolitano.csv", RES + "1967-03-05,a,b,2,0,,S\n")
+    _write(tmp_path / "results_1967_argentina-metropolitano_playoff.csv", RES + "1967-08-06,a,c,3,0,,S;final\n")
+    _write(tmp_path / "results_1967_argentina-nacional.csv", RES + "1967-09-10,c,a,1,1,,S\n")
+    _write(tmp_path / "league_table_1967_argentina-nacional.csv", TAB + "1967,1,c,1,0,1,0,1,1,1,,S\n"
+                                                                   "1967,2,a,1,0,1,0,1,1,1,,S\n")
+    lines = [l for l in bf.build(tmp_path, {"a": "A", "b": "B", "c": "C"}).splitlines() if not l.startswith("#")]
+    assert lines == ["n,a,A", "n,b,B", "n,c,C", "m,1966,1966-03-06,a,b,1,0", "m,1967,1967-03-05,a,b,2,0",
+                     "p,1967,1967-08-06,a,c,3,0", "nm,1967,1967-09-10,c,a,1,1", "nt,1967,1,c,1,0,1,0,1,1,1",
+                     "nt,1967,2,a,1,0,1,0,1,1,1"]

@@ -17911,5 +17911,17 @@
       }
     },
     "ground": "forfar-athletic-ground-1965"
+  },
+  {
+    "club": "cambridge-united",
+    "players": [],
+    "ground": "cambridge-united-ground",
+    "notes": "PROMO-CAMB-HER: no sourced squad; the builder generates the men (D65). Ground named from the clubs' Wikipedia pages."
+  },
+  {
+    "club": "hereford-united",
+    "players": [],
+    "ground": "hereford-united-ground",
+    "notes": "PROMO-CAMB-HER: no sourced squad; the builder generates the men (D65). Ground named from the clubs' Wikipedia pages."
   }
 ]

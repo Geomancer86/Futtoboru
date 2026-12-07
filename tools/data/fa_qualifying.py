@@ -22,6 +22,7 @@ QUALIFYING_DAYS = ["1965-09-04", "1965-09-18", "1965-10-02", "1965-10-16"]
 # generated entrants per round: 64 + 32 + 32, and the data's non-League clubs at Q4 (placeholder, D30)
 PER_ROUND = (("Q1", 64), ("Q2", 32), ("Q3", 32))
 STAGED_ROUND = "Q4"
+ID_PREFIX = "nl65-"
 QUALIFIERS = 32
 
 SUFFIXES = ("Town", "United", "Athletic", "Rovers", "Wanderers", "Sports", "Rangers", "Amateurs")
@@ -100,12 +101,13 @@ def generated_clubs(taken_names: set, count: int | None = None) -> list:
 
 def entry(generated: list, staged: list) -> list:
     """The format's `qualifyingEntry`: the round each club enters at (the rest enter by the cup's structure)."""
-    out, at = [], 0
+    out = []
+    at = len(generated) - sum(n for r, n in PER_ROUND if r != "Q1")  # the first round is the short one (PROMO-CAMB-HER)
     for rnd, n in PER_ROUND:
         if rnd != "Q1":
             out.append({"round": rnd, "clubs": [c["id"] for c in generated[at:at + n]], "confidence": "placeholder",
                         "notes": f"FA-QUAL65: {n} generated clubs enter at {rnd} (placeholder, D30)."})
-        at += n
+            at += n
     out.append({"round": STAGED_ROUND, "clubs": list(staged), "confidence": "placeholder",
                 "notes": ("FA-QUAL65: the non-League clubs the data holds for this edition enter at the fourth qualifying "
                           "round (placeholder, D30); the 32 who come through it are simulated, never the real list (D17).")})
@@ -117,10 +119,16 @@ def apply(season_rec: dict, league: set, taken_names: set) -> list:
     ed = next((e for e in season_rec.get("editions", []) if e.get("id") == EDITION), None)
     if ed is None or not isinstance(ed.get("format"), dict):
         return []
-    clubs = generated_clubs(taken_names)
+    # PROMO-CAMB-HER: the fourth qualifying round takes the first 32 staged non-League clubs; one more (a club the data
+    # needs outside the League, such as Cambridge United for the 1970 re-election) enters at the first round instead and
+    # takes the place of the last generated club, so every round keeps its 32 ties and the field its size
+    prior = [c for c in ed.get("participants") or [] if c not in league and not c.startswith(ID_PREFIX)]
+    extra = max(0, len(prior) - QUALIFIERS)
+    clubs = generated_clubs(taken_names, sum(n for _r, n in PER_ROUND) - extra)
     ids = {c["id"] for c in clubs}
-    staged = [c for c in ed.get("participants") or [] if c not in league and c not in ids]
-    ed["participants"] = [c for c in ed.get("participants") or [] if c not in ids] + [c["id"] for c in clubs]
+    staged = prior[:QUALIFIERS]
+    ed["participants"] = ([c for c in ed.get("participants") or [] if not c.startswith(ID_PREFIX)]
+                          + [c["id"] for c in clubs])
     fmt = ed["format"]
     fmt["qualifyingRounds"] = len(QUALIFYING_DAYS)
     fmt["qualifyingDays"] = list(QUALIFYING_DAYS)

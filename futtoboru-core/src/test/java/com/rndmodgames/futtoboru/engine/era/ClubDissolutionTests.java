@@ -97,6 +97,49 @@ class ClubDissolutionTests extends BaseTest {
     }
 
     @Test
+    void anAiFoldFreesItsSecretaryAndStaffWhoCanBeHiredLater() {
+        com.rndmodgames.futtoboru.data.Profession sec = new com.rndmodgames.futtoboru.data.Profession();
+        sec.setId(900L);
+        sec.setDataId(com.rndmodgames.futtoboru.data.Profession.SECRETARY);
+        com.rndmodgames.futtoboru.data.Profession mgr = new com.rndmodgames.futtoboru.data.Profession();
+        mgr.setId(901L);
+        mgr.setDataId(com.rndmodgames.futtoboru.data.Profession.MANAGER);
+        Person a = staffer(doomed, sec, "Ann");
+        Person b = staffer(doomed, mgr, "Bob");
+        com.rndmodgames.futtoboru.data.jobs.JobOpening ad = new com.rndmodgames.futtoboru.data.jobs.JobOpening();
+        ad.setClubId(doomed.getId());
+        ad.setStatus(com.rndmodgames.futtoboru.data.jobs.JobStatus.OPEN);
+        world.game.getActiveJobOpenings().add(ad);
+
+        run(DAY, DAY);
+        assertNull(doomed.getStaffId(900L), "secretary post vacated");
+        assertNull(doomed.getStaffId(901L), "staff post vacated");
+        assertNull(a.getCurrentClubId());
+        assertNull(b.getCurrentClubId());
+        assertEquals(com.rndmodgames.futtoboru.data.jobs.JobStatus.EXPIRED, ad.getStatus(), "its adverts lapse");
+        assertTrue(new com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager(application).getVacantPositions(doomed)
+                .isEmpty(), "a folded club advertises nothing");
+
+        // free, they can be hired by another club
+        var staffMgr = new com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager(application);
+        staffMgr.hireStaff(other, sec, a);
+        assertEquals(a.getId(), other.getStaffId(900L));
+        assertEquals(other.getId(), a.getCurrentClubId());
+    }
+
+    private Person staffer(Club club, com.rndmodgames.futtoboru.data.Profession post, String name) {
+        Person p = new Person();
+        p.setId(world.game.getIdAllocator().nextId());
+        p.setName(name);
+        p.setLastname("Staff");
+        p.setPrimaryProfession(post);
+        p.setCurrentClubId(club.getId());
+        world.game.getAllPersons().add(p);
+        club.setStaffId(post.getId(), p.getId());
+        return p;
+    }
+
+    @Test
     void theOpWorksForAnyClubIdAndDate() {
         era = EraProfile.parse(BASELINE, List.of(events("test-other")));
         run(LocalDate.of(1967, 6, 7), DAY);
