@@ -1,0 +1,206 @@
+[
+  {
+    "club": "st-andrews-athletic-ar",
+    "ground": "montes-de-oca-barracas",
+    "players": [
+      "charles-douglas-moffatt-1870",
+      "alec-lamont-1865",
+      "fv-carter-1865",
+      "nc-penman-1865",
+      "william-a-waters-1865",
+      "f-francis-1865",
+      "alexander-buchanan-1865",
+      "wyke-smith-1865",
+      "john-younger-caldwell-1865",
+      "h-downes-1865",
+      "edward-morgan-1865",
+      "w-brown-st-andrews-1865",
+      "h-barnes-1865",
+      "james-buchanan-1865",
+      "charles-bridge-1858",
+      "tomas-saliadarre-1869"
+    ],
+    "notes": "ARG-PLAY-8 (placeholder, D30): no 1890 line-up is staged; the men R-16 names for the club's 1891 side stand for its 1890 side (the club was formed in 1890). 1891 note: Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "charles-bridge-1858": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "tomas-saliadarre-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "charles-douglas-moffatt-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alec-lamont-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fv-carter-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nc-penman-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-a-waters-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "f-francis-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alexander-buchanan-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "wyke-smith-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-younger-caldwell-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "h-downes-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "edward-morgan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "w-brown-st-andrews-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "h-barnes-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-buchanan-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "charles-bridge-1858": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tomas-saliadarre-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30
+  },
+  {
+    "club": "old-caledonians",
+    "ground": "estacion-sola-barracas",
+    "players": [
+      "e-wilson-old-caledonians-1865",
+      "f-edmonds-1865",
+      "edward-reloar-gifford-1865",
+      "m-scott-1865",
+      "w-angus-1865",
+      "r-phillips-1865",
+      "r-smith-old-caledonians-1865",
+      "r-cordner-1865",
+      "h-white-1865",
+      "r-sutherland-1865",
+      "j-riggs-1865",
+      "w-gibson-old-caledonians-1865",
+      "j-clark-old-caledonians-1865",
+      "finnarty-1865",
+      "roberto-susan-1866",
+      "carlos-loayza-1858"
+    ],
+    "notes": "ARG-PLAY-8 (placeholder, D30): no 1890 line-up is staged; the men R-16 names for the club's 1891 side stand for its 1890 side (the club was formed in 1890). 1891 note: Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "roberto-susan-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "carlos-loayza-1858": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "e-wilson-old-caledonians-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "f-edmonds-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edward-reloar-gifford-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "m-scott-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "w-angus-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "r-phillips-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "r-smith-old-caledonians-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "r-cordner-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "h-white-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "r-sutherland-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "j-riggs-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "w-gibson-old-caledonians-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "j-clark-old-caledonians-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "finnarty-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "roberto-susan-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-loayza-1858": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 30
+  }
+]
