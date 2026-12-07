@@ -149,3 +149,21 @@ def test_pack_grounds_hold_every_staged_capacity_step():
             if want - have:
                 lost.append((p.parent.name, g["id"], sorted(want - have)))
     assert not lost, lost
+
+
+def test_promote_season_copy_keeps_1965_capacity_steps(tmp_path):
+    """FIX-CAP65b: a promote copy built from a stale root (no 1965 step) gets the setup's step back; staging stays untouched."""
+    import promote_season
+    st, out = tmp_path / "staging", tmp_path / "out"
+    (st / "proposed").mkdir(parents=True)
+    (out / "core").mkdir(parents=True)
+    (out / "season-1898-99").mkdir()
+    (out / "season-1898-99" / "grounds.json").write_text(json.dumps([{"id": "roker-park", "name": "R", "capacity": 50000}]), encoding="utf-8")
+    (out / "core" / "grounds.json").write_text("[]", encoding="utf-8")
+    (st / "proposed" / fg.SETUP65).write_text(json.dumps([
+        {"club": "sunderland", "ground": "roker-park", "band": 1, "capacity": 40310, "capacitySource": {"kind": "generated"}}]), encoding="utf-8")
+    assert promote_season.keep_capacity_steps65(out, st) == 1
+    g = json.loads((out / "season-1898-99" / "grounds.json").read_text(encoding="utf-8"))[0]
+    assert _cap_for(g, 1965) == 40310 and _cap_for(g, 1900) == 50000
+    assert promote_season.keep_capacity_steps65(out, st) == 0  # idempotent
+    assert not (st / "grounds.json").exists()
