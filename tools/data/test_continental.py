@@ -34,12 +34,28 @@ def organiser_errors(rec):
 
 def test_shipped_files_are_clean_and_listed():
     assert [f for f in shipped("pack.json")["files"] if f.startswith("continental/")] == [
-        "continental/copa-libertadores.json", "continental/cup-winners-cup.json", "continental/european-cup.json"]
-    for name in ("european-cup", "copa-libertadores", "cup-winners-cup"):
+        "continental/copa-libertadores.json", "continental/cup-winners-cup.json", "continental/european-cup.json",
+        "continental/fairs-cup.json", "continental/mitropa-cup.json"]
+    for name in ("european-cup", "copa-libertadores", "cup-winners-cup", "fairs-cup", "mitropa-cup"):
         rec = shipped(f"continental/{name}.json")
         errs, refs = errors(rec, name)
         assert errs == [] and organiser_errors(rec) == [], (name, errs)
-        assert refs and all(k == "continent" for k, _, _ in refs)
+        assert refs and all(k in ("continent", "country") for k, _, _ in refs)
+
+
+def test_fairs_and_mitropa_history():
+    """CONT-06: the Fairs Cup finals staged before 1965 (keyed by the season of the final) and the Mitropa Cup's
+    pre-war finals, calendar keyed, members by country (no British country)."""
+    fairs = shipped("continental/fairs-cup.json")
+    assert fairs["seasonKey"] == "split" and fairs["kind"] == "playable"
+    assert [e["season"] for e in fairs["editions"]] == ["1957-58", "1959-60", "1960-61", "1962-63", "1963-64",
+                                                        "1964-65"]
+    assert fairs["editions"][-1]["final"]["winner"] == "Ferencvaros"
+    mitropa = shipped("continental/mitropa-cup.json")
+    assert mitropa["seasonKey"] == "calendar" and mitropa["kind"] == "ai"
+    assert mitropa["editions"][0]["season"] == "1927" and mitropa["editions"][-1]["season"] == "1939"
+    assert not set(mitropa["scope"]["countries"]) & {"england", "scotland", "wales", "ireland"}
+    assert "final" not in next(e for e in mitropa["editions"] if e["season"] == "1932")  # awarded, no final
 
 
 def test_european_cup_history_is_the_finals_before_1965():

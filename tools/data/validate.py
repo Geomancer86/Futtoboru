@@ -859,7 +859,9 @@ EXEMPT_WHO = {"holder", "level", "previous-run", "data"}
 QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER", "INVITATION", "NOMINEE",
                          "PYRAMID", "STAGE",
                          # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
-                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"}
+                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL",
+                         # CONT-06: the Mitropa Cup's national slots
+                         "REGIONAL"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
@@ -956,7 +958,11 @@ SPECS.update({
                            "fallback": ("enum:qualification_fallback", False),
                            "qualificationDay": ("monthday", False),
                            # CONT-05: the day a WITHDRAWAL row was announced (the news line)
-                           "date": ("date", False)},
+                           "date": ("date", False),
+                           # CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
+                           "country": ("ref:country", False), "cities": ("list:qualification_city", False)},
+    "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
+                           "notes": ("str", False)},
 })
 
 # MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
@@ -1533,6 +1539,16 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a `WINNER_OF` edge needs `competition`")
         elif src == "WITHDRAWAL" and not rec.get("clubs") and rec.get("competition") is None:
             rep.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`")
+        elif src == "INVITATION":  # CONT-06: named clubs, or a city list read down one table
+            if not rec.get("clubs") and not rec.get("cities"):
+                rep.error(where, "an `INVITATION` edge names `clubs` or `cities`")
+            if rec.get("cities") and (rec.get("competition") is None) == (rec.get("pyramid") is None):
+                rep.error(where, "an `INVITATION` edge with `cities` names exactly one of `competition` / `pyramid`")
+        elif src == "REGIONAL":  # CONT-06
+            if rec.get("country") is None:
+                rep.error(where, "a `REGIONAL` edge needs `country`")
+            if rec.get("competition") is not None and rec.get("pyramid") is not None:
+                rep.error(where, "a `REGIONAL` edge names at most one of `competition` / `pyramid`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:

@@ -30,7 +30,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * CONT-05 seeded test: the 1965-66 European Cup and Cup Winners' Cup entry lists built through the shipped qualification
  * records ({@code core/qualification.json}) from the staged 1964-65 outcomes: the First Division and Scottish Division
  * One final tables and the two cup finals (R-175/R-178, {@code docs/data/staging/era/events.json}), and the holders from
- * the pack's continental files. Then the one-UEFA-cup rule on a what-if double.
+ * the pack's continental files. Then the one-UEFA-cup rule on a what-if double. CONT-06: the Fairs Cup's city
+ * invitations from the same tables, after both other UEFA cups.
  */
 class ContinentalEntry1965Tests {
 
@@ -65,7 +66,7 @@ class ContinentalEntry1965Tests {
 
         GameData.Source core = new GameData.ClasspathSource("gamedata");
         continental = ContinentalCompetitions.parse(List.of(core.read("core/continental/european-cup.json"),
-                core.read("core/continental/cup-winners-cup.json")));
+                core.read("core/continental/cup-winners-cup.json"), core.read("core/continental/fairs-cup.json")));
         for (String cup : List.of("european-cup", "cup-winners-cup")) {
             ContinentalCompetitions.Final f = continental.get(cup).edition("1964-65").fin();
             HISTORY.finals.put(cup + "@1964-65", List.of(id(f.winner()), id(f.runnerUp())));
@@ -111,8 +112,8 @@ class ContinentalEntry1965Tests {
     private Map<String, List<ContinentalEntry.Entry>> resolve(ContinentalEntry.History history) {
         Qualification.testRules(qualification);
         List<Qualification.Rule> rules = ContinentalEntry.rules("1965-66", ContinentalEntry.UEFA);
-        assertEquals(List.of("european-cup", "cup-winners-cup"), rules.stream().map(Qualification.Rule::to).toList(),
-                "the Fairs Cup record comes with CONT-06");
+        assertEquals(List.of("european-cup", "cup-winners-cup", "fairs-cup"),
+                rules.stream().map(Qualification.Rule::to).toList(), "CONT-06: the Fairs Cup record");
         return ContinentalEntry.resolve(rules, "1965-66", continental, history, null);
     }
 
@@ -135,6 +136,22 @@ class ContinentalEntry1965Tests {
         assertEquals(List.of(Qualification.HOLDER, Qualification.CHAMPION, Qualification.CHAMPION),
                 ec.stream().map(e -> e.edge().source()).toList());
         assertEquals(List.of("west-ham-united", "liverpool", "celtic"), ContinentalEntry.clubs(out.get("cup-winners-cup")));
+    }
+
+    @Test
+    void theFairsCup1965InvitesOneClubPerCityAfterTheEuropeanCupAndCupWinnersCup() {
+        Map<String, List<ContinentalEntry.Entry>> out = resolve(HISTORY);
+        List<ContinentalEntry.Entry> fairs = out.get("fairs-cup");
+        // England: Manchester United (EC) and Liverpool (CWC) are out; Leeds, London (Chelsea), Liverpool (Everton).
+        // Scotland: Kilmarnock (EC) and Celtic (CWC) are out; Hearts, Dunfermline, then Hibernian is Edinburgh's
+        // second club, so Glasgow's best (Rangers) takes the third place.
+        assertEquals(List.of("leeds-united", "chelsea", "everton", "heart-of-midlothian", "dunfermline-athletic",
+                "rangers"), ContinentalEntry.clubs(fairs));
+        assertTrue(fairs.stream().allMatch(e -> Qualification.INVITATION.equals(e.edge().source())), "invitations");
+        for (String c : ContinentalEntry.clubs(fairs)) {
+            assertFalse(ContinentalEntry.clubs(out.get("european-cup")).contains(c), c + " is in the European Cup");
+            assertFalse(ContinentalEntry.clubs(out.get("cup-winners-cup")).contains(c), c + " is in the CWC");
+        }
     }
 
     @Test
