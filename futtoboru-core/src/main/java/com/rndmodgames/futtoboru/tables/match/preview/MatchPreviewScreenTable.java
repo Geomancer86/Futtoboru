@@ -203,7 +203,7 @@ public class MatchPreviewScreenTable extends VisTable {
 
         this.top();
         // QOL-PREVIEW: the ways to follow the match sit beside the venue card, above the fold
-        buildHeader(match, homeClub, awayClub, future || showingOpposition ? null : followChoices());
+        buildHeader(match, homeClub, awayClub, future || showingOpposition ? null : followChoices(match, homeClub));
         // U-20 lane C: the actions right under the header card, never below the fold
         if (future) {
             // BUG-03: a future fixture is only looked at: no Play, no Watch; the team sheet stays at hand
@@ -1177,6 +1177,20 @@ public class MatchPreviewScreenTable extends VisTable {
     /** SUB-INSTANT-STOP: name of the "Ask me at 60' and 75'" checkbox in the follow block. */
     public static final String ASK_STOPS_NAME = "preview-ask-stops";
 
+    /** SUB-INSTANT-STOP: the stops at 60 and 75 exist only where the day's rule allows any substitute. */
+    private static boolean allowsStops(SaveGame save, Match match, Club homeClub) {
+        if (match == null || match.getMatchDateTime() == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Rule rule =
+                com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.rule(
+                        match.getMatchDateTime().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(save, match),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(homeClub));
+        return rule != null && rule.reason()
+                == com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.ANY;
+    }
+
     /**
      * MD-01e: the main button offers how to follow the match: the remembered way first (the primary button), then
      * the others; Watch only with "New (beta)" in Settings, otherwise disabled with a tooltip saying why. A press
@@ -1184,7 +1198,7 @@ public class MatchPreviewScreenTable extends VisTable {
      * returned to sit beside the venue card, so all three choices show without scrolling at 1280x720.
      * BUG-03: the caller passes none for a future fixture (only looked at).
      */
-    private VisTable followChoices() {
+    private VisTable followChoices(Match match, Club homeClub) {
         // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine)
         boolean watchable = game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
         VisTable block = new VisTable();
@@ -1219,23 +1233,26 @@ public class MatchPreviewScreenTable extends VisTable {
                 : "follow_note"));
         note.setWrap(true);
         block.add(note).width(column).left().padTop(UiTheme.space("xxs")).row();
-        // SUB-INSTANT-STOP: the clock may stop at 60 and 75 minutes for a substitution (default off, remembered)
-        com.kotcrab.vis.ui.widget.VisCheckBox ask = new com.kotcrab.vis.ui.widget.VisCheckBox(
-                LanguageModLoader.getValue("follow_ask_stops"));
-        ask.setName(ASK_STOPS_NAME);
-        ask.setChecked(GameOptions.askAtStops());
-        UiTooltips.tip(ask, "follow_ask_stops_tip");
-        ask.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                if (game.preferences != null) {
-                    game.preferences.updateAskAtStops(ask.isChecked());
-                } else {
-                    GameOptions.setAskAtStops(ask.isChecked());
+        // SUB-INSTANT-STOP: only offered on a day whose rule allows a tactical substitute (1967-68 on); 1888 never sees it
+        if (allowsStops(game.getSession() != null ? game.getSession().getGame() : null, match, homeClub)) {
+            // SUB-INSTANT-STOP: the clock may stop at 60 and 75 minutes for a substitution (default off, remembered)
+            com.kotcrab.vis.ui.widget.VisCheckBox ask = new com.kotcrab.vis.ui.widget.VisCheckBox(
+                    LanguageModLoader.getValue("follow_ask_stops"));
+            ask.setName(ASK_STOPS_NAME);
+            ask.setChecked(GameOptions.askAtStops());
+            UiTooltips.tip(ask, "follow_ask_stops_tip");
+            ask.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (game.preferences != null) {
+                        game.preferences.updateAskAtStops(ask.isChecked());
+                    } else {
+                        GameOptions.setAskAtStops(ask.isChecked());
+                    }
                 }
-            }
-        });
-        block.add(ask).left().padTop(UiTheme.space("xxs"));
+            });
+            block.add(ask).left().padTop(UiTheme.space("xxs"));
+        }
         return block;
     }
 

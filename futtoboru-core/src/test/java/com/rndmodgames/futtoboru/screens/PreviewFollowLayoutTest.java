@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.screens;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.Comparator;
@@ -52,7 +53,9 @@ class PreviewFollowLayoutTest extends SaveScreenHarness {
                 for (FollowMode mode : FollowMode.values()) {
                     assertNotNull(find(MatchPreviewScreenTable.FOLLOW_NAME + mode.name()), where + ": the hub offers " + mode);
                 }
-                for (String name : new String[] { MatchPreviewScreenTable.FOLLOW_BLOCK_NAME, MatchPreviewScreenTable.ASK_STOPS_NAME, // SUB-INSTANT-STOP
+                // SUB-INSTANT-STOP: an 1888 day has no substitutes, so the "ask me at 60 and 75" box is not offered
+                assertNull(find(MatchPreviewScreenTable.ASK_STOPS_NAME), where + ": no stops box in 1888");
+                for (String name : new String[] { MatchPreviewScreenTable.FOLLOW_BLOCK_NAME,
                         MatchPreviewScreenTable.FOLLOW_NAME + FollowMode.RESULT.name(),
                         MatchPreviewScreenTable.FOLLOW_NAME + FollowMode.TICKER.name(),
                         MatchPreviewScreenTable.FOLLOW_NAME + FollowMode.WATCH.name() }) {
