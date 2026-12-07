@@ -287,9 +287,11 @@ final class Career1965 {
         }
         for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
             List<com.rndmodgames.futtoboru.data.LeagueStandingRow> rows = null;
+            String season = "";
             for (CompetitionEdition e : league.getEditions()) {
                 if (e.getFinalStandings() != null && !e.getFinalStandings().isEmpty()) {
                     rows = e.getFinalStandings();
+                    season = e.getStartDate() != null ? " " + e.getStartDate().getYear() : ""; // FIX-ROLL-TABLE
                 }
             }
             if (rows == null) {
@@ -302,11 +304,22 @@ final class Career1965 {
                 goals += r.getGoalsFor() == null ? 0 : r.getGoalsFor();
             }
             Club champion = game.getClubById(rows.get(0).getClubId());
-            out.add(String.format(java.util.Locale.ROOT, "%s: %s %s pts, %.2f goals/game (%d clubs)", league.getName(),
+            out.add(String.format(java.util.Locale.ROOT, "%s%s: %s %s pts, %.2f goals/game (%d clubs)", league.getName(),
+                    season,
                     champion == null ? "?" : champion.getName(), rows.get(0).getPoints(),
                     played == 0 ? 0.0 : 2.0 * goals / played, rows.size()));
         }
         return out;
+    }
+
+    /** FIX-ROLL-TABLE: the league's edition of the season starting in {@code startYear}, or null */
+    static CompetitionEdition edition(com.rndmodgames.futtoboru.data.League league, int startYear) {
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == startYear) {
+                return e;
+            }
+        }
+        return null;
     }
 
     /** FIX-LONG1: the letters of the day the player lost his club (type and title), and his post's state */

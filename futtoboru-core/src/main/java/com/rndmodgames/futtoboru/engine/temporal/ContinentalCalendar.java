@@ -303,12 +303,20 @@ public final class ContinentalCalendar {
     /**
      * The nearest day of the match's weekday, a week at a time (forward before backward at each distance), inside
      * the season's league window and never on a blocked league date, on which neither club has a reserved midweek
-     * or another match; else the first such day after the window.
+     * or another match; else the first such day after the window. FIX-ROLL-TABLE (D31): the window is the season the
+     * match is played in (an April game belongs to the season it closes, not the one prepared from 1 April), and a
+     * re-fix never goes back to a day already past.
      */
     static LocalDate freeDay(SaveGame game, Match m, Reservations r, String country) {
         LocalDate day = m.getMatchDateTime().toLocalDate();
-        SeasonCalendar cal = country != null ? SeasonCalendar.forDate(day, country) : SeasonCalendar.forDate(day);
+        String calendarCountry = country != null ? country : SeasonCalendar.activeCountry();
+        int season = country != null ? SeasonCalendar.playedSeasonOf(day, country) : SeasonCalendar.playedSeasonOf(day);
+        SeasonCalendar cal = SeasonCalendar.forSeason(season, calendarCountry);
+        LocalDate today = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
         LocalDate opening = cal.leagueOpening();
+        if (today != null && !today.isBefore(opening)) {
+            opening = today.plusDays(1);
+        }
         LocalDate closing = cal.leagueClosing();
         Set<LocalDate> blocked = cal.leagueBlockedDates();
         for (int w = 1; w <= SEARCH_WEEKS; w++) {
@@ -320,6 +328,9 @@ public final class ContinentalCalendar {
             }
         }
         LocalDate d = closing.isBefore(day) ? day.plusWeeks(1) : closing.plusDays(1);
+        if (today != null && !d.isAfter(today)) {
+            d = today.plusDays(1);
+        }
         while (!open(game, m, r, d)) {
             d = d.plusDays(1);
         }
