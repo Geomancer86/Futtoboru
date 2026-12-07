@@ -599,6 +599,8 @@ today's-value hover reads the `england` series): `id`, `country`, `currency` (th
 years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
 records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
 
+`core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
