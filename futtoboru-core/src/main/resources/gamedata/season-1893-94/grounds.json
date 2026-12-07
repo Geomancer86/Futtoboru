@@ -63,7 +63,18 @@
       "https://en.wikipedia.org/wiki/St_James%27_Park"
     ],
     "notes": "Capacity not given. R-54: West End took over the ground in 1886 (Newcastle Rangers first played there in 1880); East End's first game there 3 September 1892. The Town Moor land belonged to the Freemen of the city and the council was the landlord; rent, 1893 capacity not given (first official capacity 30,000 standing came with the 1899 rebuild; a first small stand at the Gallowgate End after the first League games, year not given). Coordinates 54.9756, -1.6217. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stockport-county-ground",

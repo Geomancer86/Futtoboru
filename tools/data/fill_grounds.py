@@ -48,7 +48,8 @@ def fill(season: str, staging: Path = pack_gate.STAGING, core_root: Path = pack_
 # The 1965 home ground, capacity and floodlight flag of the 129 English + Scottish clubs of `proposed/club_strength_1965-66.json`.
 # Output: `proposed/club_setup_START65-05.json` (one row per club: ground, capacity, floodlights, with a source object each).
 # START65-07's builder reads THAT file for a club's 1965 ground (the shape ARG65-03 used in club_setup_ARG65-03.json); existing
-# ground records (shared with the 1888-1939 packs) are never edited. A club that no squad row of any season places gets a NEW
+# ground records (shared with the 1888-1939 packs) keep their fields; FIX-CAP65 only adds a `capacityHistory` step from 1965
+# with the club's capacity (`--season 1965-66 --capacities [--write]` does just that step). A club that no squad row of any season places gets a NEW
 # generated ground record in staging `grounds.json`. Capacity by strength band is `placeholder` (D30); a sourced row of
 # `proposed/grounds_1965_RP-30.json` (club, optional ground, capacity, floodlights bool or floodlightsFrom year, sources)
 # overrides the generated value and keeps its sources. Deterministic: seeded per club; a second run changes nothing.
@@ -106,6 +107,59 @@ def _write_rows(staging: Path, out: list):
             note = f"{gen_fill.GROUND_GEN_NOTE} {ROW_MARK}"
         r["notes"] = (str(r.get("notes") or "") + " " + note).strip()
     path.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
+CAP_FROM65 = 1965
+
+
+def capacity_step65(row: dict) -> dict:
+    """FIX-CAP65: the 1965 `capacityHistory` step of a club_setup row: generated -> `placeholder` (D30), sourced -> its sources."""
+    src = row.get("capacitySource") or {}
+    if src.get("kind") == "sourced" and src.get("sources"):
+        return {"from": CAP_FROM65, "capacity": row["capacity"], "confidence": "estimate", "sources": list(src["sources"])}
+    return {"from": CAP_FROM65, "capacity": row["capacity"], "confidence": "placeholder", "sources": [SRC65],
+            "notes": f"FIX-CAP65: START65-05 strength-band estimate (band {row.get('band')}) for the 1965-66 start."}
+
+
+def apply_capacities_1965(rows: list, staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.CORE_ROOT,
+                          write: bool = False) -> list:
+    """FIX-CAP65 (D31): a 1965-66 career read the 1888-1939 capacity of a reused ground (or the builder's flat 10,000 /
+    3,000), never the START65-05 estimate. Each club's 1965 capacity becomes a `capacityHistory` step from 1965 on its
+    ground record, in every grounds.json that holds the record (season pack and staging), so a rebuild keeps it; seasons
+    before 1965 read the record as before (GroundHistory.capacityFor). A non-placeholder 1965 step is never replaced.
+    Returns (file, ground id, capacity) for each step written or changed."""
+    steps = {r["ground"]: capacity_step65(r) for r in rows if isinstance(r.get("capacity"), int) and r["capacity"] > 0}
+    done = []
+    files = [core_root / "core" / "grounds.json", *sorted(core_root.glob("season-*/grounds.json")), staging / "grounds.json"]
+    for path in files:
+        recs = _read(path, None)
+        if not recs:
+            continue
+        changed = False
+        for g in recs:
+            step = steps.get(g.get("id"))
+            if step is None:
+                continue
+            hist = [h for h in (g.get("capacityHistory") or []) if isinstance(h, dict)]
+            old = next((h for h in hist if h.get("from") == CAP_FROM65), None)
+            if old is not None and old.get("confidence") != "placeholder":
+                continue
+            rest = [h for h in hist if h.get("from") != CAP_FROM65]
+            if not rest and g.get("capacity") == step["capacity"]:
+                new = rest  # the record's own capacity already is the 1965 figure (a ground START65-05 generated)
+            else:
+                new = sorted(rest + [step], key=lambda h: h.get("from", 0))
+            if new == hist:
+                continue
+            if new:
+                g["capacityHistory"] = new
+            else:
+                g.pop("capacityHistory", None)
+            changed = True
+            done.append((str(path), g["id"], step["capacity"]))
+        if write and changed:
+            path.write_text(json.dumps(recs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    return done
 
 
 def fill_1965(staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.CORE_ROOT, write: bool = False) -> list:
@@ -168,6 +222,7 @@ def fill_1965(staging: Path = pack_gate.STAGING, core_root: Path = pack_gate.COR
             grounds_path.write_text(json.dumps(grounds, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         _write_rows(staging, out)
         (proposed / SETUP65).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        apply_capacities_1965(out, staging, core_root, write=True)
     return out
 
 
@@ -175,6 +230,10 @@ if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if "--season" in sys.argv:
         season = sys.argv[sys.argv.index("--season") + 1]
+        if season == SEASON65 and "--capacities" in sys.argv:  # FIX-CAP65: only the 1965 capacity steps, from the setup file
+            done = apply_capacities_1965(_read(pack_gate.STAGING / "proposed" / SETUP65, []), write="--write" in sys.argv)
+            print(f"{season}: {len(done)} capacity steps written or changed")
+            sys.exit(0)
         if season == SEASON65:
             rows = fill_1965(write="--write" in sys.argv)
             kinds = [r["capacitySource"]["kind"] for r in rows]
