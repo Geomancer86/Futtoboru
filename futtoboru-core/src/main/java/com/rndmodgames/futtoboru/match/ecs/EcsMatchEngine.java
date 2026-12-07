@@ -529,6 +529,14 @@ public final class EcsMatchEngine {
             }
         }
 
+        /**
+         * TAC65-09: the substitutes' system, for read-only questions (the watch screen's Substitute button:
+         * {@link SubstitutionSystem#checkOrder}, its bench and the men on the field); null when the world has none.
+         */
+        public SubstitutionSystem substitutes() {
+            return s.world().engine().getSystem(SubstitutionSystem.class);
+        }
+
         /** Every order given so far, in the order given: what the recorded result keeps. */
         public List<MatchCommand> commands() {
             return java.util.Collections.unmodifiableList(commands);
