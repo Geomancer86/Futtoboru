@@ -126,8 +126,12 @@ class NewGame1965ScreenFlowTest extends BaseTest {
                 String where = size[0] + "x" + size[1];
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where);
-                Group card = screen.stage().getRoot().findActor("season:" + SEASON);
-                assertNotNull(card, where + ": the 1965-66 card");
+                Group row = screen.stage().getRoot().findActor("season:" + SEASON);
+                assertNotNull(row, where + ": the 1965-66 row");
+                row.fire(new ChangeListener.ChangeEvent());
+                screen.buildStepNow(NewCareerScreen.SEASON, false);
+                fits(screen.stage(), size, where);
+                Group card = screen.stage().getRoot().findActor("season-details"); // FIX-SEASON-YEARS
                 Label laws = card.findActor("season-laws");
                 assertNotNull(laws, where + ": the laws line");
                 assertTrue(laws.getText().toString().startsWith("Laws of the day:"), where + ": " + laws.getText());
@@ -208,8 +212,12 @@ class NewGame1965ScreenFlowTest extends BaseTest {
                 String where = size[0] + "x" + size[1];
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where);
-                Group card = screen.stage().getRoot().findActor("season:1965");
-                assertNotNull(card, where + ": the Argentina 1965 card");
+                Group row = screen.stage().getRoot().findActor("season:1965");
+                assertNotNull(row, where + ": the Argentina 1965 row");
+                row.fire(new ChangeListener.ChangeEvent());
+                screen.buildStepNow(NewCareerScreen.SEASON, false);
+                fits(screen.stage(), size, where);
+                Group card = screen.stage().getRoot().findActor("season-details"); // FIX-SEASON-YEARS
                 Label about = card.findActor("season-description");
                 assertNotNull(about, where + ": the card's description");
                 assertTrue(about.getText().toString().contains("m$n"), where + ": the books line: " + about.getText());

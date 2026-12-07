@@ -242,7 +242,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
             for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
                 ids.add(o.season().getDataId());
             }
-            assertEquals(List.of("1888-89", "1889-90", "1890-91", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965-66", "1893", "1891", "1965", "1890"), ids); // ARG-PLAY-8; PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, START65-UNHIDE, PACK-AR93
+            assertEquals(List.of("1888-89", "1889-90", "1890", "1890-91", "1891", "1892-93", "1893", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965", "1965-66"), ids); // ARG-PLAY-8; PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, START65-UNHIDE, PACK-AR93
             for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 }, { 2560, 1440 } }) { // START65-UNHIDE: 960x540 too
                 screen.stage().getViewport().update(size[0], size[1], true);
                 screen.buildStepNow(0, false);
@@ -250,21 +250,21 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
-                assertEquals(14, grid.getChildren().size, where + ": a card per start season"); // ARG-PLAY-8: Argentina 1890; ARG65-09: Argentina 1965 listed; START65-UNHIDE: 1965-66 listed // SCOT-PLAY-1 // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
+                assertEquals(11, grid.getChildren().size, where + ": a card per start year"); // FIX-SEASON-YEARS // ARG-PLAY-8: Argentina 1890; ARG65-09: Argentina 1965 listed; START65-UNHIDE: 1965-66 listed // SCOT-PLAY-1 // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
                 // ARG-PLAY-5: the Argentine card reads as Buenos Aires in the 1890s (the AAFL, British clubs, amateur)
-                Group ar = screen.stage().getRoot().findActor("season:1893");
-                com.badlogic.gdx.scenes.scene2d.ui.Label about = ar.findActor("season-description");
-                String line = about.getText().toString();
+                screen.pickSeasonAt(6);
+                screen.buildStepNow(0, false);
+                String line = descriptionOf(screen);
                 assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue("newcareer_season_desc_1893"), line, where);
                 assertTrue(line.contains("Argentine Association Football League") && line.contains("amateur"), where + ": " + line);
                 // ARG-PLAY-8: the pre-league card reads as Buenos Aires before any league
-                Group pre = screen.stage().getRoot().findActor("season:1890");
-                com.badlogic.gdx.scenes.scene2d.ui.Label preAbout = pre.findActor("season-description");
+                screen.pickSeasonAt(2);
+                screen.buildStepNow(0, false);
                 assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue("newcareer_season_desc_1890"),
-                        preAbout.getText().toString(), where);
-                Group en = screen.stage().getRoot().findActor("season:1888-89");
-                com.badlogic.gdx.scenes.scene2d.ui.Label enAbout = en.findActor("season-description");
-                assertEquals(screen.seasonOptions().get(0).description(), enAbout.getText().toString(),
+                        descriptionOf(screen), where);
+                screen.pickSeasonAt(0);
+                screen.buildStepNow(0, false);
+                assertEquals(screen.seasonOptions().get(0).description(), descriptionOf(screen),
                         where + ": England's cards keep their data line");
             }
             screen.pickSeasonAt(1);
@@ -279,7 +279,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:preston-north-end"), where + ": Preston can be picked");
             }
-            screen.pickSeasonAt(3); // PACK-92: 1892-93, two divisions of clubs on the club step (SCOT-PLAY-1: 1890-91 first)
+            screen.pickSeasonAt(5); // PACK-92: 1892-93, two divisions of clubs on the club step (SCOT-PLAY-1: 1890-91 first)
             assertEquals("1892-93", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
@@ -290,7 +290,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:sunderland"), where + ": Sunderland can be picked");
             }
-            screen.pickSeasonAt(5); // PACK-98: 1898-99, two divisions of eighteen on the club step
+            screen.pickSeasonAt(8); // PACK-98: 1898-99, two divisions of eighteen on the club step
             assertEquals("1898-99", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
@@ -302,7 +302,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 // the season's own country is the starting one (not Austria, whose Vienna clubs load first)
                 assertNotNull(grid.findActor("club:sheffield-united"), where + ": Sheffield United can be picked");
             }
-            screen.pickSeasonAt(6); // PACK-05: 1905-06, two divisions of twenty on the club step
+            screen.pickSeasonAt(9); // PACK-05: 1905-06, two divisions of twenty on the club step
             assertEquals("1905-06", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
@@ -313,7 +313,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:chelsea"), where + ": Chelsea (elected 1905) can be picked");
             }
-            screen.pickSeasonAt(7); // PACK-19: 1919-20, two divisions of twenty-two on the club step
+            screen.pickSeasonAt(10); // PACK-19: 1919-20, two divisions of twenty-two on the club step
             assertEquals("1919-20", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
             assertEquals("england", screen.choices().startingCountry().getDataId(), "the season's own country starts");
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
@@ -325,7 +325,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:huddersfield-town"), where + ": Huddersfield Town (new in 1919) can be picked");
             }
-            screen.pickSeasonAt(8); // PACK-25: 1925-26, four divisions (two Third sections) on the club step
+            screen.pickSeasonAt(11); // PACK-25: 1925-26, four divisions (two Third sections) on the club step
             assertEquals("1925-26", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
             assertEquals("england", screen.choices().startingCountry().getDataId(), "the season's own country starts");
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
@@ -337,7 +337,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 Group grid = screen.stage().getRoot().findActor("card-grid");
                 assertNotNull(grid.findActor("club:charlton-athletic"), where + ": Charlton Athletic (Third South) can be picked");
             }
-            screen.pickSeasonAt(10); // PACK-AR93 (START65-UNHIDE: 1965-66 is card 9): Argentina 1893, a calendar-year season, its five clubs on the club step
+            screen.pickSeasonAt(6); // PACK-AR93 (START65-UNHIDE: 1965-66 is card 9): Argentina 1893, a calendar-year season, its five clubs on the club step
             assertEquals("1893", com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getStartSeason());
             assertEquals("argentina", screen.choices().startingCountry().getDataId(), "the season's own country starts");
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
@@ -373,11 +373,12 @@ class NewCareerScreenLayoutTest extends BaseTest {
             assertEquals("1889-90", screen.seasonOptions().get(index).season().getDataId());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 screen.stage().getViewport().update(size[0], size[1], true);
+                screen.pickSeasonAt(index);
                 screen.buildStepNow(0, false);
                 String where = size[0] + "x" + size[1] + " season step";
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
-                Group card = (Group) ((Group) screen.stage().getRoot().findActor("card-grid")).getChildren().get(index);
+                Group card = screen.stage().getRoot().findActor("season-details"); // FIX-SEASON-YEARS: the picked row's details
                 for (String name : new String[] { "carry-fresh", "carry-on", "carry-why" }) {
                     Actor a = card.findActor(name);
                     assertNotNull(a, where + ": " + name);
@@ -631,6 +632,15 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 }
             }
         }
+    }
+
+    /** FIX-SEASON-YEARS: the description line in the season step's details area */
+    private static String descriptionOf(NewCareerScreen screen) {
+        Group details = screen.stage().getRoot().findActor("season-details");
+        assertNotNull(details, "the details area");
+        com.badlogic.gdx.scenes.scene2d.ui.Label about = details.findActor("season-description");
+        assertNotNull(about, "the picked season's description");
+        return about.getText().toString();
     }
 
     /** the season, world or club grid reflows: every card lies fully inside the step column (sideways) */
