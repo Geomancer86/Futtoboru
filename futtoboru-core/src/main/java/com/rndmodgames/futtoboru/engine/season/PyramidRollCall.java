@@ -12,6 +12,11 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -173,6 +178,11 @@ public final class PyramidRollCall {
      * @return the clubs that joined
      */
     public static List<Club> apply(SaveGame save, League league, int startYear) {
+        return apply(save, league, startYear, null);
+    }
+
+    /** As {@link #apply(SaveGame, League, int)}; the player's club that moves gets its letter (rule and place, D46) from {@code messages}. */
+    public static List<Club> apply(SaveGame save, League league, int startYear, MessageManager messages) {
         List<Club> joined = new ArrayList<>();
         if (save == null) {
             return joined;
@@ -189,6 +199,9 @@ public final class PyramidRollCall {
         }
         for (Club club : new ArrayList<>(league.getLeagueClubs() != null ? league.getLeagueClubs() : List.<Club>of())) {
             if (club != null && !target.contains(club.getId())) {
+                if (messages != null && club.equals(save.getCurrentClub())) {
+                    ownLetter(save, league, startYear, club, messages);
+                }
                 Leagues.leave(league, club);
                 Log.info(Log.ENGINE_AUTHORITY, "PyramidRollCall", club.getName() + " leaves the " + league.getName());
             }
@@ -204,4 +217,74 @@ public final class PyramidRollCall {
         }
         return joined;
     }
+
+    /**
+     * FIX-SQUADTARGET (D31, D46): the letter to the player's club that goes up or down the pyramid: where it goes, the
+     * rule of the link and the table place it finished at. The AI's clubs get none.
+     */
+    static void ownLetter(SaveGame save, League league, int startYear, Club own, MessageManager messages) {
+        String pyramid = Leagues.pyramidOf(save, league);
+        List<PyramidSeason.Link> links = governing(pyramid, startYear - 1);
+        if (links == null) {
+            return;
+        }
+        int level = Leagues.levelOf(save, league);
+        Integer destLevel = null;
+        for (Map.Entry<Integer, List<Long>> e : members(save, league, startYear).entrySet()) {
+            if (e.getValue().contains(own.getId())) {
+                destLevel = e.getKey();
+            }
+        }
+        League dest = null;
+        for (League l : levels(save, pyramid)) {
+            if (destLevel != null && Leagues.levelOf(save, l) == destLevel) {
+                dest = l;
+            }
+        }
+        if (dest == null || destLevel == level) {
+            return;
+        }
+        boolean promoted = destLevel < level;
+        String season = com.rndmodgames.futtoboru.data.Season.label(startYear - 1);
+        String why = why(links, league, dest, startYear, own, promoted, level, destLevel);
+        Message m = new Message();
+        m.setCategory(MessageCategory.AUTHORITY);
+        m.setMessageType(MSG_MOVES);
+        m.setPriority(MessagePriority.URGENT);
+        String titleKey = promoted ? "move_pyr_up_title" : "move_pyr_down_title";
+        String textKey = promoted ? "move_pyr_up_text" : "move_pyr_down_text";
+        String upper = promoted ? dest.getName() : league.getName();
+        String lower = promoted ? league.getName() : dest.getName();
+        m.setTitle(LanguageModLoader.format(titleKey, own.getName(), season));
+        m.setPlainTextMessage(LanguageModLoader.format(textKey, own.getName(), upper, lower, why).trim());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        messages.deliverMessage(m);
+    }
+
+    /** the rule and the place; empty when the final table or the link's count is not known */
+    private static String why(List<PyramidSeason.Link> links, League league, League dest, int startYear, Club own,
+            boolean promoted, int level, int destLevel) {
+        CompetitionEdition e = edition(league, startYear - 1);
+        if (e == null) {
+            return "";
+        }
+        List<Long> order = table(e);
+        int index = order.indexOf(own.getId());
+        for (PyramidSeason.Link l : links) {
+            boolean match = promoted ? (l.upper() == destLevel && l.lower() == level)
+                    : (l.upper() == level && l.lower() == destLevel);
+            PyramidSeason.Mechanism rule = match ? (promoted ? l.up("auto") : l.down("auto")) : null;
+            if (rule == null || rule.count() == null || index < 0) {
+                continue;
+            }
+            int n = rule.count();
+            String key = promoted ? "move_why_pyr_up" : "move_why_pyr_down";
+            String[] names = promoted ? new String[] {dest.getName(), league.getName()} : new String[] {league.getName()};
+            return MoveWhy.line(key + (n == 1 ? "_one" : ""), n == 1 ? 0 : n, index + 1, order.size(), names);
+        }
+        return "";
+    }
+
+    public static final String MSG_MOVES = "PYRAMID_MOVES";
 }

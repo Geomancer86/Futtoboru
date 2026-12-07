@@ -832,6 +832,11 @@ def carried_files(out: Path) -> dict:
             if not BUILT_FILE.match(rel) and (out / rel).is_file()}
 
 
+def pack_squad_floor(manifest: dict | None) -> int:
+    """FIX-SQUADTARGET: the pack.json `squadTarget` a rebuild keeps every squad at (0 when the pack sets none)."""
+    return gen_fill.squad_target(manifest) if (manifest or {}).get("squadTarget") else 0
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -1078,7 +1083,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for f in STRIP:
             sq.pop(f, None)
         club = sq["club"]
-        target = max(XI, minimum_squad(contracts, club, club in league), world_squad.get(club, 0))
+        # FIX-SQUADTARGET (D31): the pack's own pack.json `squadTarget` (what fill_pack_squads/promote_season top up
+        # to) is a floor of the build too, so a plain rebuild can never shrink a squad topped up to it
+        target = max(XI, minimum_squad(contracts, club, club in league), world_squad.get(club, 0),
+                     pack_squad_floor(old_manifest))
         # sourced moves out in the close season (and the men a club signs back) are history: top up so the squad
         # holds `target` at its thinnest day between the start and the first League Saturday
         need = target - low[club]

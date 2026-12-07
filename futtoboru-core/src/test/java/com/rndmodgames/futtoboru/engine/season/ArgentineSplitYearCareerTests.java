@@ -285,6 +285,30 @@ class ArgentineSplitYearCareerTests extends BaseTest {
         assertTrue(now.contains(rows.get(rows.size() - 3).getClubId()), "the third from bottom stays");
     }
 
+    /** FIX-SQUADTARGET: the player's club that went down in 1967 reads the rule and its place in the letter (D46) */
+    @Test
+    void aRelegatedPlayerClubsLetterSaysWhyWithTheRuleAndThePlace() {
+        List<LeagueStandingRow> rows = ArgentineSplitYear.metropolitanoOf(game, 1967).getFinalStandings();
+        Club down = game.getClubById(rows.get(rows.size() - 1).getClubId());
+        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
+        Long was = game.getOwner().getCurrentClubId();
+        int before = game.getAllMessages().size();
+        game.getOwner().setCurrentClubId(down.getId());
+        try {
+            PyramidRollCall.ownLetter(game, primera, 1968, down, app.getGameEngine().getMessageManager());
+        } finally {
+            game.getOwner().setCurrentClubId(was);
+        }
+        List<com.rndmodgames.futtoboru.data.Message> sent = game.getAllMessages().subList(before, game.getAllMessages().size())
+                .stream().filter(m -> PyramidRollCall.MSG_MOVES.equals(m.getMessageType())).toList();
+        assertEquals(1, sent.size(), "one letter, to the player's club");
+        String text = sent.get(0).getPlainTextMessage();
+        assertTrue(sent.get(0).getTitle().contains("relegated"), sent.get(0).getTitle());
+        assertTrue(text.contains(" send the bottom two down; you finished "), text);
+        assertTrue(text.contains(" of twenty-"), "the place of the table, in words: " + text);
+        assertTrue(!text.contains("move_why") && !text.contains("{") && !text.contains("argentina-afa"), text);
+    }
+
     @Test
     void bothChampionsOfEachYearAreInTheHistory() {
         for (int year : years.keySet()) {
