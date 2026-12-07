@@ -41,6 +41,29 @@ THRESHOLDS = {
     "G2.economy":     {"op": "min", "unit": "lvl", "L1": 0, "L2": 1, "L3": 1},        # 0 inherit, 1 sourced
     "G3.rules":       {"op": "min", "unit": "%", "L1": 100, "L2": 100, "L3": 100},    # rule events coded (effects non-empty)
 }
+# START65-02: tier profiles (START_1965 section 4). `T1` = the table above, unchanged: a club the player can manage or
+# play against in a Full league (G1 L1/L2 with the generated fill, as before). `AI` = a club the career only simulates
+# (a Quick or digest league, W65-13): it needs a place in core, no blockers, a full squad (generated men count at L1/L2),
+# a generated rating per man and the era rules; grounds, capacity, towns, births, positions and the economy are not asked.
+PROFILES = ("T1", "AI")
+AI_OFF = ("G1.grounds", "G1.capacity", "G1.towns", "G2.births", "G2.positions", "G2.economy", "G2.placeholder")
+AI_RATINGS = {"L1": 80}  # AI clubs play on ratings: every squad man needs one (generated counts) from L1
+
+
+def thresholds_for(profile: str = "T1") -> dict:
+    """The threshold table of a profile (a fresh copy; T1 is THRESHOLDS itself, values unchanged)."""
+    if profile not in PROFILES:
+        raise ValueError(f"profile must be one of {PROFILES}")
+    if profile == "T1":
+        return THRESHOLDS
+    t = {k: dict(v) for k, v in THRESHOLDS.items()}
+    for k in AI_OFF:
+        for lv in LEVELS:
+            t[k][lv] = None
+    t["G2.ratings"].update(AI_RATINGS)
+    return t
+
+
 LABELS = {
     "G1.core": "participants in core", "G1.blockers": "pack-ready blockers",
     "G1.men11": "clubs with >=11 sourced men", "G1.men14": "clubs with >=14 sourced men",
@@ -288,20 +311,22 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     return res
 
 
-def passes(key: str, value, level: str):
-    t = THRESHOLDS[key].get(level)
+def passes(key: str, value, level: str, table: dict | None = None):
+    table = table or THRESHOLDS
+    t = table[key].get(level)
     if t is None or value is None:
         return None
-    return value >= t if THRESHOLDS[key]["op"] == "min" else value <= t
+    return value >= t if table[key]["op"] == "min" else value <= t
 
 
-def evaluate(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -> dict:
+def evaluate(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT, profile: str = "T1") -> dict:
+    table = thresholds_for(profile)
     m = measure(season, staging, core_root)
     conds = [{"key": key, "gate": key.split(".")[0], "label": LABELS[key], "measured": m[key],
               "generated": m["_gen"].get(key),
-              "thresholds": {lv: THRESHOLDS[key][lv] for lv in LEVELS},
-              "pass": {lv: passes(key, m["_gen"].get(key) if key in GEN_KEYS and lv in GEN_LEVELS else m[key], lv)
-                       for lv in LEVELS}} for key in THRESHOLDS]
+              "thresholds": {lv: table[key][lv] for lv in LEVELS},
+              "pass": {lv: passes(key, m["_gen"].get(key) if key in GEN_KEYS and lv in GEN_LEVELS else m[key], lv, table)
+                       for lv in LEVELS}} for key in table]
 
     def reached(cs) -> int:
         n = 0
@@ -314,7 +339,7 @@ def evaluate(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) 
 
     gates = {g: reached([c for c in conds if c["gate"] == g]) for g in ("G1", "G2", "G3")}
     low = min(gates.values())
-    return {"season": season, "conditions": conds, "gates": {g: f"L{v}" if v else "none" for g, v in gates.items()},
+    return {"season": season, "profile": profile, "conditions": conds, "gates": {g: f"L{v}" if v else "none" for g, v in gates.items()},
             "level": f"L{low}" if low else "none", "detail": m["_detail"]}
 
 
@@ -330,7 +355,7 @@ def _fmt(key: str, v) -> str:
 
 def render(res: dict, level: str = "L3") -> list[str]:
     g = res["gates"]
-    out = [f"== {res['season']}: level {res['level']} (G1 {g['G1']}, G2 {g['G2']}, G3 {g['G3']}); status checks {level} ==",
+    out = [f"== {res['season']} [{res.get('profile', 'T1')}]: level {res['level']} (G1 {g['G1']}, G2 {g['G2']}, G3 {g['G3']}); status checks {level} ==",
            f"{'gate':<4} {'condition':<30} {'sourced / +generated':>20} {'L1':>11} {'L2':>11} {'L3':>11}  status"]
     for c in res["conditions"]:
         k, mv = c["key"], c["measured"]
@@ -364,6 +389,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("season", nargs="?", help="a season of pack_ready.SEASONS, e.g. 1892-93")
     ap.add_argument("--level", choices=LEVELS, default="L3", help="level the status column checks (default L3)")
+    ap.add_argument("--profile", choices=PROFILES, default="T1", help="T1 (default, as before) or AI (clubs the career only simulates)")
     ap.add_argument("--all", action="store_true", help="one summary line per season")
     ap.add_argument("--json", action="store_true", help="machine output")
     ap.add_argument("--staging", type=Path, default=STAGING)
@@ -375,7 +401,7 @@ def main(argv=None) -> int:
         seasons = [a.season]
     else:
         ap.error(f"give a season of {pack_ready.SEASONS[0]}..{pack_ready.SEASONS[-1]}, a staged calendar-year season, or --all")
-    results = [evaluate(s, a.staging, a.core_root) for s in seasons]
+    results = [evaluate(s, a.staging, a.core_root, a.profile) for s in seasons]
     if a.json:
         print(json.dumps(results if a.all else results[0], indent=2))
     elif a.all:
