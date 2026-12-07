@@ -179,7 +179,7 @@ public class LawsScreenTable extends VisTable {
         Object[] args = line.args().toArray();
         for (int i = 0; i < args.length; i++) {
             if (args[i] instanceof MonthDay md) {
-                int year = md.getMonthValue() <= 6 ? seasonEnd.getYear() : seasonEnd.getYear() - 1;
+                int year = md.getMonthValue() <= 6 ? seasonEnd.getYear() : seasonEnd.getYear() - 1; // SEASON-WINDOW-OK within the laws' year
                 args[i] = GameFormat.mediumDate(md.atYear(year));
             }
         }

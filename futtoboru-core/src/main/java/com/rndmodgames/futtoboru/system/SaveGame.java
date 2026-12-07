@@ -1095,6 +1095,17 @@ public class SaveGame implements Serializable {
         return trialDays;
     }
 
+    /** TS-02a: the clubs' August trial matches (First XI v Reserves with trialists). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> trialMatches = new ArrayList<>();
+
+    /** @return the trial matches (never null) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.TrialMatch> getTrialMatches() {
+        if (trialMatches == null) {
+            trialMatches = new ArrayList<>();
+        }
+        return trialMatches;
+    }
+
     /** TRN-01: the clubs' trainers in change (engine/jobs/TrainerHiring). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> trainerSearches = new ArrayList<>();
     /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */
