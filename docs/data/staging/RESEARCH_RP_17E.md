@@ -17,3 +17,13 @@ Not found (reason):
 
 Clubs left untried: Hearts, Dundee, Dundee United, Kilmarnock, Dunfermline, Partick Thistle, Airdrie, St Johnstone, Stirling Albion, Clyde, Motherwell, St Mirren.
 Method note: Wikipedia search (index.php?search=...) snippets work well to find chairman names; main club articles are truncated before their chairmen sections.
+
+
+## PM at fold (2026-12-07)
+Andrew Stephen: the end year 1973 was derived from 'the following year' after the 1972 knighthood, so `to` is removed (never infer a year); the span still covers 1965-66. Tommy Trinder: the PM fetched the page and replaced the paraphrase with the two verbatim sentences (1959 until 1976).
+
+## Fold (RP-17e, 2026-12-07)
+- `incoming/RP-17e/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/chairmen_RP-17e.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

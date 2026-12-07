@@ -36,12 +36,11 @@
       "person": "andrew-stephen-1906",
       "name": "Andrew Stephen",
       "from": "1956",
-      "to": "1973",
       "source": [
         "https://en.wikipedia.org/wiki/Andrew_Stephen"
       ],
       "confidence": "single-source",
-      "note": "Quote: 'in 1956 became chairman' ... 'The following year [after his 1972 knighthood] he stepped down as chairman of Sheffield Wednesday' (end year 1973 derived)."
+      "note": "Quote: 'in 1956 became chairman' ... 'The following year [after his 1972 knighthood] he stepped down as chairman of Sheffield Wednesday'. End year not printed as a number, so not set; the printed span (1956 to after 1972) covers 1965-66."
     },
     {
       "club": "fulham",
@@ -55,7 +54,7 @@
         "https://en.wikipedia.org/wiki/Tommy_Trinder"
       ],
       "confidence": "single-source",
-      "note": "Chairman from 1959 until 1976 (lead; wording as relayed by fetch summary, not verbatim)."
+      "note": "Quote (lead): 'In 1959, he was became the chairman of Fulham Football Club, a position he maintained until 1976.' Body: 'from 1959 until 1976, he was chairman of the club.' (Section heading prints 1960-1976; the two sentences agree on 1959.)"
     }
   ]
 }
