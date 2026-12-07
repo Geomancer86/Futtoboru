@@ -106,6 +106,16 @@ public class FinancesScreenTable extends VisTable {
             this.add(prices).left().growX().padLeft(gap).padRight(gap).row();
         }
         this.add(summaryCard(club)).left().growX().pad(gap).row();
+        com.rndmodgames.futtoboru.engine.finances.WageBudget wages = // MGR65-DESK: the board's wage budget
+                com.rndmodgames.futtoboru.engine.finances.WageBudget.of(currentGame, club);
+        if (wages != null) {
+            VisLabel budget = new WrapLabel(LanguageModLoader.format("finances_wage_budget_line",
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.budget()), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.bill()),
+                    LanguageModLoader.getValue(wages.over() ? "finances_wage_budget_over"
+                            : "finances_wage_budget_within")));
+            budget.setName(WAGE_BUDGET_NAME);
+            this.add(budget).left().growX().padLeft(gap).padRight(gap).row();
+        }
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
@@ -433,6 +443,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** TRAVEL-01: name of the standing travel policy button, for the flow test */
+    public static final String WAGE_BUDGET_NAME = "finance-wage-budget";
     public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
 
     /**
