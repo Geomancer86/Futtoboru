@@ -5,6 +5,7 @@
   "scope": {"continents": ["europe"]},
   "kind": "playable",
   "from": "1955-56",
+  "seasonKey": "split",
   "confidence": "unverified",
   "sources": [
     "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics"

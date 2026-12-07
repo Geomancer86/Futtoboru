@@ -5,6 +5,7 @@
   "scope": {"continents": ["south-america"]},
   "kind": "playable",
   "from": "1960",
+  "seasonKey": "calendar",
   "confidence": "unverified",
   "sources": [
     "https://en.wikipedia.org/wiki/Copa_Libertadores"
