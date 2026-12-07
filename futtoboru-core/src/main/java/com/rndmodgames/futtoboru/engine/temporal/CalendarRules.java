@@ -69,10 +69,33 @@ public final class CalendarRules {
         final int daysBetweenRounds;
         final DayOfWeek earlyRoundsOn;
         final int maxEarlyRounds;
+        /** START65-10: the proper rounds' own days (month-days, earliest first); empty = fortnightly back from the final */
+        final List<MonthDay> roundDays;
+        /** START65-11: a groups stage's match days (the Scottish League Cup's sections), earliest first */
+        final List<MonthDay> groupDays;
+        /** START65-11: first leg, second leg, first leg, second leg...: the two-legged rounds' own second-leg days */
+        final List<MonthDay> legPairs;
 
         Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
                 DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
                 int maxEarlyRounds) {
+            this(competition, opens, firstDraw, openDraw, drawDaysAfterRound, finalDay, properFrom, daysBetweenRounds,
+                    earlyRoundsOn, maxEarlyRounds, List.of());
+        }
+
+        Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
+                DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
+                int maxEarlyRounds, List<MonthDay> roundDays) {
+            this(competition, opens, firstDraw, openDraw, drawDaysAfterRound, finalDay, properFrom, daysBetweenRounds,
+                    earlyRoundsOn, maxEarlyRounds, roundDays, List.of(), List.of());
+        }
+
+        Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
+                DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
+                int maxEarlyRounds, List<MonthDay> roundDays, List<MonthDay> groupDays, List<MonthDay> legPairs) {
+            this.groupDays = List.copyOf(groupDays);
+            this.legPairs = List.copyOf(legPairs);
+            this.roundDays = List.copyOf(roundDays);
             this.competition = competition;
             this.opens = opens;
             this.firstDraw = firstDraw;
@@ -128,6 +151,8 @@ public final class CalendarRules {
     final DayRule leagueCloses;
     final DayOfWeek midweek;
     final List<MonthDay> noLeagueOn;
+    /** START65-10: days a league must play on whatever the weekly rhythm (holiday and Easter fixtures, a Wednesday opening) */
+    final List<MonthDay> leagueExtraDays;
     /** MC-03: a calendar-year season (southern hemisphere: Argentina 1891 = Mar to Nov 1891), labelled "1891" */
     final boolean inverted;
     /** MC-03: the month a date starts the next season (April in England; January for an inverted season) */
@@ -147,6 +172,14 @@ public final class CalendarRules {
 
     CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
             List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding) {
+        this(leagueOpens, leagueCloses, midweek, noLeagueOn, cupList, inverted, seasonTurns, rollover, founding,
+                List.of());
+    }
+
+    CalendarRules(DayRule leagueOpens, DayRule leagueCloses, DayOfWeek midweek, List<MonthDay> noLeagueOn,
+            List<Cup> cupList, boolean inverted, Month seasonTurns, MonthDay rollover, MonthDay founding,
+            List<MonthDay> leagueExtraDays) {
+        this.leagueExtraDays = List.copyOf(leagueExtraDays);
         this.inverted = inverted;
         this.seasonTurns = seasonTurns;
         this.rollover = rollover;
@@ -313,6 +346,7 @@ public final class CalendarRules {
         DayOfWeek midweek = DEFAULTS.midweek;
         List<MonthDay> noMatch = DEFAULTS.noLeagueOn;
         MonthDay founding = DEFAULTS.founding;
+        List<MonthDay> extra = new ArrayList<>();
         JsonValue league = calendar.get("league");
         if (league != null) {
             if (league.has("founding")) {
@@ -321,6 +355,9 @@ public final class CalendarRules {
             opens = dayRule(league.get("opens"), opens);
             closes = dayRule(league.get("closes"), closes);
             midweek = weekday(league.getString("midweek", null), midweek);
+            for (JsonValue d = league.has("extraDays") ? league.get("extraDays").child : null; d != null; d = d.next) {
+                extra.add(monthDay(d.asString()));
+            }
             JsonValue days = league.get("noMatchOn");
             if (days != null) {
                 noMatch = new ArrayList<>();
@@ -344,7 +381,8 @@ public final class CalendarRules {
                     c.getInt("drawDaysAfterRound", d.drawDaysAfterRound), dayRule(c.get("final"), d.finalDay),
                     c.has("properFrom") ? monthDay(c.getString("properFrom")) : d.properFrom,
                     c.getInt("daysBetweenRounds", d.daysBetweenRounds), weekday(early, d.earlyRoundsOn),
-                    c.getInt("maxEarlyRounds", d.maxEarlyRounds)));
+                    c.getInt("maxEarlyRounds", d.maxEarlyRounds), monthDays(c.get("roundDays")),
+                    monthDays(c.get("groupDays")), monthDays(c.get("legPairs"))));
         }
         if (list == null) {
             cups.addAll(DEFAULTS.cups.values());
@@ -353,7 +391,15 @@ public final class CalendarRules {
         Month turns = calendar.has("seasonTurns") ? Month.of(monthDay(calendar.getString("seasonTurns")).getMonthValue())
                 : inverted ? Month.JANUARY : DEFAULTS.seasonTurns;
         MonthDay rollover = calendar.has("rollover") ? monthDay(calendar.getString("rollover")) : DEFAULTS.rollover;
-        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding);
+        return new CalendarRules(opens, closes, midweek, noMatch, cups, inverted, turns, rollover, founding, extra);
+    }
+
+    private static List<MonthDay> monthDays(JsonValue list) {
+        List<MonthDay> out = new ArrayList<>();
+        for (JsonValue d = list == null ? null : list.child; d != null; d = d.next) {
+            out.add(monthDay(d.asString()));
+        }
+        return out;
     }
 
     private static DayRule dayRule(JsonValue v, DayRule def) {

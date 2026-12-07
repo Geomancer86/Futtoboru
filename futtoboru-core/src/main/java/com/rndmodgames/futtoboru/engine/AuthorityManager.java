@@ -1511,6 +1511,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         boolean playerDrawn = false;
         boolean roundLetter = roundLetterOnly(cup, edition); // SCO-CUP
         for (int i = 0; i < ties.size(); i++) {
+            ties.get(i).setHomeClubId(clubs.get(2 * i));
+            ties.get(i).setAwayClubId(clubs.get(2 * i + 1));
+        }
+        com.rndmodgames.futtoboru.engine.cup.CupClashes.resolve(currentGame, ties); // START65-11: a League day gives way
+        for (int i = 0; i < ties.size(); i++) {
             Match tie = ties.get(i);
             tie.setHomeClubId(clubs.get(2 * i));
             tie.setAwayClubId(clubs.get(2 * i + 1));
@@ -1647,8 +1652,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: Matches by round BEFORE adding to clubs: " + matchesByRound);
         
+        com.rndmodgames.futtoboru.engine.cup.CupClashes.resolve(currentGame, allMatches); // START65-11: a League day gives way
+
         MessageManager messageManager = game.getGameEngine().getMessageManager();
-        
+
         // Process all matches and add to clubs
         // Strategy: Add ALL matches to ALL participating clubs so they're accessible
         // Round 1 matches: Add to specific clubs (home/away)
