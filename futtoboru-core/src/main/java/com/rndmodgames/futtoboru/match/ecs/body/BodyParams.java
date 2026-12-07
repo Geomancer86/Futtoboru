@@ -32,12 +32,13 @@ public final class BodyParams {
     // ---- physique by position (D22-8 a: defaults until sourced height/weight) --------------------------------------
 
     /**
-     * Body mass in kg per {@link Position} ordinal (GK, FB, HB, RW, IR, CF, IL, LW). D: Victorian working men averaged
+     * Body mass in kg per {@link Position} ordinal (GK, FB, HB, RW, IR, CF, IL, LW, then TAC65-01 CH, SW, WH, ST as
+     * their nearest old place, placeholder). D: Victorian working men averaged
      * ~1.68 m and ~63 kg; footballers heavier, backs and keepers the big men ("burly backs").
      */
-    public double[] massByPosition = {76, 76, 71, 64, 67, 70, 67, 64};
+    public double[] massByPosition = {76, 76, 71, 64, 67, 70, 67, 64, 76, 76, 71, 70};
     /** Body circle radius in metres per {@link Position} ordinal (D, ~0.35 m in §3.3). */
-    public double[] radiusByPosition = {0.37, 0.37, 0.35, 0.33, 0.34, 0.35, 0.34, 0.33};
+    public double[] radiusByPosition = {0.37, 0.37, 0.35, 0.33, 0.34, 0.35, 0.34, 0.33, 0.37, 0.37, 0.35, 0.35};
 
     // ---- surface (grip, speed, fatigue) and boot soles -------------------------------------------------------------
 
