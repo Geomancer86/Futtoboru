@@ -117,7 +117,8 @@ public final class ContractTerms {
 
     /**
      * The weekly wage he asks for the playing season, in whole shillings inside his band: the band's minimum plus
-     * the part of the band his ability reaches, times his age factor. An amateur band (no wage) asks nothing.
+     * the part of the band his ability reaches, times his age factor and the lift of the public talk about him (RG-10,
+     * {@code Player.hypeAsk}). An amateur band (no wage) asks nothing.
      */
     public static BigDecimal askingWage(Player p, ContractBand band, LocalDate day) {
         int min = ContractBand.shillings(band.getSeasonWageMin());
@@ -127,6 +128,9 @@ public final class ContractTerms {
         }
         double rel = Math.max(0, Math.min(1, (ability(p) - ABILITY_FLOOR) / ABILITY_SPAN));
         double raw = (min + (max - min) * rel) * ageFactor(age(p, day));
+        if (p != null && p.getHypeAsk() != null && p.getHypeAsk() > 0) {
+            raw *= 1 + p.getHypeAsk(); // RG-10: he and his agent read the papers (still inside his band)
+        }
         int s = (int) Math.round(raw);
         return ContractBand.ofShillings(Math.max(min, Math.min(max, s)));
     }

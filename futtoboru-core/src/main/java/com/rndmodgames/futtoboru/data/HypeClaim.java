@@ -58,6 +58,10 @@ public class HypeClaim implements Serializable {
     private boolean settled;
     private LocalDate settledOn;
     private Boolean livedUp;
+    /** RG-10: the fame (Person.reputation points) this claim holds on the man now; null = none. Optional in saves. */
+    private Integer fameLift;
+    /** RG-10: true once a lived-up claim has paid its settle bonus (the gain is kept for good). Optional in saves. */
+    private Boolean fameKept;
 
     /** the save codec (libGDX Json) builds it empty */
     public HypeClaim() {
@@ -233,6 +237,22 @@ public class HypeClaim implements Serializable {
         this.livedUp = livedUp;
     }
 
+    public Integer getFameLift() {
+        return fameLift;
+    }
+
+    public void setFameLift(Integer fameLift) {
+        this.fameLift = fameLift;
+    }
+
+    public Boolean getFameKept() {
+        return fameKept;
+    }
+
+    public void setFameKept(Boolean fameKept) {
+        this.fameKept = fameKept;
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o) {
@@ -248,7 +268,8 @@ public class HypeClaim implements Serializable {
                 && Objects.equals(date, x.date) && Objects.equals(season, x.season) && Objects.equals(size, x.size)
                 && Objects.equals(lo, x.lo) && Objects.equals(hi, x.hi) && Objects.equals(confidence, x.confidence)
                 && Objects.equals(fadedOn, x.fadedOn) && Objects.equals(settledOn, x.settledOn)
-                && Objects.equals(livedUp, x.livedUp);
+                && Objects.equals(livedUp, x.livedUp) && Objects.equals(fameLift, x.fameLift)
+                && Objects.equals(fameKept, x.fameKept);
     }
 
     @Override

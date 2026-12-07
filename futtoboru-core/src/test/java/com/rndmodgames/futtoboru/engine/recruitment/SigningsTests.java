@@ -572,6 +572,12 @@ class SigningsTests extends BaseTest {
         run(g, 3, root);
         assertNotNull(p.getRegistrationDue(), "pending at the save");
 
+        // the test world is built by hand: give it what a real career holds (ceilings, a regen pool), so the load,
+        // which back-fills only what an older save lacks, has nothing to add
+        com.rndmodgames.futtoboru.engine.season.Ceiling.backfill(g);
+        if (g.getRegenProfiles() == null) {
+            g.setRegenProfiles(new java.util.ArrayList<>());
+        }
         LocalDateTime at = LocalDateTime.of(2026, 11, 28, 12, 0);
         String text = SaveCodec.encode(g, "R-07", at);
         LoadResult loaded = SaveCodec.decode(text);
