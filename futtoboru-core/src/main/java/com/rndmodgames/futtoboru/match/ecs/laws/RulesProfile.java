@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.laws;
 
+import com.rndmodgames.futtoboru.engine.era.PostwarRules;
+import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionParams.KeeperHandling;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartLaws;
 import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
@@ -43,15 +45,25 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *                              offender (IFAB June 1903; H). False before
  * @param handballIntentOnly    PACK-98: only intentional handling is an offence (IFAB June 1898; H): an outfielder's
  *                              instinctive handball is judged on weaker evidence. False before
+ * @param maxSubstitutes        SUB-05a (D73): men who may come on in one match ({@code rules.maxSubstitutes}); 0 for
+ *                              every season before 1965-66 in England
+ * @param substitutesNamed      SUB-05a: men named on the bench before kick-off ({@code rules.substitutesNamed}); the
+ *                              bench entities of {@code TeamSheet#bench}
+ * @param substituteReason      SUB-05a: who may be replaced ({@code rules.substituteReason}): NONE, the injured keeper,
+ *                              an injured man (England 1965) or any man (England 1967). Read by SUB-05b
  */
 public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean offsideOwnHalfExempt,
         boolean refereeOnField, boolean penalties, boolean keeperChargeProtected, KeeperHandling keeperHandling,
         RestartLaws restartLaws, boolean refereeFullControl, double restartDistanceYd,
         boolean refereeFreeKickWithoutAppeal, boolean refereeActsWithoutAppeal, boolean penaltyKickerSecondTouch,
         boolean dangerousPlay, boolean penaltyForPushing, boolean addedTime, boolean advantage,
-        boolean handballIntentOnly) {
+        boolean handballIntentOnly, int maxSubstitutes, int substitutesNamed, SubstituteReason substituteReason) {
 
     public RulesProfile {
+        if (maxSubstitutes < 0 || substitutesNamed < 0 || substituteReason == null) {
+            throw new IllegalArgumentException("substitutes " + maxSubstitutes + "/" + substitutesNamed + " "
+                    + substituteReason);
+        }
         if (offsideOpponents < 1 || offsideOpponents > 3) {
             throw new IllegalArgumentException("offside opponents must be 1..3: " + offsideOpponents);
         }
@@ -69,7 +81,7 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
         return new RulesProfile(y, y >= 1925 ? 2 : 3, y >= 1907, y >= 1891, y >= 1891, y >= 1892,
                 y >= 1912 ? KeeperHandling.PENALTY_AREA : KeeperHandling.OWN_HALF, RestartLaws.forSeason(y), y >= 1895,
                 y >= 1913 ? 10 : 6, y >= 1889, y >= 1891,
-                y < 1892, y >= 1892, y >= 1893, y >= 1898, y >= 1903, y >= 1898);
+                y < 1892, y >= 1892, y >= 1893, y >= 1898, y >= 1903, y >= 1898, 0, 0, SubstituteReason.NONE);
     }
 
     /**
@@ -80,8 +92,9 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
      * appeal (1889), his acting without appeal (1891), the kicker's second touch (1892), dangerous play (1892) and the
      * penalty for pushing (1893); a pack without one keeps the season's. The ball (ball.*, grams to kg, the 1889 weight
      * limits) is mapped in {@code PhysicsParams.withEra}, the kit in {@code KitParams.fromEra}. RULE-EFF2: added time
-     * (1898) and the advantage (1903). TODO (era names not yet mapped): keeperHandlingPurpose, keeperSteps,
-     * maxSubstitutes, minutes. Not mapped on
+     * (1898) and the advantage (1903). SUB-05a: the substitutes (men allowed on, men named, the reason) through the
+     * {@link PostwarRules} reads, so a profile without them (every read before 1965) has none. TODO (era names not yet
+     * mapped): keeperHandlingPurpose, keeperSteps, minutes. Not mapped on
      * purpose: refereeDecisionFinal (1893: no protest on points of fact after the match; the game has no result
      * protest, and on the pitch the referee already has the last word from 1891).
      */
@@ -102,7 +115,9 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
                 flag(era, "rules.penaltyForPushing", seasonStartYear >= 1893),
                 flag(era, "rules.addedTime", seasonStartYear >= 1898),
                 flag(era, "rules.advantage", seasonStartYear >= 1903),
-                flag(era, "rules.handballIntentOnly", seasonStartYear >= 1898));
+                flag(era, "rules.handballIntentOnly", seasonStartYear >= 1898),
+                PostwarRules.maxSubstitutes(era), PostwarRules.substitutesNamed(era),
+                PostwarRules.substituteReason(era));
     }
 
     private static boolean flag(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, String param,
@@ -112,6 +127,11 @@ public record RulesProfile(int seasonStartYear, int offsideOpponents, boolean of
     /** 1888-89, the starting season. */
     public static RulesProfile season1888() {
         return forSeason(1888);
+    }
+
+    /** SUB-05a: a substitute may come on in this match (SUB-05b plays him). */
+    public boolean substitutesAllowed() {
+        return maxSubstitutes > 0 && substituteReason != SubstituteReason.NONE;
     }
 
     /** The two club umpires decide (on appeal), the referee only settles a disagreement (until 1891). */

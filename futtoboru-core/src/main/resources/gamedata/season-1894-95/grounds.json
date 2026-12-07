@@ -28,7 +28,18 @@
       "https://en.wikipedia.org/wiki/Leicester_City_F.C."
     ],
     "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 36500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "millwall-athletic-ground",
@@ -57,7 +68,18 @@
       "https://en.wikipedia.org/wiki/Sincil_Bank"
     ],
     "notes": "R-23: capacity 11,400 is modern and not staged. Club owned it later, sold it to the council in 1982 for 225,000 pounds on a 125-year lease and bought it back in 2000. No 1890s landlord or rent found. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "southampton-ground",

@@ -21,7 +21,7 @@ public final class PositionAssigner {
     private static final Map<Position, Integer> TWO_THREE_FIVE = new EnumMap<>(Position.class);
     static {
         for (Position p : Position.values()) {
-            TWO_THREE_FIVE.put(p, 1);
+            TWO_THREE_FIVE.put(p, p.isV2() ? 0 : 1); // TAC65-01: the v2 places are no slot of the 2-3-5
         }
         TWO_THREE_FIVE.put(Position.FULL_BACK, 2);
         TWO_THREE_FIVE.put(Position.HALF_BACK, 3);
@@ -57,7 +57,7 @@ public final class PositionAssigner {
             }
             Position shortest = null;
             for (Position p : Position.values()) {
-                if (p.getLine() == line && (shortest == null
+                if (p.getLine() == line && TWO_THREE_FIVE.get(p) > 0 && (shortest == null
                         || count.get(p) * TWO_THREE_FIVE.get(shortest) < count.get(shortest) * TWO_THREE_FIVE.get(p))) {
                     shortest = p;
                 }

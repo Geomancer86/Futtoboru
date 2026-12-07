@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.PostPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.StandsPass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
+import com.rndmodgames.futtoboru.match.ecs.view.SoundCuePass;
 import com.rndmodgames.futtoboru.match.ecs.view.VfxEventPass;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
@@ -95,7 +96,9 @@ public final class MatchSystems {
             BrainComponent.class,
             TeamPhaseComponent.class,
             // B-19 voices on the pitch
-            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class);
+            com.rndmodgames.futtoboru.match.ecs.voice.VoiceComponent.class,
+            // SUB-05a named substitutes (only BENCH entities carry it: no hash moves without a bench)
+            com.rndmodgames.futtoboru.match.ecs.body.BenchComponent.class);
 
     private MatchSystems() {
     }
@@ -126,6 +129,7 @@ public final class MatchSystems {
         if (vp.enabled) {
             laws.setVoice(voice, vp.pressureGain, vp.refereePressureGain, vp.maxLeanFactor); // B-19 appeals
         }
+        world.addSimulation(new com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem(world)).setPitch(pitch); // SUB-05b
         CrowdSystem crowd = world.addSimulation(new CrowdSystem(world));
         world.engine().getSystem(ActionSystem.class).setPitch(pitch);
         world.engine().getSystem(ActionSystem.class).setCrowd(crowd);
@@ -153,6 +157,7 @@ public final class MatchSystems {
         InterpolationPass interpolation = world.addDrawPass(new InterpolationPass(world, poses).mapInto(frame));
         world.addDrawPass(new CameraPass(frame, interpolation));
         world.addDrawPass(new VfxEventPass(frame, interpolation));
+        world.addDrawPass(new SoundCuePass(frame)); // SND-04a: output only
         world.addDrawPass(new SkylinePass(frame));
         world.addDrawPass(new PitchPass(frame));
         world.addDrawPass(new MarksPass(frame, interpolation));

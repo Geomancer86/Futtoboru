@@ -17,7 +17,7 @@ class ForeignLeaguesManyTests {
 
     @Test
     void everyLeagueProducesRealAndGeneratedSeasons() {
-        assertEquals(12, ForeignLeagues.leagues().size());
+        assertEquals(15, ForeignLeagues.leagues().size());
         for (String id : ForeignLeagues.leagues()) {
             ForeignLeagueManifest.Entry e = ForeignLeagues.entry(id);
             assertEquals(Detail.SCORES, e.detail(), id);

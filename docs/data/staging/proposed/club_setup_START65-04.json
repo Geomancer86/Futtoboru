@@ -1,0 +1,3715 @@
+[
+  {
+    "club": "liverpool",
+    "country": "england",
+    "manager": "bill-shankly-1923",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 December 1959",
+      "to": "12 July 1974",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Liverpool_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "albert-porter-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "leeds-united",
+    "country": "england",
+    "manager": "don-revie-1915",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 March 1961",
+      "to": "4 July 1974",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Leeds_United_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "fred-lees-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "burnley",
+    "country": "england",
+    "manager": "harry-potts-1914",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "February 1958",
+      "to": "February 1970",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "leonard-walsh-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "newton-heath",
+    "country": "england",
+    "manager": "matt-busby-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 October 1945",
+      "to": "4 June 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Manchester_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "roy-gillies-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "chelsea",
+    "country": "england",
+    "manager": "tommy-docherty-1929",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 October 1961",
+      "to": "6 October 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Chelsea_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "don-smith-1918",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "country": "england",
+    "manager": "jimmy-hagan-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 April 1963",
+      "to": "31 May 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "frank-denoon-1899",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "leicester-fosse",
+    "country": "england",
+    "manager": "matt-gillies-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "8 November 1958",
+      "to": "30 November 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "tommy-gillies-1916",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "country": "england",
+    "manager": "bill-nicholson-1909",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1958",
+      "to": "1974",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Tottenham_Hotspur_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "billy-crisp-1895",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "sheffield-united",
+    "country": "england",
+    "manager": "john-harris-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "13 April 1959",
+      "to": "11 July 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jimmy-rowley-1913",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "stoke",
+    "country": "england",
+    "manager": "tony-waddington-1923",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1977",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "cliff-hurst-1916",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "everton",
+    "country": "england",
+    "manager": "harry-catterick-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "17 April 1961",
+      "to": "11 April 1973",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Everton_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-forster-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "west-ham-united",
+    "country": "england",
+    "manager": "ron-greenwood-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1961",
+      "to": "1974",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_West_Ham_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "ernest-roxburgh-1898",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "blackpool",
+    "country": "england",
+    "manager": "ron-suart-1924",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 May 1958",
+      "to": "1 February 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Blackpool_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-ruffell-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "royal-arsenal",
+    "country": "england",
+    "manager": "billy-wright-1925",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 May 1962",
+      "to": "13 June 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "david-carr-1898",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "newcastle-united",
+    "country": "england",
+    "manager": "joe-harvey-1912",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1962",
+      "to": "11 June 1975",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "billy-relph-1900",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "aston-villa",
+    "country": "england",
+    "manager": "dick-taylor-1919",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1964",
+      "to": "May 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Aston_Villa_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "charlie-broadhouse-1899",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "sheffield-wednesday",
+    "country": "england",
+    "manager": "alan-brown-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 August 1964",
+      "to": "February 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "norman-buckley-1901",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "nottingham-forest",
+    "country": "england",
+    "manager": "johnny-carey-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 July 1963",
+      "to": "31 December 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "billy-shelley-1897",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "sunderland",
+    "country": "england",
+    "manager": "ian-mccoll-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "August 1965",
+      "to": "February 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-hughes-1901",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "fulham",
+    "country": "england",
+    "manager": "vic-buckingham-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Fulham_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "albert-woodcock-1895",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "northampton-town",
+    "country": "england",
+    "manager": "dave-bowen-1924",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1959",
+      "to": "September 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Northampton_Town_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "clem-pape-1899",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "blackburn-rovers",
+    "country": "england",
+    "manager": "jack-marshall-1929",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1960",
+      "to": "1 February 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "robert-oxley-1905",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "ardwick",
+    "country": "england",
+    "manager": "don-smith-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "teddy-foxall-1907",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "southampton",
+    "country": "england",
+    "manager": "ted-bates-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "September 1955",
+      "to": "November 1973",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Southampton_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "ernest-oxley-1901",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "coventry-city",
+    "country": "england",
+    "manager": "jimmy-hill-1914",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "December 1961",
+      "to": "May 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Coventry_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "stan-kay-1898",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "huddersfield-town",
+    "country": "england",
+    "manager": "tom-johnston-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "26 October 1964",
+      "to": "13 May 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Huddersfield_Town_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "archie-harris-1915",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "bristol-city",
+    "country": "england",
+    "manager": "fred-ford-1923",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "peter-smith-1915",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "country": "england",
+    "manager": "andy-beattie-1921",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "November 1964",
+      "to": "September 1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "arthur-drinnan-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "rotherham-united",
+    "country": "england",
+    "manager": "jack-mansell-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 August 1965",
+      "to": "31 May 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "alex-sullivan-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "derby-county",
+    "country": "england",
+    "manager": "tim-ward-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1962",
+      "to": "31 May 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-pringle-1907",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "bolton-wanderers",
+    "country": "england",
+    "manager": "bill-ridding-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 October 1950",
+      "to": "1 August 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "william-dixon-1903",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "small-heath",
+    "country": "england",
+    "manager": "joe-mallett-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 July 1964",
+      "to": "27 December 1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Birmingham_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bill-andrews-1905",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "crystal-palace",
+    "country": "england",
+    "manager": "dick-graham-1923",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Crystal_Palace_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "billy-woodcock-1895",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "portsmouth",
+    "country": "england",
+    "manager": "george-smith-1927",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "April 1961",
+      "to": "April 1970",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Portsmouth_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "billy-sillito-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "norwich-city",
+    "country": "england",
+    "manager": "ron-ashman-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "10 December 1962",
+      "to": "23 June 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Norwich_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jimmy-woodcock-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "carlisle-united",
+    "country": "england",
+    "manager": "alan-ashman-1921",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Carlisle_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jack-chambers-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "ipswich-town",
+    "country": "england",
+    "manager": "bill-mcgarry-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "5 October 1964",
+      "to": "23 November 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Ipswich_Town_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "freddie-carter-1911",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "charlton-athletic",
+    "country": "england",
+    "manager": "bob-stokoe-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-potts-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "preston-north-end",
+    "country": "england",
+    "manager": "jimmy-milne-1918",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1961",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bill-roseboom-1897",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "plymouth-argyle",
+    "country": "england",
+    "manager": "derek-ufton-1919",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 May 1965",
+      "to": "1 February 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "billy-oakes-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "bury",
+    "country": "england",
+    "manager": "bert-head-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "16 August 1965",
+      "to": "10 April 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Bury_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "don-rowley-1915",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "cardiff-city",
+    "country": "wales",
+    "manager": "jimmy-scoular-1916",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1964",
+      "to": "7 November 1973",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Cardiff_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bobby-gray-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "middlesbrough",
+    "country": "england",
+    "manager": "raich-carter-1929",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "January 1963",
+      "to": "February 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "sam-ruffell-1905",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "clapton-orient",
+    "country": "england",
+    "manager": "tony-wright-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "thomas-dexter-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "hull-city",
+    "country": "england",
+    "manager": "cliff-britton-1915",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1961",
+      "to": "November 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bob-ferrari-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "millwall-athletic",
+    "country": "england",
+    "manager": "billy-gray-1913",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Millwall_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "don-hurst-1916",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "queens-park-rangers",
+    "country": "england",
+    "manager": "alec-stock-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 August 1959",
+      "to": "1 August 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "thomas-beecham-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "scunthorpe-united",
+    "country": "england",
+    "manager": "alec-mudie-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "ted-picken-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "workington",
+    "country": "england",
+    "manager": "george-ainsley-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "June 1965",
+      "to": "November 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Workington_A.F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "joe-buchan-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "new-brompton",
+    "country": "england",
+    "manager": "freddie-cox-1921",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "13 June 1962",
+      "to": "17 December 1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "walter-kitching-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "swindon-town",
+    "country": "england",
+    "manager": "danny-williams-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1965",
+      "to": "July 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "martin-clough-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "reading",
+    "country": "england",
+    "manager": "roy-bentley-1912",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 January 1963",
+      "to": "1 February 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Reading_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "james-bowser-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "walsall",
+    "country": "england",
+    "manager": "ray-shaw-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 Oct 1964",
+      "to": "1 Mar 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "tommy-britton-1914",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "shrewsbury-town",
+    "country": "england",
+    "manager": "arthur-rowley-1921",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1958",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "arthur-bishop-1903",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "grimsby-town",
+    "country": "england",
+    "manager": "tommy-mallett-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "george-shankly-1910",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "watford",
+    "country": "england",
+    "manager": "ken-furphy-1925",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "November 1964",
+      "to": "July 1971",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Watford_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bill-waddington-1911",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "peterborough-united",
+    "country": "england",
+    "manager": "gordon-clark-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "22 April 1964",
+      "to": "28 September 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "roderick-whatmore-1900",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "oxford-united",
+    "country": "england",
+    "manager": "arthur-turner-1912",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 January 1959",
+      "to": "28 February 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "ernie-ainsley-1916",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "brighton-and-hove-albion",
+    "country": "england",
+    "manager": "archie-macaulay-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "andy-newman-1897",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "bristol-rovers",
+    "country": "england",
+    "manager": "bert-tann-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "January 1950",
+      "to": "April 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "ted-barkas-1900",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "swansea-town",
+    "country": "wales",
+    "manager": "glyn-davies-1924",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1965",
+      "to": "1 October 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "louis-ballsom-1914",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "afc-bournemouth",
+    "country": "england",
+    "manager": "reg-flewin-1928",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_managers"
+      ],
+      "confidence": "single-source",
+      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Reg Flewin (1963 to 1965), Freddie Cox (1965 to 1970)); first row kept"
+    },
+    "chairman": "tommy-carey-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "mansfield-town",
+    "country": "england",
+    "manager": "ernie-potts-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "harold-barrington-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "oldham-athletic",
+    "country": "england",
+    "manager": "gordon-hurst-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 April 1965",
+      "to": "1 January 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jack-shankly-1913",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "southend-united",
+    "country": "england",
+    "manager": "ted-fenton-1928",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1961",
+      "to": "1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Ted Fenton (1961 to 1965), Alvan Williams (1965 to 1967)); first row kept"
+    },
+    "chairman": "james-earle-1895",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "exeter-city",
+    "country": "england",
+    "manager": "ellis-stuttard-1909",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 February 1965",
+      "to": "1 June 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Exeter_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "frank-phillips-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "brentford",
+    "country": "england",
+    "manager": "tommy-cavanagh-1923",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "January 1965",
+      "to": "18 April 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "francis-whatmore-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "york-city",
+    "country": "england",
+    "manager": "tom-lockie-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1960",
+      "to": "16 October 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_York_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "harry-keetley-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "doncaster-rovers",
+    "country": "england",
+    "manager": "bill-leivers-1914",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "Aug 1964",
+      "to": "Feb 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "david-webster-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "darlington",
+    "country": "england",
+    "manager": "bert-cavanagh-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "cyril-houghton-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "torquay-united",
+    "country": "england",
+    "manager": "frank-ofarrell-1918",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "May 1965",
+      "to": "14 December 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "tommy-merrie-1905",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "colchester-united",
+    "country": "england",
+    "manager": "neil-franklin-1913",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "2 December 1963",
+      "to": "13 May 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-hagan-1917",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "tranmere-rovers",
+    "country": "england",
+    "manager": "dave-russell-1915",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "15 December 1961",
+      "to": "23 December 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "raich-rowley-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "luton-town",
+    "country": "england",
+    "manager": "george-martin-1923",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "16 February 1965",
+      "to": "3 November 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "don-ridding-1910",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "chester",
+    "country": "england",
+    "manager": "peter-hauser-1913",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "Aug 1963",
+      "to": "Feb 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chester_City_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "roy-jarvis-1905",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "notts-county",
+    "country": "england",
+    "manager": "eddie-lowe-1925-2",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Eddie Lowe (1963 to 1965), Ernie Coleman (1965 to 1965)); first row kept"
+    },
+    "chairman": "sidney-turner-1897",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "newport-county",
+    "country": "wales",
+    "manager": "billy-lucas-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 July 1962",
+      "to": "30 June 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Newport_County_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "tom-parry-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "southport-central",
+    "country": "england",
+    "manager": "ray-buckingham-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "john-hooper-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "bradford-park-avenue",
+    "country": "england",
+    "manager": "jack-rowley-1914",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jack-sloan-1903",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "barrow",
+    "country": "england",
+    "manager": "don-mcevoy-1909",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1964",
+      "to": "July 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-alcock-1901",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "stockport-county",
+    "country": "england",
+    "manager": "trevor-porteous-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 September 1963",
+      "to": "1 October 1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Stockport_County_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-lloyd-1905",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "crewe-alexandra",
+    "country": "england",
+    "manager": "ernie-tagg-1929",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "November 1964",
+      "to": "October 1970",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "raich-potts-1911",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "halifax-town",
+    "country": "england",
+    "manager": "willie-watson-1928",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "johnny-nicholson-1913",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "barnsley",
+    "country": "england",
+    "manager": "johnny-steele-1914",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1971",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Barnsley_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "edwin-alcock-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "aldershot",
+    "country": "england",
+    "manager": "tommy-watson-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "roy-cowen-1900",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "hartlepools-united",
+    "country": "england",
+    "manager": "geoff-twentyman-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1965",
+      "to": "29 October 1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hartlepool_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bill-ainsley-1919",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "burslem-port-vale",
+    "country": "england",
+    "manager": "jackie-mudie-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "14 March 1965",
+      "to": "31 May 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "william-alford-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "chesterfield-fc",
+    "country": "england",
+    "manager": "tony-mcshane-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Chesterfield_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "richard-mooney-1906",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "rochdale",
+    "country": "england",
+    "manager": "tony-collins-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 June 1960",
+      "to": "30 September 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "bobby-kissock-1897",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "lincoln-city",
+    "country": "england",
+    "manager": "roy-chapman-1927",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 March 1965",
+      "to": "31 May 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "ian-shankly-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "bradford-city",
+    "country": "england",
+    "manager": "bill-harris-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1 March 1965",
+      "to": "31 March 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Bradford_City_A.F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-lester-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "wrexham",
+    "country": "wales",
+    "manager": "ken-barnes-1918",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1961",
+      "to": "1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Ken Barnes (1961 to 1965), Billy Morris (1965 to 1965)); first row kept"
+    },
+    "chairman": "charlie-glover-1919",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "aberdeen",
+    "country": "scotland",
+    "manager": "eddie-turnbull-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1971",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Aberdeen_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-preston-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "celtic",
+    "country": "scotland",
+    "manager": "jock-stein-1929",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "March 1965",
+      "to": "August 1978",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "whitey-lang-1907",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "clyde",
+    "country": "scotland",
+    "manager": "john-prentice-1926-2",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "17 December 1962",
+      "to": "24 March 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Clyde_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "peter-mcstay-1899",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "dundee",
+    "country": "scotland",
+    "manager": "bobby-ancell-1919",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "March 1965",
+      "to": "June 1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dundee_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jimmy-gillies-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "dundee-united",
+    "country": "scotland",
+    "manager": "jerry-kerr-1921",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "Jun 1959",
+      "to": "Dec 1971",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dundee_United_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "sam-nibloe-1900",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "dunfermline-athletic",
+    "country": "scotland",
+    "manager": "willie-cunningham-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "30 March 1964",
+      "to": "22 June 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Dunfermline_Athletic_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-mcstay-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "falkirk",
+    "country": "scotland",
+    "manager": "sammy-kean-1917-2",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "July 1965",
+      "to": "December 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Falkirk_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "charlie-walker-1917",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "hamilton-academical",
+    "country": "scotland",
+    "manager": "andy-paton-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "joe-gallacher-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "country": "scotland",
+    "manager": "tommy-walker-1916",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "18 February 1951",
+      "to": "28 September 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Heart_of_Midlothian_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "duncan-crosbie-1896",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "hibernian",
+    "country": "scotland",
+    "manager": "bob-shankly-1918",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "10 March 1965",
+      "to": "3 September 1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Hibernian_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "george-neil-1898",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "kilmarnock",
+    "country": "scotland",
+    "manager": "malky-macdonald-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "dougie-mccrae-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "greenock-morton",
+    "country": "scotland",
+    "manager": "hal-stewart-1912",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1961",
+      "to": "1972",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-davidson-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "motherwell",
+    "country": "scotland",
+    "manager": "bobby-howitt-1910",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1972",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Motherwell_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "peter-munro-1912",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "partick-thistle",
+    "country": "scotland",
+    "manager": "willie-thornton-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Partick_Thistle_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "alex-easson-1906",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "rangers",
+    "country": "scotland",
+    "manager": "scot-symon-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "15 June 1954",
+      "to": "1 November 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._managers"
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "tom-henderson-1899",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "st-johnstone",
+    "country": "scotland",
+    "manager": "bobby-brown-1916",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1958",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jimmy-mcpherson-1915",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "st-mirren",
+    "country": "scotland",
+    "manager": "doug-millward-1922",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "June 1965",
+      "to": "December 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "robert-gilfillan-1898",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "stirling-albion-fc",
+    "country": "scotland",
+    "manager": "davie-stewart-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "peter-martin-1899",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "ayr-united",
+    "country": "scotland",
+    "manager": "tom-mccreath-1920",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-munro-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "airdrieonians",
+    "country": "scotland",
+    "manager": "jimmy-bullions-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "john-mcauley-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "queen-of-the-south",
+    "country": "scotland",
+    "manager": "bobby-shearer-1909",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "jimmy-mackenzie-1907",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "east-fife",
+    "country": "scotland",
+    "manager": "jimmy-bonthrone-1928",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/East_Fife_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "tommy-nibloe-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "raith-rovers",
+    "country": "scotland",
+    "manager": "george-farm-1925",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "sam-mcpherson-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "arbroath",
+    "country": "scotland",
+    "manager": "bert-henderson-1914",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1980",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arbroath_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-harkness-1907",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "albion-rovers",
+    "country": "scotland",
+    "manager": "willie-telfer-1927",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Willie Telfer (1962 to 1965), Bobby Flavell (1965 to 1966)); first row kept"
+    },
+    "chairman": "dave-mcmenemy-1909",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "alloa-athletic",
+    "country": "scotland",
+    "manager": "archie-mcpherson-1915",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1969",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "john-cringan-1902",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "montrose",
+    "country": "scotland",
+    "manager": "alexander-munro-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "willie-kerr-1914",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "cowdenbeath",
+    "country": "scotland",
+    "manager": "archie-robertson-1919",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1968",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "joe-shearer-1904",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "berwick-rangers",
+    "country": "scotland",
+    "manager": "ian-spence-1909",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "Aug 1963",
+      "to": "Oct 1966",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "frank-finan-1910",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "dumbarton",
+    "country": "scotland",
+    "manager": "willie-toner-1924",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "October 1964",
+      "to": "September 1967",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dumbarton_F.C."
+      ],
+      "confidence": "single-source"
+    },
+    "chairman": "joe-allan-1898",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "queens-park",
+    "country": "scotland",
+    "manager": "david-buchanan-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "peter-leslie-1907",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "third-lanark",
+    "country": "scotland",
+    "manager": "bobby-evans-1913",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1965",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+      ],
+      "confidence": "single-source",
+      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Bobby Evans (1964 to 1965), Bill Hiddleston (1965 to 1966)); first row kept"
+    },
+    "chairman": "willie-nibloe-1908",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "stranraer-fc",
+    "country": "scotland",
+    "manager": "andy-boyd-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "tommy-donoghue-1906",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "brechin-city",
+    "country": "scotland",
+    "manager": "hugh-shankly-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "patsy-gray-1900",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "east-stirlingshire",
+    "country": "scotland",
+    "managerPost": "secretary",
+    "manager": "andy-combe-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "denis-millar-1895",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "stenhousemuir",
+    "country": "scotland",
+    "manager": "bobby-mcpherson-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "jimmy-mcpherson-1918",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  },
+  {
+    "club": "forfar-athletic",
+    "country": "scotland",
+    "manager": "alec-binning-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "chairman": "hector-scott-1895",
+    "chairmanSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      ]
+    },
+    "managerPost": "manager",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "START65-04: top post and chairman; generated ones are placeholders (D30)."
+  }
+]

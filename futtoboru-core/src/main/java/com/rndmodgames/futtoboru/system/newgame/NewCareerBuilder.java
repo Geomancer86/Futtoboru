@@ -589,7 +589,9 @@ public final class NewCareerBuilder {
                 String league = leagueAtStart(data, choices, club);
                 DataRecord c = league != null && data != null ? data.get(GameData.COMPETITION, league) : null;
                 String where = c != null ? c.str("name", league)
-                        : club.getCountry() != null ? club.getCountry().getNameOn(startDay(choices.season()))
+                        : club.getCountry() != null // W65-15: the state the club plays for on the start day
+                                ? com.rndmodgames.futtoboru.system.data.StatesByDate
+                                        .stateOf(club, startDay(choices.season())).getNameOn(startDay(choices.season()))
                                 : club.getName();
                 out.add(LeagueDetail.whyLine(where));
             }
@@ -874,6 +876,9 @@ public final class NewCareerBuilder {
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
+        WorldOptions.recordRegens(currentGame, choices.regens(), choices.regenShare()); // RG-7
+        WorldOptions.recordRegenArchives(currentGame, choices.regens() ? choices.regenArchives() : null); // RG-11
+        WorldOptions.recordHype(currentGame, choices.hype()); // RG-7b
         WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),
                 choices.leagueDetailPlayable()); // LD-02, LD-06
         WorldOptions.recordStartCountry(currentGame, startingCountry.getDataId()); // LD-05: the resolver's start country
@@ -918,6 +923,13 @@ public final class NewCareerBuilder {
         Log.info(Log.UI_MENU, TAG, "start: " + primaryProfession.getName() + " in " + startingCountry.getCommonName()
                 + (assignedClub != null ? " at " + assignedClub.getName() : ", no club"));
 
+        // Step 7a (START65-09, D31): a pack naming its squads' managers puts each in his club's top post (not the
+        // player's club: he holds it), before the first day's staff are made; nothing before 1965
+        int packPosts = com.rndmodgames.futtoboru.engine.club.PackPosts.topPosts(currentGame);
+        if (packPosts > 0) {
+            Log.info(Log.UI_MENU, TAG, "top posts from the pack: " + packPosts);
+        }
+
         // Step 8: season scripts
         if (startingSeason.getSeasonScripts() == null) {
             throw new IllegalStateException("Season scripts list is null.");
@@ -957,6 +969,8 @@ public final class NewCareerBuilder {
                         Futtoboru.randomOf(app), null));
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
+        // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
+        com.rndmodgames.futtoboru.engine.club.PackPosts.chairmen(currentGame);
         // Step 12b1 (TAC-11): every AI club's identity, its usual way of playing (sourced, or from its eleven)
         com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(currentGame);
         // Step 12b1a (D60 P6): every club's stature, from its standing signals on day one
@@ -1003,6 +1017,12 @@ public final class NewCareerBuilder {
                 if (welcome != null) {
                     messageManager.deliverMessage(welcome);
                 }
+                // START65-13: the laws of the season, only for an era that has laws to list (not 1888)
+                Message laws = com.rndmodgames.futtoboru.engine.era.SeasonLaws.letter(currentGame.getGameStartDate(),
+                        startingCountry != null ? startingCountry.getDataId() : null);
+                if (laws != null) {
+                    messageManager.deliverMessage(laws);
+                }
             } else {
                 Log.error(Log.UI_MENU, TAG, "MessageManager not available: no welcome letter");
             }
@@ -1013,6 +1033,32 @@ public final class NewCareerBuilder {
         // ECO-05 (D31): every club, the player's and the AI's, keeps its books in its country's money on the day
         com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(currentGame.getAllClubs(),
                 currentGame.getGameDate());
+        // ARG65-08: a pack that states its clubs' books in their own money (1965 Argentina, m$n) has them set as written
+        DatabaseLoader packDb = DatabaseLoader.getInstance();
+        com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
+                packDb::getPersonByDataId);
+
+        // MGR65-DESK (D78): a manager's first week opens with the chairman's letter on the wage budget and the squad
+        try {
+            if (app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
+                Message chairman = com.rndmodgames.futtoboru.engine.club.ChairmanLetter.letter(currentGame,
+                        currentGame.getCurrentClub(), startRung);
+                if (chairman != null) {
+                    app.getGameEngine().getMessageManager().deliverMessage(chairman);
+                }
+            }
+        } catch (Exception e) {
+            Log.error(Log.UI_MENU, TAG, "ERROR creating the chairman's letter:", e);
+        }
+
+        // RG-4 (D75): the regen profile pool starts with the record, one profile of every sourced man (source A)
+        com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(currentGame, packDb.getGameData());
+        // RG-11: then the archives the career opted into (source C), read from the mod folder once, saved with the pool
+        if (!WorldOptions.regenArchives(currentGame).isEmpty()) {
+            com.rndmodgames.futtoboru.engine.regen.RegenArchives.addTo(currentGame,
+                    com.rndmodgames.futtoboru.engine.regen.RegenArchives.chosen(currentGame,
+                            com.rndmodgames.futtoboru.engine.regen.RegenArchives.installed()));
+        }
 
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
@@ -1136,7 +1182,9 @@ public final class NewCareerBuilder {
         }
         Map<String, String> world = new java.util.TreeMap<>(played.getWorld());
 
-        // the save's season is played out first, on the database it was built from
+        // the save's season is played out first, on the database it was built from (FIX-CARRYOVER: the men the
+        // committee engages on the way, a squad left short at the rollover, are told apart in the result)
+        java.util.Set<Person> savedMen = CareerCarryOver.menOf(club);
         if (CareerCarryOver.needsSeasonEnd(played, targetStart)) {
             try {
                 CareerCarryOver.finishSeason(app, played);
@@ -1203,6 +1251,7 @@ public final class NewCareerBuilder {
         } catch (IllegalArgumentException e) {
             throw new CarryOnException(CARRY_ERROR_CLUB_MISSING, clubName, e.getMessage());
         }
+        result = result.withSeasonEndSignings(CareerCarryOver.joinedSince(savedMen, result.club()));
         // the secretary's background and countries are this world's objects
         owner.setPrimaryProfession(profession);
         owner.setCurrentCountry(starting);

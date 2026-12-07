@@ -131,6 +131,23 @@ public final class EraProfile {
             return Collections.unmodifiableMap(values);
         }
 
+        /**
+         * CONT-12: a copy with {@code overrides} put over the values (a competition's own rule block, which holds
+         * whatever the date's events say) and {@code source} added to the applied ids; this one when nothing is put.
+         */
+        public Resolved with(Map<String, Object> overrides, String source) {
+            if (overrides == null || overrides.isEmpty()) {
+                return this;
+            }
+            Map<String, Object> v = new LinkedHashMap<>(values);
+            v.putAll(overrides);
+            List<String> a = new ArrayList<>(applied);
+            if (source != null) {
+                a.add(source);
+            }
+            return new Resolved(date, v, a);
+        }
+
         /** Ids of the events applied (effective by the date), in the order applied. */
         public List<String> appliedEvents() {
             return Collections.unmodifiableList(applied);
@@ -345,6 +362,15 @@ public final class EraProfile {
         return resolve(date, country, competition, family, true, competitionCountry);
     }
 
+    /**
+     * POL-01: the parameters on {@code date} for a friendly (a match in no competition): the era default for
+     * {@code country} (the home club's; null: none). An event scoped to competitions never applies (the League's
+     * substitute rule stays out of a friendly); an event scoped to countries applies when it names {@code country}.
+     */
+    public Resolved friendly(LocalDate date, String country) {
+        return resolve(date, country, null, null, true, null, true);
+    }
+
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry) {
         return resolve(date, country, competition, family, strictCountry, null);
@@ -352,11 +378,20 @@ public final class EraProfile {
 
     private Resolved resolve(LocalDate date, String country, String competition, String family,
             boolean strictCountry, java.util.function.Function<String, String> competitionCountry) {
+        return resolve(date, country, competition, family, strictCountry, competitionCountry, false);
+    }
+
+    private Resolved resolve(LocalDate date, String country, String competition, String family,
+            boolean strictCountry, java.util.function.Function<String, String> competitionCountry,
+            boolean friendly) {
         Map<String, Object> values = new LinkedHashMap<>(baseline);
         List<String> applied = new ArrayList<>();
         for (Event e : events) {
             if (e.effective().isAfter(date)) {
                 break; // sorted
+            }
+            if (friendly && !e.competitions().isEmpty()) {
+                continue; // POL-01: a competition's own rule never reaches a friendly
             }
             if (!e.effective().isAfter(baselineDate) || !inScope(e, country, competition, family, strictCountry)
                     || !competitionsInCountry(e, country, competition, competitionCountry)) {

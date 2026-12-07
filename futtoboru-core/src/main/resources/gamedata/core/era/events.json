@@ -2199,6 +2199,57 @@
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
   },
   {
+    "id": "afa-1948-players-strike",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-11-01",
+    "effective": "1948-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1948-players-strike",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.1-6.2) placeholder (D30, verify the days): the union Futbolistas Argentinos Agremiados strikes for a minimum wage, freedom of contract and recognition; the clubs finish the 1948 season with juniors. The press line of engine/recruitment/OutlawLeagues: while the strike runs (STRIKE_FROM 1948-11-01 to STRIKE_TO 1949-06-01, placeholders) a man of an Argentine club weighs an approach from abroad as more welcome (ForeignAnswer)."
+  },
+  {
+    "id": "dimayor-1949-el-dorado",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.dimayor-1949-el-dorado",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 2.2 and 6.2) placeholder (D30, verify the day): the DiMayor league plays outside FIFA (El Dorado); the day follows the market row market-colombia-1949 (outsideFifa, transfers/markets.json). OutlawLeagues: a Colombian club signs a man from a FIFA body with no fee (no clearance), and the man is barred by FIFA as an outlaw (a person bar read by TransferGates' clearance gate); AI clubs alike (D31)."
+  },
+  {
     "id": "league-1950-ninety-two-clubs",
     "kind": "authority",
     "authority": "football-league",
@@ -2280,6 +2331,32 @@
     "notes": "ER65-03 placeholder (D30): the white ball allowed in English football from 1951 (gap analysis; the cited page does not give the year, verify). Words only: reports and the match view's ball colour."
   },
   {
+    "id": "fifa-1951-pact-of-lima",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-10-01",
+    "effective": "1951-10-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fifa-1951-pact-of-lima",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.2) placeholder (D30, verify the day): the Pact of Lima lets the Colombian clubs keep their foreign men until an amnesty returns them by the end of 1954 (fifa-1954-lima-amnesty). News only."
+  },
+  {
     "id": "league-1953-maximum-wage-fifteen",
     "kind": "authority",
     "authority": "football-league",
@@ -2309,6 +2386,32 @@
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ],
     "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "fifa-1954-lima-amnesty",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-10-15",
+    "effective": "1954-10-15",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fifa-1954-lima-amnesty",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.2) placeholder (D30, verify the day): the Pact of Lima amnesty; OutlawLeagues.AMNESTY lifts every outlaw bar on this day (Bars.standing treats them as lifted from it). Colombia's market row returns inside FIFA on 1955-01-01 (market-colombia-1955)."
   },
   {
     "id": "press-1955-valve-ball",
@@ -2816,6 +2919,34 @@
     "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): from 1965-66 an Italian side may replace an injured goalkeeper (Sostituzione page: substitutions possible from 1965-66; an extra outfield man on the bench only from 1968-69). The keeper-only reason is from the gap analysis (verify); the number 12 is a stand-in (placeholder). Effective on the Serie A opening day, 5 September 1965 (Serie A 1965-66 page). Scoped by country until COMPETITIONS_V2 adds the Italian competition ids; the European Cup and the World Cup keep 0."
   },
   {
+    "id": "press-1965-1201-concacaf-champions-cup-1965-void",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-01",
+    "effective": "1965-12-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala",
+        "costa-rica",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1201-concacaf-champions-cup-1965-void",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_CONCACAF_Champions%27_Cup"
+    ],
+    "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6) placeholder (D30, verify the day and the clubs): the CONCACAF Champions' Cup 1965 was not completed and was declared void; a news-only line (`kind: news` competition, nothing plays it). Scope = the region's countries in the core pack (placeholder list)."
+  },
+  {
     "id": "sfl-1966-one-substitute",
     "kind": "rule",
     "authority": "press",
@@ -2939,6 +3070,32 @@
       "https://en.wikipedia.org/wiki/Substitute_(association_football)"
     ],
     "notes": "ER65-03 placeholder (D30): the FA Cup follows the League's substitute rule from 1966-67; the 1965-66 Cup had none (verify both)."
+  },
+  {
+    "id": "press-1966-1225-african-champions-cup-1966-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-25",
+    "effective": "1966-12-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1225-african-champions-cup-1966-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6, verify): African Cup of Champions Clubs 1966 final: Real Bamako 3-1 Stade d'Abidjan (first leg, Bamako), Stade d'Abidjan 4-1 Real Bamako (second leg, Abidjan, 25 December 1966); Stade d'Abidjan win 5-4 on aggregate. A news-only line (`kind: news`, nothing plays it)."
   },
   {
     "id": "afa-1967-reclasificatorio",

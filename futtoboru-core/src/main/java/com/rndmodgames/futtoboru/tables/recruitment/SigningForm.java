@@ -320,7 +320,11 @@ public final class SigningForm {
         // TRF-18: the fee in our money, the original in theirs on hover
         com.rndmodgames.futtoboru.ui.UiTooltips.tipText(offer, original != null
                 ? text("fee_line_tip") + "\n" + original : text("fee_line_tip"));
-        t.add(offer).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        // POL-07: and theirs inline, small, so the hover is not the only way to read it
+        com.rndmodgames.futtoboru.engine.finances.ForeignMoney pair = TransferMoney.sellerPair(buyer, seller,
+                a.getFeePence(), day);
+        t.add(com.rndmodgames.futtoboru.tables.ForeignMoneyCell.sentence(offer, pair != null ? pair.theirs() : null,
+                UiTheme.size("text.wrap.narrow"))).left().colspan(4).row();
         if (original != null) {
             VisLabel o = new WrapLabel(original);
             o.setName(FEE_ORIGINAL);

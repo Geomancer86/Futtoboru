@@ -129,6 +129,21 @@ public final class LeagueDetail {
         return of(game, club).playable();
     }
 
+    /**
+     * LD-12 (section 3.6): true when the club's level holds men (Squads or more), so systems that read men (the
+     * Abroad list, national-side pools, cup entry) may use its squad; a Scores, Names or Off level has none to read.
+     * A null club holds none; a club with no country and no league is not gated (true), as before LD-12.
+     */
+    public static boolean hasMen(SaveGame game, Club club) {
+        if (club == null) {
+            return false;
+        }
+        if (club.getCountry() == null && Leagues.of(game, club) == null) {
+            return true;
+        }
+        return of(game, club).runs();
+    }
+
     /** LD-05: the language key of the "why" line of a club the player may not hold */
     public static final String WHY_AI_ONLY = "league_detail_ai_only_why";
 
@@ -215,7 +230,9 @@ public final class LeagueDetail {
                 v = new Value(rule.detail(), rule.playable(), Source.TIER);
             }
             DetailPresets.Country row = preset.country(country, place.level());
-            if (row != null) {
+            // W65-13: a tier the pack names for the country decides it; the country rows only reproduce today's
+            // world where the pack says nothing (England 1888 and every pack without tiers read as before)
+            if (row != null && rule == null) {
                 v = new Value(row.detail(), row.playable(), Source.COUNTRY);
             }
         }
@@ -343,12 +360,19 @@ public final class LeagueDetail {
     }
 
     /** @return the start season's country tiers ({@code tiers} object of its season record); empty when none */
-    static Map<String, String> tiers(GameData data) {
+    public static Map<String, String> tiers(GameData data) {
         DataRecord season = data == null || data.startSeason() == null ? null : data.get(GameData.SEASON, data.startSeason());
-        JsonValue t = season != null ? season.raw("tiers") : null;
+        return season == null ? new TreeMap<>() : tiersOf(season);
+    }
+
+    /** W65-13: @return a season record's country tiers ({@code countryTiers}, W65-11; the older {@code tiers} too) */
+    public static Map<String, String> tiersOf(DataRecord season) {
         Map<String, String> out = new TreeMap<>();
-        for (JsonValue x = t != null && t.isObject() ? t.child : null; x != null; x = x.next) {
-            out.put(x.name, x.asString());
+        for (String field : new String[] { "tiers", "countryTiers" }) {
+            JsonValue t = season.raw(field);
+            for (JsonValue x = t != null && t.isObject() ? t.child : null; x != null; x = x.next) {
+                out.put(x.name, x.asString());
+            }
         }
         return out;
     }

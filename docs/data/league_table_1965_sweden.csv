@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965,1,malmo-ff,22,15,4,3,64,24,34,champions (printed),SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,2,if-elfsborg,22,13,6,3,52,20,32,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,3,aik,22,12,6,4,40,29,30,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,4,ifk-norrkoping,22,9,10,3,41,25,28,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,5,ifk-goteborg,22,9,7,6,31,35,25,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,6,orebro-sk,22,5,13,4,23,27,23,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,7,orgryte-is,22,8,5,9,52,42,21,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,8,djurgardens-if,22,7,6,9,40,34,20,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,9,degerfors-if,22,6,4,12,29,41,16,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,10,helsingborgs-if,22,4,8,10,28,59,16,,SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,11,hammarby-if,22,5,3,14,36,48,13,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan
+1965,12,gif-sundsvall,22,1,4,17,19,71,6,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965_Allsvenskan

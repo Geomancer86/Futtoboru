@@ -123,6 +123,29 @@ public final class BrainProfiles {
         return markingThirdBack;
     }
 
+    /** TAC65-05: the marking duties of a side in a 1958-70 shape ({@code markingModern} block), NONE without one. */
+    private MarkingDuties markingModern = MarkingDuties.NONE;
+
+    /** TAC65-05: the marking duties of a side playing a shape with anchors ({@link MarkingDuties#NONE} without). */
+    public MarkingDuties markingModern() {
+        return markingModern;
+    }
+
+    /** TAC65-06: the marking duties of a catenaccio side ({@code markingSweeper} block), NONE without one. */
+    private MarkingDuties markingSweeper = MarkingDuties.NONE;
+    /** TAC65-06: the libero's and the stoppers' knobs ({@code markingSweeper} block). */
+    private SweeperKnobs sweeper = SweeperKnobs.DEFAULT;
+
+    /** TAC65-06: the marking duties of a side with a libero ({@link MarkingDuties#NONE} without; the libero has none). */
+    public MarkingDuties markingSweeper() {
+        return markingSweeper;
+    }
+
+    /** TAC65-06: how the libero and the stoppers play. */
+    public SweeperKnobs sweeper() {
+        return sweeper;
+    }
+
     /** B-08: the marking duties of the file ({@link MarkingDuties#NONE} when it has none). */
     public MarkingDuties marking() {
         return marking;
@@ -194,6 +217,9 @@ public final class BrainProfiles {
         }
         BrainProfiles b = new BrainProfiles(phases, list, MarkingDuties.parse(root.get("marking")));
         b.markingThirdBack = MarkingDuties.parse(root.get("markingThirdBack")); // ERA-25
+        b.markingModern = MarkingDuties.parse(root.get("markingModern")); // TAC65-05
+        b.markingSweeper = MarkingDuties.parse(root.get("markingSweeper")); // TAC65-06
+        b.sweeper = SweeperKnobs.parse(root.get("markingSweeper"));
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
                 for (int s = 0; s < BASE_STYLES.size(); s++) {

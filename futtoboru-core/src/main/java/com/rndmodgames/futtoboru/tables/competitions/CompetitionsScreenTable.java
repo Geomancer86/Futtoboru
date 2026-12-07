@@ -76,6 +76,16 @@ public class CompetitionsScreenTable extends VisTable {
     public static final String FILTER_ALL = "competitions-filter-all";
     public static final String FILTER_PREFIX = "competitions-filter-";
     public static final String GROUP_PREFIX = "competitions-group-";
+    /** W65-14: the names of the confederation headings and of a country's tier badge, for the headless tests */
+    public static final String CONFEDERATION_PREFIX = "competitions-confederation-";
+    public static final String TIER_PREFIX = "competitions-tier-";
+    /** W65-14: the heading key of the countries in no confederation on the day */
+    public static final String NO_CONFEDERATION = "none";
+
+    /** W65-14: the confederation of a country on the game's day (null: none), and the world pack's tiers, per build */
+    private java.util.function.Function<Country, String> confederationOf = c -> null;
+    private java.util.Map<String, String> tiers = java.util.Map.of();
+    private boolean byConfederation;
     
     public CompetitionsScreenTable(Game parent) {
     
@@ -178,10 +188,23 @@ public class CompetitionsScreenTable extends VisTable {
         if (filter != null && countries.stream().noneMatch(c -> CompetitionListing.sameCountry(c, filter))) {
             filter = null; // that country has no competition any more
         }
-        if (countries.size() > 1) {
-            this.add(filterBar(countries)).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
-        }
         boolean grouping = countries.size() > 1;
+        // W65-14: grouped by confederation once one of the countries is in one on the game's day
+        java.time.LocalDate today = currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate();
+        com.rndmodgames.futtoboru.engine.era.Bodies.Table bodies = com.rndmodgames.futtoboru.engine.era.Bodies.table();
+        confederationOf = c -> ConfederationGroups.confederationOf(bodies, c == null ? null : c.getDataId(), today);
+        tiers = ConfederationGroups.tiers(DatabaseLoader.getInstance() == null ? null
+            : DatabaseLoader.getInstance().getGameData());
+        byConfederation = grouping && ConfederationGroups.anyConfederation(everything, confederationOf);
+        if (countries.size() > 1) {
+            com.badlogic.gdx.scenes.scene2d.ui.Cell<?> bar = this.add(filterBar(countries)).padLeft(pad)
+                .padTop(UiTheme.space("xs")).left();
+            if (byConfederation) {
+                // the flowing bar takes the panel's width and wraps in it (it asks for none of its own)
+                bar.growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
+            }
+            bar.row();
+        }
         // FIX-ARG-WORLD: the player's own country's competitions first (his club's country)
         Country home = currentGame.getCurrentClub() == null ? null : currentGame.getCurrentClub().getCountry();
 
@@ -189,7 +212,7 @@ public class CompetitionsScreenTable extends VisTable {
         VisTable leagueTable = section(LanguageModLoader.getValue("competitions_leagues"),
             LanguageModLoader.getValue("competitions_league_name"), LanguageModLoader.getValue("competitions_clubs"),
             LanguageModLoader.getValue("competitions_country"));
-        addRows(leagueTable, CompetitionListing.grouped(CompetitionListing.filter(leagueRows, filter), home), grouping);
+        addRows(leagueTable, order(CompetitionListing.filter(leagueRows, filter), home), grouping);
 
         for (java.util.Map.Entry<String, Country> e : abroad.entrySet()) {
             if (foreignOpen.contains(e.getKey()) && (filter == null || CompetitionListing.sameCountry(e.getValue(), filter))) {
@@ -205,7 +228,7 @@ public class CompetitionsScreenTable extends VisTable {
         }
 
         // --- CUPS SECTION ---
-        List<CompetitionListing.Row> shownCups = CompetitionListing.grouped(CompetitionListing.filter(cupRows, filter), home);
+        List<CompetitionListing.Row> shownCups = order(CompetitionListing.filter(cupRows, filter), home);
         if (!shownCups.isEmpty()) {
             VisTable cupTable = section(LanguageModLoader.getValue("competitions_cups"),
                 LanguageModLoader.getValue("competitions_cup_name"), LanguageModLoader.getValue("competitions_teams"),
@@ -285,16 +308,39 @@ public class CompetitionsScreenTable extends VisTable {
         return rows;
     }
 
-    /** MC-05: the country filter: All countries, then a button per country (only built when there are two or more) */
-    private VisTable filterBar(List<Country> countries) {
-        VisTable bar = new VisTable(true);
-        bar.add(CompetitionUi.dim(LanguageModLoader.getValue("competitions_filter"))).left();
-        bar.add(filterButton(LanguageModLoader.getValue("competitions_filter_all"), null, FILTER_ALL)).left();
+    /**
+     * MC-05: the country filter: All countries, then a button per country (only built when there are two or more).
+     * W65-14: a world of confederations has dozens of countries, so there the buttons wrap to the panel's width.
+     */
+    private Actor filterBar(List<Country> countries) {
+        List<Actor> parts = new ArrayList<>();
+        VisLabel prompt = CompetitionUi.dim(LanguageModLoader.getValue("competitions_filter"));
+        parts.add(prompt);
+        parts.add(filterButton(LanguageModLoader.getValue("competitions_filter_all"), null, FILTER_ALL));
         int i = 0;
         for (Country c : countries) {
-            bar.add(filterButton(AuthorityDirectory.countryName(c), c, FILTER_PREFIX + i++)).left();
+            parts.add(filterButton(AuthorityDirectory.countryName(c), c, FILTER_PREFIX + i++));
+        }
+        if (byConfederation) {
+            prompt.setWrap(false); // a flow child takes its text's width
+            com.kotcrab.vis.ui.layout.HorizontalFlowGroup flow =
+                new com.kotcrab.vis.ui.layout.HorizontalFlowGroup(UiTheme.space("xs"));
+            for (Actor a : parts) {
+                flow.addActor(a);
+            }
+            return flow;
+        }
+        VisTable bar = new VisTable(true);
+        for (Actor a : parts) {
+            bar.add(a).left();
         }
         return bar;
+    }
+
+    /** the rows by country (home first, FIX-ARG-WORLD), then by confederation when the screen groups by them (W65-14) */
+    private List<CompetitionListing.Row> order(List<CompetitionListing.Row> rows, Country home) {
+        List<CompetitionListing.Row> byCountry = CompetitionListing.grouped(rows, home);
+        return byConfederation ? ConfederationGroups.ordered(byCountry, confederationOf, home) : byCountry;
     }
 
     private VisTextButton filterButton(String label, final Country country, String name) {
@@ -315,19 +361,66 @@ public class CompetitionsScreenTable extends VisTable {
     /** the rows, with a country heading before each country's rows when the screen holds more than one country */
     private void addRows(VisTable rows, List<CompetitionListing.Row> list, boolean grouping) {
         String lastKey = null;
+        String lastConfederation = null;
         for (CompetitionListing.Row row : list) {
             String key = CompetitionListing.key(row.country());
+            if (byConfederation) { // W65-14: a confederation heading before its countries
+                String confederation = row.country() == null ? null : confederationOf.apply(row.country());
+                String confederationKey = confederation == null ? NO_CONFEDERATION : confederation;
+                if (!confederationKey.equals(lastConfederation)) {
+                    rows.add(confederationHeading(confederation, confederationKey)).colspan(4).growX().left()
+                        .padTop(UiTheme.space("md")).row();
+                    lastKey = null;
+                }
+                lastConfederation = confederationKey;
+            }
             if (grouping && !key.equals(lastKey)) {
                 VisLabel heading = new WrapLabel(row.country() == null ? LanguageModLoader.getValue("unknown")
                     : AuthorityDirectory.countryName(row.country()));
                 heading.setName(GROUP_PREFIX + key);
                 heading.setColor(UiTheme.color("text.heading"));
-                rows.add(heading).colspan(4).left().padTop(UiTheme.space("sm")).row();
+                String tier = byConfederation ? ConfederationGroups.tierOf(tiers, row.country()) : null;
+                if (tier == null) {
+                    rows.add(heading).colspan(4).left().padTop(UiTheme.space("sm")).row();
+                } else { // W65-14: the country's tier of the world pack beside its name
+                    VisTable line = new VisTable();
+                    line.add(heading).left().minWidth(UiTheme.space("none"));
+                    line.add(tierBadge(tier, key)).left().padLeft(UiTheme.space("xs"));
+                    rows.add(line).colspan(4).left().padTop(UiTheme.space("sm")).row();
+                }
             }
             lastKey = key;
             String league = foreignRows.get(row);
             addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league);
         }
+        com.rndmodgames.futtoboru.ui.UiFit.fit(rows); // W65-14: the fixed columns give way in a 960x540 window
+    }
+
+    /** W65-14: a confederation's heading (its short name, else its name) over a hairline; "other countries" for none */
+    private static com.badlogic.gdx.scenes.scene2d.ui.Table confederationHeading(String confederation, String key) {
+        String text;
+        if (confederation == null) {
+            text = LanguageModLoader.getValue("competitions_no_confederation");
+        } else {
+            Authority body = DatabaseLoader.getInstance() == null ? null
+                : DatabaseLoader.getInstance().getAuthorityByDataId(confederation);
+            text = body != null && body.getShortName() != null && !body.getShortName().isBlank() ? body.getShortName()
+                : body != null && body.getName() != null ? body.getName()
+                : confederation.toUpperCase(java.util.Locale.ROOT);
+        }
+        com.badlogic.gdx.scenes.scene2d.ui.Table heading = CompetitionUi.heading(text);
+        heading.setName(CONFEDERATION_PREFIX + key);
+        return heading;
+    }
+
+    /** W65-14: a country's tier as a small badge ("T2"), what the tier means on hover */
+    private static VisLabel tierBadge(String tier, String countryKey) {
+        VisLabel badge = new WrapLabel(tier, UiTheme.style("label.small"));
+        badge.setWrap(false);
+        badge.setName(TIER_PREFIX + countryKey);
+        badge.setColor(UiTheme.color("accent"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(badge, "competitions_tier_" + tier);
+        return badge;
     }
 
     /** the competition's data record (leagues and cups of competitions.json), or null */

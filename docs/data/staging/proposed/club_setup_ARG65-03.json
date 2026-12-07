@@ -1,0 +1,2804 @@
+[
+  {
+    "club": "argentinos-juniors",
+    "band": 2,
+    "percentileWorld": 69.6,
+    "currency": "ars-mn",
+    "manager": "lorenzo-longo-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "anibal-garcia-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "argentinos-juniors-ground",
+    "capacity": 31500,
+    "floodlights": true,
+    "balance": 6163000,
+    "wageBill": 24651000,
+    "socios": 25700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "band": 1,
+    "percentileWorld": 83.5,
+    "currency": "ars-mn",
+    "manager": "julio-cesar-caruso-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "fermin-ayala-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "banfield-athletic-club-ground",
+    "capacity": 53000,
+    "floodlights": true,
+    "balance": 12179000,
+    "wageBill": 45669000,
+    "socios": 60900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "boca-juniors",
+    "band": 1,
+    "percentileWorld": 100.0,
+    "currency": "ars-mn",
+    "manager": "nestor-rossi-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "2 de octubre de 1966",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "teodoro-martinez-1920",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "boca-juniors-ground",
+    "capacity": 61500,
+    "floodlights": true,
+    "balance": 11646000,
+    "wageBill": 43672000,
+    "socios": 58200,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "chacarita-juniors",
+    "band": 2,
+    "percentileWorld": 62.0,
+    "currency": "ars-mn",
+    "manager": "nestor-fabian-pereyra-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "bartolome-pellegrini-1900",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "chacarita-juniors-ground",
+    "capacity": 28000,
+    "floodlights": true,
+    "balance": 6031000,
+    "wageBill": 24124000,
+    "socios": 25100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "band": 2,
+    "percentileWorld": 74.7,
+    "currency": "ars-mn",
+    "manager": "vicente-ledesma-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "raul-alberto-costa-1901",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-atlanta-ground",
+    "capacity": 32000,
+    "floodlights": true,
+    "balance": 6367000,
+    "wageBill": 25466000,
+    "socios": 26500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-huracan",
+    "band": 1,
+    "percentileWorld": 75.9,
+    "currency": "ars-mn",
+    "manager": "ruben-pereyra-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "atilio-barrionuevo-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-huracan-ground",
+    "capacity": 52000,
+    "floodlights": true,
+    "balance": 11141000,
+    "wageBill": 41778000,
+    "socios": 55700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "band": 1,
+    "percentileWorld": 82.3,
+    "currency": "ars-mn",
+    "manager": "manuel-giudice-1919",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1966",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "jose-luis-palacios-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-independiente-ground",
+    "capacity": 63000,
+    "floodlights": true,
+    "balance": 11635000,
+    "wageBill": 43631000,
+    "socios": 58200,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "band": 2,
+    "percentileWorld": 73.4,
+    "currency": "ars-mn",
+    "manager": "julio-areso-1917",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1966",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "rodolfo-schmidt-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-lanus-ground",
+    "capacity": 29500,
+    "floodlights": true,
+    "balance": 5421000,
+    "wageBill": 21686000,
+    "socios": 22600,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "band": 1,
+    "percentileWorld": 92.4,
+    "currency": "ars-mn",
+    "manager": "osvaldo-zubeldia-1926",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1970",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "mario-etchegaray-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "estudiantes-la-plata-ground",
+    "capacity": 61500,
+    "floodlights": true,
+    "balance": 13011000,
+    "wageBill": 48789000,
+    "socios": 65100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "band": 1,
+    "percentileWorld": 89.9,
+    "currency": "ars-mn",
+    "manager": "enrique-daniel-vera-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "aldo-palumbo-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "ferro-carril-oeste-ground",
+    "capacity": 57000,
+    "floodlights": true,
+    "balance": 12913000,
+    "wageBill": 48422000,
+    "socios": 64600,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "band": 2,
+    "percentileWorld": 63.3,
+    "currency": "ars-mn",
+    "manager": "jose-fontana-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "anibal-ernesto-zarate-1901",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "gimnasia-y-esgrima-la-plata-ground",
+    "capacity": 35000,
+    "floodlights": true,
+    "balance": 6570000,
+    "wageBill": 26279000,
+    "socios": 27400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "newells-old-boys",
+    "band": 1,
+    "percentileWorld": 86.1,
+    "currency": "ars-mn",
+    "manager": "ubaldo-ledesma-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "walter-castro-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "newells-old-boys-ground",
+    "capacity": 48000,
+    "floodlights": true,
+    "balance": 12529000,
+    "wageBill": 46984000,
+    "socios": 62600,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "platense",
+    "band": 1,
+    "percentileWorld": 94.9,
+    "currency": "ars-mn",
+    "manager": "pascual-marino-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "juan-carlos-montenegro-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "platense-ground",
+    "capacity": 49000,
+    "floodlights": true,
+    "balance": 12263000,
+    "wageBill": 45985000,
+    "socios": 61300,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "band": 1,
+    "percentileWorld": 96.2,
+    "currency": "ars-mn",
+    "manager": "juan-jose-pizzuti-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "jorge-contreras-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "racing-club-avellaneda-ground",
+    "capacity": 48000,
+    "floodlights": true,
+    "balance": 12417000,
+    "wageBill": 46563000,
+    "socios": 62100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "band": 1,
+    "percentileWorld": 98.7,
+    "currency": "ars-mn",
+    "manager": "renato-cesarini-1916",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1966",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "atilio-sosa-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "river-plate-buenos-aires-ground",
+    "capacity": 60500,
+    "floodlights": true,
+    "balance": 12938000,
+    "wageBill": 48519000,
+    "socios": 64700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "rosario-central",
+    "band": 1,
+    "percentileWorld": 79.7,
+    "currency": "ars-mn",
+    "manager": "roberto-garcia-1907",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "bernardo-roldan-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "rosario-central-ground",
+    "capacity": 60500,
+    "floodlights": true,
+    "balance": 10979000,
+    "wageBill": 41170000,
+    "socios": 54900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "band": 1,
+    "percentileWorld": 88.6,
+    "currency": "ars-mn",
+    "manager": "hector-morales-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "gerardo-marino-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "san-lorenzo-de-almagro-ground",
+    "capacity": 59000,
+    "floodlights": true,
+    "balance": 12333000,
+    "wageBill": 46251000,
+    "socios": 61700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "velez-sarsfield",
+    "band": 1,
+    "percentileWorld": 97.5,
+    "currency": "ars-mn",
+    "manager": "jorge-ismael-ruiz-1911",
+    "managerSource": {
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1966",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+      ],
+      "confidence": "single-source"
+    },
+    "president": "hector-hugo-duarte-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "velez-sarsfield-ground",
+    "capacity": 55000,
+    "floodlights": true,
+    "balance": 12950000,
+    "wageBill": 48564000,
+    "socios": 64800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "all-boys",
+    "band": 1,
+    "percentileWorld": 81.0,
+    "currency": "ars-mn",
+    "manager": "roberto-caceres-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "oscar-cuello-1899",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "all-boys-ground",
+    "capacity": 61000,
+    "floodlights": true,
+    "balance": 11615000,
+    "wageBill": 43556000,
+    "socios": 58100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-almagro",
+    "band": 2,
+    "percentileWorld": 70.9,
+    "currency": "ars-mn",
+    "manager": "eduardo-miguel-olmos-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "fabian-morales-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-almagro-ground",
+    "capacity": 36500,
+    "floodlights": true,
+    "balance": 5869000,
+    "wageBill": 23474000,
+    "socios": 24500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "argentino-de-quilmes",
+    "band": 4,
+    "percentileWorld": 24.1,
+    "currency": "ars-mn",
+    "manager": "alberto-ruben-ferrari-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "edgardo-ayala-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "argentino-de-quilmes-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 790000,
+    "wageBill": 2963000,
+    "socios": 2000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "arsenal-de-sarandi",
+    "band": 2,
+    "percentileWorld": 72.2,
+    "currency": "ars-mn",
+    "manager": "bruno-heredia-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "alfredo-marcelo-carrizo-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "arsenal-de-sarandi-ground",
+    "capacity": 35500,
+    "floodlights": true,
+    "balance": 5585000,
+    "wageBill": 22341000,
+    "socios": 23300,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "central-cordoba-rosario",
+    "band": 3,
+    "percentileWorld": 41.8,
+    "currency": "ars-mn",
+    "manager": "mauricio-carrizo-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "francisco-javier-toledo-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "central-cordoba-rosario-ground",
+    "capacity": 14000,
+    "floodlights": false,
+    "balance": 2307000,
+    "wageBill": 8305000,
+    "socios": 7400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "colon-santa-fe",
+    "band": 1,
+    "percentileWorld": 93.7,
+    "currency": "ars-mn",
+    "manager": "jacinto-aguirre-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "pedro-pablo-gimenez-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "colon-santa-fe-ground",
+    "capacity": 61000,
+    "floodlights": true,
+    "balance": 11798000,
+    "wageBill": 44243000,
+    "socios": 59000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-defensores-de-belgrano",
+    "band": 2,
+    "percentileWorld": 51.9,
+    "currency": "ars-mn",
+    "manager": "walter-hernan-ramirez-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "roberto-correa-1923",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-defensores-de-belgrano-ground",
+    "capacity": 36500,
+    "floodlights": true,
+    "balance": 6404000,
+    "wageBill": 25614000,
+    "socios": 26700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "deportivo-espanol-buenos-aires",
+    "band": 2,
+    "percentileWorld": 55.7,
+    "currency": "ars-mn",
+    "manager": "teodoro-moretti-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "pascual-bazan-1904",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "deportivo-espanol-buenos-aires-ground",
+    "capacity": 34000,
+    "floodlights": true,
+    "balance": 6327000,
+    "wageBill": 25310000,
+    "socios": 26400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-deportivo-moron",
+    "band": 1,
+    "percentileWorld": 87.3,
+    "currency": "ars-mn",
+    "manager": "mario-alfredo-aranda-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "hugo-armando-rivero-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-deportivo-moron-ground",
+    "capacity": 50500,
+    "floodlights": true,
+    "balance": 13102000,
+    "wageBill": 49132000,
+    "socios": 65500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "sportivo-dock-sud",
+    "band": 3,
+    "percentileWorld": 38.0,
+    "currency": "ars-mn",
+    "manager": "dionisio-maldonado-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "luis-alberto-ponce-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "sportivo-dock-sud-ground",
+    "capacity": 16000,
+    "floodlights": false,
+    "balance": 2313000,
+    "wageBill": 8327000,
+    "socios": 7400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-el-porvenir",
+    "band": 3,
+    "percentileWorld": 36.7,
+    "currency": "ars-mn",
+    "manager": "ruben-ibanez-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "gerardo-paez-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-el-porvenir-ground",
+    "capacity": 14000,
+    "floodlights": false,
+    "balance": 2335000,
+    "wageBill": 8407000,
+    "socios": 7500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "excursionistas-buenos-aires",
+    "band": 3,
+    "percentileWorld": 30.4,
+    "currency": "ars-mn",
+    "manager": "anibal-franco-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "francisco-maldonado-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "excursionistas-buenos-aires-ground",
+    "capacity": 13000,
+    "floodlights": false,
+    "balance": 2499000,
+    "wageBill": 8997000,
+    "socios": 8000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "deportivo-italiano-buenos-aires",
+    "band": 3,
+    "percentileWorld": 39.2,
+    "currency": "ars-mn",
+    "manager": "salvador-campos-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "atilio-luna-1905",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "deportivo-italiano-buenos-aires-ground",
+    "capacity": 16500,
+    "floodlights": true,
+    "balance": 2596000,
+    "wageBill": 9347000,
+    "socios": 8300,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-los-andes",
+    "band": 1,
+    "percentileWorld": 84.8,
+    "currency": "ars-mn",
+    "manager": "hilario-vazquez-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "nicolas-cisneros-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-los-andes-ground",
+    "capacity": 59500,
+    "floodlights": true,
+    "balance": 11490000,
+    "wageBill": 43087000,
+    "socios": 57400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "nueva-chicago",
+    "band": 2,
+    "percentileWorld": 68.4,
+    "currency": "ars-mn",
+    "manager": "jorge-contreras-1907",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "pascual-quiroga-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "nueva-chicago-ground",
+    "capacity": 34000,
+    "floodlights": true,
+    "balance": 6124000,
+    "wageBill": 24498000,
+    "socios": 25500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "band": 1,
+    "percentileWorld": 91.1,
+    "currency": "ars-mn",
+    "manager": "roque-moretti-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "anibal-ernesto-iturralde-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "quilmes-cricket-club-ground",
+    "capacity": 51500,
+    "floodlights": true,
+    "balance": 12247000,
+    "wageBill": 45925000,
+    "socios": 61200,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-san-telmo",
+    "band": 2,
+    "percentileWorld": 65.8,
+    "currency": "ars-mn",
+    "manager": "hugo-armando-longo-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "vicente-herrera-1920",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-san-telmo-ground",
+    "capacity": 35500,
+    "floodlights": true,
+    "balance": 6024000,
+    "wageBill": 24097000,
+    "socios": 25100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-sarmiento-junin",
+    "band": 2,
+    "percentileWorld": 53.2,
+    "currency": "ars-mn",
+    "manager": "enrique-caruso-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "roberto-oscar-bruno-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-sarmiento-junin-ground",
+    "capacity": 28000,
+    "floodlights": true,
+    "balance": 5614000,
+    "wageBill": 22454000,
+    "socios": 23400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "talleres-remedios-de-escalada",
+    "band": 3,
+    "percentileWorld": 49.4,
+    "currency": "ars-mn",
+    "manager": "enrique-contreras-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ramon-eduardo-ojeda-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "talleres-remedios-de-escalada-ground",
+    "capacity": 14000,
+    "floodlights": true,
+    "balance": 2539000,
+    "wageBill": 9141000,
+    "socios": 8100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-temperley",
+    "band": 2,
+    "percentileWorld": 64.6,
+    "currency": "ars-mn",
+    "manager": "victor-olmos-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "luis-alberto-palacios-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-temperley-ground",
+    "capacity": 34500,
+    "floodlights": true,
+    "balance": 5644000,
+    "wageBill": 22574000,
+    "socios": 23500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-tigre",
+    "band": 3,
+    "percentileWorld": 40.5,
+    "currency": "ars-mn",
+    "manager": "delfor-rizzo-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "raul-alberto-perez-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-tigre-ground",
+    "capacity": 13500,
+    "floodlights": false,
+    "balance": 2372000,
+    "wageBill": 8540000,
+    "socios": 7600,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "band": 2,
+    "percentileWorld": 58.2,
+    "currency": "ars-mn",
+    "manager": "ovidio-bianchi-1907",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "gabriel-romero-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-union-santa-fe-ground",
+    "capacity": 29000,
+    "floodlights": true,
+    "balance": 6592000,
+    "wageBill": 26367000,
+    "socios": 27500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "villa-dalmine",
+    "band": 2,
+    "percentileWorld": 50.6,
+    "currency": "ars-mn",
+    "manager": "antonio-molina-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "francisco-barbieri-1907",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "villa-dalmine-ground",
+    "capacity": 35000,
+    "floodlights": true,
+    "balance": 6487000,
+    "wageBill": 25947000,
+    "socios": 27000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-almirante-brown",
+    "band": 2,
+    "percentileWorld": 67.1,
+    "currency": "ars-mn",
+    "manager": "rodolfo-anselmo-marino-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "bruno-carrizo-1923",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-almirante-brown-ground",
+    "capacity": 33500,
+    "floodlights": true,
+    "balance": 5498000,
+    "wageBill": 21993000,
+    "socios": 22900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "band": 1,
+    "percentileWorld": 77.2,
+    "currency": "ars-mn",
+    "manager": "fabian-perez-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ramon-gallo-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "estudiantes-buenos-aires-ground",
+    "capacity": 48500,
+    "floodlights": true,
+    "balance": 12993000,
+    "wageBill": 48723000,
+    "socios": 65000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-colegiales-argentina",
+    "band": 2,
+    "percentileWorld": 60.1,
+    "currency": "ars-mn",
+    "manager": "julio-cesar-suarez-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "jose-luis-cisneros-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-colegiales-argentina-ground",
+    "capacity": 30500,
+    "floodlights": true,
+    "balance": 6571000,
+    "wageBill": 26286000,
+    "socios": 27400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "fenix-buenos-aires-1965",
+    "band": 2,
+    "percentileWorld": 54.4,
+    "currency": "ars-mn",
+    "manager": "norberto-giordano-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "isidro-franco-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "fenix-buenos-aires-1965-ground",
+    "capacity": 32000,
+    "floodlights": true,
+    "balance": 5867000,
+    "wageBill": 23467000,
+    "socios": 24400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "lujan-1965",
+    "band": 2,
+    "percentileWorld": 60.1,
+    "currency": "ars-mn",
+    "manager": "alberto-ruben-gallardo-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "victor-giordano-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "lujan-1965-ground",
+    "capacity": 34000,
+    "floodlights": true,
+    "balance": 5673000,
+    "wageBill": 22694000,
+    "socios": 23600,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "liniers-1965",
+    "band": 3,
+    "percentileWorld": 46.8,
+    "currency": "ars-mn",
+    "manager": "hilario-vera-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "hector-hugo-rios-1904",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "liniers-1965-ground",
+    "capacity": 13000,
+    "floodlights": true,
+    "balance": 2663000,
+    "wageBill": 9588000,
+    "socios": 8500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "leandro-n-alem-1965",
+    "band": 2,
+    "percentileWorld": 57.0,
+    "currency": "ars-mn",
+    "manager": "francisco-javier-godoy-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "atilio-santiago-castro-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "leandro-n-alem-1965-ground",
+    "capacity": 31500,
+    "floodlights": true,
+    "balance": 6183000,
+    "wageBill": 24732000,
+    "socios": 25800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "defensores-de-cambaceres-1965",
+    "band": 3,
+    "percentileWorld": 45.6,
+    "currency": "ars-mn",
+    "manager": "ruben-dario-pons-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "francisco-leone-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "defensores-de-cambaceres-1965-ground",
+    "capacity": 13000,
+    "floodlights": true,
+    "balance": 2729000,
+    "wageBill": 9824000,
+    "socios": 8700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "arsenal-de-llavallol-1965",
+    "band": 3,
+    "percentileWorld": 32.9,
+    "currency": "ars-mn",
+    "manager": "lorenzo-zubiria-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "osvaldo-cisneros-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "arsenal-de-llavallol-1965-ground",
+    "capacity": 14000,
+    "floodlights": true,
+    "balance": 2315000,
+    "wageBill": 8335000,
+    "socios": 7400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "flandria-1965",
+    "band": 3,
+    "percentileWorld": 43.0,
+    "currency": "ars-mn",
+    "manager": "genaro-molina-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "antonio-rafael-correa-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "flandria-1965-ground",
+    "capacity": 15000,
+    "floodlights": true,
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "deportivo-riestra",
+    "band": 3,
+    "percentileWorld": 35.4,
+    "currency": "ars-mn",
+    "manager": "hilario-carrizo-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "angel-ruiz-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "deportivo-riestra-ground",
+    "capacity": 16000,
+    "floodlights": false,
+    "balance": 2711000,
+    "wageBill": 9761000,
+    "socios": 8700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "comunicaciones-buenos-aires-1965",
+    "band": 3,
+    "percentileWorld": 34.2,
+    "currency": "ars-mn",
+    "manager": "ramon-eduardo-mancini-1917",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "mauricio-novak-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "comunicaciones-buenos-aires-1965-ground",
+    "capacity": 13000,
+    "floodlights": false,
+    "balance": 2404000,
+    "wageBill": 8654000,
+    "socios": 7700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "sacachispas-1965",
+    "band": 3,
+    "percentileWorld": 29.1,
+    "currency": "ars-mn",
+    "manager": "dionisio-arias-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "faustino-tapia-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "sacachispas-1965-ground",
+    "capacity": 15500,
+    "floodlights": false,
+    "balance": 2539000,
+    "wageBill": 9139000,
+    "socios": 8100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "barracas-central",
+    "band": 3,
+    "percentileWorld": 31.6,
+    "currency": "ars-mn",
+    "manager": "francisco-longo-1917",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "fabian-nunez-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "barracas-central-ground",
+    "capacity": 13000,
+    "floodlights": true,
+    "balance": 2677000,
+    "wageBill": 9638000,
+    "socios": 8600,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "jj-urquiza-1965",
+    "band": 3,
+    "percentileWorld": 27.8,
+    "currency": "ars-mn",
+    "manager": "tomas-barrionuevo-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "juan-carlos-pizarro-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "jj-urquiza-1965-ground",
+    "capacity": 15000,
+    "floodlights": false,
+    "balance": 2509000,
+    "wageBill": 9032000,
+    "socios": 8000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "brown-de-adrogue-1965",
+    "band": 3,
+    "percentileWorld": 26.6,
+    "currency": "ars-mn",
+    "manager": "rodolfo-echeverria-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ignacio-duarte-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "brown-de-adrogue-1965-ground",
+    "capacity": 13500,
+    "floodlights": false,
+    "balance": 2712000,
+    "wageBill": 9763000,
+    "socios": 8700,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "porteno-ac-1965",
+    "band": 4,
+    "percentileWorld": 21.5,
+    "currency": "ars-mn",
+    "manager": "humberto-vega-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "enrique-roldan-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "porteno-ac-1965-ground",
+    "capacity": 5500,
+    "floodlights": false,
+    "balance": 747000,
+    "wageBill": 2800000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "sportivo-palermo-villa-lynch-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "edgardo-arce-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "marcelo-bazan-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "sportivo-palermo-villa-lynch-1965-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 734000,
+    "wageBill": 2753000,
+    "socios": 1800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "9-de-julio-merlo-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "alberto-ruben-ojeda-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "genaro-juarez-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "9-de-julio-merlo-1965-ground",
+    "capacity": 7000,
+    "floodlights": false,
+    "balance": 770000,
+    "wageBill": 2888000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-acassuso",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "faustino-paz-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "walter-hernan-colombo-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-acassuso-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 849000,
+    "wageBill": 3184000,
+    "socios": 2100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "atlas-buenos-aires-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "nestor-morales-1907",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "sergio-cuello-1899",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "atlas-buenos-aires-1965-ground",
+    "capacity": 5500,
+    "floodlights": false,
+    "balance": 858000,
+    "wageBill": 3218000,
+    "socios": 2100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "central-argentino-san-martin-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "ignacio-dominguez-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "pedro-pablo-pons-1920",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "central-argentino-san-martin-1965-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 746000,
+    "wageBill": 2797000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "centro-espanol-villa-sarmiento-1965",
+    "band": 3,
+    "percentileWorld": 48.1,
+    "currency": "ars-mn",
+    "manager": "pedro-pablo-dufour-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "antonio-rafael-aguirre-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "centro-espanol-villa-sarmiento-1965-ground",
+    "capacity": 17000,
+    "floodlights": true,
+    "balance": 2605000,
+    "wageBill": 9378000,
+    "socios": 8300,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "defensores-de-almagro-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "antonio-rafael-zarate-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "atilio-santiago-dominguez-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "defensores-de-almagro-1965-ground",
+    "capacity": 5500,
+    "floodlights": false,
+    "balance": 729000,
+    "wageBill": 2732000,
+    "socios": 1800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "defensores-de-corrientes-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "armando-jose-palumbo-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ricardo-etchegaray-1911",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "defensores-de-corrientes-1965-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 826000,
+    "wageBill": 3096000,
+    "socios": 2100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "deportivo-paraguayo-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "jose-colombo-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "mario-alfredo-aguirre-1900",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "deportivo-paraguayo-1965-ground",
+    "capacity": 5500,
+    "floodlights": false,
+    "balance": 865000,
+    "wageBill": 3245000,
+    "socios": 2200,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-ferrocarril-midland",
+    "band": 4,
+    "percentileWorld": 22.8,
+    "currency": "ars-mn",
+    "manager": "lazaro-sanchez-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "sergio-echeverria-1900",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-ferrocarril-midland-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 736000,
+    "wageBill": 2760000,
+    "socios": 1800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "general-lamadrid-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "ovidio-figueroa-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "antonio-rafael-gutierrez-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "general-lamadrid-1965-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 869000,
+    "wageBill": 3260000,
+    "socios": 2200,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "general-mitre-sarandi-1965",
+    "band": 1,
+    "percentileWorld": 78.5,
+    "currency": "ars-mn",
+    "manager": "pedro-pablo-crespo-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "rodolfo-anselmo-nieva-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "general-mitre-sarandi-1965-ground",
+    "capacity": 54500,
+    "floodlights": true,
+    "balance": 10963000,
+    "wageBill": 41111000,
+    "socios": 54800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "general-san-martin-avellaneda-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "bernardo-caruso-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ruben-dario-funes-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "general-san-martin-avellaneda-1965-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 840000,
+    "wageBill": 3149000,
+    "socios": 2100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "ituzaingo-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "hugo-armando-campos-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "julio-leiva-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "ituzaingo-1965-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 848000,
+    "wageBill": 3181000,
+    "socios": 2100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "juventud-de-bernal-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "bartolome-sosa-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "enrique-giordano-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "juventud-de-bernal-1965-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 742000,
+    "wageBill": 2783000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "juventud-unida-san-miguel-1965",
+    "band": 4,
+    "percentileWorld": 20.3,
+    "currency": "ars-mn",
+    "manager": "raul-quiroga-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "roque-antonio-ferrari-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "juventud-unida-san-miguel-1965-ground",
+    "capacity": 7000,
+    "floodlights": false,
+    "balance": 829000,
+    "wageBill": 3107000,
+    "socios": 2100,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "la-paternal-1965",
+    "band": 4,
+    "percentileWorld": 17.7,
+    "currency": "ars-mn",
+    "manager": "delfor-bianchi-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "bernardo-cardozo-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "la-paternal-1965-ground",
+    "capacity": 5000,
+    "floodlights": false,
+    "balance": 779000,
+    "wageBill": 2920000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "luz-y-fuerza-villa-udaondo-1965",
+    "band": 3,
+    "percentileWorld": 25.3,
+    "currency": "ars-mn",
+    "manager": "rodolfo-anselmo-caceres-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "anibal-ernesto-fontana-1911",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "luz-y-fuerza-villa-udaondo-1965-ground",
+    "capacity": 16500,
+    "floodlights": false,
+    "balance": 2638000,
+    "wageBill": 9497000,
+    "socios": 8400,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "macabi-buenos-aires-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "faustino-soria-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ruben-fontana-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "macabi-buenos-aires-1965-ground",
+    "capacity": 5500,
+    "floodlights": false,
+    "balance": 790000,
+    "wageBill": 2964000,
+    "socios": 2000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "pirana-buenos-aires-1965",
+    "band": 3,
+    "percentileWorld": 44.3,
+    "currency": "ars-mn",
+    "manager": "amadeo-soler-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "enrique-daniel-vidal-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "pirana-buenos-aires-1965-ground",
+    "capacity": 16000,
+    "floodlights": true,
+    "balance": 2345000,
+    "wageBill": 8440000,
+    "socios": 7500,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-tristan-suarez",
+    "band": 4,
+    "percentileWorld": 19.0,
+    "currency": "ars-mn",
+    "manager": "gregorio-rizzo-1907",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "ramiro-rivero-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-tristan-suarez-ground",
+    "capacity": 6000,
+    "floodlights": false,
+    "balance": 727000,
+    "wageBill": 2728000,
+    "socios": 1800,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "victoriano-arenas-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "miguel-angel-kaufmann-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "juan-perez-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "victoriano-arenas-1965-ground",
+    "capacity": 5500,
+    "floodlights": false,
+    "balance": 763000,
+    "wageBill": 2860000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "club-atletico-defensores-unidos",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "jose-fogel-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "juan-chiesa-1900",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "club-atletico-defensores-unidos-ground",
+    "capacity": 6500,
+    "floodlights": false,
+    "balance": 812000,
+    "wageBill": 3047000,
+    "socios": 2000,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  },
+  {
+    "club": "pilar-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "juan-pizarro-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "president": "celestino-arrieta-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "ground": "pilar-1965-ground",
+    "capacity": 5000,
+    "floodlights": false,
+    "balance": 764000,
+    "wageBill": 2865000,
+    "socios": 1900,
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+  }
+]

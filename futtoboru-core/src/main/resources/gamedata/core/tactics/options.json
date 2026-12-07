@@ -191,6 +191,97 @@
               "offsideLineNoise": 0.1
             }
           }
+        },
+        {
+          "id": "fourTwoFour",
+          "labelKey": "tac_step_shape_fourtwofour",
+          "doesKey": "tac_does_shape_fourtwofour",
+          "counterKey": "tac_counter_shape_fourtwofour",
+          "source": {
+            "tag": "M",
+            "ref": "The 4-2-4, brought to world notice by Brazil at the 1958 World Cup (https://en.wikipedia.org/wiki/Formation_(association_football)#4%E2%80%932%E2%80%934); English clubs took it up from about 1958-59 (verify, RP-40)"
+          },
+          "shape": "FOUR_TWO_FOUR",
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fourtwofour",
+          "note": "TAC65-03: placeholder gate and multipliers (D30) until RP-40. Four up: more attack, a thin middle concedes a little more. ECS anchors come with TAC65-05 (no knob here).",
+          "instant": {
+            "attack": 1.04,
+            "defence": 0.98,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "fourThreeThree",
+          "labelKey": "tac_step_shape_fourthreethree",
+          "doesKey": "tac_does_shape_fourthreethree",
+          "counterKey": "tac_counter_shape_fourthreethree",
+          "source": {
+            "tag": "M",
+            "ref": "The 4-3-3, a winger of the 4-2-4 dropped into midfield (Brazil 1962; https://en.wikipedia.org/wiki/Formation_(association_football)#4%E2%80%933%E2%80%933); gate 1958 placeholder (verify, RP-40)"
+          },
+          "shape": "FOUR_THREE_THREE",
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fourthreethree",
+          "note": "TAC65-03: placeholder gate and multipliers (D30) until RP-40. A balanced shape: a touch more attack and a touch more cover. ECS anchors come with TAC65-05 (no knob here).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.02,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "fourFourTwo",
+          "labelKey": "tac_step_shape_fourfourtwo",
+          "doesKey": "tac_does_shape_fourfourtwo",
+          "counterKey": "tac_counter_shape_fourfourtwo",
+          "source": {
+            "tag": "M",
+            "ref": "Alf Ramsey's wingless 4-4-2, England's World Cup winners of 1966 (https://en.wikipedia.org/wiki/Formation_(association_football)#4%E2%80%934%E2%80%932); clubs from 1966-67 (verify, RP-40)"
+          },
+          "shape": "FOUR_FOUR_TWO",
+          "fromSeason": 1966,
+          "gateKey": "tac_why_fourfourtwo",
+          "note": "TAC65-03: placeholder gate and multipliers (D30) until RP-40. Four across the middle: harder to break down, fewer men up. ECS anchors come with TAC65-05 (no knob here).",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.04,
+            "variance": -0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "catenaccio",
+          "labelKey": "tac_step_shape_catenaccio",
+          "doesKey": "tac_does_shape_catenaccio",
+          "counterKey": "tac_counter_shape_catenaccio",
+          "source": {
+            "tag": "M",
+            "ref": "Catenaccio, the sweeper system of Nereo Rocco and Helenio Herrera's Inter (early 1960s; https://en.wikipedia.org/wiki/Catenaccio); Italy from 1960, elsewhere 1967 placeholder (verify, RP-40)"
+          },
+          "shape": "CATENACCIO",
+          "fromSeason": 1967,
+          "countryFrom": {
+            "italy": 1960
+          },
+          "gateKey": "tac_why_catenaccio",
+          "note": "TAC65-03: placeholder gates and multipliers (D30) until RP-40. The bolt: a sweeper behind four, much harder to score against, few goals of its own. ECS libero and markers come with TAC65-06 (no knob here).",
+          "instant": {
+            "attack": 0.95,
+            "defence": 1.06,
+            "variance": -0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
         }
       ]
     },
@@ -781,6 +872,54 @@
               "lineBiasM": 10,
               "offsideLineNoise": 0.15
             }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fullBacks",
+      "group": "defence",
+      "labelKey": "tac_set_fullbacks",
+      "default": "stay",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "stay",
+          "labelKey": "tac_step_fullbacks_stay",
+          "doesKey": "tac_does_fullbacks_stay",
+          "counterKey": "tac_counter_fullbacks_stay",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "overlap",
+          "labelKey": "tac_step_fullbacks_overlap",
+          "doesKey": "tac_does_fullbacks_overlap",
+          "counterKey": "tac_counter_fullbacks_overlap",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_overlap",
+          "note": "TAC65-11: placeholder (D30) until RP-40. The full-backs run past the wide man to cross: a little more attack, a little more space behind. Instant multipliers only: the ECS full-back duty comes with TAC65-05 (no knob here yet).",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.98,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
           }
         }
       ]
@@ -1440,6 +1579,28 @@
       "source": {
         "tag": "H",
         "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "overlapStretchesFourFourTwo",
+      "side": "fullBacks:overlap",
+      "opponent": "shape:fourFourTwo",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
+      }
+    },
+    {
+      "id": "overlapStretchesFourThreeThree",
+      "side": "fullBacks:overlap",
+      "opponent": "shape:fourThreeThree",
+      "attack": 1.01,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
       }
     }
   ]

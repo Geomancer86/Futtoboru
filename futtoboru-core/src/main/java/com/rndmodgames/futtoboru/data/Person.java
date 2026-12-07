@@ -110,6 +110,12 @@ public class Person implements Serializable {
     private String homeLanguage;
     private String birthArea;
     private String parentsOrigin;
+    /**
+     * RG-5 (D75, REGENS.md §4.6): the regen profile he takes after ({@code A:<data id>} or {@code B:<key>}, the source
+     * letter first); null for every man who is not a regen. Hidden: never shown before the press names the likeness
+     * (RG-8). Optional, no save bump.
+     */
+    private String regenOf;
 
     /** R-09: how he judges a footballer (staff, the secretary), null for a man who has never been asked to judge */
     private StaffJudgement judgement;
@@ -464,6 +470,15 @@ public class Person implements Serializable {
     }
 
     /** @return the country data id his parents came from when not his own, else null */
+    /** RG-5: the regen profile id he takes after, or null */
+    public String getRegenOf() {
+        return regenOf;
+    }
+
+    public void setRegenOf(String regenOf) {
+        this.regenOf = regenOf;
+    }
+
     public String getParentsOrigin() {
         return parentsOrigin;
     }

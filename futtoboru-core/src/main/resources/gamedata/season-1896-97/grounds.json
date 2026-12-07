@@ -17,7 +17,18 @@
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ],
     "notes": "R-60: opening date, capacity and rent not given; the Fellows Park page says the club moved from West Bromwich Road in 1896, the Walsall page says both 'the start of the 1895 season' and 'from 1896 until 1990': the year is unresolved (R-55 staged Walsall at the Chuckery in 1894-95). Last League game 1 May 1990, 1-1 v Rotherham United; record 25,453 v Newcastle United, 29 August 1961. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "northolme",

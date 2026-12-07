@@ -203,7 +203,7 @@ def _plan_renames(staged: dict, ids: list, taken: set) -> dict:
 
 def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bool = False,
                    fresh: bool = True, generate: bool = True,
-                   squad_target: int | None = None) -> Result:
+                   squad_target: int | None = None, strength: dict | None = None) -> Result:
     """Build the copy at `out` (a gamedata folder holding core/), assign ids on it, validate it.
     `fresh=False` (chained runs) promotes into the copy a previous season already built, copying nothing from `root`."""
     res = Result()
@@ -300,7 +300,7 @@ def promote_season(season: str, staging: Path, root: Path, out: Path, strict: bo
 
     if generate:
         _generate(core, season, {mapping.get(r, r) for r in res.added["person"]}, res, squad_target,
-                  shipped=shipped_fillers(root, season))
+                  shipped=shipped_fillers(root, season), strength=strength)
         _generate_capacity(core, staging, season, res)
     res.numbered = len(assign_ids.assign(out, write=True, strict=False))
     before = season_rules.STRICT_SQUAD_DUPLICATES
@@ -359,7 +359,7 @@ def shipped_fillers(root: Path, season: str) -> dict[str, list[dict]]:
 
 
 def _generate(core: Path, season: str, added: set, res: Result, squad_target: int = gen_fill.MEN_TARGET,
-              shipped: dict | None = None) -> None:
+              shipped: dict | None = None, strength: dict | None = None) -> None:
     """GATE-GEN (D65): label-and-fill the promoted season. A man added by this promotion without an exact birth gets a
     generated one (`generated: true`), a squad man without a rating gets a generated rating, and a squad with fewer than
     `squad_target` men (pack.json `squadTarget`, default 11) is topped up with generated men (fill_squad's name pool). Sourced values are never overwritten.
@@ -395,7 +395,7 @@ def _generate(core: Path, season: str, added: set, res: Result, squad_target: in
         crec = clubs.get(sq.get("club")) or {}
         country = crec.get("country", "england")
         try:
-            firsts, lasts = fill_squad.name_pool(country) if need else ([], [])
+            firsts, lasts = fill_squad.name_pool(country, int(season[:4])) if need else ([], [])
         except SystemExit:
             need = 0
         reuse = [p for p in shipped.get(sq.get("club"), []) if p["id"] not in (sq.get("players") or [])][:need]
@@ -441,7 +441,7 @@ def _generate(core: Path, season: str, added: set, res: Result, squad_target: in
         ratings = sq.setdefault("ratings", {})
         for pid in sq.get("players") or []:
             if pid not in ratings:
-                ratings[pid] = gen_fill.rating_for(pid, season)
+                ratings[pid] = gen_fill.rating_for(pid, season, (strength or {}).get(sq.get('club')))
                 res.generated["ratings"] += 1
     _write(core / "people.json", people)
     _write(sq_path, squads)
@@ -498,12 +498,12 @@ def render(season: str, res: Result, out: Path) -> list[str]:
 
 
 def run(season: str, staging: Path, root: Path, out: Path, strict: bool = False, generate: bool = True,
-        squad_target: int | None = None) -> int:
+        squad_target: int | None = None, strength: dict | None = None) -> int:
     """`season` may be one season or a comma list (`1889-90,1890-91,1892-93`): chained in order on ONE copy."""
     seasons = [x.strip() for x in season.split(",") if x.strip()]
     bad = 0
     for i, s in enumerate(seasons):
-        res = promote_season(s, staging, root, out, strict, fresh=(i == 0), generate=generate, squad_target=squad_target)
+        res = promote_season(s, staging, root, out, strict, fresh=(i == 0), generate=generate, squad_target=squad_target, strength=strength)
         print("\n".join(render(s, res, out)))
         bad |= 1 if res.blockers or res.errors else 0
     if (out / "core" / "clubs.json").exists():
@@ -521,8 +521,10 @@ def main(argv=None) -> int:
     ap.add_argument("--strict", action="store_true", help="STRICT_SQUAD_DUPLICATES on for the validation")
     ap.add_argument("--squad-target", type=int, default=None, help="men per squad (default: pack.json squadTarget of the shipped pack, else 11)")
     ap.add_argument("--no-generate", action="store_true", help="skip the D65 generated fill (births, ratings, 11 men)")
+    ap.add_argument("--strength", type=Path, default=None, help="club_strength json: generated men are banded by club percentile (START65-02)")
     a = ap.parse_args(argv)
-    return run(a.season, a.staging, a.root, a.out, a.strict, not a.no_generate, a.squad_target)
+    return run(a.season, a.staging, a.root, a.out, a.strict, not a.no_generate, a.squad_target,
+               gen_fill.load_strength(a.strength) if a.strength else None)
 
 
 if __name__ == "__main__":

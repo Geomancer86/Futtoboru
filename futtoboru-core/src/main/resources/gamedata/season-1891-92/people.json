@@ -3101,5 +3101,29 @@
       "https://londonhearts.com/scores/games/189108181.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+  },
+  {
+    "id": "john-mccabe-1865",
+    "firstName": "John",
+    "lastName": "McCabe",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189112191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (broxburn-shamrock, 1891-92); full name as printed, no birth source found (1865 placeholder)."
+  },
+  {
+    "id": "james-mccabe-1865",
+    "firstName": "James",
+    "lastName": "McCabe",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/189112191.html"
+    ],
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (broxburn-shamrock, 1891-92); full name as printed, no birth source found (1865 placeholder)."
   }
 ]

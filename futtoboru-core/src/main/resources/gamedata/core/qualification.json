@@ -55,5 +55,289 @@
     ],
     "confidence": "placeholder",
     "notes": "C2-13: from 1927-28 the FA Cup's exemptions come by division (competitions.json structure, exemptRound by level); the graph names the holders the structure exempts."
+  },
+  {
+    "to": "football-league-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "round": "2",
+        "notes": "the First Division's last table: a bye to round 2"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 2,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "round": "2",
+        "notes": "the Second Division's last table (its relegated clubs too): a bye to round 2"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 3,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "round": "2",
+        "notes": "the Third Division's first ten of last season: a bye to round 2"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 3,
+        "places": [
+          11
+        ],
+        "fill": true,
+        "notes": "the Third Division's 11th-24th: round 1"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 4,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the whole Fourth Division: round 1"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18a (formats_C2-18R): League clubs only (closed), ranked by last season's tables: 1st-54th a bye to round 2, 55th-92nd in round 1; opt-in decliners leave (competitions.json structure optIn). A club elected to the League this summer is not in a last table and stays out (placeholder, D30)."
+  },
+  {
+    "to": "fa-charity-shield",
+    "from": "1965-66",
+    "closed": true,
+    "count": 2,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "england-fl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "notes": "the League champions"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "fa-cup",
+        "notes": "the FA Cup winners"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "RUNNER_UP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18a: champions v cup winners (1965: Manchester United v Liverpool). A double winner's opponent is the cup's runner-up (placeholder, D30: 1961 Tottenham played an FA XI)."
+  },
+  {
+    "to": "scottish-league-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "scotland-sl",
+        "level": 1,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the First Division's clubs"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "pyramid": "scotland-sl",
+        "level": 2,
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "the Second Division's clubs"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "C2-18b: Scottish League clubs only (closed), every club of both divisions (37 in 1965-66)."
+  },
+  {
+    "to": "european-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1964-65: Internazionale), entered on top of their country's champion slot"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "football-league",
+        "fallback": "NONE",
+        "notes": "the First Division champions of the feeding season (1964-65: Manchester United); a champion already in as holders leaves the slot empty, it is not passed down the table"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "scottish-league",
+        "fallback": "NONE",
+        "notes": "the Scottish Division One champions (1964-65: Kilmarnock)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Football_League",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): the holders and one champion per association, read in the feeding season (ContinentalSeasonKeys: England and Scotland 1964-65 into UEFA 1965-66). Only the leagues the game holds as competitions are listed; the other UEFA champions join with their leagues (WORLD_1965 / CONT-02). Highest UEFA cup: a club here is out of the Cup Winners' Cup and the Fairs Cup (their excludeIfIn)."
+  },
+  {
+    "to": "cup-winners-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders (1964-65: West Ham United)"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "fa-cup",
+        "fallback": "RUNNER_UP",
+        "notes": "the FA Cup winners (1965: Liverpool); a winner already in the European Cup (a double) or in as holders passes the slot to the beaten finalist"
+      },
+      {
+        "source": "CUP_WINNER",
+        "competition": "scottish-cup",
+        "fallback": "RUNNER_UP",
+        "notes": "the Scottish Cup winners (1965: Celtic), same fallback"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "confidence": "medium",
+    "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): the holders and each association's cup winner; the one-UEFA-cup rule (EC > CWC > Fairs) is `excludeIfIn` (ContinentalEntry resolves the European Cup first). The runner-up fallback when the winner did the double is the design's reading (verify the 1965-66 regulation, CONT-R1). The Fairs Cup's invitation edges come with CONT-06."
+  },
+  {
+    "to": "fairs-cup",
+    "from": "1965-66",
+    "closed": true,
+    "edges": [
+      {
+        "source": "INVITATION",
+        "competition": "football-league",
+        "count": 3,
+        "cities": [
+          {"id": "london", "name": "London", "clubs": ["chelsea", "tottenham-hotspur", "west-ham-united", "royal-arsenal", "fulham"]},
+          {"id": "leeds", "name": "Leeds", "clubs": ["leeds-united"]},
+          {"id": "liverpool", "name": "Liverpool", "clubs": ["everton", "liverpool"]},
+          {"id": "manchester", "name": "Manchester", "clubs": ["newton-heath", "ardwick"]},
+          {"id": "birmingham", "name": "Birmingham", "clubs": ["small-heath", "aston-villa"]},
+          {"id": "sheffield", "name": "Sheffield", "clubs": ["sheffield-wednesday", "sheffield-united"]},
+          {"id": "newcastle", "name": "Newcastle", "clubs": ["newcastle-united"]}
+        ],
+        "notes": "England's Fairs cities, one club each: the best-placed First Division club of the feeding season (1964-65) not in the European Cup or the Cup Winners' Cup. From the staged 1964-65 table: Leeds United, Chelsea, Everton (Manchester United are in the European Cup, Liverpool in the Cup Winners' Cup)"
+      },
+      {
+        "source": "INVITATION",
+        "competition": "scottish-league",
+        "count": 3,
+        "cities": [
+          {"id": "edinburgh", "name": "Edinburgh", "clubs": ["heart-of-midlothian", "hibernian"]},
+          {"id": "glasgow", "name": "Glasgow", "clubs": ["rangers", "celtic", "partick-thistle", "clyde", "third-lanark"]},
+          {"id": "dundee", "name": "Dundee", "clubs": ["dundee", "dundee-united"]},
+          {"id": "aberdeen", "name": "Aberdeen", "clubs": ["aberdeen"]},
+          {"id": "dunfermline", "name": "Dunfermline", "clubs": ["dunfermline-athletic"]}
+        ],
+        "notes": "Scotland's Fairs cities, same rule. From the staged 1964-65 table: Hearts, Dunfermline Athletic, Rangers (Kilmarnock are in the European Cup, Celtic in the Cup Winners' Cup; Hibernian are Edinburgh's second club)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup",
+      "cup-winners-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+    ],
+    "confidence": "placeholder",
+    "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, Q6): the Fairs Cup's entry is by invitation to trade-fair cities, one club per city; in a game world the city's best-placed league club takes it, after the European Cup and Cup Winners' Cup entrants (last in the excludeIfIn order EC > CWC > Fairs). The city lists, their clubs and the three places per association are placeholders (D30): the printed 1965-66 British entrants are not staged yet (R-180 skipped the British ties) and may not follow the strict one-club-per-city reading; verify against CONT-R1. Clubs carry no town yet (places.json), so each city lists its clubs."
+  },
+  {
+    "to": "mitropa-cup",
+    "from": "1955",
+    "closed": true,
+    "edges": [
+      {"source": "REGIONAL", "country": "austria", "count": 2},
+      {"source": "REGIONAL", "country": "hungary", "count": 2},
+      {"source": "REGIONAL", "country": "czechoslovakia", "count": 2},
+      {"source": "REGIONAL", "country": "yugoslavia", "count": 2}
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mitropa_Cup"
+    ],
+    "confidence": "placeholder",
+    "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, 5): the Mitropa Cup's member countries enter fixed national slots, the top clubs of each country's top flight (an AI-only cup: no British country is a member). Slots and members are placeholders (D30) until the post-war editions are researched (Italy's later return, the slot counts per year)."
   }
 ]

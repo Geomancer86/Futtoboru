@@ -6,8 +6,12 @@ Seeded and deterministic (same season and man give the same value); a sourced va
 """
 from __future__ import annotations
 
+import argparse
+import json
 import random
 import re
+import sys
+from pathlib import Path
 
 GENERATED = "generated"
 RATING_SOURCE = "generated D65: placeholder band (RAT-02)"
@@ -42,10 +46,45 @@ def birth_for(p: dict, season: str):
     return f"{year:04d}-{month:02d}-{day:02d}"
 
 
-def rating_for(pid: str, season: str) -> dict:
-    """A generated rating (band 2-3, the tier the game gives an unrated League man)."""
-    rng = random.Random(f"gen_rating|{pid}|{season}")
-    return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
+# --- START65-02 (RP-15): rating band from the club's strength percentile --------------------------------------------
+BAND_JITTER = 0.10  # a man sits within +-0.10 R of his club's band (seeded), so an XI is a spread, not a flat line
+BAND_SOURCE = "generated START65-02: banded by club strength percentile (RP-14)"
+
+
+def load_strength(path) -> dict:
+    """{club id: percentile 0..1} from a club_strength json (`percentile_world`, the cross-country scale)."""
+    return strength_map(json.loads(Path(path).read_text(encoding="utf-8")))
+
+
+def strength_map(doc: dict, key: str = "percentile_world") -> dict:
+    return {c["club"]: max(0.0, min(1.0, float(c[key]) / 100.0)) for c in doc.get("clubs", [])
+            if isinstance(c, dict) and c.get("club") and isinstance(c.get(key), (int, float))}
+
+
+def band_r(pid: str, season: str, percentile: float) -> float:
+    """A generated man's R (0-1): his club's percentile plus a seeded +-BAND_JITTER, clamped. Monotone in percentile
+    for one man (same seed), deterministic."""
+    rng = random.Random(f"gen_band|{pid}|{season}")
+    return max(0.0, min(1.0, percentile + rng.uniform(-BAND_JITTER, BAND_JITTER)))
+
+
+def key_centre(r: float) -> float:
+    """The key-attribute centre of an R (RATINGS_FROM_EVIDENCE 3.3): 9 + 10 R."""
+    return 9 + 10 * r
+
+
+def tier_of(r: float) -> int:
+    """RAT-02 tier 1-5 shown for an R: 1 + floor(4.999 R)."""
+    return 1 + int(4.999 * r)
+
+
+def rating_for(pid: str, season: str, percentile: float | None = None) -> dict:
+    """A generated rating. Without a percentile: band 2-3, the tier the game gives an unrated League man (unchanged).
+    With one (START65-02): the tier of the banded R, so a strong club's generated man is better than a weak club's."""
+    if percentile is None:
+        rng = random.Random(f"gen_rating|{pid}|{season}")
+        return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
+    return {"tier": tier_of(band_r(pid, season, percentile)), "roles": [], "source": BAND_SOURCE}
 
 
 def squad_target(manifest: dict | None) -> int:
@@ -187,3 +226,32 @@ def generated_ground(club: str, name: str, sources: list) -> dict:
 def ground_note(from_season: str, season: str = "") -> str:
     back = " (carried back: no earlier ground printed)" if season and from_season > season else ""
     return f"{GROUND_NOTE} from {from_season}{back}; replace when research finds the ground for this season."
+
+
+# --- CLI: preview the banded fill of a strength file -------------------------------------------------------------
+def band_report(strength: dict, season: str, men: int = MEN_TARGET) -> dict:
+    """{club: mean key centre of a generated XI of `men`}, for the preview and the tests."""
+    return {c: sum(key_centre(band_r(f"{c}-g{i}", season, p)) for i in range(1, men + 1)) / men
+            for c, p in strength.items()}
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="START65-02: preview the generated XI band of every club in a strength file")
+    ap.add_argument("--strength", type=Path, required=True, help="proposed/club_strength_<season>.json (RP-14)")
+    ap.add_argument("--season", default="1965-66")
+    ap.add_argument("--men", type=int, default=11)
+    a = ap.parse_args(argv)
+    doc = json.loads(a.strength.read_text(encoding="utf-8"))
+    pct = strength_map(doc)
+    league = {c["club"]: c.get("league") for c in doc.get("clubs", [])}
+    rep = band_report(pct, a.season, a.men)
+    by = {}
+    for c, m in rep.items():
+        by.setdefault(league.get(c), []).append(m)
+    for lg, ms in sorted(by.items(), key=lambda kv: -sum(kv[1]) / len(kv[1])):
+        print(f"{lg}: {len(ms)} clubs, mean generated XI key {sum(ms) / len(ms):.2f}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -21,6 +21,8 @@ futtoboru-core/src/main/resources/gamedata/
                              reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence;
                              SCO-CUP2: a cup that was not played has `suspendedFrom`/`suspendedUntil` (season start
                              years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
+                             C2-18a: `openFrom` (season start year) = the first season the cup engine opens an edition
+                             (League Cup, Charity Shield); `pyramidStage: true` = never (the test matches);
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
@@ -109,7 +111,8 @@ the list above. A pack that would outgrow 10 000 numbers needs a new rule (a sec
   below `next`; an entry without a record must be retired or an old (aliased) id. `assign_ids.py --check` fails when
   a record has no number. Numbers 900 000-999 999 are for objects built at load (copies, random contracts): the start
   world takes 900 000-949 999, the later clubs (founding-day entrants, their grounds and men) 950 000+ so a new
-  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play.
+  start-world record never shifts them (PARITY-IDS); 1 000 000+ for play; inbox letters count on their own from
+  1 000 000 000 000 (POL-03), so writing a letter never shifts a match id.
 
 ## Quality: confidence and sources
 Every person has `confidence`: `unverified` (typed by hand from the cited pages, may have errors; the default),
@@ -424,6 +427,16 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   later round is drawn once the round before is decided, `drawDaysAfterRound` days after its date at the earliest
   (`bracket` = paired by the first draw); round dates as P2-11 (fortnightly Saturdays back from `final`, from
   `properFrom`; extra rounds on `earlyRoundsOn`).
+- **ARG65-06 (optional):** league `breakFrom`/`breakTo` (month-days, inclusive): a winter break on which the league plays no day.
+- **START65-10 (optional):** league `extraDays` (month-days every division plays on, whatever the weekly rhythm:
+  holiday and Easter fixtures, a midweek opening; the other match days spread over the rest) and cup `roundDays`
+  (the proper rounds' own month-days, earliest first, instead of fortnightly Saturdays back from `final`).
+- **START65-11 (optional):** cup `groupDays` (a groups stage's match days), `legPairs` (first leg, second leg, first
+  leg, second leg...: the days of the two-legged rounds' second legs). A `roundDays` date that is not a Saturday is a
+  midweek round: the League keeps only that day free, its replay goes to the next free midweek, and a tie whose club
+  has a League fixture that day moves to the next free midweek (`CupClashes`; the League fixture never moves).
+  **LC65-SF:** `tieDays` = extra first-leg days of a round's ties (a day that is not a `roundDays` entry belongs to the latest round
+  day before it; the round's ties take [round day, extra days...] in bracket order), with its own `legPairs` pair.
 - **Neutral grounds:** the cup rounds (`final`, `semi-final`, `quarter-final`, counted back from the final) played
   at a neutral ground, with the candidate grounds; the game draws one per tie when its clubs are known
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
@@ -471,6 +484,17 @@ and uses them when no entry covers the season; a test pins the shipped values to
 Home Championship match 1888-89 to 1891-92: `date`, `home`/`away` (country ids), `venue`, `competition`. All
 `placeholder`: copied from the staged R-11 records until the staging is promoted (after 15 Dec); no result is kept
 (D17). Saves: `Player.callUpDate`, `callUpMatch`, `callUpActive` are optional fields (no saveVersion bump).
+
+NAT-01 (NATIONAL_SIDES §6, no runtime ids; data only, `NationalData.of(data)` loads them, NAT-02/03 read them): the
+`international_match` spec gains optional `kickOff`, `stage`, `group`, `assemble`/`release` (days), `neutral`, `score`
+(history only, D17); a record without them is the one-day call-up of today. Three new files, all `placeholder` (D30)
+with the design and a Wikipedia page as sources until B-NAT-1 sources them: `internationals/competitions.json`
+(`international_competition`: `kind` round-robin/tournament/knockout, `from`/`until` years, `sides`, `groups`,
+`pointsForWin`, `tieBreaks`), `internationals/selection.json` (`national_selection`: `country`, dated `from`/`until`
+with no overlap per country, `mode` committee/committee-manager/manager/technical-commission, optional `person`,
+`clubMustRelease`, `leagueStops`, `picksAbroad`) and `internationals/sides.json` (`national_side`: one per `country`,
+`tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
+`check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
 
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
@@ -577,6 +601,8 @@ today's-value hover reads the `england` series): `id`, `country`, `currency` (th
 years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
 records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
 
+`core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
@@ -621,6 +647,24 @@ Who founded or carried a club. Two kinds, files `institutions.json` and `club_li
   (founded-by, landlord, patron, absorbed, meeting-place, section-of, works-team-of), `from` / `until` (a year or a date,
   `until` not before `from`), `channels` (ground, members, money, standing, jobs), `strength` 0-3 (a placeholder until
   tuned), `endReason` (lapsed, quarrel, unknown), `confidence`, `sources` (non-empty), `notes`. Refs must resolve.
+
+## Regen archives (RG-11, D75)
+Profiles a regen may take after (REGENS.md §3 source C), never men placed in the world and never in `gamedata/`. One
+file `archive.json` in `<game folder>/mods/data/<archive id>/` (a folder of its own needs no `pack.json`; beside a mod
+pack's files it needs no `files` entry). The folder name is the archive id (lower-case, `author.slug`). Read by
+`engine/regen/RegenArchives`; a career opts in per archive on the New Game World step (world option `regenArchives`),
+and the chosen archives' profiles join the career's pool once at start (saved with it, ids `C:<archive>:<profile id>`).
+- top level: `format` (1; a newer number is refused), `title` (shown on New Game), `source` (free text), `profiles`.
+- profile: `id` (lower-case, unique in the file), `label` (the name the press compares to), `era` (season first year,
+  1850-2100), `country` (country data id), `peakR` (0-1), `shape` (at least 3 attributes, name → value less his mean,
+  within ±20; names as `RegenProfiles.SHAPE_ATTRIBUTES`); optional `birthArea`, `position` (enum name or data id, e.g.
+  `full-back`), `roles` (strings), `peakAge` (15-45), `arc` (early, prime, late; else from `peakAge`), `temperament`,
+  `constitution`, `fame` (0-100), `dataId` (a sourced person: shares his cooldown and is skipped while he plays or when
+  the world holds his own profile). A bad profile is skipped with a warning; the rest load.
+- RG-12: Settings → World "Export this world's archive" writes this schema from a career's retired men
+  (`engine/regen/RegenArchiveExport`, folder `world-<club>-<season>-<seed>`).
+- RG-13: `python tools/data/export_archive.py packs|csv ... --id <archive id>` writes this schema from data packs (a
+  folder or an older release jar) or from another database's CSV table.
 
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |

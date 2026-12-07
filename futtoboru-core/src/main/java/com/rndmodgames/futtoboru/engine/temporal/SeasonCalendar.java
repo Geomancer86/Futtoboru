@@ -181,6 +181,27 @@ public final class SeasonCalendar {
                 : year;
     }
 
+    /**
+     * C2-15 (D73): {@link #playedSeasonOf(LocalDate)} in a country (data id; null or one without a calendar of its
+     * own = England's), whatever the career's calendar: competitions ask this with their own country, so England and
+     * Argentina keep their own seasons in one career.
+     */
+    public static int playedSeasonOf(LocalDate date, String countryDataId) {
+        int year = startYearOf(date, countryDataId);
+        return date.isBefore(CalendarRules.forSeasonOrFirst(year - 1, countryDataId).rolloverDay(year - 1))
+                ? year - 1 : year;
+    }
+
+    /**
+     * C2-15: the data season (a season record's key year) a day belongs to for a country (data id), whatever the
+     * career's calendar: the calendar year for a country whose calendar is inverted (Argentina), else England's
+     * reckoning (a northern record, "1891-92", keys 1891 for Scotland too; PACK-91).
+     */
+    public static int dataSeasonOf(LocalDate date, String countryDataId) {
+        return CalendarRules.forSeasonOrFirst(date.getYear(), countryDataId).isInverted() ? date.getYear()
+                : defaultStartYearOf(date);
+    }
+
     /** The same season with the cup methods on the calendar of one cup competition (data id; null = the first) */
     public SeasonCalendar withCup(String competitionDataId) {
         return new SeasonCalendar(startYear, rules, rules.cup(competitionDataId), country);
@@ -231,6 +252,13 @@ public final class SeasonCalendar {
     /** The proper-round Saturdays, earliest first: two weeks apart, from the final back to the first one in February */
     public List<LocalDate> cupSaturdays() {
         List<LocalDate> dates = new ArrayList<>();
+        if (!cup.roundDays.isEmpty()) { // START65-10: the season names its rounds' days
+            for (MonthDay day : cup.roundDays) {
+                dates.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
+            }
+            Collections.sort(dates);
+            return dates;
+        }
         MonthDay from = cup.properFrom;
         LocalDate first = from.atYear(rules.yearIn(from.getMonth(), startYear));
         for (LocalDate d = cupFinal(); !d.isBefore(first); d = d.minusDays(cup.daysBetweenRounds)) {
@@ -241,6 +269,81 @@ public final class SeasonCalendar {
         }
         Collections.reverse(dates);
         return dates;
+    }
+
+    /** START65-11: the match days of the cup's groups stage (the Scottish League Cup's sections), earliest first */
+    public List<LocalDate> cupGroupDays() {
+        List<LocalDate> out = new ArrayList<>();
+        for (MonthDay day : cup.groupDays) {
+            out.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
+        }
+        Collections.sort(out);
+        return out;
+    }
+
+    /** START65-11: first-leg day to second-leg day of the cup's two-legged rounds (SF and final; supplementary and QF) */
+    public java.util.Map<LocalDate, LocalDate> cupSecondLegs() {
+        java.util.Map<LocalDate, LocalDate> out = new java.util.LinkedHashMap<>();
+        for (int i = 0; i + 1 < cup.legPairs.size(); i += 2) {
+            MonthDay first = cup.legPairs.get(i);
+            MonthDay second = cup.legPairs.get(i + 1);
+            out.put(first.atYear(rules.yearIn(first.getMonth(), startYear)),
+                    second.atYear(rules.yearIn(second.getMonth(), startYear)));
+        }
+        return out;
+    }
+
+    /** START65-11: the second leg's day of a tie whose first leg is on {@code firstLeg}, or null */
+    public LocalDate secondLegOf(LocalDate firstLeg) {
+        return cupSecondLegs().get(firstLeg);
+    }
+
+    /**
+     * LC65-SF: the first-leg days of the ties of the round whose own day is {@code roundDay}, in bracket order: the
+     * round's day, then the extra days of {@code tieDays} that follow it (the second semi-final's 20 Dec). Just the
+     * round's day when the calendar names none.
+     */
+    public List<LocalDate> tieDaysOf(LocalDate roundDay) {
+        List<LocalDate> rounds = cupSaturdays();
+        List<LocalDate> out = new ArrayList<>();
+        out.add(roundDay);
+        for (MonthDay md : cup.tieDays) {
+            LocalDate d = md.atYear(rules.yearIn(md.getMonth(), startYear));
+            if (rounds.contains(d)) {
+                continue;
+            }
+            LocalDate owner = null;
+            for (LocalDate r : rounds) {
+                if (r.isBefore(d)) {
+                    owner = r;
+                }
+            }
+            if (roundDay.equals(owner)) {
+                out.add(d);
+            }
+        }
+        return out;
+    }
+
+    /** LC65-SF: the first-leg day of tie number {@code position} (1-based) of the round on {@code roundDay} */
+    public LocalDate tieDay(LocalDate roundDay, int position) {
+        List<LocalDate> days = tieDaysOf(roundDay);
+        return days.get(Math.floorMod(position - 1, days.size()));
+    }
+
+    /** LC65-SF: every extra tie day of the cup (days of a round's ties other than the round's own day) */
+    public List<LocalDate> extraTieDays() {
+        List<LocalDate> out = new ArrayList<>();
+        for (LocalDate r : cupSaturdays()) {
+            List<LocalDate> days = tieDaysOf(r);
+            out.addAll(days.subList(1, days.size()));
+        }
+        return out;
+    }
+
+    /** START65-11: true when the cup's rounds are dated on days of its own, a round played on a weekday other than Saturday */
+    public boolean midweekRound(LocalDate day) {
+        return (cupSaturdays().contains(day) || extraTieDays().contains(day)) && day.getDayOfWeek() != DayOfWeek.SATURDAY;
     }
 
     /** Midweek dates of the rounds before the proper window, earliest first (Wednesdays, two weeks apart) */
@@ -345,13 +448,26 @@ public final class SeasonCalendar {
             blocked.addAll(c.cupSaturdays());
             blocked.addAll(c.earlyCupWednesdays(c.cup.maxEarlyRounds));
             for (LocalDate saturday : c.cupSaturdays()) {
+                if (saturday.getDayOfWeek() != DayOfWeek.SATURDAY) {
+                    continue; // START65-11: a midweek round keeps its own day (its replays go to the next free midweek)
+                }
                 for (int d = 2; d <= 5; d++) { // Monday to Thursday after the tie
                     blocked.add(saturday.plusDays(d));
                 }
             }
+            blocked.addAll(c.cupGroupDays());
+            blocked.addAll(c.cupSecondLegs().values());
+            blocked.addAll(c.extraTieDays()); // LC65-SF
         }
         for (MonthDay day : rules.noLeagueOn) {
             blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
+        }
+        if (rules.breakFrom != null) { // ARG65-06: the winter break
+            LocalDate from = rules.breakFrom.atYear(rules.yearIn(rules.breakFrom.getMonth(), startYear));
+            LocalDate to = rules.breakTo.atYear(rules.yearIn(rules.breakTo.getMonth(), startYear));
+            for (LocalDate d = from; !d.isAfter(to); d = d.plusDays(1)) {
+                blocked.add(d);
+            }
         }
         return blocked;
     }
@@ -393,12 +509,41 @@ public final class SeasonCalendar {
             }
         }
 
-        // spread evenly, first and last candidate included
+        // START65-10: the days the season names (holiday and Easter fixtures, a midweek opening) are played whatever
+        // the rhythm; the other match days are spread evenly over the remaining candidates
+        List<LocalDate> fixed = new ArrayList<>();
+        for (MonthDay day : rules.leagueExtraDays) {
+            LocalDate d = day.atYear(rules.yearIn(day.getMonth(), startYear));
+            if (!blocked.contains(d) && !d.isAfter(to) && (notBefore == null || !d.isBefore(notBefore))
+                    && fixed.size() < count) {
+                fixed.add(d);
+            }
+        }
+        if (!fixed.isEmpty()) {
+            candidates.removeAll(fixed);
+            List<LocalDate> chosen = new ArrayList<>(fixed);
+            chosen.addAll(spread(candidates, count - fixed.size()));
+            Collections.sort(chosen);
+            List<LocalDateTime> out = new ArrayList<>();
+            for (LocalDate d : chosen) {
+                out.add(d.atTime(KICK_OFF));
+            }
+            return out;
+        }
         List<LocalDateTime> days = new ArrayList<>();
+        for (LocalDate d : spread(candidates, count)) {
+            days.add(d.atTime(KICK_OFF));
+        }
+        return days;
+    }
+
+    /** {@code count} of the (sorted) candidates, spread evenly, first and last included */
+    private static List<LocalDate> spread(List<LocalDate> candidates, int count) {
+        List<LocalDate> days = new ArrayList<>();
         int n = candidates.size();
         for (int i = 0; i < count; i++) {
             int index = count == 1 ? 0 : (int) Math.round((double) i * (n - 1) / (count - 1));
-            days.add(candidates.get(index).atTime(KICK_OFF));
+            days.add(candidates.get(index));
         }
         return days;
     }
@@ -419,9 +564,18 @@ public final class SeasonCalendar {
      * never on or after {@code before} (the next round, may be null) nor before {@code today}.
      */
     public static LocalDateTime replayDate(SaveGame game, Match tie, LocalDate today, LocalDate before) {
+        return replayDate(game, tie, today, before, false);
+    }
+
+    /**
+     * START65-11: as above; a {@code midweek} tie (a League Cup round) is replayed on the next free midweek day: the
+     * same weekday a week later, else the day before or after it, else two weeks on.
+     */
+    public static LocalDateTime replayDate(SaveGame game, Match tie, LocalDate today, LocalDate before,
+            boolean midweek) {
         LocalDate tieDay = tie.getMatchDateTime() != null ? tie.getMatchDateTime().toLocalDate() : today;
         LocalDate base = tieDay.isBefore(today) ? today : tieDay;
-        int[] offsets = { 7, 4, 5, 3, 2, 6 };
+        int[] offsets = midweek ? new int[] { 7, 6, 8, 13, 14, 15 } : new int[] { 7, 4, 5, 3, 2, 6 };
         for (int offset : offsets) {
             LocalDate d = base.plusDays(offset);
             if (before != null && !d.isBefore(before)) {

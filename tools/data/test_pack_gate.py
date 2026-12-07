@@ -433,3 +433,12 @@ def test_not_counted_row_is_void():
     import pack_ready
     r = {"home_goals": "", "away_goals": "", "source": "SRC:x; final phase; both teams forfeited; not counted in the printed table"}
     assert pack_ready._void_row(r) is True
+
+
+def test_main_takes_a_staged_start_season_outside_the_pack_list(tmp_path, capsys):
+    """START65-03: `pack_gate.py 1965-66 --profile T1` is accepted when staging holds that season folder."""
+    staging, core_root = _fixture(tmp_path)
+    _w(staging / "seasons" / "1965-66" / "season.json", {"season": "1965-66", "editions": []})
+    assert "1965-66" in pack_gate.staged_seasons(staging)
+    assert pack_gate.main(["1965-66", "--profile", "T1", "--json", "--staging", str(staging), "--core-root", str(core_root)]) == 0
+    assert json.loads(capsys.readouterr().out)["season"] == "1965-66"

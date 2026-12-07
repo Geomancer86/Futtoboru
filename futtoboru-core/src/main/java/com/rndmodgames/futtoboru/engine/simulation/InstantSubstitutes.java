@@ -43,8 +43,9 @@ import com.rndmodgames.futtoboru.engine.team.TeamSheets;
  *
  * <p>Simplifications (placeholders, D30): every substitution is decided at kick-off from the injuries rolled before
  * it, so a passenger is replaced only when hurt before {@link #PASSENGER_LATEST} (6.4's "later if leading or level"
- * needs the score of the minute); a keeper replaced by an outfield man puts the substitute in goal (out of position
- * cost in {@code TeamStrength}), not the best-handling outfield man.
+ * needs the score of the minute). SUB-05c: a keeper replaced by an outfield man sends the best-handling fit outfield man
+ * of the eleven in goal ({@link #bestHandler}, shared with the ECS engine) and the substitute plays his place
+ * ({@link Substitution#getKeeperId}); with nobody fit, the substitute keeps goal.
  *
  * <p>SUB-04 (D73, 6.3 "Interval"): a passenger hurt in the first half is not replaced at kick-off: what becomes of him
  * is the interval's call ({@link HurtCall#SUBSTITUTE} offered by {@link #atInterval}, the trainer's advice for every
@@ -56,11 +57,11 @@ public final class InstantSubstitutes {
     /** placeholder (D30): most minutes from the injury to the stoppage at which the substitute comes on. */
     static final int STOPPAGE_DELAY_MAX = 2;
     /** 6.4: a passenger is replaced only when hurt before this minute (placeholder, D30). */
-    static final int PASSENGER_LATEST = 70;
+    public static final int PASSENGER_LATEST = 70;
     /** placeholder (D30): under ANY, the first minute of a tactical change for a tired man (6.4: after 60'). */
-    static final int TACTICAL_FROM = 60;
+    public static final int TACTICAL_FROM = 60;
     /** placeholder (D30): the tactical change falls in {@code [TACTICAL_FROM, TACTICAL_FROM + TACTICAL_SPAN)}. */
-    static final int TACTICAL_SPAN = 21;
+    public static final int TACTICAL_SPAN = 21;
 
     /** The rule of a fixture: who may be replaced and how many men may come on. */
     public record Rule(SubstituteReason reason, int max) {
@@ -105,12 +106,18 @@ public final class InstantSubstitutes {
 
     /** The fixture's scoped era read (its date and competition, ER65-01). */
     static Rule rule(MatchFixture fixture) {
-        return rule(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition());
+        return rule(fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null, fixture.competition(),
+                EraRules.countryOf(fixture.home())); // POL-01: a friendly reads the home club's era default
     }
 
     /** SUB-04: the rule of a day for a competition data id (null: a friendly), the scoped era read (ER65-01). */
     public static Rule rule(java.time.LocalDate date, String competition) {
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.at(date, null, competition);
+        return rule(date, competition, null);
+    }
+
+    /** POL-01: as {@link #rule(java.time.LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
+    public static Rule rule(java.time.LocalDate date, String competition, String homeCountry) {
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved r = EraRules.matchAt(date, competition, homeCountry);
         return new Rule(PostwarRules.substituteReason(r), PostwarRules.maxSubstitutes(r));
     }
 
@@ -451,26 +458,112 @@ public final class InstantSubstitutes {
             if (minute >= InstantMatchEngine.FULL_TIME) {
                 continue;
             }
+            // SUB-05c (6.4): an outfield man for the keeper: the best handler of the eleven takes the gloves
+            Long gloves = slot == 0 && on.getPosition() != Position.GOALKEEPER
+                    ? gloves(sheet, squad, out, off, hurt, i.getMinute(), offId)
+                    : null;
             bench.remove(on);
             off.add(offId);
             held += q.foreign(on) ? 1 : 0;
             out.add(new Substitution(club.getId(), minute, offId, on.getId(),
-                    keeperOnly ? Substitution.Reason.KEEPER : Substitution.Reason.INJURY));
+                    keeperOnly ? Substitution.Reason.KEEPER : Substitution.Reason.INJURY, gloves));
         }
         out.sort(Comparator.comparingInt(Substitution::getMinute));
         return out;
     }
 
+    /**
+     * SUB-05c (6.4): the player id of the best-handling fit outfield man of the eleven in place at {@code minute}
+     * ({@code made} so far applied): not the keeper ({@code keeperId}), not already off, not hurt (carried off or a
+     * passenger) by then; slot order on a tie ({@link #bestHandler}); null when there is none.
+     */
+    private static Long gloves(TeamSheet sheet, Map<Long, Player> squad, List<Substitution> made, List<Long> off,
+            List<MatchInjury> hurt, int minute, Long keeperId) {
+        TeamSheet now = sheet;
+        if (!made.isEmpty()) {
+            List<TeamSheet> after = sheetsAfter(sheet, made);
+            now = after.get(after.size() - 1);
+        }
+        List<Double> handling = new ArrayList<>();
+        List<Long> ids = new ArrayList<>();
+        for (int s = 1; s < TeamShape.SLOTS; s++) {
+            Long id = now.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            boolean fit = p != null && !id.equals(keeperId) && !off.contains(id) && !hurtBy(p, hurt, minute);
+            handling.add(fit ? handling(p) : null);
+            ids.add(id);
+        }
+        int best = bestHandler(handling);
+        return best >= 0 ? ids.get(best) : null;
+    }
+
+    /** SUB-05c: true when the man is carried off or a passenger at or before {@code minute}. */
+    private static boolean hurtBy(Player p, List<MatchInjury> hurt, int minute) {
+        Long person = p.getPerson() != null ? p.getPerson().getId() : null;
+        for (MatchInjury i : hurt) {
+            InjuryKind k = i.getKindEnum();
+            if (person != null && person.equals(i.getPersonId()) && k != InjuryKind.KNOCK && i.getMinute() != null
+                    && i.getMinute() <= minute) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * SUB-05c (6.4), shared with the ECS engine: the index of the best handler among {@code handling} (one entry per
+     * place in slot order, null for a man who may not go in goal); the first on a tie; -1 when nobody may.
+     */
+    public static int bestHandler(List<Double> handling) {
+        int best = -1;
+        double top = Double.NEGATIVE_INFINITY;
+        for (int i = 0; i < handling.size(); i++) {
+            Double h = handling.get(i);
+            if (h != null && h > top) {
+                top = h;
+                best = i;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * SUB-05c: a man's handling as the ECS engine reads it (the mean of shot stopping and hand to hand, average where
+     * he has none).
+     */
+    public static double handling(Player p) {
+        return (rating(p.getShotStopping()) + rating(p.getHandToHand())) / 2;
+    }
+
+    private static double rating(Float r) {
+        return r == null || r.isNaN() ? com.rndmodgames.futtoboru.match.ecs.body.AthleteInputs.AVERAGE : r;
+    }
+
     // ------------------------------------------------------------------ SUB-07: tactical substitutes (ANY)
 
     /** SUB-07 placeholder (D30): an outfield man below this condition is "tired" (6.4: a tired man after 60'). */
-    static final double TIRED_BELOW = 70.0;
+    public static final double TIRED_BELOW = 70.0;
     /** SUB-07 placeholder (D30): behind, the extra forward comes on in {@code [BEHIND_FROM, BEHIND_FROM + 10)}. */
-    static final int BEHIND_FROM = 65;
+    public static final int BEHIND_FROM = 65;
     /** SUB-07 placeholder (D30): one goal up, the extra defender comes on in {@code [PROTECT_FROM, PROTECT_FROM + 5)}. */
-    static final int PROTECT_FROM = 80;
-    static final int BEHIND_SPAN = 10;
-    static final int PROTECT_SPAN = 5;
+    public static final int PROTECT_FROM = 80;
+    public static final int BEHIND_SPAN = 10;
+    public static final int PROTECT_SPAN = 5;
+
+    /**
+     * TAC65-10 placeholder (D30, ERA_RULES 6.4 "a booked-in-the-notebook man after 60'"): the chance the referee took a
+     * man's name in a side's first half, read by the instant result under ANY only (on the side's
+     * {@code "booked:home"} / {@code "booked:away"} stream, forked only then).
+     */
+    public static final double BOOKED_CHANCE = 0.3;
+    /** TAC65-10 placeholder (D30): the booked man is taken off in {@code [BOOKED_FROM, BOOKED_FROM + BOOKED_SPAN)}. */
+    public static final int BOOKED_FROM = 60;
+    public static final int BOOKED_SPAN = 21;
+    /**
+     * TAC65-10 placeholder (D30): in the ECS match the referee takes a man's name at this many fouls given against him
+     * (read from the match's event log; no draw).
+     */
+    public static final int NAME_TAKEN_FOULS = 3;
 
     /** SUB-07 (6.4 ANY): what a side's trainer means to do with the substitute, from the score at the change of ends. */
     public enum Plan {
@@ -538,14 +631,28 @@ public final class InstantSubstitutes {
             return subs;
         }
         String stream = "tactic-sub:" + (home ? "home" : "away");
+        // TAC65-10: under ANY, the man whose name was taken in the first half (the AI's change, not an order's)
+        RandomSource booked = order == null ? random.fork("booked:" + (home ? "home" : "away")) : null;
         return tactical(rule, sheet, home ? fixture.home() : fixture.away(),
                 home ? fixture.homeInjuries() : fixture.awayInjuries(), subs, lead, order, quota(fixture, home),
-                () -> random.fork(stream));
+                () -> random.fork(stream), booked);
     }
 
     /** SUB-07: {@link #tactical(MatchFixture, boolean, List, int, Order, RandomSource)} for a rule, sheet and club. */
     public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream) {
+        return tactical(rule, sheet, club, injuries, subs, lead, order, quota, stream, null);
+    }
+
+    /**
+     * TAC65-10: as {@link #tactical(Rule, TeamSheet, Club, List, List, int, Order, Quota, Supplier)}; with no order,
+     * {@code booked} (null: none, the advice's reading) says whether the referee took a man's name in the first half
+     * ({@link #nameTaken}): that man comes off before the trainer's own plan, in
+     * {@code [BOOKED_FROM, BOOKED_FROM + BOOKED_SPAN)}, for a bench man of his line.
+     */
+    public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream,
+            RandomSource booked) {
         List<Substitution> made = subs != null ? subs : List.of();
         if (rule == null || rule.reason() != SubstituteReason.ANY || sheet == null || club == null
                 || made.size() >= rule.max() || (order != null && order.keep())) {
@@ -577,8 +684,15 @@ public final class InstantSubstitutes {
             }
         }
         List<MatchInjury> hurt = injuries != null ? injuries : List.of();
-        Substitution change = order != null ? ordered(sheet, squad, bench, off, made, order, held, q, club)
-                : planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+        Substitution change;
+        if (order != null) {
+            change = ordered(sheet, squad, bench, off, made, order, held, q, club);
+        } else {
+            change = booked != null ? booked(sheet, squad, bench, off, made, hurt, held, q, club, booked) : null;
+            if (change == null) {
+                change = planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+            }
+        }
         if (change == null) {
             return made;
         }
@@ -650,34 +764,99 @@ public final class InstantSubstitutes {
         return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
     }
 
-    /** SUB-07: the first bench man of {@code line}, else the first outfield man, else nobody. */
-    private static Player pickLine(List<Player> bench, Position.Line line) {
-        for (Player p : bench) {
-            if (p.getPosition() != null && p.getPosition().getLine() == line) {
-                return p;
+    /**
+     * TAC65-10 (6.4 ANY, placeholders D30): the player id of the outfield man on the field at the change of ends whose
+     * name the referee took in the first half, null when he took nobody's: one draw against {@link #BOOKED_CHANCE},
+     * then one among the fit outfield men of the sheet still on (not off, not hurt). Draws only on {@code rng}.
+     */
+    public static Long nameTaken(TeamSheet sheet, Map<Long, Player> squad, List<Long> off, List<Substitution> made,
+            List<MatchInjury> hurt, RandomSource rng) {
+        if (rng.nextDouble() >= BOOKED_CHANCE) {
+            return null;
+        }
+        List<Long> men = new ArrayList<>();
+        for (int s = 1; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            if (p != null && !off.contains(id) && !isHurt(p, hurt) && onFieldAtHalf(sheet, made, id)) {
+                men.add(id);
             }
         }
-        return outfield(bench);
+        return men.isEmpty() ? null : men.get(rng.nextInt(men.size()));
+    }
+
+    /** TAC65-10: the booked man's change ({@link #nameTaken}), a bench man of his line, else null. */
+    private static Substitution booked(TeamSheet sheet, Map<Long, Player> squad, List<Player> bench, List<Long> off,
+            List<Substitution> made, List<MatchInjury> hurt, int held, Quota q, Club club, RandomSource rng) {
+        Long id = nameTaken(sheet, squad, off, made, hurt, rng);
+        if (id == null) {
+            return null;
+        }
+        Player man = squad.get(id);
+        Position at = sheet.position(sheet.slotOf(id));
+        Position.Line line = at != null ? at.getLine() : Position.Line.HALF;
+        Player on = pickLine(allowed(bench, man, held, q), line);
+        if (on == null) {
+            return null;
+        }
+        int minute = BOOKED_FROM + rng.nextInt(BOOKED_SPAN);
+        return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
+    }
+
+    /** SUB-07: the first bench man of {@code line}, else the first outfield man, else nobody. */
+    private static Player pickLine(List<Player> bench, Position.Line line) {
+        return at(bench, pickLineIndex(positions(bench), line));
     }
 
     /** SUB-07: the first bench back or half-back, else the first outfield man. */
     private static Player pickBack(List<Player> bench) {
-        for (Player p : bench) {
-            Position.Line l = p.getPosition() != null ? p.getPosition().getLine() : null;
-            if (l == Position.Line.BACK || l == Position.Line.HALF) {
-                return p;
-            }
-        }
-        return outfield(bench);
+        return at(bench, pickBackIndex(positions(bench)));
     }
 
-    private static Player outfield(List<Player> bench) {
-        for (Player p : bench) {
-            if (p.getPosition() != Position.GOALKEEPER) {
-                return p;
+    /**
+     * SUB-05b: {@link #pickLine} on bench positions (the ECS bench has positions, not players): the index of the first
+     * man of {@code line}, else the first outfield man, else -1.
+     */
+    public static int pickLineIndex(List<Position> bench, Position.Line line) {
+        for (int i = 0; i < bench.size(); i++) {
+            Position p = bench.get(i);
+            if (p != null && p.getLine() == line) {
+                return i;
             }
         }
-        return null;
+        return outfieldIndex(bench);
+    }
+
+    /** SUB-05b: {@link #pickBack} on bench positions: the first back or half-back, else the first outfield man, else -1. */
+    public static int pickBackIndex(List<Position> bench) {
+        for (int i = 0; i < bench.size(); i++) {
+            Position.Line l = bench.get(i) != null ? bench.get(i).getLine() : null;
+            if (l == Position.Line.BACK || l == Position.Line.HALF) {
+                return i;
+            }
+        }
+        return outfieldIndex(bench);
+    }
+
+    private static int outfieldIndex(List<Position> bench) {
+        for (int i = 0; i < bench.size(); i++) {
+            if (bench.get(i) != Position.GOALKEEPER) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    private static List<Position> positions(List<Player> bench) {
+        List<Position> out = new ArrayList<>(bench.size());
+        for (Player p : bench) {
+            out.add(p.getPosition());
+        }
+        return out;
+    }
+
+    private static Player at(List<Player> bench, int i) {
+        return i < 0 ? null : bench.get(i);
     }
 
     /**
@@ -782,21 +961,41 @@ public final class InstantSubstitutes {
         if (i.getMinute() == null || i.getPersonId() == null || i.getMinute() >= InstantMatchEngine.FULL_TIME) {
             return false;
         }
-        return k == InjuryKind.CARRIED_OFF || (k == InjuryKind.PASSENGER && i.getMinute() < PASSENGER_LATEST);
+        return replaceable(k == InjuryKind.CARRIED_OFF, k == InjuryKind.PASSENGER, i.getMinute());
+    }
+
+    /**
+     * SUB-05b: the referee's check of 6.2 shared by the instant result and the ECS engine: a man carried off, or a
+     * passenger hurt before {@link #PASSENGER_LATEST} ({@code minute} of the 90); a knock does not count.
+     */
+    public static boolean replaceable(boolean carriedOff, boolean passenger, int minute) {
+        if (minute >= InstantMatchEngine.FULL_TIME) {
+            return false;
+        }
+        return carriedOff || (passenger && minute < PASSENGER_LATEST);
     }
 
     /** The bench man for a slot: a keeper for the keeper's place (required under GOALKEEPER_INJURY when there is one), an outfield man for an outfield place, else the first named. */
     private static Player pick(List<Player> bench, boolean keeperSlot, boolean keeperOnly) {
+        return at(bench, pickIndex(positions(bench), keeperSlot, keeperOnly));
+    }
+
+    /**
+     * SUB-05b: {@link #pick} on bench positions, shared with the ECS engine: the index of the first keeper for the
+     * keeper's place (or under GOALKEEPER_INJURY), of the first outfield man for an outfield place, else 0; -1 for an
+     * empty bench.
+     */
+    public static int pickIndex(List<Position> bench, boolean keeperSlot, boolean keeperOnly) {
         if (bench.isEmpty()) {
-            return null;
+            return -1;
         }
-        for (Player p : bench) {
-            boolean keeper = p.getPosition() == Position.GOALKEEPER;
+        for (int i = 0; i < bench.size(); i++) {
+            boolean keeper = bench.get(i) == Position.GOALKEEPER;
             if (keeper == (keeperSlot || keeperOnly)) {
-                return p;
+                return i;
             }
         }
-        return bench.get(0);
+        return 0;
     }
 
     /** FIX-QUOTA: the bench men who may replace {@code off} within the limit, in bench order (all with no limit). */
@@ -889,9 +1088,24 @@ public final class InstantSubstitutes {
         TeamSheet current = start;
         for (Substitution s : subs) {
             TeamSheet next = current.copy();
+            int keeperAt = -1;
+            if (s.getKeeperId() != null) {
+                for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
+                    if (s.getKeeperId().equals(current.getPlayerId(slot))) {
+                        keeperAt = slot;
+                        break;
+                    }
+                }
+            }
             for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
                 if (s.getOffId().equals(current.getPlayerId(slot))) {
-                    next.setPlayerId(slot, s.getOnId());
+                    if (keeperAt >= 0 && keeperAt != slot) {
+                        // SUB-05c: the outfield man takes the gloves, the substitute plays his place
+                        next.setPlayerId(slot, s.getKeeperId());
+                        next.setPlayerId(keeperAt, s.getOnId());
+                    } else {
+                        next.setPlayerId(slot, s.getOnId());
+                    }
                     break;
                 }
             }

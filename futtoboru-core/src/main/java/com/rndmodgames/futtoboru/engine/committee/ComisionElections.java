@@ -93,7 +93,8 @@ public final class ComisionElections {
     public static LocalDate dateOf(Club club, int year) {
         String country = club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
         Ladder ladder = country != null ? ClubPowers.ladder() : null;
-        Ladder.Election e = ladder != null ? ladder.electionAt(country, LocalDate.of(year, 12, 31)) : null;
+        LocalDate yearEnd = LocalDate.of(year, 12, 31); // SEASON-WINDOW-OK: the rule in force at the year's end
+        Ladder.Election e = ladder != null ? ladder.electionAt(country, yearEnd) : null;
         if (e == null || (year - e.from().getYear()) % e.every() != 0) {
             return null;
         }
@@ -266,7 +267,7 @@ public final class ComisionElections {
     private static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
             boolean urgent) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.JOB);
         m.setMessageType(type);
         m.setPriority(urgent ? MessagePriority.URGENT : MessagePriority.NORMAL);

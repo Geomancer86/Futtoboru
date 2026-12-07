@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.system.data;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.List;
@@ -84,10 +85,11 @@ class ProvenanceTests {
 
     @Test
     void theDataGivesEachMoneyAndEraLine() {
-        // Bank Rate and the overdraft margin are guesses with no source yet: the weaker of the two is shown
+        // ECO-16b: Bank Rate of 1888 is sourced (R-411) but the overdraft margin is still a guess: the weaker is shown
         DataRecord rate = Provenance.bankRate(data, "1888-01-01");
         DataRecord margin = data.get(GameData.FINANCE_RULE, "overdraft-margin");
         assertTrue(rate != null && margin != null);
+        assertNotEquals(t("provenance_guess"), Provenance.line(rate), "the 1888 rate names its source");
         assertEquals(t("provenance_guess"), Provenance.weakest(rate, margin));
         assertEquals(t("provenance_guess"), Provenance.weakest(rate, null), "a missing record is a guess");
         // a sourced era event names its source

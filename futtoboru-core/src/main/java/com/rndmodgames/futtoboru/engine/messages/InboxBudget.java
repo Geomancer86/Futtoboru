@@ -160,7 +160,7 @@ public final class InboxBudget {
             }
         }
         Message digest = new Message();
-        digest.setId(game.getIdAllocator().nextId());
+        digest.setId(game.nextLetterId());
         digest.setCategory(MessageCategory.SYSTEM);
         digest.setMessageType(MSG_DIGEST);
         digest.setPriority(MessagePriority.LOW);
@@ -277,7 +277,7 @@ public final class InboxBudget {
                     : "");
         }
         Message quiet = new Message();
-        quiet.setId(game.getIdAllocator().nextId());
+        quiet.setId(game.nextLetterId());
         quiet.setCategory(MessageCategory.SYSTEM);
         quiet.setMessageType(MSG_QUIET);
         quiet.setPriority(MessagePriority.LOW);

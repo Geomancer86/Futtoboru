@@ -529,6 +529,28 @@
         "https://www.rsssf.org/tablesp/para62.html"
       ],
       "notes": "R-893: 11 clubs, 22 rounds with a bye each (110 rows, RSSSF; dates printed as bracketed lists not assigned; round 18 has two matches printed on Nov 10 and 11, postponed from Oct 6). Olimpia champions; Sol de America 11th. The relegation playoff Sol de America v General Caballero (3-0, 2-2) is not staged (General Caballero is not a participant). Table equals the rows."
+    },
+    {
+      "id": "copa-libertadores-1962",
+      "competition": "copa-libertadores",
+      "name": "1962 Copa Libertadores",
+      "participants": [
+        "cerro-porteno",
+        "curcc",
+        "emelec",
+        "millonarios",
+        "municipal-la-paz",
+        "nacional-uruguay",
+        "racing-club-avellaneda",
+        "santos-futebol-clube",
+        "sporting-cristal",
+        "universidad-catolica"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1962_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa62.html"
+      ],
+      "notes": "RP-14in-c: 10 clubs, 26 match rows in copalibertadores_1962.csv (first-round groups G1-G3 of three clubs each, semi-final groups SF-A/SF-B with the Nacional v Penarol play-off SF-B-PO, final F two legs, play-off F-PO). Santos winners (play-off 3-0 over Penarol). Penarol (curcc) had a bye as holders. Wikipedia and RSSSF agree on every date and score. Attendances are Wikipedia's only, except both print the two final legs and differ (leg 1: RSSSF 55,000, Wikipedia 48,105; leg 2: RSSSF 30,000, Wikipedia 18,000), so both cells are blank; the play-off 60,000 agrees. RSSSF notes the second leg was officially stopped after 51 minutes by incidents, the rest played unofficially (a third Santos goal); the staged score is the printed 2-3. Venues are the city of the ground as Wikipedia names it. Penarol = curcc (same club, name from 1913). The edition id follows the calendar-year rule (copa-libertadores-<year>)."
     }
   ]
 }

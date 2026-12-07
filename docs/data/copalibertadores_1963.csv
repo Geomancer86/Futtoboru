@@ -1,0 +1,21 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+G1,1963-04-24,alianza-lima,millonarios,0,0,,Lima,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G1,1963-05-26,millonarios,alianza-lima,0,1,,Bogota,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G1,1963-06-30,alianza-lima,botafogo-football-club,0,1,,Lima,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G1,1963-07-07,millonarios,botafogo-football-club,0,2,,Bogota,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G1,1963-07-24,botafogo-football-club,alianza-lima,2,1,,Rio de Janeiro,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G1,1963-07-31,botafogo-football-club,millonarios,,,,,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G2,1963-06-09,everest-guayaquil,curcc,0,5,,Guayaquil,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G2,1963-07-07,curcc,everest-guayaquil,9,1,,Montevideo,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G3,1963-04-07,olimpia-asuncion,boca-juniors,1,0,,Asuncion,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G3,1963-04-14,boca-juniors,olimpia-asuncion,5,3,,Buenos Aires,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G3,1963-06-26,boca-juniors,universidad-de-chile,1,0,,Buenos Aires,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G3,1963-07-17,universidad-de-chile,olimpia-asuncion,4,1,,Santiago,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G3,1963-07-24,olimpia-asuncion,universidad-de-chile,2,1,,Asuncion,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+G3,1963-07-31,universidad-de-chile,boca-juniors,2,3,,Santiago,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+SF-A,1963-08-07,curcc,boca-juniors,1,2,,Montevideo,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+SF-A,1963-08-17,boca-juniors,curcc,1,0,,Buenos Aires,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+SF-B,1963-08-22,santos-futebol-clube,botafogo-football-club,1,1,,Sao Paulo,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+SF-B,1963-08-28,botafogo-football-club,santos-futebol-clube,0,4,,Rio de Janeiro,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+F,1963-09-03,santos-futebol-clube,boca-juniors,3,2,,Rio de Janeiro,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html
+F,1963-09-11,boca-juniors,santos-futebol-clube,1,2,50000,Buenos Aires,https://en.wikipedia.org/wiki/1963_Copa_Libertadores;https://www.rsssf.org/sacups/copa63.html

@@ -12,19 +12,19 @@ import com.rndmodgames.futtoboru.match.ecs.StateHash;
  */
 public final class AthleteComponent implements Component, HashedComponent {
 
-    public final Position position;
+    public Position position;
     /** Fresh top speed on firm turf in reference boots, m/s. */
-    public final double topSpeed;
+    public double topSpeed;
     /** Acceleration from standstill, m/s^2; braking is {@link #decel}. */
-    public final double accel, decel;
+    public double accel, decel;
     /** Turn rate standing and at top speed, rad/s; in between it falls with (v/top)^2. */
-    public final double turnStanding, turnAtTop;
+    public double turnStanding, turnAtTop;
     /** 0..1 from the ratings: charges given (strength) and taken (balance = strength + dexterity). */
-    public final double strength01, balance01;
+    public double strength01, balance01;
     /** Short-term capacity (stamina rating) and recovery (endurance rating), ~0.7..1.3. */
-    public final double capacity, recovery;
+    public double capacity, recovery;
     /** Injury multiplier from age, condition and fatigue (ENG-SIDE knock factor), 1 = average. */
-    public final double fragility;
+    public double fragility;
 
     /** Short-term stamina 0..1: sprints use it, walking refills it. */
     public double stamina = 1;
@@ -73,6 +73,28 @@ public final class AthleteComponent implements Component, HashedComponent {
                 0.7 + 0.6 * unit(in.stamina(), p), 0.7 + 0.6 * unit(in.endurance(), p), fragility);
         a.reserve = startReserve(in.condition(), p);
         return a;
+    }
+
+    /**
+     * SUB-05b (D73): this slot's man is replaced by a substitute ({@code fresh}, mapped from his inputs): every limit,
+     * his stamina and reserve and whether he keeps goal are taken in place, so every system's cached reference to this
+     * component sees the new man. The tactic's drain factor stays (it belongs to the side).
+     */
+    public void takeOver(AthleteComponent fresh) {
+        position = fresh.position;
+        topSpeed = fresh.topSpeed;
+        accel = fresh.accel;
+        decel = fresh.decel;
+        turnStanding = fresh.turnStanding;
+        turnAtTop = fresh.turnAtTop;
+        strength01 = fresh.strength01;
+        balance01 = fresh.balance01;
+        capacity = fresh.capacity;
+        recovery = fresh.recovery;
+        fragility = fresh.fragility;
+        stamina = fresh.stamina;
+        reserve = fresh.reserve;
+        keeper = fresh.keeper;
     }
 
     /** B-14: the match reserve at kick-off from his condition (full at or above the fit level). */

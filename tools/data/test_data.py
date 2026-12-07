@@ -281,12 +281,12 @@ def test_every_shipped_squad_player_has_a_position_of_the_2_3_5():
 def test_position_and_dribbling_typos_are_errors(pack):
     def bad(d):
         first = d[0]["players"][0]
-        d[0]["positions"][first] = {"position": "striker", "source": "players-1888-89", "foot": "left"}
+        d[0]["positions"][first] = {"position": "wizard", "source": "players-1888-89", "foot": "left"}
         d[0]["positions"]["someone-else-1860"] = {"position": "goalkeeper", "source": "guess"}
         d[0]["dribbling"] = {first: {"value": 30, "source": ""}}
     edit(pack.joinpath(*SQUADS), bad)
     out = errors(pack)
-    assert "expected one of" in out and "striker" in out
+    assert "expected one of" in out and "wizard" in out
     assert "unknown field `foot`" in out
     assert "guess" in out
     assert "`someone-else-1860` is not a player of this squad" in out

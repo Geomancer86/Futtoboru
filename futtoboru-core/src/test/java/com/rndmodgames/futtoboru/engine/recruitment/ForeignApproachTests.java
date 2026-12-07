@@ -130,6 +130,10 @@ class ForeignApproachTests extends BaseTest {
         Club river = club("River Plate", "argentina");
         Club torino = club("Torino", "italy");
         mine(milan);
+        // LD-12: a 1965 world where Argentina's league holds men (Squads); at Scores nobody is listed (AbroadDetailTests)
+        com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordLeagueDetail(game,
+                com.rndmodgames.futtoboru.system.newgame.DetailPresets.TIERS,
+                java.util.Map.of("argentina", com.rndmodgames.futtoboru.system.newgame.Detail.SQUADS));
         Player soviet = man(dynamo, "soviet-union", 1935);
         for (int i = 0; i < 11; i++) {
             man(dynamo, "soviet-union", 1936 + i % 5);

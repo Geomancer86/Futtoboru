@@ -247,6 +247,7 @@ public final class Registrations {
     public static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
         LocalDate today = now.toLocalDate();
         SquadMoves.daily(game, now); // GD-PACK2: the sourced moves of the start season's squads
+        HistoricalAnchors.daily(game, now); // TRF-16: dated real moves, Historical only
         List<Registration> due = new ArrayList<>();
         for (Registration r : game.getRegistrations()) {
             if (r.isPending() && r.getApproval() != null && !r.getApproval().toLocalDate().isAfter(today)) {

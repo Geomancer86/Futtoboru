@@ -163,7 +163,7 @@ public final class ThirdDivision {
     static TestMatchSeries moves(SaveGame game, League second, CompetitionEdition other, List<League> sections,
             List<CompetitionEdition> tables, LocalDateTime now) {
         TestMatchSeries series = new TestMatchSeries(other.getStartDate() != null ? other.getStartDate().getYear()
-                : SeasonCalendar.startYearOf(now.toLocalDate()));
+                : SeasonCalendar.startYearOf(now.toLocalDate(), Leagues.calendarCountry(second)));
         series.setAutomatic(true);
         List<LeagueStandingRow> bottom = other.getFinalStandings();
         String pyramid = Leagues.pyramidOf(game, second);

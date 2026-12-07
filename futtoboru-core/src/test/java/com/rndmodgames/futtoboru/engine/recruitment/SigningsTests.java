@@ -142,7 +142,9 @@ class SigningsTests extends BaseTest {
         person.setBirthDate(LocalDateTime.of(1864, 3, 1, 0, 0));
         person.setCurrentClubId(club.getId());
         p.setPerson(person);
-        p.setPosition(Position.values()[club.getPlayers().size() % Position.values().length]);
+        p.setPosition(Position.values()[club.getPlayers().size() % (Position.LEFT_WING.ordinal() + 1)]); // the 2-3-5 places
+        // RG-3a: a current game's man has his hidden ceiling (without one the load derives it: FIX-REDDEV)
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, g.getGameDate().toLocalDate());
         club.getPlayers().add(p);
         PlayerContract c = new PlayerContract(p.getId(), club.getId(), ContractType.PROFESSIONAL);
         c.setId(g.getIdAllocator().nextId());
@@ -165,6 +167,7 @@ class SigningsTests extends BaseTest {
         person.setBirthDate(LocalDateTime.of(1866, 1, 1, 0, 0));
         p.setPerson(person);
         p.setPosition(Position.values()[0]);
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignDerived(p, g.getGameDate().toLocalDate()); // RG-3a
         g.getFreeAgents().add(p);
         return p;
     }
@@ -572,6 +575,12 @@ class SigningsTests extends BaseTest {
         run(g, 3, root);
         assertNotNull(p.getRegistrationDue(), "pending at the save");
 
+        // the test world is built by hand: give it what a real career holds (ceilings, a regen pool), so the load,
+        // which back-fills only what an older save lacks, has nothing to add
+        com.rndmodgames.futtoboru.engine.season.Ceiling.backfill(g);
+        if (g.getRegenProfiles() == null) {
+            g.setRegenProfiles(new java.util.ArrayList<>());
+        }
         LocalDateTime at = LocalDateTime.of(2026, 11, 28, 12, 0);
         String text = SaveCodec.encode(g, "R-07", at);
         LoadResult loaded = SaveCodec.decode(text);

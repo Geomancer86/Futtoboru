@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.regen.Regens;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -1153,6 +1154,7 @@ public class ContractManager {
             Summary summary, java.util.Map<Player, Club> releasedBy) {
         int signed = 0;
         Club proposing = null;
+        Regens.Door door = Regens.Door.of(g); // RG-6: the local men may be regens, every club alike
         for (Club club : clubs) {
             if (mine != null && mine.getId() != null && mine.getId().equals(club.getId())) {
                 proposing = club; // BUG-12: the player's club is asked, after the others have signed theirs
@@ -1167,7 +1169,7 @@ public class ContractManager {
                 if (p != null) {
                     removeSame(g.getFreeAgents(), p);
                 } else {
-                    p = localMan(g, club, season, locals++, day);
+                    p = localMan(g, club, season, locals++, day, door, line);
                 }
                 sign(g, club, p, band, season, start, random());
                 signed++;
@@ -1192,22 +1194,69 @@ public class ContractManager {
         if (g == null || club == null || root == null) {
             return 0;
         }
+        return fill(g, club, season, day, root, bandOf(g, club, season).getMinimumSquad()).size();
+    }
+
+    /**
+     * FIX-SCOTREG (D31): a club left under eleven registered men, or without a side it can field in a 2-3-5, between
+     * rollovers (a man lured away, retired, refused his registration, moved by the record) engages local men at once,
+     * up to eleven, by the picks of {@link #fillFoundingClub}: the best free agent of the line it lacks, else a local
+     * man answering its notice, on the club's terms (amateurs when its books are bare, FIX-LINDEBT2). The small Scottish
+     * clubs lost men to England all through the ban and still fielded sides, recruiting in the town. Every club alike,
+     * the player's too (the committee's signing, told in a letter by the caller). Not while the rollover is due (its
+     * engagements ended and the new season's not begun: the rollover fills the squad by the band), and not a hand-built
+     * club without engagements. Seeded by club and day.
+     *
+     * @return the men signed, none when the club has its eleven
+     */
+    public static List<Player> keepEleven(SaveGame g, Club club, LocalDate day, RandomSource root) {
+        if (g == null || club == null || club.getId() == null || day == null || root == null
+                || club.getPlayers() == null || club.getPlayerContracts() == null
+                || club.getPlayerContracts().isEmpty() || hasEleven(club)) {
+            return List.of();
+        }
+        com.rndmodgames.futtoboru.data.SigningProposal pending = g.getProposedSignings();
+        if (pending != null && club.getId().equals(pending.getClub())) {
+            return List.of(); // BUG-12: the committee's own proposal of men waits for the secretary's answer
+        }
+        int season = ContractCalendar.onCareerCalendar(club) && g.getContractsSeason() != null
+                ? g.getContractsSeason() : ContractCalendar.seasonOf(club, day);
+        if (day.isAfter(ContractCalendar.seasonEnd(club, season).toLocalDate())) {
+            return List.of(); // the rollover is due: it fills the squad by the new season's band
+        }
+        return fill(g, club, season, day, root.fork("contracts:eleven:" + club.getId() + ":" + day),
+                MidSeasonRelease.MIN_MEN);
+    }
+
+    /** FIX-SCOTREG: eleven registered men or more, and a 2-3-5 the club can field from them */
+    static boolean hasEleven(Club club) {
+        return club.getPlayers().size() >= MidSeasonRelease.MIN_MEN
+                && PositionAssigner.canFieldTwoThreeFive(club.getPlayers());
+    }
+
+    /** The men a club signs while it has fewer than {@code minimum} or cannot field a 2-3-5 (free agents, else locals) */
+    private static List<Player> fill(SaveGame g, Club club, int season, LocalDate day, RandomSource root, int minimum) {
         ContractBand band = bandOf(g, club, season);
         LocalDateTime start = foundingStart(club, season, day);
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
-        int signed = 0;
+        List<Player> signed = new ArrayList<>();
         int locals = 0;
-        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
+        Regens.Door door = null; // RG-6: made at the first local man (a club of free agents only never looks)
+        for (int guard = 0; guard < MAX_SIGNINGS && (club.getPlayers().size() < minimum
+                || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers())); guard++) {
             Position.Line line = shortLine(club.getPlayers());
             Player p = bestFreeAgent(g, line, club, none, judges);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
             } else {
-                p = localMan(g, club, season, locals++, day, root);
+                if (locals == 0) {
+                    door = Regens.Door.of(g);
+                }
+                p = localMan(g, club, season, locals++, day, root, door, line);
             }
             sign(g, club, p, band, season, start, root);
-            signed++;
+            signed.add(p);
         }
         return signed;
     }
@@ -1282,13 +1331,14 @@ public class ContractManager {
         List<String> lines = new ArrayList<>();
         int locals = 0;
         ClubJudges judges = ClubJudges.of(g, club, random());
+        Regens.Door door = Regens.Door.of(g); // RG-6: the player's club's local men may be regens as the others' (D31)
         for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
             Position.Line line = shortLine(club.getPlayers());
             Player p = bestFreeAgent(g, line, club, releasedBy, judges);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
             } else {
-                p = localMan(g, club, season, locals++, day);
+                p = localMan(g, club, season, locals++, day, door, line);
             }
             sign(g, club, p, band, season, start, random()); // tried on, so the next man fills what is still missing
             men.add(p);
@@ -1503,31 +1553,57 @@ public class ContractManager {
     }
 
     /** A local man answering the club's advertisement: generated, 18-29, of the club's country, no position yet */
-    private Player localMan(SaveGame g, Club club, int season, int n, LocalDate day) {
-        return localMan(g, club, season, n, day, random());
+    private Player localMan(SaveGame g, Club club, int season, int n, LocalDate day, Regens.Door door,
+            Position.Line need) {
+        return localMan(g, club, season, n, day, random(), door, need);
     }
 
-    /** The same local man from the game's root random source (FOUND-DIV3: static, for a founding club). */
-    private static Player localMan(SaveGame g, Club club, int season, int n, LocalDate day, RandomSource root) {
+    /** RG-1b: the middle age of a local man (18-29), whose birth decade picks his names */
+    private static final int LOCAL_MID_AGE = 24;
+    /** the youngest local man and the span of his ages (18-29) */
+    private static final int LOCAL_MIN_AGE = 18;
+    private static final int LOCAL_AGE_SPAN = 12;
+
+    /**
+     * The same local man from the game's root random source (FOUND-DIV3: static, for a founding club). RG-6 (D75,
+     * REGENS.md §4): with a regen door, a local man may be a regen (18-19, after a template of the club's country, one
+     * fitting the line the club lacks likelier); every regen draw is on his {@code "regen"} fork, so a man who is not
+     * one is drawn exactly as before. Every club alike, the player's too (D31).
+     */
+    static Player localMan(SaveGame g, Club club, int season, int n, LocalDate day, RandomSource root,
+            Regens.Door door, Position.Line need) {
         RandomSource rng = root.fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
-        if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
+        if (country == null) {
             country = DatabaseLoader.getInstance().getCountryByDataId("england");
         }
+        Regens.Pick regen = door == null || country == null ? null
+                : door.roll(country.getDataId(), null, need == null ? null : pos -> Regens.onLine(pos, need), season,
+                        LOCAL_MIN_AGE, LOCAL_MIN_AGE + LOCAL_AGE_SPAN - 1, rng);
         Person person = new Person();
         person.setId(g.getIdAllocator().nextId());
-        String[] names = NameGenerator.generateName(country, rng.fork("name"));
+        // RG-1b: the club country's pool for a man of 18-29 (birth decade from the middle of the range; a regen's own)
+        int nameAge = regen != null ? regen.age() : LOCAL_MID_AGE;
+        String[] names = NameGenerator.generateName(country, day.getYear() - nameAge, rng.fork("name"));
+        for (int i = 0; regen != null && i < Regens.NAME_REDRAWS && Regens.sameName(names[0], names[1],
+                regen.template()); i++) {
+            names = NameGenerator.generateName(country, day.getYear() - nameAge, regen.fork().fork("name:" + i));
+        }
         person.setName(names[0]);
         person.setLastname(names[1]);
         person.setCountry(country);
         person.setCurrentCountry(country);
-        person.setBirthDate(day.minusYears(18 + rng.nextInt(12)).minusDays(rng.nextInt(365)).atStartOfDay());
+        int years = LOCAL_MIN_AGE + rng.nextInt(LOCAL_AGE_SPAN);
+        int days = rng.nextInt(365);
+        person.setBirthDate(day.minusYears(regen != null ? regen.age() : years).minusDays(days).atStartOfDay());
         Player player = new Player();
         player.setId(person.getId());
         player.setPerson(person);
         new PlayerAttributeGenerator().generatePlayerAttributes(player, person, day.atStartOfDay(),
                 rng.fork("attributes"));
+        if (regen != null) {
+            Regens.become(player, regen, season, day.getYear()); // the template's shape, position, ceiling, label
+        }
         return player;
     }
 

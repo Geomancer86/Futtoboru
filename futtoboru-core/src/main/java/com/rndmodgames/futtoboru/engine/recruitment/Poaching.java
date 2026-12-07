@@ -27,9 +27,11 @@ import com.rndmodgames.futtoboru.engine.contracts.WageCap;
 import com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -81,6 +83,7 @@ public final class Poaching {
     static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
         resolve(game, now, root);
         CrossBorderFees.daily(game, now); // ECO-10: instalments and delayed payments of fees across moneys
+        OutlawLeagues.daily(game, now.toLocalDate()); // TRF-14: the Pact of Lima amnesty on its day
         LocalDate day = now.toLocalDate();
         if (day.getDayOfWeek() == DayOfWeek.MONDAY) {
             if (season(day)) {
@@ -110,7 +113,8 @@ public final class Poaching {
                 continue; // TRF-06: past its league's transfer deadline the club stops buying for the run-in
             }
             RandomSource rng = root.fork("recruit:poach:ai:" + CandidateSources.clubKey(rival) + ":" + day);
-            if (rng.nextDouble() >= AI_APPROACH_A_WEEK) {
+            boolean dorado = OutlawLeagues.outsideFifa(rival, day); // TRF-14: El Dorado looks more, all year
+            if (rng.nextDouble() >= AI_APPROACH_A_WEEK * OutlawLeagues.approachScale(rival, day)) {
                 continue;
             }
             boolean full = rival.getPlayers().size() >= ContractManager.bandOf(game, rival, poolSeason).getSquadSize();
@@ -129,7 +133,7 @@ public final class Poaching {
             if (others.isEmpty()) {
                 continue;
             }
-            Club browsed = season(day) ? others.get(rng.nextInt(others.size())) : null;
+            Club browsed = season(day) || dorado ? others.get(rng.nextInt(others.size())) : null;
             for (Club own : others) {
                 for (Player p : own.getPlayers()) {
                     if ((own == browsed || OpenToOffers.isOpen(own, p)) && approachable(game, own, p)
@@ -150,7 +154,10 @@ public final class Poaching {
             if (men.isEmpty()) {
                 continue;
             }
-            men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
+            // RG-10 (D31): the talk it has heard about a man, read through its own judges, lifts its interest in him
+            java.util.function.ToDoubleFunction<Player> interest =
+                    com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, rival, judges::ability, root);
+            men.sort(Comparator.comparingDouble((Player p) -> -interest.applyAsDouble(p)).thenComparing(Player::getId));
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
             if (full) {
                 // SQD-03b: a full club replaces a man it lists, and only by one its judges rate better
@@ -236,6 +243,10 @@ public final class Poaching {
             RandomSource root) {
         // ARG-PLAY-3: no fee where either club's body is strictly amateur (no transfer fees under amateurism)
         if (!TransferFees.retainAndTransfer(game, own, day) || !TransferFees.retainAndTransfer(game, rival, day)) {
+            return null;
+        }
+        // TRF-14: a club outside FIFA takes a man from a FIFA body with no clearance, so with no fee (El Dorado)
+        if (OutlawLeagues.noFee(own, rival, day)) {
             return null;
         }
         // TRF-05: a listed man whose appeal was heard goes at the tribunal's fee, no draw
@@ -630,8 +641,12 @@ public final class Poaching {
                     r.setApproval(now);
                     r.setStatus(Registration.APPROVED);
                     game.getRegistrations().add(r);
-                    move(game, own, rival, p, r, now);
                     body = LanguageModLoader.format("poach_left_body", name, rival.getName());
+                    String outlaw = OutlawLeagues.outlawLine(own, rival, today); // TRF-14: read before the move
+                    move(game, own, rival, p, r, now);
+                    if (outlaw != null) {
+                        body += " " + outlaw;
+                    }
                 }
             }
             if (go && a.getFeePence() != null) {
@@ -708,7 +723,8 @@ public final class Poaching {
             return out;
         }
         for (Club club : ContractManager.uniqueClubs(game)) {
-            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)) {
+            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)
+                    || !LeagueDetail.hasMen(game, club)) { // LD-12: a Scores/Names level lists nobody
                 continue;
             }
             for (Player p : club.getPlayers()) {
@@ -724,6 +740,43 @@ public final class Poaching {
         out.sort(Comparator.comparingDouble((AbroadMan m) -> -judges.ability(m.man()))
                 .thenComparing(m -> m.man().getId()));
         return out.size() > limit ? new ArrayList<>(out.subList(0, limit)) : out;
+    }
+
+    /** LD-12: the language key of the Abroad list's line for a league abroad with no men in this world */
+    public static final String ABROAD_NO_MEN = "ld12_abroad_no_men";
+
+    /**
+     * LD-12 (LEAGUE_DETAIL 3.6): why the Abroad list holds nobody from some leagues: one line per league abroad whose
+     * detail holds no men (Scores, Names or Off): the manifest leagues shown as background scores, then the leagues
+     * (else countries) of clubs abroad skipped for their level; in that order, each name once.
+     */
+    public static List<String> abroadNoMen(SaveGame game, Club mine) {
+        java.util.Set<String> where = new java.util.LinkedHashSet<>();
+        if (game == null || mine == null) {
+            return List.of();
+        }
+        for (String id : com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.running(game)) {
+            where.add(LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.entry(id).textKey()));
+        }
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getId() == null || club.getId().equals(mine.getId()) || !TransferGates.crossBorder(club, mine)
+                    || LeagueDetail.hasMen(game, club)) {
+                continue;
+            }
+            com.rndmodgames.futtoboru.data.League league = Leagues.of(game, club);
+            String name = league != null && league.getName() != null ? league.getName()
+                    : club.getCountry() != null && club.getCountry().getCommonName() != null
+                            ? club.getCountry().getCommonName() : club.getName();
+            if (name != null) {
+                where.add(name);
+            }
+        }
+        List<String> out = new ArrayList<>();
+        for (String w : where) {
+            out.add(LanguageModLoader.format(ABROAD_NO_MEN, w));
+        }
+        return out;
     }
 
     /**
@@ -823,6 +876,7 @@ public final class Poaching {
         com.rndmodgames.futtoboru.engine.contracts.EngagementTerm.apply(c, to, p, now.toLocalDate());
         Residency.arrive(p, from, to, now.toLocalDate()); // TRF-12: a move abroad starts his residency clock
         StateFootball.turnedPro(p, to, true, now.toLocalDate()); // TRF-15: a strict amateur paid abroad is lost
+        OutlawLeagues.outlaw(p, from, to, now.toLocalDate()); // TRF-14: an El Dorado move makes him an outlaw
         to.getPlayers().add(p);
         to.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, to);

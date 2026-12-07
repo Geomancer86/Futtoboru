@@ -53,7 +53,12 @@ class ScottishSeasonBotTest extends BaseTest {
     // SCOT-PLAY-2 sync re-pin (was 27d3f122a5b955d0/1387): plain develop 4c7ab8ec5 alone already gives
     // 98c22c79860e94d8/1393 (run in a detached develop worktree): the WS money merges (ECO-06/08/11, FIX-ECORATE) moved
     // England's run before May 1890; SCOT-PLAY-2 leaves it bit-identical (the same digest on this branch)
-    static final String ENGLAND_TO_FOUNDING = "98c22c79860e94d8/1393";
+    // FIX-SCOTREG re-pin (was 98c22c79860e94d8/1393): develop drift first: b47b1705d (TRF-13, FIX-LINDEBT part 1,
+    // ECO-15, FIX-DUES in) gives 90574f6fa5f35f1a/1394 and plain develop 3ea828f49 (FIX-LINDEBT2 in) d166c55e1a4541b8/1397
+    // (run in a detached develop worktree); then FIX-SCOTREG on purpose: every club left under eleven men or without a
+    // 2-3-5 engages local men at once (Signings.keepEleven), which English and Irish clubs short of a keeper or a line do
+    // before May 1890 (Newcastle West End June 1889, Forest August 1889, Oldpark, Glentoran, Milford spring 1890)
+    static final String ENGLAND_TO_FOUNDING = "6fa0e2e83243fabe/1391";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -61,7 +66,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // money merges); on top of it SCOT-PLAY-2 gives 0b7831521354db92/320, on purpose: from 30 April 1890 the Scots are
     // amateur and English AI clubs go north at the amateur rate, paying journeys and Scots' wages, so English clubs'
     // means and squads before the 1890 elections and fixture draw differ (still 320 fixtures)
-    static final String ENGLAND_FIXTURES_1890 = "0b7831521354db92/320";
+    // FIX-SCOTREG re-pin (was 0b7831521354db92/320): plain develop 3ea828f49 gives 807ecd977ff825ee/320 (drift, as
+    // above); FIX-SCOTREG moves it on purpose with England's run before the 1890 elections (same cause)
+    static final String ENGLAND_FIXTURES_1890 = "7e6ceeab2d7cc537/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -71,14 +78,19 @@ class ScottishSeasonBotTest extends BaseTest {
     // under-the-table lever and its verdicts, and England goes north at the amateur rate: shared streams after the
     // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
     // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
-    static final String ENGLAND_TO_1891 = "5ed0bfc4f33d7662/2378";
+    // FIX-SCOTREG (reported only): edce86c55cf31e9c/2390 (plain develop 3ea828f49: 07c7f717c67a8fd3/2385)
+    static final String ENGLAND_TO_1891 = "edce86c55cf31e9c/2390";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
     // ties (33 played, fewer replays)
     // SCOT-PLAY-2 sync re-pin (was cbc0d79509064df8/33): the WS money merges moved the whole run before the founding
     // (see ENGLAND_TO_FOUNDING), so every stream after it draws differently; 36 ties
-    static final String SCOTTISH_CUP_1891 = "ab8081e6d68ae857/36";
+    // FIX-SCOTREG re-pin (was ab8081e6d68ae857/36): the whole run moved before the founding (develop drift plus this
+    // fix, see ENGLAND_TO_FOUNDING; plain develop 3ea828f49 stops at the England asserts, its cup digest not reached),
+    // and Scottish clubs short of a line now engage a local man (Greenock Morton July 1890, Linthouse, Raith Rovers):
+    // 31 ties, 2 replays
+    static final String SCOTTISH_CUP_1891 = "78c6af985972d1aa/31";
 
     @AfterAll
     static void finish() {

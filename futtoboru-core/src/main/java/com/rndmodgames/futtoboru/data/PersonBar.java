@@ -32,6 +32,12 @@ public class PersonBar implements Serializable {
     /** TRF-15 reason: he left a body that lets no man go (state football) without its leave */
     public static final String REASON_DEFECTED = "defected";
 
+    /** TRF-14 kind: an outlaw (he went to a league outside FIFA): no club inside FIFA may engage him */
+    public static final String KIND_OUTLAW = "outlaw";
+
+    /** TRF-14 reason: he went to Colombia's El Dorado league outside FIFA */
+    public static final String REASON_EL_DORADO = "el_dorado";
+
     private String kind;
     private String body;
     /** the day it was laid; null when not known (an old save's bar): in force from the start */

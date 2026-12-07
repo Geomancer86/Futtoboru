@@ -1,0 +1,96 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+G1,1966-02-05,universitario-de-deportes,alianza-lima,2,0,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-05,lara-fc-venezuela,deportivo-italia-caracas,1,1,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-08,lara-fc-venezuela,alianza-lima,2,1,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-09,deportivo-italia-caracas,universitario-de-deportes,2,2,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-10,river-plate-buenos-aires,boca-juniors,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-12,deportivo-italia-caracas,alianza-lima,3,1,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-12,lara-fc-venezuela,universitario-de-deportes,0,0,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-15,lara-fc-venezuela,river-plate-buenos-aires,1,2,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-17,universitario-de-deportes,boca-juniors,2,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-17,deportivo-italia-caracas,river-plate-buenos-aires,0,3,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-19,alianza-lima,boca-juniors,0,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-23,deportivo-italia-caracas,boca-juniors,1,2,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-23,universitario-de-deportes,river-plate-buenos-aires,1,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-25,lara-fc-venezuela,boca-juniors,0,3,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-02-26,alianza-lima,river-plate-buenos-aires,0,2,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-01,alianza-lima,deportivo-italia-caracas,1,2,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-02,river-plate-buenos-aires,universitario-de-deportes,5,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-02,boca-juniors,lara-fc-venezuela,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-04,river-plate-buenos-aires,lara-fc-venezuela,3,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-08,river-plate-buenos-aires,alianza-lima,3,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-08,boca-juniors,deportivo-italia-caracas,5,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-08,universitario-de-deportes,lara-fc-venezuela,1,0,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-10,river-plate-buenos-aires,deportivo-italia-caracas,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-10,boca-juniors,alianza-lima,0,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-13,alianza-lima,lara-fc-venezuela,3,0,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-13,universitario-de-deportes,deportivo-italia-caracas,1,2,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-17,deportivo-italia-caracas,lara-fc-venezuela,1,0,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-18,boca-juniors,universitario-de-deportes,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G1,1966-03-23,alianza-lima,universitario-de-deportes,0,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;both sources print 0-1 with a footnote; RSSSF footnote: finished 1-1 and Universitario declared 1-0 winners because Alianza fielded two ineligible players; the awarded score is staged
+G1,1966-03-24,boca-juniors,river-plate-buenos-aires,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-02-27,olimpia-asuncion,guarani-asuncion,3,3,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-02,universidad-de-chile,universidad-catolica,0,0,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-05,universidad-catolica,guarani-asuncion,2,0,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-05,universidad-de-chile,olimpia-asuncion,1,2,,,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;Wikipedia text read did not print the venue; left blank
+G2,1966-03-08,universidad-de-chile,guarani-asuncion,2,0,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-08,universidad-catolica,olimpia-asuncion,0,0,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-11,guarani-asuncion,universidad-de-chile,1,1,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-11,olimpia-asuncion,universidad-catolica,0,4,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-16,guarani-asuncion,universidad-catolica,3,1,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-16,olimpia-asuncion,universidad-de-chile,2,0,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-20,universidad-catolica,universidad-de-chile,2,2,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2,1966-03-20,guarani-asuncion,olimpia-asuncion,2,0,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G2-PO,1966-03-23,guarani-asuncion,olimpia-asuncion,2,1,,Asunción,"https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;second-place play-off, printed by Wikipedia only (RSSSF text read prints none); winner advanced"
+G3,1966-01-30,emelec,9-de-octubre-futbol-club,2,1,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-01-30,municipal-la-paz,jorge-wilstermann-cochabamba,1,1,,La Paz,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-01-30,nacional-uruguay,curcc,4,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-02,municipal-la-paz,nacional-uruguay,3,2,,La Paz,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-02,jorge-wilstermann-cochabamba,curcc,1,0,,Cochabamba,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-06,9-de-octubre-futbol-club,curcc,1,2,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-06,emelec,nacional-uruguay,0,2,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-09,9-de-octubre-futbol-club,nacional-uruguay,2,3,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-09,emelec,curcc,1,2,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-13,municipal-la-paz,curcc,1,2,,La Paz,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-13,jorge-wilstermann-cochabamba,nacional-uruguay,0,0,,Cochabamba,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-19,emelec,jorge-wilstermann-cochabamba,3,1,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-19,9-de-octubre-futbol-club,municipal-la-paz,3,4,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-24,9-de-octubre-futbol-club,jorge-wilstermann-cochabamba,3,2,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-02-24,emelec,municipal-la-paz,2,1,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-02,nacional-uruguay,municipal-la-paz,4,1,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-02,curcc,jorge-wilstermann-cochabamba,2,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-05,nacional-uruguay,jorge-wilstermann-cochabamba,3,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-05,curcc,municipal-la-paz,3,1,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-08,nacional-uruguay,emelec,1,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-08,curcc,9-de-octubre-futbol-club,2,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-11,nacional-uruguay,9-de-octubre-futbol-club,3,1,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-11,curcc,emelec,4,1,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-13,jorge-wilstermann-cochabamba,emelec,2,1,,Cochabamba,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-17,jorge-wilstermann-cochabamba,9-de-octubre-futbol-club,4,1,,Cochabamba,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-17,municipal-la-paz,emelec,4,1,,La Paz,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-19,municipal-la-paz,9-de-octubre-futbol-club,5,1,,La Paz,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-19,curcc,nacional-uruguay,3,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-23,jorge-wilstermann-cochabamba,municipal-la-paz,3,0,,Cochabamba,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+G3,1966-03-23,9-de-octubre-futbol-club,emelec,0,4,,Guayaquil,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-03-30,guarani-asuncion,boca-juniors,1,3,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-06,guarani-asuncion,river-plate-buenos-aires,1,3,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-08,boca-juniors,club-atletico-independiente,0,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-12,club-atletico-independiente,river-plate-buenos-aires,1,1,,Avellaneda,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-14,river-plate-buenos-aires,boca-juniors,2,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-14,guarani-asuncion,club-atletico-independiente,0,2,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-19,river-plate-buenos-aires,club-atletico-independiente,4,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-19,boca-juniors,guarani-asuncion,1,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-21,river-plate-buenos-aires,guarani-asuncion,3,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-26,club-atletico-independiente,guarani-asuncion,2,1,,Avellaneda,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-04-29,club-atletico-independiente,boca-juniors,0,0,,Avellaneda,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A,1966-05-04,boca-juniors,river-plate-buenos-aires,1,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-A-PO,1966-05-10,river-plate-buenos-aires,club-atletico-independiente,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;first-place play-off after River Plate and Independiente finished level; Wikipedia and RSSSF print the same date and score
+SF-B,1966-03-30,universidad-catolica,curcc,1,0,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-B,1966-04-02,universidad-catolica,nacional-uruguay,1,0,,Santiago,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-B,1966-04-10,curcc,nacional-uruguay,3,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-B,1966-04-14,nacional-uruguay,universidad-catolica,3,2,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-B,1966-04-19,curcc,universidad-catolica,2,0,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+SF-B,1966-04-23,nacional-uruguay,curcc,0,1,,Montevideo,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html
+F,1966-05-12,curcc,river-plate-buenos-aires,2,0,46041,"Estadio Centenario, Montevideo","https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;RSSSF names Centenario, Montevideo; attendance from Wikipedia"
+F,1966-05-18,river-plate-buenos-aires,curcc,3,2,60000,"Estadio Antonio V. Liberti (Monumental), Buenos Aires","https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;Wikipedia names Estadio Antonio V. Liberti, RSSSF Monumental; attendance from Wikipedia"
+F-PO,1966-05-20,river-plate-buenos-aires,curcc,2,4,40240,"Estadio Nacional, Santiago","https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html;play-off after extra time at a neutral ground; Peñarol won 4-2; Wikipedia lists River Plate first (staged), RSSSF lists Peñarol first (4-2); both give Peñarol 4, River Plate 2; attendance from Wikipedia"

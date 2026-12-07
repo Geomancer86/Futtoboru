@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
@@ -203,13 +204,40 @@ public final class CupEntry {
         List<Club> eligible = new ArrayList<>();
         Set<Long> seen = new HashSet<>();
         for (Club c : game.getAllClubs()) {
-            if (eligible(c) && seen.add(c.getId()) && (national ? NationalCups.member(cup, c)
+            // LD-12 (LEAGUE_DETAIL 3.6): a club whose level holds no squads (Scores, Names, Off) is skipped; the
+            // qualification edges that would name it fall back to the next eligible club
+            if (eligible(c) && seen.add(c.getId())
+                    && com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c) && (national ? NationalCups.member(cup, c)
                     : inCountries(c, countries) && !(c.getCountry() != null && ownCup.contains(c.getCountry().getId())))) {
                 eligible.add(c);
             }
         }
         eligible.sort(Comparator.comparing(Club::getId));
         return eligible;
+    }
+
+    /**
+     * PLAY65-01 (D17, D31): whether {@link #startSeason} may add the League clubs a data edition leaves out. Only a cup
+     * of the League's own country that a League club neither declines nor reaches by a closed qualification (the FA
+     * Cup): never another country's cup (the 1965-66 Scottish League Cup drew twenty English First Division clubs
+     * into its sections), an opt-in cup whose absentees declined (the League Cup) or a cup of named clubs (the Charity
+     * Shield). A cup with no data id or country (tests, legacy) is the FA Cup's case.
+     */
+    public static boolean leagueClubsPlayIn(SaveGame game, Competition cup, int startYear) {
+        if (cup == null || cup.getDataId() == null) {
+            return true;
+        }
+        League league = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        Long leagueCountry = league != null && league.getCountry() != null ? league.getCountry().getId() : null;
+        if (cup.getCountryId() != null && leagueCountry != null && !cup.getCountryId().equals(leagueCountry)) {
+            return false;
+        }
+        CupStructure structure = CupStructure.at(startYear, cup.getDataId());
+        if (structure != null && structure.optIn()) {
+            return false;
+        }
+        Qualification.Rule rule = Qualification.at(cup.getDataId(), startYear);
+        return rule == null || !rule.closed();
     }
 
     /**

@@ -195,6 +195,12 @@ public class SaveGame implements Serializable {
     private IdAllocator idAllocator = new IdAllocator(IdAllocator.GAME_START);
 
     /**
+     * POL-03: ids of inbox letters, from IdAllocator.LETTER_START, saved with the game (an older save has none: it
+     * starts there, above every letter it holds, see {@link #reserveLetterIds()})
+     */
+    private IdAllocator letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+
+    /**
      * The save slot's name (P2-5): set when the game is saved or loaded, not saved inside the game itself
      * (it is in the save file's summary)
      */
@@ -338,6 +344,22 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
+    /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DetailUpgrade> detailUpgrades = new ArrayList<>();
+    /** LD-09: men of leagues compacted down to Scores, drawn back first when a league rises (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
+    /** LD-11: league detail changes asked for in a running game, pending then applied at the rollover (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DetailChange> detailLedger = new ArrayList<>();
+    /**
+     * RG-4 (D75): the regen profile pool, source A (the record, read when the career started) and source B (men who
+     * retired in this career), see {@code engine.regen.RegenProfiles}. Null in a save from before v12: the load builds
+     * it from source A.
+     */
+    private List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles;
+    /** RG-8 (D75): hype claims about young men, raised/grown/faded by {@code engine.regen.Hype} (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.HypeClaim> hypeClaims = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -481,6 +503,42 @@ public class SaveGame implements Serializable {
         this.idAllocator = idAllocator;
     }
 
+    /** POL-03: @return the allocator for inbox letter ids (never null; its own band, see IdAllocator.LETTER_START) */
+    public IdAllocator getLetterIdAllocator() {
+        if (letterIdAllocator == null) {
+            letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+        }
+        return letterIdAllocator;
+    }
+
+    public void setLetterIdAllocator(IdAllocator letterIdAllocator) {
+        this.letterIdAllocator = letterIdAllocator;
+    }
+
+    /** POL-03: @return a new inbox letter id; never a game id, so letters never move a match's or a man's id */
+    public long nextLetterId() {
+        return getLetterIdAllocator().nextId();
+    }
+
+    /**
+     * POL-03: puts the letter allocator above every letter the game holds (delivered and scheduled). A save from
+     * before POL-03 has no letter allocator and letters numbered by the game allocator; they keep their ids and the
+     * next letter is still unique. Idempotent: a current save is already above its letters.
+     */
+    public void reserveLetterIds() {
+        IdAllocator letters = getLetterIdAllocator();
+        if (letters.peek() < IdAllocator.LETTER_START) {
+            letters.reserveUpTo(IdAllocator.LETTER_START - 1);
+        }
+        for (List<Message> list : List.of(getAllMessages(), getScheduledMessages())) {
+            for (Message m : list) {
+                if (m != null && m.getId() != null) {
+                    letters.reserveUpTo(m.getId());
+                }
+            }
+        }
+    }
+
     /**
      * Gives a person made during play (the manager, generated people) a runtime id if it has none
      */
@@ -617,6 +675,59 @@ public class SaveGame implements Serializable {
 
     public void setDelegateRecords(List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords) {
         this.delegateRecords = delegateRecords;
+    }
+
+    /** W65-10: the saved squads of AI-only clubs (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.AiSquad> getAiSquads() {
+        if (aiSquads == null) {
+            aiSquads = new ArrayList<>();
+        }
+        return aiSquads;
+    }
+
+    /** LD-08: never null */
+    public List<com.rndmodgames.futtoboru.data.DetailUpgrade> getDetailUpgrades() {
+        if (detailUpgrades == null) {
+            detailUpgrades = new ArrayList<>();
+        }
+        return detailUpgrades;
+    }
+
+    /** RG-4: the regen profile pool; null until {@code RegenProfiles.ensure} builds it */
+    public List<com.rndmodgames.futtoboru.data.RegenProfile> getRegenProfiles() {
+        return regenProfiles;
+    }
+
+    public void setRegenProfiles(List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles) {
+        this.regenProfiles = regenProfiles;
+    }
+
+    /** RG-8: the hype claims (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.HypeClaim> getHypeClaims() {
+        if (hypeClaims == null) {
+            hypeClaims = new ArrayList<>();
+        }
+        return hypeClaims;
+    }
+
+    /** LD-09: the dormant pool (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.DormantMan> getDormantMen() {
+        if (dormantMen == null) {
+            dormantMen = new ArrayList<>();
+        }
+        return dormantMen;
+    }
+
+    /** LD-11: the league detail ledger, pending and applied changes in the order asked (never null) */
+    public List<com.rndmodgames.futtoboru.data.DetailChange> getDetailLedger() {
+        if (detailLedger == null) {
+            detailLedger = new ArrayList<>();
+        }
+        return detailLedger;
+    }
+
+    public void setAiSquads(List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads) {
+        this.aiSquads = aiSquads;
     }
 
     /** @return the seed of the game's root random source, or null before the game is made current */

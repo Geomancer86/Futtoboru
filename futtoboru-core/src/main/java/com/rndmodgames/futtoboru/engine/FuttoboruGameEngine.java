@@ -729,7 +729,8 @@ public class FuttoboruGameEngine {
         // no bench named: the rule still shows, with nobody to send on (the panel's "why" line)
         com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Rule rule =
                 com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.rule(
-                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition());
+                        f.kickOff() != null ? f.kickOff().toLocalDate() : null, f.competition(),
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(f.home()));
         return rule.allows() ? new com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.AtInterval(rule, 0,
                 java.util.Set.of(), java.util.Set.of(),
                 rule.reason() == com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.GOALKEEPER_INJURY)
@@ -1042,6 +1043,11 @@ public class FuttoboruGameEngine {
         // Check Competition Schedules
         step("authority.schedule", authorityManager::checkCompetitionsSchedule);
 
+        // CONT-09: a UEFA cup edition made at its season's start (entrants from the qualification graph, round one
+        // drawn and dated in its reserved weeks); nothing before 1955
+        step("continental.cups", () -> com.rndmodgames.futtoboru.engine.cup.ContinentalCups.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+
         // POST-01: the morning of the new day: a frozen or flooded ground puts its match off (every club alike); the
         // League match is rearranged, the cup tie played on the next free day, a friendly cancelled
         step("matches.postpone", () -> com.rndmodgames.futtoboru.engine.temporal.Postponements.daily(
@@ -1061,6 +1067,10 @@ public class FuttoboruGameEngine {
         step("clubs.arrivals", () -> com.rndmodgames.futtoboru.engine.season.ClubArrivals.daily(
                 com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context.of(gameInstance.getSession(),
                         gameInstance.random(), messageManager), newDate));
+
+        // LD-11: a background league's detail change applies on the opening day of the season it waits for
+        step("detail.pending", () -> com.rndmodgames.futtoboru.engine.foreign.DetailChanges.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
 
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
@@ -1126,6 +1136,14 @@ public class FuttoboruGameEngine {
                 messageManager));
         step("words.ai", () -> com.rndmodgames.futtoboru.engine.morale.Words.aiWeekly(gameInstance.getCurrentGame(),
                 newDate));
+        // RG-8: Mondays, hype claims ("the next X") re-read, grown, faded or settled; every club's voices may raise new ones
+        // RG-9: the club's own staff write when they raise "the next X" about one of its young men (same step)
+        step("regen.hype", () -> {
+            com.rndmodgames.futtoboru.engine.regen.Hype.weekly(gameInstance.getCurrentGame(), newDate,
+                    gameInstance.random());
+            com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
+                    messageManager);
+        });
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
@@ -1661,6 +1679,8 @@ public class FuttoboruGameEngine {
         final List<Match> matchesToReschedule = new ArrayList<>();
         final Set<Match> simulatedToday = new HashSet<>();
         final List<MatchSimulator.Prepared> prepared = new ArrayList<>();
+        /** LD-04: AI matches of a quick league on an ECS day, played on the instant result in finishDay. */
+        final List<Match> quick = new ArrayList<>();
         /** PERF-2: the player's match computed as the day's first task, recorded first; null when none. */
         PlayerMatch player;
         int matchesFound;
@@ -1823,6 +1843,10 @@ public class FuttoboruGameEngine {
         if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
             for (Match match : matchesToSimulate) {
+                if (com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
+                    day.quick.add(match); // LD-04: a quick league's AI match, on the instant result
+                    continue;
+                }
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;
                 if (p != null) {
                     day.prepared.add(p);
@@ -1864,6 +1888,19 @@ public class FuttoboruGameEngine {
                 simulatedToday.add(match);
                 day.matchesSimulated++;
                 Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
+            }
+        }
+        // LD-04: a quick league's AI matches on the instant result (scores, scorers, table; no event log), same seed
+        if (!day.quick.isEmpty()) {
+            MatchSimulator quick = new MatchSimulator(gameInstance, Futtoboru.randomOf(gameInstance),
+                    com.rndmodgames.futtoboru.engine.simulation.MatchEngines.instantFor(gameInstance.getCurrentGame()));
+            for (Match match : day.quick) {
+                if (resultRecorder().play(match, quick)) {
+                    simulatedToday.add(match);
+                    day.matchesSimulated++;
+                } else {
+                    Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate quick match " + match.getId());
+                }
             }
         }
         int matchesSimulated = day.matchesSimulated;

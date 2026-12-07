@@ -1,0 +1,58 @@
+[
+  {
+    "id": "british-home-championship",
+    "name": "British Home Championship",
+    "kind": "round-robin",
+    "from": 1884,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "shared-title"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/British_Home_Championship",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): shape only; the fixtures stay in home_championship.json, which CallUps reads. Round robin of four, title shared on level points (NATIONAL_SIDES 4)."
+  },
+  {
+    "id": "world-cup-1966",
+    "name": "FIFA World Cup 1966",
+    "kind": "tournament",
+    "from": 1966,
+    "until": 1966,
+    "sides": 16,
+    "groups": 4,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): 16 finalists in 4 groups of 4, then quarter-finals to the final, no substitutes (NATIONAL_SIDES 4; verify the tie-break order)."
+  },
+  {
+    "id": "european-nations-cup-1968",
+    "name": "European Nations' Cup 1968",
+    "kind": "tournament",
+    "from": 1966,
+    "until": 1968,
+    "sides": 4,
+    "groups": 8,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): qualifying in 8 groups (the Home Championships 1966-67 and 1967-68 are Group 8), quarter-finals over two legs, finals in Italy (NATIONAL_SIDES 4; verify)."
+  }
+]

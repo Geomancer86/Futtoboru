@@ -74,6 +74,8 @@ public final class OrderAdvice {
             case ONE_TWO_SEVEN -> 2;
             case ONE_THREE_SIX -> 1; // TAC-03: one forward more, and one back fewer
             case W_M -> 0; // ERA-25: not an in-match order (Shape.inMatchOrder); read as the 2-3-5's men
+            // TAC65-02/05: the 1958-70 shapes (in-match orders from their season) read as balanced (placeholder)
+            case FOUR_TWO_FOUR, FOUR_THREE_THREE, FOUR_FOUR_TWO, CATENACCIO -> 0;
         };
         boolean late = minute >= LATE;
         if (goalDiff > 0) {

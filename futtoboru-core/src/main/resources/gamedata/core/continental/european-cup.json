@@ -1,0 +1,135 @@
+{
+  "id": "european-cup",
+  "name": "European Champion Clubs' Cup",
+  "organiser": "uefa",
+  "scope": {"continents": ["europe"]},
+  "kind": "playable",
+  "from": "1955-56",
+  "seasonKey": "split",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics"
+  ],
+  "notes": "CONT-01 (CONTINENTAL_CUPS 2.1, D75): history only, no entries, no fixtures; nothing plays it yet (`kind` is the design's target). Editions 1955-56 to 1964-65 = the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-european-cup-final-*); 1965-66 is the edition a 1965 career plays. Club names as printed (history rows, no club ids yet: CONT-02). The tie rules sit in the staged competitions.json `european-cup` (C2-11).",
+  "ties": [
+    {"from": "1955-56", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"], "notes": "CONT-09, from the staged competitions.json european-cup (C2-11): two legs on aggregate; level, a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, 1964-65). Away goals from 1967-68 (later block, a later card)."},
+    {"from": "1955-56", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1974_European_Cup_final"], "notes": "CONT-09: one final on a neutral ground; level after extra time, replayed."}
+  ],
+  "field": [
+    {
+      "from": "1965-66",
+      "confidence": "placeholder",
+      "placeholderName": "Champions of {0}",
+      "rating": 1600,
+      "notes": "CONT-11 (D30, D76 Q5): placeholder field so the edition starts from its first round: one entrant per country slot that neither the qualification graph (holders, England, Scotland) nor the edition's staged `entries` fill. Ratings are Elo-style points on the club_strength_1965-66 scale (English top flight about 1590), guessed per country, for the background tie model only. One national champion per member association. Replace with the edition's entrant list (CONT-R).",
+      "slots": [
+      {"country": "spain", "rating": 1680},
+      {"country": "italy", "rating": 1680},
+      {"country": "portugal", "rating": 1660},
+      {"country": "west-germany", "rating": 1620},
+      {"country": "hungary", "rating": 1600},
+      {"country": "czechoslovakia", "rating": 1580},
+      {"country": "yugoslavia", "rating": 1580},
+      {"country": "belgium", "rating": 1560},
+      {"country": "east-germany", "rating": 1540},
+      {"country": "netherlands", "rating": 1540},
+      {"country": "france", "rating": 1540},
+      {"country": "austria", "rating": 1520},
+      {"country": "bulgaria", "rating": 1510},
+      {"country": "switzerland", "rating": 1500},
+      {"country": "poland", "rating": 1500},
+      {"country": "romania", "rating": 1500},
+      {"country": "sweden", "rating": 1480},
+      {"country": "turkey", "rating": 1460},
+      {"country": "denmark", "rating": 1450},
+      {"country": "greece", "rating": 1450},
+      {"country": "norway", "rating": 1420},
+      {"country": "finland", "rating": 1380},
+      {"country": "republic-of-ireland", "rating": 1380},
+      {"country": "ireland", "rating": 1380},
+      {"country": "cyprus", "rating": 1300},
+      {"country": "luxembourg", "rating": 1300},
+      {"country": "iceland", "rating": 1300},
+      {"country": "malta", "rating": 1280}
+      ]
+    }
+  ],
+  "rules": [
+    {"from": "1955-56", "set": {"rules.maxSubstitutes": 0, "rules.substitutesNamed": 0, "rules.substituteReason": "NONE"}, "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Substitute_(association_football)"], "notes": "CONT-12 (D76 Q5, D30): no substitute in UEFA club ties through 1965-66, whatever the clubs' own leagues allow (the Football League's injury substitute of 1965-66 does not reach a European tie). The season UEFA first allowed one is not sourced here: a later block when it is (CONT-R). CONT-SRC search (7 Dec 2026): the Wikipedia pages Substitute (association football), 1965-66 European Cup, 1965-66 European Cup Winners' Cup, 1965-66 Inter-Cities Fairs Cup, Inter-Cities Fairs Cup and UEFA Champions League print no season for the first substitute in a UEFA club tie (the Substitute page prints only that IFAB first added substitution to the Laws in 1958); still unsourced, kept placeholder."}
+  ],
+  "gate": {"levy": 0.05, "neutral": "shared", "confidence": "placeholder", "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home leg's gate; a play-off or the one-match final is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources who kept the gate and UEFA's levy."},
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30): placeholder round windows for a split edition (July-December in the first year, January-June in the second); each month-day names the week of one leg (the first Wednesday on or after it). The domestic generator keeps an entrant's midweeks in these weeks clear; Saturdays are never moved. Replace with the edition's record (CONT-R).",
+    "rounds": [
+      {"round": "preliminary", "weeks": ["09-08", "09-22"]},
+      {"round": "first", "weeks": ["10-20", "11-03"]},
+      {"round": "quarter-final", "weeks": ["02-09", "03-02"]},
+      {"round": "semi-final", "weeks": ["04-13", "04-27"]},
+      {"round": "final", "weeks": ["05-11"]}
+    ]
+  },
+  "editions": [
+    {
+      "season": "1955-56",
+      "final": {"date": "1956-06-13", "winner": "Real Madrid", "runnerUp": "Reims", "score": "4-3", "venue": "Parc des Princes", "city": "Paris"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1956_European_Cup_final", "https://en.wikipedia.org/wiki/1955%E2%80%9356_European_Cup"]
+    },
+    {
+      "season": "1956-57",
+      "final": {"date": "1957-05-30", "winner": "Real Madrid", "runnerUp": "Fiorentina", "score": "2-0", "venue": "Santiago Bernabeu", "city": "Madrid"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1957_European_Cup_final", "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"]
+    },
+    {
+      "season": "1957-58",
+      "final": {"date": "1958-05-28", "winner": "Real Madrid", "runnerUp": "Milan", "score": "3-2", "extraTime": true, "venue": "Heysel Stadium", "city": "Brussels"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1958_European_Cup_final", "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"]
+    },
+    {
+      "season": "1958-59",
+      "final": {"date": "1959-06-03", "winner": "Real Madrid", "runnerUp": "Reims", "score": "2-0", "venue": "Neckarstadion", "city": "Stuttgart"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1959_European_Cup_final", "https://en.wikipedia.org/wiki/1958%E2%80%9359_European_Cup"]
+    },
+    {
+      "season": "1959-60",
+      "final": {"date": "1960-05-18", "winner": "Real Madrid", "runnerUp": "Eintracht Frankfurt", "score": "7-3", "venue": "Hampden Park", "city": "Glasgow"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1960_European_Cup_final", "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"]
+    },
+    {
+      "season": "1960-61",
+      "final": {"date": "1961-05-31", "winner": "Benfica", "runnerUp": "Barcelona", "score": "3-2", "venue": "Wankdorf Stadium", "city": "Bern"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1961_European_Cup_final", "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"]
+    },
+    {
+      "season": "1961-62",
+      "final": {"date": "1962-05-02", "winner": "Benfica", "runnerUp": "Real Madrid", "score": "5-3", "venue": "Olympisch Stadion", "city": "Amsterdam"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1962_European_Cup_final", "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup"]
+    },
+    {
+      "season": "1962-63",
+      "final": {"date": "1963-05-22", "winner": "Milan", "runnerUp": "Benfica", "score": "2-1", "venue": "Wembley Stadium", "city": "London"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1963_European_Cup_final", "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"]
+    },
+    {
+      "season": "1963-64",
+      "final": {"date": "1964-05-27", "winner": "Internazionale", "runnerUp": "Real Madrid", "score": "3-1", "venue": "Prater Stadium", "city": "Vienna"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1964_European_Cup_final", "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"]
+    },
+    {
+      "season": "1964-65",
+      "final": {"date": "1965-05-27", "winner": "Internazionale", "runnerUp": "Benfica", "score": "1-0", "venue": "San Siro", "city": "Milan"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1965_European_Cup_final", "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"]
+    }
+  ]
+}

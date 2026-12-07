@@ -31,6 +31,8 @@ public class Country implements Serializable {
     private String from;
     private String until;
     private java.util.List<String> successors;
+    // W65-15 (Q2): the dated states that name this country among their successors (linked at load; null = none)
+    private java.util.List<Country> predecessors;
 
     private League lowestActiveLeague;
     private League lowestAvailableLeague;
@@ -147,6 +149,15 @@ public class Country implements Serializable {
 
     public void setSuccessors(java.util.List<String> successors) {
         this.successors = successors;
+    }
+
+    /** W65-15: the states that stood for this country before it (the Soviet Union for Ukraine; never null) */
+    public java.util.List<Country> getPredecessors() {
+        return predecessors == null ? java.util.Collections.<Country>emptyList() : predecessors;
+    }
+
+    public void setPredecessors(java.util.List<Country> predecessors) {
+        this.predecessors = predecessors == null || predecessors.isEmpty() ? null : predecessors;
     }
 
     /** W65-02: true when the state existed on the day (yyyy[-mm[-dd]]; a partial {@code until} covers its year/month) */

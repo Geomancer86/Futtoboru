@@ -316,7 +316,8 @@ public final class Familiarity {
         Tactic current = base;
         int from = 0;
         for (MatchCommand c : orders) {
-            if (c.side() != side || c.kind() == MatchCommand.Kind.TALK) {
+            if (c.side() != side || c.kind() == MatchCommand.Kind.TALK
+                    || c.kind() == MatchCommand.Kind.SUBSTITUTE) {
                 continue;
             }
             int minute = (int) Math.max(0, Math.min(length, c.tick() / (60L * hz)));
@@ -465,7 +466,8 @@ public final class Familiarity {
     /** The compile context of {@code club}'s match kicking off at {@code kickOff}, the familiarity slot filled. */
     public static TacticContext context(SaveGame game, Club club, LocalDateTime kickOff) {
         return TacticContext.of(kickOff).withFamiliarity(hook(game, club))
-                .withAnachronism(com.rndmodgames.futtoboru.system.newgame.WorldOptions.anachronism(game));
+                .withAnachronism(com.rndmodgames.futtoboru.system.newgame.WorldOptions.anachronism(game))
+                .withCountryOf(club); // TAC65-04
     }
 
     /** @return the word for a familiarity 0..100 */

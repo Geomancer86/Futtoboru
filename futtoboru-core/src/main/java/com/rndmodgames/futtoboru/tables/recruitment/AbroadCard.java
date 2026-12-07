@@ -38,6 +38,8 @@ public final class AbroadCard {
     public static final String RESULT = "trf11-result";
     /** TRF-15: the why line of a body that lets no man go abroad (state football) */
     public static final String CLOSED = "trf15-closed";
+    /** LD-12: the why line of a league abroad with no men in this world (Scores, Names or Off) */
+    public static final String NO_MEN = "ld12-no-men";
 
     /** the last answer of a button (shown on the card; not saved) */
     private static String lastResult;
@@ -67,6 +69,12 @@ public final class AbroadCard {
             VisLabel closed = muted(line);
             closed.setName(CLOSED);
             t.add(closed).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        // LD-12: the leagues abroad whose detail holds no men (scores only): one why line each
+        for (String line : Poaching.abroadNoMen(save, club)) {
+            VisLabel noMen = muted(line);
+            noMen.setName(NO_MEN);
+            t.add(noMen).left().colspan(4).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         if (men.isEmpty()) {
             VisLabel none = muted(text("trf11_abroad_none"));
@@ -118,7 +126,8 @@ public final class AbroadCard {
         double spread = MarketVerdict.spread(MarketVerdict.seenMinutes(save, club, p, root));
         Integer fee = Poaching.abroadFee(save, club, m.club(), p, day, root);
         t.add(MarketWords.line(v, spread, feeText(club, m.club(), fee, day), fee != null && fee >= 0
-                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null)).left().colspan(4)
+                ? TransferMoney.buyerTip(club, m.club(), fee, day) : null, feeTheirs(club, m.club(), fee, day)))
+                .left().colspan(4)
                 .padBottom(UiTheme.space("xs")).row();
     }
 
@@ -131,6 +140,13 @@ public final class AbroadCard {
             return text("trf18_fee_beyond");
         }
         return LanguageModLoader.format("trf18_fee", TransferMoney.buyerText(mine, seller, fee, day));
+    }
+
+    /** POL-07: the same fee in the other club's money (small, after ours), or null in one money or without a fee */
+    static String feeTheirs(Club mine, Club seller, Integer fee, LocalDate day) {
+        com.rndmodgames.futtoboru.engine.finances.ForeignMoney pair = fee == null || fee < 0 ? null
+                : TransferMoney.buyerPair(mine, seller, fee, day);
+        return pair == null ? null : pair.theirs();
     }
 
     private static VisLabel head(String key) {

@@ -1,0 +1,62 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+PR,1963-09-10,lyn-fotball,borussia-dortmund,2,4,18159,"Bislett Stadion, Oslo",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-11,galatasaray-sk,ferencvarosi-tc,4,0,19397,Istanbul,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-11,dundalk-gnr,fc-zuerich,0,3,17052,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-11,fk-partizani-tirana,spartak-plovdiv-1963,1,0,15226,Tirana,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-11,partizan-belgrade,anorthosis-famagusta,3,0,11033,Belgrade,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-15,dukla-prague,valletta-fc,6,0,9712,Prague,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-18,dinamo-bucuresti,carl-zeiss-jena,2,0,19210,Bucharest,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-18,gornik-zabrze,fk-austria-wien,1,0,89089,Chorzow,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-18,everton,internazionale-milano,0,0,62408,"Goodison Park, Liverpool",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-18,as-monaco-fc,aek-athens,7,2,13406,Nice,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-25,fc-haka,jeunesse-esch,4,1,2288,Valkeakoski,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-25,esbjerg-fb,psv-eindhoven,3,4,13103,Esbjerg,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-25,rangers,madrid-fc,0,1,81215,"Ibrox Park, Glasgow",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-25,distillery,sport-lisboa-e-benfica,3,3,19326,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,1963-09-25,standard-liege,ifk-norrkoping,1,0,23352,Liege,https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+PR,,carl-zeiss-jena,dinamo-bucuresti,0,1,11195,Jena,"https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,internazionale-milano,everton,1,0,59128,"San Siro, Milan","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,fc-zuerich,dundalk-gnr,1,2,14500,"Letzigrund, Zurich","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,valletta-fc,dukla-prague,0,2,7995,Gzira,"https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,anorthosis-famagusta,partizan-belgrade,1,3,6245,"GSE Stadium, Famagusta","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,aek-athens,as-monaco-fc,1,1,12660,Athens,"https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,fk-austria-wien,gornik-zabrze,1,0,34262,"Praterstadion, Vienna","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,borussia-dortmund,lyn-fotball,3,1,10700,"Stadion Rote Erde, Dortmund","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,spartak-plovdiv-1963,fk-partizani-tirana,3,1,25358,"9 September Stadium, Plovdiv","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,sport-lisboa-e-benfica,distillery,5,0,31131,"Estadio da Luz, Lisbon","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,ifk-norrkoping,standard-liege,2,0,15037,"Idrottsparken, Norrkoping","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,madrid-fc,rangers,6,0,90000,"Santiago Bernabeu, Madrid","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,jeunesse-esch,fc-haka,4,0,2869,"Stade de la Frontiere, Esch-sur-Alzette","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,psv-eindhoven,esbjerg-fb,7,1,8707,"Philips Sportpark, Eindhoven","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR,,ferencvarosi-tc,galatasaray-sk,2,0,27345,"Ulloi uti Stadion, Budapest","https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup; PM at fold: second-leg date blanked (the lane matched it by attendance order, not a printed date for this tie)"
+PR-PO,1963-10-09,gornik-zabrze,fk-austria-wien,2,1,38229,"Praterstadion, Vienna",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-06,sport-lisboa-e-benfica,borussia-dortmund,2,1,41252,"Estadio da Luz, Lisbon",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-13,dinamo-bucuresti,madrid-fc,1,3,62048,"Stadionul August 23, Bucharest",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-13,gornik-zabrze,dukla-prague,2,0,76404,"Stadion Slaski, Chorzow",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-13,spartak-plovdiv-1963,psv-eindhoven,0,1,14925,"9 September Stadium, Plovdiv",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-14,fc-zuerich,galatasaray-sk,2,0,24000,"Letzigrund, Zurich",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-20,jeunesse-esch,partizan-belgrade,2,1,2921,"Stade de la Frontiere, Esch-sur-Alzette",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-27,internazionale-milano,as-monaco-fc,1,0,15366,"San Siro, Milan",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-27,ifk-norrkoping,ac-milan,1,1,15486,"Idrottsparken, Norrkoping",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-20,dukla-prague,gornik-zabrze,4,1,13123,"Stadion Juliska, Prague",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-27,galatasaray-sk,fc-zuerich,2,0,22987,"Ali Sami Yen, Istanbul",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-27,psv-eindhoven,spartak-plovdiv-1963,0,0,9827,"Philips Sportpark, Eindhoven",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-11-27,partizan-belgrade,jeunesse-esch,6,2,8226,"Stadion JNA, Belgrade",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-12-04,as-monaco-fc,internazionale-milano,1,3,25080,"Stade Velodrome, Marseille",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-12-04,ac-milan,ifk-norrkoping,5,2,14282,"San Siro, Milan",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-12-04,borussia-dortmund,sport-lisboa-e-benfica,5,0,40675,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1,1963-12-18,madrid-fc,dinamo-bucuresti,5,3,90000,"Santiago Bernabeu, Madrid",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+R1-PO,1963-12-11,fc-zuerich,galatasaray-sk,2,2,602,"Stadio Flaminio, Rome",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-01-29,madrid-fc,ac-milan,4,1,120000,"Santiago Bernabeu, Madrid",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-02-26,partizan-belgrade,internazionale-milano,0,2,19509,"Stadion JNA, Belgrade",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-03-04,psv-eindhoven,fc-zuerich,1,0,8589,"Philips Sportpark, Eindhoven",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-03-04,dukla-prague,borussia-dortmund,0,4,21920,"Stadion Dr. Vaclava Vacka, Prague",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-02-13,ac-milan,madrid-fc,2,0,70491,"San Siro, Milan",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-03-04,internazionale-milano,partizan-belgrade,2,1,32100,"San Siro, Milan",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-03-11,fc-zuerich,psv-eindhoven,3,1,15452,"Letzigrund, Zurich",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+QF,1964-03-18,borussia-dortmund,dukla-prague,1,3,42415,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+SF,1964-04-15,borussia-dortmund,internazionale-milano,2,2,42356,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+SF,1964-04-22,fc-zuerich,madrid-fc,1,2,28394,"Letzigrund, Zurich",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+SF,1964-04-29,internazionale-milano,borussia-dortmund,2,0,76788,"San Siro, Milan",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+SF,1964-05-07,madrid-fc,fc-zuerich,6,0,110000,"Santiago Bernabeu, Madrid",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup
+F,1964-05-27,internazionale-milano,madrid-fc,3,1,71333,"Praterstadion, Vienna",https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup

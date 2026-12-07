@@ -48,6 +48,18 @@ public final class WorldOptions {
     /** NG-WORLD (DIV-02): "true" when the world seed was typed by hand (the seed itself is {@link SaveGame#getSeed()}) */
     public static final String SEED_TYPED = "seedTyped";
 
+    /** RG-7: "off" when the world was made without regens; absent = regens on (older saves load unchanged) */
+    public static final String REGENS = "regens";
+
+    /** RG-7: the {@link RegenShare} id when not the default (Some); absent = Some */
+    public static final String REGEN_SHARE = "regenShare";
+
+    /** RG-11: the regen archives the career opted into, ids comma-separated in order; absent = none (REGENS Q3) */
+    public static final String REGEN_ARCHIVES = "regenArchives";
+
+    /** RG-7b: "off" when the world was made without press hype; absent = hype on (older saves load unchanged) */
+    public static final String HYPE = "hype";
+
     /** the key {@link #nonDefault} gives a typed seed under (its value is the seed) */
     public static final String SEED = "seed";
 
@@ -319,6 +331,85 @@ public final class WorldOptions {
         return out;
     }
 
+    /** RG-7: writes the regen options of a new career (on and Some, the defaults, leave no mark). */
+    public static void recordRegens(SaveGame game, boolean on, RegenShare share) {
+        if (game == null) {
+            return;
+        }
+        if (on) {
+            game.getWorld().remove(REGENS);
+        } else {
+            game.getWorld().put(REGENS, "off");
+        }
+        if (share != null && share.nonDefault()) {
+            game.getWorld().put(REGEN_SHARE, share.id());
+        } else {
+            game.getWorld().remove(REGEN_SHARE);
+        }
+    }
+
+    /** RG-11: writes the archives a new career opted into (none, the default, leaves no mark). */
+    public static void recordRegenArchives(SaveGame game, java.util.Collection<String> ids) {
+        if (game == null) {
+            return;
+        }
+        java.util.TreeSet<String> clean = new java.util.TreeSet<>();
+        if (ids != null) {
+            for (String id : ids) {
+                if (id != null && !id.isBlank() && !id.contains(",")) {
+                    clean.add(id.trim());
+                }
+            }
+        }
+        if (clean.isEmpty()) {
+            game.getWorld().remove(REGEN_ARCHIVES);
+        } else {
+            game.getWorld().put(REGEN_ARCHIVES, String.join(",", clean));
+        }
+    }
+
+    /** RG-11: the archive ids the game opted into, sorted (none for a null game or an older save). */
+    public static java.util.List<String> regenArchives(SaveGame game) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        String v = game == null || game.getWorld() == null ? null : game.getWorld().get(REGEN_ARCHIVES);
+        if (v != null) {
+            for (String id : v.split(",")) {
+                if (!id.isBlank()) {
+                    out.add(id.trim());
+                }
+            }
+        }
+        return out;
+    }
+
+    /** RG-7b: writes the press hype option of a new career (on, the default, leaves no mark). */
+    public static void recordHype(SaveGame game, boolean on) {
+        if (game == null) {
+            return;
+        }
+        if (on) {
+            game.getWorld().remove(HYPE);
+        } else {
+            game.getWorld().put(HYPE, "off");
+        }
+    }
+
+    /** RG-7b: true unless the game was made with press hype off (a null game or an older save: on). */
+    public static boolean hype(SaveGame game) {
+        return game == null || game.getWorld() == null || !"off".equals(game.getWorld().get(HYPE));
+    }
+
+    /** RG-7: true unless the game was made with regens off (a null game or an older save: on). */
+    public static boolean regens(SaveGame game) {
+        return game == null || game.getWorld() == null || !"off".equals(game.getWorld().get(REGENS));
+    }
+
+    /** RG-7: the game's regen share (Some for a null game or an older save). */
+    public static RegenShare regenShare(SaveGame game) {
+        return game == null || game.getWorld() == null ? RegenShare.DEFAULT
+                : RegenShare.parse(game.getWorld().get(REGEN_SHARE));
+    }
+
     /** W-01: the game's world setting (Historical for a null game or an older save). */
     public static WorldMode worldMode(SaveGame game) {
         return game == null ? WorldMode.DEFAULT : WorldMode.parse(game.getWorld().get(WORLD_MODE));
@@ -384,6 +475,18 @@ public final class WorldOptions {
         String overrides = encodeOverrides(leagueDetailOverrides(game), leagueDetailPlayable(game));
         if (!overrides.isEmpty()) {
             out.put(LEAGUE_DETAIL_OVERRIDES, overrides);
+        }
+        if (!regens(game)) {
+            out.put(REGENS, "off");
+        }
+        if (regenShare(game).nonDefault()) {
+            out.put(REGEN_SHARE, regenShare(game).id());
+        }
+        if (!regenArchives(game).isEmpty()) {
+            out.put(REGEN_ARCHIVES, String.join(",", regenArchives(game)));
+        }
+        if (!hype(game)) {
+            out.put(HYPE, "off");
         }
         if (anachronism(game)) {
             out.put(ANACHRONISM, "true");

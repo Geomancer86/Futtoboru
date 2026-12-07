@@ -40,7 +40,7 @@ class EcsOrdersTest {
 
     @Test
     void theBreakOffersEveryOrderAndPlayOnlyTheInstructions() {
-        // ERA-25: the W-M is not an in-match order (it comes from the tactic)
+        // ERA-25: the W-M is not an in-match order (it comes from the tactic); TAC65-06: catenaccio is
         int shapes = (int) java.util.Arrays.stream(Shape.values()).filter(Shape::inMatchOrder).count();
         assertEquals(Shape.values().length - 1, shapes);
         int all = shapes + TeamStyle.values().length + TeamInstruction.values().length;

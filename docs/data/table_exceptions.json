@@ -6894,5 +6894,175 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
     ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "yugoslav-prva-liga",
+    "clubs": [
+      "fk-zeljeznicar-sarajevo"
+    ],
+    "printed": {
+      "played": 30,
+      "won": 12,
+      "drawn": 8,
+      "lost": 10,
+      "points": 26
+    },
+    "check": "W+D+L=30 (P=30); 2W+1D+0L=32 (Pts=26)",
+    "reason": "6 points deducted (Planinić affair, printed footnote)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "yugoslav-prva-liga",
+    "clubs": [
+      "hajduk-split"
+    ],
+    "printed": {
+      "played": 30,
+      "won": 11,
+      "drawn": 8,
+      "lost": 11,
+      "points": 25
+    },
+    "check": "W+D+L=30 (P=30); 2W+1D+0L=30 (Pts=25)",
+    "reason": "5 points deducted (Planinić affair, printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "yugoslav-prva-liga",
+    "clubs": [
+      "nk-tresnjevka-1965"
+    ],
+    "printed": {
+      "played": 30,
+      "won": 6,
+      "drawn": 6,
+      "lost": 18,
+      "points": 13
+    },
+    "check": "W+D+L=30 (P=30); 2W+1D+0L=18 (Pts=13)",
+    "reason": "relegated (printed); 5 points deducted (Planinić affair, printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "greek-alpha-ethniki",
+    "clubs": [
+      "aek-athens"
+    ],
+    "printed": {
+      "played": 30,
+      "won": 19,
+      "drawn": 5,
+      "lost": 6,
+      "points": 71
+    },
+    "check": "W+D+L=30 (P=30); 3W+2D+1L=73 (Pts=71)",
+    "reason": "2 points deducted (printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "greek-alpha-ethniki",
+    "clubs": [
+      "panionios-gss"
+    ],
+    "printed": {
+      "played": 30,
+      "won": 12,
+      "drawn": 7,
+      "lost": 11,
+      "points": 60
+    },
+    "check": "W+D+L=30 (P=30); 3W+2D+1L=61 (Pts=60)",
+    "reason": "1 point deducted (printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "greek-alpha-ethniki",
+    "clubs": [
+      "olympiacos-fc",
+      "panathinaikos",
+      "aek-athens",
+      "panionios-gss",
+      "aris-thessaloniki",
+      "paok-thessaloniki",
+      "ethnikos-piraeus",
+      "sfk-pierikos",
+      "egaleo-city-fc",
+      "apollon-smyrnis",
+      "trikala-fc",
+      "iraklis-thessaloniki",
+      "proodeftiki",
+      "panserraikos-fc",
+      "panegialios-1965",
+      "niki-volos-fc"
+    ],
+    "reason": "points system printed as 3 for a win, 2 for a draw, 1 for a loss (page footnote); rows checked with 3W+2D+L, not 2W+D",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "albanian-kategoria-e-pare",
+    "clubs": [
+      "kf-tirana",
+      "fk-partizani-tirana",
+      "sk-dinamo-tirana",
+      "kf-vllaznia-shkoder",
+      "kf-elbasani",
+      "kf-teuta-durres",
+      "besa-1965",
+      "skenderbeu-1965",
+      "flamurtari-1965",
+      "tomori-1965",
+      "traktori-1965",
+      "erzeni-1965"
+    ],
+    "reason": "league totals as printed: GF 313 != GA 319; every row balances; the page's footnote on the Labinoti-Traktori result (0-2 changed to 0-3) is unclear, so no value was changed",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ]
+  },
+  {
+    "kind": "conflict",
+    "season": "1965-66",
+    "competition": "cypriot-first-division",
+    "clubs": [
+      "ael-limassol"
+    ],
+    "printed": {
+      "played": 20,
+      "won": 8,
+      "drawn": 2,
+      "lost": 10,
+      "points": 17
+    },
+    "check": "W+D+L=20 (P=20); 2W+1D+0L=18 (Pts=17)",
+    "reason": "1 point deducted (printed footnote)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+    ]
   }
 ]

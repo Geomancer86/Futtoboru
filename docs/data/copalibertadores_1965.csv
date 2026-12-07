@@ -1,0 +1,28 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+G1,1965-01-31,deportivo-quito,the-strongest,0,1,,Quito,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G1,1965-02-07,deportivo-quito,boca-juniors,1,2,,Quito,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G1,1965-02-14,the-strongest,boca-juniors,2,3,,La Paz,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G1,1965-02-21,the-strongest,deportivo-quito,2,2,,La Paz,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G1,1965-02-26,boca-juniors,deportivo-quito,4,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G1,1965-03-05,boca-juniors,the-strongest,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G2,1965-02-13,universidad-de-chile,santos-futebol-clube,1,5,,Santiago,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G2,1965-02-19,universitario-de-deportes,santos-futebol-clube,1,2,,Lima,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G2,1965-02-22,universitario-de-deportes,universidad-de-chile,1,0,,Lima,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G2,1965-02-26,santos-futebol-clube,universidad-de-chile,1,0,,"Pacaembu, São Paulo",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G2,1965-03-06,santos-futebol-clube,universitario-de-deportes,2,1,,"Pacaembu, São Paulo",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G2,1965-03-10,universidad-de-chile,universitario-de-deportes,5,2,,Santiago,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G3,1965-02-01,deportivo-galicia,guarani-asuncion,1,2,,Caracas,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G3,1965-02-08,deportivo-galicia,curcc,,,,Caracas,"https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html;score not printed by Wikipedia; RSSSF prints ""0-0"" with the note that Deportivo Galicia fielded an ineligible player and the points went to Peñarol; goals left blank, not a played score"
+G3,1965-02-25,guarani-asuncion,deportivo-galicia,2,1,,Asunción,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G3,1965-02-28,curcc,deportivo-galicia,2,0,,Montevideo,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G3,1965-03-07,guarani-asuncion,curcc,2,1,,Asunción,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+G3,1965-03-10,curcc,guarani-asuncion,2,0,,Montevideo,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+SF-A,1965-03-24,club-atletico-independiente,boca-juniors,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html;RSSSF prints the first leg as 25 March in its heading and 24 March in a footnote; Wikipedia 24 March
+SF-A,1965-03-28,boca-juniors,club-atletico-independiente,1,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+SF-A-PO,1965-04-05,boca-juniors,club-atletico-independiente,0,0,,Buenos Aires,"https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html;play-off after extra time, 0-0; Independiente advanced on goal difference; RSSSF names Monumental, Buenos Aires"
+SF-B,1965-03-25,santos-futebol-clube,curcc,5,4,,Santos,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+SF-B,1965-03-28,curcc,santos-futebol-clube,3,2,,Montevideo,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+SF-B-PO,1965-03-31,curcc,santos-futebol-clube,2,1,,Buenos Aires,"https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html;play-off at a neutral ground (Monumental, Buenos Aires per RSSSF); RSSSF marks it after extra time"
+F,1965-04-09,club-atletico-independiente,curcc,1,0,45000,"La Doble Visera, Avellaneda",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html
+F,1965-04-12,curcc,club-atletico-independiente,3,1,45000,"Estadio Centenario, Montevideo",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html;Wikipedia text read gave 1-3 for this leg in one table and 3-1 in its summary line; RSSSF 3-1 staged
+F-PO,1965-04-15,club-atletico-independiente,curcc,4,1,40000,"Estadio Nacional, Santiago","https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html;play-off at a neutral ground; the fetch summary listed Peñarol first, RSSSF Independiente 4-1 Peñarol staged"

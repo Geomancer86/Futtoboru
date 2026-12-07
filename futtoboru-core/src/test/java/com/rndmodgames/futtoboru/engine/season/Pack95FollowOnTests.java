@@ -75,17 +75,17 @@ class Pack95FollowOnTests extends BaseTest {
     void aCareerRollsIntoEighteenNinetyFive() {
         PlayerBot bot = newGame();
         SaveGame g = bot.game();
-        LocalDate until = LocalDate.of(1895, 9, 3);
+        LocalDate until = LocalDate.of(1895, 9, 9);
         for (int guard = 0; guard < 4000 && g.getGameDate().toLocalDate().isBefore(until); guard++) {
             bot.playDay();
         }
-        assertFalse(g.getGameDate().toLocalDate().isBefore(until), "the career reached 3 September 1895");
+        assertFalse(g.getGameDate().toLocalDate().isBefore(until), "the career reached 9 September 1895");
         League one = Leagues.byDataId(g, "southern-league");
         League two = Leagues.byDataId(g, "southern-league-second");
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
-        assertEquals(9, one.getLeagueClubs().size(), "the 1894 founders carry on (the newcomers of the 1895-96 edition have no entry rule yet)");
-        assertEquals(7, two.getLeagueClubs().size());
+        assertEquals(10, one.getLeagueClubs().size(), "Division One: the 1895-96 edition (New Brompton up; the career may manage a member)");
+        assertEquals(9, two.getLeagueClubs().size(), "Division Two: the 1895-96 edition (three newcomers)");
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(16, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
         assertEquals(16, Leagues.byDataId(g, "football-league-second").getLeagueClubs().size());

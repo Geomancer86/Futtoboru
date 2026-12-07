@@ -184,7 +184,7 @@ public final class TacticCompiler {
             step = setting.step(wanted);
         }
         // TAC-13: the era (and the engine) decide in one place, TacticEra
-        TacticEra.Check check = TacticEra.checkStep(setting, wanted, step, season, ctx.anachronism());
+        TacticEra.Check check = TacticEra.checkStep(setting, wanted, step, season, ctx.country(), ctx.anachronism()); // TAC65-04: country
         if (!check.allowed()) {
             fallbacks.add(new TacticEffect.Fallback(setting.id(), wanted, def.id(), check.reasonKey(), season,
                     check.gateSeason(), check.whyKey()));

@@ -343,7 +343,7 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
     assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12,
-                     "scottish-cup": 35}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
+                     "scottish-cup": 37}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
     ireland = next(c for c in rec["countryCalendars"] if c["country"] == "ireland")
     assert ireland["league"]["opens"]["onOrAfter"] == "09-05", "PROMO-91: R-859's sourced Irish opening"
     assert [c["competition"] for c in ireland["cups"]] == ["fa-cup"], "Irish clubs keep the FA Cup days free"
@@ -370,7 +370,7 @@ def test_a_squad_position_may_be_the_forward_line_with_a_link_source():
     validate.check_record({"position": "forward", "source": "https://en.wikipedia.org/wiki/X"}, "squad_position",
                           "ok", rep, [])
     assert rep.errors == []
-    validate.check_record({"position": "striker", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
+    validate.check_record({"position": "wizard", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
                           "bad", rep, [])
     assert len(rep.errors) == 2, rep.errors
 
@@ -429,3 +429,141 @@ def test_a_follow_on_rebuild_keeps_the_scottish_cup_edition_and_calendar(tmp_pat
         assert f"scottish-cup-{season}" in ids, f"{season}: the Scottish Cup edition survives a --follow-on rebuild"
         assert rebuilt["editions"] == shipped["editions"], f"{season}: editions equal the shipped pack"
         assert rebuilt["countryCalendars"] == shipped["countryCalendars"], f"{season}: calendars equal the shipped pack"
+
+
+def test_a_country_narrowing_keeps_one_countrys_editions_calendar_tier_and_squads():
+    """ARG65-04: the staged 1965 shell lists the continent; the Argentina pack keeps Argentina."""
+    rec = {"editions": [{"competition": "ar", "participants": ["a", "b"]}, {"competition": "uy", "participants": ["c"]}],
+           "countries": ["argentina", "uruguay"], "countryTiers": {"argentina": "T1", "uruguay": "T3"},
+           "countryCalendars": [{"country": "argentina"}, {"country": "uruguay"}]}
+    comps = {"ar": {"country": "argentina"}, "uy": {"country": "uruguay"}}
+    kept = bsp.narrow_to_country(rec, "argentina", [{"club": "a"}, {"club": "b"}, {"club": "c"}], comps)
+    assert [s["club"] for s in kept] == ["a", "b"]
+    assert [e["competition"] for e in rec["editions"]] == ["ar"] and rec["countries"] == ["argentina"]
+    assert rec["countryTiers"] == {"argentina": "T1"} and rec["countryCalendars"] == [{"country": "argentina"}]
+
+
+def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
+    pack = validate.DEFAULT_ROOT / "season-1965"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
+    squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
+    assert len(squads) == 82 and all(len(s["players"]) >= 20 for s in squads)  # ARG65-07b: 80 + the 2 Primera D 1966 entrants
+    assert "1966" in manifest["seasons"] and (pack / "seasons/1966/season.json").exists()
+    assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)
+
+
+# ---- FIX-BUILD-ATOMIC: a failed build leaves the data root as it was ----
+
+def _snapshot(root):
+    return {p.relative_to(root).as_posix(): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def _tiny_root(tmp_path):
+    root = tmp_path / "gd"
+    (root / "season-x").mkdir(parents=True)
+    (root / "season-x" / "pack.json").write_text("{}", encoding="utf-8")
+    (root / "season-x" / "ids.json").write_text(json.dumps(
+        {"range": [1, 9], "next": 3, "ids": {"person": {"a": 1, "b": 2}}, "retired": {}}), encoding="utf-8")
+    (root / "index.txt").write_text("season-x\n", encoding="utf-8")
+    return root
+
+
+def _ok_validate(_root):
+    return type("R", (), {"errors": [], "warnings": []})()
+
+
+def test_a_build_naming_a_missing_person_fails_and_leaves_the_root_byte_identical(tmp_path, monkeypatch):
+    import shutil
+    root = _tiny_root(tmp_path)
+    before = _snapshot(root)
+
+    def fake_build(season, pack, work, staging, **kw):  # wipes like the real one, then hits the missing-person check
+        shutil.rmtree(work / pack)
+        raise SystemExit("1 records needed by the season but in neither a pack nor staging: person `ghost`")
+    monkeypatch.setattr(bsp, "build", fake_build)
+    try:
+        bsp.build_atomic("1889-90", "season-x", root, tmp_path / "staging")
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "ghost" in str(e)
+    assert _snapshot(root) == before
+    assert not (tmp_path / ".gd.building").exists()
+
+
+def test_an_ids_json_that_drops_a_number_fails_and_leaves_the_root_untouched(tmp_path, monkeypatch):
+    root = _tiny_root(tmp_path)
+    before = _snapshot(root)
+
+    def fake_build(season, pack, work, staging, **kw):
+        (work / pack / "ids.json").write_text(json.dumps(
+            {"range": [1, 9], "next": 3, "ids": {"person": {"a": 1}}, "retired": {}}), encoding="utf-8")
+        return {}
+    monkeypatch.setattr(bsp, "build", fake_build)
+    monkeypatch.setattr(bsp.validate, "validate", _ok_validate)
+    try:
+        bsp.build_atomic("1889-90", "season-x", root, tmp_path / "staging")
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "append-only" in str(e) and "`b`" in str(e)
+    assert _snapshot(root) == before
+    assert not (tmp_path / ".gd.building").exists() and not (tmp_path / ".gd.old").exists()
+
+
+def test_a_normal_atomic_build_swaps_the_changed_pack_in(tmp_path, monkeypatch):
+    root = _tiny_root(tmp_path)
+
+    def fake_build(season, pack, work, staging, **kw):
+        (work / pack / "new.json").write_text("[]", encoding="utf-8")
+        (work / pack / "ids.json").write_text(json.dumps(
+            {"range": [1, 9], "next": 4, "ids": {"person": {"a": 1, "b": 2, "c": 3}}, "retired": {}}), encoding="utf-8")
+        return {"clubs": 0}
+    monkeypatch.setattr(bsp, "build", fake_build)
+    monkeypatch.setattr(bsp.validate, "validate", _ok_validate)
+    assert bsp.build_atomic("1889-90", "season-x", root, tmp_path / "staging") == {"clubs": 0}
+    assert (root / "season-x" / "new.json").exists()
+    assert json.loads((root / "season-x" / "ids.json").read_text(encoding="utf-8"))["ids"]["person"]["c"] == 3
+    assert (root / "index.txt").read_text(encoding="utf-8") == "season-x\n"
+    assert not (tmp_path / ".gd.building").exists() and not (tmp_path / ".gd.old").exists()
+
+
+def test_a_split_season_has_no_next_calendar_year(tmp_path):
+    """REBUILD65: the England + Scotland rebuild (`--country england,scotland` on 1965-66) no longer parses '1965-66'."""
+    assert bsp.next_calendar_season("1965-66", tmp_path, ["england", "scotland"], {}) is None
+
+
+def _retire_setup(tmp_path, monkeypatch, staged_people):
+    import types
+    root, staging = tmp_path / "gd", tmp_path / "staging"
+    (root / "season-x").mkdir(parents=True)
+    staging.mkdir()
+    reg = {"range": [1, 9], "next": 5, "ids": {"person": {"kept": 1, "filler": 2, "old-gen": 3, "real": 4}},
+           "retired": {"person": ["gone"]}}
+    (root / "season-x" / "ids.json").write_text(json.dumps(reg), encoding="utf-8")
+    (staging / "people.json").write_text(json.dumps(staged_people), encoding="utf-8")
+    ids = {k: set() for k in bsp.validate.KINDS}
+    ids["person"] = {"kept"}
+    scan = types.SimpleNamespace(ids=ids, aliases={k: {} for k in bsp.validate.KINDS},
+                                 registries={"season-x": (reg, "season-x/ids.json")})
+    monkeypatch.setattr(bsp.validate, "scan", lambda r, *a: scan)
+    return root, staging
+
+
+def test_fillers_that_left_the_squads_are_retired_with_their_numbers(tmp_path, monkeypatch):
+    """REBUILD65: staged fillers and the pack's own last-build fillers keep their numbers and go to `retired`."""
+    root, staging = _retire_setup(tmp_path, monkeypatch, [{"id": "filler", "generated": True},
+                                                          {"id": "real", "generated": True}])
+    out = bsp.retire_left_fillers(root, "season-x", staging, {"old-gen"})
+    assert sorted(r for _k, r in out) == ["filler", "old-gen", "real"]
+    reg = json.loads((root / "season-x" / "ids.json").read_text(encoding="utf-8"))
+    assert reg["ids"]["person"] == {"kept": 1, "filler": 2, "old-gen": 3, "real": 4}  # numbers never move
+    assert reg["retired"]["person"] == ["filler", "gone", "old-gen", "real"]
+
+
+def test_a_sourced_man_who_left_the_pack_fails_the_build(tmp_path, monkeypatch):
+    root, staging = _retire_setup(tmp_path, monkeypatch, [{"id": "filler", "generated": True}, {"id": "real"}])
+    try:
+        bsp.retire_left_fillers(root, "season-x", staging, {"old-gen"})
+        assert False, "must fail"
+    except SystemExit as e:
+        assert "`real`" in str(e) and "filler" not in str(e)

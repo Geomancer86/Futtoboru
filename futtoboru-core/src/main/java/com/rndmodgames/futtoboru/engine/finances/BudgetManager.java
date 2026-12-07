@@ -87,7 +87,9 @@ public class BudgetManager {
     private final List<DebtListener> listeners = new ArrayList<>();
     private BiFunction<Club, LocalDateTime, ClubExpenses> weekSampler;
     private Supplier<Map<String, BigDecimal>> rules = FinanceRules::rules;
-    private Supplier<List<BankRate.Change>> rates = BankRate::series;
+    /** ECO-16: the series a club borrows at (its country's own, else the Bank of England's) and that series' country */
+    private java.util.function.Function<Club, List<BankRate.Change>> rates = BankRate::forClub;
+    private java.util.function.Function<Club, String> ownSeries = BankRate::ownSeriesOf;
 
     /** @param messages the inbox for the player's club's warnings (null: no letters) */
     public BudgetManager(Supplier<SaveGame> game, MessageManager messages) {
@@ -98,7 +100,15 @@ public class BudgetManager {
     /** FIN-OD: the finance rules and the Bank Rate series to use (tests; the loaded data by default) */
     public void setData(Supplier<Map<String, BigDecimal>> rules, Supplier<List<BankRate.Change>> rates) {
         this.rules = rules;
-        this.rates = rates;
+        this.rates = club -> rates.get();
+        this.ownSeries = club -> null;
+    }
+
+    /** ECO-16: the finance rules, with each club borrowing at its own country's series on the loaded data (tests) */
+    public void setRules(Supplier<Map<String, BigDecimal>> rules) {
+        this.rules = rules;
+        this.rates = BankRate::forClub;
+        this.ownSeries = BankRate::ownSeriesOf;
     }
 
     public void addListener(DebtListener listener) {
@@ -128,9 +138,10 @@ public class BudgetManager {
         }
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         if (balance.signum() < 0) {
-            // FIN-OD: Bank Rate on the day plus the margin, a week's worth on the debt the week opened with
+            // FIN-OD: Bank Rate on the day plus the margin, a week's worth on the debt the week opened with;
+            // ECO-16: the club's own country's series (Argentina's banks), the Bank of England's elsewhere
             BigDecimal interest = Overdraft.weeklyInterest(balance.negate(),
-                    Overdraft.annualRate(rates.get(), rules.get(), now.toLocalDate()));
+                    Overdraft.annualRate(rates.apply(club), rules.get(), now.toLocalDate()));
             week.setInterestExpenses(interest);
             week.calculateTotal();
         }
@@ -197,7 +208,7 @@ public class BudgetManager {
         SaveGame g = game != null ? game.get() : null;
         String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
                 budget.getSeason()) : null;
-        BigDecimal paid = Guarantors.amount(club, standing);
+        BigDecimal paid = Guarantors.amount(club, standing, level(g, now.toLocalDate()));
         if (paid.signum() <= 0) {
             return;
         }
@@ -265,7 +276,7 @@ public class BudgetManager {
         SaveGame g = game != null ? game.get() : null;
         String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
                 season) : null;
-        b.setFacilityLimit(Overdraft.limit(club, standing, rules.get()));
+        b.setFacilityLimit(Overdraft.limit(club, standing, rules.get(), level(g, from)));
         if (last != null) {
             b.setNearWarned(last.isNearWarned());
             b.setWarnedLevel(last.getWarnedLevel());
@@ -273,6 +284,12 @@ public class BudgetManager {
             b.setLastLevel(last.getLastLevel());
         }
         return b;
+    }
+
+    /** ECO65-WALK: the price level of {@code day} for the overdraft's figures (pounds of 1888, like the running costs) */
+    private static BigDecimal level(SaveGame g, LocalDate day) {
+        FinanceRules.Base base = FinanceRules.base(FinanceRules.OVERDRAFT_GUARANTEE_LEAGUE);
+        return com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(g, day, base.baseYear(), base.currency());
     }
 
     /** A week's ground: rent and upkeep */
@@ -368,7 +385,7 @@ public class BudgetManager {
         if (messages == null || !mine(club) || debt(club).signum() <= 0) {
             return;
         }
-        List<BankRate.Change> series = rates.get();
+        List<BankRate.Change> series = rates.apply(club);
         LocalDate day = now.toLocalDate();
         BankRate.Change changed = BankRate.changedBetween(series, day.minusDays(7), day);
         if (changed == null) {
@@ -378,7 +395,8 @@ public class BudgetManager {
         Object[] args = { MessageManager.formatDay(now.getDayOfMonth(), now.getMonthValue(), now.getYear()),
                 Overdraft.percent(changed.rate()), Overdraft.percent(rate), BookMoney.text(club, debt(club)),
                 BookMoney.text(club, Overdraft.weeklyInterest(debt(club), rate)) };
-        String why = LanguageModLoader.format(Overdraft.whyKey(series, day), Overdraft.percent(changed.rate()));
+        String why = LanguageModLoader.format(Overdraft.whyKey(series, day, ownSeries.apply(club)),
+                Overdraft.percent(changed.rate()));
         send(MESSAGE_BANK_RATE, MessagePriority.NORMAL, LanguageModLoader.format("finances_msg_bank_rate_title", args),
                 why + " " + LanguageModLoader.format("finances_msg_bank_rate_body", args), now);
     }
@@ -390,16 +408,33 @@ public class BudgetManager {
         return Overdraft.annualRate(BankRate.series(), FinanceRules.rules(), day);
     }
 
-    /** FIN-OD: this week's interest on the club's debt at the rate of {@code day} (pounds; none out of debt) */
+    /** ECO-16: what {@code club}'s overdraft costs a year on {@code day}: its country's series plus the margin */
+    public static BigDecimal annualRate(Club club, LocalDate day) {
+        return Overdraft.annualRate(BankRate.forClub(club), FinanceRules.rules(), day);
+    }
+
+    /** FIN-OD: this week's interest on the club's debt at the rate of {@code day} (book money; none out of debt) */
     public static BigDecimal weeklyInterest(Club club, LocalDate day) {
-        return Overdraft.weeklyInterest(debt(club), annualRate(day));
+        return Overdraft.weeklyInterest(debt(club), annualRate(club, day));
     }
 
     /** FIN-OD: the why line of the bank's rate on {@code day}: "The Bank has raised its rate to 6 per cent..." */
     public static String bankRateWhy(LocalDate day) {
-        List<BankRate.Change> series = BankRate.series();
-        String key = Overdraft.whyKey(series, day);
+        return bankRateWhy(null, day);
+    }
+
+    /** ECO-16: the why line of the rate {@code club} borrows at on {@code day} (its country's bank, else the Bank's) */
+    public static String bankRateWhy(Club club, LocalDate day) {
+        List<BankRate.Change> series = BankRate.forClub(club);
+        String key = Overdraft.whyKey(series, day, BankRate.ownSeriesOf(club));
         return key == null ? "" : LanguageModLoader.format(key, Overdraft.percent(BankRate.on(series, day)));
+    }
+
+    /** ECO-16: the screen's rate line for {@code club} on {@code day}: the base rate and what the overdraft costs */
+    public static String bankRateLine(Club club, LocalDate day) {
+        List<BankRate.Change> series = BankRate.forClub(club);
+        return LanguageModLoader.format(Overdraft.rateLineKey(BankRate.ownSeriesOf(club)),
+                Overdraft.percent(BankRate.on(series, day)), Overdraft.percent(annualRate(club, day)));
     }
 
     private void warnBudget(Club club, Budget b, LocalDateTime now) {

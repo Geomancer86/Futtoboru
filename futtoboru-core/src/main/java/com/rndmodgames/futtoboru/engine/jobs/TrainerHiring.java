@@ -702,7 +702,7 @@ public final class TrainerHiring {
             }
         }
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(MSG_APPLICANTS);
         m.setPriority(MessagePriority.NORMAL);
@@ -743,7 +743,7 @@ public final class TrainerHiring {
 
     private static Message message(SaveGame game, String type, MessagePriority priority, LocalDateTime now) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.JOB);
         m.setMessageType(type);
         m.setPriority(priority);

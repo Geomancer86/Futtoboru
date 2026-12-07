@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,tsv-1860-muenchen,34,20,10,4,80,40,50,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,2,borussia-dortmund,34,19,9,6,70,36,47,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,3,fc-bayern-muenchen,34,20,7,7,71,38,47,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,4,werder-bremen,34,21,3,10,76,40,45,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,5,1-fc-koeln,34,19,6,9,74,41,44,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,6,1-fc-nuernberg,34,14,11,9,54,43,39,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,7,eintracht-frankfurt,34,16,6,12,64,46,38,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,8,msv-duisburg,34,14,8,12,70,48,36,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,9,hamburger-sv,34,13,8,13,64,52,34,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,10,eintracht-braunschweig,34,11,12,11,49,49,34,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,11,vfb-stuttgart,34,13,6,15,42,48,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,12,hannover-96,34,11,8,15,59,57,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,13,borussia-monchengladbach,34,9,11,14,57,68,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,14,fc-schalke-04,34,10,7,17,33,55,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,15,1-fc-kaiserslautern,34,8,10,16,42,65,26,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,16,karlsruher-sc,34,9,6,19,35,71,24,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,17,borussia-neunkirchen-1965,34,9,4,21,32,82,22,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html
+1965-66,18,tasmania-berlin-1965,34,2,4,28,15,108,8,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga;https://www.rsssf.org/tablesd/duit66.html

@@ -67,9 +67,16 @@ public final class ForeignLeagueManifest {
      * @param rules     W65-08: the rules of its generated seasons
      * @param relegation W65-09: who leaves and who comes in between generated seasons (closed when absent)
      * @param depth     C2-16: the dated depth blocks (empty = a digest every season)
+     * @param pyramid   C2-18d: the pyramid level this league is (null = none; its seasons are its own)
      */
     public record Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
-            String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth) {
+            String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth, Pyramid pyramid) {
+
+        /** an entry in no pyramid */
+        public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
+                String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth) {
+            this(id, country, resource, calendar, firstYear, detail, textKey, rules, relegation, depth, null);
+        }
 
         /** an entry with no depth blocks (a digest every season) */
         public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
@@ -176,6 +183,18 @@ public final class ForeignLeagueManifest {
     public record PoolClub(String id, String name) {
     }
 
+    /**
+     * C2-18d: a league as one level of a pyramid ({@code pyramids.json}); its generated seasons take their members
+     * from {@link com.rndmodgames.futtoboru.engine.season.PyramidRollover} over all the levels' tables.
+     *
+     * @param id     the pyramid's data id
+     * @param level  the level (1 = top)
+     * @param titles start year to the club that won the title when the printed table's first row did not (a title
+     *               decided by a play-off after a final-stage table); empty = the table's first row
+     */
+    public record Pyramid(String id, int level, Map<Integer, String> titles) {
+    }
+
     /** @return the game's manifest, read once */
     public static synchronized List<Entry> entries() {
         if (main == null) {
@@ -222,13 +241,27 @@ public final class ForeignLeagueManifest {
                 }
                 out.add(new Entry(r.getString("id"), country, r.getString("resource"), calendar, r.getInt("firstYear"),
                         detail, r.getString("textKey", "foreign_" + country + "_name"), rules(r, calendar, resource),
-                        relegation(r, resource), LeagueDepth.blocks(r.get("depth"), resource)));
+                        relegation(r, resource), LeagueDepth.blocks(r.get("depth"), resource), pyramid(r)));
             }
         } catch (IOException | RuntimeException e) {
             Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "cannot read " + resource + ": " + e);
             return List.of();
         }
         return Collections.unmodifiableList(out);
+    }
+
+    /** C2-18d: @return the pyramid level of an entry, or null */
+    static Pyramid pyramid(JsonValue r) {
+        JsonValue p = r.get("pyramid");
+        if (p == null || !p.isObject() || p.getString("id", null) == null) {
+            return null;
+        }
+        Map<Integer, String> titles = new HashMap<>();
+        JsonValue t = p.get("titles");
+        for (JsonValue c = t == null ? null : t.child; c != null; c = c.next) {
+            titles.put(Integer.parseInt(c.name), c.asString());
+        }
+        return new Pyramid(p.getString("id"), p.getInt("level", 1), Collections.unmodifiableMap(titles));
     }
 
     /** @return the rules of an entry: its own keys over its calendar's default */
