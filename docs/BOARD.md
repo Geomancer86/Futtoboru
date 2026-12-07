@@ -39,6 +39,16 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
+**Regens with the 1965 start (D75 amended, REGENS.md §11): RG-1b lands before RP-15 banded fill; RG-3b before the 1965 dry run:**
+| Card | What | Model | Needs / source |
+|---|---|---|---|
+| RG-1a | name pools per country + decade from all packs' people.json (`tools/data/build_name_pools.py` → `gamedata/core/names/<country>.json`), real full names barred | Sonnet | REGENS §6, §11 |
+| RG-1b | NameGenerator + CandidatePools/ContractManager/AiSquads/gen_fill/fill_squad use country + decade pools; drop argentina→england alias | Sonnet | RG-1a |
+| RG-3a | hidden `ceiling` on Player (optional in save, derived for old saves), assigned by every generator | Opus | REGENS §4 |
+| RG-3b | Ageing grows toward the ceiling; re-pin Ageing tests | Opus | RG-3a |
+| RG-2 | player fame from apps/goals/caps/honours/evidence → Person.reputation | Sonnet | REGENS §8 |
+| Regen lane (standing) | after A: one lane slot works RG-4 → RG-13 → P5 in order, one card at a time | Sonnet (Opus where engine/save) | REGENS §8, §11 |
+
 **Fix first (red):**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
