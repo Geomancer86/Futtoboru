@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ER66-DESIGN (ERA_RULES_1966_1972 design card, docs only; data lane follows, D79) (WS lane) | WORKSTATION | `ws/ER66-DESIGN` | 2026-12-07 |
 | FIX-BUILD-CHURN (builder redraws its own generated men each build) → ECO65-ANCHOR (D79: RP-31c money into the 1965 economy) → FA-QUAL65 (research PM slot, sequential) | WORKSTATION | `ws/FIX-BUILD-CHURN`, `ws/ECO65-ANCHOR`, `ws/FA-QUAL65` | 2026-12-07 |
 | RG-18 (P5: hype lines for boys) (research PM slot); CAL65-FIXb (ECS 1965 scoring) (WS lane) | WORKSTATION | `ws/RG-18`, `ws/CAL65-FIXb` | 2026-12-07 |
 | RG-15 / FIX-PACK96-BLOCK (research PM slots); FIX-GATE65 (1965 gate under the League minimum, D31, WS lane) | WORKSTATION | `ws/RG-15`, `ws/FIX-PACK96-BLOCK`, `ws/FIX-GATE65` | 2026-12-07 |
