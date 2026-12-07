@@ -75,6 +75,8 @@ public class ReElectionManager {
     public static final String MSG_RESULT = "REELECTION_RESULT";
     /** ALL-01d: "Apply to the League?" to the player's club outside it (Apply / Not this year). */
     public static final String MSG_APPLY = "REELECTION_APPLY";
+    /** ER66-07: the voting member's letter (back a candidate / leave it to the committee). */
+    public static final String MSG_BALLOT = "REELECTION_BALLOT";
 
     /** ALL-01d: an Alliance club's case before the League: its Alliance table plus this (D30: placeholder). */
     static final double ALLIANCE_BONUS = 0.10;
@@ -212,6 +214,9 @@ public class ReElectionManager {
         if (tested != null && tested > 0) {
             retiring = 0;
         }
+        if (retiring > 0 && noVote.test(league, nextOpening)) {
+            retiring = 0; // ER66-07: league.reelection NONE, no vote, the places stay as the table left them
+        }
         Integer size = sizes.apply(league, nextOpening);
         int extra = extraPlaces(standings.size(), size);
         // LG-1892b: a Second Division filled at the same meeting, and the Cup holder excused (era, default none)
@@ -275,6 +280,7 @@ public class ReElectionManager {
         // fewer candidates than the meeting's places and chairs, solvent clubs that did not roll apply too, best
         // standing first, until there are enough; the rest stay where they are (the Alliance carries on at level 3)
         floorApplicants(vote, floor, league, season, now);
+        pinHistory(league, vote, startYear, ownBefore); // ER66-07
         season.setReElection(vote);
         Log.info(Log.ENGINE_AUTHORITY, "ReElectionManager", league.getName() + ": " + retiring + " clubs seek re-election, "
                 + extra + " new places, " + vote.getApplicantIds().size() + " applicants, meeting "
@@ -285,6 +291,10 @@ public class ReElectionManager {
         Club own = ownClub();
         if (own != null && own.getId().equals(vote.getOwnClubId())) {
             messages.deliverMessage(applyMessage(league, season, vote, own, now)); // ALL-01d
+        }
+        if (own != null && startYear >= ReElectionBallot.FROM_SEASON_YEAR && Leagues.lists(league, own)
+                && !vote.getRetiringIds().contains(own.getId()) && !vote.candidates().isEmpty()) {
+            messages.deliverMessage(ballotMessage(league, season, vote)); // ER66-07: the member's vote
         }
         if (own != null && vote.candidates().contains(own.getId())) {
             boolean member = vote.getRetiringIds().contains(own.getId());
@@ -301,6 +311,82 @@ public class ReElectionManager {
             }
         }
         return true;
+    }
+
+    /** ER66-07: whether the era holds no vote for this league on a day (default: the era word); tests replace it. */
+    private java.util.function.BiPredicate<League, LocalDate> noVote = this::eraHasNoVote;
+
+    /** Tests: whether the league holds no re-election vote on a day. */
+    public void setNoVote(java.util.function.BiPredicate<League, LocalDate> noVote) {
+        this.noVote = noVote != null ? noVote : this::eraHasNoVote;
+    }
+
+    /** ER66-07: true when the era word {@code league.reelection} is NONE for this English League division. */
+    private boolean eraHasNoVote(League league, LocalDate day) {
+        String id = dataIdOf(league);
+        if (id == null || !Leagues.ENGLAND_FL.equals(Pyramids.ofDivision(id))) {
+            return false;
+        }
+        return com.rndmodgames.futtoboru.engine.era.PostwarRules.reelection(EraRules.at(day, Leagues.FOOTBALL_LEAGUE))
+                == com.rndmodgames.futtoboru.engine.era.PostwarRules.Reelection.NONE;
+    }
+
+    /**
+     * ER66-07: history wins in the pinned years ({@link ReElectionHistory}): the club that went out is among the
+     * retiring (the best placed of them makes room if it finished higher), the club that came in is an applicant when
+     * it has a record. Nothing happens when the club that went out is not in this League.
+     */
+    private void pinHistory(League league, ReElection vote, int startYear, Club own) {
+        ReElectionHistory.Swap swap = ReElectionHistory.of(startYear);
+        if (swap == null || vote.getRetiringIds().isEmpty()) {
+            return;
+        }
+        Club out = ReElectionHistory.find(save(), swap.outDataId());
+        if (out == null || !Leagues.lists(league, out)) {
+            return;
+        }
+        if (!vote.getRetiringIds().contains(out.getId())) {
+            vote.getRetiringIds().remove(0);
+            vote.getRetiringIds().add(out.getId());
+        }
+        Club in = ReElectionHistory.find(save(), swap.inDataId());
+        Long inId = null;
+        if (in != null && !Leagues.lists(league, in) && (own == null || !own.getId().equals(in.getId()))) {
+            if (!vote.getApplicantIds().contains(in.getId())) {
+                vote.getApplicantIds().add(in.getId());
+            }
+            inId = in.getId();
+        }
+        vote.setPinned(out.getId(), inId);
+    }
+
+    /** ER66-07: a pinned vote: the club that went out has no friends at the meeting, the one that came in has many. */
+    static void pinBias(ReElection vote, List<Long> candidates, double[] standing) {
+        int out = vote.getPinnedOutId() != null ? candidates.indexOf(vote.getPinnedOutId()) : -1;
+        int in = vote.getPinnedInId() != null ? candidates.indexOf(vote.getPinnedInId()) : -1;
+        if (out >= 0) {
+            standing[out] = 0.01;
+        }
+        if (in >= 0) {
+            standing[in] += 2.0;
+        }
+    }
+
+    /** ER66-07: whatever the dice did, a pinned club that went out is not elected and the next best takes its place. */
+    static void pinResult(ReElection vote, List<Long> candidates, List<Integer> order) {
+        Long out = vote.getPinnedOutId();
+        if (out == null || !vote.getElectedIds().remove(out)) {
+            return;
+        }
+        for (int i : order) {
+            Long id = candidates.get(i);
+            if (vote.getElectedIds().size() >= vote.getPlaces()) {
+                break;
+            }
+            if (!id.equals(out) && !vote.getElectedIds().contains(id)) {
+                vote.getElectedIds().add(id);
+            }
+        }
     }
 
     /** LG-1892h: a club deeper in debt than this is insolvent and does not apply as of right (D30: placeholder). */
@@ -786,13 +872,22 @@ public class ReElectionManager {
                 standing[i] += ExpansionCampaign.bonus(save(), candidates.get(i), campaignYear); // ELECT-92
             }
         }
+        pinBias(vote, candidates, standing); // ER66-07
         List<Club> voters = new ArrayList<>();
         for (Club c : league.getLeagueClubs()) {
             if (c != null && !vote.getRetiringIds().contains(c.getId())) {
                 voters.add(c);
             }
         }
-        int[] votes = tally(candidates, standing, voters, vote.getPlaces(), season.getId());
+        // ER66-07: the secretary of a voting member club may have backed a candidate: his vote goes there first
+        int backed = vote.getOwnBackedId() != null ? candidates.indexOf(vote.getOwnBackedId()) : -1;
+        forcedFirst = backed >= 0 && ownClub != null ? Map.of(ownClub.getId(), backed) : null;
+        int[] votes;
+        try {
+            votes = tally(candidates, standing, voters, vote.getPlaces(), season.getId());
+        } finally {
+            forcedFirst = null;
+        }
 
         List<Integer> order = new ArrayList<>();
         for (int i = 0; i < candidates.size(); i++) {
@@ -809,6 +904,7 @@ public class ReElectionManager {
         for (int k = 0; k < Math.min(vote.getPlaces(), order.size()); k++) {
             vote.getElectedIds().add(candidates.get(order.get(k)));
         }
+        pinResult(vote, candidates, order); // ER66-07
         if (vote.hasSecondBallot()) {
             secondBallot(league, season, vote, candidates, standing, clubs); // LG-1892b
         }
@@ -981,6 +1077,9 @@ public class ReElectionManager {
         return tally(candidates, standing, voters, places, "reelection:vote:" + seasonId);
     }
 
+    /** ER66-07: the voter id -> candidate index named first (the player's backed club); null when none. */
+    private Map<Long, Integer> forcedFirst;
+
     /** The same, each voter's dice forked from {@code stream} + its id (LG-1892b: ballot two has its own). */
     int[] tally(List<Long> candidates, double[] standing, List<Club> voters, int places, String stream) {
         int[] votes = new int[candidates.size()];
@@ -992,7 +1091,14 @@ public class ReElectionManager {
                 double w = Math.max(0.01, standing[i] * liking);
                 weight[i] = w * w;
             }
-            for (int k = 0; k < Math.min(places, candidates.size()); k++) {
+            int first = 0;
+            Integer forced = forcedFirst != null ? forcedFirst.get(voter.getId()) : null;
+            if (forced != null && places > 0) { // ER66-07: the secretary's backed club is named first
+                votes[forced]++;
+                weight[forced] = 0;
+                first = 1;
+            }
+            for (int k = first; k < Math.min(places, candidates.size()); k++) {
                 double total = 0;
                 for (double w : weight) {
                     total += w;
@@ -1406,6 +1512,7 @@ public class ReElectionManager {
             text.append(LanguageModLoader.format("msg_reelection_meeting_grows", vote.getGrowsTo(),
                     vote.getExtraPlaces())).append("\n\n");
         }
+        text.append(inOutLine(vote)).append("\n\n"); // ER66-07
         for (int i : order) {
             Club c = clubs.get(candidates.get(i));
             text.append(LanguageModLoader.format("msg_reelection_votes_row", c != null ? c.getName() : candidates.get(i),
@@ -1427,6 +1534,39 @@ public class ReElectionManager {
         }
         return message(MessageCategory.AUTHORITY, MSG_MEETING, MessagePriority.NORMAL,
                 LanguageModLoader.format("msg_reelection_meeting_title", seasonName(league, season)), text.toString());
+    }
+
+    /** ER66-07: who is in and who is out after the vote (members voted out; non-League clubs elected). */
+    String inOutLine(ReElection vote) {
+        List<Long> out = new ArrayList<>();
+        for (Long id : vote.getRetiringIds()) {
+            if (!vote.getElectedIds().contains(id)) {
+                out.add(id);
+            }
+        }
+        List<Long> in = new ArrayList<>();
+        for (Long id : vote.getElectedIds()) {
+            if (!vote.getRetiringIds().contains(id)) {
+                in.add(id);
+            }
+        }
+        return LanguageModLoader.format("msg_reelection_inout", out.isEmpty() ? LanguageModLoader.getValue(
+                "msg_reelection_none") : names(out), in.isEmpty() ? LanguageModLoader.getValue(
+                "msg_reelection_none") : names(in));
+    }
+
+    /** ER66-07: the letter to a voting member before the meeting: who stands, and the choice to back one club. */
+    private Message ballotMessage(League league, CompetitionEdition season, ReElection vote) {
+        Message m = message(MessageCategory.AUTHORITY, MSG_BALLOT, MessagePriority.NORMAL,
+                LanguageModLoader.format("msg_reelection_ballot_title", seasonName(league, season)),
+                LanguageModLoader.format("msg_reelection_ballot_text", league.getName(), vote.getPlaces(),
+                        day(vote.getMeeting()), names(vote.getRetiringIds()), names(vote.getApplicantIds())));
+        m.setId(save().nextLetterId());
+        vote.setOwnBallotLetterId(m.getId());
+        LocalDate today = save().getGameDate().toLocalDate();
+        LocalDate replyBy = vote.getMeeting().toLocalDate().minusDays(1);
+        ReplyMarks.mark(m, replyBy.isBefore(today) ? today : replyBy);
+        return m;
     }
 
     private Message resultMessage(League league, CompetitionEdition season, ReElection vote, Club own,

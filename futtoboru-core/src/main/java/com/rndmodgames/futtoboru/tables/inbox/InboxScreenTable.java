@@ -900,6 +900,12 @@ public class InboxScreenTable extends VisTable {
             }
         }
 
+        // ER66-07: a voting member's ballot before the annual meeting (back a club / leave it to the committee)
+        VisTable ballot = BallotLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (ballot != null) {
+            messageDetailTable.add(ballot).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // ALL-01b: the invitation to found the Football Alliance (Join / Decline)
         VisTable alliance = AllianceLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (alliance != null) {

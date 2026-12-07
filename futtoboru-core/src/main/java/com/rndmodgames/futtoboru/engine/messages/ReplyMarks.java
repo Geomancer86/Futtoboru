@@ -139,6 +139,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(type)) {
             return com.rndmodgames.futtoboru.engine.season.ReElectionCanvass.answered(game); // RE-01: the canvass is chosen
         }
+        if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_BALLOT.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.season.ReElectionBallot.answered(game, m); // ER66-07: back / leave
+        }
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_APPLY.equals(type)
                 || (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_RESULT.equals(type)
                         && com.rndmodgames.futtoboru.engine.season.ReElectionManager.voteOfLetter(game, m) != null)) {

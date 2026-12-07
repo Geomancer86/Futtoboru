@@ -123,6 +123,53 @@ public class ReElection implements Serializable {
         return ownAnswer != null ? ownAnswer : ownDefault;
     }
 
+    /** ER66-07: the player's club votes as a member: the letter that asks (its id); null when it holds no vote here. */
+    private Long ownBallotLetterId;
+    /** ER66-07: the candidate the secretary backs first; null = the committee's default (the standing as it is). */
+    private Long ownBackedId;
+    /** ER66-07: true once the secretary answered the ballot letter (backed a club or left it to the committee). */
+    private Boolean ownBallotDone;
+    /** ER66-07: history pinned this vote (the club that goes out, the club that comes in); null when it did not. */
+    private Long pinnedOutId;
+    private Long pinnedInId;
+
+    public Long getOwnBallotLetterId() {
+        return ownBallotLetterId;
+    }
+
+    public void setOwnBallotLetterId(Long id) {
+        this.ownBallotLetterId = id;
+    }
+
+    public Long getOwnBackedId() {
+        return ownBackedId;
+    }
+
+    public void setOwnBackedId(Long id) {
+        this.ownBackedId = id;
+    }
+
+    public boolean isOwnBallotDone() {
+        return Boolean.TRUE.equals(ownBallotDone);
+    }
+
+    public void setOwnBallotDone(boolean done) {
+        this.ownBallotDone = done;
+    }
+
+    public Long getPinnedOutId() {
+        return pinnedOutId;
+    }
+
+    public Long getPinnedInId() {
+        return pinnedInId;
+    }
+
+    public void setPinned(Long outId, Long inId) {
+        this.pinnedOutId = outId;
+        this.pinnedInId = inId;
+    }
+
     /** LG-14: new League places in this vote (the League grows); null in older saves and when it keeps its size. */
     private Integer extraPlaces;
     /** LG-14: the League's size next season when it grows; null otherwise. */
