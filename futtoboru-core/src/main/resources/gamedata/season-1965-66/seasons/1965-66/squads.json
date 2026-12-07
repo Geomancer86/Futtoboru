@@ -14587,6 +14587,138 @@
     "president": "tommy-merrie-1905"
   },
   {
+    "club": "cambridge-united",
+    "players": [
+      "norman-galley-1939",
+      "peter-harrison-1945",
+      "peter-dawkins-1941",
+      "jimmy-machin-1943",
+      "peter-machin-1939",
+      "gerry-sharpe-1945",
+      "dave-oates-1943",
+      "mike-brooks-1938",
+      "dave-johnson-1945",
+      "roy-clarke-1937",
+      "graham-darcy-1943",
+      "mike-trollope-1942"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). PROMO-CAMB-HER: balance 2000 is a placeholder (D30), as for the pack's other non-League clubs with 12 men.",
+    "balance": 2000,
+    "ground": "abbey-stadium-cambridge",
+    "positions": {
+      "norman-galley-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "peter-harrison-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "peter-dawkins-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-machin-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "peter-machin-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "gerry-sharpe-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dave-oates-1943": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "mike-brooks-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "dave-johnson-1945": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "roy-clarke-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "graham-darcy-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "mike-trollope-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "norman-galley-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-harrison-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-dawkins-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jimmy-machin-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-machin-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "gerry-sharpe-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dave-oates-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mike-brooks-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dave-johnson-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roy-clarke-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "graham-darcy-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mike-trollope-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
     "club": "colchester-united",
     "players": [
       "john-fowler-1933",

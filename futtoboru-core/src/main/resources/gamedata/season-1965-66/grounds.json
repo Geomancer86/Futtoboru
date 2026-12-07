@@ -579,12 +579,22 @@
   },
   {
     "id": "hereford-united-ground",
-    "name": "Hereford United ground",
+    "name": "Edgar Street",
     "capacity": 3000,
     "sources": [
       "https://en.wikipedia.org/wiki/Hereford_United_F.C."
     ],
-    "notes": "START-89: generated ground for hereford-united 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "PROMO-CAMB-HER: Edgar Street, where Hereford United played throughout (Wikipedia; no opening year printed). START-89: capacity 3000 is a placeholder (D30, D67): the only figure printed is modern (infobox 5,250), no 1960s capacity."
+  },
+  {
+    "id": "abbey-stadium-cambridge",
+    "name": "Abbey Stadium",
+    "capacity": 3000,
+    "opened": 1932,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "PROMO-CAMB-HER: Cambridge United's ground on Newmarket Road, used since 1932 (opening match a friendly v Cambridge University Press on 31 August 1932, Wikipedia). The only capacities printed are modern (7,953 infobox, 8,127 stadium section), no 1960s figure: 3000 is the placeholder band of the pack's other non-League grounds (D30, D67)."
   },
   {
     "id": "ibrox-park-1899",

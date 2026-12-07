@@ -44595,5 +44595,161 @@
       "https://en.wikipedia.org/wiki/Barrow_A.F.C."
     ],
     "notes": "Generated free man for the 1965-66 start (START-89b, D65, placeholder D30): released at a 1965 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "norman-galley-1939",
+    "firstName": "Norman",
+    "lastName": "Galley",
+    "born": "1939-10-21",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "peter-harrison-1945",
+    "firstName": "Peter",
+    "lastName": "Harrison",
+    "born": "1945-07-20",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "peter-dawkins-1941",
+    "firstName": "Peter",
+    "lastName": "Dawkins",
+    "born": "1941-12-07",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "jimmy-machin-1943",
+    "firstName": "Jimmy",
+    "lastName": "Machin",
+    "born": "1943-06-16",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "peter-machin-1939",
+    "firstName": "Peter",
+    "lastName": "Machin",
+    "born": "1939-09-28",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "gerry-sharpe-1945",
+    "firstName": "Gerry",
+    "lastName": "Sharpe",
+    "born": "1945-01-11",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "dave-oates-1943",
+    "firstName": "Dave",
+    "lastName": "Oates",
+    "born": "1943-02-08",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "mike-brooks-1938",
+    "firstName": "Mike",
+    "lastName": "Brooks",
+    "born": "1938-01-25",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "dave-johnson-1945",
+    "firstName": "Dave",
+    "lastName": "Johnson",
+    "born": "1945-04-10",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "roy-clarke-1937",
+    "firstName": "Roy",
+    "lastName": "Clarke",
+    "born": "1937-12-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "graham-darcy-1943",
+    "firstName": "Graham",
+    "lastName": "Darcy",
+    "born": "1943-01-19",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
+  },
+  {
+    "id": "mike-trollope-1942",
+    "firstName": "Mike",
+    "lastName": "Trollope",
+    "born": "1942-06-10",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "Generated filler for cambridge-united 1965-66 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's england pool, birth year estimated."
   }
 ]

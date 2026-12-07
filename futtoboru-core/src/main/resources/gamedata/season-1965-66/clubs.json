@@ -96,6 +96,44 @@
     "notes": "C2-18R: Burton Albion, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as burton-albion (founded 1950), unverified). City not read. confidence placeholder."
   },
   {
+    "id": "cambridge-united",
+    "name": "Cambridge United",
+    "fullName": "Cambridge United Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1912,
+    "nicknames": [
+      {
+        "name": "The U's",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Abbey United",
+        "from": 1912,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+        ]
+      },
+      {
+        "name": "Cambridge United",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
+    ],
+    "notes": "R-329: founded 1912 as Abbey United, after the Abbey district of Cambridge; Cambridge United from 1951; professional from 1949; the page notes an unrelated club called Cambridge United existed from 1909. Abbey Stadium, Newmarket Road, since 1932 (opening match a friendly v Cambridge University Press on 31 August 1932; capacity 7,953 infobox, 8,127 stadium section, 7,937 introduction). Southern League Premier Division champions 1968-69 and 1969-70; elected to the Football League in 1970 in place of Bradford (Park Avenue); Fourth Division champions 1976-77; Third Division champions 1990-91; relegated 2005; Conference play-off winners 2014; FA Trophy 2013-14; promoted from League Two in 2026 (as printed). Page read to 100,000 of 186,096 characters. PROMO-CAMB-HER: promoted into the 1965-66 pack as a non-League club so the 1970 re-election vote (ER66-07) can pin it by id; a Southern League club in 1965-66 (champions 1968-69 and 1969-70), no FA Cup first-round place in 1965-66 read, so it has no cup edition entry. Squad = generated men (D65), ground = placeholder capacity (D30)."
+  },
+  {
     "id": "colchester-united",
     "name": "Colchester United",
     "fullName": "Colchester United Football Club",

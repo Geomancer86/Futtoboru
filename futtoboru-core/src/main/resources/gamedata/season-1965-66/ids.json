@@ -3,7 +3,7 @@
     860000,
     869999
   ],
-  "next": 865549,
+  "next": 865563,
   "ids": {
     "continent": {},
     "country": {},
@@ -71,7 +71,8 @@
       "selkirk-1965": 860065,
       "st-johnstone": 860066,
       "stirling-albion-fc": 860067,
-      "stranraer-fc": 860068
+      "stranraer-fc": 860068,
+      "cambridge-united": 865549
     },
     "ground": {
       "albion-rovers-ground-1965": 860073,
@@ -156,7 +157,8 @@
       "yeovil-town-1965-ground": 860152,
       "hampden-park-1903": 863872,
       "rugby-park": 863873,
-      "victoria-ground-stoke": 863874
+      "victoria-ground-stoke": 863874,
+      "abbey-stadium-cambridge": 865550
     },
     "person": {
       "aaron-king-1907": 860153,
@@ -5551,7 +5553,19 @@
       "benny-fascione-1943": 865545,
       "jackie-mulhall-1936": 865546,
       "john-gabriel-1945": 865547,
-      "bob-ritchie-1939": 865548
+      "bob-ritchie-1939": 865548,
+      "norman-galley-1939": 865551,
+      "peter-harrison-1945": 865552,
+      "peter-dawkins-1941": 865553,
+      "jimmy-machin-1943": 865554,
+      "peter-machin-1939": 865555,
+      "gerry-sharpe-1945": 865556,
+      "dave-oates-1943": 865557,
+      "mike-brooks-1938": 865558,
+      "dave-johnson-1945": 865559,
+      "roy-clarke-1937": 865560,
+      "graham-darcy-1943": 865561,
+      "mike-trollope-1942": 865562
     },
     "region": {},
     "season": {
