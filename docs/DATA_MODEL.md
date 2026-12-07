@@ -426,6 +426,9 @@ editions[fa-cup-1888-89].neutralVenues: { "rounds": [ {"round": "semi-final", "g
   later round is drawn once the round before is decided, `drawDaysAfterRound` days after its date at the earliest
   (`bracket` = paired by the first draw); round dates as P2-11 (fortnightly Saturdays back from `final`, from
   `properFrom`; extra rounds on `earlyRoundsOn`).
+- **START65-10 (optional):** league `extraDays` (month-days every division plays on, whatever the weekly rhythm:
+  holiday and Easter fixtures, a midweek opening; the other match days spread over the rest) and cup `roundDays`
+  (the proper rounds' own month-days, earliest first, instead of fortnightly Saturdays back from `final`).
 - **Neutral grounds:** the cup rounds (`final`, `semi-final`, `quarter-final`, counted back from the final) played
   at a neutral ground, with the candidate grounds; the game draws one per tie when its clubs are known
   (`fork("venue:<match>")`), never a club's own nor one another tie uses that day; a replay stays there. `gate`:
