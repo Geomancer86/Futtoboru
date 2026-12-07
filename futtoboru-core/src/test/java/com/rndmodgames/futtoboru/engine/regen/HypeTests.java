@@ -80,7 +80,7 @@ class HypeTests extends BaseTest {
     }
 
     /** a young right winger shaped like the star, ceiling given */
-    private static Player youngMan(long id, int birthYear, double ceiling) {
+    static Player youngMan(long id, int birthYear, double ceiling) {
         Person person = new Person();
         person.setId(id);
         person.setName("Young");
@@ -97,7 +97,7 @@ class HypeTests extends BaseTest {
         return p;
     }
 
-    private static Club club(long id, long manId, int judge) {
+    static Club club(long id, long manId, int judge) {
         Club c = new Club();
         c.setId(id);
         c.setName("Club " + id);
@@ -115,7 +115,7 @@ class HypeTests extends BaseTest {
     }
 
     /** two clubs, each with one young man its committee man has watched for ten matches */
-    private static SaveGame world(boolean playerAtFirst) {
+    static SaveGame world(boolean playerAtFirst) {
         SaveGame g = new SaveGame();
         List<RegenProfile> pool = new ArrayList<>();
         pool.add(star());
@@ -143,7 +143,7 @@ class HypeTests extends BaseTest {
                 new StaffJudgement(skill, skill, skill, skill, null, List.of())), HypeClaim.BY_RIVAL, 7L, 0.0);
     }
 
-    private static void mondays(SaveGame g, int weeks, long seed) {
+    static void mondays(SaveGame g, int weeks, long seed) {
         RandomSource root = RandomSource.seeded(seed);
         for (int w = 0; w < weeks; w++) {
             Hype.weekly(g, MONDAY.plusWeeks(w).atStartOfDay(), root);

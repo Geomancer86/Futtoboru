@@ -106,6 +106,13 @@ Hype is **talk**, not truth. It rides the existing perception system and is stor
   +0.1 a week he plays, fade -0.05 when not (double when the voice stops rating him), gone at 0; settled at 24 or at
   his ceiling, `livedUp` against the compared man's peak. Caps: own 1 / rival 1 / talk 1 per club, paper 3, per season.
   Clubs read a claim through their own judges (`Hype.reading`, D31). Only `next` is raised yet; numbers placeholder.
+- **Built (RG-10, `engine/regen/HypeEffects`, no bump).** Each Monday after the re-read: a live *public* claim (paper,
+  town) lifts `Person.reputation` by `10 x strength x confidence` (strength = (size - 0.5) / 0.5), at most 12 a man, the
+  lift booked on the claim (`fameLift`); and his wage ask by `0.20 x strength x confidence`, at most +25 % inside his band
+  (`Player.hypeAsk`, read by `ContractTerms.askingWage`). A club adds `0.08 x strength(its own reading) x confidence` (max
+  0.10, ability scale) for every live claim it hears (`Hype.reading` through its judges, D31) when AI signings and
+  approaches rank men. Lived up: the fame stays, +3 once (`fameKept`); bust, faded or hype Off: the fame is taken back,
+  the ask eases, interest drops. Staff talk moves no fame and no ask. The lines are RG-9's. Numbers placeholder.
 - **Real names in hype.** Comparing an invented youngster to a real past footballer is press talk about the record,
   not a claim about the real man; living real people (1965 packs) are only compared *to*, never described.
 

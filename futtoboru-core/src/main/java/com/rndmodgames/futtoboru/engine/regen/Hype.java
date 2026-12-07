@@ -56,7 +56,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * while he plays for his club ({@link #GROW}) and fades when he does not ({@link #FADE}, double when the voice no
  * longer rates him); at 0 the talk is gone ({@code fadedOn}). At 24, or once he stands at his ceiling, the claim is
  * settled: lived up to it when his R reached the compared man's peak ({@link #LIVED_TOLERANCE}). RG-9 prints, RG-10
- * spends it. Every number is a placeholder (D30).
+ * spends it ({@link HypeEffects}). Every number is a placeholder (D30).
  */
 public final class Hype {
 
@@ -297,6 +297,7 @@ public final class Hype {
     public static void weekly(SaveGame game, LocalDateTime today, RandomSource root) {
         if (game != null && today != null && today.getDayOfWeek() == DayOfWeek.MONDAY && !enabled(game)) {
             fadeAll(game, today.toLocalDate());
+            HypeEffects.weekly(game); // RG-10: off, the talk holds no fame and lifts no ask
             return;
         }
         if (!enabled(game) || today == null || root == null || today.getDayOfWeek() != DayOfWeek.MONDAY
@@ -318,6 +319,7 @@ public final class Hype {
         Map<Long, ClubJudges> judges = new HashMap<>();
         settleAndFade(game, day, root, byId, clubOf, judges);
         raise(game, day, root, clubs, judges);
+        HypeEffects.weekly(game); // RG-10: fame and wage ask follow the claims
     }
 
     /** Re-reads every live claim (see the class comment). */

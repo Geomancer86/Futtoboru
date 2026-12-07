@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.regen;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
@@ -106,5 +107,39 @@ class HypeSaveTests {
         assertFalse(back.getHypeClaims().isEmpty());
         assertEquals(g.getHypeClaims(), back.getHypeClaims());
         assertEquals(saved, SaveCodec.encode(back, "RG-8", AT), "save, load, save is the same text");
+    }
+
+    @Test
+    void hypeEffectsSurviveSaveAndLoad() throws IOException {
+        String text;
+        try (InputStream in = new GZIPInputStream(
+                HypeSaveTests.class.getClassLoader().getResourceAsStream(OLD_SAVE))) {
+            text = new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        }
+        SaveGame g = SaveCodec.decode(text).getGame();
+        Player man = g.getAllClubs().get(0).getPlayers().get(0);
+        assertNull(man.getHypeAsk(), "an older save carries no hype lift (RG-10, no bump)");
+        HypeClaim c = new HypeClaim();
+        c.setSubject(man.getId());
+        c.setKind(HypeClaim.NEXT);
+        c.setBy("paper:england");
+        c.setByKind(HypeClaim.BY_PRESS);
+        c.setSize(0.8);
+        c.setLo(0.7);
+        c.setHi(0.9);
+        c.setConfidence(0.6);
+        c.setSettled(true);
+        c.setLivedUp(true);
+        c.setFameLift(5);
+        c.setFameKept(true);
+        g.getHypeClaims().add(c);
+        man.setHypeAsk(0.12);
+        String saved = SaveCodec.encode(g, "RG-10", AT);
+        SaveGame back = SaveCodec.decode(saved).getGame();
+        HypeClaim b = back.getHypeClaims().get(back.getHypeClaims().size() - 1);
+        assertEquals(5, b.getFameLift());
+        assertEquals(Boolean.TRUE, b.getFameKept());
+        assertEquals(0.12, back.getAllClubs().get(0).getPlayers().get(0).getHypeAsk());
+        assertEquals(saved, SaveCodec.encode(back, "RG-10", AT), "save, load, save is the same text");
     }
 }
