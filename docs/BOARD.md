@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-SETTINGS-960 (Settings 8 px sideways scroll at 960x540, root fix) (research PM slot) | WORKSTATION | `ws/FIX-SETTINGS-960` | 2026-12-07 |
 | TAC65-12 (CAL-65 advisory report) / PEN-WHISTLE (penalty award whistle, ECS) (research PM slots) | WORKSTATION | `ws/TAC65-12`, `ws/PEN-WHISTLE` | 2026-12-07 |
 | FIX-BUILD-ATOMIC (build_start_pack builds into temp, swaps on success) / REBUILD65 (season-1965-66 from current staging) (research PM slots); SND-07 (crowd playback, WS) | WORKSTATION | `ws/FIX-BUILD-ATOMIC`, `ws/REBUILD65`, `ws/SND-07` | 2026-12-07 |
 | SND-05 (match sound wiring in MatchWatchView, on SND-09/10/06/04b) | WORKSTATION | `ws/SND-05` | 2026-12-07 |

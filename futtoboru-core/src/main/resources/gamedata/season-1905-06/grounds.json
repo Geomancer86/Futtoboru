@@ -477,12 +477,11 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 40500,
-        "confidence": "placeholder",
+        "capacity": 50000,
+        "confidence": "estimate",
         "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+          "https://en.wikipedia.org/wiki/The_Hawthorns"
+        ]
       }
     ]
   },
