@@ -30,3 +30,13 @@ Productive new source: bluecorrespondent.co.uk (Everton, newspaper transcription
 
 ## Dead this pass
 Papers Past (403, 3 pages), Celtic Wiki 403, Sunday Guardian pressreader 403, Daily Post tollbit 402, doingthe92 (login), wikipedia Maximum_wage page 404, bluecorrespondent 1966-67 index 404, swans100 (contract images only).
+
+
+## PM at fold (2026-12-07)
+Goodison Park 1966 capacity: four printed figures (about 62,000; around 64,000 twice in the Daily Post; 60,000 permitted during works) disagree and no two independent sources agree, so the row carries no value (conflict) instead of the middle figure. The Sheffield Wednesday forum recollections stay a note, not an anchor.
+
+## Fold (RP-31c, 2026-12-07)
+- `incoming/RP-31c/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/capacities_1965_RP-31c.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/economy_1965_RP-31c.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
