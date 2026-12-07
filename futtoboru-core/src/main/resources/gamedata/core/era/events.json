@@ -674,7 +674,7 @@
     "confidence": "verified",
     "activation": "V",
     "pressure": "officiating-disputes",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
@@ -1974,7 +1974,7 @@
     "confidence": "verified",
     "activation": "T",
     "earliest": "1928-01-01",
-    "coded": false,
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
