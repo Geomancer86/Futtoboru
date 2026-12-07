@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| PH65-LIST (D78: scripted 1965 first month lists every placeholder number the player meets, feeds RP-31) (WS lane) | WORKSTATION | `ws/PH65-LIST` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | CONT-16a (Copa Libertadores 1966 for the Argentine career: groups, semi groups, final; Boca/River enter Feb 1966; AI too) (WS lane) | WORKSTATION | `ws/CONT-16a` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
