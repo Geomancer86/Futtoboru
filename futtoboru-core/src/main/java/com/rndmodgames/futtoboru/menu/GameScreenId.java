@@ -68,7 +68,10 @@ public enum GameScreenId {
     COUNTRY(50001),
 
     // MC-05: the governing bodies, as a tree or one body's page (from the Authority screen and any authority link; no menu entry)
-    AUTHORITIES(50002);
+    AUTHORITIES(50002),
+
+    // POL-06: the laws of the season in words, a menu entry in every era (START65-13's letter opens it)
+    LAWS(50003);
 
     private final int id;
 
