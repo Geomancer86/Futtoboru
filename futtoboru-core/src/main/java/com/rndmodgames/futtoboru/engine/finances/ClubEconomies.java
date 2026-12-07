@@ -15,10 +15,25 @@ public final class ClubEconomies {
     private ClubEconomies() {
     }
 
-    /** @return the economy of {@code club}'s standing in the season of {@code day} (built-in without game data) */
+    /**
+     * POL-02: the dated reader every estimate uses. @return the economy of {@code club}'s standing in the season of
+     * {@code day} on the club's own calendar (its country's, else the career's): the row in force that day, the
+     * earlier row when no row starts in that season (built-in without game data)
+     */
     public static ClubEconomy of(SaveGame game, Club club, LocalDate day) {
-        int season = ContractCalendar.seasonOf(day);
-        return ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
-                ContractManager.standingOf(game, club, season));
+        int season = club != null ? ContractCalendar.seasonOf(club, day) : ContractCalendar.seasonOf(day);
+        return ClubEconomy.forStanding(rows(club, season), ContractManager.standingOf(game, club, season));
+    }
+
+    /** POL-02: the rows in force in {@code season} (the club's own calendar) for a club of {@code standing} */
+    public static ClubEconomy ofSeason(Club club, int season, String standing) {
+        return ClubEconomy.forStanding(rows(club, season), standing);
+    }
+
+    private static java.util.List<ClubEconomy> rows(Club club, int season) {
+        boolean calendarYear = club != null
+                ? ContractCalendar.isCalendarYear(ContractCalendar.countryOf(club))
+                : ContractCalendar.isCalendarYear();
+        return DatabaseLoader.getInstance().getEconomies(season, calendarYear);
     }
 }

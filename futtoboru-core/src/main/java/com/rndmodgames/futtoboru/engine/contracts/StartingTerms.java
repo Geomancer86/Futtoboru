@@ -278,8 +278,8 @@ public final class StartingTerms {
         if (homeGames <= 0) {
             return null;
         }
-        ClubEconomy economy = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
-                ContractManager.standingOf(g, club, season));
+        ClubEconomy economy = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.ofSeason(club, season,
+                ContractManager.standingOf(g, club, season)); // POL-02: the dated rows of the club's own calendar
         return weeklyMeans(club, (int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames);
     }
 }
