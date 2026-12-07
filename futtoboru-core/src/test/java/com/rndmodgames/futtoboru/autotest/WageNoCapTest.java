@@ -51,7 +51,19 @@ class WageNoCapTest extends BaseTest {
         for (Competition c : run.game.getAllLeagues()) {
             for (CompetitionEdition e : c.getEditions()) {
                 if ("football-league-fourth-1965-66".equals(e.getDataId())) {
-                    poor = run.game.getClubById(e.getParticipantClubsIds().get(e.getParticipantClubsIds().size() - 1));
+                    // FIX-PRESEASON-BAND re-pin: the pre-season play-through moved with the League band and the last
+                    // listed club's stored committee standing went "small" -> "middling"; take the last club that is
+                    // a small one, as the test always meant (a Fourth Division club on its own wage band)
+                    java.util.List<Long> ids = e.getParticipantClubsIds();
+                    poor = run.game.getClubById(ids.get(ids.size() - 1));
+                    for (int i = ids.size() - 1; i >= 0; i--) {
+                        Club cand = run.game.getClubById(ids.get(i));
+                        if ("small".equals(com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                                .standingNow(run.game, cand))) {
+                            poor = cand;
+                            break;
+                        }
+                    }
                 }
             }
         }
