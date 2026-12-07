@@ -2787,6 +2787,36 @@
     "notes": "TRF-01 (D73 Q1): the PFA campaign under its chairman Jimmy Hill, with a players' strike threatened, ends the Football League's 20 pound maximum wage in January 1961 (Jimmy Hill and PFA pages: January 1961, no day; 18 January is the commonly given day of the League's agreement, hence month certainty). The secondary source has the League's June 1961 AGM confirming the PFA's demands. 0 = no cap (WageCap reads it as uncapped); a season's cap is read on 1 September, so the first season without one is 1961-62."
   },
   {
+    "id": "rfef-1962-foreign-ban",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-01",
+    "effective": "1962-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.rfef-1962-foreign-ban"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): the RFEF registered no new foreign players from 1962 to 1973. The market row market-spain-1962 closes the same day."
+  },
+  {
     "id": "afa-1963-relegation-suspended",
     "kind": "rule",
     "authority": "press",
@@ -2975,6 +3005,36 @@
       "https://en.wikipedia.org/wiki/1965_CONCACAF_Champions%27_Cup"
     ],
     "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6) placeholder (D30, verify the day and the clubs): the CONCACAF Champions' Cup 1965 was not completed and was declared void; a news-only line (`kind: news` competition, nothing plays it). Scope = the region's countries in the core pack (placeholder list)."
+  },
+  {
+    "id": "figc-1966-foreign-ban",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-07-01",
+    "effective": "1966-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.figc-1966-foreign-ban"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified: the Wikipedia fetch did not confirm it): the FIGC registered no new foreign players from summer 1966, after the World Cup, to 1980. Men already registered stay; oriundi are local by registered nationality (Q-ER66-4). The market row market-italy-1966 closes the same day."
   },
   {
     "id": "sfl-1966-one-substitute",
@@ -3216,6 +3276,41 @@
     "notes": "ER66-03: from the 1967 final (QPR v West Bromwich Albion, Wembley) the League Cup final is one match at Wembley, not two legs. No era parameter: the reader is the cup's `ties` rows in competitions.json (TieRules: `until` 1965-66 two legs, `from` 1966-67 one match). Wikipedia: since 1967 a single match at Wembley; the 4 March date is from the design page, not re-fetched."
   },
   {
+    "id": "scotland-1967-third-lanark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-07",
+    "effective": "1967-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "clubOps": [
+      {
+        "op": "club.dissolved",
+        "club": "third-lanark",
+        "rescue": {
+          "letter": "1967-04-03",
+          "cost": 40000
+        }
+      }
+    ],
+    "message": {
+      "key": "era.scotland-1967-third-lanark"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Scottish_Division_Two"
+    ],
+    "notes": "ER66-08 (Q-ER66-3): winding-up order 7 June 1967 (Lord Fraser, Court of Session; a builder's petition of over 2,000 pounds, liabilities 40,000 pounds over liquid assets); the Scottish League announced on 26 June that the club's membership had ceased. Third Lanark finished 11th of 20 in Division Two 1966-67 (34 points), so the fold is between seasons, not mid-season (the ERA_RULES page's 'Division 1 mid-season' was wrong); no replacement: 1967-68 Division Two had 19 clubs. New op `clubOps[].op = club.dissolved` (ends a club on its effective day; any club id). PLACEHOLDER (D30): the rescue letter day (3 April 1967) and cost (40,000 pounds, the sourced liabilities over assets; never less than the books' debt plus 1,000) are game numbers, not history: Wikipedia names only a later purchase of the company name."
+  },
+  {
     "id": "league-1966-substitute-any-reason",
     "kind": "rule",
     "authority": "football-league",
@@ -3353,6 +3448,119 @@
     "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match, a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
   },
   {
+    "id": "league-1970-reelection-cambridge",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-06-01",
+    "effective": "1970-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1970-reelection-cambridge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C.",
+      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+    ],
+    "notes": "ER66-03: Bradford Park Avenue fail re-election to the Football League in 1970 and Cambridge United take their place (Wikipedia, Bradford Park Avenue). Year sourced, the vote day is not (June, the League's annual meeting): the 1st is a placeholder day. The vote itself is ER66-07."
+  },
+  {
+    "id": "uefa-1970-penalty-shootout",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1970-06-27",
+    "effective": "1970-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "european-cup",
+        "cup-winners-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "tie.decider",
+        "op": "set",
+        "value": "SHOOTOUT"
+      }
+    ],
+    "message": {
+      "key": "era.uefa-1970-penalty-shootout"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+    ],
+    "notes": "ER66-09: IFAB adopted kicks from the penalty mark at its meeting of 27 June 1970; the European Cup and the Cup Winners' Cup used them from 1970-71 (first: Honved beat Aberdeen 5-4 on 30 September 1970, Cup Winners' Cup first round). The coin toss after a level play-off becomes a shoot-out. The first English shoot-out was the Watney Cup semi-final, Hull City v Manchester United, 5 August 1970 (no Watney Cup in the data yet). The FA Cup and League Cup kept replays: no event. The Fairs Cup is not named by the source: left out until verified."
+  },
+  {
+    "id": "league-1972-reelection-hereford",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-06-01",
+    "effective": "1972-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1972-reelection-hereford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C.",
+      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+    ],
+    "notes": "ER66-03: Hereford United are elected to the Football League in 1972 in place of Barrow (Wikipedia, Hereford United). Year sourced, the vote day is not: the 1st of June is a placeholder day. The vote itself is ER66-07."
+  },
+  {
+    "id": "rfef-1973-reopen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-07-01",
+    "effective": "1973-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.rfef-1973-reopen"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): Spain reopens in 1973-74 (market-spain-1973)."
+  },
+  {
     "id": "sfl-1971-goal-difference",
     "kind": "rule",
     "authority": "press",
@@ -3389,113 +3597,6 @@
     "notes": "ER66-06, corrected by RP-SCO72 (docs/data/staging/RESEARCH_RP_SCO72.md): the Scottish League parts clubs level on points by goal average through 1973-74 and by goal difference from a PLACEHOLDER date, the start of 1974-75 (D30). Evidence: the printed 1973-74 Division Two table (en Wikipedia) has Berwick Rangers (53-35, GD +18) above Raith Rovers (69-48, GD +21) on 45 points, which only goal average explains; the 1970-71 Division One table likewise has Airdrieonians (average 0.923, GD -5) above Motherwell (0.915, GD -4). The first goal-difference season is pending RP-SCO72b (1974-77 check); londonhearts 'introduced in 1972' is unconfirmed. The event id keeps its old 1971 name (ids are stable, DATA_MODEL). Both divisions take it (Division Two follows the First)."
   },
   {
-    "id": "league-1970-reelection-cambridge",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1970-06-01",
-    "effective": "1970-06-01",
-    "dateCertainty": "year",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1970-reelection-cambridge",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "activation": "E",
-    "coded": false,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C.",
-      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
-    ],
-    "notes": "ER66-03: Bradford Park Avenue fail re-election to the Football League in 1970 and Cambridge United take their place (Wikipedia, Bradford Park Avenue). Year sourced, the vote day is not (June, the League's annual meeting): the 1st is a placeholder day. The vote itself is ER66-07."
-  },
-  {
-    "id": "league-1972-reelection-hereford",
-    "kind": "authority",
-    "authority": "football-league",
-    "announced": "1972-06-01",
-    "effective": "1972-06-01",
-    "dateCertainty": "year",
-    "scope": {
-      "competitions": [
-        "football-league"
-      ]
-    },
-    "effects": [],
-    "message": {
-      "key": "era.league-1972-reelection-hereford",
-      "newsOnly": true
-    },
-    "confidence": "unverified",
-    "activation": "E",
-    "coded": false,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Hereford_United_F.C.",
-      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
-    ],
-    "notes": "ER66-03: Hereford United are elected to the Football League in 1972 in place of Barrow (Wikipedia, Hereford United). Year sourced, the vote day is not: the 1st of June is a placeholder day. The vote itself is ER66-07."
-  },
-  {
-    "id": "ifab-1993-technical-area",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1993-06-01",
-    "effective": "1993-09-01",
-    "dateCertainty": "year",
-    "effects": [
-      {
-        "param": "rules.benchOrders",
-        "op": "set",
-        "value": 3
-      }
-    ],
-    "message": {
-      "key": "era.ifab-1993-technical-area"
-    },
-    "confidence": "unverified",
-    "activation": "Q",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Technical_area"
-    ],
-    "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
-  },
-  {
-    "id": "figc-1966-foreign-ban",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1966-07-01",
-    "effective": "1966-07-01",
-    "dateCertainty": "season",
-    "scope": {
-      "countries": [
-        "italy"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.foreignSigningsAllowed",
-        "op": "set",
-        "value": false
-      }
-    ],
-    "message": {
-      "key": "era.figc-1966-foreign-ban"
-    },
-    "confidence": "placeholder",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
-    ],
-    "notes": "ER66-05 placeholder (D30, unverified: the Wikipedia fetch did not confirm it): the FIGC registered no new foreign players from summer 1966, after the World Cup, to 1980. Men already registered stay; oriundi are local by registered nationality (Q-ER66-4). The market row market-italy-1966 closes the same day."
-  },
-  {
     "id": "figc-1980-reopen",
     "kind": "authority",
     "authority": "press",
@@ -3526,129 +3627,28 @@
     "notes": "ER66-05 placeholder (D30, unverified): Italy reopens in 1980-81 with one foreigner a club (market-italy-1980 QUOTA 1)."
   },
   {
-    "id": "rfef-1962-foreign-ban",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1962-07-01",
-    "effective": "1962-07-01",
-    "dateCertainty": "season",
-    "scope": {
-      "countries": [
-        "spain"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.foreignSigningsAllowed",
-        "op": "set",
-        "value": false
-      }
-    ],
-    "message": {
-      "key": "era.rfef-1962-foreign-ban"
-    },
-    "confidence": "placeholder",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
-    ],
-    "notes": "ER66-05 placeholder (D30, unverified): the RFEF registered no new foreign players from 1962 to 1973. The market row market-spain-1962 closes the same day."
-  },
-  {
-    "id": "rfef-1973-reopen",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1973-07-01",
-    "effective": "1973-07-01",
-    "dateCertainty": "season",
-    "scope": {
-      "countries": [
-        "spain"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.foreignSigningsAllowed",
-        "op": "set",
-        "value": true
-      }
-    ],
-    "message": {
-      "key": "era.rfef-1973-reopen"
-    },
-    "confidence": "placeholder",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
-    ],
-    "notes": "ER66-05 placeholder (D30, unverified): Spain reopens in 1973-74 (market-spain-1973)."
-  },
-  {
-    "id": "uefa-1970-penalty-shootout",
+    "id": "ifab-1993-technical-area",
     "kind": "rule",
     "authority": "ifab",
-    "announced": "1970-06-27",
-    "effective": "1970-07-01",
-    "dateCertainty": "season",
-    "scope": {
-      "competitions": [
-        "european-cup",
-        "cup-winners-cup"
-      ]
-    },
+    "announced": "1993-06-01",
+    "effective": "1993-09-01",
+    "dateCertainty": "year",
     "effects": [
       {
-        "param": "tie.decider",
+        "param": "rules.benchOrders",
         "op": "set",
-        "value": "SHOOTOUT"
+        "value": 3
       }
     ],
     "message": {
-      "key": "era.uefa-1970-penalty-shootout"
+      "key": "era.ifab-1993-technical-area"
     },
-    "confidence": "verified",
-    "activation": "E",
+    "confidence": "unverified",
+    "activation": "Q",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+      "https://en.wikipedia.org/wiki/Technical_area"
     ],
-    "notes": "ER66-09: IFAB adopted kicks from the penalty mark at its meeting of 27 June 1970; the European Cup and the Cup Winners' Cup used them from 1970-71 (first: Honved beat Aberdeen 5-4 on 30 September 1970, Cup Winners' Cup first round). The coin toss after a level play-off becomes a shoot-out. The first English shoot-out was the Watney Cup semi-final, Hull City v Manchester United, 5 August 1970 (no Watney Cup in the data yet). The FA Cup and League Cup kept replays: no event. The Fairs Cup is not named by the source: left out until verified."
-  },
-  {
-    "id": "scotland-1967-third-lanark",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1967-06-07",
-    "effective": "1967-06-07",
-    "dateCertainty": "day",
-    "scope": {
-      "countries": [
-        "scotland"
-      ]
-    },
-    "effects": [],
-    "clubOps": [
-      {
-        "op": "club.dissolved",
-        "club": "third-lanark",
-        "rescue": {
-          "letter": "1967-04-03",
-          "cost": 40000
-        }
-      }
-    ],
-    "message": {
-      "key": "era.scotland-1967-third-lanark"
-    },
-    "confidence": "verified",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
-      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Scottish_Division_Two"
-    ],
-    "notes": "ER66-08 (Q-ER66-3): winding-up order 7 June 1967 (Lord Fraser, Court of Session; a builder's petition of over 2,000 pounds, liabilities 40,000 pounds over liquid assets); the Scottish League announced on 26 June that the club's membership had ceased. Third Lanark finished 11th of 20 in Division Two 1966-67 (34 points), so the fold is between seasons, not mid-season (the ERA_RULES page's 'Division 1 mid-season' was wrong); no replacement: 1967-68 Division Two had 19 clubs. New op `clubOps[].op = club.dissolved` (ends a club on its effective day; any club id). PLACEHOLDER (D30): the rescue letter day (3 April 1967) and cost (40,000 pounds, the sourced liabilities over assets; never less than the books' debt plus 1,000) are game numbers, not history: Wikipedia names only a later purchase of the company name."
+    "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
   }
 ]

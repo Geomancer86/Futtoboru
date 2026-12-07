@@ -620,7 +620,7 @@ def test_er65_02_bad_baseline_value_and_bad_set_effect_are_errors(pack):
 
 def test_every_baseline_parameter_is_used_or_documented_in_a_group():
     base = json.loads((ROOT / "core" / "era" / "baseline.json").read_text(encoding="utf-8"))
-    assert set(base["parameters"]) == {"rules", "ball", "kit", "league"}
+    assert set(base["parameters"]) == {"rules", "ball", "kit", "league", "tie"}  # ER66-09: tie.decider
 # ---------------------------------------------------------------------------------------------- history data (H-05)
 TEXT_EN = ("core", "text", "en", "history.json")
 SQUADS = ("core", "seasons", "1888-89", "squads.json")
