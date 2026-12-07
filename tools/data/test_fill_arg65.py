@@ -8,6 +8,7 @@ sys.path.insert(0, str(HERE))
 import fill_arg65  # noqa: E402
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
+import name_pool as names  # noqa: E402
 
 STG = fill_squad.STAGING
 
@@ -78,8 +79,10 @@ def test_sourced_1965_men_kept_no_1966_only_men_and_second_run_adds_nothing():
 
 def test_names_are_spanish_pool_and_ids_ascii():
     _c, _s, people, _p = _state()
-    pool = _read(fill_arg65.POOL)
+    pool = names.load("argentina")  # RG-1b: the game's pool (argentina_1960s.json folded into it)
+    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
     for p in people.values():
         if gen_fill.is_generated(p) and p.get("country") == "argentina" and "ARG65-02" in p.get("notes", ""):
-            assert p["firstName"] in pool["firstNames"] and p["lastName"] in pool["lastNames"]
+            assert p["firstName"] in firsts and p["lastName"] in lasts
             assert p["id"].isascii()

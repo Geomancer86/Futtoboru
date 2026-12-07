@@ -1,0 +1,183 @@
+[
+  {
+    "country": "china",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1860,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Liu": 1,
+          "Sun": 1,
+          "Zhang": 1
+        },
+        "lastNames": {
+          "Jian": 1,
+          "Linpeng": 1,
+          "Xiang": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Fan": 1,
+          "Jiang": 1,
+          "Ou": 1
+        },
+        "lastNames": {
+          "Chuliang": 1,
+          "Jin": 1,
+          "Zhiyi": 1
+        }
+      },
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 16,
+        "firstNames": {
+          "Li": 3,
+          "Yang": 2,
+          "Gao": 1,
+          "Hao": 1,
+          "Ma": 1,
+          "Qi": 1,
+          "Su": 1,
+          "Sun": 1,
+          "Wu": 1,
+          "Xu": 1,
+          "Yu": 1,
+          "Zhang": 1,
+          "Zhao": 1
+        },
+        "lastNames": {
+          "Chen": 1,
+          "Chengying": 1,
+          "Enhua": 1,
+          "Genwei": 1,
+          "Haidong": 1,
+          "Hong": 1,
+          "Jihai": 1,
+          "Junzhe": 1,
+          "Maozhen": 1,
+          "Mingyu": 1,
+          "Pu": 1,
+          "Tie": 1,
+          "Weifeng": 1,
+          "Xiaopeng": 1,
+          "Yao": 1,
+          "Yunlong": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 21,
+        "firstNames": {
+          "Feng": 3,
+          "Li": 2,
+          "Zhao": 2,
+          "Zheng": 2,
+          "An": 1,
+          "Du": 1,
+          "Gao": 1,
+          "Huang": 1,
+          "Mei": 1,
+          "Qin": 1,
+          "Qu": 1,
+          "Rong": 1,
+          "Shao": 1,
+          "Yu": 1,
+          "Zeng": 1,
+          "Zou": 1
+        },
+        "lastNames": {
+          "Bo": 1,
+          "Bowen": 1,
+          "Cheng": 1,
+          "Fang": 1,
+          "Hanchao": 1,
+          "Hao": 1,
+          "Jiayi": 1,
+          "Junyan": 1,
+          "Lin": 1,
+          "Long": 1,
+          "Peng": 1,
+          "Qi": 1,
+          "Renliang": 1,
+          "Sheng": 1,
+          "Shuai": 1,
+          "Wei": 1,
+          "Xiaoting": 1,
+          "Xuepeng": 1,
+          "Xuri": 1,
+          "Zheng": 1,
+          "Zhi": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 2,
+        "firstNames": {
+          "Ricardo": 1,
+          "Yang": 1
+        },
+        "lastNames": {
+          "Chaosheng": 1,
+          "Goulart": 1
+        }
+      }
+    ],
+    "barred": [
+      "An Qi",
+      "Du Wei",
+      "Fan Zhiyi",
+      "Feng Junyan",
+      "Feng Renliang",
+      "Feng Xiaoting",
+      "Gao Lin",
+      "Gao Yao",
+      "Hao Haidong",
+      "Huang Bowen",
+      "Jiang Jin",
+      "Li Shuai",
+      "Li Tie",
+      "Li Weifeng",
+      "Li Xiaopeng",
+      "Li Xuepeng",
+      "Liu Jian",
+      "Ma Mingyu",
+      "Mei Fang",
+      "Ou Chuliang",
+      "Qi Hong",
+      "Qin Sheng",
+      "Qu Bo",
+      "Ricardo Goulart",
+      "Rong Hao",
+      "Shao Jiayi",
+      "Su Maozhen",
+      "Sun Jihai",
+      "Sun Xiang",
+      "Wu Chengying",
+      "Xu Yunlong",
+      "Yang Chaosheng",
+      "Yang Chen",
+      "Yang Pu",
+      "Yu Genwei",
+      "Yu Hanchao",
+      "Zeng Cheng",
+      "Zhang Enhua",
+      "Zhang Linpeng",
+      "Zhao Junzhe",
+      "Zhao Peng",
+      "Zhao Xuri",
+      "Zheng Long",
+      "Zheng Zhi",
+      "Zou Zheng"
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "country": "uzbekistan",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 17,
+        "firstNames": {
+          "Abdulla": 1,
+          "Akmal": 1,
+          "Azizbek": 1,
+          "Azizjon": 1,
+          "Botirali": 1,
+          "Dostonbek": 1,
+          "Eldor": 1,
+          "Farrukh": 1,
+          "Igor": 1,
+          "Jamshid": 1,
+          "Khojiakbar": 1,
+          "Odiljon": 1,
+          "Otabek": 1,
+          "Rustam": 1,
+          "Sherzod": 1,
+          "Umar": 1,
+          "Utkir": 1
+        },
+        "lastNames": {
+          "Abdullaev": 1,
+          "Alijonov": 1,
+          "Amonov": 1,
+          "Ashurmatov": 1,
+          "Ergashev": 1,
+          "Eshmurodov": 1,
+          "Ganiev": 1,
+          "Hamrobekov": 1,
+          "Iskanderov": 1,
+          "Khamdamov": 1,
+          "Mozgovoy": 1,
+          "Nasrullaev": 1,
+          "Sayfiev": 1,
+          "Sergeev": 1,
+          "Shomurodov": 1,
+          "Shukurov": 1,
+          "Yusupov": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 9,
+        "firstNames": {
+          "Abbosbek": 1,
+          "Abdukodir": 1,
+          "Abduvohid": 1,
+          "Avazbek": 1,
+          "Bekhruz": 1,
+          "Jakhongir": 1,
+          "Oston": 1,
+          "Ruslanbek": 1,
+          "Sherzod": 1
+        },
+        "lastNames": {
+          "Esanov": 1,
+          "Fayzullaev": 1,
+          "Jiyanov": 1,
+          "Karimov": 1,
+          "Khusanov": 1,
+          "Nematov": 1,
+          "Ulmasaliev": 1,
+          "Urozov": 1,
+          "Urunov": 1
+        }
+      }
+    ],
+    "barred": [
+      "Abbosbek Fayzullaev",
+      "Abdukodir Khusanov",
+      "Abdulla Abdullaev",
+      "Abduvohid Nematov",
+      "Akmal Mozgovoy",
+      "Avazbek Ulmasaliev",
+      "Azizbek Amonov",
+      "Azizjon Ganiev",
+      "Bekhruz Karimov",
+      "Botirali Ergashev",
+      "Dostonbek Khamdamov",
+      "Eldor Shomurodov",
+      "Farrukh Sayfiev",
+      "Igor Sergeev",
+      "Jakhongir Urozov",
+      "Jamshid Iskanderov",
+      "Khojiakbar Alijonov",
+      "Odiljon Hamrobekov",
+      "Oston Urunov",
+      "Otabek Shukurov",
+      "Ruslanbek Jiyanov",
+      "Rustam Ashurmatov",
+      "Sherzod Esanov",
+      "Sherzod Nasrullaev",
+      "Umar Eshmurodov",
+      "Utkir Yusupov"
+    ]
+  }
+]

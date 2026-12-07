@@ -6,7 +6,8 @@ Reads `proposed/club_strength_1965.json` (the club's world percentile bands each
 1965 editions of `seasons/1965/season.json`. A club's sourced men come first: its row of `seasons/1965/squads.json` only
 (a man sourced for 1966 is no evidence for 1965, so 1966 rows are never read). Generated men are
 `generated: true`, `confidence: placeholder`, with a position (`placeholder` source, the 2-3-5 rule of fill_squad) and a
-banded rating (`generated START65-02 ...`). Names come from `name_pools/argentina_1960s.json`. Deterministic; existing
+banded rating (`generated START65-02 ...`). Names come from the game's pool, `gamedata/core/names/argentina.json`, by
+birth decade, sourced men's full names re-drawn (RG-1b, tools/data/name_pool.py; name_pools/argentina_1960s.json is folded into it). Deterministic; existing
 men are never touched or replaced; a second run adds nothing. Writes seasons/1965/squads.json and people.json (staging).
 """
 from __future__ import annotations
@@ -22,12 +23,13 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
+import name_pool as names  # noqa: E402
 import staging as st  # noqa: E402
 
 SEASON = "1965"
 TO = 20
 SEED = 1965
-POOL = HERE / "name_pools" / "argentina_1960s.json"
+COUNTRY = "argentina"  # RG-1b: names from the game's pool, gamedata/core/names/argentina.json (by birth decade)
 STRENGTH = fill_squad.STAGING / "proposed" / "club_strength_1965.json"
 SOURCE = "https://www.rsssf.org/tablesa/arg65.html"
 
@@ -54,8 +56,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     sdoc = _read(staging / "seasons" / SEASON / "season.json")
     clubs = argentine_clubs(sdoc)
     pct = gen_fill.load_strength(strength)
-    pool = _read(POOL)
-    firsts, lasts = pool["firstNames"], pool["lastNames"]
+    pool = names.load(COUNTRY)
     people = _read(staging / "people.json")
     taken = {p["id"] for p in people}
     core_people = fill_squad.CORE / "people.json"
@@ -92,8 +93,8 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
         year = int(SEASON)
         for _ in range(need):
             while True:
-                first, last = rng.choice(firsts), rng.choice(lasts)
                 age = rng.randint(gen_fill.MIN_AGE, gen_fill.MAX_AGE)
+                first, last = names.draw(pool, year - age, rng)
                 pid = f"{slug(first)}-{slug(last)}-{year - age}"
                 if pid not in taken:
                     break
@@ -101,7 +102,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             rec = {"id": pid, "firstName": first, "lastName": last, "born": str(year - age), "country": "argentina",
                    "confidence": "placeholder", "generated": True, "sources": [SOURCE],
                    "notes": f"Generated filler for {club} {SEASON} (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; "
-                            f"name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's "
+                            f"name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's "
                             f"strength percentile {p * 100:.1f} (START65-02)."}
             rec["born"] = gen_fill.birth_for(rec, SEASON) or rec["born"]
             people.append(rec)

@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
+import com.rndmodgames.futtoboru.system.generators.NamePool;
 
 /**
  * W65-10 (WORLD_1965 §5.2 "L1 AI club"; LEAGUE_DETAIL §3.4 / LD-07 "Scores to Squads"): the squad of an AI-only club
@@ -49,13 +50,32 @@ public final class AiSquads {
     /** placeholder (D30): a generated man's age on 1 January of the season's first year, [AGE_MIN, AGE_MAX] */
     public static final int AGE_MIN = 18;
     public static final int AGE_MAX = 33;
+    /** RG-1b: the birth decade of a generated man's names is taken from this age (the middle of the range) */
+    static final int MID_AGE = (AGE_MIN + AGE_MAX) / 2;
 
     /** A sourced man the squad is built around; {@code position} and {@code r} may be null (slotted / drawn). */
     public record Star(String personId, String firstName, String lastName, String born, Position position, Double r) {
     }
 
-    /** The name lists generated men are drawn from (the club's country, names.json). */
-    public record Names(List<String> first, List<String> last) {
+    /**
+     * The names generated men are drawn from: RG-1b the club country's pool ({@code core/names/<country>.json}, by
+     * birth decade, barred names re-drawn) when {@code pool} is set, else the flat lists (names.json, tests).
+     */
+    public record Names(List<String> first, List<String> last, NamePool pool) {
+
+        public Names(List<String> first, List<String> last) {
+            this(first, last, null);
+        }
+
+        /** @return the pool's names (empty lists stand in for the flat ones) */
+        public static Names of(NamePool pool) {
+            return new Names(java.util.Collections.emptyList(), java.util.Collections.emptyList(), pool);
+        }
+
+        /** @return {first, last} for a man born in {@code birthYear}; two numbers from {@code rng} either way */
+        public String[] draw(int birthYear, RandomSource rng) {
+            return pool != null ? pool.draw(birthYear, rng) : NameGenerator.generateName(first, last, rng);
+        }
     }
 
     private AiSquads() {
@@ -140,7 +160,7 @@ public final class AiSquads {
             squad.getMen().add(new AiSquadMan(s.personId(), s.firstName(), s.lastName(), s.born(), pos, clamp(r), false));
         }
         for (Position pos : open) {
-            String[] name = NameGenerator.generateName(names.first(), names.last(), rng);
+            String[] name = names.draw(year - MID_AGE, rng); // RG-1b: drawn before his age, so by the middle age
             int age = AGE_MIN + rng.nextInt(AGE_MAX - AGE_MIN + 1);
             int month = 1 + rng.nextInt(12);
             int day = 1 + rng.nextInt(28);
