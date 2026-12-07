@@ -167,4 +167,17 @@ class Argentina1965CalendarTests extends BaseTest {
         assertEquals(20, md.size());
         assertEquals(LocalDate.of(1893, 4, 23), md.get(0).toLocalDate());
     }
+
+    /** the 1891 Argentine season has no winter break and keeps its own opening and closing */
+    @Test
+    void the1891ArgentineCalendarIsUnchanged() {
+        new Futtoboru(SEED).prepareNewGame(SEED, "1891");
+        SeasonCalendar cal = SeasonCalendar.forSeason(1891, "argentina");
+        assertFalse(cal.leagueBlockedDates().contains(LocalDate.of(1891, 7, 26)));
+        assertEquals(LocalDate.of(1891, 4, 12), cal.leagueOpening());
+        assertEquals(LocalDate.of(1891, 9, 13), cal.leagueClosing());
+        List<LocalDateTime> md = cal.leagueMatchDays(8, LocalDate.of(1891, 1, 1));
+        assertEquals(8, md.size());
+        assertEquals(LocalDate.of(1891, 4, 12), md.get(0).toLocalDate());
+    }
 }
