@@ -1,0 +1,55 @@
+[
+  {
+    "club": "brighton-and-hove-albion",
+    "players": [
+      "norman-gall-1942",
+      "brian-powney-1944",
+      "dave-turner-1943",
+      "steve-burtenshaw-1935",
+      "jimmy-collins-1937",
+      "bobby-baxter-1937",
+      "wally-gould-1938",
+      "johnny-goodchild-1939",
+      "charlie-livesey-1938",
+      "bill-cassidy-1940",
+      "brian-tawse-1945"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "bristol-rovers",
+    "players": [
+      "alfie-biggs-1936",
+      "ray-graydon-1947",
+      "bernard-hall-1942",
+      "ian-hamilton-1940",
+      "doug-hillard-1935",
+      "harold-jarman-1939",
+      "bobby-jones-1938",
+      "ray-mabbutt-1936",
+      "alex-munro-1944",
+      "terry-oldfield-1939",
+      "lindsay-parsons-1946",
+      "david-stone-1942",
+      "stuart-taylor-1947"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "swansea-town",
+    "players": [
+      "herbie-williams-1940",
+      "ivor-allchurch-1929",
+      "brian-evans-1942",
+      "geoff-thomas-1948",
+      "brian-hughes-1937",
+      "dave-gwyther-1948",
+      "roy-evans-1943",
+      "mike-johnson-1941",
+      "brian-purcell-1938",
+      "jim-mclaughlin-1940",
+      "billy-humphries-1936"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  }
+]
