@@ -16651,14 +16651,14 @@
       "oscar-alfredo-nunez-1943",
       "jorge-vera-1945",
       "carlos-santillan-1941",
-      "domingo-artime-1938",
       "enrique-dufour-1945",
       "oscar-salinas-1937",
       "alberto-ruben-benitez-1940",
       "anibal-ernesto-benitez-1939",
-      "anibal-menendez-1938",
       "oscar-montenegro-1938",
-      "pascual-conti-1937"
+      "pascual-conti-1937",
+      "enrique-prieto-1943",
+      "jorge-dominguez-1944"
     ],
     "notes": "ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the 1965 start in no league; generated squad (placeholder). ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -16710,10 +16710,6 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "domingo-artime-1938": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "enrique-dufour-1945": {
         "position": "half-back",
         "source": "placeholder"
@@ -16730,16 +16726,20 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "anibal-menendez-1938": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "oscar-montenegro-1938": {
         "position": "full-back",
         "source": "placeholder"
       },
       "pascual-conti-1937": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "enrique-prieto-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-dominguez-1944": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -16804,11 +16804,6 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "domingo-artime-1938": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "enrique-dufour-1945": {
         "tier": 1,
         "roles": [],
@@ -16829,17 +16824,22 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "anibal-menendez-1938": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "oscar-montenegro-1938": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "pascual-conti-1937": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "enrique-prieto-1943": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-dominguez-1944": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
