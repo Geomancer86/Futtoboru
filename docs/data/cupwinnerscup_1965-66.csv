@@ -1,0 +1,60 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1965-08-25,omonia-nicosia,olympiacos-fc,0,1,11787,"GSP Stadium, Nicosia",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-19,olympiacos-fc,omonia-nicosia,1,1,22699,"Karaiskakis Stadium, Piraeus",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,magdeburg,ca-spora-luxembourg,1,0,,"Ernst Grube Stadium, Magdeburg",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-13,ca-spora-luxembourg,magdeburg,0,2,,"Stade Municipal, Luxembourg City",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-15,fc-sion,galatasaray-sk,5,1,7558,"Parc-des-Sports, Sion",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,galatasaray-sk,fc-sion,2,1,20049,"Ali Sami Yen Stadium, Istanbul",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-01,sc-wiener-neustadt-1965,fc-universitatea-cluj,0,1,6521,Stadion Wiener Neustadt,https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,fc-universitatea-cluj,sc-wiener-neustadt-1965,2,0,10000,"Stadionul Municipal, Cluj-Napoca",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-15,athletic-club-de-madrid,dinamo-zagreb,4,0,,"Estadio Metropolitano, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,dinamo-zagreb,athletic-club-de-madrid,0,1,,"Stadion Maksimir, Zagreb",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,floriana-fc,borussia-dortmund,1,5,,"Manoel Island Football Ground, Gżira",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-10,borussia-dortmund,floriana-fc,8,0,,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-07,limerick-fc,cska-sofia,1,2,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html;Limerick home leg played in Dublin as printed
+R1,1965-10-13,cska-sofia,limerick-fc,2,0,60000,"Bulgarian Army Stadium, Sofia",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-08-25,aarhus-gymnastikforening,vitoria-futebol-clube-setubal,2,1,13500,"Aarhus Stadium, Aarhus",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-19,vitoria-futebol-clube-setubal,aarhus-gymnastikforening,1,2,8053,"Estádio do Bonfim, Setúbal",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,go-ahead-deventer,celtic,0,6,,"De Adelaarshorst, Deventer",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-07,celtic,go-ahead-deventer,1,0,,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-08-24,kr-reykjavik,rosenborg-bk,1,3,,"Laugardalsvöllur, Reykjavík",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-12,rosenborg-bk,kr-reykjavik,3,1,,"Lerkendal Stadion, Trondheim",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-02,coleraine,dynamo-kyiv,1,6,5281,"The Showgrounds, Coleraine",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-08,dynamo-kyiv,coleraine,4,0,33364,"Central Stadium, Kiev",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,dukla-prague,stade-rennais-fc,2,0,,"Stadion Juliska, Prague",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,stade-rennais-fc,dukla-prague,0,0,,"Stade de la Route de Lorient, Rennes",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-08-25,reipas-lahti-1965,budapest-honved,2,10,,"Lahden kisapuisto, Lahti",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-13,budapest-honved,reipas-lahti-1965,6,0,,"Népstadion, Budapest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,juventus,liverpool,1,0,,"Stadio Olimpico di Torino, Turin",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-13,liverpool,juventus,2,0,,"Anfield, Liverpool",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-08,cardiff-city,standard-liege,1,2,,"Ninian Park, Cardiff",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-20,standard-liege,cardiff-city,1,0,,"Stade Sclessin, Liège",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-24,west-ham-united,olympiacos-fc,4,0,27250,"Boleyn Ground, London",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-12-01,olympiacos-fc,west-ham-united,2,2,40000,"Karaiskakis Stadium, Piraeus",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-17,magdeburg,fc-sion,8,1,8720,"Ernst Grube Stadium, Magdeburg",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-24,fc-sion,magdeburg,2,2,2979,"Parc-des-Sports, Sion",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-17,fc-universitatea-cluj,athletic-club-de-madrid,0,2,9000,"Stadionul Municipal, Cluj-Napoca",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-12-15,athletic-club-de-madrid,fc-universitatea-cluj,4,0,9383,"Estadio Metropolitano, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-10,borussia-dortmund,cska-sofia,3,0,,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-24,cska-sofia,borussia-dortmund,4,2,,"Vasil Levski National Stadium, Sofia",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-03,aarhus-gymnastikforening,celtic,0,1,,"Aarhus Idrætspark, Aarhus",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-17,celtic,aarhus-gymnastikforening,2,0,,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-10-24,rosenborg-bk,dynamo-kyiv,1,4,10435,"Lerkendal Stadion, Trondheim",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-10-28,dynamo-kyiv,rosenborg-bk,2,0,10102,"Central Stadium, Kiev",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-03,dukla-prague,budapest-honved,2,3,,"Stadion Juliska, Prague",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-10,budapest-honved,dukla-prague,1,2,,"Népstadion, Budapest","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html;aggregate 4-4, Honvéd through on away goals as printed"
+R2,1965-11-24,liverpool,standard-liege,3,1,,"Anfield, Liverpool",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-12-15,standard-liege,liverpool,1,2,,"Stade Sclessin, Liège",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-02,west-ham-united,magdeburg,1,0,30620,"Boleyn Ground, London",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-16,magdeburg,west-ham-united,1,1,35000,"Ernst Grube Stadium, Magdeburg",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-02-16,athletic-club-de-madrid,borussia-dortmund,1,1,,"Estadio Metropolitano, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-02,borussia-dortmund,athletic-club-de-madrid,1,0,,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-01-12,celtic,dynamo-kyiv,3,0,59447,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-01-26,dynamo-kyiv,celtic,1,1,30516,"Dinamo Stadium, Tbilisi","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html;Dynamo Kiev home leg played in Tbilisi (weather), postponed from 19 January at Celtic's request, as printed"
+QF,1966-03-01,budapest-honved,liverpool,0,0,,"Népstadion, Budapest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-08,liverpool,budapest-honved,2,0,,"Anfield, Liverpool",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-04-05,west-ham-united,borussia-dortmund,1,2,28130,"Boleyn Ground, London",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-04-13,borussia-dortmund,west-ham-united,3,1,35000,"Stadion Rote Erde, Dortmund",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-04-14,celtic,liverpool,1,0,76397,"Celtic Park, Glasgow",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-04-19,liverpool,celtic,2,0,54454,"Anfield, Liverpool",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html
+F,1966-05-05,borussia-dortmund,liverpool,2,1,41657,"Hampden Park, Glasgow","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup;https://www.rsssf.org/ec/ec196566.html;single match at a neutral ground, after extra time (half-time 0-0); attendance 41657 per Wikipedia, RSSSF prints 41000; referee Schwinte (France)"

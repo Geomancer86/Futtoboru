@@ -1,0 +1,76 @@
+{
+  "id": "european-cup",
+  "name": "European Champion Clubs' Cup",
+  "organiser": "uefa",
+  "scope": {"continents": ["europe"]},
+  "kind": "playable",
+  "from": "1955-56",
+  "seasonKey": "split",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics"
+  ],
+  "notes": "CONT-01 (CONTINENTAL_CUPS 2.1, D75): history only, no entries, no fixtures; nothing plays it yet (`kind` is the design's target). Editions 1955-56 to 1964-65 = the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-european-cup-final-*); 1965-66 is the edition a 1965 career plays. Club names as printed (history rows, no club ids yet: CONT-02). The tie rules sit in the staged competitions.json `european-cup` (C2-11).",
+  "editions": [
+    {
+      "season": "1955-56",
+      "final": {"date": "1956-06-13", "winner": "Real Madrid", "runnerUp": "Reims", "score": "4-3", "venue": "Parc des Princes", "city": "Paris"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1956_European_Cup_final", "https://en.wikipedia.org/wiki/1955%E2%80%9356_European_Cup"]
+    },
+    {
+      "season": "1956-57",
+      "final": {"date": "1957-05-30", "winner": "Real Madrid", "runnerUp": "Fiorentina", "score": "2-0", "venue": "Santiago Bernabeu", "city": "Madrid"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1957_European_Cup_final", "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"]
+    },
+    {
+      "season": "1957-58",
+      "final": {"date": "1958-05-28", "winner": "Real Madrid", "runnerUp": "Milan", "score": "3-2", "extraTime": true, "venue": "Heysel Stadium", "city": "Brussels"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1958_European_Cup_final", "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"]
+    },
+    {
+      "season": "1958-59",
+      "final": {"date": "1959-06-03", "winner": "Real Madrid", "runnerUp": "Reims", "score": "2-0", "venue": "Neckarstadion", "city": "Stuttgart"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1959_European_Cup_final", "https://en.wikipedia.org/wiki/1958%E2%80%9359_European_Cup"]
+    },
+    {
+      "season": "1959-60",
+      "final": {"date": "1960-05-18", "winner": "Real Madrid", "runnerUp": "Eintracht Frankfurt", "score": "7-3", "venue": "Hampden Park", "city": "Glasgow"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1960_European_Cup_final", "https://en.wikipedia.org/wiki/1959%E2%80%9360_European_Cup"]
+    },
+    {
+      "season": "1960-61",
+      "final": {"date": "1961-05-31", "winner": "Benfica", "runnerUp": "Barcelona", "score": "3-2", "venue": "Wankdorf Stadium", "city": "Bern"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1961_European_Cup_final", "https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup"]
+    },
+    {
+      "season": "1961-62",
+      "final": {"date": "1962-05-02", "winner": "Benfica", "runnerUp": "Real Madrid", "score": "5-3", "venue": "Olympisch Stadion", "city": "Amsterdam"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1962_European_Cup_final", "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup"]
+    },
+    {
+      "season": "1962-63",
+      "final": {"date": "1963-05-22", "winner": "Milan", "runnerUp": "Benfica", "score": "2-1", "venue": "Wembley Stadium", "city": "London"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1963_European_Cup_final", "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"]
+    },
+    {
+      "season": "1963-64",
+      "final": {"date": "1964-05-27", "winner": "Internazionale", "runnerUp": "Real Madrid", "score": "3-1", "venue": "Prater Stadium", "city": "Vienna"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1964_European_Cup_final", "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"]
+    },
+    {
+      "season": "1964-65",
+      "final": {"date": "1965-05-27", "winner": "Internazionale", "runnerUp": "Benfica", "score": "1-0", "venue": "San Siro", "city": "Milan"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1965_European_Cup_final", "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"]
+    }
+  ]
+}

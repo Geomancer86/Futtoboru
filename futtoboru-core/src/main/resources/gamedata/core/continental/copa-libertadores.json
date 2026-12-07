@@ -1,0 +1,15 @@
+{
+  "id": "copa-libertadores",
+  "name": "Copa Libertadores de America",
+  "organiser": "conmebol",
+  "scope": {"continents": ["south-america"]},
+  "kind": "playable",
+  "from": "1960",
+  "seasonKey": "calendar",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Copa_Libertadores"
+  ],
+  "notes": "CONT-03 (CONTINENTAL_CUPS 2.1, D75): the organiser link only (CONMEBOL, era/bodies.json); a calendar-year competition (`1966` follows the 1965 domestic season, CONTINENTAL_CUPS 3.2). No editions yet: the 1960-65 winners wait for CONT-R3 (no staged rows); no entries, no fixtures.",
+  "editions": []
+}
