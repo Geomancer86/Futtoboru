@@ -313,7 +313,7 @@
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One"
         ],
         "confidence": "medium",
-        "notes": "C2-18b: 2 points a win, 1 a draw; equal points by goal average (the 1964-65 title went to Kilmarnock on goal average, rules_RP-18; the 1965-66 page prints no tie-break text, so goal average is kept), then goals scored (placeholder, D30). ER66-06: era-led (eraKey league.tieBreak): goal average through 1970-71, goal difference from 1971-72 (event sfl-1971-goal-difference)."
+        "notes": "C2-18b: 2 points a win, 1 a draw; equal points by goal average (the 1964-65 title went to Kilmarnock on goal average, rules_RP-18; the 1965-66 page prints no tie-break text, so goal average is kept), then goals scored (placeholder, D30). ER66-06: era-led (eraKey league.tieBreak): goal average through 1973-74, goal difference from 1974-75 (placeholder date, RP-SCO72; event sfl-1971-goal-difference)."
       }
     ]
   },
@@ -882,7 +882,7 @@
           "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
         ],
         "confidence": "medium",
-        "notes": "C2-18b: as the First Division (2-1-0, goal average, then goals scored; placeholder, D30). ER66-06: era-led (eraKey league.tieBreak): goal average through 1970-71, goal difference from 1971-72 (event sfl-1971-goal-difference)."
+        "notes": "C2-18b: as the First Division (2-1-0, goal average, then goals scored; placeholder, D30). ER66-06: era-led (eraKey league.tieBreak): goal average through 1973-74, goal difference from 1974-75 (placeholder date, RP-SCO72; event sfl-1971-goal-difference)."
       }
     ]
   },
