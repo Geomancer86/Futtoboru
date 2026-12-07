@@ -167,7 +167,7 @@ public final class ClubJudges {
             boolean local = region != null && !network.isEmpty() && region.equals(network.get(0));
             Map<Attr, Range> ranges = new LinkedHashMap<>();
             for (Attr a : Perception.ATTRIBUTES) {
-                ranges.put(a, Perception.perceive(root, o, p, a, m, local, scot));
+                ranges.put(a, Perception.perceive(root, o, p, a, m + Perception.focusMinutes(game, o, p, a), local, scot));
             }
             if (trainerFirst && Observers.TRAINER.equals(o.role()) && m > 0) {
                 return ranges;
