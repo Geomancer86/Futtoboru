@@ -940,7 +940,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 }
                 
                 // Only process CUP type competitions (a charity cup is drawn and played by CharityCups)
-                if (!Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                if (!Competition.COMPETITION_CUP.equals(cup.getCompetitionType()) || cup.isContinental()
                         || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
@@ -1201,7 +1201,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             }
             LocalDateTime currentDate = currentGame.getGameDate();
             for (Competition cup : currentGame.getAllCups()) {
-                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType()) || cup.isContinental()
                         || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
@@ -1874,7 +1874,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             LocalDateTime currentDate = currentGame.getGameDate();
             
             for (Competition cup : cups) {
-                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType()) || cup.isContinental()
                         || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
@@ -2318,7 +2318,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             LocalDateTime currentDate = currentGame.getGameDate();
             
             for (Competition cup : cups) {
-                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType())
+                if (cup == null || !Competition.COMPETITION_CUP.equals(cup.getCompetitionType()) || cup.isContinental()
                         || com.rndmodgames.futtoboru.engine.cup.CharityCups.isCharity(cup)) {
                     continue;
                 }
@@ -2699,6 +2699,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     }
 
     private boolean needsNextCupStaging(Competition cup, LocalDateTime currentDate) {
+        if (cup == null || cup.isContinental()) {
+            return false; // CONT-09: a continental cup makes its editions itself (ContinentalCups)
+        }
         // P2-3: not on 1 January (a 1889-90 cup was drawn and played in January 1889, alongside the 1888-89
         // season), and not while the edition being played has no winner yet. P2-14: the next edition opens on its
         // season calendar's opening day (October, with the qualifying rounds), like the first one; it is drawn on
