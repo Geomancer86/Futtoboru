@@ -16,22 +16,34 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-SCOTREG (D31): ScottishSeasonBotTest red on develop: 1 Sep 1890 Alloa Athletic 9 / Montrose 10 registered men (likely SCOT-PLAY-2's amateur approach rate stripping small Scots). **WS note 6 Dec (research PM, from PACK-91b):** the same test also fails on clean develop with a double registration: player 1003383 registered with club 29 and club 800014 in 1889 (theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged) | BOOK3PRO | `b3/FIX-SCOTREG` | 2026-12-06 |
 | NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
-| ECO-16 (B3 next 2; ECONOMY_1965): Bank Rate continued 1892-1971 (placeholder) + per-country overdraft rates (Argentina its own series) | BOOK3PRO | `b3/ECO-16` | 2026-12-06 |
+| 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
+| POL-01 (bug, B3 next v2 #1): friendlies get their own laws (era default, home club's country) in EraRules reads, instant + ECS, so the League substitute rule stops reaching them | BOOK3PRO | `b3/POL-01` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
+**Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
+engine and the match graphics; WS runs the 1965 start (START_1965.md).** WS never takes a card from this list; whoever
+merges a card deletes its row (CLAUDE.md "Before you start"). Old rows ECO-16, CONT-01+03, TRF-14/15/17/18, W65-14,
+MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: drop it). Sources: the 1965 review gaps
+(open bugs, QoL, UI/UX per area) and MATCH_VIEWER_PLAN / MATCH_ERA_ATMOSPHERE. Numbers are `placeholder` (D30); every
+screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 3 | CONT-01+03 | continental schema + loader (european-cup history only); confederations as bodies (organiser resolves) | Sonnet | GBH-02, W65-03; CONTINENTAL_CUPS (then CONT-07 fixture tag) |
-| 4 | TRF-18 | market words + stars: eligibility, willingness, converted fee (original on hover); layout test 960x540 | Sonnet | TRF-11; TRANSFERS_ABROAD |
-| 5 | TRF-15 | STATE/STRICT countries: no exits, defector bar, amateur loss to the national side | Sonnet | TRF-03, TRF-10; TRANSFERS_ABROAD |
-| 6 | TRF-17 | 1961 wage rush: after the max wage ends men ask for new terms; seeded, AI alike | Sonnet | TRF-01, TRF-04; TRANSFERS_ABROAD |
-| 7 | TRF-14a/b | a: 1948 Argentine strike + Colombia outside FIFA 1949-54 (outlaw bars); b: Pact of Lima amnesty + AI | Sonnet | TRF-03/10/13; TRANSFERS_ABROAD |
-| 8 | W65-14 | Competitions screen grouped by confederation with a tier badge; layout test 960x540 | Sonnet | W65-06; WORLD_1965 |
-| 9 | MGR-12 | Argentine comision directiva elections can dismiss the coach (risk from socios); seeded or confidence-only as a setting (D73 Q7) | Opus | MGR-04/07, ECO-15; MANAGER_CAREER |
-| 10 | C2-15a/b | a: no competition code reads ContractCalendar.country(); b: England + Argentina both live in one 1893 career (test). Run alone; check WS C2-09/13/17 call sites first | Opus | C2-04, C2-07; COMPETITIONS_V2 |
-| 11 | TS-01 | trial day offers drills or a practice game (our men + trialist, small sides); AI picks by position | Sonnet | R-06b, ENG-NVN; RECRUITMENT_AND_TRIALS §5.4b |
-| 12 | TS-02a/b | a: August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b: 1889+ gate (~£19, placeholder) + paper line per trialist (Sonnet) | Opus/Sonnet | TS-01; §5.4b, R§2.1/2.3 |
-| 13 | TS-03 | trial scenes on the ground's own pitch, weather and turf; hired field plain | Sonnet | PITCH-01b; §5.4b |
+| 2 | POL-02 (bug) | `GroundRent` / `StartingTerms` estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | Sonnet | review §4; ECO-15 note |
+| 3 | POL-03 (bug) | news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | Opus (save) | review §5 |
+| 4 | POL-04 (bug) | `dfb-1950` body becomes `germany` after 1990 (dated successor via aliases), no 1965 change | Sonnet | review §7 |
+| 5 | POL-05 (QoL) | transfer deadline and windows on the calendar strip and Fixtures (Candidates only today), with a why line | Sonnet | review §3; TRF-06 |
+| 6 | POL-06 (QoL) | "Laws of this season" page (Club/Info menu, any era): rules in force from `EraRules`/`PostwarRules` in words, mid-season changes dated; START65-13's letter links to it later | Sonnet | review §1 |
+| 7 | POL-07 (UI) | money: converted sum inline (ours, theirs in small type) where hover is the only way today: market, offers, books | Sonnet | review §3-4 |
+| 8 | POL-08 (QoL) | Abroad list: "will not sell" up front (word + why) and a "willing only" filter, so the list stops being refusals | Sonnet | review §3; TRF-11 |
+| 9 | POL-09 (QoL) | pools/TV distribution forecast line on Finances before season end (last year's figure, `placeholder`) | Sonnet | review §4; ECO-12/13 |
+| 10 | POL-10 (UI) | staff overview screen for a multi-post club: posts, holders, effects in words + stars, vacancies | Sonnet | review §8; MGR posts |
+| 11 | POL-11 (UI) | two-leg ties: aggregate in preview, result and cup page; penalties lot / extra time shown as such | Sonnet | review §5; C2 sections |
+| 12 | VIEW-NIGHT | floodlit evening matches in the viewer: pylons from the ground's floodlight flag (1956+), light pools, night sky; dusk grade by clock and date (E-21i rest) | Sonnet | MATCH_VIEWER_PLAN E-21i; ECO-14 |
+| 13 | VIEW-65 | the 1950s-60s look by date: white ball (era rule), shirt numbers, kits and terraces by era; screenshot scenes re-pinned (E-21l) | Sonnet | MATCH_ERA_ATMOSPHERE; ER65 |
+| 14 | ENG-PITCH65 | ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | Sonnet | review §1 |
+| 15 | TS-01 | trial day offers drills or a practice game (our men + trialist, small sides); AI picks by position | Sonnet | RECRUITMENT_AND_TRIALS §5.4b |
+| 16 | TS-02a/b | a: August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b: 1889+ gate (~£19, placeholder) + paper line per trialist (Sonnet) | Opus/Sonnet | TS-01; §5.4b |
+| 17 | TS-03 | trial scenes on the ground's own pitch, weather and turf; hired field plain | Sonnet | PITCH-01b; §5.4b |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
@@ -39,15 +51,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | RP queue (research PM) | RESEARCH_PLAN_1965 RP cards on 2 of the 5 research lanes (D73 Q4), strength inputs first: 1965-66 England/Scotland/Argentina clubs, squads, results; gameplay > research, generated fill allowed | research | RESEARCH_PLAN_1965 |
 
-**Regens with the 1965 start (D75 amended, REGENS.md §11): RG-1b lands before RP-15 banded fill; RG-3b before the 1965 dry run:**
-| Card | What | Model | Needs / source |
-|---|---|---|---|
-| RG-1a | name pools per country + decade from all packs' people.json (`tools/data/build_name_pools.py` → `gamedata/core/names/<country>.json`), real full names barred | Sonnet | REGENS §6, §11 |
-| RG-1b | NameGenerator + CandidatePools/ContractManager/AiSquads/gen_fill/fill_squad use country + decade pools; drop argentina→england alias | Sonnet | RG-1a |
-| RG-3a | hidden `ceiling` on Player (optional in save, derived for old saves), assigned by every generator | Opus | REGENS §4 |
-| RG-3b | Ageing grows toward the ceiling; re-pin Ageing tests | Opus | RG-3a |
-| RG-2 | player fame from apps/goals/caps/honours/evidence → Person.reputation | Sonnet | REGENS §8 |
-| Regen lane (standing) | after A: one lane slot works RG-4 → RG-13 → P5 in order, one card at a time | Sonnet (Opus where engine/save) | REGENS §8, §11 |
+**Regens with the 1965 start (D75 amended, REGENS.md §11):** RG-1a/1b, RG-2, RG-3a/3b ride the WS 1965 track (claim above; RG-1a/1b in flight). After them, one standing regen lane works RG-4 → RG-13 → P5 in order (either machine, claim first).
 
 **Fix first (red):**
 | Card | What | Model | Needs / source |
@@ -68,7 +72,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 **Gameplay:**
 | Card | What | Model | Needs / source |
 |---|---|---|---|
-| Trial scenes (R-09+) | trial scenes on ECS (blocker gone: ECS is the default, D53) | Opus | design first |
+| Trial scenes (R-09+) | designed (§5.4b); built as TS-01..03 in "B3 next" | — | RECRUITMENT_AND_TRIALS §5.4b |
 
 **QoL (QOL2 after-report open items, futtoboru-private ui-ux-inventory-2026-12-04/after.html):**
 | Card | What | Model | Needs / source |
@@ -83,7 +87,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
 |---|---|---|
-| WORKSTATION | Engine (ECS) | `match/ecs/**` (WS owns the engine since FUT-03 closed, D57; BOOK3PRO: ask before editing `match/ecs`) |
+| BOOK3PRO + WORKSTATION | Engine (ECS) and viewer | **6 Dec (producer): B3 fleshes out the ECS engine and graphics.** B3 owns `match/ecs/view/**` and new ECS work. WS keeps only what its open 1965 lanes touch: `match/ecs/body/Shape*`, `SubstitutionSystem`, `brains.json` anchors, `MatchWatchView`/`WatchMenTable` (TAC65-02/05/06/08/09/10); ask in the log before editing those until those lanes merge. |
 
 ## Blocked
 | Item | Blocker |
