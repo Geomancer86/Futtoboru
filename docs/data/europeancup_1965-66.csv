@@ -1,0 +1,59 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+PR,1965-09-08,feyenoord,madrid-fc,2,1,62610,"De Kuip, Rotterdam",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-22,madrid-fc,feyenoord,5,0,53239,"Santiago Bernabéu, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-08,kf-tirana,kilmarnock,0,0,26495,"Qemal Stafa Stadium, Tirana",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-29,kilmarnock,kf-tirana,1,0,15816,"Rugby Park, Kilmarnock",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-08,fenerbahce-sk,rsc-anderlecht,0,0,30140,"Mithatpaşa Stadium, Istanbul",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-15,rsc-anderlecht,fenerbahce-sk,5,1,34287,"Stade Émile Versé, Brussels",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-08-31,lyn-fotball,derry-city,5,3,15237,"Bislett Stadion, Oslo",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-09,derry-city,lyn-fotball,5,1,6968,"Brandywell Stadium, Derry",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-26,panathinaikos,sliema-wanderers,4,1,23726,"Leoforos Alexandras Stadium, Athens",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-10,sliema-wanderers,panathinaikos,1,0,7697,"Manoel Island Football Ground, Gżira",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-08-29,knattspyrnudeild-keflavik,ferencvarosi-tc,1,4,5422,"Laugardalsvöllur, Reykjavík",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-08,ferencvarosi-tc,knattspyrnudeild-keflavik,9,1,18088,"Népstadion, Budapest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-28,dinamo-bucuresti,boldklubben-1909-1965,4,0,9812,"Stadionul Republicii, Bucharest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-06,boldklubben-1909-1965,dinamo-bucuresti,2,3,7596,"Odense Stadion, Odense",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-22,hjk-helsinki,newton-heath,2,3,15583,"Helsinki Olympic Stadium, Helsinki",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-06,newton-heath,hjk-helsinki,6,0,30388,"Old Trafford, Manchester",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-15,drumcondra,fc-vorwaerts-frankfurt,1,0,8600,"Tolka Park, Dublin",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,,fc-vorwaerts-frankfurt,drumcondra,3,0,12971,"Friedrich-Ludwig-Jahn-Sportpark, Berlin","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html;date: Wikipedia summary read as 22 September 1965 but RSSSF prints 22-10-65, not resolved so left blank"
+PR,1965-09-30,stade-dudelange-1965,sport-lisboa-e-benfica,0,8,4570,"Stade de la Frontière, Esch-sur-Alzette",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-05,sport-lisboa-e-benfica,stade-dudelange-1965,10,0,4598,"Estádio da Luz, Lisbon",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-12,djurgardens-if,levski-sofia,2,1,3311,"Olympiastadion, Stockholm",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-03,levski-sofia,djurgardens-if,6,0,15769,"Stadion Levski, Sofia",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-22,lausanne-sports,sparta-prague,0,0,25614,"Stade Olympique de la Pontaise, Lausanne",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-29,sparta-prague,lausanne-sports,4,0,14659,"Stadion Letná, Prague",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-15,lask,gornik-zabrze,1,3,18887,"Linzer Stadion, Linz",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-22,gornik-zabrze,lask,2,1,38887,"Stadion Śląski, Chorzów",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-06,apoel-nicosia,werder-bremen,0,5,8208,"Volksparkstadion, Hamburg",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html;APOEL home leg played in Hamburg as printed
+PR,1965-10-13,werder-bremen,apoel-nicosia,5,0,11999,"Weserstadion, Bremen",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-09-22,partizan-belgrade,fc-nantes,2,0,20464,"Stadion JNA, Belgrade",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+PR,1965-10-13,fc-nantes,partizan-belgrade,2,2,16007,"Stade Marcel-Saupin, Nantes",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-23,rsc-anderlecht,derry-city,9,0,23589,"Stade Émile Versé, Brussels","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html;second leg (Derry City home, 15 December 1965) cancelled: Derry forfeited, tie recorded 9-0 to Anderlecht; no row staged"
+R1,1965-11-17,kilmarnock,madrid-fc,2,2,25385,"Rugby Park, Kilmarnock",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-12-01,madrid-fc,kilmarnock,5,1,26879,"Santiago Bernabéu, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-12-01,dinamo-bucuresti,internazionale-milano,2,1,18912,"Stadionul August 23, Bucharest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-12-15,internazionale-milano,dinamo-bucuresti,2,0,15324,"San Siro, Milan","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html;date: Wikipedia summary 16 December, RSSSF 15 December; RSSSF used"
+R1,1965-11-10,ferencvarosi-tc,panathinaikos,0,0,12278,"Népstadion, Budapest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-17,panathinaikos,ferencvarosi-tc,1,3,24919,"Leoforos Alexandras Stadium, Athens",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-24,sparta-prague,gornik-zabrze,3,0,19491,"Stadion Letná, Prague",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-28,gornik-zabrze,sparta-prague,1,2,46609,"Stadion Śląski, Chorzów",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-09,partizan-belgrade,werder-bremen,3,0,24203,"Stadion JNA, Belgrade",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-17,werder-bremen,partizan-belgrade,1,0,28478,"Weserstadion, Bremen",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-17,fc-vorwaerts-frankfurt,newton-heath,0,2,23230,"Walter-Ulbricht-Stadion, Berlin",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-12-01,newton-heath,fc-vorwaerts-frankfurt,3,1,30082,"Old Trafford, Manchester",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-11-10,levski-sofia,sport-lisboa-e-benfica,2,2,25315,"Stadion Levski, Sofia",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+R1,1965-12-08,sport-lisboa-e-benfica,levski-sofia,3,2,39992,"Estádio da Luz, Lisbon","https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html;RSSSF prints the year as 1995, treated as a typo; Wikipedia 8 December 1965"
+QF,1966-02-23,rsc-anderlecht,madrid-fc,1,0,34862,"Stade Émile Versé, Brussels",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-03-09,madrid-fc,rsc-anderlecht,4,2,54415,"Santiago Bernabéu, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-02-23,internazionale-milano,ferencvarosi-tc,4,0,36896,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-03-02,ferencvarosi-tc,internazionale-milano,1,1,70425,"Népstadion, Budapest",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-03-02,sparta-prague,partizan-belgrade,4,1,30214,"Stadion Letná, Prague",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-03-09,partizan-belgrade,sparta-prague,5,0,36912,"Stadion JNA, Belgrade",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-02-02,newton-heath,sport-lisboa-e-benfica,3,2,64035,"Old Trafford, Manchester",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+QF,1966-03-09,sport-lisboa-e-benfica,newton-heath,1,5,54232,"Estádio da Luz, Lisbon",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+SF,1966-04-13,madrid-fc,internazionale-milano,1,0,,"Santiago Bernabéu, Madrid",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+SF,1966-04-20,internazionale-milano,madrid-fc,1,1,,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+SF,1966-04-13,partizan-belgrade,newton-heath,2,0,,"Stadion JNA, Belgrade",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+SF,1966-04-20,newton-heath,partizan-belgrade,1,0,,"Old Trafford, Manchester",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html
+F,1966-05-11,madrid-fc,partizan-belgrade,2,1,46745,"Heysel Stadium, Brussels",https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup;https://www.rsssf.org/ec/ec196566det.html;single match at a neutral ground; referee Rudolf Kreitlein (West Germany); RSSSF prints no date
