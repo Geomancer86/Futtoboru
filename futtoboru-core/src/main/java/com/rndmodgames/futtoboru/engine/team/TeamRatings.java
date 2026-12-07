@@ -47,8 +47,8 @@ public final class TeamRatings {
     }
 
     /**
-     * How well a man of position {@code natural} plays in a place of position {@code slot}: 1 in his own position,
-     * 0.93 elsewhere in his line (an inside right on the left), 0.8 in the next line, 0.7 two lines away, 0.5 a
+     * How well a man of position {@code natural} plays in a place of position {@code slot}: 1 in his own position
+     * (TAC65-04: or its nearest v2 place, {@link Position#fits}), 0.93 elsewhere in his line (an inside right on the left), 0.8 in the next line, 0.7 two lines away, 0.5 a
      * keeper outfield or an outfield man in goal; 0.85 when his position is unknown.
      */
     public static double fit(Position natural, Position slot) {
@@ -58,8 +58,8 @@ public final class TeamRatings {
         if (natural == null) {
             return 0.85;
         }
-        if (natural == slot) {
-            return 1.0;
+        if (natural.fits(slot)) {
+            return 1.0; // TAC65-04: a half-back is a wing-half, a centre-forward a striker
         }
         Position.Line a = natural.getLine();
         Position.Line b = slot.getLine();
@@ -74,7 +74,7 @@ public final class TeamRatings {
 
     /** @return true when the man's own position is known and is not the place's */
     public static boolean outOfPosition(Player p, Position slot) {
-        return p != null && p.getPosition() != null && slot != null && p.getPosition() != slot;
+        return p != null && p.getPosition() != null && slot != null && !p.getPosition().fits(slot);
     }
 
     /** A man's rating in a place: his line skill for the place's line times {@link #fit}. */

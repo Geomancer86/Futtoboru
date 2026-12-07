@@ -219,9 +219,12 @@ public final class InstantMatchEngine implements MatchEngine {
         // tactic changed the factors are the ones worked out at kick-off, bit for bit)
         if (decisions.homeTactic() != null || decisions.awayTactic() != null) {
             TacticContext ctx = TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism());
-            TacticEffect h2 = decisions.homeTactic() != null ? TacticCompiler.compile(decisions.homeTactic(), ctx)
+            // TAC65-04: each side's tactic under its own country's gates
+            TacticEffect h2 = decisions.homeTactic() != null
+                    ? TacticCompiler.compile(decisions.homeTactic(), ctx.withCountryOf(fixture.home()))
                     : home.tactic;
-            TacticEffect a2 = decisions.awayTactic() != null ? TacticCompiler.compile(decisions.awayTactic(), ctx)
+            TacticEffect a2 = decisions.awayTactic() != null
+                    ? TacticCompiler.compile(decisions.awayTactic(), ctx.withCountryOf(fixture.away()))
                     : away.tactic;
             homeTactic[2] = tactic(h2, 2, mud, frost, windy, h2.against(a2));
             awayTactic[2] = tactic(a2, 2, mud, frost, windy, a2.against(h2));
@@ -320,7 +323,7 @@ public final class InstantMatchEngine implements MatchEngine {
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
-            TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism);
+            TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism).withCountryOf(club); // TAC65-04
             // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
             this.tactic = TacticCompiler.compile(sheet.getTactic(),
                     understanding != null ? understanding.context(context) : context);

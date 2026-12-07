@@ -506,8 +506,21 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (TAC-13 era gates, the anachronism option). */
     static TacticEffect compiled(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
-        return TacticCompiler.compile(sheet.getTactic(),
-                TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism())); // TAC-13 gates via TacticEra
+        return TacticCompiler.compile(sheet.getTactic(), TacticContext.of(fixture.kickOff())
+                .withAnachronism(fixture.anachronism()) // TAC-13 gates via TacticEra
+                .withCountryOf(clubOf(sheet, fixture))); // TAC65-04: the country gates (catenaccio in Italy 1960)
+    }
+
+    /** TAC65-04: the fixture's club whose sheet this is (by club id), or null. */
+    static Club clubOf(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
+        Long id = sheet == null ? null : sheet.getClubId();
+        if (id == null || fixture == null) {
+            return null;
+        }
+        if (fixture.home() != null && id.equals(fixture.home().getId())) {
+            return fixture.home();
+        }
+        return fixture.away() != null && id.equals(fixture.away().getId()) ? fixture.away() : null;
     }
 
     /** The passing games the club styles already are (no brain profile of their own needed). */
@@ -784,7 +797,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return null;
         }
         TacticEffect effect = TacticCompiler.compile(t, TacticContext.of(fixture != null ? fixture.kickOff() : null)
-                .withAnachronism(fixture != null && fixture.anachronism()));
+                .withAnachronism(fixture != null && fixture.anachronism()).withCountryOf(club)); // TAC65-04
         return new CaptainBook.Plan(shapeOf(playedShape(t.getShape(), effect)), styleOf(t.legacyStyle()),
                 tacticsOf(t, effect, TacticCatalogue.loadDefault()));
     }
