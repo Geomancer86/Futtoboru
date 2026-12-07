@@ -110,6 +110,16 @@ public final class ContinentalCups {
     /** Test hook: the continental competitions the day loop's calls read instead of the database (null: off). */
     static volatile ContinentalCompetitions testData;
 
+    /** CONT-15: the continental competitions in play (the test hook, else the loaded game data), or null. */
+    public static ContinentalCompetitions data() {
+        if (testData != null) {
+            return testData;
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        return data != null ? data.continental() : null;
+    }
+
     /**
      * Makes every edition due on {@code date}.
      *
@@ -155,14 +165,17 @@ public final class ContinentalCups {
                     null);
             for (ContinentalCompetitions.Competition c : e.getValue()) {
                 List<Long> clubs = new ArrayList<>();
-                for (String club : ContinentalEntry.clubs(entries.get(c.id()))) {
-                    Club entrant = history.club(club, date, random);
+                Map<Long, Qualification.Edge> edges = new HashMap<>();
+                for (ContinentalEntry.Entry en : entries.get(c.id()) != null ? entries.get(c.id())
+                        : List.<ContinentalEntry.Entry>of()) {
+                    Club entrant = history.club(en.club(), date, random);
                     if (entrant != null && !clubs.contains(entrant.getId())) {
                         clubs.add(entrant.getId());
+                        edges.put(entrant.getId(), en.edge());
                     }
                 }
                 field(game, c, key, clubs, history, date, random, gameData);
-                made.add(create(game, c, key, clubs, date, random, data));
+                made.add(create(game, c, key, clubs, date, random, data, edges));
             }
         }
         // CONT-11: the day's ties between two foreign entrants, settled in the background (no squad, no instant result)
@@ -215,7 +228,7 @@ public final class ContinentalCups {
     }
 
     /** A country's name from the records, else its id in title case. */
-    private static String countryName(GameData gameData, String country) {
+    public static String countryName(GameData gameData, String country) {
         DataRecord rec = gameData != null ? gameData.get(GameData.COUNTRY, country) : null;
         if (rec != null && rec.str("name") != null) {
             return rec.str("name");
@@ -282,6 +295,17 @@ public final class ContinentalCups {
      */
     public static CompetitionEdition create(SaveGame game, ContinentalCompetitions.Competition c, String key,
             List<Long> clubs, LocalDate today, RandomSource random, ContinentalCompetitions data) {
+        return create(game, c, key, clubs, today, random, data, Map.of());
+    }
+
+    /**
+     * {@link #create(SaveGame, ContinentalCompetitions.Competition, String, List, LocalDate, RandomSource,
+     * ContinentalCompetitions)} with the qualification edge of each graph entrant (save id), for the player's entry
+     * letter's why line (CONT-15).
+     */
+    public static CompetitionEdition create(SaveGame game, ContinentalCompetitions.Competition c, String key,
+            List<Long> clubs, LocalDate today, RandomSource random, ContinentalCompetitions data,
+            Map<Long, Qualification.Edge> edges) {
         Competition comp = competition(game, c.id());
         if (comp == null) {
             comp = new Competition();
@@ -304,6 +328,8 @@ public final class ContinentalCups {
         e.setParticipantClubsIds(new ArrayList<>(clubs));
         e.setParticipantClubs(clubs.size());
         comp.getEditions().add(e);
+        Club mine = game.getCurrentClub();
+        ContinentalPress.entered(game, c, e, mine != null && edges != null ? edges.get(mine.getId()) : null, today);
         int rounds = c.calendar().rounds().size();
         int needed = clubs.size() < 2 ? 0 : 32 - Integer.numberOfLeadingZeros(clubs.size() - 1); // ceil(log2 n)
         Log.info(Log.ENGINE_CUP, "ContinentalCups", e.getName() + ": " + clubs.size() + " entrants");
@@ -380,6 +406,7 @@ public final class ContinentalCups {
             }
             position++;
         }
+        ContinentalPress.drawn(game, c, e, round, ties, new ArrayList<>(e.getExemptClubsIds()), today); // CONT-15
         Log.info(Log.ENGINE_CUP, "ContinentalCups", e.getName() + ": round " + round + " (" + roundName(c, round)
                 + ") drawn, " + ties.size() + " ties, " + byes + " byes, " + rules);
         return ties;
