@@ -2092,9 +2092,18 @@ public class DatabaseLoader {
 
     /** G-12a: the club economies of the latest data season starting on or before {@code startYear} (may be empty) */
     public List<com.rndmodgames.futtoboru.data.ClubEconomy> getEconomies(int startYear) {
+        return getEconomies(startYear, calendarYearRules());
+    }
+
+    /**
+     * POL-02: the same for a club's own calendar ({@code calendarYear}: the club's country plays on the calendar year,
+     * so its rows are the calendar-year season's, not the career's): the rows in force in {@code startYear}, the
+     * earlier row when no row starts that year.
+     */
+    public List<com.rndmodgames.futtoboru.data.ClubEconomy> getEconomies(int startYear, boolean calendarYear) {
         synchronized (DatabaseLoader.class) {
             java.util.TreeMap<Integer, List<com.rndmodgames.futtoboru.data.ClubEconomy>> m =
-                    calendarYearRules() && !calendarYearEconomies.isEmpty() ? calendarYearEconomies : economies;
+                    calendarYear && !calendarYearEconomies.isEmpty() ? calendarYearEconomies : economies;
             Map.Entry<Integer, List<com.rndmodgames.futtoboru.data.ClubEconomy>> e = m.floorEntry(startYear);
             if (e == null) {
                 e = m.firstEntry();
@@ -2130,6 +2139,14 @@ public class DatabaseLoader {
                 e = seasonLeagueClubs.firstEntry();
             }
             return e != null ? e.getValue() : java.util.Collections.emptySet();
+        }
+    }
+
+    /** POL-02: tests put an economy row of a data season in force from {@code startYear} (as the loader does) */
+    public void putEconomiesForTest(int startYear, boolean calendarYear,
+            List<com.rndmodgames.futtoboru.data.ClubEconomy> rows) {
+        synchronized (DatabaseLoader.class) {
+            (calendarYear ? calendarYearEconomies : economies).put(startYear, rows);
         }
     }
 
