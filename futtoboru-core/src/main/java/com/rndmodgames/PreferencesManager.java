@@ -5,7 +5,6 @@ import java.util.Locale;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.Preferences;
-import com.rndmodgames.darkblade.screens.tables.SoundSettingsTable;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiScale;
@@ -95,8 +94,8 @@ public class PreferencesManager {
 	/** SET-QOL: the last speed picked on the watch screen, "1", "2" or "4" */
 	public static final String GAME_WATCH_SPEED_PREF = "game.watch_speed";
 
-	// SOUND SETTINGS
-	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
+	// SOUND SETTINGS (SND-10: every sound key lives in SoundLevels; the master key is the old one)
+	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = com.rndmodgames.futtoboru.audio.SoundLevels.MASTER_PREF;
 	
 	// MODS SETTINGS
 	public static final String SETTINGS_LANGUAGE_BUNDLE_PREF = "settings.language_bundle";
@@ -619,33 +618,32 @@ public class PreferencesManager {
 		updateUserPreference(SETTINGS_RESOLUTION_PREF, resolution);
 	}
 	
-	/**
-	 * Get Saved Master Sound Level
-	 */
+	/** SND-10: the saved sound settings (mute, master, the bus sliders, mute when unfocused); defaults when unset */
+	public com.rndmodgames.futtoboru.audio.SoundLevels getSoundLevels() {
+
+		return com.rndmodgames.futtoboru.audio.SoundLevels.read(key -> prefs.getString(key, null));
+	}
+
+	/** SND-10: saves every sound setting at once */
+	public void updateSoundLevels(com.rndmodgames.futtoboru.audio.SoundLevels levels) {
+
+		levels.write(prefs::putString);
+		saveUserPreferences();
+	}
+
+	/** The saved master slider 0..100 (SND-10: one master, read through {@link #getSoundLevels()}) */
 	public float getMasterSoundLevel() {
-		
-		float masterSoundLevel = SoundSettingsTable.DEFAULT_MASTER_SOUND;
-		
-		if (prefs.getString(SETTINGS_MASTER_SOUND_LEVEL_PREF) != null && !"".equals(prefs.getString(SETTINGS_MASTER_SOUND_LEVEL_PREF))) {
-			
-			masterSoundLevel = Float.parseFloat(prefs.getString(SETTINGS_MASTER_SOUND_LEVEL_PREF));
-			
-		} else {
-			
-			prefs.putString(SETTINGS_MASTER_SOUND_LEVEL_PREF, masterSoundLevel+"");
-		}
-		
-		return masterSoundLevel;
+
+		return getSoundLevels().master();
 	}
-	
-	/**
-	 * Update Saved Master Sound Level
-	 */
+
+	/** Saves the master slider 0..100 (the same key the Settings Master row writes) */
 	public void updateMasterSoundLevel(float level) {
-		
-		updateUserPreference(SETTINGS_MASTER_SOUND_LEVEL_PREF, level+"");
+
+		updateUserPreference(SETTINGS_MASTER_SOUND_LEVEL_PREF,
+				Integer.toString(com.rndmodgames.futtoboru.audio.SoundLevels.level(Float.toString(level), 0)));
 	}
-	
+
 	/**
 	 * Restores the Saved Locale to load on Bundle
 	 * 
