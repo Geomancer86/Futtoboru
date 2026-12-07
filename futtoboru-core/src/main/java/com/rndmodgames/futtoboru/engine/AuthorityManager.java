@@ -2775,6 +2775,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         com.rndmodgames.futtoboru.engine.foreign.DetailCrossing.atRollover(currentGame, league, startYear,
                 Futtoboru.randomOf(game), currentDate.toLocalDate());
         
+        com.rndmodgames.futtoboru.engine.era.ClubDissolution.purge(currentGame, league); // ER66-08: a folded club stays out
         // The League's clubs now (G-08: after the re-election vote, if there was one), not a copy of the last season
         if (league.getLeagueClubs() != null) {
             for (Club club : league.getLeagueClubs()) {

@@ -3134,6 +3134,41 @@
     "notes": "ER65-04: the 1967 Metropolitano (from 3 March 1967, two zones) abandons the tabla de promedios: the bottom six of the zones and the top four of the Primera B play a Reclasificatorio (ended 23 December), whose places decide who stays up (Union and Deportivo Espanol down, Tigre and Los Andes up). PLACES = the table places decide; the Reclasificatorio's shape and the Nacional are COMPETITIONS_V2's."
   },
   {
+    "id": "scotland-1967-third-lanark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-07",
+    "effective": "1967-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "clubOps": [
+      {
+        "op": "club.dissolved",
+        "club": "third-lanark",
+        "rescue": {
+          "letter": "1967-04-03",
+          "cost": 40000
+        }
+      }
+    ],
+    "message": {
+      "key": "era.scotland-1967-third-lanark"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Scottish_Division_Two"
+    ],
+    "notes": "ER66-08 (Q-ER66-3): winding-up order 7 June 1967 (Lord Fraser, Court of Session; a builder's petition of over 2,000 pounds, liabilities 40,000 pounds over liquid assets); the Scottish League announced on 26 June that the club's membership had ceased. Third Lanark finished 11th of 20 in Division Two 1966-67 (34 points), so the fold is between seasons, not mid-season (the ERA_RULES page's 'Division 1 mid-season' was wrong); no replacement: 1967-68 Division Two had 19 clubs. New op `clubOps[].op = club.dissolved` (ends a club on its effective day; any club id). PLACEHOLDER (D30): the rescue letter day (3 April 1967) and cost (40,000 pounds, the sourced liabilities over assets; never less than the books' debt plus 1,000) are game numbers, not history: Wikipedia names only a later purchase of the company name."
+  },
+  {
     "id": "league-1966-substitute-any-reason",
     "kind": "rule",
     "authority": "football-league",

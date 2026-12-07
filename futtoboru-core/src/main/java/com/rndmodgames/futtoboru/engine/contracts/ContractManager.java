@@ -1129,7 +1129,7 @@ public class ContractManager {
     }
 
     /** He leaves the club: off its squad and its books, into the free-agent pool. */
-    static void leave(SaveGame g, Club club, Player p, PlayerContract c) {
+    public static void leave(SaveGame g, Club club, Player p, PlayerContract c) {
         removeSame(club.getPlayers(), p);
         club.getPlayerContracts().remove(c);
         com.rndmodgames.futtoboru.engine.recruitment.Registrations.cancelPending(g, club, p); // none waits on a man gone
@@ -1837,8 +1837,8 @@ public class ContractManager {
             return out;
         }
         for (Club c : g.getAllClubs()) {
-            if (c != null && seen.add(c)) {
-                out.add(c);
+            if (c != null && seen.add(c) && !com.rndmodgames.futtoboru.engine.era.ClubDissolution.dissolved(g, c)) {
+                out.add(c); // ER66-08: a dissolved club signs and re-engages no one
             }
         }
         out.sort(Comparator.comparing(Club::getId, Comparator.nullsLast(Comparator.naturalOrder())));
