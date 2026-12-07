@@ -1103,6 +1103,39 @@ def test_placeholder_register_is_current():
     assert text == validate.render_register(ROOT).split(cut)[0], "stale: run python tools/data/validate.py"
 
 
+# VIEW-LAMPS-ERA street lamps by date (era/street_lamps.json)
+def lamp_edit(pack, fn):
+    edit(pack / "core" / "era" / "street_lamps.json", lambda d: fn(d["rows"]))
+
+
+def test_street_lamps_unknown_kind_is_an_error(pack):
+    lamp_edit(pack, lambda r: r[0].update({"kind": "candle"}))
+    assert "unknown lamp kind `candle`" in errors(pack)
+
+
+def test_street_lamps_bad_colour_and_brightness_are_errors(pack):
+    lamp_edit(pack, lambda r: r[0].update({"rgb": "orange", "brightness": 0}))
+    e = errors(pack)
+    assert "six hex digits" in e and "above 0 and at most 1" in e
+
+
+def test_street_lamps_overlap_and_reversed_span_are_errors(pack):
+    lamp_edit(pack, lambda r: r[1].update({"from": 1920}))
+    assert "overlap in time" in errors(pack)
+    lamp_edit(pack, lambda r: r[0].update({"to": 1800}))
+    assert "is before `from`" in errors(pack)
+
+
+def test_street_lamps_unsourced_non_placeholder_is_an_error(pack):
+    lamp_edit(pack, lambda r: r[0].update({"confidence": "high"}))
+    assert "no source" in errors(pack)
+
+
+def test_street_lamps_unlisted_file_is_an_error(pack):
+    edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/street_lamps.json"))
+    assert errors(pack)
+
+
 # E-02 atmosphere era gate table (era/atmosphere.json)
 def atmo_edit(pack, fn):
     edit(pack / "core" / "era" / "atmosphere.json", lambda d: fn(d["rows"]))

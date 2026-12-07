@@ -1,0 +1,107 @@
+package com.rndmodgames.futtoboru.engine.simulation;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDateTime;
+
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ExhibitionPlan;
+import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.match.ecs.EcsMatchInput;
+import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
+import com.rndmodgames.futtoboru.match.ecs.Sight;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
+import com.rndmodgames.futtoboru.match.ecs.view.ViewWeather;
+
+/** ENG-SIGHT-a: the adapter fills the engine's sight from the day's fog and the exhibition night's lamps. */
+class MatchSightTest {
+
+    private static final LocalDateTime SAT = LocalDateTime.of(1888, 11, 3, 15, 0);
+    private static final LocalDateTime NIGHT = LocalDateTime.of(1888, 11, 7, 19, 30);
+    private static final MatchWeather FOGGY = new MatchWeather(Surface.WET, PitchConditions.RAIN);
+    private static final MatchWeather CLEAR = MatchWeather.DRY;
+
+    private static Club club(long id) {
+        Stadium ground = new Stadium();
+        ground.setDataId(id == 7L ? "gregory-ground" : null);
+        Club c = new Club();
+        c.setId(id);
+        c.setStadium(ground);
+        return c;
+    }
+
+    private static MatchFixture fixture(LocalDateTime when, MatchWeather weather, ExhibitionPlan plan) {
+        return new MatchFixture("sight", club(7L), club(8L), when, weather, false, new TeamSheet(), new TeamSheet())
+                .withExhibition(plan);
+    }
+
+    private static ExhibitionPlan wells() {
+        return new ExhibitionPlan("wells-light", 8, 800);
+    }
+
+    private static EcsMatchInput input(MatchFixture f) {
+        EcsMatchEngineAdapter.Eleven[] sides = EcsMatchEngineAdapter.Eleven.pair(f);
+        return EcsMatchEngineAdapter.input(f, sides[0], sides[1], (MatchToss) null);
+    }
+
+    @Test
+    void aFoggyDayHasAVisibilityAndAClearDayNone() {
+        Sight foggy = input(fixture(SAT, FOGGY, null)).sight();
+        assertTrue(foggy.foggy());
+        double thickness = ViewWeather.fog(FOGGY.wetness(), FOGGY.surface());
+        assertTrue(thickness > 0);
+        assertEquals(MatchSight.FOG_VISIBILITY_M / thickness, foggy.visibilityM(), 1e-9);
+        assertTrue(foggy.darkZones().isEmpty(), "a day match has no unlit patch");
+
+        assertSame(Sight.CLEAR, input(fixture(SAT, CLEAR, null)).sight(), "a dry day: nothing limits sight");
+        Sight frost = MatchSight.of(new MatchWeather(Surface.FROZEN, 0), null, 100, 64);
+        assertTrue(frost.foggy(), "frost mist");
+    }
+
+    @Test
+    void anExhibitionNightHasUnlitPatchesAndADayMatchNone() {
+        MatchFixture night = fixture(NIGHT, CLEAR, wells());
+        Sight sight = input(night).sight();
+        assertFalse(sight.foggy());
+        assertFalse(sight.darkZones().isEmpty(), "the Wells lights do not reach the middle");
+        PitchParams size = EcsMatchEngineAdapter.pitchParams(night);
+        double hl = size.lengthM() / 2;
+        double hw = size.widthM() / 2;
+        for (Sight.DarkZone z : sight.darkZones()) {
+            assertEquals(0, z.fromMinute(), "every lamp burns, the patches are dark from kick-off");
+            assertTrue(z.area().minX() >= -hl - 1e-9 && z.area().maxX() <= hl + 1e-9, "on the pitch");
+            assertTrue(z.area().minY() >= -hw - 1e-9 && z.area().maxY() <= hw + 1e-9, "on the pitch");
+        }
+        assertTrue(sight.dark(0, 0, 0), "centre spot, far from both touchlines' lamps");
+        assertFalse(sight.dark(-hl + 1, -hw + 1, 0), "under the first touchline lamp");
+        assertTrue(input(fixture(SAT, CLEAR, null)).sight().darkZones().isEmpty(), "a day match");
+    }
+
+    @Test
+    void aPartialFailureDarkensItsLampsPatchesFromItsMinute() {
+        ExhibitionPlan plan = wells();
+        plan.setFailure(ExhibitionPlan.Failure.PARTIAL, 40, 0b11); // the first two lamps go out at minute 40
+        Sight sight = MatchSight.of(CLEAR, plan, 100, 64);
+        assertTrue(sight.darkZones().stream().anyMatch(z -> z.fromMinute() == 40));
+        // lamp 0 stands at the west end of the south touchline
+        assertFalse(sight.dark(-49, -31, 39));
+        assertTrue(sight.dark(-49, -31, 40));
+        // a FLICKER changes nothing
+        ExhibitionPlan flicker = wells();
+        flicker.setFailure(ExhibitionPlan.Failure.FLICKER, 40, 0);
+        assertEquals(MatchSight.of(CLEAR, wells(), 100, 64), MatchSight.of(CLEAR, flicker, 100, 64));
+    }
+
+    @Test
+    void fogAndLampsTogether() {
+        Sight s = input(fixture(NIGHT, FOGGY, wells())).sight();
+        assertTrue(s.foggy() && !s.darkZones().isEmpty());
+    }
+}

@@ -552,7 +552,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                         home.understanding),
                 new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.book,
                         away.understanding),
-                fixture.neutral(), home.attendance).withSlope(slopeGrade(pitch));
+                fixture.neutral(), home.attendance).withSlope(slopeGrade(pitch))
+                .withSight(MatchSight.of(fixture, size.lengthM(), size.widthM())); // ENG-SIGHT-a: fog, unlit patches
     }
 
     /**
