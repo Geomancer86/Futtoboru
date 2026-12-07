@@ -16,12 +16,12 @@
       "jose-paflik-1865",
       "miguel-mori-1943",
       "vicente-de-la-mata-1944",
+      "mario-rodriguez-1937",
       "osvaldo-bianchi-1938",
       "bartolome-castro-1940",
       "fermin-mendizabal-1943",
       "jose-suarez-1938",
-      "aldo-kovacevich-1944",
-      "armando-gatti-1944"
+      "aldo-kovacevich-1944"
     ],
     "notes": "R-177: men printed in the XIs of the Copa Libertadores 1965 final, play-off; Copa Libertadores 1965 final, second leg (substitutes included) (not a full club squad). Calendar-year season 1965. R-257: Vicente de la Mata in the Independiente XI/scorer of the 1965 Copa Libertadores final. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -43,10 +43,6 @@
       },
       "aldo-kovacevich-1944": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "armando-gatti-1944": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -73,11 +69,6 @@
       },
       "aldo-kovacevich-1944": {
         "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "armando-gatti-1944": {
-        "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
@@ -357,6 +348,9 @@
   {
     "club": "banfield-athletic-club",
     "players": [
+      "oscar-calics-1939",
+      "mario-chaldu-1942",
+      "roberto-zarate-1932",
       "orlando-bazan-1942",
       "dante-ernesto-castro-1937",
       "genaro-ortiz-1944",
@@ -373,10 +367,7 @@
       "miguel-gonzalez-1940",
       "antonio-olmos-1938",
       "jacinto-giordano-1938",
-      "fabian-carrizo-1942",
-      "victor-nunez-1943",
-      "ruben-dario-rios-1939",
-      "tomas-nunez-1940"
+      "fabian-carrizo-1942"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -446,18 +437,6 @@
       },
       "fabian-carrizo-1942": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "victor-nunez-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ruben-dario-rios-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "tomas-nunez-1940": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -546,21 +525,6 @@
         "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "victor-nunez-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ruben-dario-rios-1939": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tomas-nunez-1940": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "banfield-athletic-club-ground"
@@ -568,6 +532,14 @@
   {
     "club": "boca-juniors",
     "players": [
+      "antonio-rattin-1937",
+      "antonio-roma-1932",
+      "silvio-marzolini-1940",
+      "carmelo-simeone-1934",
+      "alfredo-rojas-1937",
+      "alberto-gonzalez-1941",
+      "federico-jorge-sacchi-1936",
+      "cesar-luis-menotti-1938",
       "eduardo-miguel-cabrera-1937",
       "bartolome-echeverria-1945",
       "oscar-escobar-1941",
@@ -579,15 +551,7 @@
       "delfor-valdez-1943",
       "edgardo-morales-1943",
       "alfredo-rios-1940",
-      "domingo-ramon-sosa-1944",
-      "horacio-dufour-1945",
-      "ovidio-alvarez-1945",
-      "armando-jose-rossi-1941",
-      "luis-franco-1944",
-      "ignacio-garcia-1943",
-      "armando-gatti-1937",
-      "julio-cesar-gomez-1937",
-      "rodolfo-romano-1941"
+      "domingo-ramon-sosa-1944"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -637,38 +601,6 @@
       },
       "domingo-ramon-sosa-1944": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "horacio-dufour-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ovidio-alvarez-1945": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "armando-jose-rossi-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "luis-franco-1944": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "ignacio-garcia-1943": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "armando-gatti-1937": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "julio-cesar-gomez-1937": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "rodolfo-romano-1941": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -729,46 +661,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "domingo-ramon-sosa-1944": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "horacio-dufour-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ovidio-alvarez-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "armando-jose-rossi-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "luis-franco-1944": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ignacio-garcia-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "armando-gatti-1937": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "julio-cesar-gomez-1937": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rodolfo-romano-1941": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -1201,6 +1093,7 @@
   {
     "club": "club-atletico-huracan",
     "players": [
+      "hector-facundo-1937",
       "faustino-paez-1941",
       "hugo-armando-gonzalez-1938",
       "nestor-fabian-bertoni-1942",
@@ -1219,8 +1112,7 @@
       "ismael-petrovic-1945",
       "raul-alberto-dufour-1943",
       "elias-prieto-1938",
-      "carlos-alberto-rodriguez-1941",
-      "nicolas-funes-1938"
+      "carlos-alberto-rodriguez-1941"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -1298,10 +1190,6 @@
       },
       "carlos-alberto-rodriguez-1941": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "nicolas-funes-1938": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -1400,11 +1288,6 @@
         "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "nicolas-funes-1938": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "club-atletico-huracan-ground"
@@ -1412,6 +1295,8 @@
   {
     "club": "club-atletico-lanus",
     "players": [
+      "rolando-irusta-1938",
+      "martin-pando-1934",
       "dante-ernesto-toledo-1945",
       "sergio-bianchi-1941",
       "atilio-avila-1937",
@@ -1429,9 +1314,7 @@
       "hilario-dominguez-1938",
       "jacinto-dominguez-1942",
       "alberto-oyarzun-1937",
-      "dante-oyarzun-1940",
-      "carlos-juarez-1945",
-      "fermin-paez-1937"
+      "dante-oyarzun-1940"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -1505,14 +1388,6 @@
       },
       "dante-oyarzun-1940": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "carlos-juarez-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "fermin-paez-1937": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -1603,16 +1478,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "dante-oyarzun-1940": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-juarez-1945": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fermin-paez-1937": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -2256,6 +2121,7 @@
   {
     "club": "newells-old-boys",
     "players": [
+      "raul-belen-1931",
       "antonio-maldonado-1937",
       "atilio-ruiz-1944",
       "rodolfo-casas-1937",
@@ -2274,8 +2140,7 @@
       "angel-antonio-medina-1943",
       "eduardo-toledo-1940",
       "enrique-ledesma-1938",
-      "luis-navarro-1942",
-      "hilario-mancini-1942"
+      "luis-navarro-1942"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -2353,10 +2218,6 @@
       },
       "luis-navarro-1942": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "hilario-mancini-1942": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -2452,11 +2313,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "luis-navarro-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "hilario-mancini-1942": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -2678,6 +2534,10 @@
   {
     "club": "racing-club-avellaneda",
     "players": [
+      "roberto-perfumo-1942",
+      "jose-pastoriza-1942",
+      "ruben-sosa-1936",
+      "oscar-raimundo-martin-1934",
       "horacio-luis-ruiz-1937",
       "juan-carlos-molina-1938",
       "roque-schmidt-1941",
@@ -2693,11 +2553,7 @@
       "ricardo-zarate-1945",
       "juan-carlos-cabrera-1939",
       "horacio-luis-caceres-1942",
-      "jose-ibanez-1939",
-      "jorge-omar-tapia-1944",
-      "isidro-rossi-1945",
-      "osvaldo-ariel-suarez-1942",
-      "miguel-reynoso-1941"
+      "jose-ibanez-1939"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -2763,22 +2619,6 @@
       },
       "jose-ibanez-1939": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "jorge-omar-tapia-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "isidro-rossi-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "osvaldo-ariel-suarez-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "miguel-reynoso-1941": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -2859,26 +2699,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jose-ibanez-1939": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jorge-omar-tapia-1944": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "isidro-rossi-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "osvaldo-ariel-suarez-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "miguel-reynoso-1941": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -2889,6 +2709,17 @@
   {
     "club": "river-plate-buenos-aires",
     "players": [
+      "ermindo-onega-1940",
+      "jorge-solari-1941",
+      "juan-carlos-sarnari-1942",
+      "hugo-gatti-1944",
+      "oscar-mas-1946",
+      "jose-varacka-1932",
+      "alberto-sainz-1937",
+      "jose-ramos-delgado-1935",
+      "vladislao-cap-1934",
+      "juan-carlos-lallana-1938",
+      "amadeo-carrizo-1926",
       "silvio-sosa-1944",
       "armando-ledesma-1945",
       "ramiro-pizarro-1944",
@@ -2897,18 +2728,7 @@
       "mario-alfredo-soler-1937",
       "armando-jose-bruno-1940",
       "orlando-colombo-1937",
-      "hilario-gutierrez-1944",
-      "emilio-reynoso-1941",
-      "carlos-alberto-campos-1939",
-      "pascual-benitez-1941",
-      "anibal-ernesto-bravo-1937",
-      "armando-roldan-1942",
-      "victor-prieto-1939",
-      "gabriel-sandoval-1940",
-      "fabian-giordano-1938",
-      "antonio-rafael-tapia-1945",
-      "carlos-pizarro-1937",
-      "ricardo-daniel-vidal-1939"
+      "hilario-gutierrez-1944"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -2945,50 +2765,6 @@
         "source": "placeholder"
       },
       "hilario-gutierrez-1944": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "emilio-reynoso-1941": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "carlos-alberto-campos-1939": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "pascual-benitez-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "anibal-ernesto-bravo-1937": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "armando-roldan-1942": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "victor-prieto-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "gabriel-sandoval-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "fabian-giordano-1938": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "antonio-rafael-tapia-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "carlos-pizarro-1937": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ricardo-daniel-vidal-1939": {
         "position": "inside-left",
         "source": "placeholder"
       }
@@ -3038,61 +2814,6 @@
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "emilio-reynoso-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-alberto-campos-1939": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pascual-benitez-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "anibal-ernesto-bravo-1937": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "armando-roldan-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "victor-prieto-1939": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gabriel-sandoval-1940": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "fabian-giordano-1938": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "antonio-rafael-tapia-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "carlos-pizarro-1937": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ricardo-daniel-vidal-1939": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "river-plate-buenos-aires-ground"
@@ -3100,6 +2821,7 @@
   {
     "club": "rosario-central",
     "players": [
+      "edgardo-norberto-andrada-1939",
       "roque-antonio-gomez-1940",
       "pedro-oyarzun-1942",
       "enrique-daniel-bravo-1941",
@@ -3118,8 +2840,7 @@
       "angel-vazquez-1942",
       "hilario-barbieri-1938",
       "domingo-ramon-pons-1943",
-      "alberto-ruben-fontana-1939",
-      "atilio-zubiria-1938"
+      "alberto-ruben-fontana-1939"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -3197,10 +2918,6 @@
       },
       "alberto-ruben-fontana-1939": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "atilio-zubiria-1938": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -3299,11 +3016,6 @@
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "atilio-zubiria-1938": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "rosario-central-ground"
@@ -3311,6 +3023,8 @@
   {
     "club": "san-lorenzo-de-almagro",
     "players": [
+      "raul-paez-1937",
+      "roberto-telch-1943",
       "norberto-luis-fernandez-1937",
       "jose-peralta-1939",
       "mauricio-muller-1939",
@@ -3328,9 +3042,7 @@
       "genaro-valdez-1941",
       "victor-sequeira-1938",
       "luis-alberto-sanchez-1937",
-      "marcelo-mansilla-1944",
-      "nestor-navarro-1939",
-      "pedro-pablo-roldan-1938"
+      "marcelo-mansilla-1944"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -3404,14 +3116,6 @@
       },
       "marcelo-mansilla-1944": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "nestor-navarro-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "pedro-pablo-roldan-1938": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -3505,16 +3209,6 @@
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "nestor-navarro-1939": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-pablo-roldan-1938": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
     "ground": "san-lorenzo-de-almagro-ground"
@@ -3522,6 +3216,7 @@
   {
     "club": "velez-sarsfield",
     "players": [
+      "rogelio-dominguez-1931",
       "aldo-casas-1941",
       "genaro-herrera-1942",
       "atilio-santiago-muller-1944",
@@ -3540,8 +3235,7 @@
       "dante-ernesto-roldan-1943",
       "faustino-ibanez-1937",
       "domingo-bertoni-1937",
-      "edgardo-petrovic-1945",
-      "rodolfo-godoy-1941"
+      "edgardo-petrovic-1945"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -3619,10 +3313,6 @@
       },
       "edgardo-petrovic-1945": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "rodolfo-godoy-1941": {
-        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -3718,11 +3408,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "edgardo-petrovic-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "rodolfo-godoy-1941": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"

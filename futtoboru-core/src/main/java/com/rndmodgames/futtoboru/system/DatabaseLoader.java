@@ -1314,10 +1314,14 @@ public class DatabaseLoader {
     /** START65-15: as above; a man with no rating entry takes the caps and honours of the squad's {@code fame} table. */
     public static void applyFame(Person person, String standing, GameData.SquadRating rating, GameData.Evidence fame) {
         if (person != null && rating == null && fame != null) {
-            person.setReputation(com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing,
-                    new com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts(0, 0, 0,
-                            fame.caps() == null ? 0 : fame.caps(),
-                            fame.honours() == null ? java.util.List.of() : fame.honours(), false), null));
+            com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts facts = new com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts(
+                    0, 0, 0, fame.caps() == null ? 0 : fame.caps(),
+                    fame.honours() == null ? java.util.List.of() : fame.honours(), false);
+            // ARG65-02b (placeholder, D30): a sourced star with no R is credited full strength and a small bonus
+            int rep = com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing, facts,
+                    com.rndmodgames.futtoboru.system.generators.PlayerFame.FAME_ONLY_STRENGTH);
+            person.setReputation(Math.min(com.rndmodgames.futtoboru.system.generators.PlayerFame.MAX,
+                    rep + com.rndmodgames.futtoboru.system.generators.PlayerFame.FAME_ONLY_BONUS));
             return;
         }
         if (person == null) {

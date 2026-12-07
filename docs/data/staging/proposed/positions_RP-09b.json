@@ -1,0 +1,236 @@
+{
+  "_comment": "RP-09b: positions from each man's own en.wikipedia article (career position).",
+  "rows": [
+    {
+      "person": "antonio-rattin-1937",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "antonio-roma-1932",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Antonio_Roma",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "silvio-marzolini-1940",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "defender",
+      "source": "https://en.wikipedia.org/wiki/Silvio_Marzolini",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "carmelo-simeone-1934",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "defender",
+      "source": "https://en.wikipedia.org/wiki/Carmelo_Simeone",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "alfredo-rojas-1937",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "forward",
+      "source": "https://en.wikipedia.org/wiki/Alfredo_Rojas_(Argentine_footballer)",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "alberto-gonzalez-1941",
+      "club": "boca-juniors",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "forward",
+      "source": "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "ermindo-onega-1940",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Ermindo_Onega",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "jorge-solari-1941",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Jorge_Solari",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "juan-carlos-sarnari-1942",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Juan_Carlos_Sarnari",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "hugo-gatti-1944",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Hugo_Gatti",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "oscar-mas-1946",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "forward",
+      "source": "https://en.wikipedia.org/wiki/Oscar_M%C3%A1s",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "jose-varacka-1932",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Varacka",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "alberto-sainz-1937",
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "defender",
+      "source": "https://en.wikipedia.org/wiki/Alberto_Sainz",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "roberto-perfumo-1942",
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "defender",
+      "source": "https://en.wikipedia.org/wiki/Roberto_Perfumo",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "jose-pastoriza-1942",
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Pastoriza",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "roberto-ferreiro-1935",
+      "club": "club-atletico-independiente",
+      "season": "1965",
+      "position": "defender",
+      "printedAs": "defender",
+      "source": "https://en.wikipedia.org/wiki/Roberto_Ferreiro",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "oscar-calics-1939",
+      "club": "banfield-athletic-club",
+      "season": "1965",
+      "position": "midfielder",
+      "printedAs": "midfielder",
+      "source": "https://en.wikipedia.org/wiki/Oscar_Calics",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "mario-chaldu-1942",
+      "club": "banfield-athletic-club",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "forward",
+      "source": "https://en.wikipedia.org/wiki/Mario_Chald%C3%BA",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "rolando-irusta-1938",
+      "club": "club-atletico-lanus",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Rolando_Irusta",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "martin-pando-1934",
+      "club": "club-atletico-lanus",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "forward",
+      "source": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Pando",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    },
+    {
+      "person": "rogelio-dominguez-1931",
+      "club": "velez-sarsfield",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-09b: career position as printed on his own en.wikipedia article"
+    }
+  ]
+}
