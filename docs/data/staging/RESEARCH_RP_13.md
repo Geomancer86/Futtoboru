@@ -11,3 +11,11 @@ Method as RP-09c: a man is staged only when a fetched page ties him to the club 
 
 ## Clubs left
 All other 22 Primera B 1965 clubs (all-boys, club-almagro, argentino-de-quilmes, arsenal-de-sarandi, central-cordoba-rosario, club-atletico-defensores-de-belgrano, deportivo-espanol-buenos-aires, club-deportivo-moron, sportivo-dock-sud, club-el-porvenir, excursionistas-buenos-aires, deportivo-italiano-buenos-aires, club-atletico-los-andes, nueva-chicago, quilmes-cricket-club, club-atletico-san-telmo, club-atletico-sarmiento-junin, talleres-remedios-de-escalada, club-atletico-temperley, club-atletico-tigre, club-atletico-union-santa-fe, villa-dalmine): generated fill stays. Colon remains partial.
+
+## Fold (RP-13, 2026-12-07)
+- `incoming/RP-13/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/positions_RP-13.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1965/squads.json`: 0 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1965/squads.json: `colon-santa-fe` differs from the top-level record (top-level kept, sources/notes merged)
