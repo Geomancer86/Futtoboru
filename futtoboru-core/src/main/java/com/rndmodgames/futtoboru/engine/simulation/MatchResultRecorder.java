@@ -232,6 +232,12 @@ public class MatchResultRecorder {
                     match, homeClub, awayClub);
         }
 
+        // GALA-01: what a gala's bonus brought at the gate stays on the match for the gate book
+        if (match.getGalaKind() != null) {
+            com.rndmodgames.futtoboru.engine.temporal.GalaArranger.afterMatch(
+                    com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(), match);
+        }
+
         // G-02: the men hurt in the match get their days out (every club), the player's club its injury letter
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.applyAfterMatch(game, match, messageManager,
                 Futtoboru.randomOf(gameInstance));

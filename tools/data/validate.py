@@ -304,6 +304,13 @@ SPECS = {
                         "ballColour": ("str", True), "colourRgb": ("str", True), "flicker": ("num", True),
                         "smoke": ("bool", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True)},
+    "occasion_kind": {"id": ("str", True), "name": ("str", True), "from": ("any", True), "to": ("any", True),
+                      "months": ("any", True), "costShillings": ("int", True), "gateBonus": ("num", True),
+                      "bandIncluded": ("bool", True), "fireworks": ("bool", True),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True)},
+    "occasion_rules": {"weekdays": ("any", True), "noticeDays": ("int", True), "perClubPerSeason": ("int", True),
+                       "leagueWidePerSeason": ("int", True), "aiChance": ("num", True),
+                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True)},
     "exhibition_rules": {"months": ("any", True), "weekdays": ("any", True), "kickOffHour": ("int", True),
                          "kickOffMinute": ("int", True), "noticeDays": ("int", True),
                          "perClubPerSeason": ("int", True), "leaguePerSeason": ("int", True),
@@ -3824,6 +3831,52 @@ def check_exhibitions(files: list, rep: Report, refs: list):
             check_sourced(r, rw, rep)
 
 
+def check_occasions(files: list, rep: Report, refs: list):
+    """GALA-01: era/occasions.json: gala kinds (unique ids, a year range, months 1..12, a cost of 0 or more, a gate
+    bonus 0..2, a source unless estimate/placeholder) and the rules (weekdays 1..7, notice and caps of 0 or more, an AI
+    chance 0..1)."""
+    seen: set = set()
+    for data, where in files:
+        if not isinstance(data, dict) or not isinstance(data.get("kinds"), list):
+            rep.error(where, "expected an object with a `kinds` list")
+            continue
+        for i, k in enumerate(data["kinds"]):
+            w = f"{where}.kinds[{i}]" + (f" `{k['id']}`" if isinstance(k, dict) and isinstance(k.get("id"), str) else "")
+            check_record(k, "occasion_kind", w, rep, refs)
+            if not isinstance(k, dict):
+                continue
+            if isinstance(k.get("id"), str):
+                if k["id"] in seen:
+                    rep.error(w, f"duplicate kind id `{k['id']}`")
+                seen.add(k["id"])
+            frm, to = atmo_bound(k.get("from"), False), atmo_bound(k.get("to"), True)
+            if frm is None or to is None:
+                rep.error(w, "`from` and `to` must be years or dates")
+            elif to < frm:
+                rep.error(w, "`to` is before `from`")
+            if not (isinstance(k.get("months"), list) and k["months"]
+                    and all(is_int(m) and 1 <= m <= 12 for m in k["months"])):
+                rep.error(f"{w}.months", "expected a list of months 1..12")
+            if is_int(k.get("costShillings")) and k["costShillings"] < 0:
+                rep.error(f"{w}.costShillings", "must be 0 or more")
+            if is_num(k.get("gateBonus")) and not 0 <= k["gateBonus"] <= 2:
+                rep.error(f"{w}.gateBonus", "must be between 0 and 2")
+            check_sourced(k, w, rep)
+        r = data.get("rules")
+        rw = f"{where}.rules"
+        check_record(r, "occasion_rules", rw, rep, refs)
+        if isinstance(r, dict):
+            if not (isinstance(r.get("weekdays"), list) and r["weekdays"]
+                    and all(is_int(d) and 1 <= d <= 7 for d in r["weekdays"])):
+                rep.error(f"{rw}.weekdays", "expected a list of weekdays 1 (Monday) .. 7")
+            for f in ("noticeDays", "perClubPerSeason", "leagueWidePerSeason"):
+                if is_int(r.get(f)) and r[f] < 0:
+                    rep.error(f"{rw}.{f}", "must be 0 or more")
+            if is_num(r.get("aiChance")) and not 0 <= r["aiChance"] <= 1:
+                rep.error(f"{rw}.aiChance", "must be between 0 and 1")
+            check_sourced(r, rw, rep)
+
+
 def check_atmosphere(files: list, regions: set, rep: Report, refs: list):
     """E-02: era/atmosphere.json rows: a known effect and event kind, `to` not before `from`, resolvable regions, an
     ascending 0..1 `share` curve, a source unless estimate/placeholder, and no two active rows of one effect
@@ -5087,6 +5140,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
+    era_occ: list[tuple[object, str]] = []
     continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
 
     index = root / "index.txt"
@@ -5160,6 +5214,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_atmo.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
+                elif f == "era/occasions.json":
+                    era_occ.append((data, where))
                 elif f == "era/bodies.json":
                     check_bodies(data, where, rep)
                     era_bodies.append((data, where))
@@ -5167,7 +5223,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_livinghistory(data, where, rep)
                 else:
                     rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
-                                     "bodies.json, livinghistory.json)")
+                                     "occasions.json, bodies.json, livinghistory.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -5312,6 +5368,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
+    check_occasions(era_occ, rep, refs)
 
     # aliases: an old id must be gone, its target must exist
     for kind, table in aliases.items():

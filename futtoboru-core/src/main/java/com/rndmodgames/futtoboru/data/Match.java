@@ -255,6 +255,15 @@ public class Match implements Serializable {
     /** E-06: "gala" or "ground-opening" for an occasion fixture; null otherwise. */
     private String occasion;
 
+    /** GALA-01: the gala kind (occasions.json) of a daytime gala; null for none and older saves. */
+    private String galaKind;
+
+    /** GALA-01: shillings the gala cost, booked once at acceptance; null before and for no gala. */
+    private Integer galaCostShillings;
+
+    /** GALA-01: pounds of the played gate that the gala's bonus brought, set once the match is played; else null. */
+    private java.math.BigDecimal galaBonusTaken;
+
     /** E-05: the kick-off hour when it is not the default 15:00 (an exhibition's 19:30 is 19 and 30 min in the date); null: default. */
     private Integer kickOffHour;
 
@@ -991,6 +1000,30 @@ public class Match implements Serializable {
 
     public void setOccasion(String occasion) {
         this.occasion = occasion;
+    }
+
+    public String getGalaKind() {
+        return galaKind;
+    }
+
+    public void setGalaKind(String galaKind) {
+        this.galaKind = galaKind;
+    }
+
+    public Integer getGalaCostShillings() {
+        return galaCostShillings;
+    }
+
+    public void setGalaCostShillings(Integer galaCostShillings) {
+        this.galaCostShillings = galaCostShillings;
+    }
+
+    public java.math.BigDecimal getGalaBonusTaken() {
+        return galaBonusTaken;
+    }
+
+    public void setGalaBonusTaken(java.math.BigDecimal galaBonusTaken) {
+        this.galaBonusTaken = galaBonusTaken;
     }
 
     /** E-05: the kick-off hour set from an exhibition plan; null = the friendly default. */
