@@ -697,7 +697,7 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
         final Player man = currentPlayer;
-        int pence = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.payUpPence(contract,
+        int pence = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.payUpPence(mine, contract,
                 save.getGameDate().toLocalDate());
         String why = com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.whyNot(mine, man);
         VisTextButton release = new VisTextButton(LanguageModLoader.getValue("release_button"));
