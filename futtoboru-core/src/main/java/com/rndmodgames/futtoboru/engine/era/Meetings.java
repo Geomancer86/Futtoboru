@@ -20,6 +20,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Constants;
+import com.rndmodgames.futtoboru.system.data.StatesByDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
@@ -482,6 +483,8 @@ public final class Meetings {
     }
 
     private static List<Club> memberClubs(SaveGame game, String prefix, String country, LocalDate date) {
+        // POL-04: a body of a state that has ended seats the clubs of its successor (the DFB of west-germany: germany from 3 Oct 1990)
+        country = StatesByDate.countryIdOn(country, date, id -> DatabaseLoader.getInstance().getCountryByDataId(id));
         Set<Long> ids = new HashSet<>();
         boolean all = "*".equals(prefix);
         if (!all) {
