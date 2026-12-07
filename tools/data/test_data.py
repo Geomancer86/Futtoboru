@@ -416,6 +416,14 @@ def test_contract_band_typos_and_bad_ranges_are_errors(pack):
     assert "standing `league` has 2 bands" in out
 
 
+def test_a_wage_maximum_may_be_none_but_not_any_other_word(pack):
+    """WAGE-NOCAP: "none" (no maximum at all) is a value of its own; the order check skips it"""
+    edit(pack.joinpath(*CONTRACTS), lambda d: d[0].update(seasonWageMax="none", summerWageMax="none"))
+    assert "seasonWageMax" not in errors(pack)
+    edit(pack.joinpath(*CONTRACTS), lambda d: d[0].update(seasonWageMax="unlimited"))
+    assert "`seasonWageMax`: expected a number or \"none\"" in errors(pack) or "expected a number or" in errors(pack)
+
+
 # ---------------------------------------------------------------------------------------------- G-12a club economy
 ECONOMY = ("core", "seasons", "1888-89", "economy.json")
 

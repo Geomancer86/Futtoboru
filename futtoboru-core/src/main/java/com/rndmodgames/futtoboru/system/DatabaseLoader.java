@@ -1250,8 +1250,10 @@ public class DatabaseLoader {
             b.setClubs(new ArrayList<>(r.refs("clubs")));
             b.setProfessionalShare(r.decimal("professionalShare").doubleValue());
             b.setSeasonWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMin")));
+            b.setSeasonWageUncapped(r.isNone("seasonWageMax")); // WAGE-NOCAP: "none" = no maximum at all
             b.setSeasonWageMax(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMax")));
             b.setSummerWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("summerWageMin")));
+            b.setSummerWageUncapped(r.isNone("summerWageMax"));
             b.setSummerWageMax(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("summerWageMax")));
             b.setSummerPayShare(r.decimal("summerPayShare").doubleValue());
             b.setAmateurExpenses(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("amateurExpenses")));
@@ -1937,6 +1939,9 @@ public class DatabaseLoader {
             Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            // WAGE-NOCAP: a band with no maximum starts on the wage band of an ordinary League club (the bill fits it)
+            band = com.rndmodgames.futtoboru.engine.contracts.UncappedWages.resolve(band, "middling",
+                    start.toLocalDate(), null);
             // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
             band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
                     com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));

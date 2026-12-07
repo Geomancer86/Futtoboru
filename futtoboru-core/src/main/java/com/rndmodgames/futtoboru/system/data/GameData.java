@@ -612,7 +612,7 @@ public class GameData {
                 "venue", "str", "source", "str!", "notes", "str");
         // G-04: one-season engagements of a season per club standing, money in shillings a week (DATA_MODEL.md)
         spec("contract_band", "standing", "enum:club_standing!", "clubs", "refs:club", "professionalShare", "num!",
-                "seasonWageMin", "num!", "seasonWageMax", "num!", "summerWageMin", "num!", "summerWageMax", "num!",
+                "seasonWageMin", "num!", "seasonWageMax", "numornone!", "summerWageMin", "num!", "summerWageMax", "numornone!",
                 "summerPayShare", "num!", "amateurExpenses", "num!", "minimumSquad", "int!", "squadSize", "int!",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         // G-12a: a club standing's money outside its players' wages: starting balance and subscriptions in pounds,
@@ -2315,6 +2315,9 @@ public class GameData {
             break;
         case "num":
             expect(v.isNumber(), v, where, "a number");
+            break;
+        case "numornone": // WAGE-NOCAP: a number, or the word "none" (no maximum at all)
+            expect(v.isNumber() || v.isString() && "none".equals(v.asString()), v, where, "a number or \"none\"");
             break;
         case "bool":
             expect(v.isBoolean(), v, where, "true/false");

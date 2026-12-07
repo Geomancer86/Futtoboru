@@ -3,9 +3,9 @@
     "standing": "league",
     "professionalShare": 1.0,
     "seasonWageMin": 100,
-    "seasonWageMax": 2000,
+    "seasonWageMax": "none",
     "summerWageMin": 100,
-    "summerWageMax": 2000,
+    "summerWageMax": "none",
     "summerPayShare": 1.0,
     "amateurExpenses": 40,
     "minimumSquad": 16,
@@ -15,7 +15,7 @@
       "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "https://the1888letter.com/?p=3992"
     ],
-    "notes": "1965-66: sourced fields seasonWageMax, summerWageMax; the rest placeholder (D30). Shillings a week. ECO65-PH2: no ceiling. The Football League has had no maximum wage since January 1961 and its wages are set by contract (Chester Report 1968, paras 117/118/165: 'wages have now found their competitive level in each division'); the Scottish League 'has never had a maximum wage' (para 185). The report was printed in 1968 and describes 1961 onward, so it covers 1965-66 for England and Scotland. The game's legal cap is the era rule (WageCap: none after 18 Jan 1961); this field is only the top of the offer band (the model has no unbounded value: 0 means amateurs only and the offer midpoint and the committee vote read the top), so it holds the highest printed wage of the period, Johnny Haynes's 100 pounds a week at Fulham in 1961 (2000s), in season and close season alike (no close-season maximum either: the 20 / 15 pound split of 1960 went with the maximum; was 1600s, placeholder). ECO65-ANCHOR: the floor of 100s (5 pounds a week, season and close season alike) is an estimate; the 5/8/9 pound minimums (apprentice, at 18, at 19) are printed for 1967 (Chester Report 1968, paras 222/230), none printed for 1965-66. Every man of the squad a full-time professional paid all year. A squad's own wageBill (squads.json) scales its men's wages to that bill at the start (StartingTerms.fitToBill). Amateur expenses 2 pounds a week (placeholder)."
+    "notes": "1965-66: sourced fields seasonWageMax, summerWageMax; the rest placeholder (D30). Shillings a week. ECO65-PH2: no ceiling. The Football League has had no maximum wage since January 1961 and its wages are set by contract (Chester Report 1968, paras 117/118/165: 'wages have now found their competitive level in each division'); the Scottish League 'has never had a maximum wage' (para 185). The report was printed in 1968 and describes 1961 onward, so it covers 1965-66 for England and Scotland. The game's legal cap is the era rule (WageCap: none after 18 Jan 1961); WAGE-NOCAP: \"none\" is the value of its own (no maximum at all, season and close season alike: no close-season maximum either, the 20 / 15 pound split of 1960 went with the maximum). The game reads the top of the offer band and the committee vote from the club's own wage band (recruitment/wages.json, leading / middling / small, UncappedWages), not from this file. Historical note only: the highest printed wage of the period was Johnny Haynes's 100 pounds a week at Fulham in 1961 (unverified). The game's legal cap is the era rule (WageCap: none after 18 Jan 1961). ECO65-ANCHOR: the floor of 100s (5 pounds a week, season and close season alike) is an estimate; the 5/8/9 pound minimums (apprentice, at 18, at 19) are printed for 1967 (Chester Report 1968, paras 222/230), none printed for 1965-66. Every man of the squad a full-time professional paid all year. A squad's own wageBill (squads.json) scales its men's wages to that bill at the start (StartingTerms.fitToBill). Amateur expenses 2 pounds a week (placeholder)."
   },
   {
     "standing": "other",
