@@ -3923,9 +3923,12 @@ def check_tactics_identities(data, where: str, rep: Report, refs: list, options:
             rep.error(w, "an entry needs a `club` id")
             continue
         w = f"{w} `{c['club']}`"
-        refs.append(("club", c["club"], w))
         # TAC65-07: a dated `from` (YYYY-MM-DD) lets a club have one entry per day it changes (none: from the start)
         frm = c.get("from")
+        if frm is None:
+            refs.append(("club", c["club"], w))
+        # a dated entry names a club of a later season pack (1965 clubs are not in core): a soft ref, read only when
+        # the club exists (ClubIdentities.of(club, day)); core-only and mod-only checks must not see it as unknown
         if frm is not None and (not isinstance(frm, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", frm)):
             rep.error(w, "`from` must be a day YYYY-MM-DD")
         if (c["club"], frm) in seen:
