@@ -10,7 +10,7 @@ import java.util.TreeMap;
  * RG-4 (D75, REGENS.md §3 and P2): a <b>profile</b>, the shape of a footballer a later regen may take after; never a
  * man to place in the world. Built by {@code engine.regen.RegenProfiles}: source {@code A} from the sourced men of the
  * world when a career starts (or an older save loads), source {@code B} from any man who retires in this career.
- * Kept in the save ({@code SaveGame.regenProfiles}). Nothing reads it yet: RG-5 picks templates from it.
+ * Kept in the save ({@code SaveGame.regenProfiles}). RG-5 ({@code engine.regen.Regens}) picks templates from it.
  *
  * <p>Fields as REGENS.md §3 lists them. Height/build are not in the model yet (no man has them), so they are not
  * here; RG-5 adds them when the body model does.
@@ -55,6 +55,8 @@ public class RegenProfile implements Serializable {
     private Long personId;
     /** source B: the season he retired in (null for A) */
     private Integer retiredSeason;
+    /** RG-5: the last season a regen was made from this profile (the cooldown rule), null when none yet */
+    private Integer lastRegenSeason;
 
     /** the save codec (libGDX Json) builds it empty */
     public RegenProfile() {
@@ -210,6 +212,14 @@ public class RegenProfile implements Serializable {
         this.retiredSeason = retiredSeason;
     }
 
+    public Integer getLastRegenSeason() {
+        return lastRegenSeason;
+    }
+
+    public void setLastRegenSeason(Integer lastRegenSeason) {
+        this.lastRegenSeason = lastRegenSeason;
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o) {
@@ -227,7 +237,8 @@ public class RegenProfile implements Serializable {
                 && Objects.equals(temperament, x.temperament) && Objects.equals(constitution, x.constitution)
                 && Objects.equals(fame, x.fame) && Objects.equals(source, x.source)
                 && Objects.equals(personDataId, x.personDataId) && Objects.equals(personId, x.personId)
-                && Objects.equals(retiredSeason, x.retiredSeason);
+                && Objects.equals(retiredSeason, x.retiredSeason)
+                && Objects.equals(lastRegenSeason, x.lastRegenSeason);
     }
 
     @Override
