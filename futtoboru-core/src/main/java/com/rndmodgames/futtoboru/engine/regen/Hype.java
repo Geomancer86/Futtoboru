@@ -325,6 +325,7 @@ public final class Hype {
     /** Re-reads every live claim (see the class comment). */
     static void settleAndFade(SaveGame game, LocalDate day, RandomSource root, Map<Long, Player> byId,
             Map<Long, Club> clubOf, Map<Long, ClubJudges> judges) {
+        Map<Long, Club> clubsById = clubsById(game); // FIX-B14-STALL: one look-up table, not a sorted club list per claim
         for (HypeClaim c : game.getHypeClaims()) {
             if (!c.live()) {
                 continue;
@@ -345,8 +346,8 @@ public final class Hype {
                 c.setLivedUp(now >= peak - LIVED_TOLERANCE);
                 continue;
             }
-            Voice v = voiceOf(game, c, club, root);
-            double minutes = v == null ? 0 : minutes(game, v, p, club, judges, root);
+            Voice v = voiceOf(game, c, club, root, clubsById);
+            double minutes = v == null ? 0 : minutes(game, v, p, club, judges, root, clubsById);
             Range r = v == null ? Perception.UNSEEN : perceivedCeiling(root, v, p, minutes);
             boolean stillRates = r.seen() && toR(r.centre()) >= CLAIM_MIN_R;
             if (r.seen()) {
@@ -371,12 +372,23 @@ public final class Hype {
         }
     }
 
-    /** The voices raise new claims, club by club (the player's and the AI's alike), then the papers. */
+    /**
+     * The voices raise new claims, club by club (the player's and the AI's alike), then the papers. FIX-B14-STALL (D31):
+     * every rival club's staff weigh every other club's young men, so a 1965 world of a few hundred clubs asks
+     * {@link #consider} millions of times a Monday: the young men of each club, the clubs by id and the claims by man
+     * and by voice owner are worked out once ({@link Week}), and each voice's seeded chance is drawn before its
+     * perception. Same claims, same order.
+     */
     static void raise(SaveGame game, LocalDate day, RandomSource root, List<Club> clubs, Map<Long, ClubJudges> judges) {
         int season = ContractCalendar.seasonOf(day);
+        Week week = new Week(game, clubs, season);
         Map<String, Voice> papers = new LinkedHashMap<>();
+        Map<Club, List<Player>> youngOf = new java.util.IdentityHashMap<>();
         for (Club club : clubs) {
-            List<Player> young = young(game, club, day);
+            youngOf.put(club, young(game, club, day));
+        }
+        for (Club club : clubs) {
+            List<Player> young = youngOf.get(club);
             String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
             papers.computeIfAbsent(country == null ? "world" : country, Hype::paper);
             if (young.isEmpty()) {
@@ -384,12 +396,12 @@ public final class Hype {
             }
             for (Voice v : staff(game, club, HypeClaim.BY_OWN, root)) {
                 for (Player p : young) {
-                    consider(game, day, season, root, v, p, club, judges);
+                    consider(game, day, season, root, v, p, club, judges, week);
                 }
             }
             Voice talk = talk(club);
             for (Player p : young) {
-                consider(game, day, season, root, talk, p, club, judges);
+                consider(game, day, season, root, talk, p, club, judges, week);
             }
         }
         // rivals: another club's staff about young men they have seen
@@ -402,9 +414,9 @@ public final class Hype {
                 if (club == rival) {
                     continue;
                 }
-                for (Player p : young(game, club, day)) {
+                for (Player p : youngOf.get(club)) {
                     for (Voice v : voices) {
-                        consider(game, day, season, root, v, p, club, judges);
+                        consider(game, day, season, root, v, p, club, judges, week);
                     }
                 }
             }
@@ -412,28 +424,86 @@ public final class Hype {
         for (Club club : clubs) {
             String country = club.getCountry() != null ? club.getCountry().getDataId() : "world";
             Voice paper = papers.get(country);
-            for (Player p : young(game, club, day)) {
-                consider(game, day, season, root, paper, p, club, judges);
+            for (Player p : youngOf.get(club)) {
+                consider(game, day, season, root, paper, p, club, judges, week);
             }
         }
     }
 
-    /** One voice, one man: raise "the next X" when every rule allows it. */
+    /**
+     * FIX-B14-STALL: one Monday's look-ups for {@link #raise}: the clubs by id, and this season's claims by man and by
+     * (kind, owner), kept current as claims are raised; {@link Week#roomFor} is {@link Hype#roomFor} over them.
+     */
+    static final class Week {
+        final Map<Long, Club> clubsById = new HashMap<>();
+        private final Map<Long, List<HypeClaim>> bySubject = new HashMap<>();
+        private final Map<String, Integer> byOwner = new HashMap<>();
+        private final int season;
+
+        Week(SaveGame game, List<Club> clubs, int season) {
+            this.season = season;
+            for (Club c : clubs) {
+                if (c != null && c.getId() != null) {
+                    clubsById.putIfAbsent(c.getId(), c);
+                }
+            }
+            for (HypeClaim c : game.getHypeClaims()) {
+                add(c);
+            }
+        }
+
+        void add(HypeClaim c) {
+            if (c.getSubject() != null) {
+                bySubject.computeIfAbsent(c.getSubject(), k -> new ArrayList<>()).add(c);
+            }
+            if (Integer.valueOf(season).equals(c.getSeason()) && c.getByKind() != null) {
+                byOwner.merge(ownerKey(c.getByKind(), c.getBy(), c.getClubId()), 1, Integer::sum);
+            }
+        }
+
+        /** the rule of {@link Hype#roomFor(SaveGame, Voice, Player, int)} */
+        boolean roomFor(Voice v, Player p) {
+            int live = 0;
+            for (HypeClaim c : bySubject.getOrDefault(p.getId(), List.of())) {
+                if (c.live()) {
+                    live++;
+                }
+                if (v.key().equals(c.getBy()) && (c.live() || Integer.valueOf(season).equals(c.getSeason()))) {
+                    return false; // never two from one voice, nor raised again the season it died
+                }
+            }
+            if (live >= MAX_LIVE) {
+                return false;
+            }
+            return byOwner.getOrDefault(ownerKey(v.kind(), v.key(), v.clubId()), 0) < cap(v.kind());
+        }
+
+        /** {@link Hype#sameOwner}: the paper by its key, any other voice by its club */
+        private static String ownerKey(String kind, String by, Long clubId) {
+            return HypeClaim.BY_PRESS.equals(kind) ? kind + "|p|" + by : kind + "|c|" + clubId;
+        }
+    }
+
+    /**
+     * One voice, one man: raise "the next X" when every rule allows it. FIX-B14-STALL: the cheap tests first (the
+     * caps, then the voice's seeded chance), the perception after; every draw is its own named fork, so the order
+     * changes no claim.
+     */
     static HypeClaim consider(SaveGame game, LocalDate day, int season, RandomSource root, Voice v, Player p, Club club,
-            Map<Long, ClubJudges> judges) {
-        if (v == null || p == null || p.getId() == null || !roomFor(game, v, p, season)) {
+            Map<Long, ClubJudges> judges, Week week) {
+        if (v == null || p == null || p.getId() == null || !week.roomFor(v, p)) {
             return null;
         }
-        double minutes = minutes(game, v, p, club, judges, root);
+        if (root.fork("hype:raise:" + v.key() + ":" + p.getId() + ":" + day).nextDouble() >= CLAIM_CHANCE) {
+            return null;
+        }
+        double minutes = minutes(game, v, p, club, judges, root, week.clubsById);
         Range r = perceivedCeiling(root, v, p, minutes);
         if (!r.seen()) {
             return null;
         }
         double perceivedR = toR(r.centre());
         if (perceivedR < CLAIM_MIN_R) {
-            return null;
-        }
-        if (root.fork("hype:raise:" + v.key() + ":" + p.getId() + ":" + day).nextDouble() >= CLAIM_CHANCE) {
             return null;
         }
         RegenProfile t = likeness(game, p, perceivedShape(root, v, p, minutes), perceivedR, season);
@@ -508,11 +578,18 @@ public final class Hype {
 
     /** @return the minutes the voice has seen of the man: staff through ClubJudges, the paper and town by his matches */
     static double minutes(SaveGame game, Voice v, Player p, Club club, Map<Long, ClubJudges> judges, RandomSource root) {
+        return minutes(game, v, p, club, judges, root, null);
+    }
+
+    /** the same, the voice's club found in {@code clubsById} when given (FIX-B14-STALL), else among the game's */
+    static double minutes(SaveGame game, Voice v, Player p, Club club, Map<Long, ClubJudges> judges, RandomSource root,
+            Map<Long, Club> clubsById) {
         if (HypeClaim.BY_PRESS.equals(v.kind()) || HypeClaim.BY_TALK.equals(v.kind())) {
             int n = Math.min(MATCHES_COUNTED, appearances(club, p));
             return n * (HypeClaim.BY_PRESS.equals(v.kind()) ? PRESS_MINUTES_PER_MATCH : TALK_MINUTES_PER_MATCH);
         }
-        Club owner = clubById(game, v.clubId());
+        Club owner = clubsById != null ? (v.clubId() == null ? null : clubsById.get(v.clubId()))
+                : clubById(game, v.clubId());
         if (owner == null) {
             return 0;
         }
@@ -576,12 +653,13 @@ public final class Hype {
 
     // ------------------------------------------------------------------------------------------------ helpers
 
-    private static Voice voiceOf(SaveGame game, HypeClaim c, Club subjectClub, RandomSource root) {
+    private static Voice voiceOf(SaveGame game, HypeClaim c, Club subjectClub, RandomSource root,
+            Map<Long, Club> clubsById) {
         String kind = c.getByKind();
         if (HypeClaim.BY_PRESS.equals(kind)) {
             return paper(c.getBy().substring("paper:".length()));
         }
-        Club owner = clubById(game, c.getClubId());
+        Club owner = c.getClubId() == null ? null : clubsById.get(c.getClubId());
         if (owner == null) {
             return null;
         }
@@ -668,6 +746,17 @@ public final class Hype {
             }
         }
         return null;
+    }
+
+    /** FIX-B14-STALL: the game's clubs by id (the first of each id in id order, as {@link #clubById} finds it) */
+    static Map<Long, Club> clubsById(SaveGame game) {
+        Map<Long, Club> out = new HashMap<>();
+        for (Club c : ContractManager.uniqueClubs(game)) {
+            if (c.getId() != null) {
+                out.putIfAbsent(c.getId(), c);
+            }
+        }
+        return out;
     }
 
     private static Club clubById(SaveGame game, Long id) {
