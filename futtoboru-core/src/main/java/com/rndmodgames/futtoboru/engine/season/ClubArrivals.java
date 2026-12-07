@@ -308,7 +308,7 @@ public final class ClubArrivals {
     /** At load (no message manager): the item goes straight into the game's messages with an id of its own. */
     public static Consumer<Message> intoGame(SaveGame game) {
         return m -> {
-            m.setId(game.getIdAllocator().nextId());
+            m.setId(game.nextLetterId());
             if (game.getAllMessages() == null) {
                 game.setAllMessages(new ArrayList<>());
             }

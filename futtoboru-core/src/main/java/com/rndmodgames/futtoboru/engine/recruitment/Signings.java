@@ -1158,7 +1158,7 @@ public final class Signings {
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
     public static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);

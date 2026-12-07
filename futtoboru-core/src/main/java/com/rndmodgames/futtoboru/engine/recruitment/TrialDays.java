@@ -328,7 +328,7 @@ public final class TrialDays {
 
     private static void letter(SaveGame game, Club club, Player man, TrialDay day, LocalDateTime today) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(MSG_TRIAL_DAY);
         m.setPriority(MessagePriority.NORMAL);

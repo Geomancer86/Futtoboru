@@ -387,7 +387,7 @@ public final class Succession {
 
     private static void letter(SaveGame game, String titleKey, String text, MessagePriority priority) {
         Message message = new Message();
-        message.setId(game.getIdAllocator().nextId());
+        message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(priority);

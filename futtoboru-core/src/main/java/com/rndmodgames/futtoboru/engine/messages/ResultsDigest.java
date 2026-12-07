@@ -88,7 +88,7 @@ public final class ResultsDigest {
             }
         }
         Message digest = new Message();
-        digest.setId(game.getIdAllocator().nextId());
+        digest.setId(game.nextLetterId());
         digest.setCategory(MessageCategory.MATCH);
         digest.setMessageType(MSG_TYPE);
         digest.setPriority(MessagePriority.LOW);
