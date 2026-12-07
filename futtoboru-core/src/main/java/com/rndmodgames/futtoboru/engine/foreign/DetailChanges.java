@@ -233,10 +233,15 @@ public final class DetailChanges {
         return daily(game, today, () -> DetailCrossing.Env.live(game, root, today));
     }
 
-    /** a background league's change is due on its season's opening day (a league outside the manifest: 1 July) */
+    /**
+     * a background league's change is due on its season's opening day (a league outside the manifest: the career's
+     * season start, 1 July; 1 January on the calendar year)
+     */
     static boolean due(DetailChange c, LocalDate today) {
         ForeignLeagueManifest.Entry e = ForeignLeagueManifest.entry(c.getLeague());
-        LocalDate opening = e != null ? e.rules().opening(c.getSeason()) : LocalDate.of(c.getSeason(), 7, 1);
+        LocalDate opening = e != null ? e.rules().opening(c.getSeason())
+                : com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.startOfSeason(c.getSeason(),
+                        java.time.Month.JULY);
         return !today.isBefore(opening);
     }
 

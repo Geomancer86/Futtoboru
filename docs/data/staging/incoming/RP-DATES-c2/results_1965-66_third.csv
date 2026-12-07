@@ -1,0 +1,553 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,afc-bournemouth,brentford,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,exeter-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,new-brompton,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-10,afc-bournemouth,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-11-06,afc-bournemouth,mansfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,afc-bournemouth,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,oxford-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,peterborough-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-01-08,afc-bournemouth,queens-park-rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,afc-bournemouth,reading,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,scunthorpe-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,shrewsbury-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,southend-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,walsall,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,afc-bournemouth,york-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,bristol-rovers,0,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,exeter-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,new-brompton,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-09,brentford,hull-city,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-07,brentford,mansfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,brentford,millwall-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,oldham-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,oxford-united,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,peterborough-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-08-21,brentford,queens-park-rangers,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,brentford,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,scunthorpe-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,shrewsbury-town,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,walsall,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brentford,york-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,afc-bournemouth,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,bristol-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-08-28,brighton-and-hove-albion,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-01-29,brighton-and-hove-albion,mansfield-town,6,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,brighton-and-hove-albion,millwall-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,oxford-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,peterborough-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-23,brighton-and-hove-albion,queens-park-rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,brighton-and-hove-albion,reading,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,scunthorpe-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,shrewsbury-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,southend-united,9,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,watford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,workington,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,brighton-and-hove-albion,york-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,afc-bournemouth,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,new-brompton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-06,bristol-rovers,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-02-19,bristol-rovers,mansfield-town,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,bristol-rovers,millwall-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,oldham-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,oxford-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,peterborough-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-12,bristol-rovers,queens-park-rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,bristol-rovers,reading,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,scunthorpe-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,shrewsbury-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,southend-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,swindon-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,walsall,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,workington,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,bristol-rovers,york-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,brentford,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,brighton-and-hove-albion,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,new-brompton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-02,exeter-city,hull-city,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-03-19,exeter-city,mansfield-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,exeter-city,millwall-athletic,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,oldham-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,oxford-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,peterborough-united,2,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-09-18,exeter-city,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,exeter-city,reading,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,scunthorpe-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,shrewsbury-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,southend-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,watford,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,workington,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,exeter-city,york-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,afc-bournemouth,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-02-23,new-brompton,hull-city,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-03,new-brompton,mansfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,new-brompton,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,oldham-athletic,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,oxford-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,peterborough-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-18,new-brompton,queens-park-rangers,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,new-brompton,reading,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,scunthorpe-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,shrewsbury-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,watford,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,workington,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,new-brompton,york-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,afc-bournemouth,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,brentford,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,bristol-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,new-brompton,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-23,grimsby-town,hull-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-09,grimsby-town,mansfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,grimsby-town,millwall-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,oxford-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,peterborough-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-07,grimsby-town,queens-park-rangers,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,grimsby-town,reading,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,scunthorpe-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,shrewsbury-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,swansea-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,swindon-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,walsall,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,watford,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,workington,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,grimsby-town,york-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-30,hull-city,afc-bournemouth,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-30,hull-city,brentford,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-02-05,hull-city,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-12-11,hull-city,bristol-rovers,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-20,hull-city,exeter-city,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-03-09,hull-city,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-11-27,hull-city,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-02-26,hull-city,mansfield-town,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-12-27,hull-city,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-10-06,hull-city,oldham-athletic,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-11,hull-city,oxford-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-17,hull-city,peterborough-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-09-04,hull-city,queens-park-rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-09-25,hull-city,reading,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-08-21,hull-city,scunthorpe-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-16,hull-city,shrewsbury-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-20,hull-city,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-01-01,hull-city,swansea-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-09-01,hull-city,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-10-16,hull-city,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-11-24,hull-city,watford,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-01-15,hull-city,workington,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-09-18,hull-city,york-city,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-23,mansfield-town,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-12-11,mansfield-town,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-08-21,mansfield-town,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-09-04,mansfield-town,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-09-25,mansfield-town,exeter-city,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-03-14,mansfield-town,new-brompton,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-04-30,mansfield-town,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-09-11,mansfield-town,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-04-25,mansfield-town,millwall-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-02-21,mansfield-town,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,mansfield-town,oxford-united,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-26,mansfield-town,peterborough-united,1,7,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-02-05,mansfield-town,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-03-12,mansfield-town,reading,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-03-07,mansfield-town,scunthorpe-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-03-21,mansfield-town,shrewsbury-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-05-09,mansfield-town,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-10-16,mansfield-town,swansea-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-04-16,mansfield-town,swindon-town,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1966-01-15,mansfield-town,walsall,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+1965-10-04,mansfield-town,watford,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,mansfield-town,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-11,mansfield-town,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,millwall-athletic,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,brighton-and-hove-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,bristol-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,new-brompton,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-12-28,millwall-athletic,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-16,millwall-athletic,mansfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,millwall-athletic,oldham-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,oxford-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,peterborough-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-02,millwall-athletic,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,millwall-athletic,reading,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,scunthorpe-united,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,shrewsbury-town,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,southend-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,swindon-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,watford,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,workington,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,millwall-athletic,york-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,afc-bournemouth,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,exeter-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,new-brompton,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,grimsby-town,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-13,oldham-athletic,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-03-05,oldham-athletic,mansfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,oldham-athletic,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,oxford-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,peterborough-united,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-26,oldham-athletic,queens-park-rangers,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,oldham-athletic,reading,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,scunthorpe-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,shrewsbury-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,watford,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oldham-athletic,york-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,afc-bournemouth,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,exeter-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,new-brompton,0,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-08,oxford-united,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+,oxford-united,mansfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,millwall-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,oldham-athletic,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,peterborough-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-12-18,oxford-united,queens-park-rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,oxford-united,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,scunthorpe-united,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,shrewsbury-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,southend-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,swansea-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,swindon-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,walsall,7,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,watford,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,workington,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,oxford-united,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,brentford,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,bristol-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-25,peterborough-united,hull-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-10-02,peterborough-united,mansfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,peterborough-united,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,oldham-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,oxford-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-19,peterborough-united,queens-park-rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,peterborough-united,reading,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,scunthorpe-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,shrewsbury-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,southend-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,swansea-town,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,swindon-town,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,walsall,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,watford,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,peterborough-united,york-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-21,queens-park-rangers,afc-bournemouth,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-01-29,queens-park-rangers,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-08-23,queens-park-rangers,brighton-and-hove-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-04-08,queens-park-rangers,bristol-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-03-12,queens-park-rangers,exeter-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-04-25,queens-park-rangers,new-brompton,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-12-11,queens-park-rangers,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-02-19,queens-park-rangers,hull-city,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-08-28,queens-park-rangers,mansfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-03-26,queens-park-rangers,millwall-athletic,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-05-02,queens-park-rangers,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-10-16,queens-park-rangers,oxford-united,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-09-25,queens-park-rangers,peterborough-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-09-11,queens-park-rangers,reading,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-10-04,queens-park-rangers,scunthorpe-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-04-30,queens-park-rangers,shrewsbury-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-04-16,queens-park-rangers,southend-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-01-15,queens-park-rangers,swansea-town,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-11-27,queens-park-rangers,swindon-town,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1965-10-30,queens-park-rangers,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-02-15,queens-park-rangers,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-04-02,queens-park-rangers,workington,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+1966-01-01,queens-park-rangers,york-city,7,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,reading,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,brentford,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,bristol-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,exeter-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,new-brompton,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-18,reading,hull-city,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-09-17,reading,mansfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,reading,millwall-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,oldham-athletic,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,oxford-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,peterborough-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-05-13,reading,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,reading,scunthorpe-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,shrewsbury-town,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,southend-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,swindon-town,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,walsall,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,watford,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,reading,york-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,afc-bournemouth,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,brentford,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,bristol-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,exeter-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-01-29,scunthorpe-united,hull-city,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-08-25,scunthorpe-united,mansfield-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,scunthorpe-united,millwall-athletic,4,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,oldham-athletic,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,oxford-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,peterborough-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-09-14,scunthorpe-united,queens-park-rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,scunthorpe-united,reading,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,shrewsbury-town,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,southend-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,swindon-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,walsall,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,watford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,workington,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,scunthorpe-united,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,afc-bournemouth,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,brentford,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,brighton-and-hove-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,bristol-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,exeter-city,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,new-brompton,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-20,shrewsbury-town,hull-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-22,shrewsbury-town,mansfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,shrewsbury-town,millwall-athletic,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,oldham-athletic,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,oxford-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,peterborough-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-09,shrewsbury-town,queens-park-rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,shrewsbury-town,reading,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,scunthorpe-united,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,swansea-town,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,watford,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,shrewsbury-town,york-city,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,afc-bournemouth,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,brentford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,brighton-and-hove-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,exeter-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,new-brompton,5,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-06,southend-united,hull-city,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-01-08,southend-united,mansfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,southend-united,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,oldham-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,oxford-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,peterborough-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-20,southend-united,queens-park-rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,southend-united,reading,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,scunthorpe-united,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,shrewsbury-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,swindon-town,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,walsall,5,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,workington,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,southend-united,york-city,2,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,afc-bournemouth,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,brighton-and-hove-albion,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,bristol-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,exeter-city,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,new-brompton,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-09,swansea-town,hull-city,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-03-01,swansea-town,mansfield-town,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,swansea-town,millwall-athletic,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,oldham-athletic,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,oxford-united,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,peterborough-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-23,swansea-town,queens-park-rangers,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,swansea-town,reading,5,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,scunthorpe-united,3,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,shrewsbury-town,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,southend-united,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,swindon-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,watford,4,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,workington,1,6,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swansea-town,york-city,7,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,afc-bournemouth,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,brentford,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,brighton-and-hove-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,bristol-rovers,4,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,exeter-city,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,new-brompton,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-01-08,swindon-town,hull-city,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-11-20,swindon-town,mansfield-town,6,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,swindon-town,millwall-athletic,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,oldham-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,oxford-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,peterborough-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-04-23,swindon-town,queens-park-rangers,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,swindon-town,reading,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,scunthorpe-united,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,shrewsbury-town,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,southend-united,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,swansea-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,walsall,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,watford,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,workington,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,swindon-town,york-city,6,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,afc-bournemouth,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,brighton-and-hove-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,bristol-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,exeter-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,new-brompton,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-12-17,walsall,hull-city,2,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-10-23,walsall,mansfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,walsall,millwall-athletic,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,oxford-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,peterborough-united,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,queens-park-rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,reading,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,scunthorpe-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,shrewsbury-town,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,southend-united,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,swindon-town,5,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,watford,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,workington,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,walsall,york-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,afc-bournemouth,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,bristol-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,exeter-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-08-24,watford,hull-city,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1965-09-14,watford,mansfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,watford,millwall-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,oldham-athletic,4,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,oxford-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,peterborough-united,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-05,watford,queens-park-rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,watford,reading,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,scunthorpe-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,shrewsbury-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,southend-united,4,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,swansea-town,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,swindon-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,walsall,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,workington,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,watford,york-city,3,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,afc-bournemouth,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,brighton-and-hove-albion,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,bristol-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,exeter-city,6,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,new-brompton,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-22,workington,hull-city,3,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-05-27,workington,mansfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,workington,millwall-athletic,0,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,oldham-athletic,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,oxford-united,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,peterborough-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-11-05,workington,queens-park-rangers,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,workington,reading,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,scunthorpe-united,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,shrewsbury-town,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,southend-united,3,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,swansea-town,7,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,swindon-town,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,workington,york-city,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,afc-bournemouth,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,brentford,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,brighton-and-hove-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,bristol-rovers,1,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,exeter-city,2,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,new-brompton,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1966-03-12,york-city,hull-city,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season
+1966-04-08,york-city,mansfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Mansfield_Town_F.C._season
+,york-city,millwall-athletic,2,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,oldham-athletic,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,oxford-united,1,4,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,peterborough-united,1,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+1965-10-09,york-city,queens-park-rangers,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division;date: https://en.wikipedia.org/wiki/1965%E2%80%9366_Queens_Park_Rangers_F.C._season
+,york-city,reading,1,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,scunthorpe-united,1,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,shrewsbury-town,2,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,southend-united,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,swansea-town,5,1,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,swindon-town,0,2,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,walsall,0,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,watford,1,0,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division
+,york-city,workington,3,3,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Third_Division

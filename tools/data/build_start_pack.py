@@ -186,7 +186,29 @@ def minimum_squad(contracts: list, club: str, league: bool) -> int:
     return 0
 
 
-def free_agents(season: str, league: set, taken: set, root: Path, staging: Path) -> list:
+def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
+                    here: set, staged_ids: set) -> dict:
+    """FIX-BUILD-CHURN: up to `need` men the pack's last build generated for `club` (generated, in its squad, in squad
+    order, not named by this staging squad or staged people), with their position and rating, to keep instead of a new
+    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him)."""
+    old = next((r for r in prev_squads if r.get("club") == club), None) or {}
+    now = {p.lower() for p in sq.get("players") or []}
+    out = {"people": [], "players": [], "positions": {}, "ratings": {}}
+    for pid in old.get("players") or []:
+        low = pid.lower()
+        if len(out["people"]) >= need:
+            break
+        if low not in prev_generated or low in now or low in staged_ids or low in here or low not in prev_people:
+            continue
+        out["people"].append(prev_people[low])
+        out["players"].append(pid)
+        for k in ("positions", "ratings"):
+            if pid in (old.get(k) or {}):
+                out[k][pid] = old[k][pid]
+    return out
+
+
+def free_agents(season: str, league: set, taken: set, root: Path, staging: Path, prev: list | None = None) -> list:
     """START-89b: the men released at the season's retained lists, free on the start day: generated (D65), from the
     pool region of each League club (core `recruitment/pools.json`: its birth area and the game's name pool), ages
     18-32 like fill_squad's, ability a placeholder tier 2-3 given at load. Deterministic."""
@@ -203,6 +225,11 @@ def free_agents(season: str, league: set, taken: set, root: Path, staging: Path)
     wanted = order * FREE_PER_REGION + order[:FREE_EXTRA]
     for i, club in enumerate(wanted):
         crec = clubs.get(club, {})
+        if prev and i < len(prev):  # FIX-BUILD-CHURN: the last build's i-th free man stays (same id), pools or not
+            taken.add(prev[i]["id"])
+            out.append(prev[i])
+            names.add((prev[i].get("firstName"), prev[i].get("lastName")))
+            continue
         region = next((r for r in pools if r["id"] == REGION_OF.get(club)), None) or next(
             (r for r in pools if any(x.lower().replace(" ", "-") in club for x in r.get("places", []))), None)
         area = region.get("area") if region else None
@@ -681,6 +708,61 @@ def next_calendar_season(season: str, staging: Path, countries: list, comps: dic
     return rec
 
 
+# FOLD65: the files this builder writes into a pack; any other file the old pack.json lists (a hand-added file such as
+# CONT-16a's qualification.json) is carried over byte for byte with its manifest entry, never lost on a rebuild
+BUILT_FILE = re.compile(r"^(?:(?:clubs|grounds|people|competitions|ids|pack|aliases)\.json"
+                        r"|text/[^/]+/history\.json"
+                        r"|seasons/[^/]+/(?:season|history|squads|results|contracts|economy)\.json"
+                        r"|era/events\.json)$")
+
+
+# FOLD65: staging writes `-1865` into the id (and `1865` into born) of a man whose birth no source printed (the staging
+# placeholder year). promote_season renames those at promotion; a start pack of a later era must too, or a 1965 pack ships
+# `don-weston-1865` born 1865. From this year on a born-1865 man cannot be in a squad, so the year is always the placeholder.
+PLACEHOLDER_ERA = 1925
+
+
+def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set) -> dict:
+    """old id -> new id for the pack's `-1865` placeholder ids (FOLD65): the sourced birth year where staging has one
+    (`stem-1936`), else `stem-u` (promote_season's rule). An id renamed by an earlier build keeps its new id (the pack's
+    aliases.json), so a rebuild never renames twice. A placeholder `born` gets a generated date (gen_fill.birth_for,
+    seeded by the old id), confidence `placeholder` and a note."""
+    if not re.match(r"\d{4}", season) or int(season[:4]) < PLACEHOLDER_ERA:
+        return {}
+    olds = [r["id"] for r in people if promote_season.PLACEHOLDER_ID.match(r["id"])]
+    out = {o: prev_aliases[o] for o in olds if o in prev_aliases}
+    taken = set(taken) | set(out.values())
+    out.update(promote_season._plan_renames({r["id"]: r for r in people}, [o for o in olds if o not in out], taken))
+    for r in people:
+        if str(r.get("born") or "")[:4] == "1865":
+            r["born"] = gen_fill.birth_for({**r, "born": "1865"}, season)
+            r["confidence"] = "placeholder"
+            r["notes"] = (str(r.get("notes") or "") + f" FOLD65: no source prints his birth; date generated for {season} "
+                          f"(placeholder, D30), id renamed from the staging placeholder {r['id']}.").strip()
+    return out
+
+
+def rename_in_files(out: Path, files: list, renames: dict) -> None:
+    """Replace each old id by its new id as a whole JSON string in the pack's written files."""
+    if not renames:
+        return
+    pat = re.compile('"(' + "|".join(re.escape(o) for o in sorted(renames, key=len, reverse=True)) + ')"')
+    for rel in files:
+        f = out / rel
+        if f.suffix == ".json" and f.is_file():
+            t = f.read_text(encoding="utf-8")
+            n = pat.sub(lambda m: '"' + renames[m.group(1)] + '"', t)
+            if n != t:
+                f.write_text(n, encoding="utf-8", newline="\n")
+
+
+def carried_files(out: Path) -> dict:
+    """rel -> bytes: the files the pack's current pack.json lists that this builder does not make."""
+    manifest = _read(out / "pack.json") or {}
+    return {rel: (out / rel).read_bytes() for rel in manifest.get("files") or []
+            if not BUILT_FILE.match(rel) and (out / rel).is_file()}
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -707,7 +789,12 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for tf in sorted((out / "text").glob("*/history.json")) if (out / "text").is_dir() else []:
             prev_text[tf.parent.name] = _read(tf) or {}
     prev_squads = _read(out / "seasons" / season / "squads.json") or []
+    # FIX-BUILD-CHURN: the last build's people and free men, read before the pack folder is rebuilt
+    prev_people = {r["id"].lower(): r for r in _read(out / "people.json") or [] if isinstance(r, dict) and r.get("id")}
+    prev_free_ids = (_read(out / "seasons" / season / "season.json") or {}).get("freeAgents") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
+    carried = carried_files(out) if out.exists() else {}
+    prev_alias_doc = (_read(out / "aliases.json") or {}) if out.exists() else {}
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -883,6 +970,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     league = league_clubs(season_rec, comps)
     low = thinnest(squads, start, opening_day(season_rec, start))
     generated = []
+    staged_ids = {r.get("id", "").lower() for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
     for sq in squads:
         for f in STRIP:
             sq.pop(f, None)
@@ -897,6 +985,20 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         here = set(on_start[club])
         row = {"club": club, "players": [p for p in sq.get("players") or [] if p in here],
                "positions": {k: v for k, v in (sq.get("positions") or {}).items() if k in here}}
+        # FIX-BUILD-CHURN (D31): the men this builder generated for the club last build keep their slot (same ids, so the
+        # name pools can be rebuilt without retiring and redrawing them); only slots beyond them are drawn
+        kept = reuse_generated(club, need, sq, prev_squads, prev_people, prev_generated, here, staged_ids)
+        if kept["people"]:
+            taken |= {r["id"] for r in kept["people"]}
+            generated += kept["people"]
+            row["players"] = row["players"] + kept["players"]
+            row["positions"].update(kept["positions"])
+            sq["players"] = list(sq.get("players") or []) + kept["players"]
+            sq.setdefault("positions", {}).update(kept["positions"])
+            sq.setdefault("ratings", {}).update(kept["ratings"])
+            need -= len(kept["players"])
+        if need <= 0:
+            continue
         batch = _fill(row, season, len(row["players"]) + need, staging, taken)
         for person in batch["people"]:
             taken.add(person["id"])
@@ -929,7 +1031,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                        f"club's {len(on_after[club])} men at about {LEAGUE_COST_PER_MAN} pounds a League man keep it "
                        f"at or above nought on 1 September with no player action.").strip()
     # PACK-AR93: an amateur calendar-year league (Argentina 1893) has no retained lists, so no released free men
-    free = [] if is_calendar(season) or follow_on else free_agents(season, league, taken, root, staging)
+    prev_free = [prev_people[i.lower()] for i in prev_free_ids
+                 if i.lower() in prev_people and i.lower() in prev_generated]
+    free = [] if is_calendar(season) or follow_on else free_agents(season, league, taken, root, staging, prev_free)
     generated += free
     if free:
         season_rec["freeAgents"] = [p["id"] for p in free]
@@ -1009,6 +1113,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if added["ground"]:
         put("grounds.json", sorted(added["ground"], key=lambda r: r["id"]))
     people = sorted(added["person"], key=lambda r: r["id"]) + generated
+    renames = placeholder_people(people, season, prev_alias_doc.get("person") or {},
+                                 {r.get("id") for q in root.iterdir() if q.is_dir() and q.name != pack
+                                  for r in _read(q / "people.json") or [] if isinstance(r, dict)} | {r["id"] for r in people})
     if people:
         put("people.json", people)
     if added["competition"]:
@@ -1061,6 +1168,17 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     era = league_era_events(staging, root, pack, season)
     if era:
         put("era/events.json", era)
+    rename_in_files(out, files, renames)
+    if renames or any(prev_alias_doc.get(k) for k in validate.KINDS):
+        aliases = {k: dict(prev_alias_doc.get(k) or {}) for k in validate.KINDS}
+        aliases["person"].update(renames)
+        aliases["person"] = dict(sorted(aliases["person"].items()))
+        put("aliases.json", aliases)
+    for rel, data in sorted(carried.items()):  # FOLD65: hand-added pack files survive the rebuild
+        if rel not in files:
+            (out / rel).parent.mkdir(parents=True, exist_ok=True)
+            (out / rel).write_bytes(data)
+            files.append(rel)
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
                 "seasons": sorted(hist_recs) + [season] + ([next_rec["id"]] if next_rec else []), "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack

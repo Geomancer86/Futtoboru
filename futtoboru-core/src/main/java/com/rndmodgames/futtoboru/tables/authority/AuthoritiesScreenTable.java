@@ -40,6 +40,7 @@ public class AuthoritiesScreenTable extends VisTable {
     /** the names of the pieces, for the headless tests */
     public static final String ROW_NAME = "authorities-row-";
     public static final String ALL_BUTTON = "authorities-all";
+    private static final int COMPETITION_COLUMNS = 3;
 
     private final Game game;
     private MainMenuManager menuManager;
@@ -142,8 +143,17 @@ public class AuthoritiesScreenTable extends VisTable {
         VisTable t = new VisTable(true);
         t.defaults().left();
         t.add().width(depth * UiTheme.size("col.mid") / 2f);
+        // FIX-AUTHWIDTH: a body running many competitions (the Football League, 1965) wraps into rows of three
+        // columns instead of one row wider than the window; a long name wraps in its column
+        int i = 0;
         for (Competition c : list) {
-            t.add(link.apply(c, c.getName() == null ? "" : c.getName()));
+            VisLabel l = link.apply(c, c.getName() == null ? "" : c.getName());
+            l.setWrap(true);
+            t.add(l).width(UiTheme.size("col.club")).left().top();
+            if (++i % COMPETITION_COLUMNS == 0 && i < list.size()) {
+                t.row();
+                t.add().width(depth * UiTheme.size("col.mid") / 2f);
+            }
         }
         return t;
     }
