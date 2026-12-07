@@ -737,6 +737,27 @@ public final class SaveCodec {
                 return LocalDateTime.parse(v.isObject() ? v.getString("value") : v.asString());
             }
         });
+        // LD-11: a day (DetailChange, DetailUpgrade, Tour) as "1894-03-01"; it had no serializer, so a save holding one
+        // could be written but not read back (LocalDate has no no-arg constructor). An object written before this
+        // (its year, month, day fields) still reads.
+        json.setSerializer(java.time.LocalDate.class, new Json.Serializer<java.time.LocalDate>() {
+            @Override
+            public void write(Json j, java.time.LocalDate d, @SuppressWarnings("rawtypes") Class knownType) {
+                raw(j, d.toString());
+            }
+
+            @Override
+            public java.time.LocalDate read(Json j, JsonValue v, @SuppressWarnings("rawtypes") Class type) {
+                if (v == null || v.isNull()) {
+                    return null;
+                }
+                if (v.isObject()) {
+                    return v.has("value") ? java.time.LocalDate.parse(v.getString("value"))
+                            : java.time.LocalDate.of(v.getInt("year"), v.getInt("month"), v.getInt("day"));
+                }
+                return java.time.LocalDate.parse(v.asString());
+            }
+        });
         json.setSerializer(BigDecimal.class, new Json.Serializer<BigDecimal>() {
             @Override
             public void write(Json j, BigDecimal n, @SuppressWarnings("rawtypes") Class knownType) {

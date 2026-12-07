@@ -1,0 +1,37 @@
+{
+  "id": "1950-51",
+  "name": "1950-51 Season",
+  "description": "Staged pack for the 1950-51 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1950-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex51.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1950-51",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1950-51 Liga Mayor",
+      "participants": [
+        "atlas-guadalajara",
+        "atlante-mexico-city",
+        "necaxa-mexico-city",
+        "club-leon",
+        "cd-guadalajara",
+        "cd-veracruz",
+        "puebla-fc",
+        "cd-oro-guadalajara",
+        "tampico-mexico",
+        "club-america-mexico-city",
+        "marte-mexico-city",
+        "san-sebastian-leon-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex51.html"
+      ],
+      "notes": "R-878: Liga Mayor 1950-51: 12 clubs, 22 rounds, 132 matches staged; table equals the rows. Atlas champions (printed); San Sebastian relegated; Zacatepec promoted. Two postponed matches (round 1 Atlante v San Sebastian, round 9 Atlante v Oro) staged once as the later played match with its printed date. Copa Mexico and Campeon de Campeones not staged."
+    }
+  ]
+}

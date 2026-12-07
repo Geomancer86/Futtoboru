@@ -589,7 +589,9 @@ public final class NewCareerBuilder {
                 String league = leagueAtStart(data, choices, club);
                 DataRecord c = league != null && data != null ? data.get(GameData.COMPETITION, league) : null;
                 String where = c != null ? c.str("name", league)
-                        : club.getCountry() != null ? club.getCountry().getNameOn(startDay(choices.season()))
+                        : club.getCountry() != null // W65-15: the state the club plays for on the start day
+                                ? com.rndmodgames.futtoboru.system.data.StatesByDate
+                                        .stateOf(club, startDay(choices.season())).getNameOn(startDay(choices.season()))
                                 : club.getName();
                 out.add(LeagueDetail.whyLine(where));
             }

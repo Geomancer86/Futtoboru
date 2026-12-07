@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,club-america-mexico-city,30,18,6,6,56,28,42,champion (printed),SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,2,atlas-guadalajara,30,17,6,7,55,31,40,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,3,cd-guadalajara,30,17,6,7,47,33,40,"rows give GA 34, printed GA 33 (exception)",SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,4,monterrey-mexico-1956,30,13,7,10,41,37,33,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,5,atlante-mexico-city,30,13,7,10,43,47,33,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,6,pumas-unam,30,13,5,12,51,50,31,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,7,necaxa-mexico-city,30,10,9,11,35,42,29,"rows give GA 40, printed GA 42 (exception)",SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,8,atletico-morelia,30,13,3,14,46,61,29,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,9,club-leon,30,10,8,12,34,37,28,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,10,deportivo-irapuato,30,11,5,14,41,39,27,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,11,cd-veracruz,30,12,3,15,40,41,27,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,12,deportivo-toluca,30,7,12,11,39,37,26,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,13,cruz-azul,30,7,12,11,49,54,26,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,14,ciudad-madero-mexico,30,7,10,13,39,48,24,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,15,cd-oro-guadalajara,30,6,12,12,36,50,24,,SRC:https://www.rsssf.org/tablesm/mex66.html
+1965-66,16,club-atletico-zacatepec,30,7,7,16,29,47,21,relegated (printed),SRC:https://www.rsssf.org/tablesm/mex66.html

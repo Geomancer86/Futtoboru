@@ -92,7 +92,7 @@ public final class PlayersListData {
             case AGE -> Comparator.comparingInt(Row::age);
             case COUNTRY -> Comparator.comparing(r -> r.country() == null ? "" : r.country(),
                     String.CASE_INSENSITIVE_ORDER);
-            case POSITION -> Comparator.comparingInt(r -> r.position() == null ? 99 : r.position().ordinal());
+            case POSITION -> Comparator.comparingInt(r -> r.position() == null ? 99 : r.position().displayOrder());
             case WAGE -> Comparator.comparingInt(Row::weeklyPence);
             case CONTRACT -> Comparator.comparingLong(Row::contractEnd);
             case CONDITION -> Comparator.comparingDouble(Row::condition);

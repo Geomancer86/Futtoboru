@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1954,1,cerro-porteno,20,,,,,,32,first in the table; no champion label printed; the played column is printed without a header,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,2,libertad-asuncion,20,,,,,,29,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,3,olimpia-asuncion,20,,,,,,28,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,4,sol-de-america-asuncion,20,,,,,,24,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,5,presidente-hayes-asuncion,20,,,,,,19,tied on 19 with Sportivo Luqueno and Nacional,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,5,sportivo-luqueno,20,,,,,,19,tied on 19,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,5,nacional-asuncion,20,,,,,,22,"printed as 22 points on a row listed after the two 19-point rows and sharing their position; the printed points sum to 223, not 220, so 22 is probably a misprint of 19 (my reading, not corrected)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,8,guarani-asuncion,20,,,,,,15,tied on 15 with Sp. San Lorenzo,SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,8,sportivo-san-lorenzo,20,,,,,,15,"tied on 15; page name ""Sp. San Lorenzo""",SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,10,river-plate-asuncion,20,,,,,,13,"printed ""Relegated""",SRC:https://www.rsssf.org/tablesp/parahist.html
+1954,11,atlantida-sport-club-asuncion,20,,,,,,7,"printed ""Relegated""",SRC:https://www.rsssf.org/tablesp/parahist.html

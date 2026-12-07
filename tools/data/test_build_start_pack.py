@@ -82,12 +82,12 @@ def test_the_1892_and_1893_packs_start_with_two_divisions_of_elevens():
 
 
 def test_the_1898_pack_starts_with_two_divisions_of_eighteen_and_1894_98_as_history():
-    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1894-95..1897-98 as history
+    """PACK-98: season-1898-99 holds 18 + 18 League clubs that each field eleven, and 1896-97..1897-98 as history (1894-95 and 1895-96 are follow-on packs since PACK-94/95)
     (season, history, real results with every played match dated)."""
     pack = validate.DEFAULT_ROOT / "season-1898-99"
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1898-99"]
-    assert manifest["seasons"] == ["1894-95", "1895-96", "1896-97", "1897-98", "1898-99"]
+    assert manifest["seasons"] == ["1896-97", "1897-98", "1898-99"]
     rec = json.loads((pack / "seasons/1898-99/season.json").read_text(encoding="utf-8"))
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes["football-league"] == 18 and sizes["football-league-second"] == 18
@@ -343,7 +343,7 @@ def test_the_1891_pack_is_a_follow_on_season_of_fourteen_clubs_with_scotlands_ca
     assert rec["countryCalendars"][0]["league"]["opens"]["onOrAfter"] == "08-15"
     sizes = {e["competition"]: len(e["participants"]) for e in rec["editions"]}
     assert sizes == {"football-league": 14, "fa-cup": 32, "irish-league": 10, "scottish-league": 12,
-                     "scottish-cup": 35}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
+                     "scottish-cup": 37}, "PROMO-91 (SCO-CUP: the 1891-92 Scottish Cup reference edition)"
     ireland = next(c for c in rec["countryCalendars"] if c["country"] == "ireland")
     assert ireland["league"]["opens"]["onOrAfter"] == "09-05", "PROMO-91: R-859's sourced Irish opening"
     assert [c["competition"] for c in ireland["cups"]] == ["fa-cup"], "Irish clubs keep the FA Cup days free"
@@ -370,7 +370,7 @@ def test_a_squad_position_may_be_the_forward_line_with_a_link_source():
     validate.check_record({"position": "forward", "source": "https://en.wikipedia.org/wiki/X"}, "squad_position",
                           "ok", rep, [])
     assert rep.errors == []
-    validate.check_record({"position": "striker", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
+    validate.check_record({"position": "wizard", "source": "en.wikipedia.org/wiki/X"}, "squad_position",
                           "bad", rep, [])
     assert len(rep.errors) == 2, rep.errors
 
@@ -429,3 +429,24 @@ def test_a_follow_on_rebuild_keeps_the_scottish_cup_edition_and_calendar(tmp_pat
         assert f"scottish-cup-{season}" in ids, f"{season}: the Scottish Cup edition survives a --follow-on rebuild"
         assert rebuilt["editions"] == shipped["editions"], f"{season}: editions equal the shipped pack"
         assert rebuilt["countryCalendars"] == shipped["countryCalendars"], f"{season}: calendars equal the shipped pack"
+
+
+def test_a_country_narrowing_keeps_one_countrys_editions_calendar_tier_and_squads():
+    """ARG65-04: the staged 1965 shell lists the continent; the Argentina pack keeps Argentina."""
+    rec = {"editions": [{"competition": "ar", "participants": ["a", "b"]}, {"competition": "uy", "participants": ["c"]}],
+           "countries": ["argentina", "uruguay"], "countryTiers": {"argentina": "T1", "uruguay": "T3"},
+           "countryCalendars": [{"country": "argentina"}, {"country": "uruguay"}]}
+    comps = {"ar": {"country": "argentina"}, "uy": {"country": "uruguay"}}
+    kept = bsp.narrow_to_country(rec, "argentina", [{"club": "a"}, {"club": "b"}, {"club": "c"}], comps)
+    assert [s["club"] for s in kept] == ["a", "b"]
+    assert [e["competition"] for e in rec["editions"]] == ["ar"] and rec["countries"] == ["argentina"]
+    assert rec["countryTiers"] == {"argentina": "T1"} and rec["countryCalendars"] == [{"country": "argentina"}]
+
+
+def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
+    pack = validate.DEFAULT_ROOT / "season-1965"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
+    squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
+    assert len(squads) == 80 and all(len(s["players"]) >= 20 for s in squads)
+    assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)

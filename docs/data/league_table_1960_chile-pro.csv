@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1960,1,colo-colo,26,14,7,5,52,31,35,champions,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,2,santiago-wanderers,26,12,8,6,43,28,32,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,3,universidad-de-chile,26,14,3,9,46,40,31,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,4,everton-vina-del-mar,26,13,4,9,48,39,30,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,5,palestino,26,11,7,8,50,42,29,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,6,union-espanola,26,11,5,10,40,48,27,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,7,santiago-morning,26,9,7,10,36,37,25,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,8,cd-ohiggins,26,8,9,9,40,44,25,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,9,magallanes,26,11,2,13,42,38,24,relegated,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,10,audax-italiano,26,7,10,9,27,32,24,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,11,rangers-talca,26,10,4,12,32,46,24,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,12,san-luis-quillota,26,9,4,13,40,45,22,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,13,club-deportivo-ferrobadminton,26,8,2,16,40,49,18,,SRC:https://www.rsssf.org/tablesc/chile60.html
+1960,14,universidad-catolica,26,5,8,13,41,58,18,,SRC:https://www.rsssf.org/tablesc/chile60.html

@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 1999,
+  "next": 2005,
   "ids": {
     "continent": {
       "africa": 38,
@@ -328,7 +328,12 @@
       "football-league-third": 1764,
       "football-league-third-north": 1765,
       "football-league-third-south": 1766,
-      "scottish-cup": 1958
+      "scottish-cup": 1958,
+      "football-league-fourth": 2000,
+      "football-league-cup": 2001,
+      "fa-charity-shield": 2002,
+      "scottish-league-second": 2003,
+      "scottish-league-cup": 2004
     },
     "club": {
       "preston-north-end": 1,
@@ -2056,7 +2061,8 @@
       "official-widdoson-notts-forest--1890-91--referee": 1624
     },
     "pyramid": {
-      "england-fl": 1980
+      "england-fl": 1980,
+      "scotland-sl": 1999
     },
     "currency": {
       "gbp": 1959,

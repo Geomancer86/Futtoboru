@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1943,1,guayaquil-sc-guayaquil,6,4,0,2,17,18,8,champions (printed first),SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943
+1943,2,patria-guayaquil,6,3,1,2,16,8,7,"level on 7 with Panama; Panama won the subtitle playoff 4-1 on 18 Jun 1944 (page: second Panama, third Patria)",SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943
+1943,3,panama-guayaquil-amateur,6,3,1,2,9,9,7,level on 7 with Patria; won the subtitle playoff 4-1 on 18 Jun 1944 (second place),SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943
+1943,4,emelec,6,2,2,2,13,13,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943
+1943,5,estrella-guayaquil,6,2,2,2,18,17,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943
+1943,6,9-de-octubre-guayaquil,6,3,0,3,14,14,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943
+1943,7,barcelona-guayaquil-amateur,6,1,0,5,12,22,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943

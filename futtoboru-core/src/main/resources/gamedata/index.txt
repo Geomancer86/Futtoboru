@@ -5,9 +5,13 @@ season-1890-91
 season-1891-92
 season-1892-93
 season-1893-94
+season-1894-95
+season-1895-96
 season-1898-99
 season-1905-06
 season-1919-20
 season-1925-26
+season-1965-66
 season-1893
 season-1891
+season-1965

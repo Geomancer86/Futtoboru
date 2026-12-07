@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,necaxa-mexico-city,monterrey-mexico-1956,3,4,,"SRC:https://www.rsssf.org/tablesm/mex74.html; championship semi-final first leg, Estadio Azteca; printed [Apr 27]; year not printed; home side not printed (first-listed club as home)"
+,puebla-fc,cruz-azul,1,1,,"SRC:https://www.rsssf.org/tablesm/mex74.html; championship semi-final first leg, Estadio Cuauhtemoc; printed [Apr 28]; year not printed; home side not printed (first-listed club as home)"
+,monterrey-mexico-1956,necaxa-mexico-city,1,3,,"SRC:https://www.rsssf.org/tablesm/mex74.html; championship semi-final second leg, Estadio Universitario; printed [May 4]; year not printed; home side not printed (first-listed club as home)"
+,cruz-azul,puebla-fc,6,1,,"SRC:https://www.rsssf.org/tablesm/mex74.html; championship semi-final second leg, Estadio Azteca; printed [May 5]; year not printed; home side not printed (first-listed club as home)"
+,necaxa-mexico-city,cruz-azul,2,1,,"SRC:https://www.rsssf.org/tablesm/mex74.html; championship final first leg, Estadio Azteca; printed [May 12]; year not printed; home side not printed (first-listed club as home)"
+,cruz-azul,necaxa-mexico-city,3,0,,"SRC:https://www.rsssf.org/tablesm/mex74.html; championship final second leg, Estadio Azteca; printed [May 19]; Cruz Azul champions (as printed); year not printed; home side not printed (first-listed club as home)"
+,san-luis-de-potosi,cd-laguna-torreon,0,0,,"SRC:https://www.rsssf.org/tablesm/mex74.html; relegation play-off final first leg, Estadio Plan de San Luis; printed [Apr 28]; year not printed; home side not printed (first-listed club as home)"
+,cd-laguna-torreon,san-luis-de-potosi,2,0,,"SRC:https://www.rsssf.org/tablesm/mex74.html; relegation play-off final second leg, Parque San Isidro; printed [May 5]; San Luis Potosi relegated (as printed); year not printed; home side not printed (first-listed club as home)"

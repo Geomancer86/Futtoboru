@@ -11,7 +11,9 @@ import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.Test;
 
+import com.badlogic.gdx.utils.JsonReader;
 import com.badlogic.gdx.utils.JsonValue;
+import com.badlogic.gdx.utils.JsonWriter.OutputType;
 
 /**
  * C2-01 (D73, COMPETITIONS_V2 §2): {@code pyramids.json}, a competition's dated {@code format} / {@code table} /
@@ -49,6 +51,15 @@ class CompetitionsV2SchemaTests {
             @Override
             public String read(String path) {
                 if (path.equals("core/pyramids.json")) {
+                    // C2-18b: the shipped scotland-sl stays (the Scottish League Cup's entry and structure name it)
+                    JsonValue shippedPyramids = new JsonReader().parse(base.read(path));
+                    for (JsonValue p = shippedPyramids.child; p != null; p = p.next) {
+                        if ("scotland-sl".equals(p.getString("id", ""))) {
+                            String example = pyramids.trim();
+                            return example.substring(0, example.length() - 1) + ", " + p.toJson(OutputType.json)
+                                    + "]";
+                        }
+                    }
                     return pyramids;
                 }
                 if (path.equals("core/qualification.json")) {
@@ -89,10 +100,13 @@ class CompetitionsV2SchemaTests {
         // C2-03: England 1888-1939 (pyramid, FA Cup 1888 format, its exemption edges); nothing reads it yet
         GameData shipped = GameData.loadDefault();
         assertEquals("", shipped.getReport().errorsText());
-        assertEquals(1, shipped.all(GameData.PYRAMID).size());
+        assertEquals(3, shipped.all(GameData.PYRAMID).size(), "C2-17: england-fl, scotland-sl, argentina-afa");
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
-        assertEquals(4, fl.raw("levels").size);
-        assertEquals(1, shipped.records("qualification", null).size());
+        assertEquals(6, fl.raw("levels").size); // C2-18a: the national Third and the Fourth from 1958-59
+        // C2-13: FA Cup 1888-1926 and from 1927-28; C2-18a: League Cup and Charity Shield from 1965-66;
+        // C2-18b: the Scottish League Cup from 1965-66
+        assertEquals(5, shipped.records("qualification", null).size());
+        assertEquals(2, shipped.get(GameData.PYRAMID, "scotland-sl").raw("levels").size); // C2-18b: Second Division
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
         assertEquals("core", second.pack);
@@ -134,6 +148,23 @@ class CompetitionsV2SchemaTests {
         for (String expected : new String[] { "unknown field `tier`", "a `auto` move needs `count` or `perGroup`",
                 "a season key", "level 5 is not in `levels`", "a `CUP_WINNER` edge needs `competition`",
                 "3 is not 1 or 2", "`Final` is not a round", "three whole numbers" }) {
+            assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
+        }
+    }
+
+    /** C2-13: the graph's own fields load; a bad stage, entry round or a fill off a table edge is refused. */
+    @Test
+    void qualificationGraphFields() {
+        String good = "[{\"to\": \"fa-cup\", \"from\": \"1888-89\", \"count\": 16, \"closed\": false,"
+                + " \"qualificationDay\": \"08-01\", \"edges\": [{\"source\": \"HOLDER\", \"round\": \"3\"},"
+                + " {\"source\": \"STAGE\", \"stage\": \"L16\", \"qualificationDay\": \"05-01\"},"
+                + " {\"source\": \"LEAGUE_PLACE\", \"pyramid\": \"england-fl\", \"level\": 1, \"places\": [1],"
+                + " \"fill\": true, \"fallback\": \"NEXT_PLACE\"}], \"sources\": [], \"confidence\": \"placeholder\"}]";
+        assertEquals("", shippedWith(PYRAMID, good, CUP_BLOCKS, TABLE).getReport().errorsText());
+        String bad = good.replace("\"L16\"", "\"2\"").replace("\"round\": \"3\"", "\"round\": \"1-SF\", \"fill\": true");
+        String errors = shippedWith(PYRAMID, bad, CUP_BLOCKS, TABLE).getReport().errorsText();
+        for (String expected : new String[] { "`2` is not a stage", "`1-SF` is not a round",
+                "`fill` is a `LEAGUE_PLACE` edge's" }) {
             assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
         }
     }
@@ -181,6 +212,32 @@ class CompetitionsV2SchemaTests {
                 + "{\"rounds\": \"G\", \"draw\": \"open\"}]}]").getReport().errorsText();
         for (String expected : new String[] { "a `groups` stage needs `groupSize`", "a `groups` stage needs `qualify`",
                 "`G` is not a knockout round", "round `G` is a `groups` stage's" }) {
+            assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
+        }
+    }
+
+    /** C2-14: promocion, round, closed and averages links load; one missing its fields is refused. */
+    @Test
+    void theLastLinkKindsLoadAndMalformedOnesAreRefused() {
+        String links = "\"links\": ["
+                + "{\"from\": \"1921-22\", \"until\": \"1930-31\", \"upper\": 1, \"lower\": 3,"
+                + " \"up\": [{\"kind\": \"promocion\", \"upperPlaces\": [13, 14], \"lowerPlaces\": [2], \"legs\": 2}],"
+                + " \"down\": [{\"kind\": \"averages\", \"seasons\": 3, \"minSeasons\": 1, \"count\": 2}]},"
+                + "{\"from\": \"1931-32\", \"until\": \"1940-41\", \"upper\": 1, \"lower\": 3,"
+                + " \"up\": [{\"kind\": \"round\", \"qualify\": 2, \"groupSize\": 5, \"legs\": 2, \"count\": 2}]},"
+                + "{\"from\": \"1941-42\", \"until\": \"1941-42\", \"upper\": 1, \"lower\": 3,"
+                + " \"up\": [{\"kind\": \"closed\"}], \"down\": [{\"kind\": \"closed\"}]}],"
+                + " \"sources\"";
+        String good = PYRAMID.replaceFirst("\"links\": \\[.*\\], \"sources\"", Matcher.quoteReplacement(links));
+        GameData data = shippedWith(good, QUALIFICATION, CUP_BLOCKS, TABLE);
+        assertEquals("", data.getReport().errorsText());
+        assertEquals(3, data.get(GameData.PYRAMID, "england-fl").raw("links").size);
+
+        String bad = good.replace("\"lowerPlaces\": [2], ", "").replace("\"groupSize\": 5, ", "")
+                .replace("\"seasons\": 3, ", "");
+        String errors = shippedWith(bad, QUALIFICATION, CUP_BLOCKS, TABLE).getReport().errorsText();
+        for (String expected : new String[] { "a `promocion` move needs `lowerPlaces`",
+                "a `round` move needs `groupSize`", "a `averages` move needs `seasons`" }) {
             assertTrue(errors.contains(expected), expected + " missing in:\n" + errors);
         }
     }

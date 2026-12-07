@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1956,1,deportes-quindio,24,17,3,4,67,34,37,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,2,millonarios,24,16,2,6,48,35,34,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,3,boca-juniors-de-cali,24,14,5,5,55,44,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,4,cucuta-deportivo,24,13,6,5,64,38,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,5,independiente-medellin,24,12,6,6,62,35,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,6,deportes-tolima,24,12,6,6,48,34,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,7,america-de-cali,24,11,2,11,44,46,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,8,libertad-barranquilla,24,9,3,12,44,59,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,9,atletico-nacional,24,8,4,12,53,57,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,10,deportivo-pereira,24,6,3,15,38,56,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,11,atletico-bucaramanga,24,5,5,14,34,56,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,12,santa-fe,24,6,1,17,35,56,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956
+1956,13,union-magdalena,24,3,2,19,34,76,8,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1956

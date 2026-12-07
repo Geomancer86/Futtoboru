@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1955,1,independiente-medellin,27,21,2,4,69,24,44,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,2,atletico-nacional,27,16,7,4,63,35,39,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,3,deportes-quindio,27,15,7,5,66,37,37,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,4,millonarios,27,10,10,7,58,45,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,5,boca-juniors-de-cali,27,11,6,10,45,43,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,6,america-de-cali,27,8,7,12,45,50,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,7,deportes-tolima,27,7,6,14,47,65,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,8,cucuta-deportivo,27,8,4,15,47,71,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,9,santa-fe,27,5,8,14,33,58,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955
+1955,10,deportivo-cali,27,3,5,19,34,79,11,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1955

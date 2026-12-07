@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1969,1,ldu-quito,26,19,4,3,75,20,42,champions (1st title); Copa Libertadores 1970,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,2,america-de-quito,26,15,7,4,39,18,37,runners-up; Copa Libertadores 1970,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,3,aucas,26,16,4,6,50,27,36,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,4,barcelona-sc,26,14,5,7,35,20,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,5,el-nacional-quito,26,13,6,7,56,36,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,6,emelec,26,11,9,6,34,28,31,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,7,deportivo-quito,26,12,6,8,40,28,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,8,everest-guayaquil,26,8,9,9,46,45,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,9,cd-universidad-catolica-ecuador,26,9,4,13,34,47,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,10,patria-guayaquil,26,8,5,13,28,36,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,11,norteamerica-guayaquil,26,7,5,14,24,40,19,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,12,manta-sport-club,26,7,3,16,33,59,17,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,13,america-de-ambato-ecuador,26,5,3,18,32,72,13,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969
+1969,14,inecel-ecuador,26,2,2,22,17,67,6,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969

@@ -43,6 +43,7 @@ matches.postpone
 alliance.founding
 leagues.founding
 clubs.arrivals
+detail.pending
 committee
 preseason
 money.redenominate
@@ -74,6 +75,7 @@ constitution
 drink.rumours
 fa-commission
 unrest
+wage.rush
 supporters.petitions
 messages.deliver
 messages.paper

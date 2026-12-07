@@ -17,7 +17,7 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    numbers are `placeholder` (D30).
 4. **Historical content (D42, D68):** research lands in the staging pack `docs/data/staging/` (`python tools/data/validate_staging.py`).
    **D68 (producer 2026-12-05): promotion into `gamedata/core` and season pack folders is allowed now**, no date gate: promote
-   what passes its gate, run validate.py + pytest tools/data, and re-pin any golden it moves (D31).
+   what passes its gate, run validate.py + its tools/data pytest files (PM: full suite per batch, D74), and re-pin any golden it moves (D31).
 5. **D46 (producer 2026-12-02):** words + 1-5 stars (spread follows the observer, `PerceptionStars`) are the rating form for
    everything the game judges. No human testing until the playtest on Fri 4 Dec: every lane adds unit tests plus a headless
    layout/flow test for each screen it touches.
@@ -35,13 +35,15 @@ Never run again what already ran on the same commit. Tests check the code you wr
    `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest'`.
    The WORKSTATION PM also runs one background fast tier per merge batch before pushing it (D57). **Red rule (D57):** one owner,
    30 minutes, then `git revert -m 1` the merge (an owner already landing the fix may hold it).
-   Data change: also `python tools/data/validate.py` and `python -m pytest tools/data`. Docs-only: nothing.
+   Data change: also `python tools/data/validate.py` and the `tools/data` pytest files for the data you touched (by name);
+   the PM runs the full `python -m pytest tools/data` once per merge batch before pushing (D74, producer 2026-12-06). Docs-only: nothing.
 3. **Push and stop.** No `./mvnw verify` (that is ~600 tests), no `tools/test_level.py --run`, no `-Pslow/-Pfull/smoke`,
    no season/soak/bot runs, no UI playthrough, no launching the game, no re-test after merging develop, no waiting on Jenkins.
    To build a jar: `./mvnw -B -DskipTests package`.
 4. **PM merges at once, no tests.** If the merge had a code conflict, run step 2's guards on the merged tree, nothing more.
-   After each merge batch, glance once at the latest "Futtoboru DEV" develop build (one API call, never wait): red →
-   start a fix lane now (D31).
+   Jenkins builds `develop` **nightly only** (producer 2026-12-06): no per-batch Jenkins check. At session start the
+   WORKSTATION PM reads last night's result once and logs it (`NOTE · Jenkins #n green|red: <test>`); red → fix lane now
+   (D31). Jenkins is on the home LAN only: BOOK3PRO never needs it (off the LAN it reads that WS log line, never retries).
 5. **Long tests** (full, smoke, `PlaythroughIT`, soak) run only on Jenkins, unattended, and once before a 0.x.0 release.
 Push features even if a small bug slips; it gets fixed when found.
 
@@ -54,6 +56,10 @@ determinism. One lane per item, one worktree per lane; no lane over ~45 minutes:
 ## Before you start
 1. `git fetch origin` and read `docs/BOARD.md` (claims, locks, ready) and the other machine's log in `docs/log/`: what it claimed, merged or left half-done.
 2. Claim your item in `docs/BOARD.md` (the machine's PM does it; commit + push to develop) before writing code. Lanes never edit BOARD or the logs; they report to their PM (D33, R-FUT-5).
+   **Queues (2026-12-06):** "B3 next" is BOOK3PRO's alone: WORKSTATION never builds a card from it (hand one over in the log
+   first). Every lane is claimed before launch, branch pushed or not. The PM who merges a card deletes its row from every
+   BOARD queue and its claim in the same BOARD commit. A PM whose queue holds fewer than 3 takeable cards (deps merged, no
+   branch on origin) refills it from "Ready to take" by itself; the other machine's PM keeps "B3 next" at 5+ when it writes cards.
 3. Plan and decisions: `docs/ROADMAP.md`. Build and setup: `docs/BUILD.md`.
 
 ## Git rules (both machines are equals, decision D8)
@@ -84,7 +90,7 @@ determinism. One lane per item, one worktree per lane; no lane over ~45 minutes:
 - `docs/archive/` holds unverified AI drafts from 2025. Do not treat them as facts or specs.
   Known errors: offside in 1888 was the **3-player rule (1866-1925)**, not 2; no penalty kicks before 1891;
   no cards; one umpire per side plus a referee off the pitch.
-- Game data is JSON in `futtoboru-core/src/main/resources/gamedata/` (`docs/DATA_MODEL.md`): stable string ids that never change (renames via `aliases.json` + rename log), a source per record. Run `python tools/data/validate.py` and `python -m pytest tools/data` on every data change.
+- Game data is JSON in `futtoboru-core/src/main/resources/gamedata/` (`docs/DATA_MODEL.md`): stable string ids that never change (renames via `aliases.json` + rename log), a source per record. Run `python tools/data/validate.py` and the touched `tools/data` pytest files on every data change (full suite: PM per batch, D74).
 - A new data record gets its runtime number with `python tools/data/assign_ids.py`; `ids.json` is append-only (never
   edit or delete a number; a removed record goes to `retired`).
 - Match results come from the instant result (`MatchSimulator`); the ECS engine (D20) stays opt-in and frozen (D40).

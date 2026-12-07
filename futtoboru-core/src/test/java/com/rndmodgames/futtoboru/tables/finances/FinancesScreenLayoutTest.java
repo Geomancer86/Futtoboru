@@ -96,10 +96,10 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
         world.club(0).setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("argentina"));
         world.club(0).setBookCurrency("ars-mn"); // ECO-06: its books (the figures set above) are pesos
-        // the world's season stays 1888-89 (the chart spans the season): before the series, the first value holds
+        // the world's season stays 1888-89 (the chart spans the season): Oct 1888 is in the sourced 1888 premium (Williams 1920: 48 per cent)
         BigDecimal premium = com.rndmodgames.futtoboru.engine.finances.GoldPremium.on(world.club(0).getCountry(),
                 world.game.getGameDate().toLocalDate());
-        assertEquals(0, new BigDecimal("2.5").compareTo(premium));
+        assertEquals(0, new BigDecimal("1.48").compareTo(premium));
         for (float[] size : SIZES) {
             stage = stage();
             try {
@@ -341,6 +341,38 @@ class FinancesScreenLayoutTest extends BaseTest {
                 String why = ((Label) screen.findActor("finance-bank-why")).getText().toString();
                 assertEquals(LanguageModLoader.format("finances_bank_why_baring", "6"), why, where);
                 assertTrue(why.contains("Baring"), where + ": " + why);
+                assertFalse(why.contains("{") || rate.contains("{"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** ECO-16: an Argentine club's overdraft shows its own banks' rate (9 per cent in the 1890 crisis) and why */
+    @Test
+    void anArgentineOverdraftShowsItsOwnBanksRateAndWhy() {
+        Club club = world.club(0);
+        club.setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("argentina"));
+        world.game.setGameDate(LocalDateTime.of(1890, 11, 20, 12, 0));
+        club.setClubBalance(new BigDecimal("-520"));
+        com.rndmodgames.futtoboru.finances.Budget b = new com.rndmodgames.futtoboru.finances.Budget();
+        b.setSeason(1890);
+        b.setFacilityLimit(new BigDecimal("600"));
+        club.setBudget(b);
+        BigDecimal yearly = com.rndmodgames.futtoboru.engine.finances.BudgetManager.annualRate(club,
+                world.game.getGameDate().toLocalDate());
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                String rate = ((Label) screen.findActor("finance-bank-rate")).getText().toString();
+                assertTrue(rate.contains("9") && rate.contains(
+                        com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(yearly)), where + ": " + rate);
+                assertFalse(rate.startsWith("Bank Rate"), where + ": the bank of its own country: " + rate);
+                String why = ((Label) screen.findActor("finance-bank-why")).getText().toString();
+                assertEquals(LanguageModLoader.format("finances_bank_why_ar_crisis", "9"), why, where);
                 assertFalse(why.contains("{") || rate.contains("{"), where);
                 assertFitsSideways(stage, screen, where);
             } finally {

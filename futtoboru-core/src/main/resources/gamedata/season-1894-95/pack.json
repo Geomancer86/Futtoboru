@@ -1,0 +1,25 @@
+{
+  "id": "season-1894-95",
+  "name": "Season 1894-95 (follow-on season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1894-95"
+  ],
+  "startSeasons": [],
+  "files": [
+    "clubs.json",
+    "competitions.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1894-95/contracts.json",
+    "seasons/1894-95/economy.json",
+    "seasons/1894-95/history.json",
+    "seasons/1894-95/results.json",
+    "seasons/1894-95/season.json",
+    "seasons/1894-95/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

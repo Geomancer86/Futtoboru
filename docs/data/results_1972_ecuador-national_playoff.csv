@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,emelec,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;desempate por el segundo lugar de la primera etapa (Local/Resultado/Visitante block; no date or venue printed)
+,barcelona-sc,el-nacional-quito,3,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;triangular final grid (home = row; fecha blocks printed empty, no date or round printed)"
+,barcelona-sc,emelec,2,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;triangular final grid (home = row; fecha blocks printed empty, no date or round printed)"
+,el-nacional-quito,barcelona-sc,3,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;triangular final grid (home = row; fecha blocks printed empty, no date or round printed)"
+,el-nacional-quito,emelec,2,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;triangular final grid (home = row; fecha blocks printed empty, no date or round printed)"
+,emelec,barcelona-sc,5,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;triangular final grid (home = row; fecha blocks printed empty, no date or round printed)"
+,emelec,el-nacional-quito,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;triangular final grid (home = row; fecha blocks printed empty, no date or round printed)"
+1973-01-14,cd-universidad-catolica-ecuador,ldu-quito,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;Juegos de Promocion, Pichincha first phase"
+1973-01-19,ldu-quito,cd-universidad-catolica-ecuador,1,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;Juegos de Promocion, Pichincha first phase"
+1973-01-28,ldu-quito,cd-universidad-catolica-ecuador,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1972;Juegos de Promocion, Pichincha first phase; Univ. Catolica promoted, LDU (Q) relegated to the Segunda Categoria de Pichincha (as printed)"

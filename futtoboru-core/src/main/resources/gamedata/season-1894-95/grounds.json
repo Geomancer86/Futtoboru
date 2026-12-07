@@ -1,0 +1,80 @@
+[
+  {
+    "id": "bank-street-clayton",
+    "name": "Bank Street",
+    "opened": 1893,
+    "capacity": 50000,
+    "description": "Newton Heath's second ground, at Clayton, Manchester, from 1893: the club secured it in June 1893 and it was completed that year. Owned by the Bradford and Clayton Athletic Company until 1898, then by W. Crompton until 1910; the club first leased it eight months a year. Used until 1910.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bank_Street_(stadium)"
+    ],
+    "notes": "R-55: the 50,000 capacity is a figure reached by expansions in the early 1900s, not for 1894-95 (the page gives no 1893 capacity); rent not given. First League match there 1 Sep 1893, 3-2 v Burnley. Coordinates 53.48528 N, 2.18944 W. In 1895 Walsall Town Swifts lost 0-14 there in a match ordered replayed, then 0-9 in the replay (dates not on the page). Staged squads of Newton Heath for 1893-94 still say north-road (R-43)."
+  },
+  {
+    "id": "derby-turn-burton",
+    "name": "Derby Turn",
+    "description": "Burton Wanderers' ground at Burton upon Trent; record crowd 6,000 on 10 February 1894 v Notts County.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+    ],
+    "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "filbert-street",
+    "name": "Filbert Street",
+    "description": "Leicester Fosse's ground from 1891, their sixth.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
+    ],
+    "notes": "Capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "millwall-athletic-ground",
+    "name": "Millwall Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "START-89: generated ground for millwall-athletic 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "new-brompton-ground",
+    "name": "New Brompton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "START-89: generated ground for new-brompton 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sincil-bank",
+    "name": "Sincil Bank",
+    "opened": 1895,
+    "description": "Lincoln City's ground from 1895 (built 1894), after John O'Gaunt's (1884-95). Outside the 1888-93 window but staged as the destination of the O'Gaunt's move.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "notes": "R-23: capacity 11,400 is modern and not staged. Club owned it later, sold it to the council in 1982 for 225,000 pounds on a 125-year lease and bought it back in 2000. No 1890s landlord or rent found. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "southampton-ground",
+    "name": "Southampton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southampton_F.C."
+    ],
+    "notes": "START-89: generated ground for southampton 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "swindon-town-ground",
+    "name": "Swindon Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "START-89: generated ground for swindon-town 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  }
+]

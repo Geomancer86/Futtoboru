@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1961,1,racing-club-avellaneda,30,19,9,2,68,39,47,champions (Copa Libertadores 1962),SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,2,san-lorenzo-de-almagro,30,16,8,6,56,35,40,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,3,river-plate-buenos-aires,30,15,8,7,53,30,38,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,4,club-atletico-atlanta,30,13,11,6,49,34,37,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,5,boca-juniors,30,14,7,9,57,33,35,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,6,club-atletico-independiente,30,12,9,9,46,40,33,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,7,velez-sarsfield,30,10,11,9,43,38,31,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,8,chacarita-juniors,30,12,7,11,49,53,31,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,9,gimnasia-y-esgrima-la-plata,30,12,4,14,56,53,28,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,10,club-atletico-huracan,30,7,11,12,43,51,25,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,11,argentinos-juniors,30,10,4,16,42,56,24,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,12,club-atletico-lanus,30,7,10,13,36,59,24,relegated,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,13,rosario-central,30,7,9,14,54,69,23,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,14,estudiantes-la-plata,30,4,14,12,29,47,22,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,15,club-atletico-los-andes,30,10,1,19,38,65,21,relegated,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961,16,ferro-carril-oeste,30,8,5,17,38,55,21,,SRC:https://www.rsssf.org/tablesa/arg61.html

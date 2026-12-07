@@ -23,7 +23,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * ARG-AI (producer 5 Dec): the Argentine league as an AI-only league in the background of any career that does not
- * play it, as the Scottish League is AI-only in England (SCO-1890). Its real seasons (1893 to 1950 so far, as researched) come from
+ * play it, as the Scottish League is AI-only in England (SCO-1890). Its real seasons (1893 to 1966 so far, as researched) come from
  * {@code foreign/argentina.csv} (the results and printed tables of docs/data/*_argentina.csv, played back on their
  * dates); after the last real year the same member clubs (those of that year) play simulated seasons by rule, labelled generated (D65),
  * until research replaces each season.
@@ -143,6 +143,17 @@ public final class ForeignLeagues {
         return out;
     }
 
+    /** C2-18d: @return the manifest entries that are levels of this pyramid, in manifest order */
+    static List<ForeignLeagueManifest.Entry> pyramidLevels(String pyramidId) {
+        List<ForeignLeagueManifest.Entry> out = new ArrayList<>();
+        for (ForeignLeagueManifest.Entry e : manifest()) {
+            if (e.pyramid() != null && e.pyramid().id().equals(pyramidId)) {
+                out.add(e);
+            }
+        }
+        return out;
+    }
+
     /** @return the manifest entry of a league (of the manifest in force) */
     public static ForeignLeagueManifest.Entry entry(String league) {
         return data(league).entry;
@@ -174,7 +185,8 @@ public final class ForeignLeagues {
     /**
      * @return true when this game shows {@code league} as background: its first year has come, the game has no
      *         league of that id of its own (a career in that country plays it for real) and its league detail
-     *         (LD-03, {@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail}) is above Names
+     *         (LD-03, {@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail}) is above Names; C2-16: and its
+     *         dated depth ({@link LeagueDepth}) for the season on the game's date is {@code digest}
      */
     public static boolean runs(SaveGame game, String league) {
         if (game == null || game.getGameDate() == null || game.getGameDate().getYear() < entry(league).firstYear()) {
@@ -188,7 +200,14 @@ public final class ForeignLeagues {
                 return false;
             }
         }
-        return true;
+        return LeagueDepth.of(league, seasonOn(league, game.getGameDate().toLocalDate())) == LeagueDepth.DIGEST;
+    }
+
+    /** C2-16: @return the start year of the season of {@code league} on {@code date} (an AM/SJ league before its opening: the year before) */
+    public static int seasonOn(String league, LocalDate date) {
+        ForeignLeagueManifest.Entry e = entry(league);
+        int y = date.getYear();
+        return e.spansYears() && date.isBefore(e.rules().opening(y)) ? y - 1 : y;
     }
 
     /** @return the ids of the manifest's leagues this game shows as background, in manifest order */
@@ -576,6 +595,19 @@ public final class ForeignLeagues {
         private Season generated(long seed, int year) {
             Season before = season(seed, year - 1);
             List<String> clubs = new ArrayList<>(before.clubs());
+            List<String> arrivals = new ArrayList<>();
+            if (entry.pyramid() != null) { // C2-18d: the pyramid's links move clubs at the year end
+                List<String> next = PyramidWorld.rollover(entry.pyramid().id(), seed, year - 1).get(entry.pyramid().level());
+                if (next != null && !next.isEmpty()) {
+                    for (String c : next) {
+                        if (!clubs.contains(c)) {
+                            arrivals.add(c);
+                        }
+                    }
+                    clubs.retainAll(next); // the members that stay keep their order, the arrivals follow
+                    clubs.addAll(arrivals);
+                }
+            }
             RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year));
             // strength: last season's points per game, pulled halfway to the middle (0.25..0.75)
             Map<String, Double> strength = new LinkedHashMap<>();
@@ -585,6 +617,9 @@ public final class ForeignLeagues {
             for (Row r : beforeRows) {
                 double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
                 strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
+            }
+            for (String up : arrivals) {
+                strength.putIfAbsent(up, PROMOTED_STRENGTH);
             }
             if (entry.relegation().swaps()) { // W65-09: the bottom clubs swap with the pool
                 for (String up : swap(seed, before, beforeRows, clubs)) {

@@ -21,6 +21,8 @@ futtoboru-core/src/main/resources/gamedata/
                              reElectionFrom/Until (season start years), annualMeetingAfterDays, annualMeetingConfidence;
                              SCO-CUP2: a cup that was not played has `suspendedFrom`/`suspendedUntil` (season start
                              years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
+                             C2-18a: `openFrom` (season start year) = the first season the cup engine opens an edition
+                             (League Cup, Charity Shield); `pyramidStage: true` = never (the test matches);
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
@@ -563,7 +565,10 @@ on the League divisions; `football-league-second` moved into core (number kept v
   (`source` LEAGUE_PLACE with exactly one of `competition`/`pyramid`+`level`/`topFlights` and `places`; CUP_WINNER and
   CUP_RUNNER_UP_IF_DOUBLE with `competition`; HOLDER; INVITATION `clubs`; NOMINEE; PYRAMID `pyramid`; STAGE `stage`),
   `constraints` (oneClubPerCity, notAlreadyIn), `excludeIfIn`, `perAssociation`, `fallback` (NEXT_PLACE, RUNNER_UP,
-  NONE), `sources`, `confidence`.
+  NONE), `sources`, `confidence`. C2-13 (read by `engine/cup/Qualification`): record `count` (most clubs the edges
+  name; a pack format's exempt count wins) and `closed` (only the named clubs enter: a continental cup); edge `stage`
+  `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
+  `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
 
 ## Currencies (ECO-01, D73)
 `core/currencies.json`, kind `currency` (read by `engine/finances/Currencies`; the engine still counts in pounds until
@@ -595,6 +600,8 @@ opening fee in weeks of the offered wage), `deadline` (MM-DD), `foreignImport` (
 `feeCapParam`, `wageCapParam` name a `league.*` era parameter, read for `eraCompetition` (`TransferFees`, `WageCap`).
 TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no limit) and `playerShare` (0-1, the
 man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
+TRF-15: `defectorBarMonths` (only with `exitAllowed` `NONE`/`AGE`; absent = 18, placeholder): how long a man who
+leaves the body without its leave may not play, read by `StateFootball`.
 
 ## Role ladder (MGR-01, D73)
 `roles/ladder.json` ([MANAGER_CAREER.md](design/MANAGER_CAREER.md) §2-§5), spec `role_ladder`, no id table; read by

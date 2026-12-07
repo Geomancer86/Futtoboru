@@ -1,0 +1,10 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1977-05-14,botafogo-futebol-clube-ribeirao-preto,guarani-campinas,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;1st stage semifinal; page prints that Botafogo qualified to the final on its better first-phase record; printed first side as home; not counted in any printed table
+1977-05-15,palestra-italia-sao-paulo,sao-paulo-futebol-clube,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;1st stage semifinal; printed first side as home; not counted in any printed table
+1977-05-18,sao-paulo-futebol-clube,botafogo-futebol-clube-ribeirao-preto,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;1st stage final; page prints that Botafogo won the first stage on its better first-phase record; printed first side as home; not counted in any printed table
+1977-08-27,palestra-italia-sao-paulo,portuguesa-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;2nd stage semifinal; printed first side as home; not counted in any printed table
+1977-08-28,sport-club-corinthians-paulista,sao-paulo-futebol-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;2nd stage semifinal; printed first side as home; not counted in any printed table
+1977-08-31,palestra-italia-sao-paulo,sport-club-corinthians-paulista,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;2nd stage final (Corinthians won the second stage); printed first side as home; not counted in any printed table
+1977-10-05,sport-club-corinthians-paulista,ponte-preta-campinas,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;Final, first match; printed first side as home; not counted in any printed table"
+1977-10-09,sport-club-corinthians-paulista,ponte-preta-campinas,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;Final, second match; printed first side as home; not counted in any printed table"
+1977-10-13,sport-club-corinthians-paulista,ponte-preta-campinas,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1977.htm;Final, third match (Corinthians won the series 2-1 and are the 1977 state champions); printed first side as home; not counted in any printed table"

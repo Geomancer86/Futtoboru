@@ -43,7 +43,24 @@
           "football-league-third-north",
           "football-league-third-south"
         ],
-        "notes": "Regional groups from 1921-22: the North founded on 1 June 1921, the South takes over the Third Division (`replaces`). The game does not end them (1958 is outside this pack's years)."
+        "notes": "Regional groups from 1921-22 to 1957-58: the North founded on 1 June 1921, the South takes over the Third Division (`replaces`); merged into the national Third and Fourth Divisions in 1958 (C2-18a).",
+        "until": "1957-58"
+      },
+      {
+        "from": "1958-59",
+        "level": 3,
+        "divisions": [
+          "football-league-third"
+        ],
+        "notes": "C2-18a: the national Third Division of 24 clubs from 1958-59 (the upper halves of the 1957-58 North and South sections)."
+      },
+      {
+        "from": "1958-59",
+        "level": 4,
+        "divisions": [
+          "football-league-fourth"
+        ],
+        "notes": "C2-18a: the Fourth Division of 24 clubs from 1958-59 (the lower halves of the 1957-58 sections)."
       }
     ],
     "links": [
@@ -215,7 +232,8 @@
           "code: ThirdDivision, rules/football-league-third-moves.json"
         ],
         "confidence": "medium",
-        "notes": "F7: each section's champion up; as many of the Second's bottom clubs down, one into each section that lost a club, the more northern club into the more northern section (town latitude, placeholder). 1920-21: one up, one down; from 1921-22 two and two. No match played."
+        "notes": "F7: each section's champion up; as many of the Second's bottom clubs down, one into each section that lost a club, the more northern club into the more northern section (town latitude, placeholder). 1920-21: one up, one down; from 1921-22 two and two. No match played.",
+        "until": "1957-58"
       },
       {
         "from": "1920-21",
@@ -232,7 +250,72 @@
           "https://en.wikipedia.org/wiki/Football_League_Third_Division_South"
         ],
         "confidence": "medium",
-        "notes": "The bottom two of the Third Division (1920-21) and of each section (from 1921-22) seek re-election (competition records reElectionPlaces 2)."
+        "notes": "The bottom two of the Third Division (1920-21) and of each section (from 1921-22) seek re-election (competition records reElectionPlaces 2).",
+        "until": "1957-58"
+      },
+      {
+        "from": "1958-59",
+        "upper": 2,
+        "lower": 3,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: the Third Division's top two up, the Second's bottom two down (1965-66: Hull City and Millwall up)."
+      },
+      {
+        "from": "1958-59",
+        "upper": 3,
+        "lower": 4,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 4
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 4
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: the Fourth Division's top four up, the Third's bottom four down (RP-18: 1965-66 Doncaster Rovers, Darlington, Torquay United, Colchester United up)."
+      },
+      {
+        "from": "1958-59",
+        "lower": 4,
+        "exit": [
+          {
+            "kind": "reElection",
+            "count": 4,
+            "body": "football-league"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+          "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: the Fourth Division's bottom four seek re-election at the League's annual meeting (C2-09; competition record reElectionPlaces 4). 1966: all four re-elected (RP-18)."
       }
     ],
     "feeders": [
@@ -255,5 +338,80 @@
     ],
     "confidence": "medium",
     "notes": "C2-03 (D73, COMPETITIONS_V2 §2.1 and §4.1): England 1888-1939 as the game plays it today (F6-F8): data only, nothing reads it yet (C2-05/07/08/09 will, through adapters). The era keys stay in era/events.json; links point at them with `eraKey`. The 1915-19 and 1939-46 suspensions are era events (league.suspended), not pyramid moves."
+  },
+  {
+    "id": "scotland-sl",
+    "name": "The Scottish Football League",
+    "body": "scottish-football-league",
+    "country": "scotland",
+    "levels": [
+      {
+        "from": "1890-91",
+        "level": 1,
+        "divisions": [
+          "scottish-league"
+        ],
+        "notes": "One division from 1890-91 in the game; the Second Division is in the data from 1965-66 (C2-18b); the earlier second tiers (1893-1915, 1921-39, the B Division) are not yet."
+      },
+      {
+        "from": "1965-66",
+        "level": 2,
+        "divisions": [
+          "scottish-league-second"
+        ],
+        "notes": "C2-18b: the Second Division (19 clubs in 1965-66)."
+      }
+    ],
+    "links": [
+      {
+        "from": "1890-91",
+        "lower": 1,
+        "exit": [
+          {
+            "kind": "reElection",
+            "count": 3,
+            "body": "scottish-football-league",
+            "held": false,
+            "confidence": "placeholder",
+            "notes": "C2-17 (D30): the bottom clubs sought re-election at the League's June meeting (1891: Leith Athletic elected in Cowlairs' place, scottish-league notes); three places is the game's word until research gives the count per season (verify). From 1893-94 the bottom of the First Division met the Second's applicants at the same vote; automatic moves came later (verify). `held: false`: the table marks the places; the game does not hold this vote yet."
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
+          "https://en.wikipedia.org/wiki/Scottish_Football_League"
+        ],
+        "confidence": "placeholder",
+        "until": "1964-65",
+        "notes": "C2-18b: ends where the data's two-division pyramid starts (1965-66: automatic moves)."
+      },
+      {
+        "from": "1965-66",
+        "upper": 1,
+        "lower": 2,
+        "up": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "down": [
+          {
+            "kind": "auto",
+            "count": 2
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18b: the Second Division's top two up, the First's bottom two down (1965-66: Ayr United and Airdrieonians up, Greenock Morton and Hamilton Academical down; rules_RP-18). No vote at the foot of the Second Division is modelled (verify)."
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "confidence": "medium",
+    "notes": "C2-17 (D73, COMPETITIONS_V2 §2.1, design id scotland-sl): the Scottish League as its own pyramid, so its table marks come from its links like England's. AI only in British careers (SCO-1890); nothing moves clubs by these links yet (the re-election meeting is not modelled)."
   }
 ]

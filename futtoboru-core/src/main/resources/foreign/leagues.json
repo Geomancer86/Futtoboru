@@ -7,7 +7,19 @@
     "firstYear": 1893,
     "detail": "scores",
     "textKey": "foreign_argentina_name",
-    "notes": "ARG-AI: real seasons from the resource, generated after its last year (D65); W65-05 manifest"
+    "depth": [
+      {
+        "from": "1893",
+        "depth": "digest",
+        "confidence": "placeholder",
+        "notes": "C2-16: a digest of this resource in every career that does not hold the league; C2-15/C2-18 make it full (D72 T1)"
+      }
+    ],
+    "notes": "ARG-AI: real seasons from the resource, generated after its last year (D65); W65-05 manifest",
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 1
+    }
   },
   {
     "id": "uruguayan-primera-division",
@@ -157,5 +169,59 @@
       "rio-fmd"
     ],
     "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "argentine-primera-b",
+    "country": "argentina",
+    "resource": "foreign/argentine-primera-b.csv",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "detail": "scores",
+    "textKey": "foreign_argentine-primera-b_name",
+    "data": [
+      "argentina-b"
+    ],
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 2
+    },
+    "notes": "C2-18d: level 2 of argentina-afa from 1965 (RP-10 tables and the dated matches); generated seasons take their members from PyramidRollover"
+  },
+  {
+    "id": "argentine-primera-c",
+    "country": "argentina",
+    "resource": "foreign/argentine-primera-c.csv",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "detail": "scores",
+    "textKey": "foreign_argentine-primera-c_name",
+    "data": [
+      "argentina-c"
+    ],
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 3
+    },
+    "notes": "C2-18d: level 3 of argentina-afa from 1965 (RP-11 tables); generated seasons take their members from PyramidRollover"
+  },
+  {
+    "id": "argentine-primera-d",
+    "country": "argentina",
+    "resource": "foreign/argentine-primera-d.csv",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "detail": "scores",
+    "textKey": "foreign_argentine-primera-d_name",
+    "data": [
+      "argentina-d"
+    ],
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 4,
+      "titles": {
+        "1965": "general-mitre-sarandi-1965"
+      }
+    },
+    "notes": "C2-18d: level 4 of argentina-afa from 1965 (RP-11: the printed Torneo Octogonal tables); 1965 title: General Mitre by the play-off over Centro Espanol (the table's first row is Centro Espanol)"
   }
 ]

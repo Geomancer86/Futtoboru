@@ -1,0 +1,110 @@
+[
+  {
+    "id": "athletic-ground-loughborough",
+    "name": "Athletic Ground (Loughborough)",
+    "description": "Athletic Ground (Loughborough), home of loughborough (R-760).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "notes": "R-760 (unverified): infobox names the Athletic Ground (Loughborough); page prints no years Opened year not printed on the page read. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "baseball-ground-derby",
+    "name": "Baseball Ground",
+    "capacity": 4000,
+    "ownedByClub": false,
+    "opened": 1890,
+    "description": "Derby County's permanent home from 1895, built in 1890 as Ley's Baseball Ground for baseball by Francis Ley; the club had used it occasionally before.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "notes": "R-65: capacity 4,000 is the page's original capacity (1890), not a 1895-98 figure. Sir Francis Ley owned the ground until the club bought it from his heirs in 1924 for 10,000 pounds. Derby played their 1898 FA Cup final side from here. The earlier staged home is racecourse-ground. | R-80: check: already staged; Derby's permanent home from 1895 (capacity 4,000 is the 1890 original, see R-65). No 1895-1914 stand, rent or record figures read."
+  },
+  {
+    "id": "burnden-park",
+    "name": "Burnden Park",
+    "opened": 1895,
+    "ownedByClub": false,
+    "annualRent": 130,
+    "description": "Bolton Wanderers' ground from 1895, replacing Pikes Lane; the club (a limited company from 1894) raised 4,000 pounds in shares to build it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park",
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "R-80: completed August 1895 in the text; infobox date 11 September 1895 (conflict, 1895 used). Opened by a benefit match v Preston; first League match v Everton drew 15,000. Land leased at 130 pounds a year, yet the infobox calls the club the owner (conflict left: ownedByClub false from the lease). No capacity for the period given (the 70,000 on the page is the later maximum). Record 69,912 (18 February 1933) is later. Coordinates 53.5689, -2.4161. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "celtic-ground",
+    "name": "Celtic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_F.C."
+    ],
+    "notes": "START-89: generated ground for celtic 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "clyde-ground",
+    "name": "Clyde ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clyde_F.C."
+    ],
+    "notes": "START-89: generated ground for clyde 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "dumbarton-ground",
+    "name": "Dumbarton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton_F.C."
+    ],
+    "notes": "START-89: generated ground for dumbarton 1895-96 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "kilmarnock-ground",
+    "name": "Kilmarnock ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilmarnock_F.C."
+    ],
+    "notes": "START-89: generated ground for kilmarnock 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "leith-athletic-ground",
+    "name": "Leith Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
+    ],
+    "notes": "START-89: generated ground for leith-athletic 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "st-mirren-ground",
+    "name": "St Mirren ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Mirren_F.C."
+    ],
+    "notes": "START-89: generated ground for st-mirren 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "third-lanark-ground",
+    "name": "Third Lanark ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+    ],
+    "notes": "START-89: generated ground for third-lanark 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "walsall-ground",
+    "name": "Walsall ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "START-89: generated ground for walsall 1895-96 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  }
+]

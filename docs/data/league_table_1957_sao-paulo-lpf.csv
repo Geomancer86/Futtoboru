@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1957,1,sao-paulo-futebol-clube,37,23,9,5,99,43,55,champions; Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,2,santos-futebol-clube,37,26,4,7,144,65,56,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,3,sport-club-corinthians-paulista,37,25,10,2,90,39,60,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,4,portuguesa-sao-paulo,37,18,11,8,75,51,47,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,5,botafogo-futebol-clube-ribeirao-preto,38,16,9,13,56,55,41,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,6,ponte-preta-campinas,37,16,4,17,59,73,36,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,7,portuguesa-santista-santos,37,12,11,14,54,62,35,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,8,jabaquara-atletico-clube-santos,37,13,9,15,54,67,35,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,9,xv-de-novembro-piracicaba,37,14,2,21,70,96,30,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,10,palestra-italia-sao-paulo,37,11,10,16,66,59,32,Serie Azul,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,11,esporte-clube-noroeste,38,18,8,12,78,60,44,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,12,ec-taubate,37,17,4,16,70,59,38,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,13,sao-bento-sao-caetano-do-sul,37,14,10,13,49,56,38,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,14,juventus-sao-paulo,37,15,5,17,65,68,35,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,15,associacao-ferroviaria-de-esportes,37,14,6,17,60,75,34,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,16,sao-paulo-railway-fc-sao-paulo,37,14,6,17,62,78,34,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,17,guarani-campinas,37,14,5,18,91,81,33,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,18,xv-de-novembro-jau,37,9,6,22,55,89,24,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,19,club-athletico-ypiranga-sao-paulo,37,7,6,24,37,82,20,Serie Branca,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm
+1957,20,clube-atletico-linense,37,4,7,26,29,105,15,Serie Branca; relegated,SRC:http://www.rsssfbrasil.com/tablessz/sp1957.htm

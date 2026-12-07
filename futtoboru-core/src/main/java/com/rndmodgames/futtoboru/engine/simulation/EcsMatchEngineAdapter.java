@@ -694,10 +694,11 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 d = EngineSnapshot.decode(EngineSnapshot.encode(expectedAttendance(fixture), home.sheet, home.style,
                         away.sheet, away.style));
             }
+            // SUB-05a: the snapshot keeps the eleven; the bench comes from the frozen sheet (empty before 1965)
             return new Eleven[] {
-                    new Eleven(d.homeSheet(), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
+                    new Eleven(d.homeSheet().withBench(home.sheet.bench()), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
                             home.tactics, home.book, home.understanding),
-                    new Eleven(d.awaySheet(), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
+                    new Eleven(d.awaySheet().withBench(away.sheet.bench()), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
                             away.tactics, away.book, away.understanding) };
         }
 
@@ -716,7 +717,16 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                         : shifted(onTheDay(inputs(p, pos, fixture), p, fixture), -RATED_SCALE_OFFSET));
                 ids.add(p != null && p.getPerson() != null ? p.getPerson().getId() : null);
             }
-            return new Eleven(new TeamSheet(shape, inputs), styleOf(gameSheet.getStyle()), ids,
+            // SUB-05a: the named substitutes at their own position, inactive on the engine's bench
+            List<AthleteInputs> bench = new ArrayList<>();
+            for (Long benchId : gameSheet.getBench()) {
+                Player p = benchId != null ? squad.get(benchId) : null;
+                if (p != null && p.getPosition() != null) {
+                    bench.add(shifted(onTheDay(inputs(p, p.getPosition(), fixture), p, fixture),
+                            -RATED_SCALE_OFFSET));
+                }
+            }
+            return new Eleven(new TeamSheet(shape, inputs).withBench(bench), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
                     tacticsOf(gameSheet.getTactic(), effect, TacticCatalogue.loadDefault()),
                     bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture));
@@ -859,7 +869,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 age = years;
             }
         }
-        double handling = (v(p.getShotStopping()) + v(p.getHandToHand())) / 2;
+        double handling = InstantSubstitutes.handling(p); // SUB-05c: the one reading, shared with the keeper swap
         return new AthleteInputs(slot, v(p.getSpeed()), v(p.getAcceleration()), v(p.getDexterity()),
                 v(p.getStamina()), v(p.getEndurance()), v(p.getStrength()), age, condition(p), null,
                 v(p.getKicking()), v(p.getPassing()), v(p.getHeading()), handling, v(p.getDribbling()),

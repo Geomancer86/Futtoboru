@@ -23,6 +23,8 @@
     "cups/charity_cups.json",
     "cups/charity_tuning.json",
     "continents.json",
+    "continental/copa-libertadores.json",
+    "continental/european-cup.json",
     "contracts/advice.json",
     "morale/rules.json",
     "discipline/rules.json",
@@ -104,6 +106,7 @@
     "training/tuning.json",
     "training/weeks.json",
     "transfers/markets.json",
+    "transfers/anchors.json",
     "travel/tuning.json"
   ]
 }

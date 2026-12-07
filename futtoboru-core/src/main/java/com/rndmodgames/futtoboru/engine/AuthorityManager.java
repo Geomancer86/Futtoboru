@@ -375,7 +375,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
 
         // ECO-13: the League's pools (1959-60 on) and TV (1964-65 on) money, equal shares to every member club
         int distSeason = edition != null && edition.getStartDate() != null ? edition.getStartDate().getYear()
-                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate());
+                : SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league)); // C2-15
         List<com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.Payment> shares =
                 com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.pay(league, distSeason,
                         edition != null && edition.getStartDate() != null ? edition.getStartDate()
@@ -448,7 +449,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // C2-06: the next season's table rules from the competition's dated `table` block (unchanged without one)
         if (currentGame.getGameDate() != null) {
             com.rndmodgames.futtoboru.engine.era.TableRules.refresh(league, java.time.LocalDate.of(
-                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate()) + 1, 9, 1));
+                    SeasonCalendar.playedSeasonOf(currentGame.getGameDate().toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league)) + 1, 9, 1));
         }
         // E-01b: whoever joined a squad without a position gets the slot his squad is shortest of
         if (game.getCurrentGame() != null) {
@@ -957,6 +959,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                             // SCO-CUP: a cup on its country's calendar is opened by rule (generateNextCupStaging)
                             // P2-3: between editions; the next one is staged in May (checkNewSeasonGeneration).
                             // Making one here gave an "FA Cup 1889" of the 12 league clubs in February 1889.
+                            continue;
+                        }
+                        if (!com.rndmodgames.futtoboru.engine.cup.NationalCups.opens(cup,
+                                com.rndmodgames.futtoboru.engine.cup.NationalCups.seasonOf(cup, currentDate.toLocalDate()))) {
+                            // C2-18a: the test matches (played by the pyramid) and a cup before its first season (the
+                            // League Cup in 1888) never get an edition; this gave an empty "test matches 1888"
                             continue;
                         }
                         edition = createNewCupEdition(cup, currentDate);
@@ -2642,13 +2650,20 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
             nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
             nextEdition.setEndDate(own.leagueEnd());
-            // PROMO-91: an AI-only founded league takes the season's sourced members (Clyde, Leith Athletic in 1891-92)
-            com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
-                    league, startYear, currentDate, Futtoboru.randomOf(game));
         } else {
             nextEdition.setStartDate(nextSeasonStart(startYear));
             nextEdition.setEndDate(SeasonCalendar.forSeason(startYear).leagueEnd()); // P2-11: mid-April
         }
+        // PROMO-91 / FIX-LEAGUE-ENTRY: an AI-only data-founded league (Scottish, Irish, Southern) takes the season's sourced
+        // members: newcomers join, movers change division, clubs gone leave; no edition for the season: nothing changes
+        com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
+                league, startYear, currentDate, Futtoboru.randomOf(game));
+        // LD-11: a detail change asked for this league in a running game applies now, before the LD-10 crossing
+        com.rndmodgames.futtoboru.engine.foreign.DetailChanges.atRollover(currentGame, league, startYear,
+                Futtoboru.randomOf(game), currentDate.toLocalDate());
+        // LD-10: a club promoted or relegated into a level of other detail changes with it (all Full: nothing)
+        com.rndmodgames.futtoboru.engine.foreign.DetailCrossing.atRollover(currentGame, league, startYear,
+                Futtoboru.randomOf(game), currentDate.toLocalDate());
         
         // The League's clubs now (G-08: after the re-election vote, if there was one), not a copy of the last season
         if (league.getLeagueClubs() != null) {
@@ -2696,6 +2711,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         if (com.rndmodgames.futtoboru.engine.cup.NationalCups.suspended(cup, nextYear)) {
             return false; // SCO-CUP2: not played that season (a war): no edition, no draw
+        }
+        if (!com.rndmodgames.futtoboru.engine.cup.NationalCups.opens(cup, nextYear)) {
+            return false; // C2-18a: the test matches (a second FA Cup of 51 clubs in 1889-90), a cup before its first season
         }
         // SCO-CUP: a cup on its country's calendar opens a season only up to its first draw (a cup joining the game in
         // April 1890 waits for 1890-91) and only with two clubs that may enter it
@@ -2749,7 +2767,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 ? structure.entry(currentGame, cup, lastEdition)
                 : com.rndmodgames.futtoboru.engine.cup.CupEntry.next(
                 currentGame, cup, lastEdition, getMatchesForEdition(lastEdition),
-                com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, startYear).earlyRoundsAfterFirstDraw(), cupFormatOf(cup, startYear));
+                com.rndmodgames.futtoboru.engine.cup.NationalCups.calendar(cup, startYear).earlyRoundsAfterFirstDraw(), cupFormatOf(cup, startYear),
+                com.rndmodgames.futtoboru.engine.cup.Qualification.at(cup.getDataId(), startYear), startYear); // C2-13: exemptions are edges
         nextEdition.setParticipantClubsIds(new ArrayList<>(entry.entrants()));
         nextEdition.setParticipantClubs(entry.entrants().size());
         nextEdition.setExemptClubsIds(new ArrayList<>(entry.exempt()));

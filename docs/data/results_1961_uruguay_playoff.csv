@@ -1,0 +1,3 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1962-03-25,centro-atletico-fenix,montevideo-wanderers-uruguay,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1961;relegation playoff
+1962-04-01,centro-atletico-fenix,montevideo-wanderers-uruguay,3,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1961;relegation playoff, second leg"

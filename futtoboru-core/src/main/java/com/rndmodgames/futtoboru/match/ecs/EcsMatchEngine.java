@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamTalk;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodySpawner;
+import com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.KitParams;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventDetector;
@@ -177,6 +178,8 @@ public final class EcsMatchEngine {
         /** A-02: the state hash at kick-off and after every minute (reads only, so no simulated bit moves). */
         private final StateTrail trail;
         private final long ticksPerMinute;
+        /** SUB-05b: the substitutes' system of a match with a bench (TAC65-08: or a substitute order), else null. */
+        private SubstitutionSystem subs;
 
         private Live(Setup s, EcsMatchInput input, RandomSource rng) {
             this.s = s;
@@ -187,6 +190,9 @@ public final class EcsMatchEngine {
             this.ticksPerMinute = 60L * params.tickHz;
             this.trail = new StateTrail(params.tickHz);
             trail.add(s.world().stateHash());
+            // SUB-05b: only a match with a bench needs the substitutes' log (none before 1965)
+            this.subs = input.home().sheet().bench().isEmpty() && input.away().sheet().bench().isEmpty() ? null
+                    : s.world().engine().getSystem(SubstitutionSystem.class);
             for (Entity e : s.world().engine().getEntitiesFor(
                     Families.all(BodyComponent.class, com.rndmodgames.futtoboru.match.ecs.action.SkillComponent.class))) {
                 int t = e.getComponent(BodyComponent.class).team.ordinal();
@@ -557,6 +563,13 @@ public final class EcsMatchEngine {
         }
 
         private void give(MatchCommand c) {
+            if (c.kind() == MatchCommand.Kind.SUBSTITUTE) { // TAC65-08: held by the substitutes' system, not the tactics
+                if (subs == null) {
+                    subs = s.world().engine().getSystem(SubstitutionSystem.class);
+                }
+                subs.order(c.side(), c.subSlot(), c.subBench());
+                return;
+            }
             for (Entity e : s.world().engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) {
                 TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
                 if (tc.team == c.side()) {
@@ -633,6 +646,7 @@ public final class EcsMatchEngine {
             int away = play.awayGoals;
             s.world().tick();
             s.events().afterTick();
+            logSubstitutions();
             tally.afterTick();
             done++;
             boolean dead = play.phase == PlayStateComponent.STOPPED;
@@ -680,6 +694,29 @@ public final class EcsMatchEngine {
             int slot = team >= 0 ? s.slotOf()[index] : -1;
             goals.add(new EcsMatchResult.Goal(scoring, team < 0 ? null : Team.values()[team], slot,
                     s.world().tickCount()));
+        }
+
+        /**
+         * SUB-05b: each substitute who came on this tick, into the event log (his side, the slot he took, where he came
+         * on, his bench place and the reason; SUB-05d: other = the man who went in goal for a keeper replaced by an outfield
+         * substitute, else -1); the voice beat is {@link SubstitutionSystem#voiceKey}. Reads only.
+         */
+        private void logSubstitutions() {
+            if (subs == null) {
+                return;
+            }
+            for (SubstitutionSystem.Change c : subs.drain()) {
+                s.events().log().add(s.world().tickCount(), com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.SUBSTITUTION,
+                        c.team(), com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.slot()),
+                        c.gloves() >= 0 ? com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(c.team(), c.gloves()) : -1,
+                        c.x(), c.y(), c.benchIndex() | c.reason().ordinal() << 8);
+            }
+            // TAC65-08: a manager's order the referee would not allow (its report line: Refusal.key())
+            for (SubstitutionSystem.Refused r : subs.drainRefused()) {
+                s.events().log().add(s.world().tickCount(), MatchEventType.SUB_REFUSED, r.team(),
+                        com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.ref(r.team(), r.slot()), -1, 0, 0,
+                        r.benchIndex() | r.why().ordinal() << 8);
+            }
         }
 
         /** The result of the finished match. */
@@ -777,6 +814,8 @@ public final class EcsMatchEngine {
                 input.away().style() == com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle.COMBINATION);
         world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)
                 .setHomeGround(!input.neutral()); // B-19: the home side's calls carry in its own ground's din
+        // SUB-05a: the named substitutes, inactive off the field, after every other entity (none before 1965)
+        BodySpawner.spawnBench(world, input.home().sheet(), input.away().sheet());
 
         int[] teamOf = new int[world.engine().getEntities().size()];
         int[] slotOf = new int[teamOf.length];

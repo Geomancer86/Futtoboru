@@ -53,7 +53,7 @@ class PyramidLevelsTests {
         assertEquals(Leagues.ENGLAND_FL, Pyramids.ofDivision(SecondDivision.DATA_ID));
         assertEquals(Leagues.ENGLAND_FL, Pyramids.ofDivision("football-league-third-north"));
         assertNull(Pyramids.ofDivision("football-alliance"), "the Alliance is a feeder, not a division");
-        assertNull(Pyramids.ofDivision("scottish-league"));
+        assertEquals("scotland-sl", Pyramids.ofDivision("scottish-league"), "C2-17: its own pyramid");
         assertEquals(List.of(Leagues.FOOTBALL_LEAGUE), Pyramids.tops(Leagues.ENGLAND_FL));
         assertEquals(Integer.valueOf(2), Leagues.pyramidLevel(SecondDivision.DATA_ID));
         assertEquals(Integer.valueOf(3), Leagues.pyramidLevel("football-league-third-south"));
@@ -128,6 +128,8 @@ class PyramidLevelsTests {
         assertFalse(Leagues.mayApplyFrom(game, argentine, second), "an Argentine club does not outrank an English one");
         assertFalse(Leagues.mayApplyFrom(game, scottish, second));
         assertFalse(Leagues.mayApplyFrom(game, second, alliance), "a League club does not apply to the Alliance");
-        assertTrue(Leagues.mayApplyFrom(game, alliance, scottish), "two leagues outside every pyramid: by level, as before");
+        assertFalse(Leagues.mayApplyFrom(game, alliance, scottish), "C2-17: the Scottish League is its own pyramid");
+        League bare = league("some-friendly-league", 1);
+        assertTrue(Leagues.mayApplyFrom(game, alliance, bare), "two leagues outside every pyramid: by level, as before");
     }
 }

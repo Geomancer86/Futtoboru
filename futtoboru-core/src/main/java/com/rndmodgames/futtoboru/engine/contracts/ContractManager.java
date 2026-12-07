@@ -1192,13 +1192,56 @@ public class ContractManager {
         if (g == null || club == null || root == null) {
             return 0;
         }
+        return fill(g, club, season, day, root, bandOf(g, club, season).getMinimumSquad()).size();
+    }
+
+    /**
+     * FIX-SCOTREG (D31): a club left under eleven registered men, or without a side it can field in a 2-3-5, between
+     * rollovers (a man lured away, retired, refused his registration, moved by the record) engages local men at once,
+     * up to eleven, by the picks of {@link #fillFoundingClub}: the best free agent of the line it lacks, else a local
+     * man answering its notice, on the club's terms (amateurs when its books are bare, FIX-LINDEBT2). The small Scottish
+     * clubs lost men to England all through the ban and still fielded sides, recruiting in the town. Every club alike,
+     * the player's too (the committee's signing, told in a letter by the caller). Not while the rollover is due (its
+     * engagements ended and the new season's not begun: the rollover fills the squad by the band), and not a hand-built
+     * club without engagements. Seeded by club and day.
+     *
+     * @return the men signed, none when the club has its eleven
+     */
+    public static List<Player> keepEleven(SaveGame g, Club club, LocalDate day, RandomSource root) {
+        if (g == null || club == null || club.getId() == null || day == null || root == null
+                || club.getPlayers() == null || club.getPlayerContracts() == null
+                || club.getPlayerContracts().isEmpty() || hasEleven(club)) {
+            return List.of();
+        }
+        com.rndmodgames.futtoboru.data.SigningProposal pending = g.getProposedSignings();
+        if (pending != null && club.getId().equals(pending.getClub())) {
+            return List.of(); // BUG-12: the committee's own proposal of men waits for the secretary's answer
+        }
+        int season = ContractCalendar.onCareerCalendar(club) && g.getContractsSeason() != null
+                ? g.getContractsSeason() : ContractCalendar.seasonOf(club, day);
+        if (day.isAfter(ContractCalendar.seasonEnd(club, season).toLocalDate())) {
+            return List.of(); // the rollover is due: it fills the squad by the new season's band
+        }
+        return fill(g, club, season, day, root.fork("contracts:eleven:" + club.getId() + ":" + day),
+                MidSeasonRelease.MIN_MEN);
+    }
+
+    /** FIX-SCOTREG: eleven registered men or more, and a 2-3-5 the club can field from them */
+    static boolean hasEleven(Club club) {
+        return club.getPlayers().size() >= MidSeasonRelease.MIN_MEN
+                && PositionAssigner.canFieldTwoThreeFive(club.getPlayers());
+    }
+
+    /** The men a club signs while it has fewer than {@code minimum} or cannot field a 2-3-5 (free agents, else locals) */
+    private static List<Player> fill(SaveGame g, Club club, int season, LocalDate day, RandomSource root, int minimum) {
         ContractBand band = bandOf(g, club, season);
         LocalDateTime start = foundingStart(club, season, day);
         java.util.Map<Player, Club> none = new IdentityHashMap<>();
         ClubJudges judges = ClubJudges.of(g, club, root);
-        int signed = 0;
+        List<Player> signed = new ArrayList<>();
         int locals = 0;
-        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
+        for (int guard = 0; guard < MAX_SIGNINGS && (club.getPlayers().size() < minimum
+                || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers())); guard++) {
             Position.Line line = shortLine(club.getPlayers());
             Player p = bestFreeAgent(g, line, club, none, judges);
             if (p != null) {
@@ -1207,7 +1250,7 @@ public class ContractManager {
                 p = localMan(g, club, season, locals++, day, root);
             }
             sign(g, club, p, band, season, start, root);
-            signed++;
+            signed.add(p);
         }
         return signed;
     }
@@ -1594,6 +1637,9 @@ public class ContractManager {
         EngagementTerm.apply(c, club, p, c.getStartDate().toLocalDate()); // TRF-04: the era's term, every club
         // TRF-13: a free foreigner under a residency rule starts his clock on arrival (AI clubs alike, D31)
         com.rndmodgames.futtoboru.engine.recruitment.Residency.arrive(g, p, null, club, c.getStartDate().toLocalDate());
+        // TRF-15: a strict amateur turning professional abroad is lost to his national side (AI clubs alike, D31)
+        com.rndmodgames.futtoboru.engine.recruitment.StateFootball.turnedPro(p, club, professional,
+                c.getStartDate().toLocalDate());
         club.getPlayers().add(p);
         club.addPlayerContract(c);
         com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now != null ? now : c.getStartDate());

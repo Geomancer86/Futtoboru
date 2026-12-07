@@ -337,24 +337,6 @@
     ]
   },
   {
-    "id": "football-league-fourth",
-    "name": "Football League Fourth Division",
-    "longName": "The Football League, Fourth Division",
-    "type": "LEAGUE",
-    "country": "england",
-    "authority": "football-league",
-    "level": 4,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
-    ],
-    "reElectionPlaces": 4,
-    "reElectionFrom": 1958,
-    "annualMeetingAfterDays": 7,
-    "annualMeetingConfidence": "placeholder",
-    "notes": "PM 2026-12-05 for R-808: formed 1958-59 when the regional Third Divisions were merged into national Third and Fourth Divisions (24 clubs each); the bottom four applied for re-election, the top four were promoted (Wikipedia Football League Fourth Division)."
-  },
-  {
     "id": "uruguayan-primera-division",
     "name": "Uruguayan Primera Division",
     "longName": "The Uruguayan Association Football League championship",
@@ -712,77 +694,6 @@
     "notes": "R-856. 1936 only: 18 clubs, one round robin of 17 rounds (5 Apr to 26 Jul 1936), San Lorenzo de Almagro winners. RSSSF arg36 states the season was divided in three cups; the Copa Campeonato was the traditional championship trophy (argentine-primera-division); RSSSF arghist prints the Copa de Honor as a league table too. The Copa de Oro (River Plate 4-2 San Lorenzo, per arghist) is not staged: no match row is printed."
   },
   {
-    "id": "football-league-cup",
-    "name": "League Cup",
-    "longName": "The Football League Cup",
-    "type": "CUP",
-    "country": "england",
-    "authority": "football-league",
-    "sources": [
-      "https://en.wikipedia.org/wiki/EFL_Cup",
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
-    ],
-    "notes": "C2-11 (D73): staged for C2-18 (the 1965 data) with its tie rules only; no entry, stages or editions yet. Founded 1960-61; entry optional for League clubs (several First Division clubs stayed out until it was made compulsory, verify).",
-    "ties": [
-      {
-        "from": "1960-61",
-        "tie": [
-          "REPLAY:SWAP",
-          "EXTRA_TIME",
-          "REPLAY:NEUTRAL*"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/EFL_Cup#History"
-        ],
-        "confidence": "placeholder",
-        "notes": "Rounds before the semi-finals: one match, a draw replayed at the other ground with extra time, then neutral replays."
-      },
-      {
-        "from": "1960-61",
-        "rounds": "SF",
-        "legs": 2,
-        "tie": [
-          "AGGREGATE",
-          "REPLAY:NEUTRAL*"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
-        ],
-        "confidence": "medium",
-        "notes": "Two-legged semi-finals decided on aggregate; level: a replay (venue placeholder: neutral)."
-      },
-      {
-        "from": "1960-61",
-        "until": "1965-66",
-        "rounds": "F",
-        "legs": 2,
-        "tie": [
-          "AGGREGATE",
-          "REPLAY:NEUTRAL"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/1966_Football_League_Cup_Final"
-        ],
-        "confidence": "medium",
-        "notes": "The final was two-legged, home and away, up to 1966 (West Bromwich Albion 5-3 West Ham United on aggregate in 1965-66). Level on aggregate: a replay (placeholder)."
-      },
-      {
-        "from": "1966-67",
-        "rounds": "F",
-        "tie": [
-          "EXTRA_TIME",
-          "REPLAY:NEUTRAL*"
-        ],
-        "sources": [
-          "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final",
-          "https://en.wikipedia.org/wiki/1977_Football_League_Cup_Final"
-        ],
-        "confidence": "medium",
-        "notes": "One final at Wembley from 1967; a draw after extra time replayed on neutral grounds (1977: two replays)."
-      }
-    ]
-  },
-  {
     "id": "european-cup",
     "name": "European Cup",
     "longName": "The European Champion Clubs' Cup",
@@ -925,5 +836,380 @@
         "notes": "One final from 1961-62 (1961 was two-legged: verify); a draw after extra time replayed."
       }
     ]
+  },
+  {
+    "id": "guayaquil-professional-championship",
+    "name": "Guayaquil Professional Championship",
+    "longName": "Campeonato de Futbol del Guayas (Division de Honor, Campeonato de Guayaquil)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Guayaquil"
+    ],
+    "notes": "R-881. From 1951 the professional top level of Guayaquil football (es Wikipedia infobox: pyramid level 1, relegation to the Serie B), replacing the amateur championship (guayaquil-amateur-championship, last season 1950). Per-season pages are titled \"Campeonato de Futbol del Guayas <year>\". Name is a series label."
+  },
+  {
+    "id": "ecuadorian-national-championship",
+    "name": "Ecuadorian National Championship",
+    "longName": "Campeonato Ecuatoriano de Futbol (Campeonato de Futbol de Primera Division de Ecuador)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957"
+    ],
+    "notes": "R-891. First national Ecuadorian championship (es Wikipedia: \"I Campeonato de Futbol de Primera Division de Ecuador 1957\", linked to Serie A): a small round-robin of the best clubs of the Guayas (Copa de Guayaquil) and Pichincha (AFNA) regional championships, run by the Federacion Deportiva Nacional del Ecuador. Played 1957 and 1960; the 1958 and 1959 editions were cancelled (infobox \"Desierto\"). Name is a series label."
+  },
+  {
+    "id": "bolivian-national-championship",
+    "name": "Bolivian National Championship",
+    "longName": "Campeonato Nacional de Futbol (Copa Simon Bolivar, 1960-1976)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol",
+      "https://es.wikipedia.org/wiki/Copa_Sim%C3%B3n_Bol%C3%ADvar_(Bolivia)"
+    ],
+    "notes": "R-914. National championship of the departmental-association champions, played 1960-1976 (es Wikipedia \"Copa Simon Bolivar\": associations of the departmental capitals; mid-October to near year end; known as Copa Simon Bolivar in the 1970s; stopped when the Liga de Futbol Profesional Boliviano began in 1977). Staged 1966-1975 as champion and runner-up only (the page prints no tables or results)."
+  },
+  {
+    "id": "southern-league",
+    "name": "Southern League Division One",
+    "longName": "The Southern Football League, Division One",
+    "type": "LEAGUE",
+    "country": "england",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: founded 1894 on Millwall Athletic's initiative (era event press-1894-southern-league-founded; day and month not found, year only). First season 1894-95: Division One of nine clubs, two divisions of 16 clubs in all; run by its own clubs, AI only (not the Football League, not the FA). `founded` is not set: only the year is printed (D30, never invent a day). Level 2 is a placeholder (no source ranks it under the Football League). Millwall Athletic declined an invitation to the Football League (page prints travel as the reason). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "chatham-town",
+      "clapton",
+      "ilford",
+      "luton-town",
+      "millwall-athletic",
+      "reading",
+      "royal-ordnance-factories",
+      "southampton",
+      "swindon-town"
+    ]
+  },
+  {
+    "id": "southern-league-second",
+    "name": "Southern League Division Two",
+    "longName": "The Southern Football League, Division Two",
+    "type": "LEAGUE",
+    "country": "england",
+    "level": 3,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: the second division of the Southern League from 1894-95 (seven clubs in 1894-95). Level 3 is a placeholder. Test matches between the bottom three of Division One and the top three of Division Two ended each season (page prints results, no dates). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "bromley",
+      "chesham-town",
+      "maidenhead",
+      "new-brompton",
+      "old-st-stephens",
+      "sheppey-united",
+      "uxbridge"
+    ]
+  },
+  {
+    "id": "football-league-test-matches",
+    "name": "Football League test matches",
+    "longName": "The Football League test matches (promotion and relegation play-offs 1893-1898)",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches"
+    ],
+    "notes": "RES-PACK-A: end-of-season matches 1893-1898 between the bottom First Division clubs and the top Second Division clubs: single pairs 1893-95, a four-club mini-league 1896 (8 matches), a four-club mini-league 1897 and 1898 (8 matches each). Withdrawn at the April/May 1898 annual meeting in favour of automatic promotion and relegation (history-agm-1898-end-of-test-matches). The page does not label home and away: CSV columns home_id/away_id follow the printed order."
+  },
+  {
+    "id": "argentine-primera-b",
+    "name": "Argentine Primera B",
+    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ],
+    "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv (pack_ready.py LATAM_LEAGUES has no mapping for this competition yet)."
+  },
+  {
+    "id": "serie-a",
+    "name": "Serie A",
+    "longName": "Serie A (Italian top flight)",
+    "type": "LEAGUE",
+    "country": "italy",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A",
+      "https://www.rsssf.org/tablesi/ital66.html"
+    ],
+    "notes": "RP-19a: Italy's top flight, level 1; 1965-66 has 18 clubs, 34 games each, 2 points a win, three relegated (Sampdoria, Catania, Varese)."
+  },
+  {
+    "id": "serie-b",
+    "name": "Serie B",
+    "longName": "Serie B (Italian second tier)",
+    "type": "LEAGUE",
+    "country": "italy",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: Italy's second tier, level 2; 1965-66 has 20 clubs, 38 games each, 2 points a win; Venezia, Lecco and Mantova promoted, Pro Patria, Monza and Trani relegated to Serie C (as printed)."
+  },
+  {
+    "id": "la-liga",
+    "name": "La Liga",
+    "longName": "Primera División (Spanish top flight)",
+    "type": "LEAGUE",
+    "country": "spain",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_La_Liga"
+    ],
+    "notes": "RP-19a: Spain's top flight, level 1; 1965-66 has 16 clubs, 30 games each, 2 points a win; Mallorca and Real Betis relegated, Málaga and Sabadell in a relegation play-off (as printed)."
+  },
+  {
+    "id": "segunda-division",
+    "name": "Segunda División",
+    "longName": "Segunda División (Spanish second tier)",
+    "type": "LEAGUE",
+    "country": "spain",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: Spain's second tier, level 2; 1965-66 has two groups of 16 (the page names them North and South), 30 games each, 2 points a win; group winners Deportivo La Coruña and Hércules promoted, plus the play-off winner Granada (as printed)."
+  },
+  {
+    "id": "french-league",
+    "name": "French Division 1",
+    "longName": "Championnat de France de football, Division 1",
+    "type": "LEAGUE",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+    ],
+    "notes": "RP-19b: the French first tier in 1965-66: 20 clubs, 38 games each (home and away), 2 points a win, ranked on points then goal difference then goals scored; the 17th and 18th (Nimes, Lille) went to relegation play-offs against the Division 2 clubs Bastia and Limoges, the bottom two (Cannes, Red Star) were relegated."
+  },
+  {
+    "id": "french-league-second",
+    "name": "French Division 2",
+    "longName": "Championnat de France de football, Division 2",
+    "type": "LEAGUE",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: the French second tier in 1965-66: one table of 19 clubs, 36 games each, 2 points a win; Reims and Marseille promoted (en Wikipedia marks Reims only, fr Wikipedia text names both); Forbach and Marignane returned to amateur status, RC Paris merged with UA Sedan-Torcy (fr Wikipedia text)."
+  },
+  {
+    "id": "eredivisie",
+    "name": "Eredivisie",
+    "longName": "Eredivisie (Dutch top flight)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: Netherlands' top flight, level 1; 1965-66 has 16 clubs, 30 games each, 2 points a win; Heracles last and relegated (as printed)."
+  },
+  {
+    "id": "eerste-divisie",
+    "name": "Eerste Divisie",
+    "longName": "Eerste Divisie (Dutch second tier)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: Netherlands' second tier, level 2; 1965-66 has 15 clubs, 28 games each, 2 points a win; Sittardia promoted, VVV-Venlo relegated to the Tweede Divisie (as printed)."
+  },
+  {
+    "id": "primeira-divisao",
+    "name": "Primeira Divisão",
+    "longName": "Primeira Divisão (Portuguese top flight)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's top flight, level 1; 1965-66 has 14 clubs, 26 games each, 2 points a win; Sporting champions; Lusitano de Évora and Barreirense relegated (as printed)."
+  },
+  {
+    "id": "segunda-divisao-portugal",
+    "name": "Segunda Divisão",
+    "longName": "II Divisão (Portuguese second tier)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 2,
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html",
+      "https://pt.wikipedia.org/wiki/Campeonato_Portugu%C3%AAs_de_Futebol_-_II_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's second tier, level 2; 1965-66 first phase in two zones (Norte, Sul) of 14 clubs, then a final phase; Sanjoanense champions beat Atlético CP 0-0 and 2-1 in the final (as printed). Participants only: no tables read."
+  },
+  {
+    "id": "uruguayan-segunda-division",
+    "name": "Uruguayan Segunda Division",
+    "longName": "Segunda Division (Primera B), second tier of the Uruguayan football league",
+    "type": "LEAGUE",
+    "country": "uruguay",
+    "level": 2,
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru65.html",
+      "https://www.rsssf.org/tablesu/uru2-66.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Uruguay"
+    ],
+    "notes": "POOL-LATAM: second tier of Uruguayan football 1965-66, ten clubs, double round robin of 18 matches. RSSSF headings: 'Second Level (Primera B)'; es Wikipedia calls it Segunda Division (no es season articles exist for 1965/1966). Files league_table_<YYYY>_uruguay-b.csv (pack_ready.py LATAM_LEAGUES line: \"uruguayan-segunda-division\": \"_uruguay-b\"). Bottom club relegated on promedio (average of two years)."
+  },
+  {
+    "id": "chilean-segunda-division",
+    "name": "Chilean Segunda Division",
+    "longName": "Segunda Division (Ascenso), second tier of the professional Chilean league",
+    "type": "LEAGUE",
+    "country": "chile",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: second tier of Chilean football 1965-66 (13 clubs in 1965, 16 in 1966, 2 points a win), es Wikipedia citing RSSSF. Files league_table_<YYYY>_chile-b.csv (pack_ready.py LATAM_LEAGUES line: \"chilean-segunda-division\": \"_chile-b\"). The top flight in these years is chilean-primera-division."
+  },
+  {
+    "id": "peruvian-segunda-division",
+    "name": "Peruvian Segunda Division",
+    "longName": "Segunda Division (Segunda Profesional), second tier of Peruvian football",
+    "type": "LEAGUE",
+    "country": "peru",
+    "level": 2,
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_Peruana_1966"
+    ],
+    "notes": "POOL-LATAM: second tier 1965-66, ten clubs, 18 matches each, 2 points a win (the printed points reproduce 2-1-0). RSSSF prints played, won, drawn, lost and points only: goals are not printed, the csv leaves gf/ga empty. Winner promoted to the Campeonato Descentralizado, last relegated to its league (Callao 1965, Lima 1966). Files league_table_<YYYY>_peru-b.csv (pack_ready.py LATAM_LEAGUES line: \"peruvian-segunda-division\": \"_peru-b\"; note POINTS in pack_ready.py gives the Peruvian Primera 3-2-1, this league is 2-1-0)."
+  },
+  {
+    "id": "argentine-primera-c",
+    "name": "Argentine Primera C",
+    "longName": "Primera C, the third division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 3,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: third tier of Argentine football in 1965-66 (Primera B is argentine-primera-b). Files league_table_<YYYY>_argentina-c.csv (pack_ready.py LATAM_LEAGUES has no mapping for this competition yet)."
+  },
+  {
+    "id": "argentine-primera-d",
+    "name": "Argentine Primera D (Primera Aficionados)",
+    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 4,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: fourth tier in 1965-66 (a fifth tier only from 1986, per es Wikipedia 'Primera D (Argentina)'); amateur. Files league_table_<YYYY>_argentina-d.csv hold only the final-stage Torneo Octogonal table (no first-stage table is printed for 1965; the 1966 Zona Sur / Zona Norte tables are in RESEARCH_RP_11.md; pack_ready.py LATAM_LEAGUES has no mapping yet)."
+  },
+  {
+    "id": "coppa-italia",
+    "name": "Coppa Italia",
+    "longName": "Coppa Italia",
+    "type": "CUP",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coppa_Italia",
+      "https://it.wikipedia.org/wiki/Coppa_Italia"
+    ],
+    "notes": "RP-22a: Italian knockout cup; in 1965-66 single matches (extra time, then drawing of lots in the early rounds), Serie A clubs from the first round except Milan, Torino, Internazionale and Juventus who enter at the quarter-finals."
+  },
+  {
+    "id": "copa-del-generalisimo",
+    "name": "Copa del Generalisimo",
+    "longName": "Copa del Generalisimo (Spanish cup)",
+    "type": "CUP",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_del_Generalísimo",
+      "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    ],
+    "notes": "RP-22a: Spanish knockout cup, named Copa del Generalisimo 1940-76 (Copa del Rey since). In 1966: first round of Segunda Division clubs, Primera Division clubs from the round of 32; two legs per tie, a tiebreaker match when level, single-match final."
+  },
+  {
+    "id": "coupe-de-france",
+    "name": "Coupe de France",
+    "longName": "Coupe de France",
+    "type": "CUP",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/Coupe_de_France"
+    ],
+    "notes": "RP-22a: French knockout cup; in 1965-66 single matches with replays (and second replays), Division 1 clubs from the round of 64 (trente-deuxiemes de finale), single-match semi-finals and final."
+  },
+  {
+    "id": "cup-winners-cup",
+    "name": "Cup Winners' Cup",
+    "longName": "European Cup Winners' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: two-legged ties from the first round, away goals used (Honvéd over Dukla Prague 4-4, second round), final a single match at Hampden Park, Glasgow, after extra time. West Ham United (holders) had no first-round tie: Wikipedia prints a walkover v Czarni Żagań (Poland), RSSSF a bye. No play-off or coin toss printed this season."
+  },
+  {
+    "id": "fairs-cup",
+    "name": "Fairs Cup",
+    "longName": "Inter-Cities Fairs Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: 64 clubs (16 played a first round, 16 had byes), two-legged ties; a level aggregate went to a single play-off (a replay in the semi-finals) and, if still level after extra time, a coin toss (Milan v Strasbourg, Barcelona v Hannover, Chelsea v Milan); final over two legs in September 1966. Entry by city, one club per city, not by league place."
+  },
+  {
+    "id": "copa-libertadores",
+    "name": "Copa Libertadores",
+    "longName": "Copa Libertadores de América",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://www.rsssf.org/sacups/copa65.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965 edition: nine clubs in three first-round groups of three (home and away), holders Independiente had a bye to the semi-finals, which were two groups of two clubs (two legs, and a play-off when the clubs were level); final over two legs and a neutral-ground play-off. Colombia sent no club."
+  },
+  {
+    "id": "bundesliga",
+    "name": "Bundesliga",
+    "longName": "Fußball-Bundesliga (West German top flight)",
+    "type": "LEAGUE",
+    "country": "germany",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga",
+      "https://www.rsssf.org/tablesd/duit66.html"
+    ],
+    "notes": "RP-19d: West Germany's top flight, level 1; 1965-66 has 18 clubs (enlarged from 16), 34 games each, 2 points a win; Borussia Neunkirchen and Tasmania Berlin relegated (as printed)."
   }
 ]

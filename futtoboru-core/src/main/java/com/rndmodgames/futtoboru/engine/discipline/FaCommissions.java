@@ -162,6 +162,7 @@ public final class FaCommissions {
                         && today.toLocalDate().isAfter(p.getFaBanUntil().toLocalDate())) {
                     p.setFaBanUntil(null);
                 }
+                com.rndmodgames.futtoboru.engine.recruitment.StateFootball.expire(p, today); // TRF-15: bar run out
             }
         }
     }

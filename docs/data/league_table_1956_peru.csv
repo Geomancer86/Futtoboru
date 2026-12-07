@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1956,1,sporting-cristal,18,13,3,2,43,19,29,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,2,alianza-lima,18,11,5,2,42,24,27,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,3,deportivo-municipal-lima,18,8,4,6,32,30,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,4,universitario-de-deportes,18,7,4,7,34,34,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,5,sport-boys,18,5,6,7,32,26,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,6,centro-iqueno-lima,18,6,3,9,23,28,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,7,mariscal-sucre-fc,18,4,6,8,22,26,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,8,ciclista-lima,18,6,2,10,24,34,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,9,atletico-chalaco,18,5,4,9,24,40,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956
+1956,10,carlos-concha-lima,18,5,3,10,23,38,13,relegated to the Segunda Division,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1956

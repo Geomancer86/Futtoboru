@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 import com.rndmodgames.futtoboru.engine.season.MeetingReport;
 import com.rndmodgames.futtoboru.engine.season.TestMatchReport;
 import com.rndmodgames.futtoboru.data.Match;
@@ -43,6 +44,8 @@ import com.rndmodgames.futtoboru.engine.report.TacticLedger;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Detail;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
@@ -258,7 +261,7 @@ public final class WeeklyPaper {
         table(out, league, own);
         leading(out, league);
         systems(out, league);
-        otherLeagues(out, league);
+        otherLeagues(out, league, from);
         out.append(news);
         talkingPoints(out, week, facts);
         gates(out, week);
@@ -494,10 +497,39 @@ public final class WeeklyPaper {
         }
     }
 
-    /** ALL-01f: the top of each other league that played, its own table under its own name (never merged). */
-    private void otherLeagues(StringBuilder out, League own) {
+    /** LD-12: what the paper prints of another league, by its detail (LEAGUE_DETAIL 3.6, paper row) */
+    enum OtherShare {
+        /** Full / Quick: its table's top rows, as before */
+        TABLE,
+        /** Squads / Scores: the week's result lines only, capped at {@link ForeignLeagues#PAPER_LINES} */
+        RESULTS,
+        /** Names / Off: nothing runs, nothing printed */
+        NONE
+    }
+
+    /** LD-12: the paper's share of a league at this detail */
+    static OtherShare otherShare(Detail detail) {
+        if (detail == null || detail.canBePlayable()) {
+            return OtherShare.TABLE;
+        }
+        return detail.stars() >= Detail.SCORES.stars() ? OtherShare.RESULTS : OtherShare.NONE;
+    }
+
+    /**
+     * ALL-01f: the top of each other league that played, its own table under its own name (never merged). LD-12: a
+     * league below Quick prints only its week's result lines (capped), one at Names or Off nothing.
+     */
+    private void otherLeagues(StringBuilder out, League own, LocalDate from) {
         for (League other : Leagues.all(game)) {
             if (other == own || other.getName() == null || other.getLeagueClubs() == null) {
+                continue;
+            }
+            OtherShare share = otherShare(LeagueDetail.of(game, other).detail());
+            if (share == OtherShare.NONE) {
+                continue;
+            }
+            if (share == OtherShare.RESULTS) {
+                otherResults(out, other, from);
                 continue;
             }
             List<Club> standings = new LeagueStandingsManager().calculateStandings(other);
@@ -509,6 +541,34 @@ public final class WeeklyPaper {
             for (int i = 0; i < standings.size() && i < OTHER_TOP; i++) {
                 out.append(tableRow(i + 1, standings.get(i))).append('\n');
             }
+        }
+    }
+
+    /** LD-12: a league below Quick: the week's League results under its name, at most {@link ForeignLeagues#PAPER_LINES} */
+    private void otherResults(StringBuilder out, League other, LocalDate from) {
+        Map<Long, Match> byId = new LinkedHashMap<>();
+        for (Club c : other.getLeagueClubs()) {
+            if (c == null || c.getPlayedMatches() == null) {
+                continue;
+            }
+            for (Match m : c.getPlayedMatches()) {
+                if (m != null && Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchType() != null
+                        && m.getMatchType() == Match.LEAGUE_MATCH && inWeek(m, from)) {
+                    byId.putIfAbsent(m.getId(), m);
+                }
+            }
+        }
+        if (byId.isEmpty()) {
+            return;
+        }
+        List<Match> week = new ArrayList<>(byId.values());
+        week.sort(Comparator.comparing(Match::getMatchDateTime).thenComparing(Match::getId));
+        out.append('\n');
+        section(out, "ld12_paper_results", other.getName());
+        for (int i = 0; i < week.size() && i < ForeignLeagues.PAPER_LINES; i++) {
+            MatchFacts f = MatchFacts.of(game, week.get(i));
+            out.append(t("paper_abroad_row", other.getName(), f.home(), f.homeGoals(), f.awayGoals(), f.away()))
+                    .append('\n');
         }
     }
 
@@ -763,6 +823,7 @@ public final class WeeklyPaper {
         }
         lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
         lines.addAll(marronLines(from)); // ARG-PLAY-3: talk of men paid under the table, and the body's verdicts
+        lines.addAll(electionLines(from)); // MGR-12: the socios' votes of the week
         if (lines.isEmpty()) {
             return;
         }
@@ -821,6 +882,19 @@ public final class WeeklyPaper {
         }
         List<Line> picked = new ArrayList<>();
         for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable c : game.getUnderTheTable()) {
+            if (c != null && c.getId() != null && c.isCoach() && game.getClubById(c.getClub()) != null) {
+                // MGR-12: a coach paid under the table: a hint the week he came, the body's verdict
+                String body = com.rndmodgames.futtoboru.engine.era.Amateurism.bodyName(game, game.getClubById(c.getClub()));
+                if (c.isHinted() && inWeek(c.getMade(), from)) {
+                    picked.add(new Line(c.getMade(), c.getId(), t("mgr12_paper_coach_hint", clubName(c.getClub()),
+                            body != null ? body : "")));
+                }
+                if (c.getVerdict() != null && inWeek(c.getInquiry(), from)) {
+                    picked.add(new Line(c.getInquiry(), c.getId(), t("mgr12_paper_coach_verdict",
+                            body != null ? body : "", clubName(c.getClub()))));
+                }
+                continue;
+            }
             if (c == null || c.getId() == null || playerName(c.getPlayer()) == null
                     || game.getClubById(c.getClub()) == null) {
                 continue;
@@ -841,6 +915,39 @@ public final class WeeklyPaper {
         List<String> out = new ArrayList<>();
         for (int i = 0; i < picked.size()
                 && i < com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.PAPER_LINES; i++) {
+            out.add(picked.get(i).text());
+        }
+        return out;
+    }
+
+    /**
+     * MGR-12: the week's elections of a comision directiva (any club, the player's too), earliest first, then by club
+     * id, at most {@link #ELECTION_LINES}: the paper's line of each.
+     */
+    static List<String> electionLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).electionLines(monday.minusDays(7));
+    }
+
+    static final int ELECTION_LINES = 2;
+
+    private List<String> electionLines(LocalDate from) {
+        record Line(LocalDateTime when, long id, String text) {
+        }
+        List<Line> picked = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            com.rndmodgames.futtoboru.data.ComisionElection e = c != null && c.getId() != null
+                    && c.getCommittee() != null ? c.getCommittee().getElection() : null;
+            if (e == null || !inWeek(e.getDay(), from)) {
+                continue;
+            }
+            String key = e.getDismissed() != null ? "comision_press_dismissed"
+                    : e.isNew() ? "comision_press_new" : "comision_press_kept";
+            picked.add(new Line(e.getDay(), c.getId(), t(key, c.getName(), e.getPresident(),
+                    e.getDismissed() != null ? e.getDismissed() : String.valueOf(e.getShare()))));
+        }
+        picked.sort(Comparator.comparing(Line::when).thenComparingLong(Line::id));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size() && i < ELECTION_LINES; i++) {
             out.add(picked.get(i).text());
         }
         return out;

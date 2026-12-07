@@ -223,5 +223,13 @@
       "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
     ],
     "notes": "R-807: CIHF study prints the club's field in the Retiro barrio; place record in incoming/R-807/places.json"
+  },
+  {
+    "club": "old-caledonians",
+    "place": "barracas-buenos-aires",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "ARG-PLAY-6: RSSSF 1891 table prints headquarters 'Barracas, C' and the club's matches at the Sola Works Ground, Barracas"
   }
 ]

@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1898-04-20,newcastle-united,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-21,blackburn-rovers,burnley,1,3,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-23,stoke,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-23,burnley,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-26,burnley,stoke,0,2,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-28,blackburn-rovers,newcastle-united,4,3,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-30,stoke,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1898-04-30,newcastle-united,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches

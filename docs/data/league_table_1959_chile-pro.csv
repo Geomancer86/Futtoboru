@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1959,1,universidad-de-chile,26,16,6,4,61,34,38,champions (won the title play-off 2-1 v Colo Colo),SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,2,colo-colo,26,16,6,4,57,32,38,level on 38 points with Universidad de Chile: title play-off,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,3,santiago-wanderers,26,13,8,5,46,33,34,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,4,cd-ohiggins,26,13,8,5,51,42,34,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,5,club-deportivo-ferrobadminton,26,9,9,8,42,40,27,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,6,union-espanola,26,9,8,9,32,38,26,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,7,magallanes,26,11,1,14,42,49,23,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,8,universidad-catolica,26,9,5,12,45,53,23,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,9,everton-vina-del-mar,26,8,6,12,44,42,22,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,10,san-luis-quillota,26,8,6,12,39,50,22,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,11,rangers-talca,26,6,9,11,36,47,21,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,12,audax-italiano,26,7,6,13,33,41,20,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,13,palestino,26,9,1,16,48,55,19,,SRC:https://www.rsssf.org/tablesc/chile59.html
+1959,14,deportes-la-serena,26,6,5,15,41,61,17,relegated,SRC:https://www.rsssf.org/tablesc/chile59.html

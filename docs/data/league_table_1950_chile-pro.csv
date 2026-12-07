@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1950,1,everton-vina-del-mar,22,12,6,4,56,33,30,champions (won the playoff 1-0 v Union Espanola on 14 Jan 1951),SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,2,union-espanola,22,12,6,4,57,42,30,Level on 30 points with Everton: playoff,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,3,colo-colo,22,11,7,4,42,30,29,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,4,santiago-wanderers,22,10,7,5,40,32,27,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,5,audax-italiano,22,9,7,6,53,47,25,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,6,santiago-morning,22,9,4,9,53,51,22,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,7,club-deportivo-ferrobadminton,22,8,5,9,47,51,21,Badminton and Ferroviarios merged into Ferrobadminton (RSSSF footnote),SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,8,magallanes,22,9,3,10,39,46,21,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,9,green-cross-santiago,22,5,7,10,53,60,17,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,10,universidad-de-chile,22,6,4,12,39,47,16,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,11,universidad-catolica,22,4,6,12,33,50,14,,SRC:https://www.rsssf.org/tablesc/chile50.html
+1950,12,iberia-santiago,22,3,6,13,38,61,12,,SRC:https://www.rsssf.org/tablesc/chile50.html

@@ -273,6 +273,9 @@ public class SaveGame implements Serializable {
     /** MOR-02: unhappy men's requests of every club (engine/morale/UnrestRequests). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.UnrestRequest> unrestRequests = new ArrayList<>();
 
+    /** TRF-17: the claims for new terms after the maximum wage went (engine/contracts/WageRush). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.WageClaim> wageClaims = new ArrayList<>();
+
     /** MED-01: the treatment of every man hurt in a match, every club (engine/injuries/Treatments). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.Treatment> treatments = new ArrayList<>();
 
@@ -335,6 +338,14 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
+    /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DetailUpgrade> detailUpgrades = new ArrayList<>();
+    /** LD-09: men of leagues compacted down to Scores, drawn back first when a league rises (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
+    /** LD-11: league detail changes asked for in a running game, pending then applied at the rollover (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.DetailChange> detailLedger = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -616,6 +627,42 @@ public class SaveGame implements Serializable {
         this.delegateRecords = delegateRecords;
     }
 
+    /** W65-10: the saved squads of AI-only clubs (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.AiSquad> getAiSquads() {
+        if (aiSquads == null) {
+            aiSquads = new ArrayList<>();
+        }
+        return aiSquads;
+    }
+
+    /** LD-08: never null */
+    public List<com.rndmodgames.futtoboru.data.DetailUpgrade> getDetailUpgrades() {
+        if (detailUpgrades == null) {
+            detailUpgrades = new ArrayList<>();
+        }
+        return detailUpgrades;
+    }
+
+    /** LD-09: the dormant pool (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.DormantMan> getDormantMen() {
+        if (dormantMen == null) {
+            dormantMen = new ArrayList<>();
+        }
+        return dormantMen;
+    }
+
+    /** LD-11: the league detail ledger, pending and applied changes in the order asked (never null) */
+    public List<com.rndmodgames.futtoboru.data.DetailChange> getDetailLedger() {
+        if (detailLedger == null) {
+            detailLedger = new ArrayList<>();
+        }
+        return detailLedger;
+    }
+
+    public void setAiSquads(List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads) {
+        this.aiSquads = aiSquads;
+    }
+
     /** @return the seed of the game's root random source, or null before the game is made current */
     public Long getSeed() {
         return seed;
@@ -778,6 +825,14 @@ public class SaveGame implements Serializable {
             treatments = new ArrayList<>();
         }
         return treatments;
+    }
+
+    /** @return TRF-17: the claims for new terms after the maximum wage went (never null) */
+    public List<com.rndmodgames.futtoboru.data.WageClaim> getWageClaims() {
+        if (wageClaims == null) {
+            wageClaims = new ArrayList<>();
+        }
+        return wageClaims;
     }
 
     /** @return the unhappy men's requests (never null) */

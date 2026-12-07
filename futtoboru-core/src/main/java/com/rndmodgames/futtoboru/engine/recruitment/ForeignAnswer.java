@@ -93,7 +93,9 @@ public final class ForeignAnswer {
         String language = to != null ? LANGUAGE_OF.get(to) : null;
         boolean speaks = language == null || speaks(man, language, to, home);
         boolean near = continent(to, buyer) == null || continent(to, buyer).equals(continent(home, own));
-        double factor = (speaks ? LANGUAGE_SHARED : LANGUAGE_NONE) * (near ? DISTANCE_NEAR : DISTANCE_FAR);
+        // TRF-14: while his union is on strike (Argentina 1948) an offer from abroad is the more welcome
+        double factor = (speaks ? LANGUAGE_SHARED : LANGUAGE_NONE) * (near ? DISTANCE_NEAR : DISTANCE_FAR)
+                * OutlawLeagues.strikePull(own, day);
         String name = man != null ? CandidateSources.name(man.getPerson()) : "";
         String wage = ratio >= WAGE_STRONG ? LanguageModLoader.format(KEY + "wage_strong", times(ratio))
                 : ratio > 1 ? LanguageModLoader.format(KEY + "wage_better", times(ratio))
@@ -103,6 +105,10 @@ public final class ForeignAnswer {
         String far = LanguageModLoader.format(KEY + (near ? "near" : "far"), countryName(buyer, to, day));
         String why = LanguageModLoader.format(KEY + "answer", name, buyer != null ? buyer.getName() : "", wage, lang,
                 far);
+        String strike = OutlawLeagues.strikeLine(own, day);
+        if (strike != null) {
+            why += " " + strike;
+        }
         return new Answer(ratio, speaks, near, factor, why);
     }
 

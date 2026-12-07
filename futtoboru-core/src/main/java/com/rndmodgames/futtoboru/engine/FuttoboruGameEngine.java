@@ -1062,6 +1062,10 @@ public class FuttoboruGameEngine {
                 com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context.of(gameInstance.getSession(),
                         gameInstance.random(), messageManager), newDate));
 
+        // LD-11: a background league's detail change applies on the opening day of the season it waits for
+        step("detail.pending", () -> com.rndmodgames.futtoboru.engine.foreign.DetailChanges.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+
         // G-05: every club's committee (expectations, confidence, letters, dismissal) before the job market's day,
         // so a dismissed secretary's post is advertised at once
         step("committee", () -> com.rndmodgames.futtoboru.engine.committee.CommitteeManager.daily(
@@ -1174,6 +1178,9 @@ public class FuttoboruGameEngine {
 
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
         step("unrest", () -> com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(),
+                newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // TRF-17: the weeks after the maximum wage is abolished (Jan 1961), men ask for new terms (AI clubs by their means)
+        step("wage.rush", () -> com.rndmodgames.futtoboru.engine.contracts.WageRush.daily(gameInstance.getCurrentGame(),
                 newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
@@ -1658,6 +1665,8 @@ public class FuttoboruGameEngine {
         final List<Match> matchesToReschedule = new ArrayList<>();
         final Set<Match> simulatedToday = new HashSet<>();
         final List<MatchSimulator.Prepared> prepared = new ArrayList<>();
+        /** LD-04: AI matches of a quick league on an ECS day, played on the instant result in finishDay. */
+        final List<Match> quick = new ArrayList<>();
         /** PERF-2: the player's match computed as the day's first task, recorded first; null when none. */
         PlayerMatch player;
         int matchesFound;
@@ -1820,6 +1829,10 @@ public class FuttoboruGameEngine {
         if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
             for (Match match : matchesToSimulate) {
+                if (com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
+                    day.quick.add(match); // LD-04: a quick league's AI match, on the instant result
+                    continue;
+                }
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;
                 if (p != null) {
                     day.prepared.add(p);
@@ -1861,6 +1874,19 @@ public class FuttoboruGameEngine {
                 simulatedToday.add(match);
                 day.matchesSimulated++;
                 Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
+            }
+        }
+        // LD-04: a quick league's AI matches on the instant result (scores, scorers, table; no event log), same seed
+        if (!day.quick.isEmpty()) {
+            MatchSimulator quick = new MatchSimulator(gameInstance, Futtoboru.randomOf(gameInstance),
+                    com.rndmodgames.futtoboru.engine.simulation.MatchEngines.instantFor(gameInstance.getCurrentGame()));
+            for (Match match : day.quick) {
+                if (resultRecorder().play(match, quick)) {
+                    simulatedToday.add(match);
+                    day.matchesSimulated++;
+                } else {
+                    Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate quick match " + match.getId());
+                }
             }
         }
         int matchesSimulated = day.matchesSimulated;

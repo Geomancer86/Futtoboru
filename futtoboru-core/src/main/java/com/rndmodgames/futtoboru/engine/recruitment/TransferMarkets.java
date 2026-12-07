@@ -48,6 +48,9 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * {@code engine/era/Amateurism} in place of the authority's {@code amateurUntil} wherever the country has a row;
  * {@code professionalLevels} (absent = 0, every level) is how deep professionalism reaches while two bodies run the
  * game (Argentina 1931-34: the professional league's top division pays, the amateur association below it does not).
+ * <p>
+ * TRF-15: {@code defectorBarMonths} (absent = {@link StateFootball#DEFAULT_BAR_MONTHS}, placeholder): how long a man
+ * who leaves this body without its leave (a defector) may not play, read by {@link StateFootball}.
  */
 public final class TransferMarkets {
 
@@ -62,7 +65,7 @@ public final class TransferMarkets {
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
             List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare,
             String exitAllowed, Integer exitAge, boolean outsideFifa, Integer foreignOnField,
-            int professionalLevels) {
+            int professionalLevels, Integer defectorBarMonths) {
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
@@ -193,7 +196,8 @@ public final class TransferMarkets {
                 f.apply("signingOnMax") != null ? num(f, "signingOnMax") : null, num(f, "playerShare"),
                 str(f, "exitAllowed") != null ? str(f, "exitAllowed") : "OPEN", integer(f, "exitAge"),
                 f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean(), integer(f, "foreignOnField"),
-                integer(f, "professionalLevels") != null ? integer(f, "professionalLevels") : 0);
+                integer(f, "professionalLevels") != null ? integer(f, "professionalLevels") : 0,
+                integer(f, "defectorBarMonths"));
     }
 
     private static String str(Function<String, JsonValue> f, String field) {

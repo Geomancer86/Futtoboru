@@ -94,7 +94,7 @@
           "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup",
           "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
         ],
-        "notes": "R-859, sourced (Wikipedia 1891-92 FA Cup qualifying rounds, docs/data/facup_1891-92.csv Q1-Q4, already complete and re-checked): four qualifying rounds, no preliminary round. Q1 59 ties + 1 replay (Sat 3 Oct 1891; replay 10 Oct), Q2 40 + 3 replays (24 Oct; 31 Oct), Q3 20 + 5 replays and one second replay (14 Nov; 21, 25, 28 Nov), Q4 10 ties + 2 replays (5 Dec, one tie each on 12 and 19 Dec; replays 19 and 29 Dec; Crewe v Northwich 19 Dec declared void). The calendar table prints 160 teams in Q1, 80 in Q2, 40 in Q3, 20 in Q4 and 32 in round 1; the page prints no total entry beyond that, and 59 Q1 ties do not make 160 clubs, so how the rest entered (byes inside the qualifying rounds) is not printed and not inferred. Round 1 proper has 32 clubs (16 ties), then R2 (8 ties), R3, SF, F. Five R1 ties and one R2 tie were declared void and replayed (reference CSV)."
+        "notes": "R-859, sourced (Wikipedia 1891-92 FA Cup qualifying rounds, docs/data/facup_1891-92.csv Q1-Q4, already complete and re-checked): four qualifying rounds, no preliminary round. Q1 59 ties + 1 replay (Sat 3 Oct 1891; replay 10 Oct), Q2 40 + 3 replays (24 Oct; 31 Oct), Q3 20 + 4 replays and one second replay (14 Nov; 21, 25, 28 Nov), Q4 10 ties + 2 replays (5 Dec, one tie each on 12 and 19 Dec; replays 19 and 29 Dec; Crewe v Northwich 19 Dec declared void). The calendar table prints 160 teams in Q1, 80 in Q2, 40 in Q3, 20 in Q4 and 32 in round 1; the page prints no total entry beyond that, and 59 Q1 ties do not make 160 clubs, so how the rest entered (byes inside the qualifying rounds) is not printed and not inferred. Round 1 proper has 32 clubs (16 ties), then R2 (8 ties), R3, SF, F. Five R1 ties and one R2 tie were declared void and replayed (reference CSV)."
       },
       "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1891-92.csv (reference, D17)."
     },
@@ -152,6 +152,7 @@
         "alloa-athletic",
         "arbroath",
         "ayr",
+        "broxburn-shamrock",
         "cambuslang",
         "celtic",
         "clyde",
@@ -159,6 +160,7 @@
         "dumbarton",
         "dykebar",
         "east-stirlingshire",
+        "falkirk",
         "greenock-morton",
         "heart-of-midlothian",
         "hurlford",
@@ -202,7 +204,7 @@
         ],
         "notes": "SCO-CUP, sourced (docs/data/scottishcup_1891-92.csv, Wikipedia 1891-92 Scottish Cup): four preliminary rounds (P1 81 ties, P2 40, P3 23, P4 8) then a first round proper of 32 clubs (16 ties), R2, quarter-finals, semi-finals, final. An entry of 32 or fewer plays no preliminary round."
       },
-      "notes": "Participants: the Scottish clubs of the game's data that played in the real 1891-92 Scottish Cup (reference, D17; the real entry was about 180 clubs). Hibernian did not enter (dormant from 1891). A running career enters its own Scottish clubs by rule."
+      "notes": "Participants: the Scottish clubs of the game's data that played in the real 1891-92 Scottish Cup (reference, D17; the real entry was about 180 clubs). Hibernian did not enter (dormant from 1891). A running career enters its own Scottish clubs by rule. PACK-91b: Broxburn Shamrock (rounds 1-2 and the preliminaries) and Falkirk (preliminary rounds P1-P3) are loaded as clubs and entered here from the Scottish Cup results (docs/data/scottishcup_1891-92.csv). Kilmarnock, Montrose and Mossend Swifts were already entered; Kilmarnock and Montrose carry their staged Home Championship men. Falkirk and Mossend Swifts carry no squad: their one staged man each (Jock Drummond, David Ellis) is sourced at Rangers / Hearts the same season and no dated move is sourced (never invented), so they are filled by the game. Staged clubs left out of the 1891-92 pack: Old Etonians (FA Cup qualifying rounds Q1-Q3 only; the edition lists the 32 clubs of round 1 proper) and Llanberis (Welsh Cup; the pack has no Welsh edition and no Wales country yet)."
     }
   ],
   "calendar": {

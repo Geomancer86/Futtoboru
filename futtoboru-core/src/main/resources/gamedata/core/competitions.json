@@ -272,7 +272,7 @@
       "https://en.wikipedia.org/wiki/Scottish_Football_League",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League"
     ],
-    "notes": "SCO-1890 (D58, D60 P2): founded 30 April 1890 after Renton's secretary wrote to 13 clubs in March (all but Queen's Park and Clyde accepted; St Bernard's not elected). The eleven founders enter the world that day and play their own seasons on Scotland's calendar (season.json countryCalendars), AI only. Format: one division, double round robin, 2 points a win and 1 a draw, ranked on points only (1890-91 ended in a shared title after a 2-2 play-off); the game ranks equal points by goal average for now (placeholder). Renton were expelled on 30 September 1890 for professionalism and their record expunged: not modelled. Re-election at the June meeting (1891: Leith Athletic for Cowlairs) is not modelled yet. PACK-89 (producer's pick): `leaguelessClubs`, the staged Scottish clubs of 1890-91 that were not founders, enter the world the same day outside the League (friendlies, local cups, finances; no table row).",
+    "notes": "SCO-1890 (D58, D60 P2): founded 30 April 1890 after Renton's secretary wrote to 13 clubs in March (all but Queen's Park and Clyde accepted; St Bernard's not elected). The eleven founders enter the world that day and play their own seasons on Scotland's calendar (season.json countryCalendars), AI only. Format: one division, double round robin, 2 points a win and 1 a draw, ranked on points only (1890-91 ended in a shared title after a 2-2 play-off); the game ranks equal points by goal average for now (placeholder). Renton were expelled on 30 September 1890 for professionalism and their record expunged: not modelled. Re-election at the June meeting (1891: Leith Athletic for Cowlairs) is not modelled yet. PACK-89 (producer's pick): `leaguelessClubs`, the staged Scottish clubs of 1890-91 that were not founders, enter the world the same day outside the League (friendlies, local cups, finances; no table row). C2-18b: from 1965-66 level 1 of scotland-sl above the Second Division (pyramids.json), 18 clubs in 1965-66, the bottom two down and the Second's top two up.",
     "leaguelessClubs": [
       "leith-athletic",
       "hibernian",
@@ -293,6 +293,27 @@
       "royal-albert",
       "moffat",
       "dykebar"
+    ],
+    "table": [
+      {
+        "from": "1965-66",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One",
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18b: 2 points a win, 1 a draw; equal points by goal average (the 1964-65 title went to Kilmarnock on goal average, rules_RP-18; the 1965-66 page prints no tie-break text, so goal average is kept), then goals scored (placeholder, D30)."
+      }
     ]
   },
   {
@@ -309,9 +330,10 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Scottish_Cup",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
     ],
-    "notes": "SCO-CUP (producer's pick): Scotland's national cup, open to members of the Scottish FA only (each club enters its own country's cup: no Scot plays the FA Cup, no English club the Scottish Cup). It joins a game with Scotland's clubs (30 April 1890 in an 1888 or 1889 start) and plays on Scotland's calendar (season.json countryCalendars `cups`). Each season's entry is made by rule from the game's own Scottish clubs (every club with eleven men and a ground), never from the real entry lists (docs/data/scottishcup_*.csv are reference, D17). AI clubs only while the player stays in England.",
+    "notes": "SCO-CUP (producer's pick): Scotland's national cup, open to members of the Scottish FA only (each club enters its own country's cup: no Scot plays the FA Cup, no English club the Scottish Cup). It joins a game with Scotland's clubs (30 April 1890 in an 1888 or 1889 start) and plays on Scotland's calendar (season.json countryCalendars `cups`). Each season's entry is made by rule from the game's own Scottish clubs (every club with eleven men and a ground), never from the real entry lists (docs/data/scottishcup_*.csv are reference, D17). AI clubs only while the player stays in England. RP-06: the 1965-66 edition: two preliminary rounds, first round, second round, quarter-finals, semi-finals and final (Rangers 0-0 Celtic, replay Rangers 1-0 Celtic). Wikipedia prints no third round; londonhearts.com labels the quarter-finals R3.",
     "ties": [
       {
         "from": "1946-47",
@@ -551,6 +573,467 @@
         ],
         "confidence": "medium",
         "notes": "C2-03: what the game does today: 2 points a win, 1 a draw; equal points by goal average (decided by the League in November 1888), then goals scored, then name. The era's league.tieBreak may switch goal average to goal difference."
+      }
+    ]
+  },
+  {
+    "id": "football-league-fourth",
+    "name": "Football League Fourth Division",
+    "longName": "The Football League, Fourth Division",
+    "type": "LEAGUE",
+    "country": "england",
+    "authority": "football-league",
+    "level": 4,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+    ],
+    "reElectionPlaces": 4,
+    "reElectionFrom": 1958,
+    "annualMeetingAfterDays": 7,
+    "annualMeetingConfidence": "placeholder",
+    "notes": "PM 2026-12-05 for R-808: formed 1958-59 when the regional Third Divisions were merged into national Third and Fourth Divisions (24 clubs each); the bottom four applied for re-election, the top four were promoted (Wikipedia Football League Fourth Division). C2-18a (D68): moved from staging into core with the 1965-66 pack; level 4 of england-fl from 1958-59 (pyramids.json), the top four promoted, the bottom four seek re-election (C2-09).",
+    "family": "football-league",
+    "table": [
+      {
+        "from": "1958-59",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "eraKey": "league.tieBreak",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: 2 points a win, 1 a draw, goal average on equal points (as the other divisions; the era's league.tieBreak may switch to goal difference)."
+      }
+    ]
+  },
+  {
+    "id": "football-league-cup",
+    "name": "League Cup",
+    "longName": "The Football League Cup",
+    "type": "CUP",
+    "country": "england",
+    "authority": "football-league",
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "notes": "Founded 1960-61; entry optional for League clubs until it was made compulsory after Everton's 1970-71 non-entry (RP-18). C2-18a (D68): moved into core with the 1965-66 pack. `openFrom` 1965: the game opens an edition only from 1965-66, the first season whose format is in the data (the 1960-61 to 1964-65 formats are not staged; placeholder, D30). 1965-66: 83 of 92 League clubs entered (nine First Division clubs stayed out), the Third Division's 11th-24th of 1964-65 and the whole Fourth Division in round 1, the rest a bye to round 2; single matches with replays, two-legged semi-finals and a two-legged final (formats_C2-18R, rules_RP-18).",
+    "ties": [
+      {
+        "from": "1960-61",
+        "tie": [
+          "REPLAY:SWAP",
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/EFL_Cup#History"
+        ],
+        "confidence": "placeholder",
+        "notes": "Rounds before the semi-finals: one match, a draw replayed at the other ground with extra time, then neutral replays."
+      },
+      {
+        "from": "1960-61",
+        "rounds": "SF",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two-legged semi-finals decided on aggregate; level: a replay (venue placeholder: neutral)."
+      },
+      {
+        "from": "1960-61",
+        "until": "1965-66",
+        "rounds": "F",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_Football_League_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "The final was two-legged, home and away, up to 1966 (West Bromwich Albion 5-3 West Ham United on aggregate in 1965-66). Level on aggregate: a replay (placeholder)."
+      },
+      {
+        "from": "1966-67",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final",
+          "https://en.wikipedia.org/wiki/1977_Football_League_Cup_Final"
+        ],
+        "confidence": "medium",
+        "notes": "One final at Wembley from 1967; a draw after extra time replayed on neutral grounds (1977: two replays)."
+      }
+    ],
+    "openFrom": 1965,
+    "format": [
+      {
+        "from": "1965-66",
+        "entry": {
+          "optIn": true,
+          "pyramid": "england-fl",
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "notes": "Football League clubs only; a club may decline (nine did in 1965-66)."
+        },
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: entry by the qualification record (closed: the four divisions' last tables) and the structure (byes by level)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1965-66",
+        "kind": "knockout",
+        "rounds": "1-5",
+        "legs": 1,
+        "draw": "open",
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Rounds 1 to 5: single matches, replays where needed (the ties block)."
+      },
+      {
+        "from": "1965-66",
+        "until": "1965-66",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 2,
+        "draw": "open",
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two-legged semi-finals and a two-legged final (the last two-legged final)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1965-66",
+        "pyramid": "england-fl",
+        "stages": [
+          {
+            "rounds": "1-F",
+            "draw": "open",
+            "notes": "draw rule not printed (formats_C2-18R gap); open draw placeholder"
+          }
+        ],
+        "exemptRound": [
+          {
+            "level": 1,
+            "round": "2",
+            "notes": "First Division entrants: a bye to round 2"
+          },
+          {
+            "level": 2,
+            "round": "2",
+            "notes": "Second Division clubs: a bye to round 2"
+          }
+        ],
+        "optIn": {
+          "levels": [
+            1
+          ],
+          "decline": 9,
+          "notes": "1965-66: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Nottingham Forest, Sheffield Wednesday, Tottenham Hotspur and Wolverhampton Wanderers stayed out (RP-18); the game lets the nine First Division AI clubs of highest stature decline (placeholder, D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-18a: byes by level; the Third Division's first ten of last season also get the bye (qualification.json edge round 2); 38 clubs in round 1 in 1965-66."
+      }
+    ]
+  },
+  {
+    "id": "fa-charity-shield",
+    "name": "FA Charity Shield",
+    "longName": "The Football Association Charity Shield",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield",
+      "https://en.wikipedia.org/wiki/FA_Community_Shield"
+    ],
+    "notes": "RP-16a: one-match season opener between the League champions and the FA Cup winners; the 1965 edition (Manchester United 2-2 Liverpool) was a shared shield. C2-18a (D68): moved into core with the 1965-66 pack; `openFrom` 1965: the game opens an edition only from 1965-66 (the earlier shields, from 1908, are not staged; placeholder, D30).",
+    "authority": "football-association",
+    "openFrom": 1965,
+    "stages": [
+      {
+        "from": "1965-66",
+        "kind": "knockout",
+        "rounds": "F",
+        "legs": 1,
+        "draw": "open",
+        "venue": "home",
+        "tie": [
+          "SHARED"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "confidence": "medium",
+        "notes": "One match, 90 minutes, no extra time; a draw shares the shield (1965: 2-2 at Old Trafford, the champions' ground). A general share rule is not printed (single source)."
+      }
+    ],
+    "ties": [
+      {
+        "from": "1965-66",
+        "tie": [
+          "SHARED"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18a: drawn = shared (each side holds the shield six months)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1965-66",
+        "stages": [
+          {
+            "rounds": "F",
+            "draw": "open"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965_FA_Charity_Shield"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-18a: two clubs, one match; who plays is the qualification record (closed)."
+      }
+    ]
+  },
+  {
+    "id": "scottish-league-second",
+    "name": "Scottish League Second Division",
+    "longName": "The Scottish Football League, Second Division",
+    "type": "LEAGUE",
+    "country": "scotland",
+    "authority": "scottish-football-league",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
+      "https://www.rsssf.org/tabless/scot66.html"
+    ],
+    "notes": "RP-06: the Scottish League's second tier in 1965-66: 19 clubs, 36 games each (home and away), 2 points a win; Ayr United and Airdrieonians promoted as printed. The First Division stays `scottish-league`. C2-18b (D68): moved from staging into core with the 1965-66 pack; level 2 of scotland-sl from 1965-66 (pyramids.json): its top two up, the First Division's bottom two down. The earlier second tiers (Division Two 1893-1915 and 1921-39, the B Division 1946-55) are not in the data yet.",
+    "table": [
+      {
+        "from": "1965-66",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE",
+          "GOALS_SCORED"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two",
+          "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18b: as the First Division (2-1-0, goal average, then goals scored; placeholder, D30)."
+      }
+    ]
+  },
+  {
+    "id": "scottish-league-cup",
+    "name": "Scottish League Cup",
+    "longName": "The Scottish League Cup",
+    "type": "CUP",
+    "country": "scotland",
+    "authority": "scottish-football-league",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+      "https://en.wikipedia.org/wiki/Scottish_League_Cup"
+    ],
+    "notes": "RP-06: the 1965-66 edition has nine group sections (eight of four clubs, home and away, plus one of five clubs with four matches each), a supplementary round (Ayr United v Third Lanark, two legs), two-legged quarter-finals, single-match semi-finals (one replay) and a final at Hampden Park (Celtic 2-1 Rangers, 23 October 1965). C2-12 group-stage design reads these sections. C2-18b (D68): moved from staging into core with the 1965-66 pack. `openFrom` 1965: the game opens an edition only from 1965-66, the first season whose format is in the data (the cup began in 1946-47; earlier formats are not staged, placeholder, D30). Every Scottish League club enters (qualification.json, closed); sections are filled by level (the First Division's clubs first), the nine section winners go on, two of them meeting in a two-legged supplementary round for the eighth quarter-final place (C2-12). How many advanced per section is not printed (formats_C2-18R gap): one, as the real results show.",
+    "openFrom": 1965,
+    "ties": [
+      {
+        "from": "1965-66",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "Semi-finals and final: one match on a neutral ground; a draw after extra time is replayed (1965-66: Celtic 2-2 Hibernian after extra time, replay Celtic 4-0). The replay rule is not printed."
+      },
+      {
+        "from": "1965-66",
+        "rounds": "1",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "The supplementary round: two legs on aggregate (1965-66: Ayr United 3-1 Third Lanark). Level on aggregate: a replay (placeholder)."
+      },
+      {
+        "from": "1965-66",
+        "rounds": "QF",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two-legged quarter-finals on aggregate (15 and 22 September 1965). Level on aggregate: a replay (placeholder)."
+      }
+    ],
+    "format": [
+      {
+        "from": "1965-66",
+        "entry": {
+          "pyramid": "scotland-sl",
+          "levels": [
+            1,
+            2
+          ],
+          "notes": "Scottish League clubs only, all of them (37 in 1965-66)."
+        },
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "C2-18b: entry by the qualification record (closed: both divisions)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1965-66",
+        "kind": "groups",
+        "rounds": "G",
+        "groups": 9,
+        "groupSize": 4,
+        "legs": 2,
+        "qualify": 1,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "draw": "level",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Nine sections, 14 August to 4 September 1965: eight of four clubs home and away, one of five playing each other once (four matches each). Sections 1-4 held sixteen First Division clubs; points and table order are not printed (placeholder: 2-1-0, goal average)."
+      },
+      {
+        "from": "1965-66",
+        "kind": "knockout",
+        "rounds": "1-QF",
+        "legs": 2,
+        "draw": "open",
+        "venue": "home",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "The supplementary round and the quarter-finals: two legs."
+      },
+      {
+        "from": "1965-66",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 1,
+        "draw": "open",
+        "venue": "neutral",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "One-match semi-finals (Ibrox, Hampden Park) and the final at Hampden Park (Celtic 2-1 Rangers, 23 October 1965, 107,609)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1965-66",
+        "pyramid": "scotland-sl",
+        "stages": [
+          {
+            "rounds": "G",
+            "kind": "groups",
+            "draw": "level",
+            "groupSize": 4,
+            "legs": 2,
+            "maxMatches": 6,
+            "qualify": 1,
+            "points": [
+              2,
+              1,
+              0
+            ],
+            "order": [
+              "POINTS",
+              "GOAL_AVERAGE"
+            ],
+            "then": "QF",
+            "notes": "sections of four by level (a fifth club makes a section of five playing one leg); the winners go to the quarter-finals, the extra winners through the supplementary round"
+          },
+          {
+            "rounds": "1-F",
+            "draw": "open",
+            "notes": "draw rule not printed (formats_C2-18R gap); open draw placeholder"
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-18b: the C2-12 groups stage with the 1965-66 shape; who drew which section is not printed."
       }
     ]
   }

@@ -85217,5 +85217,3178 @@
       "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942"
     ],
     "notes": "R-868: Lima regional league champion 1941, invited to the 1942 Primera Division (10 clubs) and relegated; promotion playoff loser in 1945."
+  },
+  {
+    "id": "estrella-guayaquil",
+    "name": "Estrella",
+    "fullName": "Estrella (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945"
+    ],
+    "notes": "R-871: printed \"Estrella\" in the 1943 and 1945 Guayaquil amateur championships (1943 fifth, 1945 tenth and relegated to Serie B). Page prints no link: not merged with any other club."
+  },
+  {
+    "id": "california-guayaquil",
+    "name": "California",
+    "fullName": "California (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945",
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1943"
+    ],
+    "notes": "R-871: printed \"California\"; promoted to the first division after 1943, ninth in 1945 and relegated to Serie B. The page prints a Guayaquil flag, no link."
+  },
+  {
+    "id": "huancavilca-guayaquil",
+    "name": "Huancavilca",
+    "fullName": "Huancavilca (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1945"
+    ],
+    "notes": "R-871: printed \"Huancavilca\", eleventh in the 1945 Guayaquil amateur championship, relegated to Serie B. The page prints a Guayaquil flag, no link."
+  },
+  {
+    "id": "atletico-ilimani-la-paz",
+    "name": "Atletico Ilimani",
+    "fullName": "Atletico Ilimani (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"Atletico Ilimani\", second in Serie A of the 1941 La Paz league. Not merged with any other club."
+  },
+  {
+    "id": "san-carlos-la-paz",
+    "name": "San Carlos",
+    "fullName": "San Carlos (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"San Carlos\", last of Serie A in the 1941 La Paz league. Not merged with San Calixto or any other club."
+  },
+  {
+    "id": "san-jose-la-paz",
+    "name": "San Jose",
+    "fullName": "San Jose (La Paz)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"San Jose\", second in Serie B of the 1941 La Paz league. Not merged with club-san-jose-oruro (Oruro)."
+  },
+  {
+    "id": "liceo-la-paz",
+    "name": "Liceo La Paz",
+    "fullName": "Liceo La Paz",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol41.html"
+    ],
+    "notes": "R-871: printed \"Liceo La Paz\", last of Serie B in the 1941 La Paz league."
+  },
+  {
+    "id": "iberia-santiago",
+    "name": "Iberia",
+    "fullName": "Iberia",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile46.html"
+    ],
+    "notes": "R-872: Primera Division club 1946-1950 (RSSSF prints only the name; city and founding not read). Not merged with iberico-balompie-santiago (a 1920 club) on name similarity."
+  },
+  {
+    "id": "tampico-mexico",
+    "name": "Tampico",
+    "fullName": "Tampico",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex46.html"
+    ],
+    "notes": "R-872: Liga Mayor club 1945-46 and 1946-47 (RSSSF prints the name without a city; Tampico is the name, nothing else read)."
+  },
+  {
+    "id": "san-sebastian-leon-mexico",
+    "name": "San Sebastian",
+    "fullName": "San Sebastian (Leon)",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex46.html"
+    ],
+    "notes": "R-872: Liga Mayor club 1945-46 and 1946-47, RSSSF prints [Leon] after the name. Not merged with club-ciclista-san-sebastian or san-sebastian-recreation-club."
+  },
+  {
+    "id": "monterrey-mexico-1945",
+    "name": "Monterrey",
+    "fullName": "Monterrey",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex46.html"
+    ],
+    "notes": "R-872: Liga Mayor club 1945-46 (last, 14 points); RSSSF says it dissolved before the next season. Probable pair with cf-monterrey (founded 1945), not merged on name alone."
+  },
+  {
+    "id": "sao-bento-sao-caetano-do-sul",
+    "name": "Sao Bento (SCS)",
+    "fullName": "Sao Bento (Sao Caetano do Sul)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1954.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1954"
+    ],
+    "notes": "R-874: Paulista first division 1954 and 1955; the RSSSF tables print 'Sao Bento (SCS)' (1955 table 'Sao Bento (SC)'), the pt Wikipedia 1954 page lists it as from Sao Caetano do Sul. Not merged with associacao-atletica-sao-bento-sao-paulo on name alone (the pt 1955 page links 'Associacao Atletica Sao Bento')."
+  },
+  {
+    "id": "deportivo-barranquilla",
+    "name": "Deportivo Barranquilla",
+    "fullName": "Deportivo Barranquilla",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1949"
+    ],
+    "notes": "R-876: printed \"Barranquilla\" and \"Deportivo Barranquilla\" in the 1949 Colombian Primera Division, which it left before the end of the season (withdrew). Page prints no link: not merged with barranquilla-futbol-club (a 2005 club) or junior-barranquilla on name similarity."
+  },
+  {
+    "id": "huracan-medellin",
+    "name": "Huracan de Medellin",
+    "fullName": "Huracan de Medellin",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+    ],
+    "notes": "R-876: printed \"Huracan\" in the 1949 table and rows and \"Huracan de Medellin\" on first mention in the 1950 round list (14th in 1949 and 1950 per the tables). Staged as one club for both seasons (same league, same page family); not merged with club-atletico-huracan (Argentina)."
+  },
+  {
+    "id": "sporting-colombia",
+    "name": "Sporting",
+    "fullName": "Sporting",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1950"
+    ],
+    "notes": "R-876: printed \"Sporting\" only (11th of 16, 1950 Colombian Primera Division); city not printed on the page. Not merged with any other Sporting."
+  },
+  {
+    "id": "union-maestranza-viacha",
+    "name": "Union Maestranza de Viacha",
+    "fullName": "Union Maestranza de Viacha",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-876: La Paz championship runner-up 1948 (RSSSF prints \"Union Maestranza de Viacha\", es Wikipedia \"Union Maestranza\"); nothing else read. Not merged with huracan-viacha or any La Paz club."
+  },
+  {
+    "id": "asuncion-fbc",
+    "name": "Asunción FBC",
+    "fullName": "Asunción FBC",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-875: printed \"Asunción FBC\" in the 1949 Paraguayan first-division table (relegated). Founding date and ground not printed. Not merged with any other Asunción club on name alone."
+  },
+  {
+    "id": "association-chorrillos-lima",
+    "name": "Association Chorrillos",
+    "fullName": "Association Chorrillos",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1952"
+    ],
+    "notes": "R-878: printed \"Association Chorrillos\" in the 1952 Peruvian Primera Division (last, relegated to the Segunda Division 1953; promoted from the Segunda 1951). Founding date and ground not printed. Not merged with alianza-chorrillos-lima or escuela-militar-de-chorrillos-lima on name alone."
+  },
+  {
+    "id": "carlos-concha-lima",
+    "name": "Carlos Concha",
+    "fullName": "Carlos Concha",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1954"
+    ],
+    "notes": "R-878: printed \"Carlos Concha\" in the 1954 Peruvian Primera Division (last, relegated to the Segunda Division 1955). Founding date, city and ground not printed."
+  },
+  {
+    "id": "la-piedad-mexico",
+    "name": "La Piedad",
+    "fullName": "La Piedad",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex53.html"
+    ],
+    "notes": "R-880: printed \"La Piedad\" in the 1952-53 Mexican Liga Mayor (last, 14 points, relegated; the page prints no city). Founding date and ground not printed."
+  },
+  {
+    "id": "zamora-fc-mexico",
+    "name": "Zamora",
+    "fullName": "Zamora",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex55.html"
+    ],
+    "notes": "R-880: printed \"Zamora\" in the 1955 promotion tournament (second division club promoted; 4 points). Founding date, city and ground not printed."
+  },
+  {
+    "id": "cuautla-mexico",
+    "name": "Cuautla",
+    "fullName": "Cuautla",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex55.html"
+    ],
+    "notes": "R-880: printed \"Cuautla\" in the 1955 promotion tournament (second division club promoted; 4 points). Founding date, city and ground not printed."
+  },
+  {
+    "id": "general-genes-paraguay",
+    "name": "General Genes",
+    "fullName": "General Genes",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html"
+    ],
+    "notes": "R-880: printed \"General Genes\" in the 1953 Paraguayan Primera Division (last on 11 points, printed \"Relegated\"). City, founding date and ground not printed. Not merged with other General clubs on name alone."
+  },
+  {
+    "id": "nacional-atletico-clube-sao-paulo",
+    "name": "Nacional",
+    "fullName": "Nacional Atlético Clube (São Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1959.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1959"
+    ],
+    "notes": "R-882: printed \"Nacional\" (Nacional-SP) in the 1959 Campeonato Paulista (19th, relegated); the pt Wikipedia 1959 participants link it to Nacional Atlético Clube (São Paulo). Founding date and ground not printed. Not merged with any other Nacional on name alone."
+  },
+  {
+    "id": "corinthians-presidente-prudente",
+    "name": "Corinthians (PP)",
+    "fullName": "Esporte Clube Corinthians (Presidente Prudente)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1960.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1960"
+    ],
+    "notes": "R-882: printed \"Corinthians (PP)\" in the 1960 Campeonato Paulista (17th, relegated after the Rebolo play-off); the pt Wikipedia 1960 participants list \"Corinthians de Presidente Prudente\" (Presidente Prudente) linked to Esporte Clube Corinthians. Founding date and ground not printed. Not merged with sport-club-corinthians-paulista or corinthians-sbc-sao-paulo."
+  },
+  {
+    "id": "san-luis-quillota",
+    "name": "San Luis",
+    "fullName": "San Luis (Quillota)",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile56.html",
+      "https://www.rsssf.org/tablesc/chile57.html"
+    ],
+    "notes": "R-882: printed \"San Luis\" with location Quillota in the Chilean Primera Division 1956 (12th) and 1957 (14th, 13 points deducted for an ineligible player, relegated). Founding date and ground not printed."
+  },
+  {
+    "id": "sporting-barranquilla",
+    "name": "Sporting (Barranquilla)",
+    "fullName": "Sporting (Barranquilla)",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1951"
+    ],
+    "notes": "R-881: printed \"Sporting (Barranquilla)\" in the 1951 Colombian Primera Division. Not merged with sporting-colombia (printed only \"Sporting\" in 1950, 1952, 1953) on name similarity; likely the same club, left for review."
+  },
+  {
+    "id": "deportivo-manizales",
+    "name": "Deportivo Manizales",
+    "fullName": "Deportivo Manizales",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1952"
+    ],
+    "notes": "R-881: printed \"Deportivo Manizales\" in 1952 (15th-club year, 12th). Not merged with once-deportivo-de-manizales or deportes-caldas-manizales on name similarity."
+  },
+  {
+    "id": "atletico-manizales",
+    "name": "Atletico Manizales",
+    "fullName": "Atletico Manizales",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1954"
+    ],
+    "notes": "R-881: printed \"Atletico Manizales\" in 1954 (4th). Not merged with deportivo-manizales, once-deportivo-de-manizales or deportes-caldas-manizales on name similarity."
+  },
+  {
+    "id": "rio-guayas-guayaquil",
+    "name": "Rio Guayas",
+    "fullName": "Rio Guayas",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+    ],
+    "notes": "R-881: Rio Guayas, champions of the 1951 Guayaquil professional championship; withdrew from the next tournament."
+  },
+  {
+    "id": "everest-guayaquil",
+    "name": "Everest",
+    "fullName": "Everest",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+    ],
+    "notes": "R-881: Everest (Guayaquil), 1951-1954 Campeonato de Futbol del Guayas."
+  },
+  {
+    "id": "reed-club-guayaquil",
+    "name": "Reed Club",
+    "fullName": "Reed Club",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1951"
+    ],
+    "notes": "R-881: Reed Club (Guayaquil), 1951 Campeonato de Futbol del Guayas; withdrew from the next tournament."
+  },
+  {
+    "id": "chacarita-guayaquil",
+    "name": "Chacarita",
+    "fullName": "Chacarita",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1953"
+    ],
+    "notes": "R-881: Chacarita, 1953 Campeonato de Futbol del Guayas, relegated to Serie B. Not merged with chacaritas-futbol-club (a later club) on name similarity."
+  },
+  {
+    "id": "ferroviarios-guayaquil",
+    "name": "Ferroviarios",
+    "fullName": "Ferroviarios",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954"
+    ],
+    "notes": "R-881: Ferroviarios, 1954 Campeonato de Futbol del Guayas; kept its place after a promotion play-off against Panama (6-1 on aggregate)."
+  },
+  {
+    "id": "deportivo-vasco-caracas",
+    "name": "Deportivo Vasco",
+    "fullName": "Deportivo Vasco",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-881: Deportivo Vasco, Venezuelan champion 1954 (amateur era); city not printed on the page, id suffix is a label."
+  },
+  {
+    "id": "porvenir-miraflores-lima",
+    "name": "Porvenir Miraflores",
+    "fullName": "Porvenir Miraflores",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1957"
+    ],
+    "notes": "R-885: printed \"Porvenir Miraflores\" in the 1957 Peruvian Primera Division (10th in the first stage, last in the relegation liguilla, relegated to the Segunda Division 1958); promoted from the Segunda Division 1956 per the page. Founding date, city and ground not printed on the page; the Lima district of Miraflores is the name's place only. Not merged with miraflores-sporting-lima or club-el-porvenir on name alone."
+  },
+  {
+    "id": "mariscal-castilla",
+    "name": "Mariscal Castilla",
+    "fullName": "Mariscal Castilla",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1958",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960"
+    ],
+    "notes": "R-885: printed \"Mariscal Castilla\" (grid code CMC) in the Peruvian Primera Division 1958 (5th in the first stage), 1959 (8th in the first stage) and 1960 (last, relegated to the Segunda Division 1961). Founding date, city and ground not printed. Not merged with mariscal-sucre-fc."
+  },
+  {
+    "id": "union-america-lima",
+    "name": "Union America",
+    "fullName": "Union America",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959"
+    ],
+    "notes": "R-885: printed \"Union America\" in the 1959 Peruvian Primera Division (10th in the first stage, last in the relegation liguilla, relegated to the Segunda Division 1960); the page says it was promoted from the Segunda Division 1958. City and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Not merged with any other Union club on name alone."
+  },
+  {
+    "id": "monterrey-mexico-1956",
+    "name": "Monterrey",
+    "fullName": "Monterrey",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex57.html"
+    ],
+    "notes": "R-886: printed \"Monterrey\" in the 1956-57 Liga Mayor (last, 15 points, relegated; promoted in 1955-56 per the 1955-56 page; the page prints no city) and promoted again in 1959-60. Probable pair with cf-monterrey (founded 1945) and not with monterrey-mexico-1945 (RSSSF says that club dissolved before 1946-47); not merged on name alone. Founding date and ground not printed."
+  },
+  {
+    "id": "atletico-tembetary-paraguay",
+    "name": "Tembetary",
+    "fullName": "Atletico Tembetary",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://www.rsssf.org/tablesp/para60.html"
+    ],
+    "notes": "R-886: printed \"Atletico Tembetary\" as 1959 Segunda Division champion (promoted) and \"Tembetary\" in the 1960 Primera Division (7th, 23 points). City, founding date and ground not printed."
+  },
+  {
+    "id": "associacao-esportiva-guaratingueta",
+    "name": "Esportiva",
+    "fullName": "Associação Esportiva Guaratinguetá",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1961.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1961"
+    ],
+    "notes": "R-887: printed \"Esportiva\" in the 1961 Campeonato Paulista (10th); the pt Wikipedia 1961 page links the table entry to Associação Esportiva Guaratinguetá (city Guaratinguetá). Founding date and ground not printed. Not merged with guaratingueta-futebol or any other club on name alone."
+  },
+  {
+    "id": "associacao-prudentina-de-esportes-atleticos",
+    "name": "Prudentina",
+    "fullName": "Associação Prudentina de Esportes Atléticos",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1962.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1962"
+    ],
+    "notes": "R-887: printed \"Prudentina\" in the 1962 Campeonato Paulista (14th); the pt Wikipedia 1962 page links it to Associação Prudentina de Esportes Atléticos (no city printed there). Founding date and ground not printed. Not merged with corinthians-presidente-prudente on name alone."
+  },
+  {
+    "id": "libertad-barranquilla",
+    "name": "Libertad de Barranquilla",
+    "fullName": "Libertad de Barranquilla",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1956"
+    ],
+    "notes": "R-888: printed \"Libertad de Barranquilla\" (debut in the 1956 Colombian Primera Division). Founding date and ground not printed. Not merged with junior-barranquilla, deportivo-barranquilla or sporting-barranquilla."
+  },
+  {
+    "id": "banco-obrero-caracas",
+    "name": "Banco Obrero",
+    "fullName": "Banco Obrero",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-888: Venezuelan champion 1956 and third place 1957 (Anexo: Historial de la Primera Division de Venezuela). Founding date and ground not printed; the city Caracas is not printed in that row (the id carries it as the capital's league, not a sourced fact)."
+  },
+  {
+    "id": "deportivo-portugues-venezuela",
+    "name": "Deportivo Portugues",
+    "fullName": "Deportivo Portugues",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-888: Venezuelan champion 1958 and 1960, runner-up 1959 (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed."
+  },
+  {
+    "id": "municipal-la-paz",
+    "name": "Municipal",
+    "fullName": "Municipal",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-888: runner-up of the Campeonato Profesional Paceno 1956 and 1957, champion 1958 and 1960 (es Wikipedia, Competiciones oficiales del futbol paceno). Founding date and ground not printed. Not merged with any other La Paz club on name alone."
+  },
+  {
+    "id": "kdt-nacional-lima",
+    "name": "KDT Nacional",
+    "fullName": "KDT Nacional",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1962"
+    ],
+    "notes": "R-889: printed \"KDT Nacional\" in the Peruvian Primera Division 1962 (8th), 1963 (7th) and 1964 (last in the first stage and in the relegation liguilla, relegated to the Segunda Division 1965). Founding date, city and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Not merged with deportivo-nacional-lima on name alone."
+  },
+  {
+    "id": "defensor-arica-lima",
+    "name": "Defensor Arica",
+    "fullName": "Defensor Arica",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1965"
+    ],
+    "notes": "R-889: printed \"Defensor Arica\" in the Peruvian Primera Division 1965 (5th in the first stage, 3rd in the title liguilla); the page says it was promoted as first of the Segunda Division 1964. City and ground not printed (the -lima suffix is the id convention of the Peruvian clubs, not a printed place). Printed separately from \"Defensor Lima\" in the same 1965 table, so not merged with defensor-lima."
+  },
+  {
+    "id": "green-cross-temuco",
+    "name": "Green Cross-Temuco",
+    "fullName": "Green Cross-Temuco",
+    "country": "chile",
+    "origin": "merger",
+    "founded": 1965,
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile65.html"
+    ],
+    "notes": "R-889: RSSSF chile65 prints \"Green Cross-Temuco\" (Temuco) in the 1965 table (6th, 35 points), with the note that Green Cross and Deportes Temuco (Second Division) merged into Green Cross-Temuco on February 22, 1965; the round lists of the same page print \"Green Cross\". Staged as the merged club under its own id; the earlier green-cross-santiago and deportes-temuco ids are untouched and not merged on name alone."
+  },
+  {
+    "id": "esporte-clube-sao-bento",
+    "name": "Sao Bento (SP)",
+    "fullName": "Esporte Clube São Bento",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1963.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1964",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1965"
+    ],
+    "notes": "R-890: printed \"Sao Bento-SP\" in the Paulista first division 1963 (4th), 1964 (9th) and 1965 (6th); the pt Wikipedia 1964 and 1965 pages link it to Esporte Clube Sao Bento (no city printed there). Founding date and ground not printed. Not merged with associacao-atletica-sao-bento-sao-paulo (1914 APEA club) or sao-bento-sao-caetano-do-sul on name alone."
+  },
+  {
+    "id": "nacional-guadalajara",
+    "name": "Nacional",
+    "fullName": "Nacional (Guadalajara)",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex61.html",
+      "https://www.rsssf.org/tablesm/mex62.html"
+    ],
+    "notes": "R-890: printed \"Nacional [Guadalajara]\" in the Liga Mayor 1961-62 (10th, 23 points); the 1960-61 page prints it as the club promoted from the second level (Guadalajara). Some 1961-62 home matches are printed as played in Estadio Jalisco or Parque Felipe Martinez Sandoval. Founding date not printed. Not merged with any other Mexican club on name alone."
+  },
+  {
+    "id": "liga-deportiva-estudiantil-guayaquil",
+    "name": "LDU (Guayaquil)",
+    "fullName": "Liga Deportiva Estudiantil (Guayaquil)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958"
+    ],
+    "notes": "R-891: printed \"LDU\" / \"LDU(G)\" in the Guayas championship 1958-60; the 1958 Equipos table links it to \"Liga Deportiva Estudiantil\", city Guayaquil (the 1959 and 1960 pages also spell it \"Liga Deportiva Universitaria de Guayaquil\"). Not merged with ldu-guayaquil (a 1923 amateur club printed only as \"LDU\", no link) or ldu-quito."
+  },
+  {
+    "id": "aduana-guayaquil",
+    "name": "Aduana",
+    "fullName": "Asociacion Deportiva Aduana",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1960"
+    ],
+    "notes": "R-891: printed \"Aduana\" (Asociacion Deportiva Aduana, Guayaquil) in the 1960 Guayas championship; last in the first stage, relegated to the Serie B. The Fecha 1 line \"Autoridad Portiaria 0-1 Everest\" may be this club (it is the only side missing from that fecha) but the page does not say so; not credited."
+  },
+  {
+    "id": "espana-quito",
+    "name": "Espana (Quito)",
+    "fullName": "Sociedad Deportiva Espana",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1960"
+    ],
+    "notes": "R-891: printed \"Sociedad Deportiva Espana\" (Quito), runner-up of the AFNA professional championship 1958 and 1959, 3rd of the Copa Interandina 1960; played the national championship 1960. Not merged with any other Espana club."
+  },
+  {
+    "id": "banco-agricola-y-pecuario-venezuela",
+    "name": "Banco Agricola y Pecuario",
+    "fullName": "Banco Agricola y Pecuario",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-892: Venezuelan runner-up 1961 (Anexo: Historial de la Primera Division de Venezuela); its player Antonio Ravelo was top scorer that year. Founding date, city and ground not printed. Not merged with banco-obrero-caracas."
+  },
+  {
+    "id": "tiquire-flores",
+    "name": "Tiquire Flores",
+    "fullName": "Tiquire Flores",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-892: Venezuelan Primera Division third place 1963, runner-up 1964, third place 1965 (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed."
+  },
+  {
+    "id": "lara-fc-venezuela",
+    "name": "Lara F.C.",
+    "fullName": "Lara F.C.",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-892: Venezuelan champion 1965, its first title, coach Gaetano Pinton (Anexo: Historial de la Primera Division de Venezuela). Founding date, city and ground not printed. Not merged with deportivo-lara (a club founded in 2009) on name similarity."
+  },
+  {
+    "id": "ciudad-madero-mexico",
+    "name": "Ciudad Madero",
+    "fullName": "Club de Futbol Ciudad Madero",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex64.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1963-64"
+    ],
+    "notes": "R-894: second-level club in the 1963-64 promotion tournament (3 points, lost the 7 Feb 1964 playoff for second place to Veracruz on penalties after 0-0); RSSSF mex65 prints it as promoted from the second level after 1964-65. es Wikipedia links it to Club de Futbol Ciudad Madero. Founding date and ground not printed. Not merged with madero-rangers or any other club on name alone."
+  },
+  {
+    "id": "poza-rica-mexico",
+    "name": "Poza Rica",
+    "fullName": "Club Deportivo Poza Rica",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex64.html",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_M%C3%A9xico_1963-64"
+    ],
+    "notes": "R-894: second-level club in the 1963-64 promotion tournament (2 points, remained at the second level); es Wikipedia links it to Club Deportivo Poza Rica. Founding date and ground not printed."
+  },
+  {
+    "id": "politecnico-ecuador",
+    "name": "Politécnico",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+    ],
+    "notes": "R-893: printed \"Politécnico\", 3rd of the Copa Interandina 1963 (Pichincha association) and champion of the Copa Interandina 1964; played the national championship 1963 (group 1, final quadrangular) and 1964. City not printed on the pages read. Not merged with any other club."
+  },
+  {
+    "id": "estibadores-navales-ecuador",
+    "name": "Estibadores Navales",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+    ],
+    "notes": "R-893: printed \"Estibadores Navales\", champion of the Copa Manabí 1963; played the national championship 1963 (group 1). Not merged with any other club."
+  },
+  {
+    "id": "river-plate-m-ecuador",
+    "name": "River Plate (M)",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963"
+    ],
+    "notes": "R-893: printed \"River Plate (M)\", runner-up of the Copa Manabí 1963; played the national championship 1963 (group 2, last). Not merged with any other River Plate club."
+  },
+  {
+    "id": "america-de-manta-ecuador",
+    "name": "América de Manta",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+    ],
+    "notes": "R-893: printed \"América de Manta\", champion of the Copa Manabí 1964; played the national championship 1964 (4th in the first stage; top scorer Jorge Valencia, 8). Not merged with Manta FC or Manta Sport."
+  },
+  {
+    "id": "america-de-ambato-ecuador",
+    "name": "América de Ambato",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+    ],
+    "notes": "R-893: printed \"América de Ambato\", runner-up of the Copa Tungurahua 1964; played the national championship 1964 (last). Not merged with any other club."
+  },
+  {
+    "id": "juventud-italiana-ecuador",
+    "name": "Juventud Italiana",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964"
+    ],
+    "notes": "R-893: printed \"Juventud Italiana\", runner-up of the Copa Manabí 1964; played the national championship 1964 (5th in the first stage). Not merged with any other club."
+  },
+  {
+    "id": "san-lorenzo-paraguay",
+    "name": "San Lorenzo",
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/para61.html"
+    ],
+    "notes": "R-893: printed \"San Lorenzo\" in the Paraguayan Primera Division 1961 (8th) and 1962 (8th); RSSSF prints no city. Not merged with Sportivo San Lorenzo (R-247) or San Lorenzo de Almagro on the name alone."
+  },
+  {
+    "id": "melgar-1966-peru",
+    "name": "Melgar",
+    "fullName": "Melgar",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ],
+    "notes": "R-895: printed \"Melgar\" in the 1966 Peruvian Primera Division (8th, relegated to the Copa Peru 1967), one of four invited provincial clubs. The page prints no city or founding date; not merged with foot-ball-club-melgar (Arequipa) on name alone: review whether it is the same club."
+  },
+  {
+    "id": "alfonso-ugarte-peru",
+    "name": "Alfonso Ugarte",
+    "fullName": "Alfonso Ugarte",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ],
+    "notes": "R-895: printed \"Alfonso Ugarte\" in the 1966 Peruvian Primera Division (12th, relegated to the Copa Peru 1967), an invited provincial club. City and founding date not printed on the page read; no existing record to match."
+  },
+  {
+    "id": "octavio-espinosa-peru",
+    "name": "Octavio Espinosa",
+    "fullName": "Octavio Espinosa",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1966"
+    ],
+    "notes": "R-895: printed \"Octavio Espinosa\" in the 1966 Peruvian Primera Division (13th, relegated to the Copa Peru 1967), an invited provincial club. City and founding date not printed on the page read; no existing record to match."
+  },
+  {
+    "id": "nuevo-leon-mexico",
+    "name": "Nuevo Leon",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex66.html",
+      "https://www.rsssf.org/tablesm/mex67.html"
+    ],
+    "notes": "R-897: printed \"Nuevo Leon\" (city bracket Monterrey in the 1966-67 table); promoted to the Liga Mayor after 1965-66 (RSSSF mex66 prints Nuevo Leon promoted) and 6th in 1966-67. Not merged with monterrey-mexico-1956 (a separate club in the same table). Founding date and ground not printed."
+  },
+  {
+    "id": "deportivo-sima-peru",
+    "name": "Deportivo SIMA",
+    "fullName": "Deportivo SIMA",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1970"
+    ],
+    "notes": "R-898: printed \"Deportivo Sima\" in the 1970 Peruvian Primera Division (12th in the first stage, 13th and relegated; promoted for 1970 per the page). RSSSF (Copa Presidente de la Republica 1970 page, not the league) prints \"Deportivo SIMA (Callao)\"; no founding date read. No existing record to match."
+  },
+  {
+    "id": "31-de-octubre-la-paz",
+    "name": "31 de Octubre",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-900: runner-up of the 1966 Campeonato Profesional Paceno (es Wikipedia, Competiciones oficiales del futbol paceno). Founding date, city detail and ground not printed."
+  },
+  {
+    "id": "valencia-fc-venezuela",
+    "name": "Valencia F.C.",
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+    ],
+    "notes": "R-900: Venezuelan Primera Division runner-up 1969, third place 1970 (Anexo: Historial de la Primera Division de Venezuela). Not the Spanish Valencia CF. Founding date, city and ground not printed."
+  },
+  {
+    "id": "paulista-futebol-clube-1969",
+    "name": "Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1969.htm"
+    ],
+    "notes": "R-899: printed \"Paulista\" without a city in the 1969 Campeonato Paulista (last of the Group B table, 18 points). Not merged with paulista-futebol-clube, paulista-jundiai or paulista-sp on the name alone; no founding date or ground printed."
+  },
+  {
+    "id": "inecel-ecuador",
+    "name": "INECEL",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1969"
+    ],
+    "notes": "R-902: printed \"INECEL\", last of 14 in the 1969 Ecuadorian national championship (2 points won, 17-67) and relegated; promoted from a regional second division that year. Founding date, city and ground not printed."
+  },
+  {
+    "id": "paulista-jun-1971",
+    "name": "Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1971.htm"
+    ],
+    "notes": "R-904: printed \"Paulista (JUN)\" in the 1971 Campeonato Paulista (11th of 12, 11 points); the page does not spell out the city. Not merged with paulista-futebol-clube-1969, paulista-futebol-clube, paulista-jundiai or paulista-sp on the name alone (pt Wikipedia places the 1971 Paulista in Jundiai through a match summary); no founding date or ground printed. Candidate for a later duplicate review."
+  },
+  {
+    "id": "cd-laguna-torreon",
+    "name": "Laguna",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex69.html",
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ],
+    "notes": "R-903: printed \"Laguna\" in the Liga Mayor 1968-69 and 1969-70 (R-899 lists it as promoted in 1967-68; last place in 1969-70). City not printed on the pages (Laguna region, Torreon area). Not merged with santos-laguna (founded 1983) or with Torreon on the name alone; no founding date or ground printed."
+  },
+  {
+    "id": "cd-torreon-mexico",
+    "name": "Torreon",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex69.html",
+      "https://www.rsssf.org/tablesm/mex6970.html"
+    ],
+    "notes": "R-903: printed \"Torreon\"; RSSSF mex69 prints \"Promoted: Torreon\" after 1968-69 and the club played 1969-70 (15th). A separate club from Laguna, printed in the same 1969-70 table. No founding date or ground printed; not merged with any other record on the name alone."
+  },
+  {
+    "id": "oro-negro-colombia",
+    "name": "Oro Negro",
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1971"
+    ],
+    "notes": "R-906: printed \"Oro Negro\" in the 1971 Colombian Primera Division (14th, 33 points over the two tournaments). City, founding date and ground not read on the page; not merged with any other record on the name alone."
+  },
+  {
+    "id": "brasil-ambato-ecuador",
+    "name": "Brasil",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1971"
+    ],
+    "notes": "R-906: printed \"Brasil\" in the 1971 Campeonato Ecuatoriano, listed under the Tungurahua province (last place of the octagonal del no descenso; relegated to the Segunda Categoria de Tungurahua in the promotion games). Founding date and ground not read; not merged with any Brazilian club or other record on the name alone."
+  },
+  {
+    "id": "jose-galvez-chimbote",
+    "name": "José Gálvez",
+    "fullName": "José Gálvez Foot Ball Club",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1971",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ],
+    "notes": "R-905: printed \"José Gálvez\" in the 1971 and 1972 Descentralizado (es Wikipedia links José Gálvez FBC / José Gálvez Foot Ball Club, city Chimbote); promoted for 1971. Not merged with sport-jose-galvez-lima (La Victoria, Lima, founded 1907, champion 1915-16) on the name alone: review whether they are related. No founding date printed on the pages read."
+  },
+  {
+    "id": "union-tuman",
+    "name": "Unión Tumán",
+    "fullName": "Unión Tumán",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1971",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1972"
+    ],
+    "notes": "R-905: printed \"Unión Tumán\" in the 1971 and 1972 Descentralizado (city Tumán); promoted for 1971. The 1971 page links the standings row to Club Sport José Pardo and the teams list to Club Federado José Pardo (a club of the Tumán sugar estate); no founding date read."
+  },
+  {
+    "id": "atletico-deportivo-olimpico-callao",
+    "name": "Atlético Deportivo Olímpico",
+    "fullName": "Atlético Deportivo Olímpico",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1971"
+    ],
+    "notes": "R-905: printed \"Atlético Deportivo Olímpico\" in the 1971 Descentralizado (page link Atlético Deportivo Olímpico, city Callao); promoted for 1971, 14th and relegated. No founding date read."
+  },
+  {
+    "id": "central-espanol-montevideo",
+    "name": "Central Español",
+    "fullName": "Central Español Fútbol Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1971",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1972"
+    ],
+    "notes": "R-905: printed \"Central Español\" in the Uruguayan Primera Division 1971 and 1972 (promoted for 1971 as Segunda 1970 play-off runner-up). City not printed on the pages read (Montevideo club); no founding date or ground read."
+  },
+  {
+    "id": "aviacion-santiago",
+    "name": "Aviacion",
+    "fullName": "Club Deportivo Aviacion",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile73.html",
+      "https://www.rsssf.org/tablesc/chile74.html"
+    ],
+    "notes": "R-907: printed \"Aviacion (Santiago)\" Second Division champions 1973 (promoted) and 10th of 18 in the 1974 First Division. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "sportivo-huracan-peru",
+    "name": "Sportivo Huracan",
+    "fullName": "Sportivo Huracan",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973"
+    ],
+    "notes": "R-909: printed \"Sportivo Huracan\", 8th of 18 in 1973 (lost the Region 9 play-off to Melgar, relegated), listed relegated from the 1973 Descentralizado on the 1974 page. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "cni-peru",
+    "name": "CNI",
+    "fullName": "CNI",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+    ],
+    "notes": "R-909: printed \"CNI\" (15th of 18 in 1973, Region 4 Loreto in the 1974 qualifier, 6th and in the Grupo Final in 1974); not Estudiantil CNI (club-deportivo-estudiantil-cni, founded 1996), not merged on the name. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "deportivo-junin-peru",
+    "name": "Deportivo Junin",
+    "fullName": "Deportivo Junin",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+    ],
+    "notes": "R-909: printed \"Deportivo Junin\", Region 6 (Junin) winner of the 1973 qualifier, promoted, 18th of 22 in 1974. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "walter-ormeno-peru",
+    "name": "Walter Ormeno",
+    "fullName": "Walter Ormeno",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+    ],
+    "notes": "R-909: printed \"Walter Ormeno\", Region 8 (Ica) winner of the 1973 qualifier, promoted, 17th of 22 in 1974. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "foot-ball-club-pierola-peru",
+    "name": "FBC Pierola",
+    "fullName": "Foot Ball Club Pierola",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+    ],
+    "notes": "R-909: printed \"FBC Pierola\", Region 9 (Arequipa) qualifier, promoted, 19th of 22 in 1974. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "atletico-barrio-frigorifico-peru",
+    "name": "Atletico Barrio Frigorifico",
+    "fullName": "Atletico Barrio Frigorifico",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+    ],
+    "notes": "R-909: printed \"Atletico Barrio Frigorifico\" (Region 13, Metropolitana, 1973 qualifier winner), promoted, 20th of 22 in 1974 and relegated. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "union-pesquero-peru",
+    "name": "Union Pesquero",
+    "fullName": "Union Pesquero",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1973",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1974"
+    ],
+    "notes": "R-909: printed \"Union Pesquero\", Region 11 (Tacna) winner of the 1973 qualifier, promoted, 22nd of 22 in 1974 and relegated. No founding date or ground printed; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "saad-sao-paulo-lpf",
+    "name": "Saad",
+    "fullName": "Saad",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1974.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1974"
+    ],
+    "notes": "R-910: printed \"Saad\" (14th and last of the 1974 Campeonato Paulista; 14 clubs in the main phase, 3rd of the preliminary phase on 32 points). Neither RSSSF nor pt Wikipedia prints a city, a founding date or a ground on these pages; id from what the page prints, not merged with any other club on the name."
+  },
+  {
+    "id": "ovalle-chile",
+    "name": "Ovalle",
+    "fullName": "Ovalle",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ],
+    "notes": "R-913: printed \"Ovalle\" with the city (Ovalle) in the 1976 First Division table (10th, 30 points). Not merged with any other club on the name; no founding date or ground printed."
+  },
+  {
+    "id": "trasandino-los-andes",
+    "name": "Trasandino",
+    "fullName": "Trasandino",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile76.html"
+    ],
+    "notes": "R-913: printed \"Trasandino\" with the city (Los Andes) in the 1976 Second Division and the promotion/relegation Liguilla against Huachipato, Audax Italiano and Rangers. Not merged with any other club on the name; no founding date or ground printed."
+  },
+  {
+    "id": "litoral-cochabamba",
+    "name": "Litoral",
+    "fullName": "Litoral (Cochabamba)",
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol"
+    ],
+    "notes": "R-914: printed \"Litoral Cochabamba\", runner-up of the 1968 Campeonato Nacional (Copa Simon Bolivar), es Wikipedia \"Campeonato Boliviano de Futbol\". Founding date and ground not printed. Not merged with litoral-la-paz (a La Paz club)."
+  },
+  {
+    "id": "atletico-riobamba-ecuador",
+    "name": "Atletico Riobamba",
+    "fullName": "Atletico Riobamba",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ],
+    "notes": "R-915: printed \"Atlet. Riobamba\" in the 1973 Serie A (first stage and Cuadrangular del No Descenso, relegated). Riobamba given as the city in the RSSSF table; not merged with any other club on the name; no founding date or ground printed."
+  },
+  {
+    "id": "guayaquil-sport-ecuador",
+    "name": "Guayaquil Sport",
+    "fullName": "Guayaquil Sport",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1973"
+    ],
+    "notes": "R-915: printed \"Guayaquil Sport\" in the 1973 Serie A (first stage and Cuadrangular del No Descenso, relegated). Not merged with guayaquil-sc-guayaquil (the 1920s amateur \"Guayaquil SC\") on the name; no founding date or ground printed."
+  },
+  {
+    "id": "carmen-mora-ecuador",
+    "name": "Carmen Mora",
+    "fullName": "Carmen Mora",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1975"
+    ],
+    "notes": "R-915: printed \"Carmen Mora\" in the 1975 Serie A first stage (12th, relegated after the first stage). No city, founding date or ground printed in the extract."
+  },
+  {
+    "id": "atletico-potosino-mexico",
+    "name": "Atlético Potosino",
+    "fullName": "Atlético Potosino",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex75.html",
+      "https://www.rsssf.org/tablesm/mex76.html"
+    ],
+    "notes": "R-916: printed \"Atletico Potosino\" / \"Atl. Potosino\" in the 1974-75 and 1975-76 Primera Division (1974-75: 9th in the Odds group on 29 points; 1975-76: last of Group 1, relegation play-off v Atlante 2-1, 0-0). RSSSF mex74 prints the 1973-74 club as San Luis Potosi (relegated); not merged with san-luis-de-potosi on the name alone. No founding date or ground printed."
+  },
+  {
+    "id": "malleco-unido-chile",
+    "name": "Malleco Unido",
+    "fullName": "Malleco Unido",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesc/chile77.html"
+    ],
+    "notes": "R-916: printed \"Malleco Unido\" in the 1977 promotion/relegation Liguilla (Second Division club; last of four, 1 point, remained in the Second Division). Not merged with any other club on the name; no city, founding date or ground printed."
+  },
+  {
+    "id": "americano-lfrj",
+    "name": "Americano",
+    "fullName": "Americano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1976.htm"
+    ],
+    "notes": "R-917: printed \"Americano\" (no city) in the 1976 Rio de Janeiro Championship (1st turno 9th, then the 2nd turno losers' group winner, the 3rd turno winners' group, 6th in the final classification, 29 points). Not merged with Sport Club Americano of Rio (R-824, 1912-13) or Sport Club Americano of Sao Paulo on the name alone; no founding date, city or ground printed."
+  },
+  {
+    "id": "tampico-mexico-1977",
+    "name": "Tampico",
+    "fullName": "Tampico",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex78.html"
+    ],
+    "notes": "R-920: printed \"Tampico\" in Group 3 of the 1977-78 Primera Division (2nd in the group, 35 points, championship play-offs: won the quarter-final against America on penalties, lost the semi-final to U.N.A.M. 2-1, 0-4; home ground Estadio Tamaulipas as printed in the play-off lines). Not merged with the 1940s-50s tampico-mexico (Liga Mayor 1945-46 to 1949-50) on the name alone; the page does not link them. No founding date printed."
+  },
+  {
+    "id": "liga-deportiva-universitaria-de-cuenca",
+    "name": "LDU (Cuenca)",
+    "fullName": "Liga Deportiva Universitaria de Cuenca",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1977",
+      "https://www.rsssf.org/tablese/ecua77.html"
+    ],
+    "notes": "R-921: printed 'LDU (Cuenca)' (es Wikipedia) and 'LDU de Cuenca' (RSSSF) in the Segunda etapa of the 1977 Serie A (promoted as a Serie B first-stage winner, last with 7 points, relegated). Not merged with deportivo-cuenca, club-deportivo-cuenca-juniors or ldu-quito. Founding date, ground and colours not printed. Source: the pages named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified."
+  },
+  {
+    "id": "juventud-la-palma",
+    "name": "Juventud La Palma",
+    "fullName": "Juventud La Palma",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1979",
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1978"
+    ],
+    "notes": "R-922: printed \"Juventud La Palma\" (15th of 16 in the 1979 first stage with 22 points, 2 points deducted in the Liguilla de descenso, stayed up in the play-off por la permanencia; the 1978 page's infobox names Juventud La Palma as the Copa Peru promoted club where its body text names Atletico Torino, so the 1978 link is a page contradiction, not used). Not merged with atletico-torino (both play in 1979). No founding date or ground printed."
+  },
+  {
+    "id": "bonita-banana-ecuador",
+    "name": "Bonita Banana",
+    "fullName": "Bonita Banana",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ],
+    "notes": "R-924: printed 'Bonita Banana' in the 1978 Serie A Segunda etapa (promoted as winner of the Serie B first stage; 5th, 22 points); es Wikipedia lists its city as Machala (El Oro). Not merged with any other club on the name. Founding date, ground and colours not printed. Read through the fetch tool (a small model summarised each page), so facts are unverified."
+  },
+  {
+    "id": "ud-valdez-ecuador",
+    "name": "UD Valdez",
+    "fullName": "U.D. Valdez",
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablese/ecua78.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1978"
+    ],
+    "notes": "R-924: printed 'UD Valdez' / 'U.D. Valdez' in the 1978 Serie A Segunda etapa (promoted as winner of the Serie B first stage; last, 9 points, relegated); es Wikipedia lists its city as Milagro (Guayas). NOT merged with the existing valdez-sporting-club (founded 1991 per its record) on the name alone; the pages do not link them. Founding date, ground and colours not printed. Read through the fetch tool, so facts are unverified."
+  },
+  {
+    "id": "cd-jalisco-guadalajara",
+    "name": "Jalisco",
+    "fullName": "Jalisco",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex79.html"
+    ],
+    "notes": "R-924: printed 'Jalisco' [Guadalajara] in Group 2 of the 1978-79 Primera Division (5th, 28 points) and in the 1978 Nuevos Valores North group. Not merged with cd-oro-guadalajara (Oro, 1977-78 Primera) or seleccion-jalisco-guadalajara on the name or city alone; the page does not link them. Founding date and ground not printed. Read through the fetch tool, so facts are unverified."
+  },
+  {
+    "id": "deportivo-neza-mexico",
+    "name": "Deportivo Neza",
+    "fullName": "Deportivo Neza",
+    "country": "mexico",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex79.html"
+    ],
+    "notes": "R-924: printed 'Deportivo Neza' [Texcoco] in Group 4 of the 1978-79 Primera Division (last, 30 points); played home matches in Estadio 10 de Diciembre in rounds 1-3 and from round 4 in Estadio Municipal de Texcoco (printed note). Not merged with toros-neza (founded 1991) on the name. Founding date not printed. Read through the fetch tool, so facts are unverified."
+  },
+  {
+    "id": "union-gonzales-prada",
+    "name": "Union Gonzales Prada",
+    "fullName": "Union Gonzales Prada",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1980"
+    ],
+    "notes": "R-927: printed 'Union Gonzales Prada' as the opponent of Coronel Bolognesi in the repechaje of the 1980 Descentralizado (0-2 and 0-3 as printed, 1 and 8 February 1981). No founding date or place printed; no other fact on the page. Not merged with any existing club on the name."
+  },
+  {
+    "id": "serrano-lfrj",
+    "name": "Serrano",
+    "fullName": "Serrano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ],
+    "notes": "R-926: printed \"Serrano\" (no city) in the 1979 Rio de Janeiro Championship (1st stage 9th, 2nd stage winners group 8th, 10th in the final classification, 25 points). Not merged with any other club on the name alone; no founding date, city or ground printed."
+  },
+  {
+    "id": "ad-niteroi-lfrj",
+    "name": "AD Niteroi",
+    "fullName": "AD Niteroi",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ],
+    "notes": "R-926: printed \"AD Niteroi\" in the 1979 Rio de Janeiro Championship (1st stage 17th, 2nd stage losers group 8th, 18th in the final classification, 10 points). Not merged with Canto do Rio of Niteroi or any other club on the name alone; no founding date or ground printed."
+  },
+  {
+    "id": "fluminense-nova-friburgo",
+    "name": "Fluminense (Nova Friburgo)",
+    "fullName": "Fluminense (Nova Friburgo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1979.htm"
+    ],
+    "notes": "R-926: printed \"Fluminense (NF)\" / \"Fluminense (Nova Friburgo)\" in the 1979 Rio de Janeiro Championship (1st stage 14th, 2nd stage losers group 3rd, 12th in the final classification, 22 points). Distinct from Fluminense Football Club of Rio, which plays in the same championship; no founding date or ground printed."
+  },
+  {
+    "id": "internacional-lpf",
+    "name": "Internacional",
+    "fullName": "Internacional",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+    ],
+    "notes": "R-926: printed \"Internacional\" (no city) in the 1979 Sao Paulo Championship (first phase 10th, 39 points). Not merged with Inter de Limeira or any other club on the name alone; no founding date, city or ground printed."
+  },
+  {
+    "id": "velo-clube-lpf",
+    "name": "Velo Clube",
+    "fullName": "Velo Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1979.htm"
+    ],
+    "notes": "R-926: printed \"Velo Clube\" (no city) in the 1979 Sao Paulo Championship (last of the first phase, 21 points, relegated as printed). Not merged with Rio Claro Futebol Clube on the name alone; no founding date, city or ground printed."
+  },
+  {
+    "id": "selkirk-1965",
+    "name": "Selkirk",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Selkirk, printed in the 1965-66 Scottish Cup first preliminary round (Gala Fairydean 6-1 Selkirk). Not merged with the staged `selkirk` (printed on 1891-92 pages) on the name alone; no town or founding year read. confidence placeholder."
+  },
+  {
+    "id": "peebles-rovers-1965",
+    "name": "Peebles Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Peebles Rovers, printed in the 1965-66 Scottish Cup first preliminary round (Dumbarton 2-2 Peebles Rovers, replay Peebles Rovers 2-3 Dumbarton). Not merged with the staged `peebles-rovers` (a 1923-26 Division Three table record) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "glasgow-university-1965",
+    "name": "Glasgow University",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Glasgow University, printed in the 1965-66 Scottish Cup second preliminary round (Glasgow University 1-2 Dumbarton). Not merged with the staged `glasgow-university` (1888-89 pages) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fraserburgh-1965",
+    "name": "Fraserburgh",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "RP-06: Fraserburgh, printed in the 1965-66 Scottish Cup second preliminary round (Ayr United 1-0 Fraserburgh). Not merged with the staged `fraserburgh` (a 1921-22 placeholder) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gala-fairydean-rovers",
+    "name": "Gala Fairydean Rovers",
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "https://www.londonhearts.com/scores/a1960/montrose1966.htm"
+    ],
+    "notes": "RP-06: printed `Gala Fairydean` on Wikipedia and `Gala Fairydean Rovers` on londonhearts.com in the 1965-66 Scottish Cup preliminary rounds (Gala Fairydean 6-1 Selkirk; Gala Fairydean 4-5 Montrose). Not merged with the staged `gala-fairydean` (printed in 1919-20 and 1921-22 cup ties) on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "folkestone-town-1965",
+    "name": "Folkestone Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "RP-16a: Folkestone Town, printed in the 1965-66 FA Cup third round (Folkestone Town 1-5 Crewe Alexandra). Not merged with any staged club on the name alone; no town or founding year read. confidence placeholder."
+  },
+  {
+    "id": "corby-town-1965",
+    "name": "Corby Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "RP-16a: Corby Town, printed in the 1965-66 FA Cup third round (Plymouth Argyle 6-0 Corby Town). Not merged with any staged club on the name alone; no town or founding year read. confidence placeholder."
+  },
+  {
+    "id": "deportivo-espanol-buenos-aires",
+    "name": "Deportivo Español",
+    "fullName": "Club Deportivo Español",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ],
+    "notes": "RP-10: Primera B 1965 and 1966 participant, city Buenos Aires as printed. Nothing else read."
+  },
+  {
+    "id": "deportivo-italiano-buenos-aires",
+    "name": "Deportivo Italiano",
+    "fullName": "Club Deportivo Italiano",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ],
+    "notes": "RP-10: Primera B 1965 (printed 'Italiano') and 1966 ('Deportivo Italiano'), city Buenos Aires as printed; read as one club (same city, same league). Nothing else read."
+  },
+  {
+    "id": "villa-dalmine",
+    "name": "Villa Dálmine",
+    "fullName": "Club Villa Dálmine",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    ],
+    "notes": "RP-10: Primera B 1965 and 1966 participant, city Campana as printed. Nothing else read."
+  },
+  {
+    "id": "varese-1965",
+    "name": "Varese",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A"
+    ],
+    "notes": "RP-19a: printed 'Varese' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "venezia-1965",
+    "name": "Venezia",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: same-name placeholder venezia-fbc (1909-12) is not merged on the name alone; printed 'Venezia' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "lecco-1965",
+    "name": "Lecco",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: printed 'Lecco' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "verona-1965",
+    "name": "Verona",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: same-name placeholder hellas-verona-fbc (1910-14) is not merged on the name alone; printed 'Verona' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "messina-1965",
+    "name": "Messina",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: printed 'Messina' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "potenza-1965",
+    "name": "Potenza",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: printed 'Potenza' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "pro-patria-1965",
+    "name": "Pro Patria",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: printed 'Pro Patria' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "trani-1965",
+    "name": "Trani",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: printed 'Trani' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "pontevedra-1965",
+    "name": "Pontevedra",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_La_Liga"
+    ],
+    "notes": "RP-19a: printed 'Pontevedra' in the 1965-66 tables; not merged with any staged club on the name alone; city Pontevedra as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "real-gijon-1965",
+    "name": "Real Gijón",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Real Gijón'; not merged with sporting-gijon on the name alone; printed 'Real Gijón' in the 1965-66 tables; not merged with any staged club on the name alone; city Gijón as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "burgos-cf-i-1965",
+    "name": "Burgos",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: the Burgos CF of 1936-83 (the 1985 club burgos-cf is a different entity per its record); printed 'Burgos' in the 1965-66 tables; not merged with any staged club on the name alone; city Burgos as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "indauchu-1965",
+    "name": "Indauchu",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Indauchu' in the 1965-66 tables; not merged with any staged club on the name alone; city Bilbao as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "condal-1965",
+    "name": "Condal",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Condal' in the 1965-66 tables; not merged with any staged club on the name alone; city Barcelona as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "real-santander-1965",
+    "name": "Real Santander",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Real Santander'; not merged with racing-santander on the name alone; printed 'Real Santander' in the 1965-66 tables; not merged with any staged club on the name alone; city Santander as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "lerida-1965",
+    "name": "Lérida",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Lérida' in the 1965-66 tables; not merged with any staged club on the name alone; city Lérida as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "badalona-1965",
+    "name": "Badalona",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Badalona' in the 1965-66 tables; not merged with any staged club on the name alone; city Badalona as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "langreo-1965",
+    "name": "Langreo",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Langreo' in the 1965-66 tables; not merged with any staged club on the name alone; city Langreo as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "hospitalet-1965",
+    "name": "Hospitalet",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Hospitalet' in the 1965-66 tables; not merged with any staged club on the name alone; city Hospitalet de Llobregat as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "baracaldo-1965",
+    "name": "Baracaldo",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Baracaldo' in the 1965-66 tables; not merged with any staged club on the name alone; city Baracaldo as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "algeciras-1965",
+    "name": "Algeciras",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Algeciras' in the 1965-66 tables; not merged with any staged club on the name alone; city Algeciras as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "mestalla-1965",
+    "name": "Mestalla",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Mestalla' in the 1965-66 tables; not merged with any staged club on the name alone; city Valencia as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "calvo-sotelo-1965",
+    "name": "Calvo Sotelo",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Calvo Sotelo' in the 1965-66 tables; not merged with any staged club on the name alone; city Puertollano as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "constancia-1965",
+    "name": "Constancia",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Constancia' in the 1965-66 tables; not merged with any staged club on the name alone; city Inca as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "melilla-1965",
+    "name": "Melilla",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Melilla' in the 1965-66 tables; not merged with any staged club on the name alone; city Melilla as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "badajoz-1965",
+    "name": "Badajoz",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: printed 'Badajoz' in the 1965-66 tables; not merged with any staged club on the name alone; city Badajoz as printed on the Wikipedia location table; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "limoges-fc-1965",
+    "name": "Limoges",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Limoges, printed in the 1965-66 French Division 2 (fr Wikipedia: Limoges FC). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "fc-avignon-1965",
+    "name": "Avignon",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Avignon, printed in the 1965-66 French Division 2 (fr Wikipedia: FC Avignon). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "as-beziers-1965",
+    "name": "Béziers",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Béziers, printed in the 1965-66 French Division 2 (fr Wikipedia: AS Béziers). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "as-cherbourg-1965",
+    "name": "Cherbourg",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Cherbourg, printed in the 1965-66 French Division 2 (fr Wikipedia: AS Cherbourg). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "sc-angouleme-1965",
+    "name": "Angoulême",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Angoulême, printed in the 1965-66 French Division 2 (fr Wikipedia: SC Angoulême). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "rcfc-besancon-1965",
+    "name": "Besançon",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Besançon, printed in the 1965-66 French Division 2 (fr Wikipedia: RCFC Besançon). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "us-forbach-1965",
+    "name": "Forbach",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Forbach, printed in the 1965-66 French Division 2 (fr Wikipedia: US Forbach). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "as-aix-1965",
+    "name": "Aix-en-Provence",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Aix-en-Provence, printed in the 1965-66 French Division 2 (fr Wikipedia: AS Aix). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "us-marignane-1965",
+    "name": "Marignane",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: Marignane, printed in the 1965-66 French Division 2 (fr Wikipedia: US Marignane). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "fc-rouen-1965",
+    "name": "Rouen",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+    ],
+    "notes": "RP-19b: Rouen, printed in the 1965-66 French Division 1 (fr Wikipedia: Rouen (FC Rouen)). Town not printed in the tables. Not merged with any staged club on the name alone (for Rouen the staged `fc-rouennais` is a 1913 record with no continuity stated). confidence placeholder."
+  },
+  {
+    "id": "dws-1965",
+    "name": "DWS",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: printed 'DWS' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gvav-1965",
+    "name": "GVAV",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: printed 'GVAV' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fortuna-54-1965",
+    "name": "Fortuna '54",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: printed 'Fortuna '54' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fc-twente-1965",
+    "name": "FC Twente",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: printed 'FC Twente' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "dos-1965",
+    "name": "DOS",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: printed 'DOS' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "elinkwijk-1965",
+    "name": "Elinkwijk",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: printed 'Elinkwijk' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sittardia-1965",
+    "name": "Sittardia",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'Sittardia' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "alkmaar-54-1965",
+    "name": "Alkmaar '54",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'Alkmaar '54' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "velox-1965",
+    "name": "Velox",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'Velox' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "dhc-1965",
+    "name": "DHC",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'DHC' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "holland-sport-1965",
+    "name": "Holland Sport",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'Holland Sport' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rbc-roosendaal-1965",
+    "name": "RBC Roosendaal",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'RBC Roosendaal' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "blauw-wit-amsterdam-1965",
+    "name": "Blauw-Wit Amsterdam",
+    "country": "netherlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: printed 'Blauw-Wit Amsterdam' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "varzim-1965",
+    "name": "Varzim",
+    "country": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: printed 'Varzim' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "cuf-barreiro-1965",
+    "name": "CUF Barreiro",
+    "country": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: printed 'CUF Barreiro' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "lusitano-de-evora-1965",
+    "name": "Lusitano de Évora",
+    "country": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: printed 'Lusitano de Évora' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ad-sanjoanense-1965",
+    "name": "AD Sanjoanense",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'AD Sanjoanense' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "sporting-covilha-1965",
+    "name": "Sporting Covilhã",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Sporting Covilhã' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "salgueiros-1965",
+    "name": "Salgueiros",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Salgueiros' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "leca-fc-1965",
+    "name": "Leça FC",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Leça FC' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "uniao-tomar-1965",
+    "name": "União Tomar",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'União Tomar' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "gd-peniche-1965",
+    "name": "GD Peniche",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'GD Peniche' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "uniao-lamas-1965",
+    "name": "União Lamas",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'União Lamas' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "ad-ovarense-1965",
+    "name": "AD Ovarense",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'AD Ovarense' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "sporting-espinho-1965",
+    "name": "Sporting Espinho",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Sporting Espinho' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "ac-marinhense-1965",
+    "name": "AC Marinhense",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'AC Marinhense' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 north zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "almada-ac-1965",
+    "name": "Almada AC",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Almada AC' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "alhandra-sc-1965",
+    "name": "Alhandra SC",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Alhandra SC' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "cd-cova-da-piedade-1965",
+    "name": "CD Cova da Piedade",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'CD Cova da Piedade' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "su-sintrense-1965",
+    "name": "SU Sintrense",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'SU Sintrense' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "seixal-fc-1965",
+    "name": "Seixal FC",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Seixal FC' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "luso-barreiro-1965",
+    "name": "Luso Barreiro",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Luso Barreiro' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "oriental-lisboa-1965",
+    "name": "Oriental Lisboa",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Oriental Lisboa' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "os-leoes-santarem-1965",
+    "name": "Os Leões Santarém",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'Os Leões Santarém' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "cd-beja-1965",
+    "name": "CD Beja",
+    "country": "portugal",
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html"
+    ],
+    "notes": "RP-19c: printed 'CD Beja' in the 1965-66 tables; not merged with any staged club on the name alone; no founding year read. Listed in the II Divisão 1965-66 south zone roster (position 1-14 as listed, no table figures read). confidence placeholder."
+  },
+  {
+    "id": "willem-ii-1965",
+    "name": "Willem II",
+    "country": "netherlands",
+    "notes": "PM 2026-12-06: new id; not merged with staged `willem-ii` (a minimal record with no founding year or continuity note: same name only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ]
+  },
+  {
+    "id": "xerxes-rotterdam-1965",
+    "name": "Xerxes",
+    "country": "netherlands",
+    "notes": "PM 2026-12-06: new id; not merged with staged `xerxes-rotterdam` (a minimal record with no founding year or continuity note: same name only).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ]
+  },
+  {
+    "id": "defensor-montevideo-1965",
+    "name": "Defensor",
+    "fullName": "Defensor Football Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru65.html"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 champions, promoted. RSSSF prints 'Defensor'. Not merged with defensor-montevideo (that record's page says the 1913 club dissolved in 1918); identity with it not established here, the PM may fold them."
+  },
+  {
+    "id": "platense-uruguay-1965",
+    "name": "Platense",
+    "fullName": "Platense (Uruguay)",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru65.html",
+      "https://www.rsssf.org/tablesu/uru2-66.html"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966, last in 1966 and relegated on promedio. RSSSF prints 'Platense'; city not printed. Not merged with the Argentine or Honduran Platense records."
+  },
+  {
+    "id": "mar-de-fondo-montevideo-1965",
+    "name": "Mar de Fondo",
+    "fullName": "Mar de Fondo Futbol Club",
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru65.html",
+      "https://www.rsssf.org/tablesu/uru2-66.html",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mar_de_Fondo"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966. City Montevideo (Palermo) and founding 25 Aug 1934 per es Wikipedia 'Club Atletico Mar de Fondo' (page: played the B category consecutively 1962-1967)."
+  },
+  {
+    "id": "colchagua-san-fernando-1965",
+    "name": "Colchagua",
+    "fullName": "Colchagua",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city San Fernando as printed. Nothing else read."
+  },
+  {
+    "id": "municipal-de-santiago-1965",
+    "name": "Municipal de Santiago",
+    "fullName": "Municipal de Santiago",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city Santiago as printed. Nothing else read."
+  },
+  {
+    "id": "luis-cruz-martinez-curico-1965",
+    "name": "Luis Cruz Martinez",
+    "fullName": "Luis Cruz Martinez",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city Curico as printed; relegated to its home association after 1966 (es Wikipedia). Not merged with the Curico Unido record."
+  },
+  {
+    "id": "san-antonio-unido-1965",
+    "name": "San Antonio Unido",
+    "fullName": "San Antonio Unido",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city San Antonio as printed. Nothing else read."
+  },
+  {
+    "id": "deportes-ovalle-1965",
+    "name": "Deportes Ovalle",
+    "fullName": "Deportes Ovalle",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city Ovalle as printed. Possibly the club staged as ovalle-chile (printed 'Ovalle', 1976), but no merge on the name alone; the PM may fold them."
+  },
+  {
+    "id": "lister-rossel-linares-1965",
+    "name": "Lister Rossel",
+    "fullName": "Lister Rossel",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city Linares as printed. Nothing else read."
+  },
+  {
+    "id": "san-bernardo-central-1965",
+    "name": "San Bernardo Central",
+    "fullName": "San Bernardo Central",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city San Bernardo as printed; relegated to its home association after 1966 (es Wikipedia). Nothing else read."
+  },
+  {
+    "id": "universidad-tecnica-santiago-1965",
+    "name": "Universidad Tecnica",
+    "fullName": "Universidad Tecnica",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city Santiago as printed. Nothing else read."
+  },
+  {
+    "id": "iberia-puente-alto-1965",
+    "name": "Iberia-Puente Alto",
+    "fullName": "Iberia-Puente Alto",
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; city Puente Alto as printed. Not merged with iberia-santiago (a Primera club of 1946-50, another city)."
+  },
+  {
+    "id": "intimos-de-la-legua-1965",
+    "name": "Intimos de la Legua",
+    "fullName": "Intimos de La Legua",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966, printed 'Intimos de La Legua' (RSSSF); city not printed. Nothing else read."
+  },
+  {
+    "id": "juventud-gloria-1965",
+    "name": "Juventud Gloria",
+    "fullName": "Juventud Gloria",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966 (RSSSF); city not printed. Nothing else read."
+  },
+  {
+    "id": "atletico-lusitania-1965",
+    "name": "Atletico Lusitania",
+    "fullName": "Atletico Lusitania",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966; relegated to the Liga de Lima after 1966 (RSSSF); city not printed. Nothing else read."
+  },
+  {
+    "id": "atletico-sicaya-1965",
+    "name": "Atletico Sicaya",
+    "fullName": "Atletico Sicaya",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1965 and 1966 (RSSSF); city not printed. Nothing else read."
+  },
+  {
+    "id": "racing-san-isidro-1965",
+    "name": "Racing San Isidro",
+    "fullName": "Racing San Isidro",
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_Peruana_1966"
+    ],
+    "notes": "POOL-LATAM: Segunda Division 1966 (RSSSF), second; city not printed (name only). Nothing else read."
+  },
+  {
+    "id": "weymouth-1965",
+    "name": "Weymouth",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Weymouth, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as weymouth (founded 1890), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "barnet-1965",
+    "name": "Barnet",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Barnet, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as barnet-fc (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "dartford-1965",
+    "name": "Dartford",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Dartford, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as dartford (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "bath-city-1965",
+    "name": "Bath City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Bath City, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as bath-city, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "grantham-1965",
+    "name": "Grantham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Grantham, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as grantham-town (founded 1874), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "hendon-1965",
+    "name": "Hendon",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Hendon, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as hendon (founded 1876), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "fleetwood-1965",
+    "name": "Fleetwood",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Fleetwood, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as fleetwood-rangers / fleetwood-town (founded 1997), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "merthyr-tydfil-1965",
+    "name": "Merthyr Tydfil",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Merthyr Tydfil, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as merthyr-town, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "south-liverpool-1965",
+    "name": "South Liverpool",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: South Liverpool, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as south-liverpool (founded 1935), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "leytonstone-1965",
+    "name": "Leytonstone",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Leytonstone, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as leytonstone (founded 1886), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "yeovil-town-1965",
+    "name": "Yeovil Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Yeovil Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as yeovil-town (founded 1895), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "wisbech-town-1965",
+    "name": "Wisbech Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wisbech Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone. City not read. confidence placeholder."
+  },
+  {
+    "id": "wealdstone-1965",
+    "name": "Wealdstone",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wealdstone, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone. City not read. confidence placeholder."
+  },
+  {
+    "id": "wimbledon-1965",
+    "name": "Wimbledon",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wimbledon, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as wimbledon-old-centrals (founded 1889), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "gravesend-and-northfleet-1965",
+    "name": "Gravesend & Northfleet",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Gravesend & Northfleet, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as gravesend / gravesend-united, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "scarborough-1965",
+    "name": "Scarborough",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Scarborough, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as scarborough (founded 1879), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "wellingborough-town-1965",
+    "name": "Wellingborough Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wellingborough Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as wellingborough-town (founded 1867), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "guildford-city-1965",
+    "name": "Guildford City",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Guildford City, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as guildford-city (founded 1921), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "wycombe-wanderers-1965",
+    "name": "Wycombe Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Wycombe Wanderers, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as wycombe-wanderers (founded 1887), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "romford-1965",
+    "name": "Romford",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Romford, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as romford / romford-1932, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "gateshead-1965",
+    "name": "Gateshead",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Gateshead, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as gateshead-ner (founded 1888), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "crook-town-1965",
+    "name": "Crook Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Crook Town, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as crook-town (founded 1889), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "kidderminster-harriers-1965",
+    "name": "Kidderminster Harriers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Kidderminster Harriers, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as kidderminster-harriers, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "south-shields-1965",
+    "name": "South Shields",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: South Shields, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as south-shields (founded unknown), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "burton-albion-1965",
+    "name": "Burton Albion",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Burton Albion, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as burton-albion (founded 1950), unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "corinthian-casuals-1965",
+    "name": "Corinthian-Casuals",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Corinthian-Casuals, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as corinthians (founded 1882) is the amateur side, Casuals merged 1939; not merged, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "arsenal-de-llavallol-1965",
+    "name": "Arsenal de Llavallol",
+    "fullName": "Arsenal de Llavallol",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Llavallol (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "brown-de-adrogue-1965",
+    "name": "Brown de Adrogué",
+    "fullName": "Brown de Adrogué",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Adrogue (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "comunicaciones-buenos-aires-1965",
+    "name": "Comunicaciones",
+    "fullName": "Comunicaciones",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "defensores-de-cambaceres-1965",
+    "name": "Defensores de Cambaceres",
+    "fullName": "Defensores de Cambaceres",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Ensenada (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "fenix-buenos-aires-1965",
+    "name": "Fénix",
+    "fullName": "Fénix",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "flandria-1965",
+    "name": "Flandria",
+    "fullName": "Flandria",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Jauregui (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "jj-urquiza-1965",
+    "name": "J.J. Urquiza",
+    "fullName": "J.J. Urquiza",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Caseros (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "leandro-n-alem-1965",
+    "name": "Leandro N. Alem",
+    "fullName": "Leandro N. Alem",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city General Rodriguez (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "liniers-1965",
+    "name": "Liniers",
+    "fullName": "Liniers",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Ciudadela (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "lujan-1965",
+    "name": "Luján",
+    "fullName": "Luján",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Lujan (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "porteno-ac-1965",
+    "name": "Porteño AC",
+    "fullName": "Porteño AC",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city General Rodriguez (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "sacachispas-1965",
+    "name": "Sacachispas",
+    "fullName": "Sacachispas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "sportivo-palermo-villa-lynch-1965",
+    "name": "Sportivo Palermo",
+    "fullName": "Sportivo Palermo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: Primera C 1965; Primera C 1966 participant, city Villa Lynch (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "general-mitre-sarandi-1965",
+    "name": "General Mitre",
+    "fullName": "General Mitre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965"
+    ],
+    "notes": "RP-11: Primera C 1966; Primera D (Primera Aficionados) 1965 participant, city Sarandi (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "9-de-julio-merlo-1965",
+    "name": "9 de Julio",
+    "fullName": "9 de Julio",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Merlo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "atlas-buenos-aires-1965",
+    "name": "Atlas",
+    "fullName": "Atlas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "central-argentino-san-martin-1965",
+    "name": "Central Argentino",
+    "fullName": "Central Argentino",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city San Martin (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "centro-espanol-villa-sarmiento-1965",
+    "name": "Centro Español",
+    "fullName": "Centro Español",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Villa Sarmiento (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "defensores-de-almagro-1965",
+    "name": "Defensores de Almagro",
+    "fullName": "Defensores de Almagro",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "defensores-de-corrientes-1965",
+    "name": "Defensores de Corrientes",
+    "fullName": "Defensores de Corrientes",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "deportivo-paraguayo-1965",
+    "name": "Deportivo Paraguayo",
+    "fullName": "Deportivo Paraguayo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "general-lamadrid-1965",
+    "name": "General Lamadrid",
+    "fullName": "General Lamadrid",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "general-san-martin-avellaneda-1965",
+    "name": "General San Martín",
+    "fullName": "General San Martín",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Avellaneda (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "ituzaingo-1965",
+    "name": "Ituzaingó",
+    "fullName": "Ituzaingó",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Ituzaingo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-de-bernal-1965",
+    "name": "Juventud de Bernal",
+    "fullName": "Juventud de Bernal",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Bernal (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "juventud-unida-san-miguel-1965",
+    "name": "Juventud Unida",
+    "fullName": "Juventud Unida",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city San Miguel (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "la-paternal-1965",
+    "name": "La Paternal",
+    "fullName": "La Paternal",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "luz-y-fuerza-villa-udaondo-1965",
+    "name": "Luz y Fuerza",
+    "fullName": "Luz y Fuerza",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Villa Udaondo (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "macabi-buenos-aires-1965",
+    "name": "Macabi",
+    "fullName": "Macabi",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "pilar-1965",
+    "name": "Pilar",
+    "fullName": "Pilar",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1966 participant, city Pilar (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "pirana-buenos-aires-1965",
+    "name": "Piraña",
+    "fullName": "Piraña",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "victoriano-arenas-1965",
+    "name": "Victoriano Arenas",
+    "fullName": "Victoriano Arenas",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Valentin Alsina (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
+  },
+  {
+    "id": "cuiseaux-1965",
+    "name": "CS Cuiseaux",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: CS Cuiseaux, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Cuiseaux (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-mutzig-1965",
+    "name": "AS Mutzig",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Mutzig, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Mutzig (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ssmc-miramas-1965",
+    "name": "SSMC Miramas",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: SSMC Miramas, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Miramas (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "chamois-niortais-1965",
+    "name": "Chamois niortais FC",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Chamois niortais FC, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Niort (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ac-cambrai-1965",
+    "name": "AC Cambrai",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AC Cambrai, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Cambrai (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-strasbourg-1965",
+    "name": "AS Strasbourg",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Strasbourg, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Strasbourg (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "stade-briochin-1965",
+    "name": "Stade briochin",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Stade briochin, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Saint-Brieuc (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "uck-vannes-1965",
+    "name": "UCK Vannes",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: UCK Vannes, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Vannes (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-decize-1965",
+    "name": "AS Decize",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Decize, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Decize (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ca-mantes-la-ville-1965",
+    "name": "CA Mantes-la-Ville",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: CA Mantes-la-Ville, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Mantes-la-Ville (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rc-vichy-1965",
+    "name": "RC Vichy",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: RC Vichy, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Vichy (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rc-agde-1965",
+    "name": "RC Agde",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: RC Agde, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Agde (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "olympique-avignonnais-1965",
+    "name": "Olympique avignonnais",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Olympique avignonnais, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Avignon (from the club name). Not merged with any staged club on the name alone; no founding year read. Possibly the same club as the staged `fc-avignon-1965` (Division 2); not merged without a stated continuity. confidence placeholder."
+  },
+  {
+    "id": "gfc-ajaccio-1965",
+    "name": "GFC Ajaccio",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: GFC Ajaccio, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Ajaccio (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "aaj-blois-1965",
+    "name": "AAJ Blois",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AAJ Blois, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Blois (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fc-gueugnon-1965",
+    "name": "FC Gueugnon",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: FC Gueugnon, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Gueugnon (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "entente-chaumont-1965",
+    "name": "Entente Chaumont AC",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: Entente Chaumont AC, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Chaumont (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-cazeres-1965",
+    "name": "US Cazeres",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: US Cazeres, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Cazeres (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-aulnoye-1965",
+    "name": "AS Aulnoye",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Aulnoye, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Aulnoye (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "rc-calais-1965",
+    "name": "RC Calais",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: RC Calais, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Calais (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "co-saint-dizier-1965",
+    "name": "CO Saint-Dizier",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: CO Saint-Dizier, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Saint-Dizier (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "as-beauvais-marissel-1965",
+    "name": "AS Beauvais-Marissel",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "RP-22a: AS Beauvais-Marissel, printed in the 1965-66 Coupe de France (fr Wikipedia). Town: Beauvais (from the club name). Not merged with any staged club on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "boldklubben-1909-1965",
+    "name": "Boldklubben 1909",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: Boldklubben 1909 of Odense, Dinamo București's preliminary-round opponent in the 1965-66 European Cup (Odense Stadion). Not merged with odense-boldklub on the name alone (B 1909 and Odense BK were separate clubs then); city Odense in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "stade-dudelange-1965",
+    "name": "Stade Dudelange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "https://www.rsssf.org/ec/ec196566det.html"
+    ],
+    "notes": "RP-26a: Stade Dudelange, Luxembourg champions printed in the 1965-66 European Cup preliminary round against Benfica (home leg played at Stade de la Frontière, Esch-sur-Alzette). Not merged with f91-dudelange (founded 1991) on the name alone; city Dudelange in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sc-wiener-neustadt-1965",
+    "name": "SC Wiener Neustadt",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: SC Wiener Neustadt (Austria), 1965-66 Cup Winners' Cup first round v Știința Cluj. Not merged with sc-wiener-neustadt (founded 2008) on the name alone; city Wiener Neustadt in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "reipas-lahti-1965",
+    "name": "Reipas Lahti",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: Reipas Lahti (Finland), 1965-66 Cup Winners' Cup first round v Budapest Honvéd (home leg Lahden kisapuisto, Lahti). No staged club carries the name; city Lahti in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-luxembourg-1965",
+    "name": "US Luxembourg",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: US Luxembourg, 1965-66 Fairs Cup first round v 1. FC Köln (home leg Stade Municipal, Luxembourg City). Not merged with union-luxembourg on the name alone; city Luxembourg City in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "b1903-1965",
+    "name": "B 1903",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: B 1903 (Copenhagen), 1965-66 Fairs Cup second round v Dunfermline Athletic. Not merged with any staged club on the name alone; city Copenhagen in this note; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "bsg-chemie-leipzig-1964",
+    "name": "Chemie Leipzig",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup",
+      "https://www.rsssf.org/ec/ec196465det.html"
+    ],
+    "notes": "RP-26b: BSG Chemie Leipzig (East German champions 1963-64), Győri ETO's preliminary-round opponent in the 1964-65 European Cup (Zentralstadion, Leipzig); city Leipzig in this note. Not merged with fc-sachsen-leipzig, 1-fc-lokomotive-leipzig, sc-wacker-leipzig or the other Leipzig records on the name alone. Country carried by the historical id east-germany; if staging validation rejects it, the id is kept all the same (producer rule 1965-era states). confidence placeholder. PM 2026-12-06 (D73): country set to the modern place `germany`; state in 1964-65 was east-germany (for a later sourced stateHistory row)."
+  },
+  {
+    "id": "b1913-1965",
+    "name": "Boldklubben 1913",
+    "country": "denmark",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196465det.html"
+    ],
+    "notes": "RP-26b: B1913 Odense, VfB Stuttgart's first-round opponent in the 1964-65 Fairs Cup (RSSSF prints \"B1913 Odense\"); city Odense in this note. Not merged with odense-boldklub, boldklubben-1909-1965 or any other Odense record on the name alone; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "borussia-neunkirchen-1965",
+    "name": "Borussia Neunkirchen",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "RP-19d: printed 'Borussia Neunkirchen' in the 1965-66 Bundesliga table; not merged with any staged club on the name alone. Ground printed: Ellenfeld (capacity 32,000). No founding year read. confidence placeholder."
+  },
+  {
+    "id": "tasmania-berlin-1965",
+    "name": "Tasmania Berlin",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
+    ],
+    "notes": "RP-19d: printed 'Tasmania Berlin' in the 1965-66 Bundesliga table; printed 'Tasmania 1900 Berlin' in the ground table; not merged with staged bfc-tasmania-1890 (a different 1890 Berlin side) on the name alone. Ground printed: Olympiastadion (capacity 100,000). No founding year read. confidence placeholder."
   }
 ]

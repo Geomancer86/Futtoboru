@@ -139,12 +139,14 @@ public final class CallUps {
                 }
             }
         }
+        List<Club> pool = null;
         for (Fixture f : fixtures) {
             if (f.date().isBefore(day) || f.date().isAfter(day.plusDays(NOTICE_DAYS)) || chosen.contains(f.id())) {
                 continue;
             }
-            List<Pick> picks = new ArrayList<>(choose(clubs, f, f.home()));
-            picks.addAll(choose(clubs, f, f.away()));
+            pool = pool != null ? pool : withMen(game, clubs);
+            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home()));
+            picks.addAll(choose(pool, f, f.away()));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
                 if (messages != null && pick.club() == game.getCurrentClub()) {
@@ -166,6 +168,20 @@ public final class CallUps {
             }
         }
         return picked;
+    }
+
+    /**
+     * LD-12 (LEAGUE_DETAIL 3.6): the clubs selectors may draw men from: those whose level holds men (Squads or more);
+     * a club of a Scores, Names or Off level has no squad to call up, so the pool holds only men who exist.
+     */
+    static List<Club> withMen(SaveGame game, List<Club> clubs) {
+        List<Club> out = new ArrayList<>();
+        for (Club c : clubs) {
+            if (com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c)) {
+                out.add(c);
+            }
+        }
+        return out;
     }
 
     /**
@@ -194,6 +210,9 @@ public final class CallUps {
                 if ("scotland".equals(country) && com.rndmodgames.futtoboru.engine.recruitment.Bars.sfaBarred(p, fixture.date())
                         && com.rndmodgames.futtoboru.engine.recruitment.Registrations.scottishBan(fixture.date())) {
                     continue; // SCOT-PRO: a man the SFA barred for going south is never capped while barred
+                }
+                if (com.rndmodgames.futtoboru.engine.recruitment.StateFootball.lostTo(p, country)) {
+                    continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
                 }
                 double s = score(p, country);
                 if (s >= SCORE_MIN) {

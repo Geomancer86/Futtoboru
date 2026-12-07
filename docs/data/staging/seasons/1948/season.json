@@ -10,7 +10,13 @@
     "colombia",
     "uruguay",
     "argentina",
-    "brazil"
+    "brazil",
+    "chile",
+    "peru",
+    "ecuador",
+    "bolivia",
+    "venezuela",
+    "paraguay"
   ],
   "editions": [
     {
@@ -118,13 +124,120 @@
         "juventus-sao-paulo",
         "portuguesa-santista-santos",
         "comercial-fc-sao-paulo",
-        "hespanha-sao-paulo",
+        "jabaquara-atletico-clube-santos",
         "sao-paulo-railway-fc-sao-paulo"
       ],
       "sources": [
         "http://www.rsssfbrasil.com/tablessz/sp1948.htm"
       ],
-      "notes": "R-870: 11 clubs, 110 rows (Nacional = sao-paulo-railway-fc-sao-paulo as in 1947); Sao Paulo champions. Sao Paulo has 19 rows and Juventus 21 as printed, see table_exceptions."
+      "notes": "R-870: 11 clubs, 110 rows (Nacional = sao-paulo-railway-fc-sao-paulo as in 1947); Sao Paulo champions. Sao Paulo has 19 rows and Juventus 21 as printed, see table_exceptions. PM 2026-12-06: Hespanha/Jabaquara = jabaquara-atletico-clube-santos (Santos club, record R-135; pt Wikipedia)."
+    },
+    {
+      "id": "chilean-primera-division-1948",
+      "competition": "chilean-primera-division",
+      "name": "1948 Primera Division (Chile)",
+      "participants": [
+        "audax-italiano",
+        "union-espanola",
+        "colo-colo",
+        "santiago-morning",
+        "iberia-santiago",
+        "everton-vina-del-mar",
+        "universidad-de-chile",
+        "magallanes",
+        "universidad-catolica",
+        "santiago-wanderers",
+        "green-cross-santiago",
+        "badminton-santiago",
+        "santiago-national"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chile48.html"
+      ],
+      "notes": "R-872: 13 clubs, 26 rounds, 156 matches staged, no dates. Audax Italiano champions. Round 25 Santiago National v Santiago Morning awarded to Morning (printed 0-0, row without goals; exception filed). Santiago National relegated."
+    },
+    {
+      "id": "peruvian-primera-division-1948",
+      "competition": "peruvian-primera-division",
+      "name": "1948 Peruvian Primera Division",
+      "participants": [
+        "alianza-lima",
+        "atletico-chalaco",
+        "sporting-tabaco-lima",
+        "universitario-de-deportes",
+        "sport-boys",
+        "deportivo-municipal-lima",
+        "sucre-fbc-lima",
+        "ciclista-lima",
+        "jorge-chavez-callao"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948"
+      ],
+      "notes": "R-872: 9 clubs, 24 rounds, 108 matches (72 + 36) from two matrices; table equals the rows except Sporting Tabaco GA 34 (rows 35) and Ciclista Lima GF 36 (rows 37): exception filed. Points 2-1-0 as printed. Alianza Lima champions; reserve-team tournament not staged."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1948",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1948 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "emelec",
+        "norteamerica-guayaquil",
+        "barcelona-guayaquil-amateur",
+        "panama-guayaquil-amateur"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "R-876: six clubs, home-and-away (es Wikipedia list page; the 1948 season page is a red link). Champions Emelec, runners-up Norteamerica, third Barcelona, fourth Panama; the other two clubs are not named. No table, dates or matches printed."
+    },
+    {
+      "id": "la-paz-football-association-championship-1948",
+      "competition": "la-paz-football-association-championship",
+      "name": "1948 Campeonato de Primera A (La Paz)",
+      "participants": [
+        "litoral-la-paz",
+        "union-maestranza-viacha"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "R-876: champion Litoral, runner-up Union Maestranza de Viacha (RSSSF boldeptchamp and es Wikipedia list \"Competiciones oficiales del futbol paceno\", which agree). No year page found; no table, participants or results printed. The runner-up is printed \"Union Maestranza\" on es Wikipedia and \"Union Maestranza de Viacha\" on RSSSF; staged as a new club, not merged with huracan-viacha or any La Paz club."
+    },
+    {
+      "id": "venezuelan-primera-division-1948",
+      "competition": "venezuelan-primera-division",
+      "name": "1948 Campeonato de Primera Division (Venezuela)",
+      "participants": [
+        "loyola-sport-club-caracas",
+        "union-sport-club-caracas"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+      ],
+      "notes": "R-876: champion Loyola S.C., runner-up Union S.C. (Anexo: Historial de la Primera Division de Venezuela, amateur-era rows; the 1948 season page is a red link). Participants, table and results not printed."
+    },
+    {
+      "id": "paraguayan-primera-division-1948",
+      "competition": "paraguayan-primera-division",
+      "name": "1948 Paraguayan Primera Division",
+      "participants": [
+        "olimpia-asuncion",
+        "cerro-porteno",
+        "sportivo-luqueno",
+        "guarani-asuncion",
+        "nacional-asuncion",
+        "river-plate-asuncion",
+        "libertad-asuncion",
+        "presidente-hayes-asuncion",
+        "atlantida-sport-club-asuncion",
+        "sol-de-america-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "R-875: 10 clubs, points-only except Olimpia (12-4-2). Olimpia first on 28; ties on 15 and 14 printed. No results staged."
     }
   ],
   "countryCalendars": [
@@ -228,6 +341,156 @@
         "notes": "No midweek day or no-match day is printed."
       },
       "notes": "Calendar-year season: label 1948, every month in the start year (inverted). The Rio and Sao Paulo leagues ran in parallel; the bounds cover both."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile48.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesc/chile48.html",
+          "notes": "No date printed (RSSSF round lists carry none); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesc/chile48.html"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
+    },
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "friday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948",
+          "notes": "No date printed (the page prints matrices without dates); placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1948"
+        ],
+        "notes": "No match dates printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the sources; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Anexo:Historial_de_la_Primera_Divisi%C3%B3n_de_Venezuela"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "monday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1948, every month in the start year (inverted)."
     }
   ]
 }

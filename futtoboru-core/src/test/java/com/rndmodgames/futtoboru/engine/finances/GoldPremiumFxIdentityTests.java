@@ -24,11 +24,12 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 class GoldPremiumFxIdentityTests extends BaseTest {
 
-    /** The retired file's (date, premium) pairs for Argentina, as written there. */
-    private static final String[][] OLD = { { "1890-01-01", "2.5" }, { "1891-01-01", "3.7" }, { "1892-01-01", "3.3" },
-            { "1893-01-01", "3.2" }, { "1894-01-01", "3.6" }, { "1895-01-01", "3.4" }, { "1896-01-01", "3.0" },
-            { "1897-01-01", "2.9" }, { "1898-01-01", "2.6" }, { "1899-11-01", "2.27" }, { "1917-01-01", "2.7" },
-            { "1927-08-25", "2.27" } };
+    /** ARG-PLAY-5: the sourced (date, premium) pairs (Williams 1920 yearly averages 1885-99, then the parities) for Argentina, as written there. */
+    private static final String[][] OLD = { { "1885-01-01", "1.37" }, { "1886-01-01", "1.39" }, { "1887-01-01", "1.35" },
+            { "1888-01-01", "1.48" }, { "1889-01-01", "1.91" }, { "1890-01-01", "2.51" }, { "1891-01-01", "3.87" },
+            { "1892-01-01", "3.32" }, { "1893-01-01", "3.24" }, { "1894-01-01", "3.57" }, { "1895-01-01", "3.44" },
+            { "1896-01-01", "2.96" }, { "1897-01-01", "2.91" }, { "1898-01-01", "2.58" }, { "1899-01-01", "2.25" },
+            { "1899-11-01", "2.2727" }, { "1914-01-01", "2.7" }, { "1927-08-25", "2.2727" } };
 
     private static List<GoldPremium.Change> oldSeries() {
         return java.util.Arrays.stream(OLD)
@@ -66,7 +67,7 @@ class GoldPremiumFxIdentityTests extends BaseTest {
         GameData data = GameData.loadDefault();
         assertEquals("", data.getReport().errorsText());
         FxRates.Table fx = FxRates.table(data);
-        assertEquals(12, fx.records("ars-mn", FxRates.GOLD_PREMIUM).size());
+        assertEquals(18, fx.records("ars-mn", FxRates.GOLD_PREMIUM).size());
         assertTrue(fx.records("ars-mn").stream().noneMatch(r -> FxRates.GOLD_COIN.equals(r.pivot())));
         assertEquals(fx.records("ars-mn"), fx.records("ars-mn", FxRates.OFFICIAL));
         // before the first official m$n record the 1930 rate still holds (the premium is not a rate to the dollar)

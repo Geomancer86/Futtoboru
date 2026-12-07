@@ -1,0 +1,105 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1965-09-14,stade-francais,futebol-clube-do-porto,0,0,6993,"Parc des Princes, Paris",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,futebol-clube-do-porto,stade-francais,1,0,25000,"Estádio das Antas, Porto",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-28,antwerp-fc,glentoran,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,glentoran,antwerp-fc,3,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-16,dos-1965,fc-barcelona,0,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-23,fc-barcelona,dos-1965,7,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,girondins-de-bordeaux,sporting-clube-de-portugal,0,4,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,sporting-clube-de-portugal,girondins-de-bordeaux,6,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-08,rfc-liege,nk-zagreb,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,nk-zagreb,rfc-liege,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-23,daring-club-de-bruxelles,aik,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-19,aik,daring-club-de-bruxelles,0,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-15,malmo-ff,tsv-1860-muenchen,0,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-28,tsv-1860-muenchen,malmo-ff,4,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-15,paok-thessaloniki,wiener-sport-club,2,1,,"Kaftanzoglio Stadium, Thessaloniki",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,wiener-sport-club,paok-thessaloniki,6,0,,"Praterstadion, Vienna",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,chelsea,as-roma,4,1,,"Stamford Bridge, London",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,as-roma,chelsea,0,0,,"Stadio Olimpico, Rome",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,ac-milan,rc-strasbourg,1,0,17500,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-27,rc-strasbourg,ac-milan,2,1,21000,"Stade de la Meinau, Strasbourg",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1-PO,1965-11-07,ac-milan,rc-strasbourg,1,1,12500,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 2-2; 1-1 after extra time; Milan advanced on a coin toss
+R1,1965-09-15,red-star-belgrade,acf-fiorentina,0,4,,"Stadion FK Crvena Zvezda, Belgrade",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-22,acf-fiorentina,red-star-belgrade,3,1,,"Stadio Comunale, Florence",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-28,fc-zbrojovka-brno,pfc-lokomotiv-plovdiv,2,0,2000,Brno,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,pfc-lokomotiv-plovdiv,fc-zbrojovka-brno,1,0,10000,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-29,leeds-united,torino-fc,2,1,33852,"Elland Road, Leeds",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-06,torino-fc,leeds-united,0,0,26000,"Stadio Comunale, Turin",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-08,hibernian,valencia-cf,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-12,valencia-cf,hibernian,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1-PO,1965-11-03,valencia-cf,hibernian,3,0,,Valencia,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 2-2; venue Valencia per RSSSF
+R1,1965-09-08,us-luxembourg-1965,1-fc-koeln,0,4,4463,"Stade Municipal, Luxembourg City",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-05,1-fc-koeln,us-luxembourg-1965,13,0,4448,"Müngersdorfer Stadion, Cologne",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-09-28,1-fc-nuernberg,everton,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R1,1965-10-12,everton,1-fc-nuernberg,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-10,hannover-96,futebol-clube-do-porto,5,0,5000,"Niedersachsenstadion, Hannover",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-12-08,futebol-clube-do-porto,hannover-96,2,1,25000,"Estádio das Antas, Porto",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-17,antwerp-fc,fc-barcelona,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-12-01,fc-barcelona,antwerp-fc,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-11-17,nk-zagreb,fc-brasov-1936,2,2,1000,"Stadion Maksimir, Zagreb",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,fc-brasov-1936,nk-zagreb,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-11-10,sporting-clube-de-portugal,rcd-espanyol,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,rcd-espanyol,sporting-clube-de-portugal,4,3,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;second leg: Espanyol home, 4-3, as RSSSF prints the aggregate 5-5; date not printed in the text read"
+R2-PO,1965-12-15,rcd-espanyol,sporting-clube-de-portugal,2,1,,Barcelona,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 5-5; venue Barcelona per RSSSF
+R2,1965-11-03,goztepe-sk,tsv-1860-muenchen,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,tsv-1860-muenchen,goztepe-sk,9,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-11-04,aik,servette-fc,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,servette-fc,aik,4,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-12-01,cuf-barreiro-1965,ac-milan,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,1965-12-08,ac-milan,cuf-barreiro-1965,2,0,9500,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2-PO,1965-12-29,ac-milan,cuf-barreiro-1965,1,0,6400,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 2-2
+R2,,wiener-sport-club,chelsea,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,chelsea,wiener-sport-club,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,1-fc-lokomotive-leipzig,leeds-united,1,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-12-01,leeds-united,1-fc-lokomotive-leipzig,0,0,32111,"Elland Road, Leeds",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,fc-basel,valencia-cf,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-12-08,valencia-cf,fc-basel,5,1,,"Estadio Mestalla, Valencia",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,aris-thessaloniki,1-fc-koeln,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,1-fc-koeln,aris-thessaloniki,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,ujpest-fc,everton,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,everton,ujpest-fc,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,dunfermline-athletic,b1903-1965,5,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,b1903-1965,dunfermline-athletic,2,4,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,acf-fiorentina,fc-zbrojovka-brno,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-12-05,fc-zbrojovka-brno,acf-fiorentina,4,0,,Brno,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,heart-of-midlothian,valerenga-fotball,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,,valerenga-fotball,heart-of-midlothian,1,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R2,1965-11-17,shamrock-rovers,real-zaragoza,1,1,10000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R2,,real-zaragoza,shamrock-rovers,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;date not printed in the text read
+R3,1966-02-02,hannover-96,fc-barcelona,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-16,fc-barcelona,hannover-96,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3-PO,1966-03-02,hannover-96,fc-barcelona,1,1,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 2-2, 1-1 after extra time, in Hannover; Barcelona advanced on a coin toss; date as returned by the fetch summary, which gives 2 March for all four third-round play-offs"
+R3,1966-01-26,rcd-espanyol,fc-brasov-1936,3,1,14800,"Estadi Sarrià, Barcelona",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-16,fc-brasov-1936,rcd-espanyol,4,2,13800,"Stadionul Tractorul, Brașov",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3-PO,1966-03-02,fc-brasov-1936,rcd-espanyol,0,1,13000,"Stadionul Tractorul, Brașov",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 5-5; date as returned by the fetch summary (see Hannover v Barcelona play-off)
+R3,1966-02-08,servette-fc,tsv-1860-muenchen,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-15,tsv-1860-muenchen,servette-fc,4,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-09,ac-milan,chelsea,2,1,11411,"San Siro, Milan",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-16,chelsea,ac-milan,2,1,59541,"Stamford Bridge, London",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3-PO,1966-03-02,ac-milan,chelsea,1,1,35000,"San Siro, Milan","https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 3-3, 1-1 after extra time; Chelsea advanced on a coin toss; date as returned by the fetch summary (see Hannover v Barcelona play-off)"
+R3,1966-02-02,leeds-united,valencia-cf,1,1,34414,"Elland Road, Leeds",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-16,valencia-cf,leeds-united,0,1,45000,"Estadio Mestalla, Valencia",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-02,1-fc-koeln,ujpest-fc,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-16,ujpest-fc,1-fc-koeln,4,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-01-26,dunfermline-athletic,fc-zbrojovka-brno,2,0,15000,"East End Park, Dunfermline",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-02-16,fc-zbrojovka-brno,dunfermline-athletic,0,0,5000,"Stadion Za Lužánkami, Brno",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-01-12,heart-of-midlothian,real-zaragoza,3,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3,1966-01-26,real-zaragoza,heart-of-midlothian,2,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+R3-PO,1966-03-02,real-zaragoza,heart-of-midlothian,1,0,,Zaragoza,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;play-off after level aggregate 5-5, in Zaragoza; date as returned by the fetch summary (see Hannover v Barcelona play-off)"
+QF,1966-03-16,fc-barcelona,rcd-espanyol,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-23,rcd-espanyol,fc-barcelona,0,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-15,tsv-1860-muenchen,chelsea,2,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-29,chelsea,tsv-1860-muenchen,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-02,leeds-united,ujpest-fc,4,1,40462,"Elland Road, Leeds",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-09,ujpest-fc,leeds-united,1,1,30000,"Megyeri úti Stadium, Budapest",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+QF,1966-03-16,dunfermline-athletic,real-zaragoza,1,0,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;RSSSF prints ""(aet)"" against this tie; not explained on the page"
+QF,1966-03-30,real-zaragoza,dunfermline-athletic,4,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-04-27,fc-barcelona,chelsea,2,0,70000,"Camp Nou, Barcelona",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-05-11,chelsea,fc-barcelona,2,0,40073,"Stamford Bridge, London",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;aggregate 2-2; Barcelona won the toss to play the replay at home
+SF-PO,1966-05-25,fc-barcelona,chelsea,5,0,40000,"Camp Nou, Barcelona",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;replay after level aggregate 2-2; Barcelona won 7-2 overall (aggregate as the page counts the replay)
+SF,1966-04-20,real-zaragoza,leeds-united,1,0,35000,"La Romareda, Zaragoza",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html
+SF,1966-04-27,leeds-united,real-zaragoza,2,1,45008,"Elland Road, Leeds",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;aggregate 2-2; Leeds won the toss to play the replay at home
+SF-PO,1966-05-11,leeds-united,real-zaragoza,1,3,43046,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;replay after level aggregate 2-2; RSSSF prints ""3-1, in Zaragoza"" for this play-off, Wikipedia the Elland Road match as staged; PM at fold: venue blanked - Wikipedia prints Elland Road, RSSSF prints Zaragoza; host disputed, columns follow the Wikipedia order"
+F,1966-09-14,fc-barcelona,real-zaragoza,0,1,70000,"Camp Nou, Barcelona","https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;first leg; dates, venues and attendances from RSSSF"
+F,1966-09-21,real-zaragoza,fc-barcelona,2,4,35000,"La Romareda, Zaragoza",https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup;https://www.rsssf.org/ec/ec196566.html;second leg after extra time; Barcelona 4-3 on aggregate

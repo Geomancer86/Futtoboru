@@ -6,6 +6,13 @@
   "seasons": [
     "1891"
   ],
+  "level": "L2",
+  "squadTarget": 16,
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1891.html",
+    "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "ARG-PLAY-6 (D71): L2 by tools/data/pack_gate.py 1891 --level L2; 5 clubs, every squad 16+ men (real men first, the rest generated D65 fillers, English pool); calendar-year season, English laws by date; the 1891 league dissolves on 1 Jan 1892.",
   "startSeasons": [
     "1891"
   ],
@@ -17,6 +24,7 @@
     "seasons/1891/contracts.json",
     "seasons/1891/economy.json",
     "seasons/1891/history.json",
+    "seasons/1891/results.json",
     "seasons/1891/season.json",
     "seasons/1891/squads.json",
     "text/en/history.json",
