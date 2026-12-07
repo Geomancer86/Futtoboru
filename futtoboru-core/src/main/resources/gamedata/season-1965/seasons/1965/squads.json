@@ -17299,5 +17299,439 @@
     "socios": 1900,
     "manager": "miguel-angel-kaufmann-1915",
     "president": "juan-perez-1906"
+  },
+  {
+    "club": "club-atletico-defensores-unidos",
+    "players": [
+      "luis-gallo-1938",
+      "carlos-alberto-paz-1939",
+      "oscar-franco-1944",
+      "oscar-aguirre-suarez-1941",
+      "carlos-alberto-tapia-1939",
+      "carlos-alberto-contreras-1943",
+      "pedro-pablo-zarich-1942",
+      "agustin-zubiria-1942",
+      "ruben-pachame-1944",
+      "domingo-longo-1937",
+      "jose-zubiria-1942",
+      "oscar-zapata-1944",
+      "norberto-luis-lucero-1937",
+      "ricardo-paez-1939",
+      "faustino-videla-1942",
+      "miguel-rossi-1938",
+      "faustino-perez-1938",
+      "victor-toledo-1944",
+      "ruben-vazquez-1940",
+      "roberto-oscar-leiva-1941"
+    ],
+    "notes": "ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the 1965 start in no league; generated squad (placeholder). ARG65-03: ground generated (placeholder). ARG65-04: balance 812000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "luis-gallo-1938": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "carlos-alberto-paz-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-franco-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oscar-aguirre-suarez-1941": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "carlos-alberto-tapia-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "carlos-alberto-contreras-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "pedro-pablo-zarich-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "agustin-zubiria-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ruben-pachame-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "domingo-longo-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-zubiria-1942": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "oscar-zapata-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "norberto-luis-lucero-1937": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ricardo-paez-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "faustino-videla-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "miguel-rossi-1938": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "faustino-perez-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "victor-toledo-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "ruben-vazquez-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-oscar-leiva-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "luis-gallo-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-alberto-paz-1939": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-franco-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-aguirre-suarez-1941": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-alberto-tapia-1939": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-alberto-contreras-1943": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pedro-pablo-zarich-1942": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "agustin-zubiria-1942": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-pachame-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "domingo-longo-1937": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-zubiria-1942": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-zapata-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "norberto-luis-lucero-1937": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ricardo-paez-1939": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "faustino-videla-1942": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-rossi-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "faustino-perez-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "victor-toledo-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ruben-vazquez-1940": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roberto-oscar-leiva-1941": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "club-atletico-defensores-unidos-ground",
+    "currency": "ars-mn",
+    "balance": 812000,
+    "wageBill": 3047000,
+    "socios": 2000,
+    "manager": "jose-fogel-1918",
+    "president": "juan-chiesa-1900"
+  },
+  {
+    "club": "pilar-1965",
+    "players": [
+      "mario-prospitti-1943",
+      "mario-duarte-1944",
+      "fermin-quiroga-1939",
+      "victor-longo-1940",
+      "horacio-luis-mancini-1944",
+      "daniel-gimenez-1945",
+      "edgardo-medina-1944",
+      "miguel-zanabria-1944",
+      "martin-rodriguez-1939",
+      "oscar-alfredo-nunez-1943",
+      "jorge-vera-1945",
+      "carlos-santillan-1941",
+      "domingo-artime-1938",
+      "enrique-dufour-1945",
+      "oscar-salinas-1937",
+      "alberto-ruben-benitez-1940",
+      "anibal-ernesto-benitez-1939",
+      "anibal-menendez-1938",
+      "oscar-montenegro-1938",
+      "pascual-conti-1937"
+    ],
+    "notes": "ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the 1965 start in no league; generated squad (placeholder). ARG65-03: ground generated (placeholder). ARG65-04: balance 764000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "mario-prospitti-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "mario-duarte-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fermin-quiroga-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "victor-longo-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "horacio-luis-mancini-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "daniel-gimenez-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edgardo-medina-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "miguel-zanabria-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "martin-rodriguez-1939": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "oscar-alfredo-nunez-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-vera-1945": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "carlos-santillan-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "domingo-artime-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "enrique-dufour-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oscar-salinas-1937": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alberto-ruben-benitez-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "anibal-ernesto-benitez-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "anibal-menendez-1938": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "oscar-montenegro-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "pascual-conti-1937": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "mario-prospitti-1943": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-duarte-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "fermin-quiroga-1939": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "victor-longo-1940": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "horacio-luis-mancini-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "daniel-gimenez-1945": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "edgardo-medina-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "miguel-zanabria-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "martin-rodriguez-1939": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-alfredo-nunez-1943": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jorge-vera-1945": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-santillan-1941": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "domingo-artime-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "enrique-dufour-1945": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-salinas-1937": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alberto-ruben-benitez-1940": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-ernesto-benitez-1939": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-menendez-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-montenegro-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pascual-conti-1937": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    },
+    "ground": "pilar-1965-ground",
+    "currency": "ars-mn",
+    "balance": 764000,
+    "wageBill": 2865000,
+    "socios": 1900,
+    "manager": "juan-pizarro-1923",
+    "president": "celestino-arrieta-1916"
   }
 ]

@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 211925,
+  "next": 211978,
   "ids": {
     "continent": {},
     "country": {},
@@ -90,7 +90,9 @@
       "talleres-remedios-de-escalada": 210076,
       "velez-sarsfield": 210077,
       "victoriano-arenas-1965": 210078,
-      "villa-dalmine": 210079
+      "villa-dalmine": 210079,
+      "club-atletico-defensores-unidos": 211925,
+      "pilar-1965": 211926
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -172,7 +174,9 @@
       "talleres-remedios-de-escalada-ground": 210156,
       "velez-sarsfield-ground": 210157,
       "victoriano-arenas-1965-ground": 210158,
-      "villa-dalmine-ground": 210159
+      "villa-dalmine-ground": 210159,
+      "club-atletico-defensores-unidos-ground": 211927,
+      "pilar-1965-ground": 211928
     },
     "person": {
       "alberto-carrizo-1944": 210160,
@@ -1934,17 +1938,66 @@
       "walter-hernan-novak-1939": 211921,
       "walter-hernan-romano-1939": 211922,
       "walter-palumbo-1937": 211923,
-      "walter-soria-1940": 211924
+      "walter-soria-1940": 211924,
+      "agustin-zubiria-1942": 211929,
+      "alberto-ruben-benitez-1940": 211930,
+      "anibal-ernesto-benitez-1939": 211931,
+      "anibal-menendez-1938": 211932,
+      "carlos-alberto-contreras-1943": 211933,
+      "carlos-alberto-paz-1939": 211934,
+      "carlos-alberto-tapia-1939": 211935,
+      "carlos-santillan-1941": 211936,
+      "celestino-arrieta-1916": 211937,
+      "daniel-gimenez-1945": 211938,
+      "domingo-artime-1938": 211939,
+      "domingo-longo-1937": 211940,
+      "edgardo-medina-1944": 211941,
+      "enrique-dufour-1945": 211942,
+      "faustino-perez-1938": 211943,
+      "faustino-videla-1942": 211944,
+      "fermin-quiroga-1939": 211945,
+      "horacio-luis-mancini-1944": 211946,
+      "jorge-vera-1945": 211947,
+      "jose-fogel-1918": 211948,
+      "jose-zubiria-1942": 211949,
+      "juan-chiesa-1900": 211950,
+      "juan-pizarro-1923": 211951,
+      "luis-gallo-1938": 211952,
+      "mario-duarte-1944": 211953,
+      "mario-prospitti-1943": 211954,
+      "martin-rodriguez-1939": 211955,
+      "miguel-rossi-1938": 211956,
+      "miguel-zanabria-1944": 211957,
+      "norberto-luis-lucero-1937": 211958,
+      "oscar-aguirre-suarez-1941": 211959,
+      "oscar-alfredo-nunez-1943": 211960,
+      "oscar-franco-1944": 211961,
+      "oscar-montenegro-1938": 211962,
+      "oscar-salinas-1937": 211963,
+      "oscar-zapata-1944": 211964,
+      "pascual-conti-1937": 211965,
+      "pedro-pablo-zarich-1942": 211966,
+      "ricardo-paez-1939": 211967,
+      "roberto-oscar-leiva-1941": 211968,
+      "ruben-pachame-1944": 211969,
+      "ruben-vazquez-1940": 211970,
+      "victor-longo-1940": 211971,
+      "victor-toledo-1944": 211972
     },
     "region": {},
     "season": {
-      "1965": 211600
+      "1965": 211600,
+      "1966": 211973
     },
     "edition": {
       "argentine-primera-division-1965": 211601,
       "argentine-primera-b-1965": 211602,
       "argentine-primera-c-1965": 211603,
-      "argentine-primera-d-1965": 211604
+      "argentine-primera-d-1965": 211604,
+      "argentine-primera-division-1966": 211974,
+      "argentine-primera-b-1966": 211975,
+      "argentine-primera-c-1966": 211976,
+      "argentine-primera-d-1966": 211977
     },
     "rule": {},
     "wage": {},
