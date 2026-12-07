@@ -87,11 +87,21 @@ public final class NewCareerBuilder {
 
     /** A country of the world step: its clubs, the competitions they play in and the players they bring. */
     public record CountryOption(Country country, int clubs, int estimatedPlayers, List<String> leagues,
-            List<String> cups) {
+            List<String> cups, boolean background) {
 
-        /** a country without clubs in the data cannot be simulated */
+        public CountryOption(Country country, int clubs, int estimatedPlayers, List<String> leagues,
+                List<String> cups) {
+            this(country, clubs, estimatedPlayers, leagues, cups, false);
+        }
+
+        /** a country without clubs in the data cannot be simulated; a background country is never ticked (WORLD-AIONLY) */
         public boolean available() {
-            return clubs > 0;
+            return clubs > 0 && !background;
+        }
+
+        /** the same country shown as an AI-only league in the background of this career */
+        public CountryOption asBackground() {
+            return new CountryOption(country, clubs, estimatedPlayers, leagues, cups, true);
         }
     }
 
@@ -264,9 +274,38 @@ public final class NewCareerBuilder {
         // W65-02: only the states of the start day (no West Germany in 1888, no Russia beside the USSR in 1965)
         List<Country> offered = com.rndmodgames.futtoboru.system.data.StatesByDate.offered(database().getCountries(),
                 startDay(season));
+        Set<Country> background = backgroundCountries(season);
         for (Country country : listed) {
-            if (offered.contains(country)) {
+            if (offered.contains(country) && !background.contains(country)) {
                 out.add(countryOption(country));
+            }
+        }
+        // WORLD-AIONLY: the countries that only run as background leagues, last, never tickable
+        for (Country country : background) {
+            if (offered.contains(country)) {
+                out.add(countryOption(country).asBackground());
+            }
+        }
+        return out;
+    }
+
+    /**
+     * WORLD-AIONLY: the countries whose league runs only as an AI background league in this start (the foreign league
+     * manifest, from its first year on), those the start season does not hold itself. Empty when the season lists no
+     * country (a preview) or the manifest has none yet.
+     */
+    public Set<Country> backgroundCountries(Season season) {
+        Set<Country> out = new LinkedHashSet<>();
+        if (season == null || season.getStartDate() == null || season.getCountries() == null
+                || season.getCountries().isEmpty()) {
+            return out;
+        }
+        int year = season.getStartDate().getYear();
+        for (com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest.Entry e
+                : com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest.entries()) {
+            Country country = e.country() == null ? null : database().getCountryByDataId(e.country());
+            if (country != null && e.firstYear() <= year && !season.getCountries().contains(country)) {
+                out.add(country);
             }
         }
         return out;
