@@ -37,6 +37,12 @@ class GameDataTests {
         GameData data = GameData.loadDefault();
 
         assertEquals("", data.getReport().errorsText());
+        // CONT-01/03: the continental files load as history and their organisers resolve to confederation bodies
+        assertEquals(List.of("copa-libertadores", "european-cup"),
+                data.continental().all().stream().map(ContinentalCompetitions.Competition::id).toList());
+        assertEquals(10, data.continental().get("european-cup").editions().size());
+        assertEquals("uefa", data.continentalOrganiser("european-cup").id());
+        assertEquals("conmebol", data.continentalOrganiser("copa-libertadores").id());
         assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26", "season-1965-66", "season-1893", "season-1891", "season-1965"),
                 data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19, C2-18a
         // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
@@ -315,7 +321,7 @@ class GameDataTests {
         GameData.Source base = SeasonPackFixture.coreOnly(); // START-89: core only
         String squads = base.read("core/seasons/1888-89/squads.json")
                 .replace("\"fred-dewhurst-1863\": { \"position\": \"inside-right\"",
-                        "\"fred-dewhurst-1863\": { \"position\": \"striker\"")
+                        "\"fred-dewhurst-1863\": { \"position\": \"wizard\"")
                 .replace("\"jack-edwards-1867\": {", "\"someone-else-1860\": {")
                 .replaceAll("(?<k>\"archie-hunter-1859\": \\{\\s*\"value\": )18,", "${k}30,"); // the dribbling entry only, not footballIq values
         GameData data = GameData.load(new GameData.Source() {
