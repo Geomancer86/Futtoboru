@@ -13,6 +13,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
 
@@ -32,7 +33,11 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Observers;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
+import com.rndmodgames.futtoboru.data.Authority;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.DetailPresets;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
@@ -433,5 +438,64 @@ class HypeTests extends BaseTest {
         assertFalse(Hype.levelAllows(Detail.SCORES));
         assertFalse(Hype.levelAllows(Detail.NAMES));
         assertFalse(Hype.levelAllows(Detail.OFF));
+    }
+
+    private static League league(SaveGame g, String dataId, int level, Club... clubs) {
+        League l = new League();
+        l.setId(g.getIdAllocator().nextId());
+        l.setName(dataId);
+        l.setDataId(dataId);
+        l.setLevel(level);
+        l.setLeagueClubs(new ArrayList<>());
+        g.getMainAuthority().getLeagues().add(l);
+        for (Club c : clubs) {
+            Leagues.join(g, l, c);
+        }
+        return l;
+    }
+
+    /** RG-7b through the real club-to-league lookup: Full, Squads, Scores and Names levels, set as the game sets them */
+    @Test
+    void onlyAClubInAFullLeagueIsTalkedAboutAndAMoveIsCounted() {
+        SaveGame g = world(false);
+        g.setMainAuthority(new Authority());
+        g.getMainAuthority().setLeagues(new ArrayList<>());
+        List<Club> clubs = g.getAllClubs();
+        Club full = clubs.get(0);
+        Club squads = clubs.get(1);
+        Club scores = club(3L, 103L, 15);
+        Club names = club(4L, 104L, 15);
+        clubs.add(scores);
+        clubs.add(names);
+        for (Club c : new Club[] { scores, names }) {
+            for (Observers.Observer o : Observers.committee(c)) {
+                Perception.watch(g, o.key(), c.getPlayers().get(0), 900f);
+            }
+        }
+        league(g, "lg-full", 1, full);
+        league(g, "lg-squads", 2, squads);
+        league(g, "lg-scores", 3, scores);
+        league(g, "lg-names", 4, names);
+        WorldOptions.recordLeagueDetail(g, DetailPresets.TIERS, Map.of("lg-full", Detail.FULL,
+                "lg-squads", Detail.SQUADS, "lg-scores", Detail.SCORES, "lg-names", Detail.NAMES));
+        LocalDate day = MONDAY;
+        assertEquals(1, Hype.young(g, full, day).size());
+        assertTrue(Hype.young(g, squads, day).isEmpty(), "Squads: no hype");
+        assertTrue(Hype.young(g, scores, day).isEmpty(), "Scores: no men talked about");
+        assertTrue(Hype.young(g, names, day).isEmpty(), "Names: no men talked about");
+
+        mondays(g, 80, 5L);
+        Set<Long> subjects = new HashSet<>();
+        for (HypeClaim c : g.getHypeClaims()) {
+            subjects.add(c.getSubject());
+        }
+        assertFalse(subjects.isEmpty(), "the Full club's man is talked about");
+        assertEquals(Set.of(101L), subjects, "claims only for the man at the Full club");
+
+        // a man moved from the Squads club to the Full club is counted again
+        Player moved = squads.getPlayers().remove(0);
+        full.getPlayers().add(moved);
+        assertEquals(2, Hype.young(g, full, day).size());
+        assertTrue(Hype.young(g, squads, day).isEmpty());
     }
 }
