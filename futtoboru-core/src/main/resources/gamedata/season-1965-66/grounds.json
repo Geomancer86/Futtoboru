@@ -89,7 +89,18 @@
     ],
     "notes": "R-329: no capacity printed; no coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1932,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "brechin-city-ground-1965",
@@ -108,7 +119,18 @@
       "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
     ],
     "notes": "R-329: capacity 9,271; no opening year printed. Earlier grounds Glyn Road 1884-96, Millfields Road to 1930, Lea Bridge Road 1930-37; no coordinates read.",
-    "capacity": 9271
+    "capacity": 9271,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "brunton-park",
@@ -120,7 +142,18 @@
       "https://en.wikipedia.org/wiki/Carlisle_United_F.C."
     ],
     "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "burton-albion-1965-ground",
@@ -140,7 +173,18 @@
       "https://en.wikipedia.org/wiki/Carrow_Road"
     ],
     "notes": "R-786: infobox Opened 1935, tenant Norwich City (1935-present); capacity not read. Unverified. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "celtic-park-1892",
@@ -152,7 +196,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Celtic_Park"
     ],
-    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given."
+    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "colchester-united-ground-1965",
@@ -209,7 +264,18 @@
       "https://en.wikipedia.org/wiki/Dundee_F.C."
     ],
     "notes": "R-77: no exact opening date, first match or early capacity on the pages. Dundee's first League game was 12 Aug 1893 at West Craigie Park (3-3 v Rangers); the early home was Carolina Port (not staged). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 26500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "east-end-park",
@@ -219,7 +285,18 @@
       "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
     ],
     "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "east-fife-ground-1965",
@@ -239,7 +316,18 @@
       "https://en.wikipedia.org/wiki/Easter_Road"
     ],
     "notes": "R-77: in 1902 Hibs considered moving to Aberdeen; in 1909 work began on a Piershill ground but a North British Railway court order let a railway be built over it. A 25-year lease came only in 1922; the 1924 rebuild raised capacity to 45,000. The page does not mention Powderhall as a former Hibs ground. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "elgin-city-fc-ground",
@@ -258,7 +346,18 @@
       "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
     ],
     "notes": "R-116: opening date and the 1930s capacity are not on the page read; no rent or coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fir-park",
@@ -270,7 +369,18 @@
       "https://en.wikipedia.org/wiki/Motherwell_F.C."
     ],
     "notes": "R-77: opened 1895 on the stadium page, but the page also says the move was in 1896 and the club page says 'up until 1895'; 1895 used. Capacity about 35,000 before 1977 (record 35,632, a 1951-52 Scottish Cup replay v Rangers). Lord Hamilton's racing colours, claret and amber, became the club's in 1913 (replacing blue). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fleetwood-1965-ground",
@@ -407,7 +517,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ibrox_Stadium"
     ],
-    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899."
+    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "inverness-caledonian-ground",
@@ -453,7 +574,18 @@
       "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
     ],
     "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "oxford-united-ground-1965",
@@ -501,7 +633,18 @@
       "https://en.wikipedia.org/wiki/Torquay_United_F.C."
     ],
     "notes": "R-111: capacity 6,200 at present (about 3,000 seated); record 21,908 (Huddersfield Town, FA Cup fourth round, 29 January 1955). The 1920s capacity and rent are not on the pages; the land is owned by the local council (undated). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "portman-road",
@@ -513,7 +656,18 @@
     ],
     "notes": "Capacity then not given. R-23: Ipswich moved there in 1884 from Broomhill Park. The land belongs to the borough council; no 1880s-90s landlord, capacity or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1884,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "queen-of-the-south-ground-1965",
@@ -541,7 +695,18 @@
       "https://en.wikipedia.org/wiki/Aldershot_F.C."
     ],
     "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "romford-1965-ground",
@@ -587,7 +752,18 @@
       "https://en.wikipedia.org/wiki/Chester_City_F.C."
     ],
     "notes": "R-116: the page gives no opening date, capacity or rent for Sealand Road (the 6,500 capacity on the page is the later Deva Stadium); no coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 19500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "selkirk-1965-ground",
@@ -625,7 +801,18 @@
       "https://en.wikipedia.org/wiki/Southend_Stadium"
     ],
     "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "st-johnstone-ground-1965",
@@ -672,7 +859,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Tannadice_Park"
     ],
-    "notes": "R-77: Hibs outbid Wanderers' rent; Wanderers stripped the stand, changing rooms, fencing and goalposts before leaving. Original capacity around 10,000; 15,000 for a Qualifying Cup tie v Forfar Athletic on 1 Nov 1913."
+    "notes": "R-77: Hibs outbid Wanderers' rent; Wanderers stripped the stand, changing rooms, fencing and goalposts before leaving. Original capacity around 10,000; 15,000 for a Qualifying Cup tie v Forfar Athletic on 1 Nov 1913.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "wealdstone-1965-ground",

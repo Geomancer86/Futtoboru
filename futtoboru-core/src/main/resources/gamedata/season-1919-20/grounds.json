@@ -17,7 +17,18 @@
       "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
     ],
     "notes": "R-82: first match, capacity and cost not read. Hull City's first League season, 1905-06, was played before it opened. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "boleyn-ground-upton-park",
@@ -30,7 +41,18 @@
       "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
     ],
     "notes": "R-80: tenancy taken in 1904 (first match not given). From about 1912 West Ham rented Green Street House and grounds in East Ham from the Roman Catholic Church (the page marks this citation needed). Rent, capacity and early stands not given; the 35,016 on the page is the capacity at closure (2016). Coordinates 51.5319, 0.0394. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "boundary-park",
@@ -41,7 +63,18 @@
       "https://en.wikipedia.org/wiki/Oldham_Athletic_A.F.C."
     ],
     "notes": "R-86 minimal record: the page says Boundary Park was originally opened for Oldham County F.C. and Pine Villa moved in after County folded in 1899; the opening year 1896 is not on the page read (placeholder from the page's date for the park, unverified; first-read text cut off). Capacity, rent and ownership not researched. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "castleford-town-ground",
@@ -71,7 +104,18 @@
     ],
     "notes": "R-76: first gate-money match v Minerva, Middlesex Senior Cup, 10 Oct 1896 (the club page says it began playing there in 1896); Leitch scheme cost 15,000 pounds, a record then; court case Jan 1905. Capacity 1896-1905 not given (about 1,000 seats in the first stand); no record crowd before 1910. Earlier grounds 1879-96: Mud Pond (Star Road), Lillie Road, Ranelagh House, Barn Elms, Parsons Green, Half Moon Putney, Captain James Field. Coordinates 51.475, -0.2217. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1896,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "darlington-ground",
@@ -102,7 +146,18 @@
       "https://en.wikipedia.org/wiki/Arsenal_F.C."
     ],
     "notes": "R-80: opened 6 September 1913, Arsenal 2-1 Leicester Fosse in the Second Division (Tommy Benfield scored the first goal, George Jobey the first for Arsenal); built hurriedly over the summer and not fully finished. Leased for 21 years for 20,000 pounds (the page's wording; no annual rent given). One stand on the east side, banked terracing on three sides; cost 125,000 pounds; intended to hold 90,000 (a design goal, not staged). Crowd not given on the page. Record 73,295 (1935) is later. Replaced the Manor Ground, Plumstead (manor-ground-plumstead). Coordinates 51.5578, -0.1028. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 37500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "highfield-road-coventry",
@@ -113,7 +168,18 @@
     ],
     "notes": "R-76: capacity not read. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1899,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "horsley-hill",
@@ -154,7 +220,18 @@
       "https://en.wikipedia.org/wiki/Huddersfield_Town_A.F.C."
     ],
     "notes": "R-92 minimal record: opening, Leitch plans and record from the two pages; the ground page gives no capacity; the club page names 34,000 as the planned capacity. Rent and value not researched. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 36000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "meadow-lane-1910",
@@ -167,7 +244,18 @@
       "https://en.wikipedia.org/wiki/Notts_County_F.C."
     ],
     "notes": "R-80: County moved there 3 September 1910; first game 1-1 v Nottingham Forest before 27,000 paying 775 pounds. A temporary stand from Trent Bridge was used at first. Landlord the city council (named only generally); rent and cost not given. No capacity or record for the period (47,310 in 1955 is later). Core meadow-lane-1886 (Notts Rangers) is a separate record; whether it is the same site is not confirmed. Coordinates 52.9425, -1.1372. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "millmoor",
@@ -178,7 +266,18 @@
       "https://en.wikipedia.org/wiki/Rotherham_County_F.C."
     ],
     "notes": "R-104: earlier grounds Greasbrough Road and the Red House Ground (from 1882); capacity not on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "mtk-budapest-ground",
@@ -209,7 +308,18 @@
       "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
     ],
     "notes": "R-105: opening capacity not on the page (closing capacity 21,508 in 2009; record 62,634, Wales v England 17 Oct 1959). Coordinates 51.4747 N 3.2000 W from the page: not staged as a field. R-106: first purpose-built ground of the club, replacing Sophia Gardens (which lacked the facilities needed to join the Southern League). Cardiff Corporation granted the lease (seven years at 90 pounds a year at the start; later the city council as landlord); the page also lists the club as owner. Capacity 21,508 at closure in 2009 and record 62,634 (Wales v England, 17 October 1959): the 1920s capacity is not on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 15000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "old-recreation-ground-hanley",
@@ -219,7 +329,18 @@
       "https://en.wikipedia.org/wiki/Port_Vale_F.C."
     ],
     "notes": "R-760 (unverified): \"The Old Recreation Ground was Vale's home from 1913 to 1950\" (History section says 1912) Opened year not printed on the page read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "old-trafford",
@@ -233,7 +354,18 @@
       "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914. R-179: venue of 3 matches of the 1966 World Cup: Portugal 3-1 Hungary (13 July, 29,886); Portugal 3-0 Bulgaria (16 July, 25,438); Hungary 3-1 Bulgaria (20 July, 24,129). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: opened 19 February 1910, United 3-4 Liverpool (Sandy Turnbull scored the first goal; crowd not given on the page). Built by Brameld and Smith of Manchester; original budget 60,000 pounds including land, infobox cost 90,000 pounds. Planned for 100,000, reduced to about 80,000 because of rising costs (80,000 staged). Hosted the 1911 FA Cup final replay, Bradford City 1-0 Newcastle United (Jimmy Speirs), 58,000: the largest pre-1914 figure the page mentions. Coordinates 53.4631, -2.2914. R-179: venue of 3 matches of the 1966 World Cup: Portugal 3-1 Hungary (13 July, 29,886); Portugal 3-0 Bulgaria (16 July, 25,438); Hungary 3-1 Bulgaria (20 July, 24,129). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "park-avenue-bradford",
@@ -244,7 +376,18 @@
     ],
     "notes": "R-760 (unverified): club founded 1907 (lead), played at Park Avenue until \"selling Park Avenue in 1973\"; ground page: football club sold the ground in 1973 Opened year as printed on the ground page infobox. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1872,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "rochdale-ground",
@@ -295,7 +438,18 @@
       "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)",
       "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
     ],
-    "notes": "R-80: opened 26 December 1906 by Sir John Holder; first match Birmingham 0-0 Middlesbrough before 32,000 (snow delayed kick-off an hour). Site found by director Harry Morris, Harry Pumfrey surveyor and engineer; cost 10,000 pounds; 21-year lease (landlord and rent not named, ownedByClub false). Capacity 'estimated at 75,000' on the page (staged as that estimate). Record 66,844 / 67,341 (1939) is later; the 28,000 v Aston Villa in 1905 was at Muntz Street. Coordinates 52.4758, -1.8681."
+    "notes": "R-80: opened 26 December 1906 by Sir John Holder; first match Birmingham 0-0 Middlesbrough before 32,000 (snow delayed kick-off an hour). Site found by director Harry Morris, Harry Pumfrey surveyor and engineer; cost 10,000 pounds; 21-year lease (landlord and rent not named, ownedByClub false). Capacity 'estimated at 75,000' on the page (staged as that estimate). Record 66,844 / 67,341 (1939) is later; the 28,000 v Aston Villa in 1905 was at Muntz Street. Coordinates 52.4758, -1.8681.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 27500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "thornycrofts-woolston-ground",
@@ -326,6 +480,17 @@
     "notes": "R-63: opening friendly v Notts County 4 Sep 1899 (4-1, about 5,000, 115 pounds); first competitive match v Queens Park Rangers five days later (1-0, 11,000). Lease required a guarantee of 1,000 spectators for first-team matches and 500 for reserves; groundsman John Over cleared the greenhouses. No 1899 capacity given. Coordinates 51.6033, -0.0658 (later stadium). | R-80: check: already staged with opening and coordinates; no pre-1914 capacity or record figures were read (not duplicated). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1899,
     "ownedByClub": false,
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   }
 ]
