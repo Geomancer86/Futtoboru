@@ -207,7 +207,7 @@ class Argentina1965BooksTests extends BaseTest {
             }
         }
         assertTrue(weeks >= 4, "wages posted every week of the month: " + weeks);
-        // January is the close season of the calendar-year league (summer pay): the week's pay is the contracts' own
+        // January is outside the calendar-year league, but a pack club pays the playing wage the year round (FIX-ARG-WAGES)
         boolean summer = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.isCloseSeason(boca,
                 LocalDate.of(1965, 1, 15));
         BigDecimal weekly = com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(boca, summer);

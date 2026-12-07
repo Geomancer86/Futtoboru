@@ -154,6 +154,9 @@ public final class CareerCurrency {
         if (currency == null || !GameOptions.poundLine() || pounds == null) {
             return null;
         }
+        if (BookMoney.tableRate(club(), day) != null) {
+            return line(pounds); // FIX-ARG-WAGES: on the dated table (1965) engine pounds are sterling at the day's rate
+        }
         return poundLine(pounds, currency, GoldPremium.on(country(), day));
     }
 
@@ -225,13 +228,23 @@ public final class CareerCurrency {
         if (currency == null || !amount.currency().equals(clubMoney(day))) {
             return null;
         }
+        // FIX-ARG-WAGES: once the money's dated table has started (m$n from 1930) the line is the sum at the day's
+        // exchange rate; before it (1891/1893) the era rate and the gold premium, as ARG-PLAY-4 had it
+        BigDecimal dated = BookMoney.tableRate(club(), day);
+        if (dated != null) {
+            return line(amount.value().divide(dated, 4, RoundingMode.HALF_UP));
+        }
         BigDecimal pounds = amount.value().divide(currency.perPound(), 10, RoundingMode.HALF_UP);
         return poundLine(pounds, currency, GoldPremium.on(country(), day));
     }
 
     /** {@link #poundLine(BigDecimal, LocalDate)} with the currency and premium given (always a line) */
     public static String poundLine(BigDecimal pounds, Currency currency, BigDecimal premium) {
-        BigDecimal st = sterling(pounds, currency, premium);
+        return line(sterling(pounds, currency, premium));
+    }
+
+    /** the faint "(about £98)" for a sum already in sterling: whole pounds from a pound up, £sd below */
+    private static String line(BigDecimal st) {
         BigDecimal shown = st.abs().compareTo(BigDecimal.ONE) >= 0 ? st.setScale(0, RoundingMode.HALF_UP) : st;
         return LanguageModLoader.format("money_pound_line", Money.formatSd(shown));
     }

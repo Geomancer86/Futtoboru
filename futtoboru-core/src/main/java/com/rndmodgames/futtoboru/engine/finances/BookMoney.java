@@ -238,7 +238,34 @@ public final class BookMoney {
     /** ECO-11: {@code band} (engine pounds) in the club's book money; the same band for a club without a rate */
     public static com.rndmodgames.futtoboru.data.ContractBand termsBand(Club club,
             com.rndmodgames.futtoboru.data.ContractBand band) {
-        return band == null ? null : band.inMoney(rate(club));
+        if (band == null) {
+            return null;
+        }
+        // FIX-ARG-WAGES: a start pack's club (1965 Argentina) prices its band as its opening contracts were set: the
+        // book money times the pack's wage scale (PackBooks); no scale, the plain rate (every other club unchanged)
+        BigDecimal rate = rate(club);
+        BigDecimal scale = club != null ? club.getWageScale() : null;
+        if (scale != null && scale.signum() > 0) {
+            rate = (rate != null ? rate : BigDecimal.ONE).multiply(scale);
+        }
+        return band.inMoney(rate);
+    }
+
+    /**
+     * FIX-ARG-WAGES: the club's units per pound from the dated exchange table on {@code day}, once its money's table
+     * has started (Argentina's m$n from 1930); null before it, for a £ club or without a day (the era rate governs then)
+     */
+    public static BigDecimal tableRate(Club club, LocalDate day) {
+        if (day == null || rate(club, day) == null) {
+            return null;
+        }
+        FxRates.Table table = FxRates.table();
+        java.util.List<FxRates.Rate> own = table == null ? java.util.List.of() : table.records(club.getBookCurrency());
+        if (own.isEmpty() || day.isBefore(own.get(0).day())) {
+            return null;
+        }
+        BigDecimal r = table.rate(Amount.GBP, club.getBookCurrency(), day);
+        return r == null || r.signum() <= 0 ? null : r;
     }
 
     /**

@@ -82,7 +82,11 @@ public final class PackBooks {
             return;
         }
         BigDecimal week = annualBill.divide(BigDecimal.valueOf(52), 6, RoundingMode.HALF_UP);
-        BookMoney.scaleContracts(club, week.divide(now, 8, RoundingMode.HALF_UP));
+        BigDecimal factor = week.divide(now, 8, RoundingMode.HALF_UP);
+        BookMoney.scaleContracts(club, factor);
+        // FIX-ARG-WAGES: later bands (signings, renewals, AI offers) are scaled the same way, and the bill is a year's
+        // pay: the club pays the playing wage the year round (ContractTerms.weeklyPay)
+        club.setWageScale(factor);
     }
 
     /** the pack's president heads the comision (the seeded one gives way); no person, no change */
