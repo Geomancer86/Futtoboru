@@ -70,9 +70,17 @@ def decade(born) -> int | None:
     return int(m.group(1)) // 10 * 10 if m else None
 
 
+def is_placeholder_birth(p: dict) -> bool:
+    """Staging's "no birth printed" year: confidence `placeholder` and a born of 1865 (bare year or 1865-01-01).
+    The year says nothing about the man, so he never enters a decade."""
+    born = p.get("born")
+    return (p.get("confidence") == "placeholder" and isinstance(born, str)
+            and born in ("1865", "1865-01-01"))
+
+
 def usable(p: dict):
     """(country, decade, first, last) of a sourced man, or None."""
-    if not isinstance(p, dict) or is_generated(p):
+    if not isinstance(p, dict) or is_generated(p) or is_placeholder_birth(p):
         return None
     c, d = p.get("country"), decade(p.get("born"))
     f, l = first_name(p.get("firstName")), last_name(p.get("lastName"))

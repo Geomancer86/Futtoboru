@@ -5,23 +5,6 @@
     "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
     "decades": [
       {
-        "decade": 1860,
-        "origin": "staging",
-        "people": 4,
-        "firstNames": {
-          "Anton": 1,
-          "Dumitru": 1,
-          "Gabi": 1,
-          "Petre": 1
-        },
-        "lastNames": {
-          "Balint": 1,
-          "Bunaciu": 1,
-          "Stângaciu": 1,
-          "Weissenbacher": 1
-        }
-      },
-      {
         "decade": 1900,
         "origin": "staging",
         "people": 23,
@@ -412,7 +395,6 @@
       "Andrei Rațiu",
       "Anghel Iordănescu",
       "Anton Doboș",
-      "Anton Weissenbacher",
       "Augustin Deleanu",
       "Basarab Panduru",
       "Bogdan Stelea",
@@ -460,7 +442,6 @@
       "Gheorghe Tătaru",
       "Grațian Sepi",
       "Gusztáv Juhász",
-      "Gyula Klein",
       "Gyula Prassler",
       "Helmut Duckadam",
       "Horațiu Moldovan",
@@ -525,7 +506,6 @@
       "Nicolae Pescaru",
       "Nicolae Ungureanu",
       "Ovidiu Stîngă",
-      "Petre Bunaciu",
       "Radu Drăgușin",
       "Radu Niculescu",
       "Radu Nunweiller",
