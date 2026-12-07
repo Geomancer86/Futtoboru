@@ -168,6 +168,23 @@ class OverdraftTests extends BaseTest {
 
     // ---------------------------------------------------------------------------------------- the limit
 
+    /** ECO65-WALK: the names' pounds and the default ground value are 1888 figures, carried to the price level */
+    @Test
+    void theLimitsFiguresOf1888FollowThePriceLevel() {
+        Club club = world.club(0);
+        committee(club, 0.5, 1.0);
+        BigDecimal six = BigDecimal.valueOf(6);
+        assertEquals(0, d("450.00").compareTo(Overdraft.limit(club, null, RULES, six)), "75 of names x 6");
+        club.getStadium().setOwned(true);
+        club.getStadium().setValue(d("4000"));
+        assertEquals(0, d("850.00").compareTo(Overdraft.limit(club, null, RULES, six)),
+                "a ground's own value stands (400) + the names x 6");
+        club.getStadium().setValue(null);
+        assertEquals(0, d("3450.00").compareTo(Overdraft.limit(club, null, RULES, six)),
+                "the default ground value x 6 (3000) + names x 6");
+        assertEquals(0, d("575.00").compareTo(Overdraft.limit(club, null, RULES)), "level 1: as it was");
+    }
+
     @Test
     void theLimitIsAnOwnedGroundsShareAndTheGuarantorsNames() {
         Club club = world.club(0);

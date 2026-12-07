@@ -208,7 +208,7 @@ public class BudgetManager {
         SaveGame g = game != null ? game.get() : null;
         String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
                 budget.getSeason()) : null;
-        BigDecimal paid = Guarantors.amount(club, standing);
+        BigDecimal paid = Guarantors.amount(club, standing, level(g, now.toLocalDate()));
         if (paid.signum() <= 0) {
             return;
         }
@@ -276,7 +276,7 @@ public class BudgetManager {
         SaveGame g = game != null ? game.get() : null;
         String standing = g != null ? com.rndmodgames.futtoboru.engine.contracts.ContractManager.standingOf(g, club,
                 season) : null;
-        b.setFacilityLimit(Overdraft.limit(club, standing, rules.get()));
+        b.setFacilityLimit(Overdraft.limit(club, standing, rules.get(), level(g, from)));
         if (last != null) {
             b.setNearWarned(last.isNearWarned());
             b.setWarnedLevel(last.getWarnedLevel());
@@ -284,6 +284,12 @@ public class BudgetManager {
             b.setLastLevel(last.getLastLevel());
         }
         return b;
+    }
+
+    /** ECO65-WALK: the price level of {@code day} for the overdraft's figures (pounds of 1888, like the running costs) */
+    private static BigDecimal level(SaveGame g, LocalDate day) {
+        FinanceRules.Base base = FinanceRules.base(FinanceRules.OVERDRAFT_GUARANTEE_LEAGUE);
+        return com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(g, day, base.baseYear(), base.currency());
     }
 
     /** A week's ground: rent and upkeep */
