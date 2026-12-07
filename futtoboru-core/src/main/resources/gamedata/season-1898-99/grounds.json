@@ -76,12 +76,12 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 19500,
+        "capacity": 32000,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ]
   },
