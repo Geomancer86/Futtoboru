@@ -429,3 +429,24 @@ def test_a_follow_on_rebuild_keeps_the_scottish_cup_edition_and_calendar(tmp_pat
         assert f"scottish-cup-{season}" in ids, f"{season}: the Scottish Cup edition survives a --follow-on rebuild"
         assert rebuilt["editions"] == shipped["editions"], f"{season}: editions equal the shipped pack"
         assert rebuilt["countryCalendars"] == shipped["countryCalendars"], f"{season}: calendars equal the shipped pack"
+
+
+def test_a_country_narrowing_keeps_one_countrys_editions_calendar_tier_and_squads():
+    """ARG65-04: the staged 1965 shell lists the continent; the Argentina pack keeps Argentina."""
+    rec = {"editions": [{"competition": "ar", "participants": ["a", "b"]}, {"competition": "uy", "participants": ["c"]}],
+           "countries": ["argentina", "uruguay"], "countryTiers": {"argentina": "T1", "uruguay": "T3"},
+           "countryCalendars": [{"country": "argentina"}, {"country": "uruguay"}]}
+    comps = {"ar": {"country": "argentina"}, "uy": {"country": "uruguay"}}
+    kept = bsp.narrow_to_country(rec, "argentina", [{"club": "a"}, {"club": "b"}, {"club": "c"}], comps)
+    assert [s["club"] for s in kept] == ["a", "b"]
+    assert [e["competition"] for e in rec["editions"]] == ["ar"] and rec["countries"] == ["argentina"]
+    assert rec["countryTiers"] == {"argentina": "T1"} and rec["countryCalendars"] == [{"country": "argentina"}]
+
+
+def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
+    pack = validate.DEFAULT_ROOT / "season-1965"
+    manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
+    assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
+    squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
+    assert len(squads) == 80 and all(len(s["players"]) >= 20 for s in squads)
+    assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)

@@ -1,0 +1,88 @@
+"""ARG65-02: every 1965 Argentine edition participant has >= 20 men; generated men are marked and banded."""
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import fill_arg65  # noqa: E402
+import fill_squad  # noqa: E402
+import gen_fill  # noqa: E402
+import name_pool as names  # noqa: E402
+
+STG = fill_squad.STAGING
+
+
+def _read(p):
+    return json.loads(Path(p).read_text(encoding="utf-8"))
+
+
+def _state():
+    clubs = fill_arg65.argentine_clubs(_read(STG / "seasons" / "1965" / "season.json"))
+    squads = {r["club"]: r for r in _read(STG / "seasons" / "1965" / "squads.json")}
+    people = {p["id"]: p for p in _read(STG / "people.json")}
+    pct = gen_fill.load_strength(fill_arg65.STRENGTH)
+    return clubs, squads, people, pct
+
+
+def test_every_argentine_1965_club_has_20_men():
+    clubs, squads, _p, _s = _state()
+    assert len(clubs) == 80
+    short = {c: len((squads.get(c) or {}).get("players", [])) for c in clubs
+             if len((squads.get(c) or {}).get("players", [])) < 20}
+    assert not short, short
+
+
+def test_generated_men_marked_positioned_and_banded():
+    clubs, squads, people, pct = _state()
+    n = 0
+    for c in clubs:
+        row = squads[c]
+        for m in row["players"]:
+            rec = people[m]
+            if not gen_fill.is_generated(rec):
+                continue
+            n += 1
+            assert rec["generated"] is True and rec["confidence"] == "placeholder"
+            assert rec["country"] == "argentina"
+            assert gen_fill.exact_birth(rec)
+            assert row["positions"][m]["position"] in fill_squad.ORDER
+            r = row["ratings"][m]
+            assert r["source"] == gen_fill.BAND_SOURCE
+            assert r["tier"] == gen_fill.rating_for(m, "1965", pct[c])["tier"]
+    assert n >= 1000
+
+
+def test_band_follows_club_strength():
+    clubs, squads, people, pct = _state()
+
+    def mean_tier(cs):
+        t = [squads[c]["ratings"][m]["tier"] for c in cs for m in squads[c]["players"]
+             if m in squads[c].get("ratings", {}) and gen_fill.is_generated(people[m])]
+        return sum(t) / len(t)
+
+    ranked = sorted((c for c in clubs if squads[c].get("ratings")), key=lambda c: -pct[c])
+    assert mean_tier(ranked[:15]) > mean_tier(ranked[-15:]) + 1
+
+
+def test_sourced_1965_men_kept_no_1966_only_men_and_second_run_adds_nothing():
+    clubs, squads, people, _s = _state()
+    res = fill_arg65.fill(write=False)
+    assert all(added == 0 for _k, added in res.values())
+    assert "antonio-roma-1932" not in squads["boca-juniors"]["players"]  # sourced for 1966 only
+    ind = squads["club-atletico-independiente"]["players"]
+    assert "miguel-angel-santoro-1942" in ind and not gen_fill.is_generated(people["miguel-angel-santoro-1942"])
+    boca = squads["boca-juniors"]["players"]
+    assert len(boca) == 20 and all(gen_fill.is_generated(people[m]) for m in boca)  # no 1965-sourced Boca man staged
+    assert "1966" not in squads["boca-juniors"].get("notes", "")
+
+
+def test_names_are_spanish_pool_and_ids_ascii():
+    _c, _s, people, _p = _state()
+    pool = names.load("argentina")  # RG-1b: the game's pool (argentina_1960s.json folded into it)
+    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
+    for p in people.values():
+        if gen_fill.is_generated(p) and p.get("country") == "argentina" and "ARG65-02" in p.get("notes", ""):
+            assert p["firstName"] in firsts and p["lastName"] in lasts
+            assert p["id"].isascii()

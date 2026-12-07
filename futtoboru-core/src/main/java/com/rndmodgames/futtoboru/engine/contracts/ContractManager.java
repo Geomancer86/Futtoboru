@@ -1508,16 +1508,19 @@ public class ContractManager {
     }
 
     /** The same local man from the game's root random source (FOUND-DIV3: static, for a founding club). */
+    /** RG-1b: the middle age of a local man (18-29), whose birth decade picks his names */
+    private static final int LOCAL_MID_AGE = 24;
+
     private static Player localMan(SaveGame g, Club club, int season, int n, LocalDate day, RandomSource root) {
         RandomSource rng = root.fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
-        if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
+        if (country == null) {
             country = DatabaseLoader.getInstance().getCountryByDataId("england");
         }
         Person person = new Person();
         person.setId(g.getIdAllocator().nextId());
-        String[] names = NameGenerator.generateName(country, rng.fork("name"));
+        // RG-1b: the club country's pool for a man of 18-29 (birth decade from the middle of the range)
+        String[] names = NameGenerator.generateName(country, day.getYear() - LOCAL_MID_AGE, rng.fork("name"));
         person.setName(names[0]);
         person.setLastname(names[1]);
         person.setCountry(country);

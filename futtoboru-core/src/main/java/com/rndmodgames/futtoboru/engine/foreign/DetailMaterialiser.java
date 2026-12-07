@@ -38,7 +38,6 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
-import com.rndmodgames.futtoboru.system.generators.NameGenerator;
 import com.rndmodgames.futtoboru.system.generators.RatingProfile;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 
@@ -558,7 +557,7 @@ public final class DetailMaterialiser {
                 continue;
             }
             RandomSource staffRng = rng.fork("staff:" + post);
-            String[] name = NameGenerator.generateName(names.first(), names.last(), staffRng);
+            String[] name = names.draw(start.getYear() - STAFF_AGE_MIN - STAFF_AGE_SPAN / 2, staffRng); // RG-1b
             Person man = new Person();
             man.setName(name[0]);
             man.setLastname(name[1]);
