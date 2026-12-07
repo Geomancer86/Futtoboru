@@ -52,36 +52,6 @@
     "notes": "R-104: founded 16 July 1901 at the old Drill Hall (later the Palais) on the Strand, Barrow-in-Furness. Strawberry Ground, Ainslie Street (Sep 1904), Little Park in Roose (Mar 1905), Holker Street from 1909 (opening match a 5-2 win over Eccles Borough; the site was a rubbish dump and former home of Hindpool Athletic). Lancashire Combination Division Two 1903, Division One 1908, champions 1920-21, then a founder member of the Third Division North in 1921. 15th in 1921-22 (14-5-19, 42-54, 33), 18th in 1922-23 (30)."
   },
   {
-    "id": "bishop-auckland",
-    "name": "Bishop Auckland",
-    "fullName": "Bishop Auckland Football Club",
-    "country": "england",
-    "founded": 1886,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
-      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League"
-    ],
-    "notes": "Founded 1886 as Auckland Town after a breakaway; The Two Blues. Northern League founder 1889-90 (8th as Auckland Town); no league 1891-93; Durham Challenge Cup 1892. Kingsway from 1892. | R-427: 'Auckland Town' from 1886 until 'changed in 1893 to Bishop Auckland' (Wikipedia; the older line above says Kingsway from 1892, the page says Kingsway 1892-2002). Colours: light (Cambridge) and dark (Oxford) blue, first royal blue with white facings. Nicknames The Bishops and The Two Blues. The R-425 Northern League 1889-90 row 'Auckland Town' (8th) is this club.",
-    "nameHistory": [
-      {
-        "name": "Auckland Town",
-        "from": 1886,
-        "to": 1893,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
-        ]
-      },
-      {
-        "name": "Bishop Auckland",
-        "from": 1893,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
-        ]
-      }
-    ]
-  },
-  {
     "id": "bradford-city",
     "name": "Bradford City",
     "fullName": "Bradford City Association Football Club",
@@ -286,20 +256,6 @@
     "notes": "R-533 minimal record: printed name in the 1905-06 FA Cup first round proper (New Crusaders 3-6 Plymouth Argyle, 13 January 1906). No club page read: town, founding and history not researched; no link to any modern club claimed. confidence placeholder."
   },
   {
-    "id": "northampton-town",
-    "name": "Northampton Town",
-    "fullName": "Northampton Town Football Club",
-    "country": "england",
-    "founded": 1897,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
-      "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
-    ],
-    "notes": "R-76: founded 6 Mar 1897 (infobox says 9 Mar) by local school teachers and the solicitor A. J. \"Pat\" Darnell at the Princess Royal Inn, Wellingborough Road; first called Northampton FC, renamed Town after objections from the rugby club. Northants League (champions in the second of two seasons), two seasons in the Midland League, then Southern League Division One from 1901-02 (11th, 53-65). County Ground from 1897 (shared with the county cricket club from 1905). Herbert Chapman player-manager 1907-12 and champions 1908-09 (25-5-10, 90-45, 55 points); lost the 1909 Charity Shield 2-0 to Newcastle United at The Oval. Last of 20 in 1906-07 but not relegated; fourth in 1909-10."
-  },
-  {
     "id": "norwich-city",
     "name": "Norwich City",
     "fullName": "Norwich City Football Club",
@@ -312,17 +268,6 @@
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
     ],
     "notes": "R-76: formed after a meeting at the Criterion Cafe, Norwich, on 17 June 1902; first match 6 Sep 1902 v Harwich & Parkeston at Newmarket Road; Norfolk & Suffolk League 1902-03. Declared professional by an FA commission and ousted from the amateur game in 1905, then elected to the Southern League later that year (Division One from 1906-07: seventh). Citizens, light blue and white; \"Canaries\" from an April 1905 Eastern Daily Press interview with manager John Bowman, yellow shirts by 1907-08 (the page is inconsistent on the year). A rent dispute at Newmarket Road (record 10,366 v Sheffield Wednesday, FA Cup 1908) sent the club in 1908 to The Nest, Rosary Road; lost 10-2 at Swindon in 1908."
-  },
-  {
-    "id": "oxford-city",
-    "name": "Oxford City",
-    "country": "england",
-    "founded": 1882,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Oxford_City_F.C.",
-      "https://www.stevesfootballstats.uk/fa_cup_1895-96.html"
-    ],
-    "notes": "R-439: Oxford (town from the name). 1 FA Cup ties in 1895-96 as printed on the qualifying pages. Wikipedia Oxford_City_F.C. (read 2026-12-03): founded 1882, Marston, Oxford; nickname the Hoops; the page says the club was \"reorganized and reconstituted in 1897\" and prints no 1893-97 FA Cup tie. The 1895-96 tie prints Oxford City; identity implied by the name only."
   },
   {
     "id": "plymouth-argyle",

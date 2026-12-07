@@ -1,0 +1,27 @@
+{
+  "club": {
+    "bishop-auckland": {
+      "hook": "The County Durham amateurs who rejoined the Northern League in 1893 and settled at Kingsway.",
+      "history": [
+        "Bishop Auckland won their first silverware, the Durham Challenge Cup, in 1892, and from that year played at Kingsway, a ground shared with the town's cricket club. They played no league football in 1891-93.",
+        "They rejoined the Northern League in 1893 under the new name and finished fifth of eight in 1893-94. The club is remembered as one of the most successful amateur sides."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+        "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+      ]
+    },
+    "northampton-town": {
+      "hook": "Founded by schoolteachers in a pub in 1897, Southern League champions in 1909 under Herbert Chapman.",
+      "history": [
+        "Northampton Town were founded on 6 March 1897 by local schoolteachers and the solicitor A. J. Darnell at the Princess Royal Inn; the rugby club objected to plain Northampton FC, so Town was added. They played at the County Ground, shared with the county cricketers, won the Northants League, spent two seasons in the Midland League and joined the Southern League in 1901.",
+        "Herbert Chapman arrived as player-manager in 1907. In 1908-09 Northampton won the Southern League with 55 points, 90 goals scored and 45 against, and lost the Charity Shield 2-0 to Newcastle United at The Oval."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
+        "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+        "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+      ]
+    }
+  }
+}

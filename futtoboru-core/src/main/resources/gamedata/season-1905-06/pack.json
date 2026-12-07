@@ -4,7 +4,6 @@
   "version": 1,
   "dataVersion": 1,
   "seasons": [
-    "1901-02",
     "1902-03",
     "1903-04",
     "1904-05",
@@ -17,9 +16,6 @@
     "clubs.json",
     "grounds.json",
     "people.json",
-    "seasons/1901-02/history.json",
-    "seasons/1901-02/results.json",
-    "seasons/1901-02/season.json",
     "seasons/1902-03/history.json",
     "seasons/1902-03/results.json",
     "seasons/1902-03/season.json",
