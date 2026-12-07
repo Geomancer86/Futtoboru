@@ -30,6 +30,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import fa_qualifying  # noqa: E402
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
 import name_pool  # noqa: E402
@@ -879,7 +880,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             fmt["sources"] = list(dict.fromkeys(list(fmt.get("sources") or []) + [FA_CUP_SOURCE]))
             fmt["notes"] = ("Format sourced by C2-18R (" + FA_CUP_SOURCE + "): qualifying rounds Q1-Q4 on 4 Sep, 18 Sep, "
                             "2 Oct and 16 Oct 1965; the 44 Division 1 and 2 clubs enter at round 3, the 48 Division 3 "
-                            "and 4 clubs at round 1 (START65-07).")
+                            "and 4 clubs at round 1 (START65-07). FA-QUAL65 (D78): the four qualifying rounds are played in "
+                            "the background on those days (`qualifyingDays`), 32 non-League clubs come through into round 1 "
+                            "proper (80 clubs); the qualifying field is generated (`qualifyingEntry`, placeholder, D30).")
     if only_country and is_calendar(season):  # ARG65-04: the card reads "1965 (Argentina)" (START_1965 section 2)
         season_rec["name"] = f"{season} ({country})"
     carry_unowned(season_rec, prev_season)
@@ -987,6 +990,19 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if missing:
         raise SystemExit(f"{len(missing)} records needed by the season but in neither a pack nor staging "
                          f"(first {min(len(missing), MISSING_SHOWN)}): " + ", ".join(missing[:MISSING_SHOWN]))
+
+    # FA-QUAL65 (D78): the FA Cup qualifying rounds' generated non-League entrants (fixed list: same clubs, same ids)
+    if not follow_on:
+        comps_ = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
+        comps_.update({r["id"]: r for r in _read(core / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
+        names_ = {r.get("name") for r in _read(staging / "clubs.json") or [] if isinstance(r, dict)}
+        for p_ in root.iterdir():
+            if p_.is_dir():
+                names_ |= {r.get("name") for r in _read(p_ / "clubs.json") or []
+                           if isinstance(r, dict) and not str(r.get("id", "")).startswith("nl65-")}
+        have_club = {r["id"] for r in added["club"]}
+        _EXTRA_CLUBS[:] = fa_qualifying.apply(season_rec, league_clubs(season_rec, comps_), names_)
+        added["club"] += [c for c in _EXTRA_CLUBS if c["id"] not in have_club]
 
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []
@@ -1406,6 +1422,7 @@ def _name_pool(country: str, season_year: int = 1888):
 
 
 _POOL = fill_squad.name_pool
+_EXTRA_CLUBS = []  # FA-QUAL65: the generated club records of the build in hand (fill_squad reads a club record)
 fill_squad.name_pool = _name_pool
 
 
@@ -1415,7 +1432,7 @@ def _fill(sq: dict, season: str, to: int, staging: Path, taken: set) -> dict:
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         _write(t / "seasons" / season / "squads.json", [sq])
-        _write(t / "clubs.json", _read(staging / "clubs.json") or [])
+        _write(t / "clubs.json", (_read(staging / "clubs.json") or []) + list(_EXTRA_CLUBS))  # FA-QUAL65: + generated
         _write(t / "people.json", [{"id": i} for i in sorted(taken)])
         return fill_squad.fill(sq["club"], season, to, FILL_SEED, staging=t)
 

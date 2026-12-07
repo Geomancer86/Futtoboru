@@ -268,6 +268,7 @@ public final class WeeklyPaper {
         StringBuilder news = new StringBuilder(); // LG-1892g: the meeting and the test matches, two sections
         meetings(news, from);
         testMatches(news, from);
+        qualifying(news, from);
         if (week.isEmpty() && news.length() == 0 && trial.isEmpty()) {
             return null;
         }
@@ -535,6 +536,20 @@ public final class WeeklyPaper {
         }
         out.append('\n');
         section(out, "paper_meetings");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /** FA-QUAL65: one line per cup qualifying round decided in the week (played in the background). */
+    private void qualifying(StringBuilder out, LocalDate from) {
+        List<String> lines = com.rndmodgames.futtoboru.engine.cup.CupQualifyingNews.weekLines(game, from, monday,
+                key -> t(key));
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_qualifying");
         for (String line : lines) {
             out.append(line).append('\n');
         }

@@ -273,7 +273,7 @@
         "sources": [
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
         ],
-        "notes": "Placeholder format (D30, START65-03, closes the pack-ready blocker): round 1 proper 80 clubs, round 3 proper 64 clubs (32 ties) as in this edition's notes; the qualifying-round count 4 is an assumption pending the calendar research RP-37 (START65-10)."
+        "notes": "Placeholder format (D30, START65-03, closes the pack-ready blocker): round 1 proper 80 clubs, round 3 proper 64 clubs (32 ties) as in this edition's notes. FA-QUAL65: the four qualifying rounds are sourced (C2-18R, docs/data/staging/proposed/formats_C2-18R.json: Q1-Q4 on 4 Sep, 18 Sep, 2 Oct and 16 Oct 1965); the 32 clubs of round 1 proper who came through them are played for in the background (the builder adds the generated qualifying field, placeholder D30)."
       }
     },
     {
@@ -1689,10 +1689,10 @@
       {
         "competition": "fa-cup",
         "opens": {
-          "onOrAfter": "11-06",
+          "onOrAfter": "08-21",
           "weekday": "saturday",
           "confidence": "placeholder",
-          "notes": "PM 2026-12-05: qualifying-round dates not fetched; a placeholder Saturday before the placeholder round-1 draw (round 1 proper Sat 13 November 1965, Wikipedia 1965-66 FA Cup)."
+          "notes": "FA-QUAL65: the qualifying-round days are sourced (C2-18R: 4 Sep, 18 Sep, 2 Oct, 16 Oct 1965, the edition format's qualifyingDays); the qualifying draw day is not printed, so the cup opens on a placeholder Saturday two weeks before the first qualifying round (Sat 21 August 1965)."
         },
         "firstDraw": {
           "onOrAfter": "11-08",

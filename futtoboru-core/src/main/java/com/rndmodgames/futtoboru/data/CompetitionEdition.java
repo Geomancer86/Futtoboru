@@ -76,6 +76,11 @@ public class CompetitionEdition implements Serializable {
     /** CUP-02: the qualifying rounds before the first round proper (null or 0: none, every older edition) */
     private Integer qualifyingRounds;
 
+    /** FA-QUAL65: sourced qualifying days and the late entrants of a start-season data edition (empty: none) */
+    private List<String> qualifyingDays = new ArrayList<>();
+    private List<Long> lateEntryIds = new ArrayList<>();
+    private List<String> lateEntryRounds = new ArrayList<>();
+
     /** C2-12: the sections of a cup's groups stage (engine/cup/CupGroups); empty for a knockout-only edition. */
     private List<CupSection> sections = new ArrayList<>();
 
@@ -272,5 +277,46 @@ public class CompetitionEdition implements Serializable {
 
     public void setQualifyingRounds(Integer qualifyingRounds) {
         this.qualifyingRounds = qualifyingRounds;
+    }
+
+    /** FA-QUAL65: the start season's sourced qualifying-round days (ISO dates, Q1 first); empty: none from the data */
+    public List<String> getQualifyingDays() {
+        if (qualifyingDays == null) {
+            qualifyingDays = new ArrayList<>();
+        }
+        return qualifyingDays;
+    }
+
+    public void setQualifyingDays(List<String> qualifyingDays) {
+        this.qualifyingDays = qualifyingDays;
+    }
+
+    /** FA-QUAL65: the clubs (runtime ids) that enter after the first qualifying round, parallel to {@link #getLateEntryRounds()} */
+    public List<Long> getLateEntryIds() {
+        if (lateEntryIds == null) {
+            lateEntryIds = new ArrayList<>();
+        }
+        return lateEntryIds;
+    }
+
+    public void setLateEntryIds(List<Long> lateEntryIds) {
+        this.lateEntryIds = lateEntryIds;
+    }
+
+    /** FA-QUAL65: the round token ({@code Q2}..) each of {@link #getLateEntryIds()} enters at */
+    public List<String> getLateEntryRounds() {
+        if (lateEntryRounds == null) {
+            lateEntryRounds = new ArrayList<>();
+        }
+        return lateEntryRounds;
+    }
+
+    public void setLateEntryRounds(List<String> lateEntryRounds) {
+        this.lateEntryRounds = lateEntryRounds;
+    }
+
+    /** FA-QUAL65: true for a data edition whose qualifying rounds the data dates (they are played, not skipped) */
+    public boolean hasSourcedQualifying() {
+        return qualifyingDays != null && !qualifyingDays.isEmpty();
     }
 }

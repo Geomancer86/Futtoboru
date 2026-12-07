@@ -479,7 +479,12 @@ SPECS = {
                 # VAL-03 (SEASON_PACKS §2): a cup edition's entry rule (a rule; `participants` stays start state/reference)
                 "format": ("obj:cup_format", False)},
     "cup_format": {"qualifyingRounds": ("int", True), "properClubs": ("int", True), "exempt": ("obj:cup_exempt", True),
-                   "sources": ("strs", False), "notes": ("str", False)},
+                   "sources": ("strs", False), "notes": ("str", False),
+                   # FA-QUAL65: the start season's qualifying-round days (ISO dates, one per round) and the round each
+                   # listed club enters at (start state, like participants; the rest enter by the cup's structure)
+                   "qualifyingDays": ("strs", False), "qualifyingEntry": ("list:cup_entry_round", False)},
+    "cup_entry_round": {"round": ("str", True), "clubs": ("refs:club", True), "confidence": ("enum:data_confidence", True),
+                        "notes": ("str", False)},
     "cup_exempt": {"rule": ("enum:cup_exempt_rule", True), "round": ("str", True), "plusLeague": ("bool", False),
                    "count": ("int", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     # VAL-03: a season's real AGM outcomes and dates (`seasons/<season>/history.json`): REFERENCE ONLY (D17), a running
@@ -1797,6 +1802,19 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.qualifyingRounds", f"{q} is outside 0-10")
         if is_int(pc) and (pc < 2 or pc & (pc - 1)):
             rep.error(f"{where}.properClubs", f"{pc} is not a power of two (the first round proper is a knockout)")
+        days = rec.get("qualifyingDays")
+        if isinstance(days, list):
+            if is_int(q) and len(days) != q:
+                rep.error(f"{where}.qualifyingDays", f"{len(days)} days for {q} qualifying rounds")
+            for d in days:
+                if not (isinstance(d, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d)):
+                    rep.error(f"{where}.qualifyingDays", f"`{d}` is not a date (YYYY-MM-DD)")
+            if days != sorted(days):
+                rep.error(f"{where}.qualifyingDays", "the days are not in order")
+        for i, e in enumerate(rec.get("qualifyingEntry") or []):
+            r = e.get("round") if isinstance(e, dict) else None
+            if isinstance(r, str) and not re.fullmatch(r"[RQ][1-9]\d*", r):
+                rep.error(f"{where}.qualifyingEntry[{i}].round", f"`{r}` is not a round (Q1.., R1..)")
     elif spec_name == "season_history":
         adj = rec.get("kind") == "adjustment"
         if adj:

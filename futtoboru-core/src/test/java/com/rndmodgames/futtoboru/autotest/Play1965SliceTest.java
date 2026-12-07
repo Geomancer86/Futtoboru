@@ -23,8 +23,8 @@ import com.rndmodgames.futtoboru.engine.season.Leagues;
  * PLAY65-01: "the first playable Saturday in August 1965" and the weeks after. A 1965-66 career (Liverpool, seed
  * 1965) from its 1 April 1965 start, day by day to 30 September 1965 ({@link Career1965}): no exception or stall, the
  * League clubs play every dated fixture and the tables add up, the Charity Shield, League Cup rounds 1 and 2, the
- * Scottish League Cup sections (Scottish League clubs only) are played on their days, the FA Cup waits for round 1
- * proper (the pack lists the 32 qualifiers: no qualifying tie is in the 1965 world), the laws and opt-in letters reach
+ * Scottish League Cup sections (Scottish League clubs only) are played on their days, the FA Cup plays its first two
+ * qualifying rounds in the background (FA-QUAL65: 4 and 18 September, non-League clubs), the laws and opt-in letters reach
  * the desk, AI clubs move in the market (D31) and every balance stays a finite number.
  */
 @Tag("slow")
@@ -94,9 +94,12 @@ class Play1965SliceTest extends BaseTest {
         assertEquals(106, run.playedByCompetition.get("scottish-league-cup").getOrDefault("?", 0),
                 "the nine Scottish League Cup sections: " + run.playedByCompetition.get("scottish-league-cup"));
         assertEquals(LocalDate.of(1965, 8, 14), run.firstPlayed.get("scottish-league-cup"));
-        // the pack's FA Cup lists the 32 qualifiers of the real fourth qualifying round with the League clubs: it
-        // opens on 6 November and plays from round 1 proper (13 November); no qualifying tie is in the 1965 world
-        assertEquals(0, run.played("fa-cup"), "no FA Cup tie before round 1 proper");
+        // FA-QUAL65 (re-pinned 0 -> 64 + replays): the FA Cup opens on 21 August and plays its first two qualifying
+        // rounds in the background on 4 and 18 September (32 ties each, non-League clubs only)
+        java.util.Map<String, Integer> fa = run.playedByCompetition.getOrDefault("fa-cup", java.util.Map.of());
+        assertTrue(fa.getOrDefault("1", 0) >= 32 && fa.getOrDefault("2", 0) >= 32 && !fa.containsKey("3"),
+                "FA Cup Q1 and Q2 by 30 September: " + fa);
+        assertEquals(LocalDate.of(1965, 9, 4), run.firstPlayed.get("fa-cup"));
     }
 
     @Test
