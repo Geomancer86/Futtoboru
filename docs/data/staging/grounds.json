@@ -2273,7 +2273,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hampden_Park"
     ],
-    "notes": "R-77: capacity given only as 'over 100,000' at opening (peak about 150,000 by 1937, so no figure staged). Records: 1904 Scottish Cup final 64,672; Scotland v England 1906 102,741, 1908 121,452, 1912 127,307; the two 1909 Old Firm final matches about 131,000 combined; a fire destroyed the pavilion in 1914. The second Hampden (hampden-park-1884) became Third Lanark's Cathkin Park."
+    "notes": "R-77: capacity given only as 'over 100,000' at opening (peak about 150,000 by 1937, so no figure staged). Records: 1904 Scottish Cup final 64,672; Scotland v England 1906 102,741, 1908 121,452, 1912 127,307; the two 1909 Old Firm final matches about 131,000 combined; a fire destroyed the pavilion in 1914. The second Hampden (hampden-park-1884) became Third Lanark's Cathkin Park.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "firhill",
@@ -2609,12 +2620,11 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 34000,
-        "confidence": "placeholder",
+        "capacity": 40310,
+        "confidence": "estimate",
         "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+          "https://en.wikipedia.org/wiki/Roker_Park"
+        ]
       }
     ]
   },
@@ -2657,12 +2667,11 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 40500,
-        "confidence": "placeholder",
+        "capacity": 50000,
+        "confidence": "estimate",
         "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+          "https://en.wikipedia.org/wiki/The_Hawthorns"
+        ]
       }
     ]
   },
@@ -29675,7 +29684,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Victoria_Ground"
     ],
-    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only)."
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "rugby-park",
@@ -29684,7 +29704,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Rugby_Park"
     ],
-    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; new grandstand 1961 'to accommodate 4,000 spectators' (stand figure)."
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; new grandstand 1961 'to accommodate 4,000 spectators' (stand figure).",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "club-atletico-defensores-unidos-ground",
