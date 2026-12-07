@@ -99,8 +99,8 @@ public final class Hype {
     static final int MATCHES_COUNTED = 10; // placeholder (D30)
 
     /** the R scale on the attribute scale (RatingProfile: key = 9 + 10 R) */
-    static final double KEY_BASE = 9.0;
-    static final double KEY_SPAN = 10.0;
+    public static final double KEY_BASE = 9.0;
+    public static final double KEY_SPAN = 10.0;
 
     /** Perception's attribute ids (snake) in the profile shape's names (camel) */
     private static final Map<String, Attr> SHAPE_ATTR = new LinkedHashMap<>();
