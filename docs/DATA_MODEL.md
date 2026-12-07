@@ -231,7 +231,7 @@ One record per club **standing**: `league` (a club of a league that season), `ot
 `clubs`; 1888-89: the three old boys' clubs). Money in **shillings a week**, as the sources give it (the game keeps
 pounds, 20s = GBP 1): `seasonWageMin/Max` (the playing season, Sep-Apr), `summerWageMin/Max` (close season, May-Aug),
 `seasonWageMax` / `summerWageMax` may be the word `"none"` (WAGE-NOCAP: no maximum wage at all, e.g. the Football League after 18 Jan 1961): the game then reads the top of the club's own wage band (`recruitment/wages.json`, leading / middling / small) instead,
-`amateurExpenses` (an amateur takes no wage); shares 0-1: `professionalShare`, `summerPayShare`; squads:
+`amateurExpenses` (an amateur takes no wage); optional `country` (WAGE-NOCAP-SCO, `scotland`): a band with it is read only by the clubs of a league on that country's calendar (the Scottish League: no maximum wage ever, Chester Report 1968 para 185), before the band of the club's standing, which every other club keeps; one band per standing and country; Scottish bands start in 1893 (professionalism legal), earlier seasons have none; shares 0-1: `professionalShare`, `summerPayShare`; squads:
 `minimumSquad` (a club signs free agents below it at the 1 May rollover), `squadSize` (the most a committee retains);
 `confidence`, `sources`, `notes`. Sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.1-4.5): one-season articles,
 20-50s in the season and 20s summer pay for a good 1888 man, amateurs unpaid. Everything else is `placeholder`

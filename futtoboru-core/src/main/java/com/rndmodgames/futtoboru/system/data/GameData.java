@@ -611,7 +611,7 @@ public class GameData {
                 "ref:club!", "homeGoals", "int", "awayGoals", "int", "walkover", "ref:club", "attendance", "int",
                 "venue", "str", "source", "str!", "notes", "str");
         // G-04: one-season engagements of a season per club standing, money in shillings a week (DATA_MODEL.md)
-        spec("contract_band", "standing", "enum:club_standing!", "clubs", "refs:club", "professionalShare", "num!",
+        spec("contract_band", "standing", "enum:club_standing!", "country", "str", "clubs", "refs:club", "professionalShare", "num!",
                 "seasonWageMin", "num!", "seasonWageMax", "numornone!", "summerWageMin", "num!", "summerWageMax", "numornone!",
                 "summerPayShare", "num!", "amateurExpenses", "num!", "minimumSquad", "int!", "squadSize", "int!",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");

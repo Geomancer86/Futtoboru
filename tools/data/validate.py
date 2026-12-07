@@ -569,7 +569,7 @@ SPECS = {
                "awayGoals": ("int", False), "walkover": ("ref:club", False), "attendance": ("int", False),
                "venue": ("str", False), "source": ("str", True), "notes": ("str", False)},
     # G-04: one-season engagements of a season, per club standing; money in shillings a week (docs/DATA_MODEL.md)
-    "contract_band": {"standing": ("enum:club_standing", True), "clubs": ("refs:club", False),
+    "contract_band": {"standing": ("enum:club_standing", True), "country": ("str", False), "clubs": ("refs:club", False),
                       "professionalShare": ("num", True), "seasonWageMin": ("num", True),
                       "seasonWageMax": ("numornone", True), "summerWageMin": ("num", True),
                       "summerWageMax": ("numornone", True),
@@ -3090,7 +3090,7 @@ def check_contract_bands(data: list, where: str, rep: Report):
         if not isinstance(b, dict):
             continue
         rw = f"{where}[{i}]"
-        seen[b.get("standing")] += 1
+        seen[(b.get("standing"), b.get("country"))] += 1
         for f in ("professionalShare", "summerPayShare"):
             v = b.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
@@ -3110,9 +3110,9 @@ def check_contract_bands(data: list, where: str, rep: Report):
             rep.error(rw, f"`minimumSquad` {m} is above `squadSize` {s}")
         if b.get("clubs") and b.get("standing") != "amateur":
             rep.error(rw, "only the `amateur` band lists clubs")
-    for standing, n in seen.items():
+    for (standing, country), n in seen.items():
         if n > 1:
-            rep.error(where, f"standing `{standing}` has {n} bands")
+            rep.error(where, f"standing `{standing}`{' of ' + country if country else ''} has {n} bands")
 def parse_date(v) -> date | None:
     """A whole calendar date yyyy-mm-dd, or None."""
     if not isinstance(v, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):

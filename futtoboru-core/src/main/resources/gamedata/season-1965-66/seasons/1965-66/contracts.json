@@ -35,6 +35,25 @@
     "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Shillings a week. Clubs outside the League (Southern League, Northern Premier, the Scottish non-League sides): part-time men on 2-10 pounds a week, half the squad on part-time terms, the rest amateurs on a pound of expenses. Replaces the 1888-89 values carried over by START-89."
   },
   {
+    "standing": "other",
+    "country": "scotland",
+    "professionalShare": 1.0,
+    "seasonWageMin": 100,
+    "seasonWageMax": "none",
+    "summerWageMin": 100,
+    "summerWageMax": "none",
+    "summerPayShare": 1.0,
+    "amateurExpenses": 40,
+    "minimumSquad": 16,
+    "squadSize": 30,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scotch_Professors"
+    ],
+    "notes": "WAGE-NOCAP-SCO: the Scottish League's own wage band: no maximum wage (\"none\": the game reads the top of the club's own wage band, recruitment/wages.json); minimum, shares and squad sizes as the League band of this season (placeholder, D30). Source for no maximum: Chester Report 1968 para 185 (the Scottish League 'has never had a maximum wage'). Read only by clubs of a Scottish league (ContractManager.bandOf); Scottish clubs outside the League and English non-League clubs keep the `other` band. No such row before 1893: the SFA legalised professionalism that year, so earlier Scottish clubs were nominally amateur and keep `other`."
+  },
+  {
     "standing": "amateur",
     "clubs": [
       "old-carthusians",

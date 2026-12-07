@@ -1247,6 +1247,7 @@ public class DatabaseLoader {
         for (DataRecord r : data.records("contract_band", season)) {
             com.rndmodgames.futtoboru.data.ContractBand b = new com.rndmodgames.futtoboru.data.ContractBand();
             b.setStanding(r.str("standing"));
+            b.setCountry(r.str("country")); // WAGE-NOCAP-SCO
             b.setClubs(new ArrayList<>(r.refs("clubs")));
             b.setProfessionalShare(r.decimal("professionalShare").doubleValue());
             b.setSeasonWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMin")));

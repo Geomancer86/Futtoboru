@@ -1777,7 +1777,7 @@ public class ContractManager {
     public static ContractBand bandOf(SaveGame g, Club club, int season) {
         String standing = leagueStanding(g, club, season, false);
         ContractBand band = ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
-                club != null ? club.getDataId() : null, standing);
+                club != null ? club.getDataId() : null, standing, bandCountry(g, club));
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
         if (club != null && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
                 ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate())) {
@@ -1798,6 +1798,16 @@ public class ContractManager {
         ContractBand own = com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, capped);
         return WageCap.capped(own, WageCap.forCountryClub(club, ContractCalendar.nextSeasonStart(club, season - 1)
                 .toLocalDate()));
+    }
+
+    /**
+     * WAGE-NOCAP-SCO: "scotland" for a club of a league on Scotland's calendar (the Scottish League and its Second
+     * Division: Chester Report 1968 para 185, no maximum wage ever), else null. A club outside every league (a
+     * non-League side, English or Scottish) keeps the band of its standing. AI clubs alike (D31).
+     */
+    static String bandCountry(SaveGame g, Club club) {
+        com.rndmodgames.futtoboru.data.League l = com.rndmodgames.futtoboru.engine.season.Leagues.of(g, club);
+        return l != null && "scotland".equals(l.getCountryDataId()) ? "scotland" : null;
     }
 
     /**
