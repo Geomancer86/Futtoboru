@@ -585,3 +585,45 @@ def test_a_rebuild_carries_over_hand_added_pack_files(tmp_path):
                 "seasons/1965/economy.json", "era/events.json"):
         assert bsp.BUILT_FILE.match(rel)
     assert not bsp.BUILT_FILE.match("qualification.json")
+
+
+def _gen(pid):
+    return {"id": pid, "firstName": pid.split("-")[0], "lastName": "x", "generated": True}
+
+
+def test_reuse_generated_keeps_last_builds_men_in_order_and_only_new_slots_are_drawn():
+    """FIX-BUILD-CHURN: a rebuild after a name-pool change keeps the club's generated men (no retire, no new number)."""
+    prev_people = {i: _gen(i) for i in ("ann-1940", "bob-1941", "cy-1942")}
+    prev_people["real-1930"] = {"id": "real-1930", "firstName": "real"}  # sourced
+    prev_squads = [{"club": "c", "players": ["real-1930", "ann-1940", "bob-1941", "cy-1942"],
+                    "positions": {"ann-1940": {"position": "GK"}, "bob-1941": {"position": "DF"}},
+                    "ratings": {"cy-1942": {"tier": 2}}}, {"club": "d", "players": ["zed-1900"]}]
+    gen = {"ann-1940", "bob-1941", "cy-1942"}
+    sq = {"club": "c", "players": ["real-1930"]}
+    same = bsp.reuse_generated("c", 3, sq, prev_squads, prev_people, gen, {"real-1930"}, set())
+    assert same["players"] == ["ann-1940", "bob-1941", "cy-1942"], "same staged squad: the same men, in order"
+    assert same["positions"] == {"ann-1940": {"position": "GK"}, "bob-1941": {"position": "DF"}}
+    assert same["ratings"] == {"cy-1942": {"tier": 2}}
+    smaller = bsp.reuse_generated("c", 2, sq, prev_squads, prev_people, gen, {"real-1930"}, set())
+    assert smaller["players"] == ["ann-1940", "bob-1941"], "a slot that is gone drops the last man (he is retired)"
+    bigger = bsp.reuse_generated("c", 5, sq, prev_squads, prev_people, gen, {"real-1930"}, set())
+    assert len(bigger["players"]) == 3, "the caller draws only the 2 new slots"
+    # research put the man into the staged squad or people: he is sourced now, not reused
+    changed = {"club": "c", "players": ["real-1930", "bob-1941"]}
+    got = bsp.reuse_generated("c", 3, changed, prev_squads, prev_people, gen, {"real-1930", "bob-1941"}, set())
+    assert got["players"] == ["ann-1940", "cy-1942"]
+    staged = bsp.reuse_generated("c", 3, sq, prev_squads, prev_people, gen, {"real-1930"}, {"cy-1942"})
+    assert staged["players"] == ["ann-1940", "bob-1941"]
+    new = bsp.reuse_generated("new", 3, {"club": "new", "players": []}, prev_squads, prev_people, gen, set(), set())
+    assert new["people"] == []
+
+
+def test_free_agents_keep_last_builds_men_whatever_the_name_pools_say(tmp_path):
+    root, staging = tmp_path / "gd", tmp_path / "st"
+    (root / "core" / "recruitment").mkdir(parents=True)
+    (root / "core" / "recruitment" / "pools.json").write_text("[]", encoding="utf-8")
+    staging.mkdir()
+    n = bsp.FREE_PER_REGION + min(1, bsp.FREE_EXTRA)  # one League club
+    prev = [{"id": f"m{i}-1940", "firstName": f"m{i}", "lastName": "y", "generated": True} for i in range(n)]
+    got = bsp.free_agents("1965-66", {"a"}, set(), root, staging, prev)
+    assert [r["id"] for r in got] == [r["id"] for r in prev]
