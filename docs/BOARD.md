@@ -14,9 +14,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | PACK-94: season-1894-95 pack at L1 from staged RES-PACK-A (referee era event, Southern League AI-run, Test matches); lane from the research PM's freed slot | WORKSTATION | `ws/PACK-94` | 2026-12-06 |
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| NAT-01 (B3 next 1; NATIONAL_SIDES §6-7): internationals/*.json (four files) + loader + schema test; home_championship.json still read | BOOK3PRO | `b3/NAT-01` | 2026-12-06 |
 | 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
 | POL-01 (bug, B3 next v2 #1): friendlies get their own laws (era default, home club's country) in EraRules reads, instant + ECS, so the League substitute rule stops reaching them | BOOK3PRO | `b3/POL-01` | 2026-12-06 |
+| POL-02 (bug, B3 next v2 #2): GroundRent / StartingTerms estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | BOOK3PRO | `b3/POL-02` | 2026-12-06 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -27,7 +27,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2 | POL-02 (bug) | `GroundRent` / `StartingTerms` estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | Sonnet | review §4; ECO-15 note |
 | 3 | POL-03 (bug) | news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | Opus (save) | review §5 |
 | 4 | POL-04 (bug) | `dfb-1950` body becomes `germany` after 1990 (dated successor via aliases), no 1965 change | Sonnet | review §7 |
 | 5 | POL-05 (QoL) | transfer deadline and windows on the calendar strip and Fixtures (Candidates only today), with a why line | Sonnet | review §3; TRF-06 |
