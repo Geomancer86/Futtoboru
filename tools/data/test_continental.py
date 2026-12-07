@@ -106,3 +106,15 @@ def test_organiser_resolves_through_era_bodies():
     assert any("`league` body" in e for e in organiser_errors(rec))
     rec["organiser"] = "concacaf"  # founded 1961: after a 1955-56 first edition
     assert any("founded" in e for e in organiser_errors(rec))
+
+
+def test_season_key_kind_is_required_and_matches_from():
+    """CONT-04 (CONTINENTAL_CUPS 3.2): `seasonKey` says how editions are keyed; it must agree with `from`."""
+    assert EC["seasonKey"] == "split" and shipped("continental/copa-libertadores.json")["seasonKey"] == "calendar"
+    rec = copy.deepcopy(EC)
+    del rec["seasonKey"]
+    assert any(".seasonKey" in e for e in errors(rec)[0])
+    rec["seasonKey"] = "calendar"
+    assert any("does not match `from`" in e for e in errors(rec)[0])
+    rec["seasonKey"] = "academic"
+    assert any(".seasonKey" in e and "expected one of" in e for e in errors(rec)[0])

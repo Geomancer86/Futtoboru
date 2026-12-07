@@ -3208,7 +3208,10 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
-CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "editions", "confidence", "sources", "notes"}
+CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
+                      "notes"}
+# CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
+CONTINENTAL_SEASON_KEYS = {"split", "calendar"}
 CONTINENTAL_KINDS = {"playable", "ai", "news"}
 CONTINENTAL_SCOPES = {"continents", "countries", "holdersOf"}
 CONTINENTAL_EDITION_FIELDS = {"season", "start", "end", "entries", "final", "confidence", "sources", "notes"}
@@ -3261,6 +3264,11 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
     split = isinstance(first, str) and "-" in first
     if first_start is None:
         rep.error(f"{where}.from", "expected a season key (1955-56, or 1960 for a calendar-year competition)")
+    sk = data.get("seasonKey")
+    if sk not in CONTINENTAL_SEASON_KEYS:
+        rep.error(f"{where}.seasonKey", f"expected one of {sorted(CONTINENTAL_SEASON_KEYS)}")
+    elif first_start is not None and split != (sk == "split"):
+        rep.error(f"{where}.seasonKey", f"`{sk}` does not match `from` `{first}`")
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")

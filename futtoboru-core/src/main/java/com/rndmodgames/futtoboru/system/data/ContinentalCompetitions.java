@@ -30,11 +30,12 @@ public final class ContinentalCompetitions {
 
     /**
      * One competition. Scope is one of {@code continents}, {@code countries} (ids) or {@code holdersOf} (competition
-     * ids); the other two are empty. {@code kind}: playable, ai or news.
+     * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
+     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}.
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
-            List<String> countries, List<String> holdersOf, String kind, String from, List<Edition> editions,
-            String confidence) {
+            List<String> countries, List<String> holdersOf, String kind, String from,
+            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence) {
 
         /** The edition of {@code season}, or null. */
         public Edition edition(String season) {
@@ -102,6 +103,7 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("continents")),
                 strings(scope == null ? null : scope.get("countries")),
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
+                ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
                 Collections.unmodifiableList(editions), v.getString("confidence", null));
     }
 
