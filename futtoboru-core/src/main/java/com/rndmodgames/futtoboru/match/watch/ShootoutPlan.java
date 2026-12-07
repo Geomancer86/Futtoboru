@@ -101,7 +101,7 @@ public final class ShootoutPlan {
         Side(Match match, Club club, TeamSheet sheet) {
             TeamSheet s = sheet != null ? sheet : club != null ? club.getTeamSheet() : null;
             this.sheet = s;
-            this.on = PenaltyShootout.onPitch(s, match.getSubstitutions(), club != null ? club.getId() : null);
+            this.on = PenaltyShootout.onPitch(match, s, club != null ? club.getId() : null); // FIX-ET-WATCH
             this.squad = TeamSheets.squadById(club);
         }
 

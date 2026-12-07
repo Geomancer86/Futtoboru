@@ -1,11 +1,14 @@
 package com.rndmodgames.futtoboru.engine.cup;
 
 import java.time.LocalDate;
+import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
@@ -19,6 +22,10 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 
@@ -208,6 +215,24 @@ public final class PenaltyShootout {
 
     /** ER66-09b: who of {@code clubId}'s {@code sheet} is on the pitch after {@code subs} (any order of clubs). */
     public static OnPitch onPitch(TeamSheet sheet, List<Substitution> subs, Long clubId) {
+        return onPitch(sheet, subs, clubId, Set.of());
+    }
+
+    /**
+     * FIX-ET-WATCH: who of {@code clubId}'s {@code sheet} is on the pitch at the whistle of {@code match}: its
+     * substitutions and its sendings-off ({@link #sentOff}) both read from the record.
+     */
+    public static OnPitch onPitch(Match match, TeamSheet sheet, Long clubId) {
+        return match == null ? onPitch(sheet, null, clubId)
+                : onPitch(sheet, match.getSubstitutions(), clubId, sentOff(match));
+    }
+
+    /**
+     * FIX-ET-WATCH: as {@link #onPitch(TeamSheet, List, Long)}, and a man sent off ({@code sentOff}: player ids) has
+     * left the pitch for good: he neither kicks nor keeps goal. A keeper sent off is not replaced in goal (the ECS
+     * engine plays on without one, D7), so the other side kicks at nobody.
+     */
+    public static OnPitch onPitch(TeamSheet sheet, List<Substitution> subs, Long clubId, Set<Long> sentOff) {
         List<Long> ids = new ArrayList<>();
         Long keeper = null;
         if (sheet == null) {
@@ -235,7 +260,75 @@ public final class PenaltyShootout {
                 }
             }
         }
+        if (sentOff != null && !sentOff.isEmpty()) {
+            for (int s = 0; s < ids.size(); s++) {
+                if (ids.get(s) != null && sentOff.contains(ids.get(s))) {
+                    ids.set(s, null);
+                }
+            }
+            if (keeper != null && sentOff.contains(keeper)) {
+                keeper = null;
+            }
+        }
         return new OnPitch(Collections.unmodifiableList(ids), keeper);
+    }
+
+    /**
+     * FIX-ET-WATCH: the player ids of the men sent off in {@code match}, read from its event log (the ECS engine's
+     * {@code SENDING_OFF} events; the instant result sends nobody off and keeps no events, so it gives none). A sending
+     * off names a slot: the man in it then is found by replaying the record's substitutions in the log's order (each
+     * {@code SUBSTITUTION} event is the side's next recorded {@link Substitution}). Empty when nobody was sent off or
+     * the log cannot be read.
+     */
+    public static Set<Long> sentOff(Match match) {
+        Set<Long> out = new LinkedHashSet<>();
+        MatchEventLog log;
+        try {
+            log = match != null ? MatchEventLog.decode(match.getEventLog()) : null;
+        } catch (RuntimeException e) {
+            return out;
+        }
+        if (log == null || log.of(MatchEventType.SENDING_OFF).isEmpty()) {
+            return out;
+        }
+        Long[] clubs = { match.getHomeClubId(), match.getAwayClubId() };
+        TeamSheet[] sheets = { match.getHomeSheet(), match.getAwaySheet() };
+        List<List<Long>> slots = new ArrayList<>();
+        List<ArrayDeque<Substitution>> subs = new ArrayList<>();
+        for (int t = 0; t < 2; t++) {
+            List<Long> ids = new ArrayList<>();
+            for (int s = 0; s < TeamShape.SLOTS; s++) {
+                ids.add(sheets[t] != null ? sheets[t].getPlayerId(s) : null);
+            }
+            slots.add(ids);
+            ArrayDeque<Substitution> q = new ArrayDeque<>();
+            for (Substitution sub : match.getSubstitutions()) {
+                if (sub != null && clubs[t] != null && clubs[t].equals(sub.getClubId())) {
+                    q.add(sub);
+                }
+            }
+            subs.add(q);
+        }
+        for (MatchEvent e : log.events()) {
+            if (e.type() == MatchEventType.SUBSTITUTION && e.side() != null) {
+                int t = e.side().ordinal();
+                Substitution sub = subs.get(t).poll();
+                int at = sub != null ? slots.get(t).indexOf(sub.getOffId()) : -1;
+                if (at >= 0) {
+                    slots.get(t).set(at, sub.getOnId());
+                }
+            } else if (e.type() == MatchEventType.SENDING_OFF) {
+                Team team = MatchEvent.refTeam(e.actor());
+                int slot = MatchEvent.refSlot(e.actor());
+                if (team != null && slot >= 0 && slot < TeamShape.SLOTS) {
+                    Long id = slots.get(team.ordinal()).get(slot);
+                    if (id != null) {
+                        out.add(id);
+                    }
+                }
+            }
+        }
+        return out;
     }
 
     /**
@@ -413,9 +506,10 @@ public final class PenaltyShootout {
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
         // ER66-09b: the men on the pitch at the final whistle kick and keep goal (substitutes in, men taken off out)
-        OnPitch on = onPitch(sheet, match.getSubstitutions(), club.getId());
+        // FIX-ET-WATCH: and a man sent off is gone (he neither kicks nor keeps goal)
+        OnPitch on = onPitch(match, sheet, club.getId());
         double keeper = otherSheet != null && other != null
-                ? keeperSkill(onPitch(otherSheet, match.getSubstitutions(), other.getId()), TeamSheets.squadById(other))
+                ? keeperSkill(onPitch(match, otherSheet, other.getId()), TeamSheets.squadById(other))
                 : EVEN_SKILL;
         return side(takers(sheet, on, squad), keeper);
     }

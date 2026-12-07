@@ -518,7 +518,8 @@ public class FuttoboruGameEngine {
      * ER66-09b: at the final whistle of a watched cup tie the era may settle from the penalty mark (the European
      * cups from 1970-71, {@link com.rndmodgames.futtoboru.engine.cup.PenaltyShootout#mayDecide}), the match is
      * recorded at once, so the tie's resolver plays any extra time and shoot-out now, on their own streams, and the
-     * screen can show the recorded kicks ({@code Match#getShootoutKicks}) before its result. {@link #finishWatch} then
+     * screen can show the recorded kicks ({@code Match#getShootoutKicks}) before its result. FIX-ET-WATCH: every cup
+     * tie is recorded at its whistle, so the extra time the resolver plays shows (a.e.t.). {@link #finishWatch} then
      * records nothing again. Any other match waits for {@link #finishWatch} as before.
      *
      * @return true when the match was recorded now
@@ -528,7 +529,10 @@ public class FuttoboruGameEngine {
             return false;
         }
         com.rndmodgames.futtoboru.data.Match match = session.prepared().match();
-        if (!com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.mayDecide(gameInstance.getCurrentGame(), match)) {
+        // FIX-ET-WATCH: any cup tie, so extra time played after the whistle is shown (a.e.t.) before the result
+        boolean cup = match != null && match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+        if (!cup && !com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.mayDecide(gameInstance.getCurrentGame(),
+                match)) {
             return false;
         }
         record(session);

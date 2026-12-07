@@ -24,6 +24,7 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.cup.ExtraTimeScore;
 import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
@@ -183,6 +184,8 @@ public final class MatchWatchView {
     /** ER66-09b: the shoot-out after a level tie (the recorded kicks), whether it was looked for, and its box. */
     private ShootoutScene shootout;
     private boolean shootoutChecked;
+    /** FIX-ET-WATCH: the cup tie was handed to the record at the final whistle (once). */
+    private boolean whistleRecorded;
     private java.util.List<String> shootoutNames = java.util.List.of();
     private final VisTable shootoutBox = new VisTable();
     private final VisLabel shootoutTitle = new WrapLabel();
@@ -621,9 +624,7 @@ public final class MatchWatchView {
      * full-time scene. A match watched again shows the kicks it keeps. Nothing is drawn here.
      */
     private void startShootout() {
-        if (!session.readOnly()) {
-            gameRef.getGameEngine().recordAtWhistle(session);
-        }
+        recordAtWhistleIfDue();
         if (!ShootoutPlan.has(match)) {
             return;
         }
@@ -651,6 +652,52 @@ public final class MatchWatchView {
         viewer.setShootout(shootout);
         Log.info(Log.UI_MATCH, "MatchWatchView", "shoot-out shown: " + match.getShootoutHome() + "-"
                 + match.getShootoutAway() + " (" + shootout.kicks().size() + " kicks)");
+    }
+
+    /**
+     * FIX-ET-WATCH: once at the final whistle (skipped to or played out), a cup tie is recorded now
+     * ({@link FuttoboruGameEngine#recordAtWhistle}), so its extra time (and kicks) are on the match before the
+     * scoreboard and the full-time panel show the result. A match watched again keeps its record already.
+     */
+    private void recordAtWhistleIfDue() {
+        if (whistleRecorded || !over()) {
+            return;
+        }
+        whistleRecorded = true;
+        if (!session.readOnly() && gameRef != null && gameRef.getGameEngine() != null) {
+            gameRef.getGameEngine().recordAtWhistle(session);
+        }
+    }
+
+    /**
+     * FIX-ET-WATCH: the score the screen shows: the ninety minutes' {@code home}-{@code away} while the match runs (or a
+     * replay or lead-in is up), the recorded score after extra time once it is over and the record holds extra time.
+     *
+     * @return {home, away, 1 when after extra time else 0}
+     */
+    static int[] shownScore(Match match, int home, int away, boolean over) {
+        int[] aet = over ? ExtraTimeScore.after(match, home, away) : null;
+        return aet != null ? new int[] { aet[0], aet[1], 1 } : new int[] { home, away, 0 };
+    }
+
+    /** FIX-ET-WATCH: "Home 2 - 1 Away", with " (a.e.t.)" after extra time. */
+    static String scoreLine(String homeName, int home, int away, String awayName, boolean aet) {
+        String line = homeName + " " + home + " - " + away + " " + awayName;
+        return aet ? line + " " + LanguageModLoader.getValue("fix_et_watch_aet_mark") : line;
+    }
+
+    /**
+     * FIX-ET-WATCH: the full-time panel's extra-time card: the ninety minutes' score, extra time's own goals and the
+     * score after extra time (extra time keeps no scorers: it is played after the match on the instant result); null
+     * when the match had none.
+     */
+    static String extraTimeLine(Match match, int home90, int away90) {
+        int[] et = ExtraTimeScore.goals(match, home90, away90);
+        if (et == null) {
+            return null;
+        }
+        return LanguageModLoader.format("fix_et_watch_summary", home90, away90, et[0], et[1], match.getHomeGoals(),
+                match.getAwayGoals());
     }
 
     /** ER66-09b: the running score and the last kick over the pitch while the kicks are shown. */
@@ -2030,6 +2077,7 @@ public final class MatchWatchView {
         if (added) {
             rebuildLines();
         }
+        recordAtWhistleIfDue(); // FIX-ET-WATCH: a cup tie's extra time is known before the score and panel show
         refreshScore();
         if (over() && !resultButton.isVisible()) {
             resultButton.setVisible(true);
@@ -2193,6 +2241,13 @@ public final class MatchWatchView {
         statsPanel.add(title).center().padTop(UiTheme.space("xs")).row();
         if (fullTime) { // UX-D9a: both clubs, the scorers with minutes, the gate and the referee, names as links
             statsPanel.add(fullTimeSummary()).center().padBottom(UiTheme.space("xs")).row();
+            String extra = extraTimeLine(match, live.homeGoals(), live.awayGoals());
+            if (extra != null) { // FIX-ET-WATCH: the extra time played after the whistle, as recorded
+                VisLabel et = new WrapLabel(extra);
+                et.setColor(UiTheme.color("ticker.ink"));
+                et.setAlignment(Align.center);
+                statsPanel.add(et).growX().center().padBottom(UiTheme.space("xs")).row();
+            }
         } else {
             statsPanel.add(score).center().padBottom(UiTheme.space("xs")).row();
         }
@@ -2232,7 +2287,8 @@ public final class MatchWatchView {
 
     /** UX-D9a: the full-time panel's head (the score, the scorers, the gate and the referee) */
     FullTimeSummary fullTimeSummary() {
-        return new FullTimeSummary(homeClub.getName(), awayClub.getName(), live.homeGoals(), live.awayGoals(),
+        int[] shown = shownScore(match, live.homeGoals(), live.awayGoals(), true); // FIX-ET-WATCH: after extra time
+        return new FullTimeSummary(homeClub.getName(), awayClub.getName(), shown[0], shown[1],
                 FullTimeSummary.scorersOf(live.events(), surnameOf), gateLine(), crew.referee().name(),
                 new FullTimeSummary.Links() {
                     @Override
@@ -2544,13 +2600,22 @@ public final class MatchWatchView {
         long tick = !leadIn ? live.world().tickCount() : leadInPlaying ? viewer.shownTick() : playback.resumeTick();
         boolean secondHalf = leadIn ? tick > live.totalTicks() / 2 : live.inSecondHalf();
         boolean replayed = viewer.replaying() && !leadInPlaying;
-        scoreLabel.setText(homeClub.getName() + " " + home + " - " + away + " " + awayClub.getName());
+        // FIX-ET-WATCH: once over, a tie that went to extra time shows its recorded score, marked a.e.t.
+        int[] shown = shownScore(match, home, away, over() && !leadIn && !replayed);
+        boolean aet = shown[2] == 1;
+        home = shown[0];
+        away = shown[1];
+        scoreLabel.setText(scoreLine(homeClub.getName(), home, away, awayClub.getName(), aet));
         MatchEventLog log = live.events();
         int minute = log.minuteOf(tick);
         String replayTag = LanguageModLoader.getValue("watch_replay_tag");
-        minuteLabel.setText(replayed ? replayTag : over() ? LanguageModLoader.getValue("watch_full_time")
-                : LanguageModLoader.format("match_goal_minute", minute));
-        scoreboard.set(home, away, replayed ? replayTag : Scoreboard.clockText(minute, secondHalf, over()));
+        minuteLabel.setText(replayed ? replayTag
+                : aet ? LanguageModLoader.getValue("fix_et_watch_after_extra_time")
+                        : over() ? LanguageModLoader.getValue("watch_full_time")
+                                : LanguageModLoader.format("match_goal_minute", minute));
+        scoreboard.set(home, away, replayed ? replayTag
+                : aet ? LanguageModLoader.getValue("fix_et_watch_aet_mark")
+                        : Scoreboard.clockText(minute, secondHalf, over()));
     }
 
     /** MD-02a: the strip centred at the top of the pitch, left of the ticker column. */
