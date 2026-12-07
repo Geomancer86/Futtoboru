@@ -220,7 +220,7 @@ public final class SceneWatchView {
         frame.setCrowdSize(live.input().spectators());
         frame.setLabelMode(LabelPass.Mode.ALL);
         frame.setNames(names);
-        if (live.input().type() != SceneType.TRIAL_MATCH) {
+        if (live.input().type().drill()) { // a match (trial or practice game) follows the ball
             // the viewer is rebuilt for each scene, so this live is the one shown; the drill's x is in the sim's pitch
             frame.setCameraFocus(() -> frame.pitchMap().x(live.focusX()));
         }
