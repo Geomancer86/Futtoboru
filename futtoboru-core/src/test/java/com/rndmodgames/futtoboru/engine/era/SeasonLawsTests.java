@@ -46,6 +46,15 @@ class SeasonLawsTests extends BaseTest {
         assertTrue(lines.get(0).contains("for any reason"), lines.get(0));
     }
 
+    /** START65-14: a career opens on 1 April, before the rule's 21 August: the start still lists the season's laws */
+    @Test
+    void aStartOnTheFirstOfAprilListsTheSeasonsLaws() {
+        LocalDateTime start = LocalDateTime.of(1965, 4, 1, 4, 0);
+        assertEquals(SeasonLaws.lines(START_1965), SeasonLaws.lines(start.toLocalDate()));
+        assertNotNull(SeasonLaws.letter(start, "england"));
+        assertTrue(SeasonLaws.lines(LocalDate.of(1888, 4, 1)).isEmpty(), "nothing new on an 1888 start");
+    }
+
     @Test
     void aStartIn1888GetsNoLawsLetter() {
         LocalDateTime start = LocalDateTime.of(1888, 9, 8, 9, 0);
