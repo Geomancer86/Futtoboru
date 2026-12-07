@@ -1,6 +1,8 @@
 """START-89: the start-season pack builder (tools/data/build_start_pack.py) and the shipped season-1889-90 pack."""
 import datetime
 import json
+
+import pytest
 import sys
 from pathlib import Path
 
@@ -591,7 +593,28 @@ def _gen(pid):
     return {"id": pid, "firstName": pid.split("-")[0], "lastName": "x", "generated": True}
 
 
-def test_reuse_generated_keeps_last_builds_men_in_order_and_only_new_slots_are_drawn():
+@pytest.fixture
+def open_pool(monkeypatch):
+    """The synthetic men of the tests below are not in any real pool: every name counts as pooled."""
+    monkeypatch.setattr(bsp, "in_pool", lambda person, pool_of=None: True)
+
+
+def test_reuse_generated_redraws_a_man_the_pool_no_longer_holds():
+    """FIX-REUSE-POOL: a reused man whose first or last name the current pool lacks is not reused (his slot is
+    redrawn, he is retired); the others keep their slots."""
+    pool = {"decades": [{"decade": 1930, "people": 99, "firstNames": {"Ann": 1, "Bob": 1}, "lastNames": {"Roe": 1, "Poe": 1}}]}
+    men = {"ann-roe-1940": ("Ann", "Roe"), "bob-art-1941": ("Bob", "Artime"), "zed-poe-1942": ("Zed", "Poe"),
+           "bob-poe-1943": ("Bob", "Poe")}
+    prev_people = {i: {"id": i, "firstName": f, "lastName": l, "generated": True, "country": "england"} for i, (f, l) in men.items()}
+    prev_squads = [{"club": "c", "players": list(men)}]
+    got = bsp.reuse_generated("c", 4, {"club": "c", "players": []}, prev_squads, prev_people, set(men), set(), set(),
+                              pool_of=lambda _c: pool)
+    assert got["players"] == ["ann-roe-1940", "bob-poe-1943"], "off-pool last name (Artime) and first name (Zed) are dropped"
+    assert bsp.in_pool(prev_people["ann-roe-1940"], lambda _c: pool)
+    assert not bsp.in_pool(prev_people["bob-art-1941"], lambda _c: pool)
+
+
+def test_reuse_generated_keeps_last_builds_men_in_order_and_only_new_slots_are_drawn(open_pool):
     """FIX-BUILD-CHURN: a rebuild after a name-pool change keeps the club's generated men (no retire, no new number)."""
     prev_people = {i: _gen(i) for i in ("ann-1940", "bob-1941", "cy-1942")}
     prev_people["real-1930"] = {"id": "real-1930", "firstName": "real"}  # sourced
@@ -618,7 +641,7 @@ def test_reuse_generated_keeps_last_builds_men_in_order_and_only_new_slots_are_d
     assert new["people"] == []
 
 
-def test_free_agents_keep_last_builds_men_whatever_the_name_pools_say(tmp_path):
+def test_free_agents_keep_last_builds_men_whatever_the_name_pools_say(tmp_path, open_pool):
     root, staging = tmp_path / "gd", tmp_path / "st"
     (root / "core" / "recruitment").mkdir(parents=True)
     (root / "core" / "recruitment" / "pools.json").write_text("[]", encoding="utf-8")
@@ -629,7 +652,7 @@ def test_free_agents_keep_last_builds_men_whatever_the_name_pools_say(tmp_path):
     assert [r["id"] for r in got] == [r["id"] for r in prev]
 
 
-def test_a_name_pool_change_between_builds_keeps_generated_men_and_new_slots_draw_new(tmp_path, monkeypatch):
+def test_a_name_pool_change_between_builds_keeps_generated_men_and_new_slots_draw_new(tmp_path, monkeypatch, open_pool):
     """FIX-BUILD-CHURN: the builder's own fill step (reuse_generated + _fill, as build() runs it) on a tiny staging:
     build 1 draws 6 men; the name pool then changes; build 2 keeps all 6 (same ids and names, so nothing is retired);
     a club needing 9 keeps the 6 and draws only 3; a shorter squad keeps the first men and the last slots are gone."""
