@@ -394,6 +394,18 @@ SRC65 = "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
 PAID_SQUAD = 22
 STAND65 = ((75.0, "leading", 75.0, 100.0), (25.0, "middling", 25.0, 75.0), (0.0, "small", 0.0, 25.0))
 SEAT_POUNDS = 2
+# START65-16 (GAFFER-26 item 5): re-banding against `proposed/economy_1965_RP-31.json` (Chester Report 1968 anchors, all unverified).
+# Per league (name as in club_strength_1965-66.json): "wage" scales the ECO-11 weekly band of the club's standing (and the band
+# written to the row), "balance" scales the opening balance formula. Absent league = 1.0. Still `placeholder` (D30), now checked:
+# tools/data/test_economy_1965.py compares the result with the anchors and states the tolerance and the gaps.
+LEAGUE_FIT = {
+    "England Division 1": {"wage": 0.84, "balance": 1.0},
+    "England Division 2": {"wage": 1.0, "balance": 0.26},
+    "England Division 3": {"wage": 1.0, "balance": 0.20},
+    "England Division 4": {"wage": 1.0, "balance": 0.25},
+    "Scotland Division 1": {"wage": 1.0, "balance": 0.42},
+    "Scotland Division 2": {"wage": 0.5, "balance": 0.08},
+}
 
 
 def _band65(pct: float) -> int:
@@ -421,12 +433,15 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
     for s in strength:
         club, pct = s["club"], s["percentile_world"]
         _lo, standing, plo, phi = next(x for x in STAND65 if pct >= x[0])
-        wb = _wage_band65(standing, core_root)
-        t = (pct - plo) / (phi - plo)
+        fit = LEAGUE_FIT.get(s.get("league"), {})
+        wb = dict(_wage_band65(standing, core_root))
+        for k in ("minWeeklyPence", "maxWeeklyPence"):
+            wb[k] = int(round(wb[k] * fit.get("wage", 1.0)))
+        t =(pct - plo) / (phi - plo)
         rng = random.Random(f"economy_build|{club}|1965")
         avg = (wb["minWeeklyPence"] + (wb["maxWeeklyPence"] - wb["minWeeklyPence"]) * (0.15 + 0.35 * t)) * rng.uniform(0.95, 1.05)
         bill = int(round(PAID_SQUAD * avg * 52 / 240.0 / 100.0)) * 100
-        bal = int(round((0.25 * bill + SEAT_POUNDS * caps.get(club, 0)) * rng.uniform(0.8, 1.2) / 100.0)) * 100
+        bal = int(round((0.25 * bill + SEAT_POUNDS * caps.get(club, 0)) * rng.uniform(0.8, 1.2) * fit.get("balance", 1.0) / 100.0)) * 100
         gen = {"kind": "generated", "confidence": "placeholder", "sources": [SRC65]}
         r = rp.get(club, {})
         sourced = {"kind": "sourced", "sources": list(r.get("sources") or [])}

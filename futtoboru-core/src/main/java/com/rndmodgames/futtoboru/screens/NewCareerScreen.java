@@ -476,6 +476,11 @@ public class NewCareerScreen implements Screen {
                 league.setWrap(true);
                 card.add(league).growX().left().padTop(UiTheme.space("xxs")).row();
             }
+            // START65-13: the laws of the season, from EraRules (nothing for an era without substitutes: 1888)
+            Label laws = lawsLine(option);
+            if (laws != null) {
+                card.add(laws).growX().left().padTop(UiTheme.space("xxs")).row();
+            }
             StringBuilder line = new StringBuilder();
             if (option.startDate() != null) {
                 line.append(LanguageModLoader.format("newcareer_season_starts", GameFormat.longDate(option.startDate())));
@@ -1221,6 +1226,23 @@ public class NewCareerScreen implements Screen {
             }
         }
         return option.description();
+    }
+
+    /** START65-13: the "laws of the day" line of a season card, or null when the era lists none. */
+    Label lawsLine(SeasonOption option) {
+        if (option.startDate() == null) {
+            return null;
+        }
+        java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
+                option.startDate().toLocalDate());
+        if (rules.isEmpty()) {
+            return null;
+        }
+        Label laws = new WrapLabel(LanguageModLoader.format("newcareer_season_laws", String.join(" ", rules)),
+                skin.smallDimStyle);
+        laws.setName("season-laws");
+        laws.setWrap(true);
+        return laws;
     }
 
     /** START-89: the season cards in order (what the season step shows) */

@@ -76,7 +76,8 @@ class Scotland1965PackTests {
     @Test
     void theScottishEditionsLoadWithTheirSizes() {
         assertEquals("", data.getReport().errorsText(), "the shipped data with Scotland 1965-66 is valid");
-        assertFalse(data.isStartSeason("1965-66"), "still not a New Game start");
+        assertTrue(data.isStartSeason("1965-66"), "a New Game start since START-89 (START65)");
+        assertTrue(data.startableSeasons().contains("1965-66"), "listed at New Game (START65-UNHIDE, Q4 A gate met)");
         assertNotNull(data.get(GameData.COMPETITION, "scottish-league-second"));
         assertNotNull(data.get(GameData.COMPETITION, SLC));
         List<String> first = participants("scottish-league-1965-66");

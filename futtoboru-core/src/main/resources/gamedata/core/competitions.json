@@ -547,6 +547,7 @@
     "longName": "The Football League, Second Division",
     "type": "LEAGUE",
     "country": "england",
+    "authority": "football-league",
     "family": "football-league",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
@@ -766,7 +767,18 @@
             1
           ],
           "decline": 9,
-          "notes": "1965-66: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Nottingham Forest, Sheffield Wednesday, Tottenham Hotspur and Wolverhampton Wanderers stayed out (RP-18); the game lets the nine First Division AI clubs of highest stature decline (placeholder, D30)."
+          "declined": [
+            "royal-arsenal",
+            "chelsea",
+            "everton",
+            "liverpool",
+            "newton-heath",
+            "nottingham-forest",
+            "sheffield-wednesday",
+            "tottenham-hotspur",
+            "wolverhampton-wanderers"
+          ],
+          "notes": "START65-12: `declined` is the sourced list of 1965-66 (historical mode: these AI clubs decline, every other club accepts); `decline` is the placeholder count of later seasons. 1965-66: Arsenal, Chelsea, Everton, Liverpool, Manchester United, Nottingham Forest, Sheffield Wednesday, Tottenham Hotspur and Wolverhampton Wanderers stayed out (RP-18); the game lets the nine First Division AI clubs of highest stature decline (placeholder, D30)."
         },
         "sources": [
           "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
