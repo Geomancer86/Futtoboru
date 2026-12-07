@@ -51,6 +51,10 @@ public final class TieText {
             case "LOTS":
                 return LanguageModLoader.format("pol11_single_lots", winner);
             case "PENALTIES":
+                if (s.shootoutWinner() != null) { // ER66-09: "won 4-3 on penalties"
+                    return LanguageModLoader.format("er66_09_single_penalties", winner, s.shootoutWinner(),
+                            s.shootoutLoser());
+                }
                 return LanguageModLoader.format("pol11_single_penalties", winner);
             case "UPPER_STAYS":
                 return LanguageModLoader.format("pol11_single_upper", winner);
@@ -76,6 +80,10 @@ public final class TieText {
         case "LOTS":
             return LanguageModLoader.format("pol11_agg_lots", x, y, winner);
         case "PENALTIES":
+            if (s.shootoutWinner() != null) { // ER66-09
+                return LanguageModLoader.format("er66_09_agg_penalties", x, y, winner, s.shootoutWinner(),
+                        s.shootoutLoser());
+            }
             return LanguageModLoader.format("pol11_agg_penalties", x, y, winner);
         case "UPPER_STAYS":
             return LanguageModLoader.format("pol11_agg_upper", x, y, winner);

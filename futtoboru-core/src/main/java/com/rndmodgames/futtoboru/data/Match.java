@@ -161,6 +161,14 @@ public class Match implements Serializable {
     private Boolean extraTime;
 
     /**
+     * ER66-09: the shoot-out after this match (the kicks scored by each side; null when none, and in older saves) and
+     * its kicks, {@code H|A:personId:SCORED|SAVED|MISSED} joined by {@code ;} in the order taken.
+     */
+    private Integer shootoutHome;
+    private Integer shootoutAway;
+    private String shootoutKicks;
+
+    /**
      * F-06: the players' ratings and the man of the match, compact (see {@code engine.report.MatchRatings}); null for
      * an unplayed match or an older save.
      */
@@ -839,6 +847,28 @@ public class Match implements Serializable {
 
     public void setExtraTime(Boolean extraTime) {
         this.extraTime = extraTime;
+    }
+
+    public Integer getShootoutHome() {
+        return shootoutHome;
+    }
+
+    public Integer getShootoutAway() {
+        return shootoutAway;
+    }
+
+    /** ER66-09: the kicks scored in the shoot-out that settled the tie after this match (null: none). */
+    public void setShootout(Integer home, Integer away) {
+        this.shootoutHome = home;
+        this.shootoutAway = away;
+    }
+
+    public String getShootoutKicks() {
+        return shootoutKicks;
+    }
+
+    public void setShootoutKicks(String shootoutKicks) {
+        this.shootoutKicks = shootoutKicks;
     }
 
     public void setTestMatch(Boolean testMatch) {

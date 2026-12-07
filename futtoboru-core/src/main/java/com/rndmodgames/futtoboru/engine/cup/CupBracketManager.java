@@ -103,6 +103,10 @@ public class CupBracketManager {
             case EXTRA_TIME:
                 playExtraTime(completedMatch);
                 return advanceWinner(completedMatch);
+            case SHOOTOUT: // ER66-09: kicks from the penalty mark, both sides' takers from their sheets
+                PenaltyShootout.record(completedMatch, PenaltyShootout.playAfter(currentGame, completedMatch,
+                        com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance)));
+                return advanceWinner(completedMatch);
             case REPLAY:
                 scheduleFollowUp(completedMatch, d.venue == TieRules.Venue.SWAP, "R",
                         d.venue == TieRules.Venue.NEUTRAL);
@@ -477,11 +481,7 @@ public class CupBracketManager {
         Long a = chain.get(0).getHomeClubId();
         List<TieResolver.Played> out = new java.util.ArrayList<>();
         for (Match m : chain) {
-            boolean aHome = a != null && a.equals(m.getHomeClubId());
-            int home = m.getHomeGoals() != null ? m.getHomeGoals() : 0;
-            int away = m.getAwayGoals() != null ? m.getAwayGoals() : 0;
-            out.add(new TieResolver.Played(m.getId() != null ? m.getId() : 0L, aHome, aHome ? home : away,
-                    aHome ? away : home, Boolean.TRUE.equals(m.getExtraTime())));
+            out.add(TieResolver.Played.of(m, a)); // ER66-09: its shoot-out too
         }
         return out;
     }

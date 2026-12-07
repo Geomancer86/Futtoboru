@@ -677,6 +677,10 @@ public class MatchPreviewScreenTable extends VisTable {
         card.add(new com.rndmodgames.futtoboru.tables.tactics.CaptainsBookPanel(club, () -> sheet,
                 game.getSession().getGame().getGameDate(), this::updateDynamicComponents)).colspan(2).left().row();
 
+        // ER66-09 (Q-ER66-5): a tie the era may settle from the penalty mark: the takers, the trainer's list by default
+        if (com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.mayDecide(game.getSession().getGame(), match)) {
+            card.add(shootoutRow(club, sheet)).colspan(2).left().row();
+        }
         for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
             VisLabel w = new WrapLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
             w.setColor(UiTheme.color("state.critical"));
@@ -712,6 +716,40 @@ public class MatchPreviewScreenTable extends VisTable {
         buttons.add(close).pad(UiTheme.space("xs"));
         card.add(buttons).colspan(2).center();
         return card;
+    }
+
+    /** ER66-09: the orders card's button to the shoot-out takers, for the flow test. */
+    public static final String ORDERS_SHOOTOUT_NAME = "hub-orders-shootout";
+
+    /** ER66-09: "Penalty takers" and the first five of the side's order; the button opens the takers dialog. */
+    private VisTable shootoutRow(Club club, TeamSheet sheet) {
+        java.util.Map<Long, Player> squad = TeamSheets.squadById(club);
+        List<Player> takers = com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.takers(sheet, squad);
+        StringBuilder five = new StringBuilder();
+        for (int i = 0; i < Math.min(com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.KICKS, takers.size()); i++) {
+            five.append(i > 0 ? ", " : "").append(name(takers.get(i)));
+        }
+        VisTextButton open = new VisTextButton(LanguageModLoader.getValue("er66_09_takers_button"));
+        open.setName(ORDERS_SHOOTOUT_NAME);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_er66_09_takers");
+        open.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                ShootoutTakersDialog d = new ShootoutTakersDialog(takers,
+                        com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.trainerList(sheet, squad),
+                        MatchPreviewScreenTable::name, ids -> {
+                            sheet.setShootoutTakerIds(ids);
+                            updateDynamicComponents();
+                        });
+                if (getStage() != null) {
+                    d.show(getStage());
+                }
+            }
+        });
+        VisTable row = new VisTable(true);
+        row.add(open).left();
+        row.add(new WrapLabel(five.toString())).left().growX().minWidth(WrapLabel.narrowest());
+        return row;
     }
 
     /** TAC-04: the orders card's tactic box and its button to the tactic sheet, for the headless flow test. */

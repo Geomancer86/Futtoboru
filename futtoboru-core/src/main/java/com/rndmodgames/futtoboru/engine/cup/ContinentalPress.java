@@ -407,6 +407,14 @@ public final class ContinentalPress {
                     a, b, name(game, first.getAwayClubId())));
         }
         Long through = through(game, e, m);
+        if (m.getShootoutHome() != null && m.getShootoutAway() != null) {
+            // ER66-09: "Honved won 5-4 on penalties"
+            boolean homeWon = m.getShootoutHome() > m.getShootoutAway();
+            out.append(" ").append(LanguageModLoader.format("er66_09_single_penalties",
+                    name(game, homeWon ? m.getHomeClubId() : m.getAwayClubId()),
+                    Math.max(m.getShootoutHome(), m.getShootoutAway()),
+                    Math.min(m.getShootoutHome(), m.getShootoutAway())));
+        }
         if (through != null) {
             out.append(" ").append(LanguageModLoader.format(Objects.equals(through, e.getChampionsId())
                     ? "cont15_report_won_cup" : "cont15_report_through", name(game, through), c.name()));

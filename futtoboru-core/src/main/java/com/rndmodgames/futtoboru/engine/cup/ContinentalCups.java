@@ -446,7 +446,9 @@ public final class ContinentalCups {
     /** The tie rules of round token {@code round} of an edition starting in {@code start} (data; legacy when none). */
     public static TieRules tieRules(ContinentalCompetitions.Competition c, int start, String round) {
         TieRules t = c != null ? TieRules.fromBlocks(c.ties(), start, round) : null;
-        return t != null ? t : TieRules.LEGACY;
+        // ER66-09: the era's decider for the season (a shoot-out from 1970-71), read on the season's opening day
+        return t != null ? t.withShootout(PenaltyShootout.inForce(java.time.LocalDate.of(start, 8, 1), c.id()))
+                : TieRules.LEGACY;
     }
 
     static Match match(SaveGame game, Competition comp, CompetitionEdition e, int round, int position,
@@ -544,6 +546,9 @@ public final class ContinentalCups {
                 return null;
             case EXTRA_TIME:
                 extraTime(last, random);
+                continue;
+            case SHOOTOUT:
+                PenaltyShootout.record(last, PenaltyShootout.playAfter(game, last, random)); // ER66-09
                 continue;
             case REPLAY:
                 if (followUp(game, e, last, "R") == null) {
@@ -689,11 +694,7 @@ public final class ContinentalCups {
         Long a = chain.get(0).getHomeClubId();
         List<TieResolver.Played> out = new ArrayList<>();
         for (Match m : chain) {
-            boolean aHome = a != null && a.equals(m.getHomeClubId());
-            int home = m.getHomeGoals() != null ? m.getHomeGoals() : 0;
-            int away = m.getAwayGoals() != null ? m.getAwayGoals() : 0;
-            out.add(new TieResolver.Played(m.getId() != null ? m.getId() : 0L, aHome, aHome ? home : away,
-                    aHome ? away : home, Boolean.TRUE.equals(m.getExtraTime())));
+            out.add(TieResolver.Played.of(m, a)); // ER66-09: its shoot-out too
         }
         return out;
     }

@@ -67,9 +67,9 @@ public final class PenaltyKicks {
     static final double MIN_SCORED = 0.45;
     static final double MAX_SCORED = 0.92;
     /** placeholder (D30): of the kicks not scored, the share put wide or over (the rest the keeper saves). */
-    static final double MISSED_SHARE = 0.4;
+    public static final double MISSED_SHARE = 0.4;
     /** a keeper's skill when nobody keeps goal */
-    static final double NO_KEEPER = 3.0;
+    public static final double NO_KEEPER = 3.0;
 
     private PenaltyKicks() {
     }
@@ -156,7 +156,7 @@ public final class PenaltyKicks {
     }
 
     /** The keeper's skill against a kick: his keeping line, or {@link #NO_KEEPER} with nobody in goal. */
-    static double keeper(TeamSheet sheet, Map<Long, Player> squad) {
+    public static double keeper(TeamSheet sheet, Map<Long, Player> squad) {
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             if (sheet.position(s) == Position.GOALKEEPER && sheet.getPlayerId(s) != null) {
                 Player k = squad.get(sheet.getPlayerId(s));
@@ -169,7 +169,7 @@ public final class PenaltyKicks {
     }
 
     /** The scored share for a taker of {@code skill} against a keeper of {@code keeper}. */
-    static double scoredShare(double skill, double keeper) {
+    public static double scoredShare(double skill, double keeper) {
         return Math.max(MIN_SCORED, Math.min(MAX_SCORED, BASE_SCORED + SKILL_STEP * (skill - keeper)));
     }
 
