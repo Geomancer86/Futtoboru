@@ -163,10 +163,12 @@ public final class CupStructure {
 
     /**
      * As {@link #of(SaveGame, Competition, int)} for an edition (its start date's season on the cup's calendar); null
-     * for an edition from the data (the start season's list is drawn as the data has it).
+     * for an edition from the data (the start season's list is drawn as the data has it), unless the data dates its
+     * qualifying rounds (FA-QUAL65: they are played, each club entering at its round).
      */
     public static CupStructure of(SaveGame game, Competition cup, CompetitionEdition edition) {
-        if (edition == null || edition.getStartDate() == null || edition.getDataId() != null) {
+        if (edition == null || edition.getStartDate() == null
+                || (edition.getDataId() != null && !edition.hasSourcedQualifying())) {
             return null;
         }
         return of(game, cup, NationalCups.seasonOf(cup, edition.getStartDate().toLocalDate()));
@@ -471,6 +473,14 @@ public final class CupStructure {
             String token = c == null ? null
                     : entryToken(levelOf(game, c), leagueIdOf(game, c), id.equals(holder));
             rounds.put(id, bracketRound(token, qualifying));
+        }
+        // FA-QUAL65: a data edition's late entrants (the start season's qualifying field) come in at their round
+        List<Long> late = edition.getLateEntryIds();
+        List<String> lateRounds = edition.getLateEntryRounds();
+        for (int i = 0; i < late.size() && i < lateRounds.size(); i++) {
+            if (rounds.containsKey(late.get(i))) {
+                rounds.put(late.get(i), bracketRound(lateRounds.get(i), qualifying));
+            }
         }
         return rounds;
     }

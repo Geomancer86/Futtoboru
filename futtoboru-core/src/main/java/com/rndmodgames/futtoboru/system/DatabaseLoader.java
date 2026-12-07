@@ -1222,6 +1222,7 @@ public class DatabaseLoader {
                     }
                     edition.getParticipantClubsIds().add(club.getId());
                 }
+                sourcedQualifying(e, edition);
                 startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
                 competition.getEditions().add(edition);
                 editions.put(edition, competition);
@@ -1296,6 +1297,39 @@ public class DatabaseLoader {
             out.add(e);
         }
         return out;
+    }
+
+    /**
+     * FA-QUAL65: a start-season cup edition whose {@code format} dates its qualifying rounds ({@code qualifyingDays})
+     * plays them: the edition takes the round count, the days and the clubs entering after the first qualifying round
+     * ({@code qualifyingEntry}, start state like the participants). Who comes through is played for (D17).
+     */
+    private void sourcedQualifying(DataRecord e, CompetitionEdition edition) {
+        com.badlogic.gdx.utils.JsonValue f = e.raw("format");
+        com.badlogic.gdx.utils.JsonValue days = f != null && f.isObject() ? f.get("qualifyingDays") : null;
+        if (days == null || !days.isArray() || days.size == 0) {
+            return;
+        }
+        List<String> out = new ArrayList<>();
+        for (com.badlogic.gdx.utils.JsonValue d = days.child; d != null; d = d.next) {
+            out.add(d.asString());
+        }
+        edition.setQualifyingDays(out);
+        edition.setQualifyingRounds(f.getInt("qualifyingRounds", out.size()));
+        com.badlogic.gdx.utils.JsonValue entry = f.get("qualifyingEntry");
+        for (com.badlogic.gdx.utils.JsonValue r = entry != null && entry.isArray() ? entry.child : null; r != null;
+                r = r.next) {
+            String round = r.getString("round", null);
+            com.badlogic.gdx.utils.JsonValue clubs = r.get("clubs");
+            for (com.badlogic.gdx.utils.JsonValue c = clubs != null && clubs.isArray() ? clubs.child : null; c != null;
+                    c = c.next) {
+                Club club = clubsByDataId.get(canonical(GameData.CLUB, c.asString()));
+                if (club != null && round != null && edition.getParticipantClubsIds().contains(club.getId())) {
+                    edition.getLateEntryIds().add(club.getId());
+                    edition.getLateEntryRounds().add(round);
+                }
+            }
+        }
     }
 
     /** RG-3a: the R a squad rating stands for (R, else the middle of the hand tier), for the man's ceiling. */

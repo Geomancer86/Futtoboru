@@ -553,7 +553,11 @@ public class GameData {
         // GD-PACK (VAL-03): a cup edition's entry rule; a season's real AGM outcomes (reference only, D17); a sourced
         // move of a man between two squads of one season. Same fields as tools/data/validate.py.
         spec("cup_format", "qualifyingRounds", "int!", "properClubs", "int!", "exempt", "obj:cup_exempt!",
-                "sources", "strs", "notes", "str");
+                "sources", "strs", "notes", "str",
+                // FA-QUAL65: the start season's qualifying days and late entrants (start state, read by DatabaseLoader)
+                "qualifyingDays", "strs", "qualifyingEntry", "list:cup_entry_round");
+        spec("cup_entry_round", "round", "str!", "clubs", "refs:club!", "confidence", "enum:data_confidence!",
+                "notes", "str");
         spec("cup_exempt", "rule", "enum:cup_exempt_rule!", "round", "str!", "plusLeague", "bool", "count", "int!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("season_history", "id", "str!", "kind", "enum:season_history_kind!", "date", "date", "clubs", "refs:club",
