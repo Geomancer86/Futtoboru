@@ -23,7 +23,11 @@ def test_rows_ranked_and_short():
     assert not any("economy.json" in f and "leagueAdmissionPence" in n for f, n in fields)
     assert any("contracts.json" in f and "seasonWageMin" in n for f, n in fields)
     assert any("contracts.json" in f and "summerWageMin" in n for f, n in fields)
-    assert any("economy.json" in f and "subscriptions" in n for f, n in fields)
-    assert any("contracts.json" in f and "seasonWageMax" in n for f, n in fields)
+    # ECO65-PH2: members' money is the club's own now (squads.json, Everton sourced, 21 estimates), not the one league row;
+    # the wage ceiling is the sourced 'no maximum wage after 1961' rule (Chester Report 1968), so no contracts max row
+    assert not any("economy.json" in f and "subscriptions" in n for f, n in fields)
+    assert any("squads.json" in f and n == "subscriptions (per club)" for f, n in fields)
+    assert not any("contracts.json" in f and "WageMax" in n for f, n in fields)
+    assert any("economy.json" in f and "friendlyGuarantee" in n for f, n in fields)
     assert any(r["field"] == "secretary-wage" for r in rows)
 

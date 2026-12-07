@@ -132,6 +132,8 @@ def build():
     for k in ("leagueAdmissionPence", "admissionSteps", "subscriptions", "friendlyGuarantee", "friendlyAdmissionPence",
               "cupAdmissionPence", "friendlyChance", "friendlyGateShare", "friendlyCrowd", "friendlyCrowdMax",
               "overheads", "startingBalance"):
+        if k == "subscriptions" and all(squads[c].get("subscriptions") is not None for c in div1 if c in squads):
+            continue  # ECO65-PH2: every Div 1 squad has its own members' money; the per-club row below lists it
         if k not in sourced_fields(eco):
             out.append(row(tier_of.get(k, "A"), "economy", f, k + " (league)", eco[k], notes[k]))
     others = [r for r in load(PACK / "seasons/1965-66/economy.json") if r["standing"] != "league" and unsourced(r)]
@@ -166,6 +168,14 @@ def build():
                        "opening bank balance of %d of the 22 Div 1 clubs is a generated placeholder (D30)" % len(bal), len(bal)))
         out.append(row("A", "economy", f, "wageBill (per club)", "%d..%d gbp" % (min(w), max(w)) if w else "n/a",
                        "yearly wage bill (pounds; Div 1 centred on the Everton 1964-65 accounts); StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures", len(w)))
+    # ECO65-PH2: the clubs' own members' money; a club whose note says it is sourced (Everton) is not a placeholder
+    subs = [squads[c]["subscriptions"] for c in div1 if c in squads and squads[c].get("subscriptions") is not None
+            and "members money %s gbp is sourced" % squads[c]["subscriptions"] not in squads[c].get("notes", "")]
+    if subs:
+        out.append(row("A", "economy", "season-1965-66/seasons/1965-66/squads.json", "subscriptions (per club)",
+                       "%d..%d gbp" % (min(subs), max(subs)),
+                       "season-ticket and members' money a year, a line of the ledger (estimates between the Everton 1964-65 and Port Vale 1965-66 anchors)",
+                       len(subs)))
     gen_posts = sum(1 for c in div1 if c in squads and "generated" in squads[c].get("notes", "").lower() and "post" in squads[c].get("notes", "").lower())
     if gen_posts:
         out.append(row("A", "contracts", "season-1965-66/seasons/1965-66/squads.json", "manager, president (per club)", "%d clubs" % gen_posts,

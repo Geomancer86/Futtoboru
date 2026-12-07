@@ -50,6 +50,34 @@ public class ClubEconomy {
         return e;
     }
 
+    /**
+     * ECO65-PH2: this economy as {@code club} runs on it: the club's own members' money a year
+     * ({@link Club#getSubscriptions()}, a squad's {@code subscriptions} in the start pack) in place of the standing's
+     * one figure; this row itself when the club has none. A copy, so the shared row is never changed.
+     */
+    public ClubEconomy forClub(Club club) {
+        if (club == null || club.getSubscriptions() == null) {
+            return this;
+        }
+        ClubEconomy e = new ClubEconomy();
+        e.standing = standing;
+        e.startingBalance = startingBalance;
+        e.leagueAdmissionPence = leagueAdmissionPence;
+        e.cupAdmissionPence = cupAdmissionPence;
+        e.friendlyAdmissionPence = friendlyAdmissionPence;
+        e.friendlyCrowd = friendlyCrowd;
+        e.friendlyCrowdMax = friendlyCrowdMax;
+        e.subscriptions = club.getSubscriptions();
+        e.overheads = overheads;
+        e.friendlyChance = friendlyChance;
+        e.friendlyGuarantee = friendlyGuarantee;
+        e.friendlyGateShare = friendlyGateShare;
+        e.confidence = confidence;
+        e.sources = sources;
+        e.admissionSteps = admissionSteps.clone();
+        return e;
+    }
+
     /** The economy of {@code standing} in {@code economies}, else the built-in one */
     public static ClubEconomy forStanding(List<ClubEconomy> economies, String standing) {
         if (economies != null) {
