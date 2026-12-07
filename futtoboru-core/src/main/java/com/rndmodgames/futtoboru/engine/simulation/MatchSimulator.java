@@ -152,7 +152,7 @@ public class MatchSimulator {
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
                 abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
-                .withVenue(neutral ? match.getVenue() : null);
+                .withVenue(neutral ? match.getVenue() : null).withExhibition(match.getExhibition());
         // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
         com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
                 com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
@@ -312,7 +312,8 @@ public class MatchSimulator {
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
                 null, competitionDataId(currentGame, match), abandonMinuteOf(match))
                 .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
-                .withUnderstanding(homeUnderstanding, awayUnderstanding);
+                .withUnderstanding(homeUnderstanding, awayUnderstanding)
+                .withExhibition(match.getExhibition()); // ENG-SIGHT-a: the lamps' unlit patches
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 

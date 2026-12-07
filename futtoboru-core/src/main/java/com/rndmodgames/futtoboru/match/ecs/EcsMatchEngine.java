@@ -883,6 +883,12 @@ public final class EcsMatchEngine {
                     .setSlope(input.slopeGrade());
             world.engine().getSystem(ActionSystem.class).setSlope(input.slopeGrade());
         }
+        // ENG-SIGHT-a: the day's fog and unlit patches reach perception (zero effect until ENG-SIGHT-b; no draw)
+        com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem perceive = world.engine()
+                .getSystem(com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem.class);
+        if (perceive != null) {
+            perceive.setSight(input.sight());
+        }
         // TAC-03: a winner who took the kick-off kicks off; the loser chose the ends
         Team kickingOff = call != null && call.choice() == EcsMatchInput.Toss.Choice.KICK_OFF ? tossWinner
                 : tossWinner.other();

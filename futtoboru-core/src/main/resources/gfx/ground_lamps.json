@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "description": "VIEW-LAMPS-ERA: optional lamp points of a ground in the skyline strip: {ground, lamps: [[along 0..1, head height rows], ...]}. A ground with no entry keeps the generated lamp layout. View only.",
+  "grounds": []
+}

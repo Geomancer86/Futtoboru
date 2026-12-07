@@ -4,6 +4,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ExhibitionPlan;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
@@ -36,12 +37,14 @@ import com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding;
  * @param homeUnderstanding TAC-08: the home side's familiarity and cohesion frozen at kick-off
  *                      ({@code engine.team.Understanding}); null: none (both engines play as before TAC-08)
  * @param awayUnderstanding TAC-08: the away side's
+ * @param exhibition    ENG-SIGHT-a: the lamp plan of an exhibition night ({@code Match.getExhibition()}), null for any
+ *                      other match; the ECS engine reads the unlit patches of the ground from it (zero effect for now)
  */
 public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
         boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
         List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
         int abandonAtMinute, boolean anachronism, String venue, SideUnderstanding homeUnderstanding,
-        SideUnderstanding awayUnderstanding) {
+        SideUnderstanding awayUnderstanding, ExhibitionPlan exhibition) {
 
     public MatchFixture {
         if (matchKey == null || home == null || away == null || weather == null || homeSheet == null
@@ -50,6 +53,24 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
         }
         homeInjuries = homeInjuries == null ? List.of() : homeInjuries;
         awayInjuries = awayInjuries == null ? List.of() : awayInjuries;
+    }
+
+    /** TAC-08: with both sides' understanding readings, not an exhibition night. */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
+            int abandonAtMinute, boolean anachronism, String venue, SideUnderstanding homeUnderstanding,
+            SideUnderstanding awayUnderstanding) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue, homeUnderstanding,
+                awayUnderstanding, null);
+    }
+
+    /** ENG-SIGHT-a: the same fixture with the exhibition night's lamp plan (null: not an exhibition). */
+    public MatchFixture withExhibition(ExhibitionPlan plan) {
+        return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
+                awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue,
+                homeUnderstanding, awayUnderstanding, plan);
     }
 
     /** PITCH-01b: at {@code venue}, without understanding readings (TAC-08: both engines as before). */
@@ -65,7 +86,7 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     public MatchFixture withUnderstanding(SideUnderstanding home, SideUnderstanding away) {
         return new MatchFixture(matchKey, this.home, this.away, kickOff, weather, neutral, homeSheet, awaySheet,
                 homeInjuries, awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism,
-                venue, home, away);
+                venue, home, away, exhibition);
     }
 
     /** TAC-08: the readings of the side whose frozen sheet is {@code sheet} (null: none, or not one of the two). */
@@ -95,14 +116,14 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     public MatchFixture withAnachronism(boolean on) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, on, venue,
-                homeUnderstanding, awayUnderstanding);
+                homeUnderstanding, awayUnderstanding, exhibition);
     }
 
     /** PITCH-01b: the same fixture at the neutral ground {@code venueId} (null: the home club's ground). */
     public MatchFixture withVenue(String venueId) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venueId,
-                homeUnderstanding, awayUnderstanding);
+                homeUnderstanding, awayUnderstanding, exhibition);
     }
 
     /** Not abandoned. */
@@ -117,7 +138,7 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     public MatchFixture withAbandon(int minute) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, minute, anachronism, venue,
-                homeUnderstanding, awayUnderstanding);
+                homeUnderstanding, awayUnderstanding, exhibition);
     }
 
     /** Without a competition (a friendly's clock). */

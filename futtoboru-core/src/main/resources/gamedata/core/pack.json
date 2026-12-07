@@ -54,6 +54,7 @@
     "era/events.json",
     "era/exhibitions.json",
     "era/livinghistory.json",
+    "era/street_lamps.json",
     "fans.json",
     "finances/rules.json",
     "finances/bank_rate.json",

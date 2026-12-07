@@ -154,6 +154,8 @@ ERA_OPS = {"set", "scale", "add"}
 ERA_CLUB_OPS = {"club.dissolved"}  # ER66-08
 ERA_CATEGORIES = {"AUTHORITY", "LEAGUE", "SYSTEM"}
 ERA_PRIORITIES = {"LOW", "NORMAL", "HIGH"}
+# VIEW-LAMPS-ERA: the street lamps of the viewer skyline by date (era/street_lamps.json)
+ERA_LAMP_KINDS = {"gas", "electric", "sodium"}
 # E-02 atmosphere era gate table (docs/design/MATCH_ERA_ATMOSPHERE.md 1.2-1.4): gamedata/<pack>/era/atmosphere.json
 ERA_ATMO_RARITY = {"common", "sparse", "rare"}
 ERA_ATMO_STATUS = {"active", "later"}
@@ -295,6 +297,9 @@ SPECS = {
                   "power": ("str", False), "clubOps": ("list:era_club_op", False)},
     "era_club_op": {"op": ("enum:era_club_op", True), "club": ("ref:club", True), "rescue": ("obj:era_rescue", False)},
     "era_rescue": {"letter": ("str", True), "cost": ("num", True)},
+    "era_street_lamp": {"id": ("str", True), "kind": ("str", True), "from": ("any", True), "to": ("any", False),
+                        "rgb": ("str", True), "brightness": ("num", True), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True), "note": ("str", False)},
     "era_atmo_row": {"id": ("str", True), "effect": ("str", True), "from": ("any", True), "to": ("any", False),
                      "region": ("strs", True), "event": ("str", False), "share": ("any", False),
                      "rarity": ("enum:era_atmo_rarity", True), "status": ("enum:era_atmo_status", True),
@@ -3181,6 +3186,53 @@ def atmo_bound(v, last: bool):
     return datetime.date(*p)
 
 
+def check_street_lamps(files: list, rep: Report):
+    """VIEW-LAMPS-ERA: era/street_lamps.json rows: a known lamp kind, an RRGGBB colour, a brightness in (0, 1], `from` /
+    `to` as atmosphere bounds, `to` not before `from`, a source unless estimate/placeholder, and no two rows overlapping."""
+    import re
+    seen: dict[str, str] = {}
+    spans: list[tuple] = []
+    for data, where in files:
+        rows = data.get("rows") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            rep.error(where, "expected an object with a `rows` list")
+            continue
+        for i, row in enumerate(rows):
+            w = f"{where}.rows[{i}]" + (f" `{row['id']}`" if isinstance(row, dict) and isinstance(row.get("id"), str) else "")
+            check_record(row, "era_street_lamp", w, rep, [])
+            if not isinstance(row, dict):
+                continue
+            rid = row.get("id")
+            if isinstance(rid, str):
+                if rid.lower() in seen:
+                    rep.error(w, f"duplicate row id `{rid}` (also {seen[rid.lower()]})")
+                seen[rid.lower()] = w
+            if isinstance(row.get("kind"), str) and row["kind"] not in ERA_LAMP_KINDS:
+                rep.error(f"{w}.kind", f"unknown lamp kind `{row['kind']}` (allowed: {sorted(ERA_LAMP_KINDS)})")
+            if isinstance(row.get("rgb"), str) and not re.fullmatch(r"[0-9A-Fa-f]{6}", row["rgb"]):
+                rep.error(f"{w}.rgb", "must be six hex digits RRGGBB")
+            b = row.get("brightness")
+            if is_num(b) and not 0 < b <= 1:
+                rep.error(f"{w}.brightness", "must be above 0 and at most 1")
+            frm = atmo_bound(row.get("from"), False)
+            to = atmo_bound(row.get("to"), True) if row.get("to") is not None else None
+            if "from" in row and frm is None:
+                rep.error(f"{w}.from", "must be a year or a date yyyy / yyyy-mm / yyyy-mm-dd")
+            if row.get("to") is not None and to is None:
+                rep.error(f"{w}.to", "must be null, a year or a date yyyy / yyyy-mm / yyyy-mm-dd")
+            if frm and to and to < frm:
+                rep.error(w, f"`to` {row['to']} is before `from` {row['from']}")
+            check_sourced(row, w, rep)
+            if frm:
+                spans.append((frm, to, w))
+    for a in range(len(spans)):
+        for b2 in range(a + 1, len(spans)):
+            fa, ta, wa = spans[a]
+            fb, tb, wb = spans[b2]
+            if (ta is None or ta >= fb) and (tb is None or tb >= fa):
+                rep.error(wa, f"street lamp rows overlap in time (also {wb})")
+
+
 def check_bodies(data, where: str, rep: Report):
     """W-05: era/bodies.json: unique body ids that are era authorities, a meeting day MM-DD, a `from` date, a majority
     in (0.5, 1], members (id + weight above 0) or memberClubs, seats at least 1, a confidence and a source."""
@@ -5160,6 +5212,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     country_files: list[tuple[list, str]] = []
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
+    era_lamps: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
     continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
 
@@ -5232,6 +5285,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_events.append((data, where))
                 elif f == "era/atmosphere.json":
                     era_atmo.append((data, where))
+                elif f == "era/street_lamps.json":
+                    era_lamps.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
                 elif f == "era/bodies.json":
@@ -5241,7 +5296,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_livinghistory(data, where, rep)
                 else:
                     rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
-                                     "bodies.json, livinghistory.json)")
+                                     "bodies.json, livinghistory.json, street_lamps.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -5386,6 +5441,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                                      dual_clubs={c.get("id") for c in s.clubs if c.get("amateurDual")})
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
+    check_street_lamps(era_lamps, rep)
 
     # aliases: an old id must be gone, its target must exist
     for kind, table in aliases.items():

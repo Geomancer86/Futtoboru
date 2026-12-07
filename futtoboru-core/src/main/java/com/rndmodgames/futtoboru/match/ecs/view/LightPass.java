@@ -94,7 +94,8 @@ public final class LightPass extends EntitySystem implements DrawPass {
             double fade = ViewLights.lampFade(darkness);
             ExhibitionPlan plan = view.exhibitionPlan();
             if (plan == null) {
-                lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, fade);
+                StreetLamps.Look look = SkylineLamps.look(view.kickOff());
+                lights.addLamps(pitch.halfLength(), pitch.halfWidth(), LAMPS, fade, look.rgb(), look.brightness());
             } else if (fade > 0) { // C-05: the lamps of the hired kind, dimmed by the plan's failure
                 lamps.set(plan, pitch.halfLength(), pitch.halfWidth());
                 ExhibitionLamps.Spec spec = lamps.spec();
