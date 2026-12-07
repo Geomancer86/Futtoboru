@@ -580,7 +580,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/MatchWatchView.java` | 93, 410 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/OrderAdvice.java` | 14, 77 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/match/watch/OrderMenu.java` | 94, 102 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/screens/NewCareerScreen.java` | 935, 937, 1588 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/screens/NewCareerScreen.java` | 946, 948, 1599 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CompetitionsV2Checks.java` | 144 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/ContinentalCompetitions.java` | 44, 49, 50, 53, 61, 272 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
