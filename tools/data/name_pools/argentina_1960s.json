@@ -1,0 +1,41 @@
+{
+  "_comment": "ARG65-02: Rioplatense name pool for generated men of 1960s Argentina (Spanish given names; Spanish, Italian, Basque and central-European surnames typical of the era's immigrant mix). Invented combinations only, no real-person imitation. Read by tools/data/fill_arg65.py.",
+  "country": "argentina",
+  "era": "1960s",
+  "firstNames": [
+    "Juan Carlos", "José Luis", "Carlos Alberto", "Luis Alberto", "Jorge Omar", "Roberto Oscar", "Héctor Hugo",
+    "Raúl Alberto", "Oscar Alfredo", "Ricardo Daniel", "Eduardo Miguel", "Alberto Rubén", "Rubén Darío",
+    "Ángel Antonio", "Miguel Ángel", "Julio César", "Domingo Ramón", "Osvaldo Ariel", "Néstor Fabián",
+    "Hugo Armando", "Roque Antonio", "Pedro Pablo", "Francisco Javier", "Mario Alfredo", "Antonio Rafael",
+    "Víctor Hugo", "Norberto Luis", "Aníbal Ernesto", "Atilio Santiago", "Enrique Daniel", "Armando José",
+    "Ramón Eduardo", "Rodolfo Anselmo", "Alfredo Marcelo", "Walter Hernán", "Horacio Luis", "Dante Ernesto",
+    "Juan", "José", "Carlos", "Luis", "Jorge", "Roberto", "Héctor", "Raúl", "Oscar", "Ricardo", "Eduardo",
+    "Alberto", "Rubén", "Ángel", "Miguel", "Julio", "Domingo", "Osvaldo", "Néstor", "Hugo", "Roque", "Pedro",
+    "Francisco", "Mario", "Antonio", "Víctor", "Norberto", "Aníbal", "Atilio", "Enrique", "Armando", "Ramón",
+    "Rodolfo", "Alfredo", "Walter", "Horacio", "Dante", "Ernesto", "Gerardo", "Humberto", "Ismael", "Leopoldo",
+    "Marcelo", "Nicolás", "Ovidio", "Pascual", "Salvador", "Teodoro", "Vicente", "Ubaldo", "Sergio", "Tomás",
+    "Bernardo", "Edgardo", "Fabián", "Gabriel", "Hilario", "Amadeo", "Bartolomé", "Cayetano", "Dionisio",
+    "Emilio", "Fermín", "Genaro", "Honorio", "Ignacio", "Jacinto", "Lázaro", "Mauricio", "Orlando", "Primo",
+    "Ramiro", "Silvio", "Valentín", "Aldo", "Bruno", "Delfor", "Elías", "Faustino", "Gregorio", "Isidro",
+    "Lorenzo"
+  ],
+  "lastNames": [
+    "González", "Rodríguez", "Gómez", "Fernández", "López", "Díaz", "Martínez", "Pérez", "García", "Sánchez",
+    "Romero", "Sosa", "Álvarez", "Torres", "Ruiz", "Ramírez", "Flores", "Benítez", "Acosta", "Medina", "Herrera",
+    "Suárez", "Aguirre", "Giménez", "Gutiérrez", "Peralta", "Castro", "Ortiz", "Rojas", "Silva", "Molina",
+    "Morales", "Ledesma", "Vera", "Ríos", "Cabrera", "Ferreyra", "Domínguez", "Figueroa", "Núñez", "Luna",
+    "Juárez", "Cardozo", "Vázquez", "Godoy", "Moreno", "Maldonado", "Bustos", "Correa", "Páez", "Quiroga",
+    "Escobar", "Ibarra", "Arias", "Villalba", "Paz", "Coronel", "Lucero", "Navarro", "Leiva", "Montenegro",
+    "Barrios", "Soria", "Funes", "Olmos", "Carrizo", "Sandoval", "Ponce", "Rivero", "Sequeira", "Bravo",
+    "Duarte", "Palacios", "Tapia", "Heredia", "Campos", "Cáceres", "Gallardo", "Vega", "Ojeda", "Salinas",
+    "Reynoso", "Ávila", "Aranda", "Barrionuevo", "Zárate", "Pereyra", "Ayala", "Mansilla", "Nieva", "Orellana",
+    "Cuello", "Videla", "Arce", "Bazán", "Contreras", "Franco", "Guerrero", "Iglesias", "Mena", "Olivera",
+    "Pizarro", "Roldán", "Toledo", "Valdez", "Zapata", "Bianchi", "Rossi", "Russo", "Ferrari", "Romano",
+    "Colombo", "Ricci", "Marino", "Greco", "Bruno", "Gallo", "Conti", "De Luca", "Costa", "Giordano", "Mancini",
+    "Rizzo", "Lombardi", "Moretti", "Barbieri", "Fontana", "Mariani", "Rinaldi", "Caruso", "Ferrero", "Gatti",
+    "Pellegrini", "Palumbo", "Fabbri", "Cattaneo", "Leone", "Longo", "Bertoni", "Vidal", "Ferrer", "Soler",
+    "Pons", "Casas", "Prieto", "Santana", "Cano", "Ibáñez", "Calvo", "Crespo", "Lamas", "Oyarzún",
+    "Echeverría", "Etchegaray", "Iturralde", "Larrea", "Mendizábal", "Zubiría", "Kovacevich", "Petrovic",
+    "Novak", "Schmidt", "Müller", "Weber", "Kaufmann", "Dufour", "Santillán", "Tolosa", "Cisneros"
+  ]
+}

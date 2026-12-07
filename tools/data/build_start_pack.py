@@ -371,7 +371,11 @@ def season_results(season: str, root: Path, editions: set, participants: dict | 
              # PACK-AR93: the Argentine league of a calendar-year season
              (f"results_{season}_argentina.csv", f"argentine-primera-division-{season}", False),
              # ARG-PLAY-6: the 1891 Argentine League (competition argentine-first-league)
-             (f"results_{season}_argentina-first.csv", f"argentine-first-league-{season}", False)]
+             (f"results_{season}_argentina-first.csv", f"argentine-first-league-{season}", False),
+             # ARG65-04: the AFA's lower divisions of 1965
+             (f"results_{season}_argentina-b.csv", f"argentine-primera-b-{season}", False),
+             (f"results_{season}_argentina-c.csv", f"argentine-primera-c-{season}", False),
+             (f"results_{season}_argentina-d.csv", f"argentine-primera-d-{season}", False)]
     for name, edition, cup in files:
         path = rc.DOCS / name
         if edition not in editions or not path.exists():
@@ -380,7 +384,7 @@ def season_results(season: str, root: Path, editions: set, participants: dict | 
             rows = [r for r in csv.DictReader(f) if not (cup and r["round"].startswith("Q"))]
         # PACK-AR93: a fixture the source prints as annulled or void (no score, no walkover) was never a result
         rows = [r for r in rows if not (r["home_goals"] == "" and "walkover" not in r["source"].lower()
-                                        and any(w in r["source"].lower() for w in ("annulled", "void")))]
+                                        and any(w in r["source"].lower() for w in ("annulled", "void", "suspended")))]
         # a played match the CSV gives no day for cannot be a result record (validate.check_results), and a League
         # missing one does not add up: the whole edition is left out until research dates it
         if any(not r["date"] and r["home_goals"] != "" for r in rows):
@@ -543,8 +547,38 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
                     sc["notes"] = pc["notes"]
 
 
+# ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
+# bill, socios) by season, from staging/proposed
+SETUP_FILES = {"1965": "club_setup_ARG65-03.json"}
+SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
+MANIFEST_EXTRA = {"1965": {
+    "level": "L1", "squadTarget": 20, "hiddenStart": True,
+    "sources": ["https://www.rsssf.org/tablesa/arg65.html",
+                "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"],
+    "notes": ("ARG65-04 (START_1965): 80 clubs of the AFA pyramid, Primera A 18 + B 23 + C 18 + D 21, every squad 20+ "
+              "men (sourced men first, banded generated fillers D65, ARG65-02: L2 for the Primera A gaps, L1 for B, C "
+              "and D, so the pack is L1); calendar-year season; director tecnico and comision president per club "
+              "(7 sourced RP-17a, the rest generated placeholders); balance, wage bill and socios in m$n (ars-mn), "
+              "placeholders (D30)."),
+}}
+
+
+def narrow_to_country(season_rec: dict, country: str, squads: list, comps: dict) -> list:
+    """ARG65-04: keep one country's editions, calendars and tiers in a staged season that lists several (the 1965
+    shell holds the whole continent); returns the squads of the clubs those editions name."""
+    keep = [ed for ed in season_rec.get("editions", [])
+            if (comps.get(str(ed.get("competition"))) or {}).get("country") == country]
+    season_rec["editions"] = keep
+    season_rec["countries"] = [country]
+    season_rec["countryCalendars"] = [c for c in season_rec.get("countryCalendars", []) if c.get("country") == country]
+    if isinstance(season_rec.get("countryTiers"), dict):
+        season_rec["countryTiers"] = {k: v for k, v in season_rec["countryTiers"].items() if k == country}
+    clubs = {c for ed in keep for c in ed.get("participants") or []}
+    return [sq for sq in squads if sq["club"] in clubs]
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
-          evidence: bool | None = None) -> dict:
+          evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
     generated men, balances or free agents (a later season's start state is never read, D17); its rules (calendar,
     bands, money), squads (newcomers), editions and history. A record it needs that a later pack holds moves here."""
@@ -576,16 +610,26 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                                      f"reaches it plays it by its rules (calendar, wage bands, money, cup format); "
                                      f"its squads bring the men first recorded that season, its editions and real "
                                      f"results are reference (D17).")
+    squads = _read(sdir / "squads.json") or []
+    history = _read(sdir / "history.json")
+    setup = {}
+    if only_country:
+        ccomps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
+        for p_ in earlier_packs(root, pack) + [core]:
+            ccomps.update({r["id"]: r for r in _read(p_ / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
+        squads = narrow_to_country(season_rec, only_country, squads, ccomps)
+        if season in SETUP_FILES and (staging / "proposed" / SETUP_FILES[season]).exists():
+            setup = {r["club"]: r for r in _read(staging / "proposed" / SETUP_FILES[season])}
+
     if is_calendar(season):  # PACK-AR93: a calendar-year season, named for its country ("Argentina 1893")
         country = str((season_rec.get("countries") or ["argentina"])[0]).replace("-", " ").title()
         season_rec["name"] = f"{country} {season}"
         season_rec["description"] = (f"The {season} season in {country}, January to December: a career may start "
                                      f"here (PACK-AR93). Its league members, squads and money are the start state.")
+    if only_country and is_calendar(season):  # ARG65-04: the card reads "1965 (Argentina)" (START_1965 section 2)
+        season_rec["name"] = f"{season} ({country})"
     carry_unowned(season_rec, prev_season)
     start = datetime.date.fromisoformat(season_rec["start"][:10])
-    squads = _read(sdir / "squads.json") or []
-    history = _read(sdir / "history.json")
-
     # records the season needs that no other loaded pack has, from staging (promote_season's rule)
     have = {k: set() for k in promote_season.KIND_FILE}
     for p in earlier_packs(root, pack):
@@ -595,6 +639,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     keep = keep_ids(staging, have["person"])
     squads = [_remap_squad(sq, keep) for sq in squads]
     need = promote_season._needs(sdir)
+    if only_country:  # ARG65-04: the needs of the narrowed season, not of the whole staged one
+        with __import__("tempfile").TemporaryDirectory() as tmp:
+            _write(Path(tmp) / "squads.json", squads)
+            _write(Path(tmp) / "season.json", season_rec)
+            need = promote_season._needs(Path(tmp))
     later = {}  # PACK-90: kind -> id -> (pack, record) of the records later packs hold
     if follow_on:
         for p in later_packs(root, pack):
@@ -619,10 +668,12 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                     shutil.copy(sdir / name, Path(tmp) / name)
             need = promote_season._needs(Path(tmp))
     need["person"] = {keep.get(r, r) for r in need["person"]}
+    for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
+        need["person"].update(row[k] for k in ("manager", "president") if row.get(k))
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
-    for hs in history_seasons(season, root, pack, staging):
+    for hs in history_seasons(season, root, pack, staging) if history else []:
         hdir = staging / "seasons" / hs
         hrec = _read(hdir / "season.json")
         hrec["description"] = (f"The {hs} season, history for a career that starts in {season} (PACK-92): its "
@@ -722,6 +773,14 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     on_after = registered(squads, start)
     for sq in squads if not follow_on else []:  # PACK-90: start state only
         club = sq["club"]
+        if club in setup:  # ARG65-04: the club's own money (m$n, ARG65-03), director tecnico and president
+            row = setup[club]
+            for f in SETUP_FIELDS + ("manager", "president"):
+                if row.get(f) is not None:
+                    sq[f] = row[f]
+            sq["notes"] = (str(sq.get("notes", "")) + f" ARG65-04: balance {row['balance']} {row['currency']} and "
+                           f"the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).").strip()
+            continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "
                        f"club's {len(on_after[club])} men at about {LEAGUE_COST_PER_MAN} pounds a League man keep it "
@@ -853,6 +912,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         put("era/events.json", era)
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
                 "seasons": sorted(hist_recs) + [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
+    if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack
+        manifest["name"] = f"{only_country.title()} {season} (start season)"
+        manifest.update(MANIFEST_EXTRA[season])
+        manifest = {k: manifest[k] for k in ("id", "name", "version", "dataVersion", "seasons", "startSeasons", "hiddenStart",
+                                             "level", "squadTarget", "sources", "notes", "files")}
     if follow_on:
         manifest["name"] = f"Season {season} (follow-on season)"
         manifest["startSeasons"] = []
@@ -949,6 +1013,9 @@ def main(argv=None) -> int:
     ap.add_argument("--follow-on", action="store_true",
                     help="PACK-90: a follow-on season (D61 L1): no startSeasons, no generated start state; list the "
                          "pack in gamedata/index.txt at its place in time first (records later packs hold move here)")
+    ap.add_argument("--country", help="ARG65-04: keep one country's editions of a staged season that lists several")
+    ap.add_argument("--no-history", action="store_true",
+                    help="ARG65-04: no staged earlier seasons as history (a start 70 years after the last pack)")
     ap.add_argument("--evidence", action="store_true",
                     help="POS-91: carry the season's proposed positions (sourced by a link) and RAT-E1 evidence ratings "
                          "into its squads (a rebuild of a pack that already carries them does so by itself)")
@@ -961,7 +1028,7 @@ def main(argv=None) -> int:
             print("ERROR", e)
         return 1 if rep.errors else 0
     res = build(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
-                evidence=True if a.evidence else None)
+                evidence=True if a.evidence else None, only_country=a.country, history=not a.no_history)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
     rep = validate.validate(a.root)
     print(f"validate: {len(rep.errors)} errors, {len(rep.warnings)} warnings")
