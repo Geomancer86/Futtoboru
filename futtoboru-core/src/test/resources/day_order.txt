@@ -62,6 +62,7 @@ trainer.hiring
 spirits
 words
 words.ai
+regen.hype
 motions.ai
 motions.tabled
 press.ai
