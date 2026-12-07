@@ -915,7 +915,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /**
      * Check all cups and generate draws if needed (v1.0 - Cup Draw Integration)
      */
-    private void checkAndScheduleCupDraws() {
+    void checkAndScheduleCupDraws() { // package: SLC-65 slice test
         try {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "checkAndScheduleCupDraws() called");
             
@@ -997,6 +997,12 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     }
                 }
                 
+                // SLC-65 (C2-12b): a cup with a groups stage draws its sections on the first draw day, then its
+                // knockout once every section match is played
+                if (checkCupGroups(cup, edition, currentDate)) {
+                    continue;
+                }
+
                 // Check if cup needs initial draw: on or after the calendar's first draw day (P2-14)
                 if (needsCupDraw(edition)) {
                     LocalDate drawDay = cupCalendar(cup, edition, currentDate).cupFirstDraw();
@@ -1109,6 +1115,79 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     }
     
     /**
+     * SLC-65 (C2-12b): the groups stage of a cup that has one this season ({@code CupGroupStage}): the sections are
+     * drawn on the calendar's first draw day, their matches on its group days; once every section match is played the
+     * section winners are drawn into the knockout on the calendar's round dates. AI clubs and the player's alike.
+     *
+     * @return true while the groups stage owns the edition (the plain first draw must not run)
+     */
+    private boolean checkCupGroups(Competition cup, CompetitionEdition edition, LocalDateTime currentDate) {
+        com.rndmodgames.futtoboru.engine.cup.CupStructure.Stage stage = com.rndmodgames.futtoboru.engine.cup.CupGroupStage
+                .stageOf(currentGame, cup, edition);
+        if (stage == null || edition.getChampionsId() != null) {
+            return false;
+        }
+        if (edition.getSections().isEmpty()) {
+            SeasonCalendar calendar = cupCalendar(cup, edition, currentDate);
+            if (currentDate.toLocalDate().isBefore(calendar.cupFirstDraw())) {
+                return true;
+            }
+            List<Match> made = com.rndmodgames.futtoboru.engine.cup.CupGroupStage.drawSections(currentGame, cup,
+                    edition, stage, calendar.cupGroupDays(),
+                    Futtoboru.randomOf(game).fork("cup-groups:" + cup.getId() + ":" + edition.getId()));
+            sectionsDrawnLetter(cup, edition, made);
+            return true;
+        }
+        for (Match m : getMatchesForEdition(edition)) {
+            if (m.getRound() != null) {
+                return false; // the knockout is drawn: the bracket path runs it
+            }
+        }
+        if (!com.rndmodgames.futtoboru.engine.cup.CupGroupStage.complete(edition)) {
+            return true;
+        }
+        List<Long> winners = com.rndmodgames.futtoboru.engine.cup.CupGroupStage.qualifiers(edition);
+        Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", edition.getName() + ": sections done, " + winners.size()
+                + " clubs into the knockout");
+        if (winners.size() == 1) {
+            completeCupEdition(cup, edition, currentGame.getClubById(winners.get(0)));
+        } else {
+            generateCupDraw(cup, edition, null, winners);
+        }
+        return true;
+    }
+
+    /** SLC-65: the player's club's section in a letter (its clubs and its match days); none when it is not drawn. */
+    private void sectionsDrawnLetter(Competition cup, CompetitionEdition edition, List<Match> made) {
+        Club player = currentGame.getCurrentClub();
+        MessageManager messages = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
+        com.rndmodgames.futtoboru.data.CupSection section = player != null
+                ? com.rndmodgames.futtoboru.engine.cup.CupGroupStage.sectionOf(edition, player.getId()) : null;
+        if (messages == null || section == null) {
+            return;
+        }
+        StringBuilder clubs = new StringBuilder();
+        for (Long id : section.getClubIds()) {
+            Club c = currentGame.getClubById(id);
+            clubs.append("\n  ").append(c != null ? c.getName() : "?");
+        }
+        StringBuilder fixtures = new StringBuilder();
+        for (Match m : made) {
+            if (player.getId().equals(m.getHomeClubId()) || player.getId().equals(m.getAwayClubId())) {
+                Club h = currentGame.getClubById(m.getHomeClubId());
+                Club a = currentGame.getClubById(m.getAwayClubId());
+                fixtures.append("\n  ").append(m.getMatchDateTime().toLocalDate()).append("  ")
+                        .append(h != null ? h.getName() : "?").append(" v ").append(a != null ? a.getName() : "?");
+            }
+        }
+        Message letter = messages.createAuthorityAnnouncement(
+                com.rndmodgames.localization.LanguageModLoader.format("msg_cup_sections_title", cup.getName()),
+                com.rndmodgames.localization.LanguageModLoader.format("msg_cup_sections_body", cup.getName(),
+                        section.getNumber(), clubs.toString(), fixtures.toString(), section.getQualify()));
+        messages.deliverMessage(letter);
+    }
+
+    /**
      * Check if cup needs an initial draw (no matches scheduled yet)
      */
     boolean needsCupDraw(CompetitionEdition edition) {
@@ -1194,7 +1273,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      * are paired at random from {@code fork("cup-draw:<cup>:<edition>:R<round>")}, first drawn at home, on the
      * round's calendar date. A tie of a neutral round gets its ground. Real pairings are never read (D17).
      */
-    private void checkCupOpenDraws() {
+    void checkCupOpenDraws() { // package: SLC-65 slice test
         try {
             if (currentGame == null || currentGame.getAllCups() == null) {
                 return;
@@ -1425,12 +1504,17 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /** The ties of a bracket's first round */
     private static int round1Ties(List<Match> bracket) {
         int n = 0;
+        int second = 0;
         for (Match m : bracket) {
             if (m != null && m.getRound() != null && m.getRound() == 1) {
                 n++;
+            } else if (m != null && m.getRound() != null && m.getRound() == 2 && !isReplay(m)) {
+                second++;
             }
         }
-        return n;
+        // SLC-65: the round's places, byes included: nine section winners play one first-round tie (the
+        // supplementary round) before the quarter-finals; counted by its ties alone it was named the final
+        return Math.max(n, 2 * second);
     }
 
     private static boolean isReplay(Match m) {
@@ -1567,7 +1651,18 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      * is drawn on the calendar's first draw day by the open draw. Null: every round from the calendar, as before.
      */
     private void generateCupDraw(Competition cup, CompetitionEdition edition, List<LocalDateTime> qualifyingDates) {
-        if (edition.getParticipantClubsIds() == null || edition.getParticipantClubsIds().isEmpty()) {
+        generateCupDraw(cup, edition, qualifyingDates, null);
+    }
+
+    /**
+     * SLC-65: {@code knockoutClubs} not null: the knockout after a groups stage, of those clubs only (the section
+     * winners in section order), a plain bracket on the calendar's round dates (the clubs over the quarter-final
+     * places play the first round, the rest have byes).
+     */
+    private void generateCupDraw(Competition cup, CompetitionEdition edition, List<LocalDateTime> qualifyingDates,
+            List<Long> knockoutClubs) {
+        List<Long> entrants = knockoutClubs != null ? knockoutClubs : edition.getParticipantClubsIds();
+        if (entrants == null || entrants.isEmpty()) {
             Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cannot generate cup draw: no participants");
             return;
         }
@@ -1580,8 +1675,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId()));
         
         // C2-11: an edition entered by its cup's structure: each club in at its round, the first round on its draw
-        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = com.rndmodgames.futtoboru.engine.cup.CupStructure
-                .of(currentGame, cup, edition);
+        com.rndmodgames.futtoboru.engine.cup.CupStructure structure = knockoutClubs != null ? null
+                : com.rndmodgames.futtoboru.engine.cup.CupStructure.of(currentGame, cup, edition);
         List<Match> allMatches = structure != null
             ? bracketGenerator.generateStructuredBracket(
                 structure.entryRounds(currentGame, edition, holderBefore(cup, edition)), cup.getId(), edition.getId(),
@@ -1599,9 +1694,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     id -> structure.strength(currentGame, id),
                     Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId() + ":R" + round)))
         // CUP-02: an edition entered by rule plays its qualifying rounds and gives the exempt clubs their places
-            : edition.getExemptClubsIds().isEmpty()
+            : knockoutClubs != null || edition.getExemptClubsIds().isEmpty()
             ? bracketGenerator.generateCompleteBracket(
-                edition.getParticipantClubsIds(),
+                entrants,
                 cup.getId(),
                 edition.getId(),
                 rounds -> cupRoundDates(cup, rounds, currentDate))
@@ -1726,10 +1821,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 round2PlusCount++;
                 Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: *** ADDING FUTURE ROUND MATCH *** " + match.getBracketPath() + 
                     " (Round " + match.getRound() + ", ID: " + match.getId() + 
-                    ", Date: " + match.getMatchDateTime() + ") to all " + edition.getParticipantClubsIds().size() + " participating clubs");
+                    ", Date: " + match.getMatchDateTime() + ") to all " + entrants.size() + " participating clubs");
                 
                 int addedCount = 0;
-                for (Long clubId : edition.getParticipantClubsIds()) {
+                for (Long clubId : entrants) {
                     Club club = currentGame.getClubById(clubId);
                     if (club != null) {
                         if (club.getScheduledMatches() == null) {
@@ -1756,7 +1851,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 
                 // CRITICAL VERIFICATION: Check if match is actually in clubs after adding
                 if (addedCount > 0) {
-                    Club testClub = currentGame.getClubById(edition.getParticipantClubsIds().get(0));
+                    Club testClub = currentGame.getClubById(entrants.get(0));
                     if (testClub != null && testClub.getScheduledMatches() != null) {
                         boolean found = false;
                         for (Match m : testClub.getScheduledMatches()) {
@@ -1823,7 +1918,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         // FINAL VERIFICATION: Count matches by round in all clubs after adding
         Map<Integer, Integer> finalMatchesByRoundInClubs = new HashMap<>();
-        for (Long clubId : edition.getParticipantClubsIds()) {
+        for (Long clubId : entrants) {
             Club club = currentGame.getClubById(clubId);
             if (club != null && club.getScheduledMatches() != null) {
                 for (Match m : club.getScheduledMatches()) {
