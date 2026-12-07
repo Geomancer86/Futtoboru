@@ -1,0 +1,518 @@
+[
+  {
+    "person": "antonio-rattin-1937",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1962"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1964"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1965"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "copa-libertadores",
+        "season": "1963"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Boca 1956-1970. Caps: Total 34 (infobox) vs 32 (text), 1959-69, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "antonio-roma-1932",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1962"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1964"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1965"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "copa-libertadores",
+        "season": "1963"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "copa-america",
+        "season": "1957"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Antonio_Roma"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Boca 1960-1972. Ferro Primera B 1958 is not a kind. Caps: Total 42, 1956-67, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "silvio-marzolini-1940",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1962"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1964"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1965"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "copa-libertadores",
+        "season": "1963"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "panamerican-championship",
+        "season": "1960"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Silvio_Marzolini"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Boca 1960-1972. Printed as left-back. Caps: Total 28, 1960-69, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "carmelo-simeone-1934",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1962"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1964"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1965"
+      },
+      {
+        "kind": "cup-finalist",
+        "competition": "copa-libertadores",
+        "season": "1963"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "copa-america",
+        "season": "1959"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Carmelo_Simeone"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Boca 1962-1967. Caps: Total 22, 1959-66, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "alfredo-rojas-1937",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1965"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alfredo_Rojas_(Argentine_footballer)"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Boca 1964-1968; printed as striker. Caps: Total 15, 1958-66, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "alberto-gonzalez-1941",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Boca 1962-1968; page has no honours section. Caps: Total 19, 1961-67, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "ermindo-onega-1940",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1957"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "panamerican-championship",
+        "season": "1960"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Ermindo_Onega"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1957-1968; printed as attacking midfielder (also forward). Caps: Total 30, 1960-67, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "jorge-solari-1941",
+    "season": "1965",
+    "capsTo": 0,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jorge_Solari"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1964-1969. Caps: Infobox caps span 1966-1969 (3 caps), so none before 1966. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "juan-carlos-sarnari-1942",
+    "season": "1965",
+    "capsTo": 0,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Juan_Carlos_Sarnari"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1964-1967; infobox midfielder (categories say forward). Caps: Infobox caps span 1966-1967 (6 caps), so none before 1966. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "hugo-gatti-1944",
+    "season": "1965",
+    "capsTo": 0,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Hugo_Gatti"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1964-1968. Caps total conflicts on the page (18 vs 52); irrelevant to 1965. Caps: Debut 13 Aug 1967, so none before 1966. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "oscar-mas-1946",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Oscar_M%C3%A1s"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1964-1973. Caps: Caps 1965-1972, 37 total, not split by year. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "jose-varacka-1932",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "international-trophy",
+        "competition": "copa-america",
+        "season": "1959"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "panamerican-championship",
+        "season": "1960"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "taca-das-nacoes",
+        "season": "1964"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Varacka"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1960-1965 (San Lorenzo only 1966). Caps: Total 28, 1956-66, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "alberto-sainz-1937",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Alberto_Sainz"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: River 1962-1967. Caps: Total 6, 1961-66, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "roberto-perfumo-1942",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Roberto_Perfumo"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Racing 1962-1970. Page prints a Racing title in 1961 and a 1964 Pre-Olympic tournament: unclear, no honour recorded. Caps: Total 37, 1964-74, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "jose-pastoriza-1942",
+    "season": "1965",
+    "capsTo": 0,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Pastoriza"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Racing 1964-1965 (Independiente only from 1966). Caps: Infobox caps span 1966-1972, so none before 1966. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "roberto-ferreiro-1935",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1960"
+      },
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1963"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "copa-libertadores",
+        "season": "1964"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "copa-libertadores",
+        "season": "1965"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Roberto_Ferreiro"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Independiente 1958-1968; printed as right-back. Caps: Total 18, 1962-66, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "ruben-marino-navarro-1933",
+    "season": "1965",
+    "capsTo": 32,
+    "capsAsOf": "1965-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1960"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "copa-libertadores",
+        "season": "1964"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "copa-libertadores",
+        "season": "1965"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Independiente 1954-1966. The page's second Primera title is 1962 in the honours list but 1963 in the text: not recorded. Caps: Total 32, span 1960-1963, so all before 1965. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "oscar-calics-1939",
+    "season": "1965",
+    "capsTo": 0,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Oscar_Calics"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Banfield 1958-1965 (San Lorenzo from 1966). Caps: Caps span 1966-1967 (6), so none before 1966. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "mario-chaldu-1942",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Mario_Chald%C3%BA"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Banfield 1961-1965. Caps: Total 5, undated. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "rolando-irusta-1938",
+    "season": "1965",
+    "capsTo": 0,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rolando_Irusta"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Lanus 1962-1966. Caps: Page: in the 1966 squad, played no match, no caps. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "martin-pando-1934",
+    "season": "1965",
+    "capsTo": 11,
+    "capsAsOf": "1965-12-31",
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/Mart%C3%ADn_Pando"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Lanus 1965-1967. River runner-up 1962/63 is not a kind. Caps: Total 11, span 1960-1962, so all before 1965. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "rogelio-dominguez-1931",
+    "season": "1965",
+    "capsTo": 58,
+    "capsAsOf": "1965-12-31",
+    "honours": [
+      {
+        "kind": "champion",
+        "competition": "primera-division-argentina",
+        "season": "1951"
+      },
+      {
+        "kind": "champion",
+        "competition": "la-liga",
+        "season": "1957-58"
+      },
+      {
+        "kind": "champion",
+        "competition": "la-liga",
+        "season": "1960-61"
+      },
+      {
+        "kind": "champion",
+        "competition": "la-liga",
+        "season": "1961-62"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "european-cup",
+        "season": "1957-58"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "european-cup",
+        "season": "1958-59"
+      },
+      {
+        "kind": "cup-winner",
+        "competition": "european-cup",
+        "season": "1959-60"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "intercontinental-cup",
+        "season": "1960"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "pan-american-games",
+        "season": "1951"
+      },
+      {
+        "kind": "international-trophy",
+        "competition": "copa-america",
+        "season": "1957"
+      }
+    ],
+    "source": [
+      "https://en.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Velez 1964-1965 (page table). Honours as printed on his page; the 1951 title was with Racing. Caps: Total 58, span 1951-1963, so all before 1965. Birth date and club years as printed on his own en.wikipedia article."
+  },
+  {
+    "person": "anibal-tarabini-1941",
+    "season": "1965",
+    "capsTo": null,
+    "capsAsOf": null,
+    "honours": [],
+    "source": [
+      "https://en.wikipedia.org/wiki/An%C3%ADbal_Tarabini"
+    ],
+    "confidence": "medium",
+    "note": "RP-09b: Temperley 1962-1965 (infobox; prose says joined 1961). Not clear Temperley was in the Primera in 1965. Caps: Page prints no cap count or dates. Birth date and club years as printed on his own en.wikipedia article."
+  }
+]
