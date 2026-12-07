@@ -316,7 +316,8 @@ public final class Familiarity {
         Tactic current = base;
         int from = 0;
         for (MatchCommand c : orders) {
-            if (c.side() != side || c.kind() == MatchCommand.Kind.TALK) {
+            if (c.side() != side || c.kind() == MatchCommand.Kind.TALK
+                    || c.kind() == MatchCommand.Kind.SUBSTITUTE) {
                 continue;
             }
             int minute = (int) Math.max(0, Math.min(length, c.tick() / (60L * hz)));
