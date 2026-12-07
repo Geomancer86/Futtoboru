@@ -9,9 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| ER66-09b (shoot-out phase on the ECS pitch: viewer + watch screen) (WS lane) | WORKSTATION | `ws/ER66-09b` | 2026-12-07 |
+| ER66-07 (re-election vote, shown) / ER66-08 (Third Lanark folds 1967; AI folds, player rescues) / ER66-09 (penalty shoot-out 1970-71, instant + ECS) (WS lanes) | WORKSTATION | `ws/ER66-07`, `ws/ER66-08`, `ws/ER66-09` | 2026-12-07 |
+| ER66-06 (Scotland goal difference 1971-72 + Argentina 1967 Metropolitano/Nacional as two competitions) (research PM slot) | WORKSTATION | `ws/ER66-06` | 2026-12-07 |
 | ER66-02+03 (rule params + England 1966-72 events: League Cup Wembley final, Fairs place passes on, re-election swaps) / ER66-05 (Italy 1966-80 + Spain to 1973 foreign-signing bans, oriundi by registration) (WS lanes) | WORKSTATION | `ws/ER66-03`, `ws/ER66-05` | 2026-12-07 |
 | PACK-CHAIN (FIX-SOUTHERN-ROLL → PACK-96 → PACK-97) / FA-QUAL65 / ARG-PLAY-8b2 / FIX-REUSE-POOL (research PM slots); ER66-02.. next (WS) | WORKSTATION | `ws/FIX-SOUTHERN-ROLL`, `ws/PACK-96`, `ws/PACK-97`, `ws/FA-QUAL65`, `ws/ARG-PLAY-8b2`, `ws/FIX-REUSE-POOL` | 2026-12-07 |
-| ARG-PLAY-8b part A (milestone digest letter, season-1890 manifest + pack_gate L2) (research PM slot); ER66-01 (FA Cup any-reason sub date aligned with the League, D31) (WS lane) | WORKSTATION | `ws/ARG-PLAY-8b`, `ws/ER66-01` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
 | PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |

@@ -175,7 +175,7 @@ In the game's words: a guess 3569 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1760 marked lines in 532 files.
+1762 marked lines in 532 files.
 
 | File | Lines |
 |---|---|
@@ -380,7 +380,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TransferMarkets.java` | 52 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TransferTerms.java` | 25, 31, 33, 35 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialDays.java` | 46, 52, 76, 100 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialMatches.java` | 56, 66, 68, 70, 72, 74, 76, 80, 84 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialMatches.java` | 61, 71, 73, 75, 77, 79, 81, 85, 89, 91, 97 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Trials.java` | 34, 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/WatchTrips.java` | 29, 41, 43, 45 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/regen/BoyPromotion.java` | 29, 33, 35 |
@@ -432,7 +432,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/Familiarity.java` | 47, 56, 58, 60, 62, 64, 66, 68, 70, 72 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/MatchFitness.java` | 17, 21, 23, 25, 27 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/ReserveCompetitions.java` | 55, 59 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/ReserveFriendlies.java` | 37, 400 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/ReserveFriendlies.java` | 37, 403 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SecondEleven.java` | 57, 61, 65, 67, 69, 71, 73, 75, 81, 83, 85, 373, 375, 377, 515 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SelectionModes.java` | 24, 28 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/StyleHabits.java` | 26, 30, 32, 34, 36, 38 |
