@@ -448,5 +448,6 @@ def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
     squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
-    assert len(squads) == 80 and all(len(s["players"]) >= 20 for s in squads)
+    assert len(squads) == 82 and all(len(s["players"]) >= 20 for s in squads)  # ARG65-07b: 80 + the 2 Primera D 1966 entrants
+    assert "1966" in manifest["seasons"] and (pack / "seasons/1966/season.json").exists()
     assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)

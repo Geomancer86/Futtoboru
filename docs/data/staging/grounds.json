@@ -29685,5 +29685,23 @@
       "https://en.wikipedia.org/wiki/Rugby_Park"
     ],
     "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; new grandstand 1961 'to accommodate 4,000 spectators' (stand figure)."
+  },
+  {
+    "id": "club-atletico-defensores-unidos-ground",
+    "name": "Defensores Unidos ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for club-atletico-defensores-unidos 1965 (ARG65-03, D30): capacity 6500 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
+  },
+  {
+    "id": "pilar-1965-ground",
+    "name": "Pilar ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated ground for pilar-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   }
 ]

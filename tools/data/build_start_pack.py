@@ -657,6 +657,28 @@ def narrow_to_country(season_rec: dict, country, squads: list, comps: dict) -> l
     return [sq for sq in squads if sq["club"] in clubs]
 
 
+def next_calendar_season(season: str, staging: Path, countries: list, comps: dict) -> dict | None:
+    """ARG65-07b: the next calendar year's staged season (1966 after 1965), narrowed to the pack's country, for a career
+    that rolls into it: its `countryCalendars` (the second season's opening day: Argentina 6 March 1966) and its editions
+    (the roll call's reference: Primera D 1966 takes two new affiliates). Rules and reference only: no squads, no results
+    (a later season's start state and real results are never read, D17). None when the year has no staged season."""
+    path = staging / "seasons" / str(int(season) + 1) / "season.json"
+    if not is_calendar(season) or not path.exists():
+        return None
+    rec = _read(path)
+    rec["countries"] = list(countries)
+    rec["countryCalendars"] = [c for c in rec.get("countryCalendars", []) if c.get("country") in countries]
+    rec["editions"] = [ed for ed in rec.get("editions", [])
+                       if (comps.get(str(ed.get("competition"))) or {}).get("country") in countries]
+    if isinstance(rec.get("countryTiers"), dict):
+        rec["countryTiers"] = {k: v for k, v in rec["countryTiers"].items() if k in countries}
+    rec["name"] = f"{int(season) + 1} ({', '.join(c.replace('-', ' ').title() for c in countries)})"
+    rec["description"] = (f"The {rec['id']} season in {', '.join(countries)}, the year after the {season} start (ARG65-07b): "
+                          f"its calendar and editions are the rules and reference a career that rolls into it uses; no "
+                          f"squads, and real results are never read (D17).")
+    return rec
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -696,11 +718,18 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     squads = _read(sdir / "squads.json") or []
     history = _read(sdir / "history.json")
     setup = {}
+    next_rec = None
     if only_country:
         ccomps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
         for p_ in earlier_packs(root, pack) + [core]:
             ccomps.update({r["id"]: r for r in _read(p_ / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
+        all_squads = squads
         squads = narrow_to_country(season_rec, only_country.split(","), squads, ccomps)
+        next_rec = next_calendar_season(season, staging, only_country.split(","), ccomps)
+        if next_rec is not None:  # ARG65-07b: the next year's entrants (no 1965 edition lists them) are in the world, in no league
+            entrants = {c for ed in next_rec["editions"] for c in ed.get("participants") or []}
+            have_rows = {sq["club"] for sq in squads}
+            squads += [sq for sq in all_squads if sq["club"] in entrants and sq["club"] not in have_rows]
         for fname in SETUP_FILES.get(season, []):  # one row per club, the files' fields merged
             if (staging / "proposed" / fname).exists():
                 for r in _read(staging / "proposed" / fname):
@@ -787,6 +816,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             need["club"].update(ed.get("participants") or [])
         for h in hist_recs[hs][1] or []:
             need["club"].update(h.get("clubs") or [])
+    if next_rec is not None:  # ARG65-07b: its editions' clubs and competitions are the pack's
+        for ed in next_rec["editions"]:
+            need["competition"].add(ed.get("competition"))
+            need["club"].update(ed.get("participants") or [])
     results = {s: season_results(s, root, {e["id"] for e in rec.get("editions", [])},
                                  {e["id"]: set(e.get("participants") or []) for e in rec.get("editions", [])})
                for s, rec in [*((hs, r[0]) for hs, r in hist_recs.items()), (season, season_rec)]}
@@ -1009,6 +1042,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         put(f"seasons/{hs}/season.json", hrec)
         if hhist is not None:
             put(f"seasons/{hs}/history.json", hhist)
+    if next_rec is not None:
+        put(f"seasons/{next_rec['id']}/season.json", next_rec)
     for s, recs in results.items():
         if recs:
             put(f"seasons/{s}/results.json", recs)
@@ -1018,7 +1053,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if era:
         put("era/events.json", era)
     manifest = {"id": pack, "name": f"Season {season} (start season)", "version": 1, "dataVersion": 1,
-                "seasons": sorted(hist_recs) + [season], "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
+                "seasons": sorted(hist_recs) + [season] + ([next_rec["id"]] if next_rec else []), "startSeasons": [season], "files": sorted(files) + ["ids.json"]}
     if season in MANIFEST_EXTRA and only_country:  # ARG65-04: the D61 manifest fields of a start pack
         manifest["name"] = ("England and Scotland 1965-66 (start season)" if "," in only_country
                             else f"{only_country.title()} {season} (start season)")
