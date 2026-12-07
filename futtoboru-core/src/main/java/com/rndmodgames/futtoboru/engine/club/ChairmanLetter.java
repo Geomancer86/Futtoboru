@@ -1,0 +1,68 @@
+package com.rndmodgames.futtoboru.engine.club;
+
+import java.time.LocalDate;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.finances.BookMoney;
+import com.rndmodgames.futtoboru.engine.finances.WageBudget;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * MGR65-DESK (D78): the chairman's first-week letter to a player who starts in the manager's rung (a 1965 English
+ * club): the board writes about the wage budget and the squad, as a chairman writes to his manager, with a line on the
+ * League's wage rule (no maximum wage since 1961). Era-gated by the rung: a secretary (1888) gets no such letter, so
+ * those careers read exactly as before.
+ */
+public final class ChairmanLetter {
+
+    public static final String MESSAGE_TYPE = "CHAIRMAN_FIRST_WEEK";
+
+    private ChairmanLetter() {
+    }
+
+    /** @return true when the chairman writes about budget and squad (the manager's rung) */
+    public static boolean applies(String rung) {
+        return ClubRoles.isManager(rung);
+    }
+
+    /** @return the letter, or null for a rung that is not the manager's, or a game with no club or day */
+    public static Message letter(SaveGame game, Club club, String rung) {
+        if (!applies(rung) || game == null || club == null || game.getGameDate() == null) {
+            return null;
+        }
+        LocalDate day = game.getGameDate().toLocalDate();
+        Person owner = game.getOwner();
+        String name = owner != null && owner.getLastname() != null && !owner.getLastname().isEmpty()
+                ? owner.getLastname() : LanguageModLoader.getValue("chairman_letter_default_name");
+        WageBudget wages = WageBudget.of(game, club);
+        String budget = wages != null ? BookMoney.text(club, wages.budget()) : "?";
+        String bill = wages != null ? BookMoney.text(club, wages.bill()) : "?";
+        int squad = club.getPlayers() != null ? club.getPlayers().size() : 0;
+        Message m = new Message();
+        m.setCategory(MessageCategory.LEAGUE);
+        m.setMessageType(MESSAGE_TYPE);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.getValue("chairman_letter_title"));
+        m.setPlainTextMessage(LanguageModLoader.format("chairman_letter_body", name, club.getName(), budget, bill,
+                wageRule(day, club), Integer.toString(squad), LanguageModLoader.getValue("chairman_letter_signed")));
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
+    }
+
+    /** the line on the League's wage rule on the day: no maximum wage, or the cap still in force */
+    static String wageRule(LocalDate day, Club club) {
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        String league = "england".equals(country) ? "football-league" : null;
+        EraProfile.Resolved era = EraRules.at(day, country, league);
+        boolean capped = era.has("league.maxWagePerWeek") && era.getInt("league.maxWagePerWeek") > 0;
+        return LanguageModLoader.getValue(capped ? "chairman_letter_wage_capped" : "chairman_letter_wage_free");
+    }
+}

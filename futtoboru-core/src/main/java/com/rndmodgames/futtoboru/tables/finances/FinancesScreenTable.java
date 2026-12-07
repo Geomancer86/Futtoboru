@@ -106,6 +106,16 @@ public class FinancesScreenTable extends VisTable {
             this.add(prices).left().growX().padLeft(gap).padRight(gap).row();
         }
         this.add(summaryCard(club)).left().growX().pad(gap).row();
+        com.rndmodgames.futtoboru.engine.finances.WageBudget wages = // MGR65-DESK: the board's wage budget
+                com.rndmodgames.futtoboru.engine.finances.WageBudget.of(currentGame, club);
+        if (wages != null) {
+            VisLabel budget = new WrapLabel(LanguageModLoader.format("finances_wage_budget_line",
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.budget()), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, wages.bill()),
+                    LanguageModLoader.getValue(wages.over() ? "finances_wage_budget_over"
+                            : "finances_wage_budget_within")));
+            budget.setName(WAGE_BUDGET_NAME);
+            this.add(budget).left().growX().padLeft(gap).padRight(gap).row();
+        }
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
@@ -221,6 +231,11 @@ public class FinancesScreenTable extends VisTable {
         if (fees != null) {
             this.add(fees).left().padLeft(gap).padRight(gap).row();
         }
+        // POL-09: the pools and television money still to come at season end, from last year's share
+        VisLabel coming = distributionForecast(club);
+        if (coming != null) {
+            this.add(coming).left().growX().padLeft(gap).padRight(gap).row();
+        }
         // VH-4b: what illness, hurt and drink did to the books, in words (doctor's bills, fines, wages to men abed)
         String vices = vicesLine(club);
         if (vices != null) {
@@ -301,6 +316,52 @@ public class FinancesScreenTable extends VisTable {
             t.row();
             t.add(l).left();
         }
+    }
+
+    /**
+     * POL-09: "Pools and television money, paid in June: about £X (last season's share)", or null when the League pays
+     * none in this era or this season's money is already in the books. A first season without history says the figure
+     * is a rough one (placeholder, D30).
+     */
+    VisLabel distributionForecast(Club club) {
+        if (club == null || currentGame == null || currentGame.getGameDate() == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, club);
+        if (league == null || league.getDataId() == null) {
+            return null;
+        }
+        java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+        int season = SeasonCalendar.playedSeasonOf(today,
+                com.rndmodgames.futtoboru.engine.season.Leagues.calendarCountry(league));
+        java.time.LocalDate due = null;
+        if (league.getEditions() != null) {
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition ed : league.getEditions()) {
+                if (ed != null && ed.getStartDate() != null && ed.getEndDate() != null
+                        && ed.getStartDate().getYear() == season) {
+                    due = ed.getEndDate().toLocalDate();
+                }
+            }
+        }
+        int members = league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0;
+        com.rndmodgames.futtoboru.engine.finances.DistributionForecast.Forecast f =
+                com.rndmodgames.futtoboru.engine.finances.DistributionForecast.of(club, league.getDataId(), season,
+                        getCurrentSeasonStart(),
+                        due, com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.series(), members);
+        if (f == null) {
+            return null;
+        }
+        String money = com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, f.books());
+        String key = (f.due() != null ? "pol09_finances_coming" : "pol09_finances_coming_end")
+                + (f.lastYear() ? "" : "_rough");
+        String text = f.due() != null
+                ? LanguageModLoader.format(key, com.rndmodgames.futtoboru.engine.messages.MessageManager
+                        .monthName(f.due().getMonthValue()), money)
+                : LanguageModLoader.format(key, money);
+        VisLabel l = Cards.tinted(text, "text.secondary");
+        l.setName("finance-distribution-forecast");
+        l.setWrap(true);
+        return l;
     }
 
     /**
@@ -433,6 +494,7 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** TRAVEL-01: name of the standing travel policy button, for the flow test */
+    public static final String WAGE_BUDGET_NAME = "finance-wage-budget";
     public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
 
     /**

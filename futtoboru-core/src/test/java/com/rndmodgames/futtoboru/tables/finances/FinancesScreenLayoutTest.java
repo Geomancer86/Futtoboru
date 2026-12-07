@@ -175,6 +175,52 @@ class FinancesScreenLayoutTest extends BaseTest {
         world.game.getApproaches().remove(a);
     }
 
+    /**
+     * POL-09 (D46), at 1280x720 and 2560x1440: before the League's payment of the season the Finances screen says what
+     * pools and television money to expect; none in 1888-89, and none once it is paid.
+     */
+    @Test
+    void thePoolsAndTelevisionMoneyShowsUntilItIsPaid() {
+        Club club = world.club(0);
+        Stage stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-distribution-forecast") == null, "none in 1888");
+        } finally {
+            stage.dispose();
+        }
+        world.game.setGameStartDate(LocalDateTime.of(1964, 8, 1, 12, 0));
+        world.game.setGameDate(LocalDateTime.of(1965, 2, 6, 12, 0));
+        com.rndmodgames.futtoboru.data.League league = new com.rndmodgames.futtoboru.data.League();
+        league.setDataId("football-league");
+        league.setLeagueClubs(new ArrayList<>(List.of(club, world.club(1))));
+        club.setCurrentLeague(league);
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receiveBooks(club, new BigDecimal("4200"),
+                LocalDateTime.of(1964, 5, 1, 12, 0), com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.TAG);
+        for (float[] size : new float[][] { { 1280, 720, 1 }, { 2560, 1440, 2 } }) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Label line = screen.findActor("finance-distribution-forecast");
+                assertNotNull(line, where + ": the forecast line");
+                assertTrue(line.getText().toString().contains("Pools and television money"), where);
+                assertTrue(line.getText().toString().contains("4,200") || line.getText().toString().contains("4200"),
+                        where + ": last year's figure: " + line.getText());
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receiveBooks(club, new BigDecimal("4300"),
+                LocalDateTime.of(1965, 1, 20, 12, 0), com.rndmodgames.futtoboru.engine.finances.LeagueDistributions.TAG);
+        stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-distribution-forecast") == null, "paid: gone");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     private static Object defaultOf(Class<?> type) {
         if (type == boolean.class) {
             return false;

@@ -64,6 +64,7 @@ public final class MenuEntries {
             new MenuEntry("finances", GameScreenId.FINANCES, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("committee", GameScreenId.COMMITTEE, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("training", GameScreenId.TRAINING, Audience.MANAGER, GROUP_CLUB),
+            new MenuEntry("staff_overview_menu", GameScreenId.STAFF, Audience.MANAGER, GROUP_CLUB), // POL-10
             new MenuEntry("candidates", GameScreenId.CANDIDATES, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("registrations", GameScreenId.REGISTRATIONS, Audience.MANAGER, GROUP_CLUB),
 

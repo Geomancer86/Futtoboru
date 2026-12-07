@@ -73,7 +73,7 @@ public class LawsScreenTable extends VisTable {
         VisLabel intro = CompetitionUi.dim(LanguageModLoader.format("season_laws_intro",
                 GameFormat.longDate(today)));
         intro.setWrap(true);
-        content.add(intro).width(UiTheme.size("text.wrap")).padLeft(pad).padBottom(pad).row();
+        content.add(intro).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(pad).padBottom(pad).row();
         int index = 0;
         for (Group group : groups(save, today)) {
             VisTable card = card(group, index);
@@ -144,7 +144,7 @@ public class LawsScreenTable extends VisTable {
             VisTable words = new VisTable();
             words.defaults().left();
             for (Line line : lines) {
-                words.add(wrapped(text(line, laws.seasonEnd()))).width(UiTheme.size("text.wrap.narrow")).row();
+                words.add(wrapped(text(line, laws.seasonEnd()))).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             }
             card.add(words).left().top().padLeft(UiTheme.space("sm")).row();
         }
@@ -154,7 +154,7 @@ public class LawsScreenTable extends VisTable {
                 GameFormat.mediumDate(laws.seasonEnd())))).left().colspan(2).row();
         if (laws.changes().isEmpty()) {
             card.add(wrapped(LanguageModLoader.getValue("season_laws_no_changes"))).colspan(2)
-                    .width(UiTheme.size("text.wrap.narrow")).row();
+                    .width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         int n = 0;
         for (Change change : laws.changes()) {
@@ -163,7 +163,7 @@ public class LawsScreenTable extends VisTable {
                     LanguageModLoader.getValue(LawsPage.topicKey(change.line().topic())),
                     text(change.line(), laws.seasonEnd())));
             label.setName(CHANGE_NAME + index + "-" + n++);
-            card.add(label).colspan(2).width(UiTheme.size("text.wrap")).row();
+            card.add(label).colspan(2).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         return card;
     }

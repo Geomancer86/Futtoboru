@@ -173,6 +173,8 @@ public class MatchResultScreenTable extends VisTable {
     // ------------------------------------------------------------------ MATCH-02: the interval panel
 
     /** Name of the interval panel, and prefix of its word buttons' names (the {@code IntervalWord} name follows). */
+    /** POL-11: the tie line under the result of a cup match (tests) */
+    public static final String TIE_LINE_NAME = "result-tie-line";
     public static final String INTERVAL_PANEL_NAME = "interval-panel";
     public static final String INTERVAL_WORD_NAME = "interval-word-";
     /** MATCH-03: prefix of the hurt man's call buttons' names (the {@code HurtCall} name follows). */
@@ -916,6 +918,16 @@ public class MatchResultScreenTable extends VisTable {
         VisLabel resultLabel = new WrapLabel(result);
         resultLabel.setColor(UiTheme.color("text.heading"));
         card.add(resultLabel).center().padTop(UiTheme.space("xs")).row();
+        // POL-11: the tie's state after this match: the aggregate, and how a level tie was settled
+        String tieLine = com.rndmodgames.futtoboru.engine.cup.TieText.lineOf(game.getSession().getGame(), match, null,
+                Futtoboru.randomOf(game));
+        if (tieLine != null) {
+            VisLabel tieLabel = new WrapLabel(tieLine, Align.center);
+            tieLabel.setName(TIE_LINE_NAME);
+            tieLabel.setColor(UiTheme.color("text.heading"));
+            tieLabel.setWrap(true);
+            card.add(tieLabel).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
+        }
         card.add(CompetitionUi.dim(LanguageModLoader.format("match_date_time", matchDate, matchTime))).center()
             .padTop(UiTheme.space("xxs")).row();
         // UX-D9b: both clubs as links (their pages), the ground / weather / gate in one line under the date
