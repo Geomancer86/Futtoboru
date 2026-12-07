@@ -930,4 +930,5 @@ Any new or restarted session resumes from this file (see "Resume"). Only the PM 
 | RP-38 | Argentina 1965 calendar anchors + Primera sizes 1965/66, promotion from B (ARG65-06/-07) | todo | |
 | RP-39 | Argentine socio counts and dues 1965 (ARG65-03/-08) | todo | |
 | RP-40 | 1960s shapes: dated formation firsts in England/Scotland/Argentina; which clubs played what in 1965-66 (TAC65-03/-07/-11) | todo | |
-| RP-14in-b | (1) rest of the anchor: European Cup 1962-63, CWC + Fairs 1962-63/1963-64, Libertadores 1962-64 | running | `ws/R-RP-14in-b` 2026-12-06 |
+| RP-14in-b | (1) rest of the anchor: European Cup 1962-63, CWC + Fairs 1962-63/1963-64, Libertadores 1962-64 | merged (research, part) | EC 1962-63 (59 rows, RSSSF = Wikipedia, dated), CWC + Fairs 1962-63/1963-64 (RSSSF only, finals dated); 10 new clubs (PM remapped 6 to ids earlier batches gave the same 1960s clubs: SC Leipzig, RC Paris, DOS, Tresnjevka, Alliance Dudelange, Chemie Halle); Libertadores 1962-64 left -> RP-14in-c |
+| RP-14in-c | (1) Copa Libertadores 1962, 1963, 1964 (calendar-year; the anchor for Argentina vs other South American leagues) | todo (next research, 1st) | |

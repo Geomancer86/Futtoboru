@@ -88861,5 +88861,95 @@
       "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
     ],
     "notes": "RP-14in: printed 'Spartak Plovdiv' in the 1963-64 European Cup preliminary and first round; not merged with botev-plovdiv or pfc-lokomotiv-plovdiv on the name alone; city Plovdiv (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gjovik-lyn-1963",
+    "name": "Gjovik Lyn",
+    "country": "norway",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: 1963-64 Cup Winners' Cup first round v APOEL. Gjovik-Lyn, not Lyn (Oslo, lyn-fotball). No city given; confidence placeholder."
+  },
+  {
+    "id": "hps-helsinki-1963",
+    "name": "HPS Helsinki",
+    "country": "finland",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: 1963-64 Cup Winners' Cup first round v Slovan Bratislava. No city given; confidence placeholder."
+  },
+  {
+    "id": "borough-united-1963",
+    "name": "Borough United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: 1963-64 Cup Winners' Cup (Welsh Cup winners); first leg v Sliema Wanderers played in Wrexham. Llandudno club; no founding year read. No city given; confidence placeholder."
+  },
+  {
+    "id": "staevnet-copenhagen-xi-1963",
+    "name": "Copenhagen XI (Staevnet)",
+    "country": "denmark",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup city selection 'Staevnet (Copenhagen) XI' 1962-63 and 1963-64; a representative side, not a club. No city given; confidence placeholder."
+  },
+  {
+    "id": "staevnet-odense-xi-1962",
+    "name": "Odense XI (Staevnet)",
+    "country": "denmark",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Drumcondra, printed 'Staevnet (Odense) XI'; a representative side, not B1913 or another Odense club. No city given; confidence placeholder."
+  },
+  {
+    "id": "bangor-city-1962",
+    "name": "Bangor City",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: 1962-63 Cup Winners' Cup preliminary round v Napoli (Welsh Cup winners). No city given; confidence placeholder."
+  },
+  {
+    "id": "utrecht-xi-1962",
+    "name": "Utrecht XI",
+    "country": "netherlands",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Tasmania Berlin; city selection, not a club. No city given; confidence placeholder."
+  },
+  {
+    "id": "viktoria-koeln-1962",
+    "name": "Viktoria Koeln",
+    "country": "germany",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Ferencvaros (printed 'Viktoria Cologne'). No city given; confidence placeholder."
+  },
+  {
+    "id": "leipzig-xi-1962",
+    "name": "Leipzig XI",
+    "country": "germany",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Vojvodina; city selection, not a club; also in the 1962-63 second round v Petrolul. No city given; confidence placeholder."
+  },
+  {
+    "id": "basle-xi-1962",
+    "name": "Basle XI",
+    "country": "switzerland",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Bayern Munich (second leg not played); city selection, not FC Basel. No city given; confidence placeholder."
   }
 ]

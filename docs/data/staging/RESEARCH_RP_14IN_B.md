@@ -15,3 +15,8 @@ Branch `ws/R-RP-14in-b`, based on `origin/ws/R-RP-14in` (RP-14in part (a) is not
 - Reused ids with judgement calls: `us-luxembourg-1965` (US Luxembourg), `fc-vorwaerts-frankfurt` (ASK Vorwaerts Berlin), `fsv-zwickau` (Motor Zwickau), `fc-zbrojovka-brno` (Spartak Brno), `fc-brasov-1936` (Steagul Rosu Brasov), `rfc-liege`, `ssc-napoli`, `athletic-club-de-madrid`, `b1913-1965`, `tasmania-berlin-1965`; to be checked at review.
 - 16 new clubs in `clubs.json` (-1962/-1963 suffix; city selections such as Basle XI, Leipzig XI, Utrecht XI, Copenhagen XI and Odense XI are marked as selections, not clubs).
 - Not reached: Copa Libertadores 1964, 1963, 1962; Wikipedia second source for the four RSSSF-only cups.
+
+## Fold (RP-14in-b, 2026-12-06)
+- `incoming/RP-14in-b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

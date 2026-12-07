@@ -36,7 +36,10 @@
     "spain",
     "portugal",
     "belgium",
-    "sweden"
+    "sweden",
+    "france",
+    "croatia",
+    "slovakia"
   ],
   "editions": [
     {
@@ -293,6 +296,89 @@
       "sources": [
         "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
       ]
+    },
+    {
+      "id": "cup-winners-cup-1963-64",
+      "competition": "cup-winners-cup",
+      "name": "1963-64 European Cup Winners' Cup",
+      "participants": [
+        "atalanta-bc",
+        "sporting-clube-de-portugal",
+        "apoel-nicosia",
+        "gjovik-lyn-1963",
+        "willem-ii",
+        "newton-heath",
+        "hamburger-sv",
+        "us-luxembourg-1965",
+        "shelbourne",
+        "fc-barcelona",
+        "olympiacos-fc",
+        "zaglebie-sosnowiec",
+        "olympique-lyonnais",
+        "b1913-1965",
+        "fc-basel",
+        "celtic",
+        "lask",
+        "dinamo-zagreb",
+        "hps-helsinki-1963",
+        "slovan-bratislava",
+        "sliema-wanderers",
+        "borough-united-1963",
+        "fenerbahce-sk",
+        "petrolul-ploiesti",
+        "mtk-budapest",
+        "slavia-sofia",
+        "tottenham-hotspur",
+        "linfield",
+        "fsv-zwickau"
+      ],
+      "sources": [
+        "https://www.rsssf.org/ec/ec196364.html"
+      ],
+      "notes": "RP-14in-b: 29 clubs, 62 rows from RSSSF only (second source Wikipedia not read in the time box): 13 first-round ties, second round, quarter-finals, semi-finals, final and replay. Leg scores printed team1-team2; first-named team is leg-1 home except where RSSSF names the venue (Willem II v Manchester United leg 1 in Rotterdam; Sliema v Borough United leg 2 at Wrexham; Borough United v Slovan leg 1 at Wrexham). Sporting v APOEL: both legs in Lisbon (16-1 and 2-0). Play-offs (home = first-named): Atalanta-Sporting at Barcelona 1-3 aet, Olympiakos-Zaglebie at Vienna 2-0, Barcelona-Hamburg at Lausanne 2-3, MTK-Fenerbahce at Rome 1-0, Lyon-Sporting at Madrid 0-1; LASK-Dinamo Zagreb play-off 1-1 at Zagreb, Dinamo through on a coin toss (printed). Final 3-3 aet Heysel 13 May 1964 (attendance printed 3000), replay Bosuil Antwerp 15 May 1964 attendance 19000 (RSSSF). Dates blank except the finals: RSSSF prints none for other matches."
+    },
+    {
+      "id": "fairs-cup-1963-64",
+      "competition": "fairs-cup",
+      "name": "1963-64 Inter-Cities Fairs Cup",
+      "participants": [
+        "iraklis-thessaloniki",
+        "real-zaragoza",
+        "lausanne-sports",
+        "heart-of-midlothian",
+        "athletic-club-de-madrid",
+        "futebol-clube-do-porto",
+        "juventus",
+        "ofk-belgrade",
+        "fc-zbrojovka-brno",
+        "servette-fc",
+        "glentoran",
+        "partick-thistle",
+        "staevnet-copenhagen-xi-1963",
+        "royal-arsenal",
+        "fc-aris-bonnevoie",
+        "rfc-liege",
+        "1-fc-koeln",
+        "kaa-gent",
+        "dos-1965",
+        "sheffield-wednesday",
+        "nk-tresnjevka-1965",
+        "clube-de-futebol-os-belenenses",
+        "hertha-bsc",
+        "as-roma",
+        "1-fc-lokomotive-leipzig",
+        "ujpest-fc",
+        "fc-brasov-1936",
+        "pfc-lokomotiv-plovdiv",
+        "sk-rapid-wien",
+        "racing-club-de-france",
+        "shamrock-rovers",
+        "valencia-cf"
+      ],
+      "sources": [
+        "https://www.rsssf.org/ec/ec196364.html"
+      ],
+      "notes": "RP-14in-b: 32 clubs, 65 rows from RSSSF only: 16 first-round ties, second round, quarter-finals, semi-finals and a single-match final (Zaragoza 2-1 Valencia, Nou Camp, 25 Jun 1964, attendance 50000 printed). Play-offs (home = first-named): Lausanne-Hearts 3-2 aet at Lausanne, Juventus-OFK at Trieste 1-0, Liegeois-Spartak Brno at Liege 1-0, Liegeois-Zaragoza at Zaragoza 0-2. Dates, attendance and venues blank except the final."
     }
   ],
   "countryCalendars": []
