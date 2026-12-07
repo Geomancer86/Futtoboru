@@ -104,6 +104,43 @@ class WageNoCapTest extends BaseTest {
         assertEquals(r.getSeasonWageMax(), r.getSummerWageMax());
     }
 
+    /** WAGE-NOCAP-SCO: a Scottish League club reads the Scottish band (no maximum: its own wage band), AI alike */
+    @Test
+    void aScottishLeagueClubReadsItsOwnBandAndAnEnglishNonLeagueClubKeepsOther() {
+        com.rndmodgames.futtoboru.data.League sl = com.rndmodgames.futtoboru.engine.season.Leagues.byDataId(run.game,
+                "scottish-league");
+        assertNotNull(sl);
+        assertFalse(sl.getLeagueClubs().isEmpty());
+        for (Club c : sl.getLeagueClubs()) {
+            ContractBand b = ContractManager.bandOf(run.game, c, 1965);
+            assertTrue(b.isSeasonWageUncapped() && b.isSummerWageUncapped(), c.getDataId() + " has no maximum");
+            assertTrue(b.getSeasonWageMax().signum() > 0, "read from its own wage band, not a floor");
+            int mid = ContractBand.shillings(b.getSeasonWageMin()) + ContractBand.shillings(b.getSeasonWageMax());
+            assertTrue(mid / 2 > 100, "the offer midpoint is above the floor and follows no 200s cap: " + mid / 2);
+        }
+        // WAGE-NOCAP-SCO: the day-one contracts were priced from the Scottish band, not capped at `other`'s 200s
+        BigDecimal top = BigDecimal.ZERO;
+        for (Club c : sl.getLeagueClubs()) {
+            for (com.rndmodgames.futtoboru.data.PlayerContract pc : c.getPlayerContracts()) {
+                if (pc != null && !pc.isAmateur() && pc.getWeeklyWage() != null && pc.getWeeklyWage().compareTo(top) > 0) {
+                    top = pc.getWeeklyWage();
+                }
+            }
+        }
+        System.out.println("WAGE-NOCAP-SCO top Scottish League wage " + top);
+        assertTrue(ContractBand.shillings(top) > 200, "a Scottish League man earns above the 200s `other` cap: " + top);
+        for (Club c : run.game.getAllClubs()) {
+            if (com.rndmodgames.futtoboru.engine.season.Leagues.of(run.game, c) == null && c.getDataId() != null) {
+                ContractBand b = ContractManager.bandOf(run.game, c, 1965);
+                if (ContractBand.OTHER.equals(b.getStanding())) {
+                    assertFalse(b.isSeasonWageUncapped(), c.getDataId() + " outside every league keeps the `other` max");
+                    assertEquals(200, ContractBand.shillings(b.getSeasonWageMax()));
+                    return;
+                }
+            }
+        }
+    }
+
     @Test
     void aSaveRoundTripsWithTheSameBands() throws Exception {
         ContractBand before = ContractManager.bandOf(run.game, poor, 1965);
