@@ -493,13 +493,13 @@ SPECS = {
                  "notes": ("str", False), "country": ("ref:country", False), "inverted": ("bool", False),
                  "seasonTurns": ("monthday", False), "rollover": ("monthday", False)},
     "calendar_league": {"opens": ("obj:day_rule", True), "closes": ("obj:day_rule", True),
-                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "founding": ("monthday", False),
+                        "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "extraDays": ("monthdays", False), "breakFrom": ("monthday", False), "breakTo": ("monthday", False), "founding": ("monthday", False),
                         "sources": ("strs", True), "notes": ("str", False)},
     "calendar_cup": {"competition": ("ref:competition", True), "opens": ("obj:day_rule", True),
                      "firstDraw": ("obj:day_rule", True), "laterDraws": ("enum:later_draws", True),
                      "drawDaysAfterRound": ("int", False), "final": ("obj:day_rule", True),
                      "properFrom": ("monthday", True), "daysBetweenRounds": ("int", True),
-                     "earlyRoundsOn": ("enum:weekday", False), "maxEarlyRounds": ("int", False),
+                     "earlyRoundsOn": ("enum:weekday", False), "maxEarlyRounds": ("int", False), "roundDays": ("monthdays", False), "groupDays": ("monthdays", False), "legPairs": ("monthdays", False), "tieDays": ("monthdays", False),
                      "sources": ("strs", True), "notes": ("str", False)},
     "day_rule": {"onOrAfter": ("monthday", False), "onOrBefore": ("monthday", False), "weekday": ("enum:weekday", True),
                  "confidence": ("enum:confidence", True), "source": ("str", False), "notes": ("str", False)},
@@ -526,7 +526,9 @@ SPECS = {
               # RAT-01: a sourced rating tier (1-5) and role notes per man; no entry = the generated attributes
               "ratings": ("map:squad_rating", False),
               # FUT-03 IQ-03: a sourced football sense value; no entry = derived from the mental attributes
-              "footballIq": ("map:squad_footballIq", False)},
+              "footballIq": ("map:squad_footballIq", False),
+              # START65-15 (RG-2): sourced caps and honours of a man who has no rating entry (reputation only)
+              "fame": ("map:squad_fame", False)},
     # RAT-E4 (D62): a hand `tier` or a continuous `R` (0-1, RATINGS_FROM_EVIDENCE.md) with its `confidence` (0-1)
     "squad_rating": {"tier": ("int", False), "R": ("num", False), "confidence": ("num", False),
                      "roles": ("enums:rating_role", True), "source": ("str", True),
@@ -534,6 +536,7 @@ SPECS = {
     # RAT-E8: the counted facts behind an R (the page's "why" line)
     "squad_evidence": {"leagueApps": ("int", False), "leagueGoals": ("int", False), "cupApps": ("int", False),
                        "caps": ("int", False), "captain": ("bool", False), "honours": ("strs", False)},
+    "squad_fame": {"caps": ("int", False), "honours": ("strs", False), "source": ("str", True)},
     "squad_position": {"position": ("enum:position", True), "source": ("enum:position_source", True)},
     "squad_dribbling": {"value": ("int", True), "source": ("str", True)},
     "squad_footballIq": {"value": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
@@ -716,6 +719,7 @@ SPECS = {
     # ECO-12: a country's League gate rule from a day: the visitors' share (after the levy) and the league's levy
     "gate_share": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
                    "visitorsShare": ("num", True), "levy": ("num", True),
+                   "cupVisitorsShare": ("num", False), "cupLevy": ("num", False),
                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
     # point at era parameters read for `eraCompetition`
@@ -884,7 +888,9 @@ EXEMPT_WHO = {"holder", "level", "previous-run", "data"}
 QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER", "INVITATION", "NOMINEE",
                          "PYRAMID", "STAGE",
                          # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
-                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"}
+                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL",
+                         # CONT-06: the Mitropa Cup's national slots
+                         "REGIONAL"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
@@ -961,7 +967,8 @@ SPECS.update({
                         "order": ("enums:table_order", False), "then": ("str", False)},
     "structure_exempt": {"round": ("str", True), "level": ("int", False), "league": ("ref:competition", False),
                          "who": ("enum:structure_who", False), "notes": ("str", False)},
-    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "notes": ("str", False)},
+    "structure_opt_in": {"levels": ("nums", False), "decline": ("int", False), "declined": ("strs", False),
+                         "notes": ("str", False)},
     # §2.5: edges from finished editions to a target competition's entry (qualification.json, no id)
     "qualification": {"to": ("ref:competition", True), **_DATED, "qualificationDay": ("monthday", False),
                       "edges": ("list:qualification_edge", True),
@@ -981,7 +988,11 @@ SPECS.update({
                            "fallback": ("enum:qualification_fallback", False),
                            "qualificationDay": ("monthday", False),
                            # CONT-05: the day a WITHDRAWAL row was announced (the news line)
-                           "date": ("date", False)},
+                           "date": ("date", False),
+                           # CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
+                           "country": ("ref:country", False), "cities": ("list:qualification_city", False)},
+    "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
+                           "notes": ("str", False)},
 })
 
 # MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
@@ -1563,6 +1574,16 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a `WINNER_OF` edge needs `competition`")
         elif src == "WITHDRAWAL" and not rec.get("clubs") and rec.get("competition") is None:
             rep.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`")
+        elif src == "INVITATION":  # CONT-06: named clubs, or a city list read down one table
+            if not rec.get("clubs") and not rec.get("cities"):
+                rep.error(where, "an `INVITATION` edge names `clubs` or `cities`")
+            if rec.get("cities") and (rec.get("competition") is None) == (rec.get("pyramid") is None):
+                rep.error(where, "an `INVITATION` edge with `cities` names exactly one of `competition` / `pyramid`")
+        elif src == "REGIONAL":  # CONT-06
+            if rec.get("country") is None:
+                rep.error(where, "a `REGIONAL` edge needs `country`")
+            if rec.get("competition") is not None and rec.get("pyramid") is not None:
+                rep.error(where, "a `REGIONAL` edge names at most one of `competition` / `pyramid`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
@@ -2508,7 +2529,7 @@ def check_gate_shares(data, where: str, rep: Report):
             rep.error(w, f"gate share `{r.get('id')}` is listed twice")
         seen.add(r.get("id"))
         _dated_by_country(r, w, rep, last, "gate share")
-        for k in ("visitorsShare", "levy"):
+        for k in ("visitorsShare", "levy", "cupVisitorsShare", "cupLevy"):
             if is_num(r.get(k)) and not 0 <= r[k] <= 0.5:
                 rep.error(f"{w}.{k}", "must be a share from 0 to 0.5")
 
@@ -3213,7 +3234,7 @@ BODY_FIELDS = {"id", "name", "from", "meets", "majority", "members", "memberClub
                "notes", "charter", "kind", "country", "authority", "parents", "powers", "offices", "dissolved",
                "founding", "nameHistory"}
 # W65-04 (D73, WORLD_1965 4.2): `world` (FIFA) and `confederation` (GOVERNING_BODIES 2.1)
-BODY_KINDS = {"international", "national", "league", "county", "regional", "federation", "world", "confederation"}
+BODY_KINDS = {"international", "national", "league", "county", "regional", "federation", "world", "confederation", "committee"}
 
 
 def _body_date(v):
@@ -3332,7 +3353,17 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar"}
+                      "notes", "calendar", "ties", "field", "rules", "gate"}
+# CONT-11: the placeholder field (one entrant per country slot) and an edition's staged entries
+CONTINENTAL_FIELD_FIELDS = {"from", "confidence", "placeholderName", "rating", "slots", "notes", "sources"}
+CONTINENTAL_ENTRY_FIELDS = {"club", "country", "rating"}
+# CONT-12 (D76 Q5): a competition's own dated match rules; the era parameters a block may set and their values
+CONTINENTAL_RULE_FIELDS = {"from", "set", "confidence", "sources", "notes"}
+CONTINENTAL_RULE_PARAMS = {"rules.maxSubstitutes": "count", "rules.substitutesNamed": "count",
+                           "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY")}
+# CONT-14 (CONTINENTAL_CUPS 6.2): the gate rule, the organiser's levy (a fraction) and how a neutral gate is split
+CONTINENTAL_GATE_FIELDS = {"levy", "neutral", "confidence", "notes", "sources"}
+CONTINENTAL_GATE_NEUTRAL = {"shared", "organiser", "home"}
 # CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
 CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
@@ -3342,7 +3373,7 @@ CONTINENTAL_SCOPES = {"continents", "countries", "holdersOf"}
 CONTINENTAL_EDITION_FIELDS = {"season", "start", "end", "entries", "final", "confidence", "sources", "notes"}
 CONTINENTAL_FINAL_FIELDS = {"date", "winner", "runnerUp", "score", "extraTime", "venue", "city"}
 # CONT-03: the body kinds that may organise one (GOVERNING_BODIES 2.1; the Fairs/Mitropa committees come later)
-CONTINENTAL_ORGANISER_KINDS = {"confederation", "world", "national"}
+CONTINENTAL_ORGANISER_KINDS = {"confederation", "world", "national", "committee"}
 SCORE_RE = re.compile(r"^\d{1,2}-\d{1,2}$")
 
 
@@ -3396,6 +3427,14 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         rep.error(f"{where}.seasonKey", f"`{sk}` does not match `from` `{first}`")
     if "calendar" in data:
         check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
+    if "ties" in data:  # CONT-09: dated tie blocks, the competitions.json `ties` shape (TieRules)
+        check_value(data["ties"], "list:tie_block", f"{where}.ties", rep, refs)
+    if "field" in data:
+        check_continental_field(data["field"], f"{where}.field", rep, refs)
+    if "rules" in data:  # CONT-12: the competition's own dated match rules
+        check_continental_rules(data["rules"], first_start, f"{where}.rules", rep)
+    if "gate" in data:
+        check_continental_gate(data["gate"], f"{where}.gate", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3425,8 +3464,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
             rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
         if not isinstance(ed.get("sources"), list) or (not ed["sources"] and ed.get("confidence") != "placeholder"):
             rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
-        if "entries" in ed and not isinstance(ed["entries"], list):
-            rep.error(f"{w}.entries", "expected a list")
+        if "entries" in ed:
+            check_continental_entries(ed["entries"], f"{w}.entries", rep, refs)
         fin = ed.get("final")
         if fin is None:
             continue
@@ -3455,6 +3494,133 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+def check_continental_field(blocks, where: str, rep: Report, refs: list):
+    """CONT-11: the field blocks: each a first season, a confidence, a default rating and country slots (a country
+    once per block, each with an optional rating)."""
+    if not isinstance(blocks, list) or not blocks:
+        rep.error(where, "expected a non-empty list of field blocks")
+        return
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in CONTINENTAL_FIELD_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        if season_start(b.get("from")) is None:
+            rep.error(f"{w}.from", "expected a season key")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if "rating" in b and not isinstance(b["rating"], (int, float)):
+            rep.error(f"{w}.rating", "expected a number")
+        if "placeholderName" in b and (not isinstance(b["placeholderName"], str) or "{0}" not in b["placeholderName"]):
+            rep.error(f"{w}.placeholderName", "expected a name holding {0} (the country)")
+        slots = b.get("slots")
+        if not isinstance(slots, list) or not slots:
+            rep.error(f"{w}.slots", "expected a non-empty list")
+            continue
+        seen = set()
+        for j, sl in enumerate(slots):
+            sw = f"{w}.slots[{j}]"
+            if not isinstance(sl, dict) or not isinstance(sl.get("country"), str):
+                rep.error(sw, "expected {country, rating}")
+                continue
+            for k in sl:
+                if k not in ("country", "rating"):
+                    rep.error(f"{sw}.{k}", "unknown field")
+            if sl["country"] in seen:
+                rep.error(f"{sw}.country", f"`{sl['country']}` listed twice")
+            seen.add(sl["country"])
+            refs.append(("country", sl["country"], f"{sw}.country"))
+            if "rating" in sl and not isinstance(sl["rating"], (int, float)):
+                rep.error(f"{sw}.rating", "expected a number")
+
+
+def check_continental_entries(entries, where: str, rep: Report, refs: list):
+    """CONT-11: an edition's staged entrants: a club name, or {club, country, rating}."""
+    if not isinstance(entries, list):
+        rep.error(where, "expected a list")
+        return
+    for i, e in enumerate(entries):
+        w = f"{where}[{i}]"
+        if isinstance(e, str):
+            if not e.strip():
+                rep.error(w, "expected a club name")
+            continue
+        if not isinstance(e, dict) or not isinstance(e.get("club"), str) or not e["club"].strip():
+            rep.error(w, "expected a club name or {club, country, rating}")
+            continue
+        for k in e:
+            if k not in CONTINENTAL_ENTRY_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        if "country" in e:
+            refs.append(("country", e["country"], f"{w}.country"))
+        if "rating" in e and not isinstance(e["rating"], (int, float)):
+            rep.error(f"{w}.rating", "expected a number")
+
+
+def check_continental_rules(blocks, first_start, where: str, rep: Report):
+    """CONT-12: dated rule blocks: `from` a season key not before the competition's first and ascending, `set` a
+    non-empty object of the allowed era parameters (counts >= 0, a substitute reason word), a confidence, and a
+    source unless placeholder."""
+    if not isinstance(blocks, list):
+        rep.error(where, "expected a list of rule blocks")
+        return
+    last = None
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in CONTINENTAL_RULE_FIELDS:
+                rep.error(f"{w}.{k}", "unknown field")
+        start = season_start(b.get("from"))
+        if start is None:
+            rep.error(f"{w}.from", "expected a season key")
+        else:
+            if first_start is not None and start < first_start:
+                rep.error(f"{w}.from", "before the competition's first season")
+            if last is not None and start <= last:
+                rep.error(f"{w}.from", "rule blocks must be in ascending season order")
+            last = start
+        st = b.get("set")
+        if not isinstance(st, dict) or not st:
+            rep.error(f"{w}.set", "expected a non-empty object of era parameters")
+        else:
+            for param, val in st.items():
+                kind = CONTINENTAL_RULE_PARAMS.get(param)
+                if kind is None:
+                    rep.error(f"{w}.set.{param}", f"not a competition rule (one of {sorted(CONTINENTAL_RULE_PARAMS)})")
+                elif kind == "count":
+                    if not isinstance(val, int) or isinstance(val, bool) or val < 0:
+                        rep.error(f"{w}.set.{param}", "expected a whole number >= 0")
+                elif val not in kind:
+                    rep.error(f"{w}.set.{param}", f"expected one of {list(kind)}")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+
+
+def check_continental_gate(gate, where: str, rep: Report):
+    """CONT-14: a continental competition's gate rule: a levy fraction in [0, 1), a neutral split, a confidence."""
+    if not isinstance(gate, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in gate:
+        if k not in CONTINENTAL_GATE_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    levy = gate.get("levy", 0)
+    if isinstance(levy, bool) or not isinstance(levy, (int, float)) or not 0 <= levy < 1:
+        rep.error(f"{where}.levy", "expected a fraction of the gate, 0 to under 1")
+    if "neutral" in gate and gate["neutral"] not in CONTINENTAL_GATE_NEUTRAL:
+        rep.error(f"{where}.neutral", f"expected one of {sorted(CONTINENTAL_GATE_NEUTRAL)}")
+    if gate.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
 
 
 def check_continental_calendar(cal, where: str, rep: Report):
@@ -4195,8 +4361,12 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
         sid = s["id"]
         w = f"{w} `{sid}`"
         for k in s:
-            if k not in ("id", "group", "labelKey", "default", "steps"):
+            if k not in ("id", "group", "labelKey", "default", "steps", "fromSeason"):
                 rep.error(w, f"unknown field `{k}`")
+        # TAC65-11: a setting shown on the sheet only from a season on (the full-backs' overlap, 1958)
+        if "fromSeason" in s and (not isinstance(s["fromSeason"], int) or isinstance(s["fromSeason"], bool)
+                                  or not 1850 <= s["fromSeason"] <= 2100):
+            rep.error(w, "`fromSeason` must be a season start year")
         if sid in settings:
             rep.error(w, "duplicate setting")
         settings.add(sid)
@@ -4496,19 +4666,26 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern", "confidence",
-                     "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern",
+                     "markingSweeper", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
-    for block in ("marking", "markingThirdBack", "markingModern"):  # TAC65-05: markingModern, same form
+    # TAC65-05: markingModern, same form; TAC65-06: markingSweeper, same form plus the libero/stopper knobs
+    sweeper_knobs = {"sweeperBehindM": (0, 30), "sweeperBallPull": (0, 1), "sweeperGoalSideM": (0, 20),
+                     "stopperRadiusGain": (0.5, 4), "stopperWeight": (0, 1), "blockDropM": (0, 20),
+                     "stopperGoalSideM": (0, 10), "stopperLeadShare": (0, 2)}
+    for block in ("marking", "markingThirdBack", "markingModern", "markingSweeper"):
         marking = data.get(block)
         if marking is not None:
             w = f"{where} {block}"
             if not isinstance(marking, dict):
                 rep.error(w, "expected an object")
             else:
+                extra = sweeper_knobs if block == "markingSweeper" else {}
                 for k in marking:
-                    if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
+                    if k in extra:
+                        num(marking[k], *extra[k], w, k)
+                    elif k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
                         rep.error(w, f"unknown field `{k}`")
                 if "lateralShare" in marking:
                     num(marking["lateralShare"], 0.01, 2, w, "lateralShare")

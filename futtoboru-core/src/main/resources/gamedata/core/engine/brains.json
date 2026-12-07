@@ -34,6 +34,25 @@
     "sources": [],
     "notes": "TAC65-05 (START_1965.md 5): the duties of a side in a 1958-70 shape with ECS anchors (4-2-4, 4-3-3, 4-4-2). The two centre halves take the strikers (centre forwards), the full backs the wingers (or the wide midfielders of a wingless side), the wing halves the opposing midfield; strikers have no duty and lead the line. The usual account of the back four; D30 placeholder until RP-40."
   },
+  "markingSweeper": {
+    "lateralShare": 0.45,
+    "duties": {
+      "CENTRE_HALF": ["STRIKER", "CENTRE_FORWARD", "INSIDE_RIGHT", "INSIDE_LEFT", "RIGHT_WING", "LEFT_WING"],
+      "FULL_BACK": ["RIGHT_WING", "LEFT_WING", "INSIDE_RIGHT", "INSIDE_LEFT", "WING_HALF", "STRIKER"],
+      "WING_HALF": ["WING_HALF", "INSIDE_RIGHT", "INSIDE_LEFT", "HALF_BACK", "STRIKER"]
+    },
+    "sweeperBehindM": 4,
+    "sweeperBallPull": 0.8,
+    "sweeperGoalSideM": 4,
+    "stopperRadiusGain": 2.0,
+    "stopperWeight": 1.0,
+    "blockDropM": 6,
+    "stopperGoalSideM": 3.5,
+    "stopperLeadShare": 0.6,
+    "confidence": "placeholder",
+    "sources": ["https://en.wikipedia.org/wiki/Catenaccio"],
+    "notes": "TAC65-06 (START_1965.md 5): catenaccio (1-4-3-2). The libero (SWEEPER) has no man: he stands sweeperBehindM goal-side of his deepest back and sweeperGoalSideM goal-side of the deepest opposing outfielder, slides sweeperBallPull of the way across toward that man, and reads a run at his goal (to the spot a through ball would go). The four markers (CENTRE_HALF stoppers on the strikers, FULL_BACK on the wide men) follow their man stopperRadiusGain times the usual duty radius with mark weight stopperWeight, stopperGoalSideM goal-side of where he will be (stopperLeadShare of a through ball's lead); the halves the opposing midfield. The side's backs and halves sit blockDropM deeper when defending. The usual account of Rocco's and Herrera's bolt; D30 placeholder until RP-40."
+  },
   "phases": {
     "BUILD_UP": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},
     "FINAL_THIRD": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},

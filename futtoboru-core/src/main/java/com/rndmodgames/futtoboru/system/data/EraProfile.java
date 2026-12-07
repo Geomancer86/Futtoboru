@@ -131,6 +131,23 @@ public final class EraProfile {
             return Collections.unmodifiableMap(values);
         }
 
+        /**
+         * CONT-12: a copy with {@code overrides} put over the values (a competition's own rule block, which holds
+         * whatever the date's events say) and {@code source} added to the applied ids; this one when nothing is put.
+         */
+        public Resolved with(Map<String, Object> overrides, String source) {
+            if (overrides == null || overrides.isEmpty()) {
+                return this;
+            }
+            Map<String, Object> v = new LinkedHashMap<>(values);
+            v.putAll(overrides);
+            List<String> a = new ArrayList<>(applied);
+            if (source != null) {
+                a.add(source);
+            }
+            return new Resolved(date, v, a);
+        }
+
         /** Ids of the events applied (effective by the date), in the order applied. */
         public List<String> appliedEvents() {
             return Collections.unmodifiableList(applied);

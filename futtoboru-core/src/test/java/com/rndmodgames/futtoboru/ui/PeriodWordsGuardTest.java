@@ -19,6 +19,9 @@ import java.util.stream.Stream;
 
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticWords;
+
 /**
  * WORD-PASS (FUT-04 M7, D57): the English text a player reads in an 1888-1900 career uses the words of the time. Inside
  * a career the player's role is the club secretary, the crowd are supporters, and there is no transfer window, agent's
@@ -27,7 +30,7 @@ import org.junit.jupiter.api.Test;
  * Scans every value of the en_uk and en_us base bundles and their fragments. Not scanned: era messages dated after
  * 1900 ({@code era.<body>-<year>-...}), and the keys of {@link #EXCEPTIONS}, each with the reason it may keep the word.
  */
-class PeriodWordsGuardTest {
+public class PeriodWordsGuardTest {
 
     private static final Path BUNDLES = Paths.get("src/main/resources/mods/language");
     private static final String[] LANGUAGES = { "en_uk", "en_us" };
@@ -56,7 +59,10 @@ class PeriodWordsGuardTest {
             "newcareer_bg_", "the later-era backgrounds (manager, agent...): not selectable in 1.0 (professions.json)",
             "match_sub_", "SUB-06: line-ups and report lines written only for a match that named a bench (1965-66 on)",
             "sub_news_", "SUB-06: the first-substitute news, sent only when a substitute comes on (1965-66 on)",
-            "player_sub_", "SUB-06: a man's substitute appearances, shown only when he has any (1965-66 on)");
+            "player_sub_", "SUB-06: a man's substitute appearances, shown only when he has any (1965-66 on)",
+            "mgr12_", "MGR-12: the Argentine entrenador lever and the comision, not in an English 1888-1900 career",
+            "staff_posts_", "MGR-09: names the later posts to say that no club keeps them yet (true in 1888)",
+            "tip_shape_", "TAC65-02: the 1958-70 shapes, offered (and shown) only from 1958 (TacticWords hides them)");
 
     /** A key that may keep a banned word, and why. */
     private static final Map<String, String> EXCEPTIONS = Map.ofEntries(
@@ -73,7 +79,29 @@ class PeriodWordsGuardTest {
             Map.entry("interval_sub_keeper_only", "SUB-04: shown only when the era allows a substitute (1965-66 on)"),
             Map.entry("interval_sub_none_left", "SUB-04: shown only when the era allows a substitute (1965-66 on)"),
             Map.entry("interval_sub_quota", "FIX-QUOTA: shown only when the era allows a substitute (1965-66 on)"),
-            Map.entry("msg_injury_sub_none", "SUB-04: written only when the era allows a substitute (1965-66 on)"));
+            Map.entry("msg_injury_sub_none", "SUB-04: written only when the era allows a substitute (1965-66 on)"),
+            Map.entry("interval_sub_used_line", "FIX-SUBORDER: shown only when the era allows a substitute (1965-66 on)"),
+            Map.entry("interval_sub_tactical_line", "SUB-07: shown only when the laws allow a tactical change (1967 on)"),
+            Map.entry("sub_advice_none", "SUB-07: shown only when the era allows a substitute (1965-66 on)"),
+            Map.entry("tip_sub_tactical", "SUB-07: shown only when the laws allow a tactical change (1967 on)"),
+            Map.entry("who_holder_coach", "MGR-05: the coach holds a power only once a club keeps one (later eras)"),
+            Map.entry("who_why_coach", "MGR-05: the coach holds a power only once a club keeps one (later eras)"),
+            Map.entry("handover_letter_secretary", "MGR-07: written only when a committee offers a manager's post"),
+            Map.entry("position_striker", "TAC65-01: a 1958-70 place, in the slots of the modern shapes only"),
+            Map.entry("cont12_sub_why_competition", "CONT-12: a 1965-66 UEFA tie's bench line (substitutes exist from 1965)"),
+            Map.entry("laws_subs_any", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),
+            Map.entry("laws_subs_goalkeeper_injury", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),
+            Map.entry("laws_subs_injury", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),
+            Map.entry("laws_subs_none", "START65-13: laws letter of a season with substitutes (1965 on); 1888 gets no letter"),
+            Map.entry("watch_why_shape_four_four_two", "TAC65-05: a 1958-70 shape's order, offered from its season only"),
+            Map.entry("watch_why_shape_four_three_three", "TAC65-05: a 1958-70 shape's order, offered from its season only"),
+            Map.entry("watch_why_shape_catenaccio", "TAC65-06: a 1958-70 shape's order, offered from its season only"),
+            Map.entry("watch_sub_button", "TAC65-09: the Substitute button, hidden when the side has no bench (every match before 1965)"),
+            Map.entry("watch_sub_why_limit", "TAC65-09: the Substitute button's why line, hidden before 1965"),
+            Map.entry("watch_sub_why_no_substitutes", "TAC65-09: the Substitute button's why line, hidden before 1965"),
+            Map.entry("tac_counter_shape_fourtwofour", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
+            Map.entry("tac_does_shape_fourfourtwo", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
+            Map.entry("tac_does_shape_catenaccio", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
 
@@ -83,6 +111,9 @@ class PeriodWordsGuardTest {
 
     /** Whether a key is not shown in an 1888-1900 career, or keeps its word for a documented reason. */
     static boolean exempt(String key) {
+        if (key.endsWith(TacticWords.MODERN)) {
+            return true; // TAC65-11: a modern-book variant, read only from the modern sheet (1958 on)
+        }
         if (EXCEPTIONS.containsKey(key)) {
             return true;
         }
@@ -154,5 +185,85 @@ class PeriodWordsGuardTest {
         assertTrue(!exempt("era.league-1890-something.title"));
         assertTrue(exempt("newcareer_bg_agent"));
         assertTrue(!exempt("squad_col_fan"));
+    }
+
+    // ------------------------------------------------------------------------- TAC65-11: the tactics book by era
+
+    /** Words of the 1888 book a 1965 tactics screen must not show (case-insensitive whole words). */
+    public static final List<Pattern> OLD_ONLY = List.of(word("prowlers?"), word("rush(es)?"), word("backing up"),
+            word("feeder"), word("Preston"), word("Blackburn Olympic"), word("rule of the day"),
+            word("combination"), word("half-backs?"), word("wing forwards?"), word("charg(e|es|ing)"),
+            word("independent"), word("hustle"));
+
+    /** Words of the 1965 book an 1888 tactics screen must not show. */
+    public static final List<Pattern> MODERN_ONLY = List.of(word("midfield(ers?)?"), word("strikers?"),
+            word("overlap(s|ping)?"), word("sweepers?"), word("catenaccio"), word("wingers?"), word("zone marking"),
+            word("man-to-man"), word("4-2-4"), word("4-3-3"), word("4-4-2"), word("byline"), word("the box"),
+            word("back four"));
+
+    /** The English (UK) base bundle with its fragments over it (the game's lookup order). */
+    private static Properties englishUk() throws IOException {
+        Properties all = new Properties();
+        for (Path file : files("en_uk")) {
+            try (Reader in = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
+                all.load(in);
+            }
+        }
+        return all;
+    }
+
+    /** The shown keys of the plain tactics book of {@code season} whose text carries a {@code banned} word. */
+    static List<String> offences(int season, List<Pattern> banned) throws IOException {
+        Properties en = englishUk();
+        List<String> found = new ArrayList<>();
+        for (String key : TacticWords.shownKeys(TacticCatalogue.loadDefault(), season, null,
+                k -> en.getProperty(k) != null)) {
+            String value = en.getProperty(key);
+            if (value == null) {
+                found.add(key + " (missing)");
+                continue;
+            }
+            for (Pattern p : banned) {
+                Matcher m = p.matcher(value);
+                if (m.find()) {
+                    found.add(key + " (\"" + m.group(1) + "\")");
+                }
+            }
+        }
+        return found;
+    }
+
+    @Test
+    void the1965TacticsBookShowsNoWordOf1888() throws IOException {
+        List<String> found = offences(1965, OLD_ONLY);
+        assertTrue(found.isEmpty(), "1888-only words on the 1965 tactics screen (add a _modern variant): " + found);
+    }
+
+    @Test
+    void the1888TacticsBookShowsNoWordOf1965() throws IOException {
+        List<String> found = offences(1888, MODERN_ONLY);
+        assertTrue(found.isEmpty(), "1965-only words on the 1888 tactics screen: " + found);
+    }
+
+    @Test
+    void the1888BookKeepsItsWordsAndThe1965BookHasItsOwn() throws IOException {
+        Properties en = englishUk();
+        java.util.function.Predicate<String> has = k -> en.getProperty(k) != null;
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        List<String> old = TacticWords.shownKeys(catalogue, 1888, null, has);
+        for (String key : old) {
+            assertTrue(!key.endsWith(TacticWords.MODERN), "1888 words unchanged: " + key);
+        }
+        assertTrue(!old.contains("tac_set_fullbacks"), "no full-backs' setting in 1888");
+        List<String> modern = TacticWords.shownKeys(catalogue, 1965, null, has);
+        assertTrue(modern.contains("tac_set_winghalves_modern"), "the wing halves read Midfield in 1965");
+        assertTrue(modern.contains("tac_set_fullbacks"), "the full-backs' setting is shown in 1965");
+        // every setting reads in 1965 words: its own variant, or a base label free of 1888 words
+        for (TacticCatalogue.Setting s : catalogue.settings()) {
+            String key = TacticWords.key(s.labelKey(), true, has);
+            for (Pattern p : OLD_ONLY) {
+                assertTrue(!p.matcher(en.getProperty(key)).find(), key);
+            }
+        }
     }
 }

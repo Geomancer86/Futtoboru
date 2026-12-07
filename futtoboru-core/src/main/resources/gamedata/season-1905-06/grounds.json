@@ -17,7 +17,18 @@
       "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
     ],
     "notes": "R-82: after the 1900 Bedminster merger City played some games there in 1900-01 but stayed at St John's Lane until 1904. Early capacity, first match and lease not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "ayresome-park",
@@ -31,7 +42,18 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
     "notes": "R-80: built in time for the 1903-04 season (no day or first match given). Owned by the club (infobox). Capacity, cost, rent and early stands not on the page (the 26,667 given there is undated). Record 53,802 (1949) is later. Coordinates 54.5642, -1.2469. R-179: venue of 3 matches of the 1966 World Cup: Soviet Union 3-0 North Korea (12 July, 23,006); Chile 1-1 North Korea (15 July, 13,792); North Korea 1-0 Italy (19 July, 17,829). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "barrow-ground",
@@ -60,7 +82,18 @@
       "https://en.wikipedia.org/wiki/Bloomfield_Road"
     ],
     "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "blundell-park",
@@ -71,7 +104,18 @@
       "https://en.wikipedia.org/wiki/Blundell_Park"
     ],
     "notes": "R-82: original capacity not given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "brentford-ground",
@@ -110,7 +154,18 @@
       "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final"
     ],
     "notes": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity. | R-77: hosted no final; Falkirk's 1913 Scottish Cup win was at Celtic Park (see press-1913-scottish-cup-final-falkirk-raith-rovers). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 30500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "broomfield-park",
@@ -120,7 +175,18 @@
       "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
     ],
     "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "crewe-alexandra-ground",
@@ -150,7 +216,18 @@
       "https://en.wikipedia.org/wiki/Edgeley_Park"
     ],
     "notes": "R-86: opened 1891 for Stockport RFC; Stockport County's first game there was a 1-1 draw with Gainsborough Trinity (1902). No capacity or rent for 1902-10 on the page (the current capacity is about 10,900); record attendance 27,833 (FA Cup, Liverpool, 1950). Ownership in 1905-07 not stated; recorded as not club-owned. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "elland-road",
@@ -164,7 +241,18 @@
       "https://en.wikipedia.org/wiki/Leeds_United_F.C."
     ],
     "notes": "R-80: first football match a neutral West Yorkshire Cup final 23 April 1898 (Hunslet 1-0 Harrogate). Leeds City formed August 1904; lease signed 13 October 1904 at 75 pounds a year (landlord not named); option to buy 5,000 pounds (March 1905), cut to 4,500 pounds in November 1905. 1905: covered west stand seating 5,000 (1,050 pounds); 1906: 4,000-seat grandstand (3,000 pounds) unveiled by Lord Mayor Joseph Hepworth before Chelsea 17 November 1906. Over 22,500 for a Bradford City derby on 30 December (gate 487 pounds; the year is not explicit on the page, probably 1905). Total capacity not given. Coordinates 53.7778, -1.5722. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "fulham-ground",
@@ -236,7 +324,18 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
     "notes": "R-80: opened 2 September 1899, Wednesday 5-1 Chesterfield (Lord Mayor William Clegg kicked off; Herbert Munday scored first). Bought for 5,000 pounds plus costs (no rent). A 2,000 stand moved from Olive Grove plus a new 3,000 stand for 1900; West covered terrace about 3,000; new South Stand 1913-15 (5,600 seats, in use 1 October 1913); Spion Kop 1914. 1899-1900 average gate 6,800. Pre-1914 record 43,000 at an FA Cup second-round replay on 4 February 1914 (a retaining wall collapsed, 70 injured; opponent not named on the page). No total capacity given. Coordinates 53.4114, -1.5006 (current). R-179: venue of 4 matches of the 1966 World Cup: West Germany 5-0 Switzerland (12 July, 36,127); Spain 2-1 Switzerland (15 July, 32,028); Argentina 2-0 Switzerland (19 July, 32,127); West Germany 4-0 Uruguay (23 July, 40,007). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "pittodrie",
@@ -248,7 +347,18 @@
     ],
     "notes": "R-66: opening date and capacity not given on the page. | R-77: first match 2 September 1899, a 7-1 win over Dumbarton, on land leased from Mr Knight Erskine of Pittodrie (a former police-horse dung hill, cleared); the merged Aberdeen's first game there 15 August 1903 (about 8,000); bought outright with the final payment on 1 December 1920. Opened 1899. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1899,
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 24000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "plymouth-argyle-ground",
@@ -296,7 +406,18 @@
       "https://en.wikipedia.org/wiki/Chesterfield_F.C."
     ],
     "notes": "R-69: the club owned the ground per the page; 8,504 is the late capacity and not an 1899 figure (record 30,561 v Tottenham, Feb 1938); the pitch sloped from north to south and the club removed a hill in the north-west corner and enlarged the grandstand (about 800) around the move into the League. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stamford-bridge",
@@ -309,7 +430,18 @@
       "https://en.wikipedia.org/wiki/Chelsea_F.C."
     ],
     "notes": "R-80: opened 28 April 1877 as an athletics ground. Archibald Leitch was hired to rebuild it; original plan about 100,000, the second-largest ground in England after Crystal Palace (not staged as capacity). One 5,000-seat stand on the east side, open terracing elsewhere; after 1904-05 the East Stand had a gabled corrugated-iron roof, about 6,000 seats and a terraced enclosure. Earliest dated Chelsea match on the page September 1905 (v West Bromwich Albion). Hosted England Amateurs 9-1 Netherlands 11 December 1909 and England 1-0 Scotland 5 April 1913. Rent and price not given; Chelsea were tenants of the Mears brothers. No pre-1914 record attendance on the page. Coordinates 51.4817, -0.1911. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 34500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "staple-hill-ground",
@@ -341,7 +473,17 @@
       "https://en.wikipedia.org/wiki/The_Hawthorns",
       "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
     ],
-    "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639."
+    "notes": "R-80: opened 3 September 1900, Albion 1-1 Derby County before 20,104 (Steve Bloomer scored the first goal, Chippy Simmons equalised). Lease signed 14 May 1900 with an option to buy within 14 years; freehold bought June 1913 (rent not stated). Capacity about 35,500 at opening. Record crowd before 1914 given as 48,057 v Aston Villa on 4 October 1913 (the page's record list dates the Derby and Villa matches to 1901, conflicting with its text: uncertain). Coordinates 52.5092, -1.9639.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 50000,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Hawthorns"
+        ]
+      }
+    ]
   },
   {
     "id": "tunbridge-wells-rangers-ground",
@@ -362,7 +504,18 @@
       "https://en.wikipedia.org/wiki/Bradford_City_A.F.C."
     ],
     "notes": "R-75: first association football match at Valley Parade 6 April 1903; Bradford City's first home League match 5 September 1903 v Gainsborough Trinity, 11,000. Archibald Leitch redevelopment only from 1908. No 1903 capacity, rent or landlord figure in the pages read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "vfb-leipzig-ground",

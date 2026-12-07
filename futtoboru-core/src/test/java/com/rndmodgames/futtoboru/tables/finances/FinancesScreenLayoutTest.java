@@ -201,6 +201,36 @@ class FinancesScreenLayoutTest extends BaseTest {
         return i;
     }
 
+    /** GATE65-01: a season with levy and visitors' shares shows one gate-rules line; a plain 1888 gate shows none. */
+    @Test
+    void theGateRulesLineShowsOnlyWhenARuleRan() {
+        Club club = world.club(0);
+        Stage stage = stage();
+        try {
+            assertTrue(screen(stage, SIZES[0]).findActor("finance-gate-rules-line") == null, "no rule, no line");
+        } finally {
+            stage.dispose();
+        }
+        com.rndmodgames.futtoboru.data.MatchIncome home = income(11L, com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "100");
+        home.setLeagueLevy(new BigDecimal("4"));
+        home.setVisitorsShare(new BigDecimal("-19.2"));
+        club.getMatchIncomes().add(home);
+        for (float[] size : SIZES) {
+            stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Label line = screen.findActor("finance-gate-rules-line");
+                assertNotNull(line, where + ": the gate-rules line");
+                assertTrue(line.getText().toString().contains("Gate rules"), where + ": " + line.getText());
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     /** FIX-INCOME (playtest 4 Dec, bug 6): tickets sold ahead for the next home match get their own row; rows add up. */
     @Test
     void theMatchDayRowsAddUpToTheTotal() {
@@ -222,6 +252,30 @@ class FinancesScreenLayoutTest extends BaseTest {
                     "no empty other row");
         } finally {
             stage.dispose();
+        }
+    }
+
+    /** CONT-14: a continental cup's gates have their own line, by the cup's name, out of the domestic cup row. */
+    @Test
+    void aContinentalCupHasItsOwnIncomeLineByName() {
+        Club club = world.club(0);
+        club.getMatchIncomes().add(income(1L, com.rndmodgames.futtoboru.data.Match.CUP_MATCH,
+                LocalDateTime.of(1888, 9, 8, 15, 0), "40"));
+        com.rndmodgames.futtoboru.data.MatchIncome ec = income(2L, com.rndmodgames.futtoboru.data.Match.CUP_MATCH,
+                LocalDateTime.of(1888, 9, 22, 15, 0), "95");
+        ec.setCompetitionName("European Champion Clubs' Cup");
+        club.getMatchIncomes().add(ec);
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertEquals(List.of("European Champion Clubs' Cup"), screen.continentalNames(club), where);
+                assertTrue(text(screen).contains("European Champion Clubs' Cup"), where + ": the line names the cup");
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
         }
     }
 

@@ -17,7 +17,8 @@ import com.badlogic.gdx.utils.JsonValue;
  * competition in every pack (a later pack's file of the same id replaces it). History only: each edition may hold its
  * final (winner, runner-up, score, venue); no entries, no fixtures yet. CONT-03: {@link #organiser} resolves the
  * organising body (a confederation such as UEFA or CONMEBOL) through the era bodies. Schema checked by
- * {@code tools/data/validate.py}; nothing in gameplay reads it yet.
+ * {@code tools/data/validate.py}. CONT-09: a playable competition's calendar and tie blocks build its editions
+ * ({@code engine/cup/ContinentalCups}).
  */
 public final class ContinentalCompetitions {
 
@@ -26,8 +27,30 @@ public final class ContinentalCompetitions {
             String city) {
     }
 
-    /** One edition, keyed by the competition's own season ({@code 1965-66} for UEFA, {@code 1966} for CONMEBOL). */
-    public record Edition(String season, Final fin, String confidence, List<String> sources) {
+    /**
+     * CONT-11: one staged entrant of an edition ({@code entries[]}): a club named as printed (or by data id), its
+     * country (the slot it fills), and its strength for the background tie model (null: the field's default).
+     */
+    public record Entrant(String club, String country, Double rating) {
+    }
+
+    /**
+     * One edition, keyed by the competition's own season ({@code 1965-66} for UEFA, {@code 1966} for CONMEBOL).
+     * CONT-11: {@code entries} the staged entrants beyond the qualification graph's (empty: none staged).
+     */
+    public record Edition(String season, Final fin, String confidence, List<String> sources, List<Entrant> entries) {
+    }
+
+    /** CONT-11: one country's place in a field, with the strength (Elo-style points) of its placeholder entrant. */
+    public record Slot(String country, double rating) {
+    }
+
+    /**
+     * CONT-11 (placeholder, D30): the field of the editions from {@code from} on: one entrant per country slot that
+     * neither the qualification graph nor the edition's staged {@code entries} fill, named by {@code placeholderName}
+     * ({@code {0}} the country's name); {@code rating} the strength of an entrant with none of its own.
+     */
+    public record Field(String from, List<Slot> slots, String placeholderName, double rating, String confidence) {
     }
 
     /** CONT-08: one round's reserved weeks: each month-day names the week of one leg (or match day) of the round. */
@@ -45,11 +68,29 @@ public final class ContinentalCompetitions {
     /**
      * One competition. Scope is one of {@code continents}, {@code countries} (ids) or {@code holdersOf} (competition
      * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
-     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}.
+     * editions are keyed (split {@code 1965-66} or calendar {@code 1966}), see {@link ContinentalSeasonKeys}. CONT-09:
+     * {@code ties} the dated tie blocks ({@code TieRules} shape: legs, aggregate, away goals, play-off, coin), or null.
+     * CONT-12: {@code rules} the dated match-rule blocks ({@code from} a season key, {@code set} era parameter values
+     * that hold in this competition whatever the clubs' countries allow, e.g. no substitutes in UEFA cups 1965-66);
+     * empty when none ({@code engine/era/CompetitionRules}).
+     * CONT-14: {@code gate} the gate rule (organiser's {@code levy}, {@code neutral} split), or null
+     * ({@code engine/cup/ContinentalGate}).
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
-            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar) {
+            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
+            JsonValue ties, List<Field> fields, List<RuleBlock> rules, JsonValue gate) {
+
+        /** CONT-11: the field block of the edition starting in {@code startYear} (the latest one from before), or null. */
+        public Field field(int startYear) {
+            Field out = null;
+            for (Field f : fields) {
+                if (ContinentalSeasonKeys.startYear(f.from()) <= startYear) {
+                    out = f;
+                }
+            }
+            return out;
+        }
 
         /** The edition of {@code season}, or null. */
         public Edition edition(String season) {
@@ -60,6 +101,13 @@ public final class ContinentalCompetitions {
             }
             return null;
         }
+    }
+
+    /**
+     * CONT-12: one dated rule block: from season {@code from} (the competition's own key) the era parameters of
+     * {@code set} hold in the competition's matches (numbers as Double, words as String, true/false as Boolean).
+     */
+    public record RuleBlock(String from, int fromStart, Map<String, Object> set, String confidence) {
     }
 
     public static final ContinentalCompetitions EMPTY = new ContinentalCompetitions(Map.of());
@@ -111,14 +159,61 @@ public final class ContinentalCompetitions {
                             f.getString("score"), f.getBoolean("extraTime", false), f.getString("venue", null),
                             f.getString("city", null));
             editions.add(new Edition(e.getString("season"), fin, e.getString("confidence", null),
-                    strings(e.get("sources"))));
+                    strings(e.get("sources")), entrants(e.get("entries"))));
         }
         return new Competition(id, v.getString("name"), v.getString("organiser"),
                 strings(scope == null ? null : scope.get("continents")),
                 strings(scope == null ? null : scope.get("countries")),
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
-                Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")));
+                Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
+                v.get("ties"), fields(v.get("field")), rules(v.get("rules")), v.get("gate"));
+    }
+
+    /** CONT-11: an edition's staged entrants: each a club name (string) or {@code {club, country, rating}}. */
+    private static List<Entrant> entrants(JsonValue list) {
+        List<Entrant> out = new ArrayList<>();
+        for (JsonValue x = list == null ? null : list.child; x != null; x = x.next) {
+            if (x.isString()) {
+                out.add(new Entrant(x.asString(), null, null));
+            } else if (x.has("club")) {
+                out.add(new Entrant(x.getString("club"), x.getString("country", null),
+                        x.has("rating") ? (double) x.getFloat("rating") : null));
+            }
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** CONT-11: the {@code field} blocks, in file order (empty when the file has none). */
+    private static List<Field> fields(JsonValue list) {
+        List<Field> out = new ArrayList<>();
+        for (JsonValue f = list == null ? null : list.child; f != null; f = f.next) {
+            List<Slot> slots = new ArrayList<>();
+            JsonValue ss = f.get("slots");
+            for (JsonValue x = ss == null ? null : ss.child; x != null; x = x.next) {
+                slots.add(new Slot(x.getString("country"), x.getFloat("rating", f.getFloat("rating", 1500f))));
+            }
+            out.add(new Field(f.getString("from"), Collections.unmodifiableList(slots),
+                    f.getString("placeholderName", "{0}"), f.getFloat("rating", 1500f), f.getString("confidence", null)));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** CONT-12: the {@code rules} blocks in file order (empty when the file has none). */
+    private static List<RuleBlock> rules(JsonValue list) {
+        List<RuleBlock> out = new ArrayList<>();
+        for (JsonValue b = list == null ? null : list.child; b != null; b = b.next) {
+            Map<String, Object> set = new LinkedHashMap<>();
+            JsonValue s = b.get("set");
+            for (JsonValue p = s == null ? null : s.child; p != null; p = p.next) {
+                set.put(p.name, p.isNumber() ? (Object) p.asDouble() : p.isBoolean() ? (Object) p.asBoolean()
+                        : p.asString());
+            }
+            String from = b.getString("from");
+            out.add(new RuleBlock(from, ContinentalSeasonKeys.startYear(from), Collections.unmodifiableMap(set),
+                    b.getString("confidence", null)));
+        }
+        return Collections.unmodifiableList(out);
     }
 
     /** CONT-08: the {@code calendar} block, or null when the file has none. */

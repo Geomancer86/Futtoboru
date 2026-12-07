@@ -49,7 +49,8 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  * <li>MD-02h, for the team stats of a match nobody watched ({@link StatsDetector}) [full, no reporter's line]: PASS,
  *     CHARGE (fair, forbidden, ball won), CORNER, FREE_KICK and BALL_CONTROL;</li>
  * <li>ECS-PEN-TAKER: PENALTY once a penalty kick (from 1891) is settled: scored, saved by the keeper, or missed (out,
- *     the woodwork and back, any other touch first) [key].</li>
+ *     the woodwork and back, any other touch first) [key]; PEN-WHISTLE: PENALTY_AWARDED on the tick the penalty is
+ *     given, appealed or the referee's own call [full].</li>
  * </ul>
  */
 public final class MatchEventDetector {
@@ -328,6 +329,11 @@ public final class MatchEventDetector {
                             : r.type == LawRecord.CARRYING ? MatchEvent.FOUL_CARRYING : r.foulKind;
                     log.add(now, MatchEventType.FOUL, team(r.offender), ref(r.offender), ref(r.victim), r.x, r.y,
                             votes(r, kind));
+                }
+                // PEN-WHISTLE: the award itself, appealed or the referee's own call, on the tick it is given
+                if (r.given && r.restartType == RestartType.PENALTY_KICK.ordinal()) {
+                    log.add(now, MatchEventType.PENALTY_AWARDED, r.restartTeam, ref(r.offender), ref(r.victim), r.x,
+                            r.y, r.type);
                 }
                 break;
             case LawRecord.SENDING_OFF:

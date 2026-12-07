@@ -71,6 +71,45 @@ public final class StartingTerms {
         return ContractTerms.wageBill(club, false);
     }
 
+    /** START65-09: the weeks a year a squad's {@code wageBill} is paid over (a 1965 professional is paid all year) */
+    public static final int BILL_WEEKS = 52;
+
+    /**
+     * START65-09: a squad whose data names its yearly wage bill (the 1965-66 pack, ECO-11) starts on that bill, not on
+     * its ground's means: reserves beyond the band's squad size go on amateur terms, then every professional's wage and
+     * summer pay are scaled by the one share that brings the week's bill to {@code yearlyBill / }{@link #BILL_WEEKS}
+     * (up or down; never below {@link #MIN_WAGE_SHILLINGS}). Draw-free; the player's club and the AI's alike (D31).
+     *
+     * @return the club's playing-season wage bill afterwards (its money a week)
+     */
+    public static BigDecimal fitToBill(Club club, ContractBand band, BigDecimal yearlyBill) {
+        if (club == null || band == null) {
+            return BigDecimal.ZERO;
+        }
+        reservesOnExpenses(club, band);
+        if (yearlyBill == null || yearlyBill.signum() <= 0) {
+            return ContractTerms.wageBill(club, false);
+        }
+        BigDecimal pros = BigDecimal.ZERO;
+        for (PlayerContract c : club.getPlayerContracts()) {
+            if (c != null && !c.isAmateur() && c.getWeeklyWage() != null) {
+                pros = pros.add(c.getWeeklyWage());
+            }
+        }
+        if (pros.signum() > 0) {
+            double share = yearlyBill.doubleValue() / BILL_WEEKS / pros.doubleValue();
+            for (PlayerContract c : club.getPlayerContracts()) {
+                if (c == null || c.isAmateur() || c.getWeeklyWage() == null || c.getWeeklyWage().signum() <= 0) {
+                    continue;
+                }
+                BigDecimal wage = cutWage(c.getWeeklyWage(), share);
+                c.setWeeklyWage(wage);
+                c.setSummerWage(cutSummer(c.getSummerWage(), share, wage));
+            }
+        }
+        return ContractTerms.wageBill(club, false);
+    }
+
     /**
      * FIX-AIDEBT2 (D31): {@link #weeklyMeans(int, ClubEconomy, int)} on the gate the club counts, not the gate paid:
      * the share its ground and gatemen lose at a mean crowd ({@code GateLeakage.expectedShare}, GRD-02) is taken off
@@ -164,12 +203,21 @@ public final class StartingTerms {
         }
         int season = ContractCalendar.seasonOf(g.getGameDate().toLocalDate());
         for (Club club : g.getAllClubs()) {
+            if (club != null && packBill(club)) {
+                continue; // START65-09: the squad's own wage bill stands (fitToBill), the pack is its source
+            }
             BigDecimal means = club != null && club.getPlayerContracts() != null ? meansOf(g, club, season) : null;
             if (means != null) {
                 means = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, means); // ECO-11: its money
                 cutToMeans(club, means);
             }
         }
+    }
+
+    /** START65-09: true when the start season's squad of the club names its own yearly wage bill */
+    static boolean packBill(Club club) {
+        DatabaseLoader.SquadPosts posts = DatabaseLoader.getInstance().getSquadPosts(club.getDataId());
+        return posts != null && posts.wageBill() != null && posts.wageBill().signum() > 0;
     }
 
     /** Every professional's wage and summer pay times the share that brings their bill within {@code means}. */
@@ -278,8 +326,8 @@ public final class StartingTerms {
         if (homeGames <= 0) {
             return null;
         }
-        ClubEconomy economy = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(season),
-                ContractManager.standingOf(g, club, season));
+        ClubEconomy economy = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.ofSeason(club, season,
+                ContractManager.standingOf(g, club, season)); // POL-02: the dated rows of the club's own calendar
         return weeklyMeans(club, (int) Math.round(club.getStadium().getCapacity() * crowd), economy, homeGames);
     }
 }

@@ -550,6 +550,21 @@ public final class InstantSubstitutes {
     public static final int BEHIND_SPAN = 10;
     public static final int PROTECT_SPAN = 5;
 
+    /**
+     * TAC65-10 placeholder (D30, ERA_RULES 6.4 "a booked-in-the-notebook man after 60'"): the chance the referee took a
+     * man's name in a side's first half, read by the instant result under ANY only (on the side's
+     * {@code "booked:home"} / {@code "booked:away"} stream, forked only then).
+     */
+    public static final double BOOKED_CHANCE = 0.3;
+    /** TAC65-10 placeholder (D30): the booked man is taken off in {@code [BOOKED_FROM, BOOKED_FROM + BOOKED_SPAN)}. */
+    public static final int BOOKED_FROM = 60;
+    public static final int BOOKED_SPAN = 21;
+    /**
+     * TAC65-10 placeholder (D30): in the ECS match the referee takes a man's name at this many fouls given against him
+     * (read from the match's event log; no draw).
+     */
+    public static final int NAME_TAKEN_FOULS = 3;
+
     /** SUB-07 (6.4 ANY): what a side's trainer means to do with the substitute, from the score at the change of ends. */
     public enum Plan {
         /** behind: an extra forward for a back or half-back after 65' */
@@ -616,14 +631,28 @@ public final class InstantSubstitutes {
             return subs;
         }
         String stream = "tactic-sub:" + (home ? "home" : "away");
+        // TAC65-10: under ANY, the man whose name was taken in the first half (the AI's change, not an order's)
+        RandomSource booked = order == null ? random.fork("booked:" + (home ? "home" : "away")) : null;
         return tactical(rule, sheet, home ? fixture.home() : fixture.away(),
                 home ? fixture.homeInjuries() : fixture.awayInjuries(), subs, lead, order, quota(fixture, home),
-                () -> random.fork(stream));
+                () -> random.fork(stream), booked);
     }
 
     /** SUB-07: {@link #tactical(MatchFixture, boolean, List, int, Order, RandomSource)} for a rule, sheet and club. */
     public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
             List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream) {
+        return tactical(rule, sheet, club, injuries, subs, lead, order, quota, stream, null);
+    }
+
+    /**
+     * TAC65-10: as {@link #tactical(Rule, TeamSheet, Club, List, List, int, Order, Quota, Supplier)}; with no order,
+     * {@code booked} (null: none, the advice's reading) says whether the referee took a man's name in the first half
+     * ({@link #nameTaken}): that man comes off before the trainer's own plan, in
+     * {@code [BOOKED_FROM, BOOKED_FROM + BOOKED_SPAN)}, for a bench man of his line.
+     */
+    public static List<Substitution> tactical(Rule rule, TeamSheet sheet, Club club, List<MatchInjury> injuries,
+            List<Substitution> subs, int lead, Order order, Quota quota, Supplier<RandomSource> stream,
+            RandomSource booked) {
         List<Substitution> made = subs != null ? subs : List.of();
         if (rule == null || rule.reason() != SubstituteReason.ANY || sheet == null || club == null
                 || made.size() >= rule.max() || (order != null && order.keep())) {
@@ -655,8 +684,15 @@ public final class InstantSubstitutes {
             }
         }
         List<MatchInjury> hurt = injuries != null ? injuries : List.of();
-        Substitution change = order != null ? ordered(sheet, squad, bench, off, made, order, held, q, club)
-                : planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+        Substitution change;
+        if (order != null) {
+            change = ordered(sheet, squad, bench, off, made, order, held, q, club);
+        } else {
+            change = booked != null ? booked(sheet, squad, bench, off, made, hurt, held, q, club, booked) : null;
+            if (change == null) {
+                change = planned(sheet, squad, bench, off, hurt, Plan.of(lead), held, q, club, stream);
+            }
+        }
         if (change == null) {
             return made;
         }
@@ -725,6 +761,45 @@ public final class InstantSubstitutes {
             return null;
         }
         int minute = from + stream.get().nextInt(span);
+        return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
+    }
+
+    /**
+     * TAC65-10 (6.4 ANY, placeholders D30): the player id of the outfield man on the field at the change of ends whose
+     * name the referee took in the first half, null when he took nobody's: one draw against {@link #BOOKED_CHANCE},
+     * then one among the fit outfield men of the sheet still on (not off, not hurt). Draws only on {@code rng}.
+     */
+    public static Long nameTaken(TeamSheet sheet, Map<Long, Player> squad, List<Long> off, List<Substitution> made,
+            List<MatchInjury> hurt, RandomSource rng) {
+        if (rng.nextDouble() >= BOOKED_CHANCE) {
+            return null;
+        }
+        List<Long> men = new ArrayList<>();
+        for (int s = 1; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            Player p = id != null ? squad.get(id) : null;
+            if (p != null && !off.contains(id) && !isHurt(p, hurt) && onFieldAtHalf(sheet, made, id)) {
+                men.add(id);
+            }
+        }
+        return men.isEmpty() ? null : men.get(rng.nextInt(men.size()));
+    }
+
+    /** TAC65-10: the booked man's change ({@link #nameTaken}), a bench man of his line, else null. */
+    private static Substitution booked(TeamSheet sheet, Map<Long, Player> squad, List<Player> bench, List<Long> off,
+            List<Substitution> made, List<MatchInjury> hurt, int held, Quota q, Club club, RandomSource rng) {
+        Long id = nameTaken(sheet, squad, off, made, hurt, rng);
+        if (id == null) {
+            return null;
+        }
+        Player man = squad.get(id);
+        Position at = sheet.position(sheet.slotOf(id));
+        Position.Line line = at != null ? at.getLine() : Position.Line.HALF;
+        Player on = pickLine(allowed(bench, man, held, q), line);
+        if (on == null) {
+            return null;
+        }
+        int minute = BOOKED_FROM + rng.nextInt(BOOKED_SPAN);
         return new Substitution(club.getId(), minute, man.getId(), on.getId(), Substitution.Reason.TACTICAL);
     }
 

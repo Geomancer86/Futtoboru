@@ -56,7 +56,7 @@ the order is pinned in [day_order.txt](../futtoboru-core/src/test/resources/day_
 1. `startDay` (today): `settleInterval` (a match left at the half), `deliverScheduledMessages(today)`; stop if a
    mandatory draw letter is unread; `matches.simulate` collects the day's matches (the instant engine plays them here).
 2. inishDay: matches.apply (MatchResultRecorder), then date + 1 and, on the new date: era meetings (W-05, Living History only), era delegate (W-13: the club delegate's letter before a meeting), era penalty vote (VOTE-91: the spring 1891 penalty-kick letter and its April/June result), era expansion (ELECT-92: the 1892 expansion campaign letters and AI canvass), era announce, era levy (RULE-91: a League levy on its day), injuries, influenza (FLU-01), call-ups (internationals.callups, CALL-UP),
-   scripts, authority schedule, postponements (POST-01: frost/flood), Alliance founding (ALL-01b), league founding (SCO-1890), club arrivals (CLUB-ARRIVALS: a later pack's club on its founding day), detail pending (LD-11: a background league's detail change on its opening day), committee, preseason, redenominations (ECO-09: new franc, cruzeiro novo, peso ley), job openings, month reset (1st), member dues and board loans (1st, ECO-15), loans (TRF-07: returns at the season's end, AI loans on Mondays), contracts, recruitment,
+   scripts, authority schedule, continental cups (CONT-09: a UEFA cup edition at its season start), postponements (POST-01: frost/flood), Alliance founding (ALL-01b), league founding (SCO-1890), club arrivals (CLUB-ARRIVALS: a later pack's club on its founding day), detail pending (LD-11: a background league's detail change on its opening day), committee, preseason, redenominations (ECO-09: new franc, cruzeiro novo, peso ley), job openings, month reset (1st), member dues and board loans (1st, ECO-15), loans (TRF-07: returns at the season's end, AI loans on Mondays), contracts, recruitment,
    candidate sources, signings, opponent watches (`matchday.watch`, OPP-WATCH), training, trainer hiring, spirits, words (+ `words.ai`), `motions.ai`, `motions.tabled` (DEPTH-PRESS), `press.ai`, `press.letters` (DEPTH-PRESS), discipline,
    unrest, supporters' petitions (DEL-01a), `deliverScheduledMessages(newDate)`, weekly paper, reply marks, inbox delegation (DELEG-01/DEL-01a), inbox trust (DEL-01d: delegated answers judged by their outcome), inbox budget (NP-03: weekly cap + digest, quiet week).
 3. Daily attributes, weekly snapshots, weekly expenses; `friendlies.ai`, `reserves.friendlies.ai` (XI2-FR), `gate.ai`; per club `CompetitionScheduler`
@@ -81,7 +81,7 @@ WORKSTATION's lane: design in [design/MATCH_ENGINE_ECS.md](design/MATCH_ENGINE_E
   Dates and numbers through `GameFormat`.
 
 ## Saves
-`system/save/SaveCodec.encode/decode` (JSON, `SAVE_VERSION = 5`; v5 = SAVE-RED: only a v4-or-older save gets the E06-FLIP engine switch on load). Format change: raise `SAVE_VERSION`, add the step in
+`system/save/SaveCodec.encode/decode` (JSON, `SAVE_VERSION = 12`, each version listed on the constant; v12 = RG-4 regen profile pool). Format change: raise `SAVE_VERSION`, add the step in
 `SaveMigrations.migrate`, keep old saves in `src/test/resources/saves/` loading. A new optional field needs no bump.
 `Autosave` (1st of the month, season rollover), `SaveSlots`. v0.4 saves (no version) are not loaded (D15).
 

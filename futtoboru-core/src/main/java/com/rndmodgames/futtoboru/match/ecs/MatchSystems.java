@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.PostPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.StandsPass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
+import com.rndmodgames.futtoboru.match.ecs.view.SoundCuePass;
 import com.rndmodgames.futtoboru.match.ecs.view.VfxEventPass;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
@@ -156,6 +157,7 @@ public final class MatchSystems {
         InterpolationPass interpolation = world.addDrawPass(new InterpolationPass(world, poses).mapInto(frame));
         world.addDrawPass(new CameraPass(frame, interpolation));
         world.addDrawPass(new VfxEventPass(frame, interpolation));
+        world.addDrawPass(new SoundCuePass(frame)); // SND-04a: output only
         world.addDrawPass(new SkylinePass(frame));
         world.addDrawPass(new PitchPass(frame));
         world.addDrawPass(new MarksPass(frame, interpolation));

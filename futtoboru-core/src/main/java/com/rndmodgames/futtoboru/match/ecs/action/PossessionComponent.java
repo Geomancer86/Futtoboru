@@ -39,6 +39,12 @@ public final class PossessionComponent implements Component, HashedComponent {
     /** Times a keeper reached the carrying limit and had to let the ball go (for the laws, E-16). */
     public int carryLimitReleases;
 
+    /**
+     * TAC65-06: through balls played by each side (team ordinal), counted at the kick. A stat for tests and reports:
+     * not hashed, never read by play, so it changes no match.
+     */
+    public final int[] throughBalls = new int[2];
+
     public void touch(int index, int team, ActionIntent intent, long tick) {
         if (index != lastTouchIndex) {
             prevTouchIndex = lastTouchIndex;

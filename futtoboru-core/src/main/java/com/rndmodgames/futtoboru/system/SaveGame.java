@@ -195,6 +195,12 @@ public class SaveGame implements Serializable {
     private IdAllocator idAllocator = new IdAllocator(IdAllocator.GAME_START);
 
     /**
+     * POL-03: ids of inbox letters, from IdAllocator.LETTER_START, saved with the game (an older save has none: it
+     * starts there, above every letter it holds, see {@link #reserveLetterIds()})
+     */
+    private IdAllocator letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+
+    /**
      * The save slot's name (P2-5): set when the game is saved or loaded, not saved inside the game itself
      * (it is in the save file's summary)
      */
@@ -346,6 +352,14 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DormantMan> dormantMen = new ArrayList<>();
     /** LD-11: league detail changes asked for in a running game, pending then applied at the rollover (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DetailChange> detailLedger = new ArrayList<>();
+    /**
+     * RG-4 (D75): the regen profile pool, source A (the record, read when the career started) and source B (men who
+     * retired in this career), see {@code engine.regen.RegenProfiles}. Null in a save from before v12: the load builds
+     * it from source A.
+     */
+    private List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles;
+    /** RG-8 (D75): hype claims about young men, raised/grown/faded by {@code engine.regen.Hype} (optional, no bump) */
+    private List<com.rndmodgames.futtoboru.data.HypeClaim> hypeClaims = new ArrayList<>();
 
     /**
      * Proposed Matches
@@ -487,6 +501,42 @@ public class SaveGame implements Serializable {
 
     public void setIdAllocator(IdAllocator idAllocator) {
         this.idAllocator = idAllocator;
+    }
+
+    /** POL-03: @return the allocator for inbox letter ids (never null; its own band, see IdAllocator.LETTER_START) */
+    public IdAllocator getLetterIdAllocator() {
+        if (letterIdAllocator == null) {
+            letterIdAllocator = new IdAllocator(IdAllocator.LETTER_START);
+        }
+        return letterIdAllocator;
+    }
+
+    public void setLetterIdAllocator(IdAllocator letterIdAllocator) {
+        this.letterIdAllocator = letterIdAllocator;
+    }
+
+    /** POL-03: @return a new inbox letter id; never a game id, so letters never move a match's or a man's id */
+    public long nextLetterId() {
+        return getLetterIdAllocator().nextId();
+    }
+
+    /**
+     * POL-03: puts the letter allocator above every letter the game holds (delivered and scheduled). A save from
+     * before POL-03 has no letter allocator and letters numbered by the game allocator; they keep their ids and the
+     * next letter is still unique. Idempotent: a current save is already above its letters.
+     */
+    public void reserveLetterIds() {
+        IdAllocator letters = getLetterIdAllocator();
+        if (letters.peek() < IdAllocator.LETTER_START) {
+            letters.reserveUpTo(IdAllocator.LETTER_START - 1);
+        }
+        for (List<Message> list : List.of(getAllMessages(), getScheduledMessages())) {
+            for (Message m : list) {
+                if (m != null && m.getId() != null) {
+                    letters.reserveUpTo(m.getId());
+                }
+            }
+        }
     }
 
     /**
@@ -641,6 +691,23 @@ public class SaveGame implements Serializable {
             detailUpgrades = new ArrayList<>();
         }
         return detailUpgrades;
+    }
+
+    /** RG-4: the regen profile pool; null until {@code RegenProfiles.ensure} builds it */
+    public List<com.rndmodgames.futtoboru.data.RegenProfile> getRegenProfiles() {
+        return regenProfiles;
+    }
+
+    public void setRegenProfiles(List<com.rndmodgames.futtoboru.data.RegenProfile> regenProfiles) {
+        this.regenProfiles = regenProfiles;
+    }
+
+    /** RG-8: the hype claims (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.HypeClaim> getHypeClaims() {
+        if (hypeClaims == null) {
+            hypeClaims = new ArrayList<>();
+        }
+        return hypeClaims;
     }
 
     /** LD-09: the dormant pool (never null; empty in older saves) */

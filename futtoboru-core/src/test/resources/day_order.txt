@@ -39,6 +39,7 @@ injuries.influenza
 internationals.callups
 scripts
 authority.schedule
+continental.cups
 matches.postpone
 alliance.founding
 leagues.founding
@@ -61,6 +62,7 @@ trainer.hiring
 spirits
 words
 words.ai
+regen.hype
 motions.ai
 motions.tabled
 press.ai

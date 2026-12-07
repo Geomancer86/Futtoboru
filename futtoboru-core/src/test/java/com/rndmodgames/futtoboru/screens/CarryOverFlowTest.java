@@ -211,8 +211,21 @@ class CarryOverFlowTest {
             men.add(man(p));
             assertEquals(club.getId(), p.getPerson().getCurrentClubId(), man(p));
         }
-        // the save's men, no others (a man whose engagement ended at the rollover the committee played to may leave)
-        assertTrue(savedMen.containsAll(men), "only the save's men: " + men);
+        // the save's men, no others (a man whose engagement ended at the rollover the committee played to may leave);
+        // FIX-CARRYOVER: a squad left short at that rollover is filled by the committee (BUG-12, the "Came in" line of
+        // the holiday letter), and those men are the club's too. Never a man of the new season's own squad.
+        Set<String> committeeMen = new TreeSet<>();
+        for (Player p : club.getPlayers()) {
+            if (picker.carried().seasonEndSignings().contains(p.getPerson().getId())) {
+                committeeMen.add(man(p));
+            }
+        }
+        Set<String> strangers = new TreeSet<>(men);
+        strangers.removeAll(savedMen);
+        assertEquals(committeeMen, strangers, "only the save's men and the committee's season-end signings: " + men);
+        assertTrue(picker.carried().releasedToFreeAgents().stream()
+                .noneMatch(id -> club.getPlayers().stream().anyMatch(p -> id.equals(p.getId()))),
+                "no man of the new season's own squad stays");
         assertTrue(men.size() >= 11, "an eleven of the save's men: " + men);
         assertEquals(save.getOwner().getLastname(), game.getOwner().getLastname(), "the save's secretary");
 

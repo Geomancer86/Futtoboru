@@ -1070,6 +1070,32 @@
    ],
    "percentile_world": 0.0,
    "percentile_league": 0.0
+  },
+  {
+   "club": "club-atletico-defensores-unidos",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: ARG65-07b entrant of the staged 1966 Primera D, no 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
+  },
+  {
+   "club": "pilar-1965",
+   "league": "argentine-primera-d",
+   "league_label": "Argentina Primera D",
+   "rating": 1278.8,
+   "games": 0,
+   "method": "placeholder",
+   "sources": [
+    "placeholder: ARG65-07b entrant of the staged 1966 Primera D, no 1965 table row, bottom band of its league (D30)"
+   ],
+   "percentile_world": 8.9,
+   "percentile_league": 30.0
   }
  ]
 }

@@ -155,6 +155,22 @@ public class Club implements Serializable {
     private String bookCurrency;
 
     /**
+     * FIX-ARG-WAGES: the factor a start pack's stated wage bill set the opening contracts by ({@code PackBooks}), kept
+     * so every later band (asking wages, offers, renewals, AI signings) is scaled the same way; and a pack's wage bill
+     * is a year's pay over 52 weeks, so a club with one pays its men the playing wage the year round. Null (no pack
+     * books, every 1888-1893 and England club) changes nothing.
+     */
+    private BigDecimal wageScale;
+
+    public BigDecimal getWageScale() {
+        return wageScale;
+    }
+
+    public void setWageScale(BigDecimal wageScale) {
+        this.wageScale = wageScale;
+    }
+
+    /**
      * MGR-03b (D73, MANAGER_CAREER §5): the highest rung of the role ladder the club has reached ({@code secretary},
      * {@code secretary-manager}, {@code manager}), latched by {@code TopPost.latch}; {@code ClubRoles.rungOf} never
      * reads a lower one once it is set, so a club never steps back. Optional: null until the first latch.

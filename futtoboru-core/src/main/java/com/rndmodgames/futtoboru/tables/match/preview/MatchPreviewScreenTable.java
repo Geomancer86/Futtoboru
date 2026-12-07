@@ -377,6 +377,8 @@ public class MatchPreviewScreenTable extends VisTable {
     }
 
     /** Prefix of the names of the hub's step buttons (the step's enum name follows), for the headless flow test. */
+    /** CONT-12: the line saying the competition's own rules allow no substitute (tests). */
+    public static final String BENCH_RULE_NAME = "preview-bench-rule";
     public static final String HUB_STEP_NAME = "hub-step-";
     /** Prefix of the names of the hub's step state words (the step's enum name follows). */
     public static final String HUB_STATE_NAME = "hub-state-";
@@ -463,6 +465,9 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
         TravelRules rules = TravelRules.of(db != null ? db.getGameData() : null);
+        if (com.rndmodgames.futtoboru.engine.travel.AirTravel.applies(rules, match)) {
+            return; // CONT-13: a flown continental leg is chosen in its travel letter, not by rail plans
+        }
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         int season = day == null ? 1888 : SeasonWindow.yearOf(day, java.time.Month.JULY);
         Travel.Journey journey = Travel.journey(rules, away.getStadium() != null ? away.getStadium().getDataId() : null,
@@ -1373,6 +1378,19 @@ public class MatchPreviewScreenTable extends VisTable {
             column.row();
             column.add(bench).left().colspan(4);
             column.row();
+        } else if (own) {
+            // CONT-12: a competition whose own rules allow no substitute says so where the bench would be
+            String why = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(match, save);
+            if (why != null) {
+                column.add(section("preview_bench_heading")).left().colspan(4);
+                column.row();
+                VisLabel line = new WrapLabel(why);
+                line.setName(BENCH_RULE_NAME);
+                line.setWrap(true);
+                line.setColor(UiTheme.color("text.secondary"));
+                column.add(line).left().growX().colspan(4);
+                column.row();
+            }
         }
         sheets.add(column).top().left().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md"));
     }

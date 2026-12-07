@@ -786,7 +786,10 @@ public final class Signings {
             }
             ClubJudges judges = ClubJudges.of(game, club, root); // SCT-03: its own judges' estimates, not the truth
             Map<Position.Line, Double> weakest = fill ? null : weakestRegulars(club, judges::ability);
-            List<Player> ranked = ranked(game, club, judges::ability, weakest, now);
+            // RG-10 (D31): the talk it has heard about a man, read through its own judges, lifts its interest in him
+            List<Player> ranked = ranked(game, club,
+                    com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, club, judges::ability, root),
+                    weakest, now);
             if (ranked.isEmpty()) {
                 // AIP-02: nobody worth an offer: the trainer goes to see a man of the list, else an advert for one
                 if (inCredit(club) && (fill || !scout(game, club, judges, now, root))) {
@@ -1158,7 +1161,7 @@ public final class Signings {
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
     public static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);

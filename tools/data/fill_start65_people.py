@@ -11,7 +11,7 @@ Staging only. For each of the 129 clubs of the six 1965-66 English/Scottish divi
     A club with no covering row (East Stirlingshire had no manager until 1966) gets a generated man; East Stirlingshire's
     is labelled the secretary/committee post, not a manager.
   * a chairman: the sourced man of `chairmen_RP-17c.json` when that file exists, else generated.
-Names come from `fill_squad.name_pool(country)` (the shared generator; no pool of its own). Generated values are
+Names: `name_pool.draw` on the country pool by birth decade, seeded by (club, post, season, seed) only. Generated values are
 `placeholder` (D30). Deterministic; people made by an earlier run are dropped and rebuilt, so a second run changes nothing.
 """
 from __future__ import annotations
@@ -28,6 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import fill_squad  # noqa: E402
+import name_pool as names  # noqa: E402
 import staging as st  # noqa: E402
 
 SEASON = "1965-66"
@@ -136,11 +137,11 @@ def reusable(first: str, last: str, birth, existing: list):
 
 
 def _person(taken: set, first: str, last: str, born: int, country: str, notes: str, sources: list, generated: bool) -> dict:
-    while True:
-        pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-{born}"
-        if pid not in taken:
-            break
-        born -= 1
+    base = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-{born}"
+    pid, n = base, 1
+    while pid in taken:
+        n += 1
+        pid = f"{base}-{n}"
     taken.add(pid)
     rec = {"id": pid, "firstName": first, "lastName": last, "born": str(born), "country": country,
            "confidence": "placeholder", "sources": sources, "notes": notes}
@@ -149,31 +150,24 @@ def _person(taken: set, first: str, last: str, born: int, country: str, notes: s
     return rec
 
 
-def _pool(country: str):
-    """The shared generator's pool for the country; while it has none (names.json holds England only until RG-1b's
-    per-country pools land) the England pool stands in. No pool is added here: a new per-country pool is picked up as is."""
-    try:
-        return fill_squad.name_pool(country)
-    except SystemExit:
-        return fill_squad.name_pool("england")
-
-
 def _gen(rng, taken, pool, country, notes, age):
-    firsts, lasts = pool
-    while True:
-        first, last = rng.choice(firsts), rng.choice(lasts)
-        pid = f"{fill_squad.slug(first)}-{fill_squad.slug(last)}-{YEAR - age}"
-        if pid not in taken:
-            break
-        age = rng.randint(age - 3, age + 3)
-    return _person(taken, first, last, YEAR - age, country, notes, [SOURCE], True)
+    """A generated man: name and age depend only on `rng` (seeded by club, post, season, seed) and the pool for the
+    birth decade, never on who else is in people.json. Only an id clash with another person appends `-<n>` to the id."""
+    born = YEAR - age
+    first, last = names.draw(pool, born, rng)
+    return _person(taken, first, last, born, country, notes, [SOURCE], True)
 
 
 def build(staging: Path = STAGING, write: bool = True) -> dict:
     proposed = staging / "proposed"
     clubs = clubs_of(_read(staging / "seasons" / SEASON / "season.json"))
     cinfo = {c["id"]: c for f in (fill_squad.CORE / "clubs.json", staging / "clubs.json") if f.exists() for c in _read(f)}
-    people = [p for p in _read(staging / "people.json") if TAG not in str(p.get("notes", ""))]
+    staged = _read(staging / "people.json")
+    people = [p for p in staged if TAG not in str(p.get("notes", ""))]
+    # stable ids: a generated man already standing in a post keeps it on a rerun, even when the name pools have moved
+    # since (new sourced names re-weight the draw); only a post with no earlier generated man draws a new one
+    prev_people = {p["id"]: p for p in staged if TAG in str(p.get("notes", "")) and p.get("generated") is True}
+    prev_setup = {r["club"]: r for r in _read(proposed / SETUP)} if (proposed / SETUP).exists() else {}
     taken = {p["id"] for p in people}
     core_people = fill_squad.CORE / "people.json"
     existing = list(people)
@@ -187,11 +181,11 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     for club in clubs:
         country = cinfo[club].get("country", "england")
         if country not in pools:
-            pools[country] = _pool(country)
+            pools[country] = names.load(country)
         pool = pools[country]
-        rng = random.Random(f"fill_start65_people|{club}|{SEED}")
         entry = {"club": club, "country": country}
         for post, rows, ages in (("manager", mgr_rows.get(club, []), (36, 56)), ("chairman", chair_rows.get(club, []), (46, 70))):
+            rng = random.Random(f"fill_start65_people|{club}|{post}|{SEASON}|{SEED}")
             row, note = pick(rows) if rows else (None, None)
             title = "Manager" if post == "manager" else "Chairman"
             if row:
@@ -214,8 +208,14 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
             else:
                 secretary = post == "manager" and club in NO_MANAGER_UNTIL_1966
                 what = "secretary (the club had no manager until 1966; run by secretary and committee)" if secretary else title.lower()
-                p = _gen(rng, taken, pool, country, f"Generated {what} of {club} {SEASON} ({TAG}, D30): not a real man; "
-                         f"no sourced row covers the 1965 start. Name from the {country} pool; birth year estimated.", rng.randint(*ages))
+                prev = prev_setup.get(club, {})
+                kept = prev_people.get(prev.get(post)) if prev.get(f"{post}Source", {}).get("kind") == "generated" else None
+                if kept is not None and kept["id"] not in taken:
+                    taken.add(kept["id"])
+                    p = kept
+                else:
+                    p = _gen(rng, taken, pool, country, f"Generated {what} of {club} {SEASON} ({TAG}, D30): not a real man; "
+                             f"no sourced row covers the 1965 start. Name from the {country} pool; birth year estimated.", rng.randint(*ages))
                 people.append(p)
                 pid = p["id"]
                 src = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}
@@ -228,7 +228,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                       "notes": f"{TAG}: top post and chairman; generated ones are placeholders (D30)."})
         out.append(entry)
     if write:
-        st.write(staging / "people.json", people)
+        st.write_people(staging / "people.json", people)
         st.write(proposed / SETUP, out)
     return {r["club"]: r for r in out}
 

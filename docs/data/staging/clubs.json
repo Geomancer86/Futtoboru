@@ -88390,5 +88390,566 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga"
     ],
     "notes": "RP-19d: printed 'Tasmania Berlin' in the 1965-66 Bundesliga table; printed 'Tasmania 1900 Berlin' in the ground table; not merged with staged bfc-tasmania-1890 (a different 1890 Berlin side) on the name alone. Ground printed: Olympiastadion (capacity 100,000). No founding year read. confidence placeholder."
+  },
+  {
+    "id": "gillingham",
+    "name": "Gillingham",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "C2-18R: Gillingham, printed in the 1965-66 FA Cup first round proper (Gillingham 1-2 Folkestone Town); no staged club of the name exists. City and founding year not read. confidence placeholder."
+  },
+  {
+    "id": "racing-cordoba-1965",
+    "name": "Racing",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: champion of Liga Cordobesa 1965 (printed 'Club Atlético Racing'); city Córdoba (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities)."
+  },
+  {
+    "id": "sportivo-guzman-1965",
+    "name": "Sportivo Guzmán",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: champion of the Federación Tucumana 1965 (printed 'Sportivo Guzmán'); city San Miguel de Tucumán (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities)."
+  },
+  {
+    "id": "san-lorenzo-mar-del-plata-1965",
+    "name": "San Lorenzo",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: champion of Liga Marplatense 1965 and 1966 (printed 'San Lorenzo'); city Mar del Plata (as printed on the league page). Nothing else read; not matched to any other staged record (Argentine names repeat across cities)."
+  },
+  {
+    "id": "drogheda-fc-1965",
+    "name": "Drogheda",
+    "country": "republic-of-ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland"
+    ],
+    "notes": "RP-24a: printed 'Drogheda' in the 1965-66 League of Ireland table; the club formed 1962 and elected 1963 (Drogheda F.C.), which merged in 1975 with Drogheda United (staged drogheda-united-fc, founded 1919); city Drogheda (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "racing-white-1965",
+    "name": "Racing White",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Racing White' in the 1965-66 Belgian First Division table; not merged with racing-club-de-bruxelles on the name alone; city Brussels (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "beringen-fc-1965",
+    "name": "Beringen",
+    "country": "belgium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Beringen FC' in the 1965-66 Belgian First Division table; city Beringen (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sk-austria-klagenfurt-1965",
+    "name": "Austria Klagenfurt",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: printed 'Austria Klagenfurt' in the 1965-66 Austrian Nationalliga table; not merged with sk-austria-klagenfurt (founded 2007) on the name alone; city Klagenfurt (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "wacker-innsbruck-1965",
+    "name": "Wacker Innsbruck",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: printed 'FC Wacker Innsbruck' in the 1965-66 Austrian Nationalliga table; not merged with fc-wacker-innsbruck-2002 on the name alone; city Innsbruck (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "schwechater-sc-1965",
+    "name": "Schwechater SC",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: printed '1. Schwechater SC' in the 1965-66 Austrian Nationalliga table; city Schwechat (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "steinkjer-fk-1965",
+    "name": "Steinkjer",
+    "country": "norway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Steinkjer' in the 1965 Norwegian First Division table; city Steinkjer (the page's teams and locations table); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sandefjord-bk-1965",
+    "name": "Sandefjord BK",
+    "country": "norway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: printed 'Sandefjord BK' in the 1965 Norwegian First Division table; not merged with sandefjord-fotball (founded 1998) on the name alone; city Sandefjord (the page's teams and locations table); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "b1901-1965",
+    "name": "B 1901",
+    "country": "denmark",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+    ],
+    "notes": "RP-24a: printed 'B 1901' in the 1965 Danish 1st Division table; no city printed; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gbk-kokkola-1965",
+    "name": "GBK Kokkola",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'GBK Kokkola' in the 1965 Mestaruussarja table; not merged with kokkolan-palloveikot on the name alone; city Kokkola (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ikissat-tampere-1965",
+    "name": "IKissat Tampere",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'IKissat Tampere' in the 1965 Mestaruussarja table; city Tampere (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "tapa-tampere-1965",
+    "name": "TaPa Tampere",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'TaPa Tampere' in the 1965 Mestaruussarja table; city Tampere (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "upon-pallo-1965",
+    "name": "Upon Pallo",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'Upon Pallo Lahti' in the 1965 Mestaruussarja table; city Lahti (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "aifk-turku-1965",
+    "name": "ÅIFK Turku",
+    "country": "finland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: printed 'ÅIFK Turku' in the 1965 Mestaruussarja table; city Turku (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ska-odessa-1965",
+    "name": "SKA Odessa",
+    "country": "ukraine",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+    ],
+    "notes": "RP-24a: printed 'SKA Odessa' in the 1965 Soviet Class A table; Soviet club of the Odessa military district, modern country by city Odessa (club-name place); not merged with fc-chornomorets-odesa; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gwardia-warszawa-1965",
+    "name": "Gwardia Warszawa",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+    ],
+    "notes": "RP-24a: printed 'Gwardia Warsaw' in the 1965-66 Polish I Liga table; city Warsaw (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "sv-austria-salzburg-1965",
+    "name": "Austria Salzburg",
+    "country": "austria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_Football_Bundesliga"
+    ],
+    "notes": "PM 2026-12-06 (RP-24a fold): the 1965-66 Nationalliga club, the SV Austria Salzburg formed in 1933 (later Red Bull Salzburg). Not merged with staged `sv-austria-salzburg`, whose record is the club refounded on 7 October 2005. City Salzburg."
+  },
+  {
+    "id": "pecsi-dozsa-1965",
+    "name": "Pécsi Dózsa",
+    "country": "hungary",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "RP-24b: printed 'Pécsi Dózsa' in the 1965 Hungarian NB I table; city Pécs (club-name place); staged pecsi-mfc says founded 1950 as Pécsi Dózsa but established by merger on 16 Feb 1973, so it is not reused here (continuity not confirmed); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ozdi-kohasz-se-1965",
+    "name": "Ózdi Kohász SE",
+    "country": "hungary",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "RP-24b: printed 'Ózdi Kohász SE' in the 1965 Hungarian NB I table; city Ózd (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "komloi-banyasz-sk-1965",
+    "name": "Komlói Bányász SK",
+    "country": "hungary",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "RP-24b: printed 'Komlói Bányász SK' in the 1965 Hungarian NB I table; city Komló (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "steagul-rosu-brasov-1965",
+    "name": "Steagul Roșu Brașov",
+    "country": "romania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+    ],
+    "notes": "RP-24b: printed 'Steagul Roșu Brașov' in the 1965-66 Romanian Divizia A table; city Brașov (club-name place); not merged with fc-brasov-1936 on the name alone (that record's page covers three clubs and prints no 1965 name); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "siderurgistul-galati-1965",
+    "name": "Siderurgistul Galați",
+    "country": "romania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+    ],
+    "notes": "RP-24b: printed 'Siderurgistul Galați' in the 1965-66 Romanian Divizia A table; city Galați (club-name place); possibly an early name of asc-otelul-galati (staged note: founded 1964 as the Galați steel works team) but the name Siderurgistul is not in that record, so not merged; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "spartak-sofia-1965",
+    "name": "Spartak Sofia",
+    "country": "bulgaria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+    ],
+    "notes": "RP-24b: printed 'Spartak Sofia' in the 1965-66 Bulgarian A Group table; city Sofia (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "spartak-plovdiv-1965",
+    "name": "Spartak Plovdiv",
+    "country": "bulgaria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+    ],
+    "notes": "RP-24b: printed 'Spartak Plovdiv' in the 1965-66 Bulgarian A Group table; city Plovdiv (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "hansa-rostock-1965",
+    "name": "Hansa Rostock",
+    "country": "germany",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_DDR-Oberliga"
+    ],
+    "notes": "RP-24b: printed 'Hansa Rostock' in the 1965-66 DDR-Oberliga table; city Rostock (club-name place); East German club, modern country germany; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "radnicki-beograd-1965",
+    "name": "Radnički Beograd",
+    "country": "serbia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ],
+    "notes": "RP-24b: printed 'Radnički Beograd' in the 1965-66 Yugoslav First League table; city Belgrade (club-name place); Yugoslav club, modern country by city; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "nk-tresnjevka-1965",
+    "name": "Trešnjevka",
+    "country": "croatia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ],
+    "notes": "RP-24b: printed 'Trešnjevka' in the 1965-66 Yugoslav First League table; place Trešnjevka, a district of Zagreb (name-based; the page read prints only 'Trešnjevka'); Yugoslav club, modern country by city; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "panegialios-1965",
+    "name": "Panegialios",
+    "country": "greece",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+    ],
+    "notes": "RP-24b: printed 'Panegialios' in the 1965-66 Greek Alpha Ethniki table; city not printed on the page read (club name refers to the Aigialeia area); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "ankara-demirspor-1965",
+    "name": "Ankara Demirspor",
+    "country": "turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+    ],
+    "notes": "RP-24b: printed 'Ankara Demirspor' in the 1965-66 Turkish First League table; city Ankara (club-name place); not adana-demirspor; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "hacettepe-spor-1965",
+    "name": "Hacettepe Spor",
+    "country": "turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+    ],
+    "notes": "RP-24b: printed 'Hacettepe Spor' in the 1965-66 Turkish First League table; city not printed on the page read; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "beypazari-sekerspor-1965",
+    "name": "Beypazarı Şekerspor",
+    "country": "turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+    ],
+    "notes": "RP-24b: printed 'Beypazarı Şekerspor' in the 1965-66 Turkish First League table; place Beypazarı (club-name place); the page's infobox names the relegated club 'Şekerspor' linked to Turanspor, an unexplained discrepancy; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "beykoz-1965",
+    "name": "Beykoz",
+    "country": "turkey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+    ],
+    "notes": "RP-24b: printed 'Beykoz' in the 1965-66 Turkish First League table; place Beykoz, Istanbul (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "besa-1965",
+    "name": "Besa",
+    "country": "albania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: printed 'Besa' in the 1965-66 Albanian Kategoria e Parë table; city not printed on the page read; country by league; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "skenderbeu-1965",
+    "name": "Skënderbeu",
+    "country": "albania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: printed 'Skënderbeu' in the 1965-66 Albanian Kategoria e Parë table; city not printed on the page read; country by league; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "flamurtari-1965",
+    "name": "Flamurtari",
+    "country": "albania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: printed 'Flamurtari' in the 1965-66 Albanian Kategoria e Parë table; city not printed on the page read; country by league; not the staged Kosovo club kf-flamurtari; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "tomori-1965",
+    "name": "Tomori",
+    "country": "albania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: printed 'Tomori' in the 1965-66 Albanian Kategoria e Parë table; city not printed on the page read; country by league; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "traktori-1965",
+    "name": "Traktori",
+    "country": "albania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: printed 'Traktori' in the 1965-66 Albanian Kategoria e Parë table; city not printed on the page read; country by league; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "erzeni-1965",
+    "name": "Erzeni",
+    "country": "albania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: printed 'Erzeni' in the 1965-66 Albanian Kategoria e Parë table; city not printed on the page read; country by league; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "pezoporikos-larnaca-1965",
+    "name": "Pezoporikos Larnaca",
+    "country": "cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+    ],
+    "notes": "RP-24b: printed 'Pezoporikos Larnaca' in the 1965-66 Cypriot First Division table; city Larnaca (club-name place); not aek-larnaca (1994 merger of EPA and Pezoporikos); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "epa-larnaca-1965",
+    "name": "EPA Larnaca",
+    "country": "cyprus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+    ],
+    "notes": "RP-24b: printed 'EPA Larnaca' in the 1965-66 Cypriot First Division table; city Larnaca (club-name place); not aek-larnaca (1994 merger); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-dudelange-1965",
+    "name": "US Dudelange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: printed 'US Dudelange' in the 1965-66 Luxembourg National Division table; city Dudelange (club-name place); not f91-dudelange (founded 1991); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "us-rumelange-1965",
+    "name": "US Rumelange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: printed 'US Rumelange' in the 1965-66 Luxembourg National Division table; city Rumelange (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "cs-petange-1965",
+    "name": "CS Pétange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: printed 'CS Pétange' in the 1965-66 Luxembourg National Division table; city Pétange (club-name place); not union-titus-petange (founded 2015); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "jeunesse-wasserbillig-1965",
+    "name": "Jeunesse Wasserbillig",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: printed 'Jeunesse Wasserbillig' in the 1965-66 Luxembourg National Division table; city Wasserbillig (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "fa-red-boys-differdange-1965",
+    "name": "FA Red Boys Differdange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: printed 'FA Red Boys Differdange' in the 1965-66 Luxembourg National Division table; city Differdange (club-name place); not fc-differdange-03 (founded 2003); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "alliance-dudelange-1965",
+    "name": "Alliance Dudelange",
+    "country": "luxembourg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: printed 'Alliance Dudelange' in the 1965-66 Luxembourg National Division table; city Dudelange (club-name place); not f91-dudelange (founded 1991); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "iba-akureyri-1965",
+    "name": "ÍBA",
+    "country": "iceland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild"
+    ],
+    "notes": "RP-24b: printed 'ÍBA' in the 1965 Icelandic First Division table; the page prints only 'ÍBA'; place not printed; no founding year read. confidence placeholder."
+  },
+  {
+    "id": "spartak-plovdiv-1963",
+    "name": "Spartak Plovdiv",
+    "country": "bulgaria",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup"
+    ],
+    "notes": "RP-14in: printed 'Spartak Plovdiv' in the 1963-64 European Cup preliminary and first round; not merged with botev-plovdiv or pfc-lokomotiv-plovdiv on the name alone; city Plovdiv (club-name place); no founding year read. confidence placeholder."
+  },
+  {
+    "id": "gjovik-lyn-1963",
+    "name": "Gjovik Lyn",
+    "country": "norway",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: 1963-64 Cup Winners' Cup first round v APOEL. Gjovik-Lyn, not Lyn (Oslo, lyn-fotball). No city given; confidence placeholder."
+  },
+  {
+    "id": "hps-helsinki-1963",
+    "name": "HPS Helsinki",
+    "country": "finland",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: 1963-64 Cup Winners' Cup first round v Slovan Bratislava. No city given; confidence placeholder."
+  },
+  {
+    "id": "borough-united-1963",
+    "name": "Borough United",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: 1963-64 Cup Winners' Cup (Welsh Cup winners); first leg v Sliema Wanderers played in Wrexham. Llandudno club; no founding year read. No city given; confidence placeholder."
+  },
+  {
+    "id": "staevnet-copenhagen-xi-1963",
+    "name": "Copenhagen XI (Staevnet)",
+    "country": "denmark",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196364.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup city selection 'Staevnet (Copenhagen) XI' 1962-63 and 1963-64; a representative side, not a club. No city given; confidence placeholder."
+  },
+  {
+    "id": "staevnet-odense-xi-1962",
+    "name": "Odense XI (Staevnet)",
+    "country": "denmark",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Drumcondra, printed 'Staevnet (Odense) XI'; a representative side, not B1913 or another Odense club. No city given; confidence placeholder."
+  },
+  {
+    "id": "bangor-city-1962",
+    "name": "Bangor City",
+    "country": "wales",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: 1962-63 Cup Winners' Cup preliminary round v Napoli (Welsh Cup winners). No city given; confidence placeholder."
+  },
+  {
+    "id": "utrecht-xi-1962",
+    "name": "Utrecht XI",
+    "country": "netherlands",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Tasmania Berlin; city selection, not a club. No city given; confidence placeholder."
+  },
+  {
+    "id": "viktoria-koeln-1962",
+    "name": "Viktoria Koeln",
+    "country": "germany",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Ferencvaros (printed 'Viktoria Cologne'). No city given; confidence placeholder."
+  },
+  {
+    "id": "leipzig-xi-1962",
+    "name": "Leipzig XI",
+    "country": "germany",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Vojvodina; city selection, not a club; also in the 1962-63 second round v Petrolul. No city given; confidence placeholder."
+  },
+  {
+    "id": "basle-xi-1962",
+    "name": "Basle XI",
+    "country": "switzerland",
+    "sources": [
+      "https://www.rsssf.org/ec/ec196263.html"
+    ],
+    "notes": "RP-14in-b: Fairs Cup 1962-63 first round v Bayern Munich (second leg not played); city selection, not FC Basel. No city given; confidence placeholder."
   }
 ]

@@ -7,13 +7,16 @@ A club's sourced men come first: its 1965-66 row of `seasons/1965-66/squads.json
 is never added). Generated men are `generated: true`, `confidence: placeholder`, with a v2 position (TAC65-01: 4-2-4 / 4-3-3
 era spread, `placeholder` source) and a rating banded by the club's strength percentile (`proposed/club_strength_1965-66.json`,
 gen_fill.rating_for). Names: the game's pool of the club's country (core/names, RG-1b) by birth decade. Deterministic;
-existing men are never touched; a second run adds nothing. Writes staging seasons/1965-66/squads.json and people.json.
+existing men are never renamed, renumbered or moved; a second run adds nothing. A generated man's rating is re-banded on
+every run (rating only), so a regenerated strength file (new sourced tables) reaches the men already made; sourced men
+are never touched. Writes staging seasons/1965-66/squads.json and people.json.
 """
 from __future__ import annotations
 
 import argparse
 import json
 import random
+import re
 import sys
 import unicodedata
 from pathlib import Path
@@ -37,6 +40,7 @@ SOURCE = "tools/data/fill_start65_squads.py (generated placeholder, D30)"
 TEMPLATE = {"goalkeeper": 2, "full-back": 4, "centre-half": 2, "wing-half": 4, "right-wing": 1, "inside-right": 1,
             "centre-forward": 2, "striker": 2, "inside-left": 1, "left-wing": 1}
 V2_SLOTS = tuple(TEMPLATE)
+PCT_NOTE = re.compile(r"strength percentile \d+(?:\.\d+)?")
 
 
 def _read(p: Path):
@@ -69,6 +73,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     cinfo = {c["id"]: c for f in (fill_squad.CORE / "clubs.json", staging / "clubs.json") if f.exists() for c in _read(f)}
     people = _read(staging / "people.json")
     taken = {p["id"] for p in people}
+    people_by = {p["id"]: p for p in people}
     core_people = fill_squad.CORE / "people.json"
     if core_people.exists():
         taken |= {p["id"] for p in _read(core_people)}
@@ -86,6 +91,12 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             rows[club] = row
         kept = len(row["players"])
         need = max(0, to - kept)
+        if pct.get(club) is not None:
+            for m in row["players"]:  # re-band generated men to the current strength (sourced men untouched)
+                rec = people_by.get(m)
+                if rec is not None and gen_fill.is_generated(rec):
+                    row.setdefault("ratings", {})[m] = gen_fill.rating_for(m, SEASON, pct[club])
+                    rec["notes"] = PCT_NOTE.sub(f"strength percentile {pct[club] * 100:.1f}", rec.get("notes", ""))
         if not need:
             out[club] = (kept, 0)
             continue
@@ -131,7 +142,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             ratings[pid] = gen_fill.rating_for(pid, SEASON, p)
         out[club] = (kept, need)
     if write:
-        st.write(staging / "people.json", people)
+        st.write_people(staging / "people.json", people)
         st.write(sq_path, squads)
     return out
 

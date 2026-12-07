@@ -53,7 +53,18 @@
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
     ],
     "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute. | R-80: Everton bought the ground after the 22 March 1895 announcement (Dr James Baxter later lent 5,000 pounds at 3.5 percent to redeem the mortgage early). Bullens Road stand built summer 1895 and the original Goodison Road stand roofed; double-decker Goodison Avenue (Park End) stand 1906 (page; some sources say 1907), upper tier 2,657 seats; Leitch replaced the Goodison Road main stand in 1909. Hosted the 1894 FA Cup final (Notts County 4-1 Bolton, 37,000) and the 1910 final replay (Newcastle United 2-0 Barnsley). No pre-1914 record or total capacity on the page. R-179: venue of 5 matches of the 1966 World Cup: Brazil 2-0 Bulgaria (12 July, 47,308); Hungary 3-1 Brazil (15 July, 51,387); Portugal 3-1 Brazil (19 July, 58,479); Portugal 5-3 North Korea (23 July, 40,248); West Germany 2-1 Soviet Union (25 July, 38,273). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. | R-418: stands, hoarding and erections at Goodison Park 'cost the company GBP 3820 16s 6d' (Liverpool Mercury 17 Jun 1893 via Blue Correspondent; the Wikipedia 'stands 1,640 pounds' is the stands alone). Wikipedia Goodison Park: hoardings GBP 150, twelve turnstiles at GBP 7 each. Everton's first-year (ten months to 29 Apr 1893) gate receipts GBP 8815 19s 1d; average League home gate 1892-93 13,230, the First Division's highest (Wikipedia 1892-93 Football League). Admission prices and capacity: not found. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "loughborough-ground",

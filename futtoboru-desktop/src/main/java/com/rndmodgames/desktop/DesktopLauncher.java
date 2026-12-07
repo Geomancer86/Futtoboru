@@ -5,7 +5,10 @@ import java.io.File;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Application;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3ApplicationConfiguration;
 import com.badlogic.gdx.backends.lwjgl3.Lwjgl3Preferences;
+import com.badlogic.gdx.backends.lwjgl3.Lwjgl3WindowAdapter;
 import com.rndmodgames.PreferencesManager;
+import com.rndmodgames.futtoboru.audio.AudioSettings;
+import com.rndmodgames.futtoboru.audio.WindowFocus;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.BuildInfo;
 import com.rndmodgames.futtoboru.system.CrashReport;
@@ -131,6 +134,22 @@ public class DesktopLauncher {
             Log.info(Log.SYSTEM_INIT, "DesktopLauncher", "borderless fullscreen " + display.width + "x" + display.height);
         }
 
+        // SND-02 (MATCH_SOUND §3): 32 OpenAL sources = the mixer's voice budget; the focus flag drives mute when
+        // unfocused. A machine without an audio device gets libGDX's mock audio and the mixer a silent backend.
+        configuration.setAudioConfig(AudioSettings.SIMULTANEOUS_SOURCES, AudioSettings.BUFFER_SIZE,
+                AudioSettings.BUFFER_COUNT);
+        configuration.setWindowListener(new Lwjgl3WindowAdapter() {
+            @Override
+            public void focusLost() {
+                WindowFocus.setFocused(false);
+            }
+
+            @Override
+            public void focusGained() {
+                WindowFocus.setFocused(true);
+            }
+        });
+
         // window and taskbar icon (original art, tools/art/make_icon.py); largest first, GLFW picks the best fit
         configuration.setWindowIcon(com.badlogic.gdx.Files.FileType.Internal, "icon/icon-256.png", "icon/icon-128.png",
                 "icon/icon-64.png", "icon/icon-48.png", "icon/icon-32.png", "icon/icon-16.png");
@@ -155,4 +174,4 @@ public class DesktopLauncher {
             return 1f;
         }
     }
-}
+}

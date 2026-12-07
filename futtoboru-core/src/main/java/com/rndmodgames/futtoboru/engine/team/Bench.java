@@ -54,6 +54,19 @@ public final class Bench {
         return PostwarRules.substitutesNamed(rules(match, game));
     }
 
+    /**
+     * CONT-12: the why line when {@code match}'s competition's own rules allow no substitute ("No substitutes in the
+     * European Champion Clubs' Cup: its rules allow none."), for the team sheet, the preview and the watch screen; null
+     * for a domestic match or a friendly (their rules come from the country and season alone).
+     */
+    public static String competitionWhy(Match match, SaveGame game) {
+        LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : game != null ? game.getGameDate() : null;
+        return when == null ? null
+                : com.rndmodgames.futtoboru.engine.era.CompetitionRules.substituteWhy(
+                        EraRules.competitionOf(game, match), when.toLocalDate());
+    }
+
     /** SUB-02: who may be replaced in {@code match} ({@code rules.substituteReason}; NONE before 1965). */
     public static SubstituteReason reason(Match match, SaveGame game) {
         return PostwarRules.substituteReason(rules(match, game));

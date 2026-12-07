@@ -265,6 +265,7 @@ public final class Ageing {
                 }
                 if (first && age(g, season, day, p, club)) {
                     retire(g, club, p, season);
+                    profile(g, p, club, season, day);
                     out.add(new Retirement(p, club, ContractTerms.age(p, day)));
                 }
             }
@@ -272,6 +273,7 @@ public final class Ageing {
         for (Player p : new ArrayList<>(g.getFreeAgents())) {
             if (p != null && p.getPerson() != null && done.add(p) && age(g, season, day, p)) {
                 retire(g, null, p, season);
+                profile(g, p, null, season, day);
                 out.add(new Retirement(p, null, ContractTerms.age(p, day)));
             }
         }
@@ -280,6 +282,7 @@ public final class Ageing {
             if (p != null && p.getPerson() != null && !p.getPerson().isRetired() && done.add(p) && age(g, season, day, p)) {
                 p.getPerson().setRetiredSeason(season);
                 it.remove();
+                profile(g, p, null, season, day);
                 out.add(new Retirement(p, null, ContractTerms.age(p, day)));
             }
         }
@@ -289,6 +292,13 @@ public final class Ageing {
     /** W-10: a player lost for good (a fatal accident): the same exit as retiring, marked in {@code season}. */
     public static void leaveForGood(SaveGame g, Club club, Player p, int season) {
         retire(g, club, p, season);
+        profile(g, p, club, season, g.getGameDate() != null ? g.getGameDate().toLocalDate() : null);
+    }
+
+    /** RG-4: a man who leaves the game for good leaves his profile to the regen pool (source B), every club alike */
+    private static void profile(SaveGame g, Player p, Club club, int season, LocalDate day) {
+        com.rndmodgames.futtoboru.engine.regen.RegenProfiles.capture(g, p, club, season, day,
+                com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData());
     }
 
     /** He leaves his club, its books and the pools for good, marked retired in {@code season}. */

@@ -877,6 +877,54 @@
       ]
     },
     {
+      "id": "fullBacks",
+      "group": "defence",
+      "labelKey": "tac_set_fullbacks",
+      "default": "stay",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "stay",
+          "labelKey": "tac_step_fullbacks_stay",
+          "doesKey": "tac_does_fullbacks_stay",
+          "counterKey": "tac_counter_fullbacks_stay",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "overlap",
+          "labelKey": "tac_step_fullbacks_overlap",
+          "doesKey": "tac_does_fullbacks_overlap",
+          "counterKey": "tac_counter_fullbacks_overlap",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_overlap",
+          "note": "TAC65-11: placeholder (D30) until RP-40. The full-backs run past the wide man to cross: a little more attack, a little more space behind. Instant multipliers only: the ECS full-back duty comes with TAC65-05 (no knob here yet).",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.98,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
       "id": "closing",
       "group": "defence",
       "labelKey": "tac_set_closing",
@@ -1531,6 +1579,28 @@
       "source": {
         "tag": "H",
         "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "overlapStretchesFourFourTwo",
+      "side": "fullBacks:overlap",
+      "opponent": "shape:fourFourTwo",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
+      }
+    },
+    {
+      "id": "overlapStretchesFourThreeThree",
+      "side": "fullBacks:overlap",
+      "opponent": "shape:fourThreeThree",
+      "attack": 1.01,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
       }
     }
   ]

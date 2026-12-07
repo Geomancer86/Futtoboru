@@ -11,6 +11,54 @@
     "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup"
   ],
   "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-171/R-172/R-175/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-cup-winners-cup-final-*). The 1964-65 winner is the `HOLDER` edge of the 1965-66 entry (qualification.json). 1960-61 was run by the Mitropa Cup committee and recognised by UEFA later (organiser kept as uefa, verify). Two-legged 1961 final: aggregate score, second-leg date, no single venue. 1962 and 1964: the replay's date, score and ground. Club names as printed.",
+  "ties": [
+    {"from": "1960-61", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "placeholder", "sources": [], "notes": "CONT-09 (D30): as the European Cup before away goals; verify the 1960-65 regulation (CONT-R1)."},
+    {"from": "1965-66", "legs": 2, "awayGoalsFrom": "1965-66", "tie": ["AGGREGATE", "AWAY_GOALS", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Away_goals_rule"], "notes": "CONT-09 (CONTINENTAL_CUPS 2.2, D30): away goals count in the Cup Winners' Cup from 1965-66 (its first season); a play-off and the coin after level away goals (verify, CONT-R1)."},
+    {"from": "1960-61", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "placeholder", "sources": [], "notes": "CONT-09 (D30): one final; level after extra time, replayed (1962 and 1964 finals were replayed)."}
+  ],
+  "field": [
+    {
+      "from": "1965-66",
+      "confidence": "placeholder",
+      "placeholderName": "Cup winners of {0}",
+      "rating": 1560,
+      "notes": "CONT-11 (D30, D76 Q5): placeholder field so the edition starts from its first round: one entrant per country slot that neither the qualification graph (holders, England, Scotland) nor the edition's staged `entries` fill. Ratings are Elo-style points on the club_strength_1965-66 scale (English top flight about 1590), guessed per country, for the background tie model only. One national cup winner per member association. Replace with the edition's entrant list (CONT-R).",
+      "slots": [
+      {"country": "spain", "rating": 1640},
+      {"country": "italy", "rating": 1640},
+      {"country": "portugal", "rating": 1620},
+      {"country": "west-germany", "rating": 1580},
+      {"country": "hungary", "rating": 1560},
+      {"country": "czechoslovakia", "rating": 1540},
+      {"country": "yugoslavia", "rating": 1540},
+      {"country": "belgium", "rating": 1520},
+      {"country": "east-germany", "rating": 1500},
+      {"country": "netherlands", "rating": 1500},
+      {"country": "france", "rating": 1500},
+      {"country": "austria", "rating": 1480},
+      {"country": "bulgaria", "rating": 1470},
+      {"country": "switzerland", "rating": 1460},
+      {"country": "poland", "rating": 1460},
+      {"country": "romania", "rating": 1460},
+      {"country": "sweden", "rating": 1440},
+      {"country": "turkey", "rating": 1420},
+      {"country": "denmark", "rating": 1410},
+      {"country": "greece", "rating": 1410},
+      {"country": "norway", "rating": 1380},
+      {"country": "finland", "rating": 1340},
+      {"country": "republic-of-ireland", "rating": 1340},
+      {"country": "ireland", "rating": 1340},
+      {"country": "cyprus", "rating": 1260},
+      {"country": "luxembourg", "rating": 1260},
+      {"country": "iceland", "rating": 1260},
+      {"country": "malta", "rating": 1240}
+      ]
+    }
+  ],
+  "rules": [
+    {"from": "1960-61", "set": {"rules.maxSubstitutes": 0, "rules.substitutesNamed": 0, "rules.substituteReason": "NONE"}, "confidence": "placeholder", "sources": ["https://en.wikipedia.org/wiki/Substitute_(association_football)"], "notes": "CONT-12 (D76 Q5, D30): no substitute in UEFA club ties through 1965-66, whatever the clubs' own leagues allow (the Football League's injury substitute of 1965-66 does not reach a European tie). The season UEFA first allowed one is not sourced here: a later block when it is (CONT-R). CONT-SRC search (7 Dec 2026): the Wikipedia pages Substitute (association football), 1965-66 European Cup, 1965-66 European Cup Winners' Cup, 1965-66 Inter-Cities Fairs Cup, Inter-Cities Fairs Cup and UEFA Champions League print no season for the first substitute in a UEFA club tie (the Substitute page prints only that IFAB first added substitution to the Laws in 1958); still unsourced, kept placeholder."}
+  ],
+  "gate": {"levy": 0.05, "neutral": "shared", "confidence": "placeholder", "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home leg's gate; a play-off or the one-match final is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources who kept the gate and UEFA's levy."},
   "calendar": {
     "weekday": "wednesday",
     "confidence": "placeholder",

@@ -754,7 +754,7 @@ public final class CandidateSources {
     static void post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
             List<ShortlistEntry> entries) {
         Message m = new Message();
-        m.setId(game.getIdAllocator().nextId());
+        m.setId(game.nextLetterId());
         m.setCategory(MessageCategory.RECRUITMENT);
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);

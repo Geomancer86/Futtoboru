@@ -1,5 +1,45 @@
 {
   "club": {
+    "albion-rovers": {
+      "hook": "The Coatbridge club formed in 1882 from Albion and Rovers, in the League's Second Division from 1903.",
+      "history": [
+        "Albion Rovers was formed in October 1882 by merging two Coatbridge sides, Albion and Rovers, and played at Meadow Park. After losing six local cup finals in its first nine years it won the Larkhall and Airdrie Charity Cups, eight days apart.",
+        "It joined the Scottish League's Second Division in 1903 and won the Scottish Qualifying Cup in 1913-14, beating Dundee Hibernian 3-0 at Tynecastle. Cliftonhill, its later home, opened for the club on 25 December 1919."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ]
+    },
+    "cowdenbeath": {
+      "hook": "A Fife mining-town club that waited until 1905 for a League place.",
+      "history": [
+        "Cowdenbeath date their start to 1881, though a club historian argues for 1882. They played at North End Park from 1888 and moved to Central Park in 1917.",
+        "They joined Division Two of the Scottish League in 1905, and won it in 1913-14 and 1914-15 without being promoted."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+      ]
+    },
+    "dunfermline-athletic": {
+      "hook": "A Fife club born of a quarrel inside the town cricket club, and the Pars.",
+      "history": [
+        "Dunfermline Athletic were founded on 2 June 1885 after a membership dispute split members from Dunfermline Cricket Club. They have played at East End Park from the start, on a pitch slightly west of the present one.",
+        "They turned professional in 1899 and joined Division Two of the Scottish League for 1912-13. Their shirts were maroon until 1901, blue until 1909, and black and white striped after that."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+      ]
+    },
+    "elgin-city-fc": {
+      "hook": "A Moray club formed in 1893 that reached the Scottish Cup quarter-finals in 1968 from the Highland League.",
+      "history": [
+        "Elgin City in its present form was formed on 10 August 1893 by the merger of Rovers (1887) and Vale of Lossie (1888); the page also records two earlier short-lived Elgin City sides, from 1879 and 1884-87. The club has played at Borough Briggs, capacity 4,520, since 1921.",
+        "Elgin City won the Highland League fourteen times, from 1931-32 to 1989-90, and in 1968 reached the Scottish Cup quarter-finals, the furthest a Highland League club has gone. The page says it was granted league status in 2000. In 2016 it finished second in League Two but lost the promotion play-off 5-1 on aggregate to Clyde."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elgin_City_F.C."
+      ]
+    },
     "hereford-united": {
       "hook": "The Bulls of Edgar Street, a League club from 1972 to 2012, wound up in 2014.",
       "history": [
@@ -8,6 +48,16 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Hereford_United_F.C."
+      ]
+    },
+    "inverness-caledonian": {
+      "hook": "The Highland League giants of Telford Street, one half of today's Caledonian Thistle.",
+      "history": [
+        "Inverness Caledonian were founded in 1885 and played at Telford Street Park beside the Caledonian Canal. They were founder members of the Highland League in 1893 and won their first title in 1895-96.",
+        "They won 18 championships in all, the last in 1987-88, and merged with Inverness Thistle in 1994."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
       ]
     },
     "ipswich-town": {
@@ -28,6 +78,36 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Peterborough_United_F.C."
+      ]
+    },
+    "st-johnstone": {
+      "hook": "Perth's Saints, who played on the South Inch and joined the League in 1911.",
+      "history": [
+        "St Johnstone grew out of a local cricket club whose members kicked a ball about on the South Inch in autumn 1884; a meeting led by John Colborn in early 1885 made it a football club, and the first match was that February. The club played in the Recreation Grounds beside the South Inch until it moved to Muirton Park in 1924.",
+        "It was elected to Division Two for 1911-12 in place of Port Glasgow Athletic and finished fifth in its first season. The Scottish Consolation Cup in 1910-11 and 1913-14 were its only honours before the 1920s."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+      ]
+    },
+    "stirling-albion-fc": {
+      "hook": "A Stirling club formed in 1945 that won the Scottish second tier four times.",
+      "history": [
+        "Stirling Albion was founded in 1945 after King's Park, the town's earlier club, failed to survive the war; the name Albion was chosen at a fans' meeting. It played at Annfield Stadium until 1992 and has been at Forthbank Stadium, opened in 1993, capacity 3,808.",
+        "The club won the Scottish second tier in 1952-53, 1957-58, 1960-61 and 1964-65, set a Scottish Cup record with a 20-0 win over Selkirk in 1984, and in 1966 was the first British team to play in Japan. It has been owned by a fans' trust since 2010 and won the League One play-off final in 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stirling_Albion_F.C."
+      ]
+    },
+    "stranraer-fc": {
+      "hook": "The Blues of Stair Park, Challenge Cup winners in 1996.",
+      "history": [
+        "Stranraer were founded in 1870 and play at Stair Park, Stranraer, which opened in 1907. They are nicknamed The Blues.",
+        "The club won the Scottish Second Division in 1993-94 and 1997-98, the Third Division in 2003-04 and the Challenge Cup in 1996. It finished 5th of 10 in League Two in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stranraer_F.C."
       ]
     },
     "york-city": {

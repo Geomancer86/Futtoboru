@@ -1,0 +1,95 @@
+{
+  "id": "mitropa-cup",
+  "name": "Mitropa Cup",
+  "organiser": "mitropa-cup-committee",
+  "scope": {"countries": ["austria", "hungary", "czechoslovakia", "yugoslavia", "italy"]},
+  "kind": "ai",
+  "from": "1927",
+  "seasonKey": "calendar",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mitropa_Cup"
+  ],
+  "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, 5): history and the regional entry rule only (qualification.json, REGIONAL slots); no T1 country is a member, so no British club ever enters. CONT-SRC: the organiser is the Mitropa Cup committee (era/bodies.json), not FIFA; Wikipedia prints four national associations (Austria, Czechoslovakia, Hungary, Yugoslavia) as the organisers (Hugo Meisl's initiative, R-122); those association bodies are not stored yet. Finals 1927-1939 promoted from the staged R-122/R-590 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-mitropa-cup-*): aggregate score and second-leg date. The post-war editions (from 1955) are not staged yet. Club names as printed.",
+  "editions": [
+    {
+      "season": "1927",
+      "final": {"date": "1927-11-13", "winner": "Sparta Prague", "runnerUp": "Rapid Wien", "score": "7-4"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1927_Mitropa_Cup"]
+    },
+    {
+      "season": "1928",
+      "final": {"date": "1928-11-11", "winner": "Ferencvaros", "runnerUp": "Rapid Wien", "score": "10-6"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1928_Mitropa_Cup"]
+    },
+    {
+      "season": "1929",
+      "final": {"date": "1929-11-17", "winner": "Ujpest", "runnerUp": "Slavia Prague", "score": "7-3"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1929_Mitropa_Cup"]
+    },
+    {
+      "season": "1930",
+      "final": {"date": "1930-11-11", "winner": "Rapid Wien", "runnerUp": "Sparta Prague", "score": "4-3"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1930_Mitropa_Cup"],
+      "notes": "Second leg dated 11 November (the page also prints 12 November; austriasoccer.at has the 12th, R-127)."
+    },
+    {
+      "season": "1931",
+      "final": {"date": "1931-11-12", "winner": "First Vienna", "runnerUp": "Wiener AC", "score": "5-3"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1931_Mitropa_Cup"]
+    },
+    {
+      "season": "1932",
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1932_Mitropa_Cup"],
+      "notes": "No final: Slavia Prague and Juventus were both thrown out after their abandoned semi-final and the cup was awarded to Bologna (R-122)."
+    },
+    {
+      "season": "1933",
+      "final": {"date": "1933-09-09", "winner": "Austria Wien", "runnerUp": "Ambrosiana-Inter", "score": "4-3"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1933_Mitropa_Cup"]
+    },
+    {
+      "season": "1934",
+      "final": {"date": "1934-09-09", "winner": "Bologna", "runnerUp": "Admira Wien", "score": "7-4"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1934_Mitropa_Cup"]
+    },
+    {
+      "season": "1935",
+      "final": {"date": "1935-09-15", "winner": "Sparta Prague", "runnerUp": "Ferencvaros", "score": "4-2"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1935_Mitropa_Cup"]
+    },
+    {
+      "season": "1936",
+      "final": {"date": "1936-09-13", "winner": "Austria Wien", "runnerUp": "Sparta Prague", "score": "1-0"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1936_Mitropa_Cup"]
+    },
+    {
+      "season": "1937",
+      "final": {"date": "1937-10-24", "winner": "Ferencvaros", "runnerUp": "Lazio", "score": "9-6"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1937_Mitropa_Cup"]
+    },
+    {
+      "season": "1938",
+      "final": {"date": "1938-09-11", "winner": "Slavia Prague", "runnerUp": "Ferencvaros", "score": "4-2"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1938_Mitropa_Cup"]
+    },
+    {
+      "season": "1939",
+      "final": {"date": "1939-07-30", "winner": "Ujpest", "runnerUp": "Ferencvaros", "score": "6-3"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1939_Mitropa_Cup"]
+    }
+  ]
+}

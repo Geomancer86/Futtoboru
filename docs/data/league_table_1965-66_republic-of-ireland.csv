@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,waterford-fc,22,16,4,2,53,26,36,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,2,shamrock-rovers,22,15,4,3,59,23,34,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,3,bohemians,22,13,1,8,46,30,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,4,shelbourne,22,10,5,7,37,30,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,5,sligo-rovers-fc,22,8,7,7,26,26,23,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,6,limerick-fc,22,7,8,7,36,35,22,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,7,drumcondra,22,8,6,8,32,35,22,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,8,dundalk-gnr,22,9,3,10,32,35,21,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,9,st-patricks-athletic-fc,22,9,2,11,35,43,20,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,10,cork-hibernians,22,6,3,13,30,51,15,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,11,cork-celtic,22,4,6,12,32,51,14,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland
+1965-66,12,drogheda-fc-1965,22,1,3,18,15,48,5,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland

@@ -19,7 +19,8 @@ import com.rndmodgames.futtoboru.match.watch.OrderMenu;
 
 /**
  * TAC65-05: the ECS anchors of 4-2-4, 4-3-3 and 4-4-2 (a duty per slot, a spot per phase), the brains.json marking for
- * them, and the in-match order gate by season. Catenaccio and the 1888-1957 shapes have no anchors.
+ * them, and the in-match order gate by season. The 1888-1957 shapes have no anchors. TAC65-06: catenaccio's anchors
+ * (the libero sweeps, the stoppers mark tight), brains.json {@code markingSweeper}, its order gate by country.
  */
 class ShapeAnchorsTest {
 
@@ -27,14 +28,15 @@ class ShapeAnchorsTest {
             Shape.FOUR_FOUR_TWO);
 
     @Test
-    void onlyTheThreeShapesAreAnchoredAndOrders() {
+    void onlyTheModernShapesAreAnchoredAndOrders() {
         for (Shape s : Shape.values()) {
-            assertEquals(ANCHORED.contains(s), s.anchors() != null, s.label());
+            assertEquals(ANCHORED.contains(s) || s == Shape.CATENACCIO, s.anchors() != null, s.label());
         }
         for (Shape s : ANCHORED) {
             assertTrue(s.inMatchOrder(), s.label());
+            assertFalse(s.anchors().hasSweeper(), s.label());
         }
-        assertFalse(Shape.CATENACCIO.inMatchOrder(), "catenaccio waits for TAC65-06");
+        assertTrue(Shape.CATENACCIO.inMatchOrder(), "TAC65-06: catenaccio is an order");
         assertFalse(Shape.W_M.inMatchOrder());
         assertTrue(Shape.TWO_THREE_FIVE.inMatchOrder());
     }
@@ -126,11 +128,87 @@ class ShapeAnchorsTest {
         assertFalse(OrderMenu.shapeOffered(Shape.FOUR_FOUR_TWO, 1965, false));
         assertTrue(OrderMenu.shapeOffered(Shape.FOUR_FOUR_TWO, 1966, false));
         assertTrue(OrderMenu.shapeOffered(Shape.FOUR_FOUR_TWO, 1888, true), "the anachronism option");
-        assertFalse(OrderMenu.shapeOffered(Shape.CATENACCIO, 1970, false), "not an order yet");
+        // TAC65-06: catenaccio from its era gate (TAC65-03): Italy 1960, elsewhere (and unknown) 1967
+        assertFalse(OrderMenu.shapeOffered(Shape.CATENACCIO, 1966, false));
+        assertTrue(OrderMenu.shapeOffered(Shape.CATENACCIO, 1967, false));
+        assertFalse(OrderMenu.shapeOffered(Shape.CATENACCIO, 1959, "italy", false));
+        assertTrue(OrderMenu.shapeOffered(Shape.CATENACCIO, 1960, "italy", false));
+        assertFalse(OrderMenu.shapeOffered(Shape.CATENACCIO, 1965, "england", false));
+        assertTrue(OrderMenu.shapeOffered(Shape.CATENACCIO, 1967, "england", false));
+        assertTrue(OrderMenu.shapeOffered(Shape.CATENACCIO, 1888, true), "the anachronism option");
         assertFalse(OrderMenu.shapeOffered(Shape.W_M, 1930, false));
         int in1888 = OrderMenu.open(false, true, 1888, false).size();
         int in1966 = OrderMenu.open(false, true, 1966, false).size();
         assertEquals(in1888 + 3, in1966, "4-2-4, 4-3-3 and 4-4-2 join the break's orders");
-        assertEquals(OrderMenu.open(false, true).size(), in1966);
+        int in1967 = OrderMenu.open(false, true, 1967, false).size();
+        assertEquals(in1966 + 1, in1967, "catenaccio joins them in 1967-68");
+        // Italy 1962: catenaccio already, 4-4-2 not yet (1966-67)
+        assertEquals(in1966, OrderMenu.open(false, true, 1962, "italy", false).size(), "earlier in Italy");
+        assertEquals(OrderMenu.open(false, true).size(), in1967);
+    }
+
+    @Test
+    void catenaccioHasALiberoAndFourMarkers() {
+        Shape s = Shape.CATENACCIO;
+        Shape.Anchors a = s.anchors();
+        assertTrue(a.hasSweeper());
+        assertNull(a.duty(0));
+        int sweepers = 0;
+        int stoppers = 0;
+        for (int k = 1; k < 11; k++) {
+            Position p = s.slot(k).position();
+            Duty d = a.duty(k);
+            switch (p) {
+                case SWEEPER -> {
+                    assertEquals(Duty.SWEEP, d);
+                    sweepers++;
+                }
+                case CENTRE_HALF -> {
+                    assertEquals(Duty.MARK, d);
+                    stoppers++;
+                }
+                case FULL_BACK -> {
+                    assertEquals(Duty.MARK, d, "the full backs mark the wide men man for man");
+                    stoppers++;
+                }
+                case WING_HALF -> assertEquals(Duty.SCREEN, d);
+                case STRIKER -> assertEquals(Duty.LEAD, d);
+                default -> throw new AssertionError("unexpected " + p);
+            }
+        }
+        assertEquals(1, sweepers);
+        assertEquals(4, stoppers, "four markers in front of the libero");
+        assertTrue(Duty.SWEEP.sweeps() && !Duty.MARK.sweeps() && !Duty.HOLD.sweeps());
+        assertTrue(Duty.MARK.marksTight() && !Duty.HOLD.marksTight());
+        // the libero is the deepest outfielder in every phase, behind the stoppers
+        for (Phase ph : Phase.values()) {
+            double libero = a.depth(1, s.slot(1), ph);
+            for (int k = 2; k < 11; k++) {
+                assertTrue(libero < a.depth(k, s.slot(k), ph), ph + " slot " + k);
+            }
+            assertEquals(0, a.lateral(1, s.slot(1), ph), 0, "central");
+            assertTrue(libero >= 0.02 && libero <= 1);
+        }
+        assertTrue(a.depth(3, s.slot(3), Phase.ATTACK) - s.slot(3).depth() < 0.05, "a stopper stays home");
+        assertTrue(a.depth(6, s.slot(6), Phase.ATTACK) < Shape.FOUR_THREE_THREE.anchors().depth(5,
+                Shape.FOUR_THREE_THREE.slot(5), Phase.ATTACK), "a screening half goes up less than a linking one");
+    }
+
+    @Test
+    void brainsMarkTheSweeperSystem() {
+        BrainProfiles b = BrainProfiles.loadDefault();
+        MarkingDuties m = b.markingSweeper();
+        assertTrue(m.size() >= 3, m.toString());
+        assertEquals(Position.CENTRE_HALF.ordinal(), m.position(0), "the stoppers first");
+        assertEquals(Position.STRIKER.ordinal(), m.takes(0, 0), "on the strikers");
+        for (int k = 0; k < m.size(); k++) {
+            assertTrue(m.position(k) != Position.SWEEPER.ordinal(), "the libero takes no man");
+        }
+        var knobs = b.sweeper();
+        assertTrue(knobs.behindM() > 0 && knobs.ballPull() > 0 && knobs.ballPull() < 1);
+        assertTrue(knobs.stopperRadiusGain() > 1, "a stopper follows his man further");
+        assertTrue(knobs.stopperWeight() > 0.6, "and tighter than the usual duty weight");
+        assertTrue(knobs.stopperGoalSideM() > 2, "a step deeper than the usual marker");
+        assertTrue(knobs.blockDropM() > 0, "the bolt sits deep");
     }
 }

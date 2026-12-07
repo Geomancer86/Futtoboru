@@ -277,7 +277,7 @@ public final class AllianceFounding {
                             f.getYear()),
                     LanguageModLoader.format(invitedOwn ? "alliance_invite_text" : "alliance_stand_text", own.getName(),
                             rule.name(), meeting, invited));
-            letter.setId(save.getIdAllocator().nextId());
+            letter.setId(save.nextLetterId());
             letter.setActionData(own.getId());
             ReplyMarks.mark(letter, f.getMeeting().toLocalDate().minusDays(1));
             f.setLetterId(letter.getId());

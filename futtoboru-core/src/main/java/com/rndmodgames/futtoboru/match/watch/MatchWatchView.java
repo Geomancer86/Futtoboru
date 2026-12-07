@@ -120,6 +120,8 @@ public final class MatchWatchView {
     /** CRAM-MATCH-UI: the camera shake switch is on and Reduce motion is off */
     private final boolean shakeAllowed;
     private final MatchViewer viewer;
+    /** SND-05: the match's sound (cues to the game mixer); stopped in {@link #dispose()}. */
+    private final MatchSounds sounds;
 
     private final VisLabel scoreLabel = new WrapLabel();
     private final VisLabel minuteLabel = new WrapLabel();
@@ -290,6 +292,8 @@ public final class MatchWatchView {
     /** TAC65-05: the match's season (start year) and anachronism option: which 1958-70 shapes are orders. */
     private final int orderSeason;
     private final boolean orderAnachronism;
+    /** TAC65-06: the country (data id) the match is played in, for the shapes' country gates; null unknown. */
+    private final String orderCountry;
 
     public MatchWatchView(Futtoboru game, FuttoboruGameEngine.WatchSession session, Runnable onDone) {
         this.session = session;
@@ -300,10 +304,14 @@ public final class MatchWatchView {
         this.homeClub = session.prepared().homeClub();
         this.awayClub = session.prepared().awayClub();
         this.managerSide = game.getCurrentGame().getCurrentClub() == awayClub ? Team.AWAY : Team.HOME;
+        // CONT-12: the competition's own why when its rules allow no substitute (a UEFA cup tie of 1965-66)
+        this.competitionSubWhy = com.rndmodgames.futtoboru.engine.team.Bench.competitionWhy(match,
+                game.getCurrentGame());
         MatchFixture fixture = session.prepared().fixture();
         this.orderSeason = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
                 fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
         this.orderAnachronism = fixture.anachronism();
+        this.orderCountry = homeClub.getCountry() == null ? null : homeClub.getCountry().getDataId();
         this.surnameOf = ref -> MatchEvents.surname(game.getCurrentGame(), match, ref);
         this.playerOf = ref -> MatchEvents.player(game.getCurrentGame(), match, ref);
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
@@ -403,6 +411,8 @@ public final class MatchWatchView {
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        viewer.setEventLog(live.events()); // SND-04b: whistles and crowd triggers for the cue tap
+        sounds = MatchSounds.forMatch(orderSeason, frame.vfxSeed(), match.getRound() != null); // SND-05
         feedAtmosphere(frame, homeClub, lastRoundOf(game.getCurrentGame(), match));
         // SET-QOL: the match starts at the speed the player left the last one at
         speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED
@@ -862,7 +872,7 @@ public final class MatchWatchView {
         ordersTitle.setColor(UiTheme.color("ticker.ink"));
         t.add(ordersTitle).colspan(3).left().row();
         for (Shape shape : Shape.values()) {
-            if (!OrderMenu.shapeOffered(shape, orderSeason, orderAnachronism)) {
+            if (!OrderMenu.shapeOffered(shape, orderSeason, orderCountry, orderAnachronism)) {
                 continue; // ERA-25: the W-M comes from the tactic; TAC65-05: a 1958-70 shape from its season
             }
             t.add(intervalTip(orderButton(shape.label(), MatchCommand.Kind.SHAPE, shape.ordinal()))).growX();
@@ -1000,11 +1010,19 @@ public final class MatchWatchView {
         int team = managerSide.ordinal();
         SubstituteMenu.State st = SubstituteMenu.of(live, managerSide,
                 slot -> surnameOf.apply(MatchEvent.ref(team, slot)), this::benchName);
+        st = SubstituteMenu.competition(st, competitionSubWhy()); // CONT-12: greyed with the competition's why
         if (pendingSub != null && !st.off().stream().anyMatch(m -> m.index() == pendingSub.subSlot())) {
             pendingSub = null; // the man named has left the field
         }
         subPanel.refresh(st, pendingSub != null ? "watch_sub_waiting" : null);
     }
+
+    /** CONT-12: the competition's why line when its own rules allow no substitute, else null. */
+    private String competitionSubWhy() {
+        return competitionSubWhy;
+    }
+
+    private final String competitionSubWhy;
 
     /** TAC65-09: the surname of the manager's bench man at {@code place} (the frozen sheet's bench order). */
     private String benchName(int place) {
@@ -1420,6 +1438,7 @@ public final class MatchWatchView {
         skipHalfTime();
         halfTimePanelPending = false;
         skipping = true;
+        sounds.skipToEnd(); // SND-05: what sounds stops, one full-time whistle
         stopReplay();
         // MD-02d: no more clips; the pitch stays frozen while the rest is played
         playback.setLevel(MatchEventLevel.FULL);
@@ -1703,6 +1722,7 @@ public final class MatchWatchView {
                 playback.afterLive(feed);
             }
         }
+        sounds.update(frame, viewer.paused()); // SND-05: this frame's cues to the speakers
         syncTicker();
         nextButton.setDisabled(!canJumpNow()); // WATCH-QOL
         if (halfTimePanelPending && !halfTimeActive()) {
@@ -2195,7 +2215,7 @@ public final class MatchWatchView {
         ordersButton.setText(LanguageModLoader.getValue(ordersButtonKey(ordersView)));
         if (ordersView && statsTalks) { // ECS-CMD: the orders for the second half
             halfOrders = new OrdersGrid(goalDiff(), minuteNow(), intervalOnly(), true, "ticker.ink", "ticker.ink.soft",
-                    this::orderChoice, orderSeason, orderAnachronism);
+                    this::orderChoice, orderSeason, orderCountry, orderAnachronism);
             halfOrders.refresh(live.orderState(managerSide));
             statsBody.add(halfOrders);
             menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));
@@ -2483,6 +2503,7 @@ public final class MatchWatchView {
             return;
         }
         disposed = true;
+        sounds.dispose(); // SND-05: every voice stops
         viewer.dispose();
         batch.dispose();
         stage.dispose();

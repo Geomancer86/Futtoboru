@@ -11,6 +11,17 @@
     "annualRent": 0,
     "sources": [
       "https://en.wikipedia.org/wiki/Deepdale"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -58,6 +69,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ewood_Park",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Blackburn_Rovers_F.C._season"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -134,6 +156,17 @@
       "https://en.wikipedia.org/wiki/Anfield",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Everton_F.C._season",
       "https://www.evertonfc.com/club/history/our-former-homes"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -149,6 +182,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Turf_Moor",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -199,7 +243,18 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Stoke_F.C._season",
       "https://oldvelodromes.co.uk/HTML%20tracks/804.html"
     ],
-    "notes": "FIX-STOKE (docs/data/history/GROUNDS_1888-89.md): value = the GBP 2,500 the Stoke Victoria Athletic Club had spent on the ground by 1889 (oldvelodromes; was 4,000, an estimate). The athletic club owned it (Stoke bought it in 1919) and used it for its own meetings; Stoke's rent is not found, so annualRent is a placeholder (D30) in line with the sourced rents of small grounds of the time: Stoney Lane GBP 28, Pikes Lane GBP 35, Molineux GBP 50 (1889), Turf Moor GBP 77 (1889); was 200, an estimate. landValue is a game estimate."
+    "notes": "FIX-STOKE (docs/data/history/GROUNDS_1888-89.md): value = the GBP 2,500 the Stoke Victoria Athletic Club had spent on the ground by 1889 (oldvelodromes; was 4,000, an estimate). The athletic club owned it (Stoke bought it in 1919) and used it for its own meetings; Stoke's rent is not found, so annualRent is a placeholder (D30) in line with the sourced rents of small grounds of the time: Stoney Lane GBP 28, Pikes Lane GBP 35, Molineux GBP 50 (1889), Turf Moor GBP 77 (1889); was 200, an estimate. landValue is a game estimate.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "vincent-square",
@@ -258,6 +313,17 @@
     "annualRent": 0,
     "sources": [
       "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -648,7 +714,18 @@
       "https://en.wikipedia.org/wiki/Bramall_Lane",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season"
     ],
-    "notes": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game."
+    "notes": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "underwood-park",
@@ -703,7 +780,18 @@
       "https://en.wikipedia.org/wiki/Boghead_Park"
     ],
     "notes": "R-23: the ground was owned by Dumbarton FC in later decades (not dated for the 1890s); record 18,001 v Raith Rovers (Scottish Cup, 1957); the pitch was turned 90 degrees in 1913. No figures for 1888-93. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "tynecastle-park",
@@ -714,7 +802,18 @@
       "https://en.wikipedia.org/wiki/Tynecastle_Park"
     ],
     "notes": "R-07: Hearts leased the ground from Edinburgh Corporation; opened 10 April 1886 v Bolton Wanderers; the original South stand was roofed in 1892; Scotland v Wales (1892) drew 1,200 in a snowstorm. Capacity and rent not given. Coordinates 55.9392, -3.2322. R-23: the 1891 Scottish Cup win paid for a new clubhouse; the South stand was roofed in 1892. No capacity or rent figure for 1886-93 (the first capacity quoted, 61,784, is the 1906 terrace total). The ground was leased from Edinburgh Corporation. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "ibrox-park-1887",
@@ -748,7 +847,18 @@
       "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
     ],
     "notes": "R-23: the Westmarch Estate on Greenhill Road, two pitches, a grandstand and a pavilion; the move to Love Street followed a landlord's 100 per cent rent increase (the rent itself is not given). Love Street (opened 1894) is staged as love-street. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "cathkin-park-old",
@@ -761,7 +871,18 @@
       "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
     ],
     "notes": "R-07: the Wikipedia page for the later Cathkin Park says the earlier ground (1872-1903) was separate and about 500 yards north; capacity, rent and landlord not found. Unverified: the page's own summary of this older ground is brief. R-23: Third Lanark's record crowd there was 16,000 v Rangers on 19 August 1899 (league); 14,000 watched the 1882 Scottish Cup final. Layout: grandstand (installed 1891) on the west side, pavilion in the north-west corner, open terracing on the north and east, embankments at the south end. Site began as part of the regiment's drill field; Allison Street/Hollybrook Street. Landlord and rent not stated. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "millburn-park",
@@ -812,7 +933,18 @@
       "https://en.wikipedia.org/wiki/Montrose_F.C."
     ],
     "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 2500
+    "capacity": 2500,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "somerset-park",
@@ -896,7 +1028,18 @@
       "https://en.wikipedia.org/wiki/Hampden_Park"
     ],
     "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "hibernian-ground",
@@ -925,7 +1068,18 @@
       "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
     ],
     "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "motherwell-ground",
@@ -963,6 +1117,17 @@
       "https://en.wikipedia.org/wiki/Rugby_Park"
     ],
     "notes": "R-29: The Grange 1874-76 and 1877 and Holm Quarry (single games) were the other early venues; Wards Park is thought the earliest. Capacity, landlord and rent not stated. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   }
 ]

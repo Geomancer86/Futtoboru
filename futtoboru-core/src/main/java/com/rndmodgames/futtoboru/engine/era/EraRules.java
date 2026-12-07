@@ -125,12 +125,15 @@ public final class EraRules {
      * the competition's own ({@code competitions.json}); still null (a friendly, an unknown id), no country-scoped
      * event applies. An event scoped to competitions reaches {@code competition} and the competitions of its
      * {@code family} ({@code football-league} reaches the Third Divisions); a null competition is not filtered.
+     * CONT-12: a competition with its own rule block ({@link CompetitionRules}) has it put over the read.
      */
     public static EraProfile.Resolved at(LocalDate date, String country, String competition) {
         EraProfile p = profile();
         String[] scope = competitionScope(competition);
-        return p.scoped(date == null ? p.baselineDate() : date, country != null ? country : scope[0], competition,
-                scope[1], id -> competitionScope(id)[0]);
+        LocalDate day = date == null ? p.baselineDate() : date;
+        // CONT-12: the competition's own rule block (a continental file's `rules`) holds over the date's events
+        return CompetitionRules.apply(p.scoped(day, country != null ? country : scope[0], competition, scope[1],
+                id -> competitionScope(id)[0]), competition, day);
     }
 
     /**

@@ -135,6 +135,10 @@ public class FinancesScreenTable extends VisTable {
                 calculateMatchIncomeStats(club, Match.CUP_MATCH), awayPlayed(club, Match.CUP_MATCH));
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
                 calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH), awayPlayed(club, Match.FRIENDLY_MATCH));
+        // CONT-14: each continental cup has its own line, by name (its gates are out of the cup row)
+        for (String competition : continentalNames(club)) {
+            displayMatchIncomeRow(income, competition, calculateMatchIncomeStats(club, Match.CUP_MATCH, competition), 0);
+        }
         // FIX-INCOME (playtest 4 Dec, bug 6): the rows add up to the total: tickets already sold for a home match
         // still to come, and any match of another kind, were in the total but in no row
         BigDecimal[] rest = aheadAndOther(club);
@@ -158,6 +162,15 @@ public class FinancesScreenTable extends VisTable {
         VisLabel awayNote = Cards.prose(LanguageModLoader.getValue("finances_away_note"), "text.secondary");
         awayNote.setName("finance-away-note");
         this.add(awayNote).left().padLeft(gap).padRight(gap).row();
+        // GATE65-01: what the gate rules took and gave this season (levy, visitors' shares), when any rule ran
+        com.rndmodgames.futtoboru.engine.finances.GateRuleTotals rules =
+                com.rndmodgames.futtoboru.engine.finances.GateRuleTotals.of(club, getCurrentSeasonStart(), null);
+        if (!rules.isEmpty()) {
+            VisLabel gateRules = Cards.prose(LanguageModLoader.format("finances_gate_rules", books(rules.levy()),
+                    books(rules.shareGiven()), books(rules.shareTaken())), "text.secondary");
+            gateRules.setName("finance-gate-rules-line");
+            this.add(gateRules).left().padLeft(gap).padRight(gap).row();
+        }
 
         // G-13: friendly guarantees, season and month; then the season's whole income
         LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
@@ -788,6 +801,7 @@ public class FinancesScreenTable extends VisTable {
         int n = 0;
         for (Match m : club.getPlayedMatches()) {
             if (m != null && m.getMatchType() != null && m.getMatchType() == matchType
+                    && !m.isContinental() // CONT-14: a continental cup has its own line
                     && club.getId().equals(m.getAwayClubId()) && m.getMatchDateTime() != null
                     && !m.getMatchDateTime().isBefore(seasonStart)) {
                 n++;
@@ -1106,6 +1120,27 @@ public class FinancesScreenTable extends VisTable {
      * If MatchIncome exists, it means tickets were sold, so we count it.
      */
     private MatchIncomeStats calculateMatchIncomeStats(Club club, Integer matchType) {
+        return calculateMatchIncomeStats(club, matchType, null);
+    }
+
+    /** CONT-14: the names of the continental cups the club booked a gate in this season, in first-booked order */
+    java.util.List<String> continentalNames(Club club) {
+        java.util.LinkedHashSet<String> names = new java.util.LinkedHashSet<>();
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        for (MatchIncome i : club.getMatchIncomes()) {
+            if (i != null && i.getCompetitionName() != null && i.getMatchDate() != null
+                    && !i.getMatchDate().isBefore(seasonStart)) {
+                names.add(i.getCompetitionName());
+            }
+        }
+        return new java.util.ArrayList<>(names);
+    }
+
+    /**
+     * CONT-14: as {@link #calculateMatchIncomeStats(Club, Integer)} for the gates of one continental cup
+     * ({@code competition}, its name on the gate entry); null counts only the gates of no continental cup.
+     */
+    private MatchIncomeStats calculateMatchIncomeStats(Club club, Integer matchType, String competition) {
         MatchIncomeStats stats = new MatchIncomeStats();
         List<MatchIncome> matchIncomes = club.getMatchIncomes();
         
@@ -1128,8 +1163,8 @@ public class FinancesScreenTable extends VisTable {
                 typeMatches = true;
             }
             
-            if (typeMatches &&
-                income.getMatchDate() != null && 
+            if (typeMatches && java.util.Objects.equals(competition, income.getCompetitionName()) &&
+                income.getMatchDate() != null &&
                 !income.getMatchDate().isBefore(seasonStart)) {
                 
                 // Only count each match once (by match ID)
