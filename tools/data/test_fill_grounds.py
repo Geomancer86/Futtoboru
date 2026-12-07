@@ -117,6 +117,40 @@ def test_live_1965_capacities_match_setup():
     assert not bad, bad
 
 
+def test_merge_capacity_history_keeps_every_copys_steps():
+    """FIX-POOLS65: a ground record a pack writes keeps the dated capacity steps of its staging twin and last build;
+    on the same year its own step wins unless it is a placeholder and the other copy's is not."""
+    import build_start_pack as bsp
+
+    def step(y, c, conf="placeholder"):
+        return {"from": y, "capacity": c, "confidence": conf}
+
+    stale = {"id": "roker-park", "capacity": 50000}
+    staged = {"id": "roker-park", "capacityHistory": [step(1965, 40310, "estimate")]}
+    last = {"id": "roker-park", "capacityHistory": [step(1913, 50000), step(1965, 34000)]}
+    out = bsp.merge_capacity_history(stale, staged, last)
+    assert [(h["from"], h["capacity"]) for h in out["capacityHistory"]] == [(1913, 50000), (1965, 40310)]
+    own = {"id": "g", "capacityHistory": [step(1965, 1000, "high")]}
+    assert bsp.merge_capacity_history(own, {"capacityHistory": [step(1965, 2000, "estimate")]})["capacityHistory"] \
+        == [step(1965, 1000, "high")]
+    assert "capacityHistory" not in bsp.merge_capacity_history({"id": "g", "capacity": 10}, None, {"id": "g"})
+
+
+def test_pack_grounds_hold_every_staged_capacity_step():
+    """FIX-POOLS65 guard: a pack's ground record holds every capacityHistory year its staging twin holds (a merge that
+    keeps a stale side of a pack's grounds.json drops them; repair: fill_grounds.py --season 1965-66 --capacities
+    --write, or rebuild the pack: build_start_pack merges the steps back)."""
+    staged = {g["id"]: g for g in json.loads((pack_gate.STAGING / "grounds.json").read_text(encoding="utf-8"))}
+    lost = []
+    for p in [pack_gate.CORE_ROOT / "core" / "grounds.json", *sorted(pack_gate.CORE_ROOT.glob("season-*/grounds.json"))]:
+        for g in json.loads(p.read_text(encoding="utf-8")):
+            want = {h["from"] for h in (staged.get(g["id"]) or {}).get("capacityHistory") or []}
+            have = {h["from"] for h in g.get("capacityHistory") or []}
+            if want - have:
+                lost.append((p.parent.name, g["id"], sorted(want - have)))
+    assert not lost, lost
+
+
 def test_promote_season_copy_keeps_1965_capacity_steps(tmp_path):
     """FIX-CAP65b: a promote copy built from a stale root (no 1965 step) gets the setup's step back; staging stays untouched."""
     import promote_season

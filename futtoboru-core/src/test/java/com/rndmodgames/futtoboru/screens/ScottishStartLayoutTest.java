@@ -102,14 +102,17 @@ class ScottishStartLayoutTest extends BaseTest {
                 String where = size[0] + "x" + size[1];
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where);
-                Group card = screen.stage().getRoot().findActor("season:" + SEASON);
-                assertNotNull(card, where + ": the 1890-91 card");
+                Group row = screen.stage().getRoot().findActor("season:" + SEASON);
+                assertNotNull(row, where + ": the 1890-91 row");
+                row.fire(new ChangeListener.ChangeEvent());
+                screen.buildStepNow(NewCareerScreen.SEASON, false);
+                fits(screen.stage(), size, where);
+                Group card = screen.stage().getRoot().findActor("season-details"); // FIX-SEASON-YEARS
                 Label about = card.findActor("season-description");
                 assertNotNull(about, where + ": its description");
                 assertTrue(about.getText().toString().contains("Scot"), where + ": " + about.getText());
                 assertNull(card.findActor("carry-on"), where + ": no carry-on from an English season");
 
-                card.fire(new ChangeListener.ChangeEvent());
                 assertEquals(SEASON, screen.choices().season().getDataId(), where);
                 assertEquals("scotland", screen.choices().startingCountry().getDataId(), where + ": starts in Scotland");
 

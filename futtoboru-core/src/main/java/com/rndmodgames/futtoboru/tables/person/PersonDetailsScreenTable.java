@@ -79,6 +79,27 @@ public class PersonDetailsScreenTable extends VisTable {
         return UiTheme.size("col.xwide");
     }
 
+    /** FIX-LANG-SELECT: the actor name of the evening classes list (tests find it by name) */
+    public static final String CLASSES_SELECT = "lang-classes-select";
+
+    /** FIX-LANG-SELECT (root fix): a lever on the page rebuilds it in place; the scroll pane above keeps its position */
+    public void rebuildKeepingScroll(Person person) {
+        com.badlogic.gdx.scenes.scene2d.ui.ScrollPane pane = null;
+        for (com.badlogic.gdx.scenes.scene2d.Group g = getParent(); g != null; g = g.getParent()) {
+            if (g instanceof com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) {
+                pane = (com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) g;
+                break;
+            }
+        }
+        float y = pane == null ? 0f : pane.getScrollY();
+        updateDynamicPersonComponents(person);
+        if (pane != null) {
+            pane.layout();
+            pane.setScrollY(y);
+            pane.updateVisualScroll();
+        }
+    }
+
     /** rebuilds the page from the save: it is shown each time a person is opened (the owner, or a link to anyone) */
     public void updateDynamicPersonComponents(Person person) {
         clearChildren();
@@ -115,7 +136,7 @@ public class PersonDetailsScreenTable extends VisTable {
         // CAREER-12: retire, or the committee's men to follow him; the men before him
         if (save != null && game instanceof Futtoboru) {
             VisTable succession = SuccessionCard.of(save, person, ((Futtoboru) game).random(),
-                    () -> updateDynamicPersonComponents(save.getOwner()));
+                    () -> rebuildKeepingScroll(save.getOwner()));
             if (succession != null) {
                 add(succession).colspan(2).left().top().growX().padBottom(gap);
                 row();
@@ -132,7 +153,7 @@ public class PersonDetailsScreenTable extends VisTable {
         // DELEG-01: what this man answers for the club (his standing policies), assign/revoke, his judging stars
         if (save != null && game instanceof Futtoboru) {
             VisTable responsibilities = ResponsibilitiesCard.of(save, person, ((Futtoboru) game).random(),
-                    () -> updateDynamicPersonComponents(person));
+                    () -> rebuildKeepingScroll(person));
             if (responsibilities != null) {
                 add(responsibilities).colspan(2).left().top().growX();
                 row();
@@ -358,16 +379,24 @@ public class PersonDetailsScreenTable extends VisTable {
         String learning = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
         java.util.List<String> choices = CareerLanguages.classChoices(p);
         String classesKey = learning == null ? CLASSES_OFF : CLASSES_ON;
-        VisTextButton classes = new VisTextButton(LanguageModLoader.format(classesKey, learning == null ? ""
-                : com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(learning),
-                com.rndmodgames.futtoboru.engine.recruitment.Signings.money(CareerLanguages.classesFee())));
+        // FIX-LANG-SELECT (producer 1965 sheet bug 8): pick the language from a list; the old cycling button rebuilt the page
+        // on each click and the scroll jumped to the top
+        java.util.List<String> labels = new java.util.ArrayList<>();
+        labels.add(LanguageModLoader.getValue(CLASSES_OFF));
+        for (String c : choices) {
+            labels.add(LanguageModLoader.format(CLASSES_ON, com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(c),
+                    com.rndmodgames.futtoboru.engine.recruitment.Signings.money(CareerLanguages.classesFee())));
+        }
+        com.kotcrab.vis.ui.widget.VisSelectBox<String> classes = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
+        classes.setName(CLASSES_SELECT);
+        classes.setItems(labels.toArray(new String[0]));
+        classes.setSelectedIndex(learning == null || !choices.contains(learning) ? 0 : choices.indexOf(learning) + 1);
         classes.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
-                String now = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
-                int next = now == null ? 0 : choices.indexOf(now) + 1;
-                CareerLanguages.setClasses(p, next < choices.size() ? choices.get(next) : null);
-                updateDynamicPersonComponents(p);
+                int at = classes.getSelectedIndex();
+                CareerLanguages.setClasses(p, at <= 0 ? null : choices.get(at - 1));
+                rebuildKeepingScroll(p);
             }
         });
         classes.setDisabled(choices.isEmpty());

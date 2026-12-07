@@ -89,6 +89,40 @@ public final class CupClashes {
         return moved;
     }
 
+    /**
+     * FIX-LONG1: a round drawn after its own day (the round before ran late: postponed ties, replays) would keep
+     * a date already gone and never be played. Each such tie moves to the first Saturday from {@code today + 2} on
+     * which both clubs are free (four weeks looked at), else the first free day, else a week on. Returns the ties moved.
+     */
+    public static List<Match> redateLate(SaveGame game, Collection<Match> ties, LocalDate today) {
+        List<Match> moved = new ArrayList<>();
+        if (today == null) {
+            return moved;
+        }
+        for (Match t : ties) {
+            if (t == null || t.getMatchDateTime() != null && !t.getMatchDateTime().toLocalDate().isBefore(today)) {
+                continue;
+            }
+            LocalDate when = null;
+            LocalDate firstFree = null;
+            for (LocalDate d = today.plusDays(2); when == null && d.isBefore(today.plusDays(30)); d = d.plusDays(1)) {
+                if (otherFree(game, t, d)) {
+                    if (d.getDayOfWeek() == DayOfWeek.SATURDAY) {
+                        when = d;
+                    } else if (firstFree == null) {
+                        firstFree = d;
+                    }
+                }
+            }
+            LocalDate day = when != null ? when : firstFree != null ? firstFree : today.plusDays(7);
+            Log.info(Log.ENGINE_SCHEDULING, "CupClashes", "The tie " + t.getBracketPath() + " was drawn after its day ("
+                    + (t.getMatchDateTime() != null ? t.getMatchDateTime().toLocalDate() : null) + "): moved to " + day);
+            t.setMatchDateTime(day.atTime(SeasonCalendar.KICK_OFF));
+            moved.add(t);
+        }
+        return moved;
+    }
+
     /** Neither club has any other match that day (the tie itself aside) */
     private static boolean otherFree(SaveGame game, Match tie, LocalDate d) {
         Set<Long> ids = new LinkedHashSet<>();

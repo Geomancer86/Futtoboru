@@ -144,14 +144,13 @@ class ClubOfficeScreensLayoutTest extends ScreenHarness {
                 String shown = text(screen);
                 assertTrue(shown.contains(LanguageModLoader.getValue("lang_title")), where + ": the card");
                 assertTrue(shown.contains(LanguageModLoader.getValue("lang_classes_why_off")), where + ": the why line");
-                TextButton classes = null;
-                for (TextButton b : collect(screen, TextButton.class)) {
-                    if (b.getText().toString().equals(LanguageModLoader.format("lang_classes_off", ""))) {
-                        classes = b;
-                    }
-                }
+                // FIX-LANG-SELECT: the lever is a list (None + the languages he may learn)
+                @SuppressWarnings("unchecked")
+                com.kotcrab.vis.ui.widget.VisSelectBox<String> classes = (com.kotcrab.vis.ui.widget.VisSelectBox<String>)
+                        screen.findActor(PersonDetailsScreenTable.CLASSES_SELECT);
                 org.junit.jupiter.api.Assertions.assertNotNull(classes, where + ": the classes control");
-                press(classes);
+                org.junit.jupiter.api.Assertions.assertEquals(0, classes.getSelectedIndex(), where + ": none chosen");
+                classes.setSelectedIndex(1);
                 assertNotNull(me.getCraft().getClassesLanguage(), where + ": pressing it takes classes");
                 place(stage, size, screen);
                 assertFits(stage, screen, where + " (classes on)");
@@ -159,6 +158,37 @@ class ClubOfficeScreensLayoutTest extends ScreenHarness {
             } finally {
                 stage.dispose();
             }
+        }
+    }
+
+    @Test
+    void choosingEveningClassesKeepsThePageWhereItWasAndNoneClearsThem() {
+        // FIX-LANG-SELECT (producer 1965 sheet bug 8): the rebuild after the choice used to jump the page to the top
+        Person me = save.getOwner();
+        Stage stage = stage();
+        try {
+            me.craft().setClassesLanguage(null);
+            PersonDetailsScreenTable screen = new PersonDetailsScreenTable(application);
+            screen.updateDynamicPersonComponents(me);
+            com.kotcrab.vis.ui.widget.VisScrollPane pane = new com.kotcrab.vis.ui.widget.VisScrollPane(screen);
+            pane.setSize(960, 300);
+            stage.addActor(pane);
+            pane.layout();
+            pane.setScrollY(pane.getMaxY());
+            pane.updateVisualScroll();
+            float before = pane.getScrollY();
+            org.junit.jupiter.api.Assertions.assertTrue(before > 0, "the page scrolls at 960x300");
+            @SuppressWarnings("unchecked")
+            com.kotcrab.vis.ui.widget.VisSelectBox<String> classes = (com.kotcrab.vis.ui.widget.VisSelectBox<String>)
+                    screen.findActor(PersonDetailsScreenTable.CLASSES_SELECT);
+            classes.setSelectedIndex(1);
+            assertNotNull(me.getCraft().getClassesLanguage(), "the choice takes classes");
+            org.junit.jupiter.api.Assertions.assertEquals(before, pane.getScrollY(), 1f, "the page stays where it was");
+            classes = (com.kotcrab.vis.ui.widget.VisSelectBox<String>) screen.findActor(PersonDetailsScreenTable.CLASSES_SELECT);
+            classes.setSelectedIndex(0);
+            org.junit.jupiter.api.Assertions.assertNull(me.getCraft().getClassesLanguage(), "None stops the classes");
+        } finally {
+            stage.dispose();
         }
     }
 

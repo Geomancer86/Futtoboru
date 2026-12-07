@@ -122,6 +122,30 @@ public final class NewCareerBuilder {
                     season.getUrlSource(), season.getCountries() != null ? season.getCountries().size() : 0,
                     researchDepth(season)));
         }
+        // FIX-SEASON-YEARS: the cards run in time (the pack load order is not chronological); equal starts keep it
+        out.sort(java.util.Comparator.comparing(SeasonOption::startDate,
+                java.util.Comparator.nullsLast(java.util.Comparator.<LocalDateTime>naturalOrder())));
+        return out;
+    }
+
+    /** FIX-SEASON-YEARS: the start seasons that begin in one calendar year, earliest first */
+    public record SeasonGroup(int year, List<SeasonOption> options) {
+    }
+
+    /** FIX-SEASON-YEARS: {@link #seasons()} grouped by the calendar year each starts in (one card per year) */
+    public List<SeasonGroup> seasonGroups() {
+        return groupByYear(seasons());
+    }
+
+    /** FIX-SEASON-YEARS: options (already in time order) grouped by the calendar year of their start date */
+    public static List<SeasonGroup> groupByYear(List<SeasonOption> options) {
+        java.util.Map<Integer, List<SeasonOption>> byYear = new java.util.TreeMap<>();
+        for (SeasonOption o : options) {
+            int year = o.startDate() != null ? o.startDate().getYear() : 0;
+            byYear.computeIfAbsent(year, y -> new ArrayList<>()).add(o);
+        }
+        List<SeasonGroup> out = new ArrayList<>();
+        byYear.forEach((y, list) -> out.add(new SeasonGroup(y, list)));
         return out;
     }
 

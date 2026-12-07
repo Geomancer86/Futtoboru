@@ -310,7 +310,11 @@ public final class ContinentalCups {
     public static CompetitionEdition create(SaveGame game, ContinentalCompetitions.Competition c, String key,
             List<Long> clubs, LocalDate today, RandomSource random, ContinentalCompetitions data,
             Map<Long, Qualification.Edge> edges) {
+        c = c.at(key); // ER66-04: the name and organiser of this edition's season
         Competition comp = competition(game, c.id());
+        if (comp != null && c.name() != null) {
+            comp.setName(c.name());
+        }
         if (comp == null) {
             comp = new Competition();
             comp.setId(game.getIdAllocator().nextId());

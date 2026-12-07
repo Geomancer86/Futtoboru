@@ -44,6 +44,9 @@ class Argentina1965SmallClubBotTest extends BaseTest {
         for (YearMonth m = YearMonth.of(1965, 4); !m.atEndOfMonth().isAfter(END) && run.problems.isEmpty(); m = m
                 .plusMonths(1)) {
             run.playTo(m.atEndOfMonth());
+            if (!run.problems.isEmpty()) {
+                break; // FIX-LONG1: a lost club ("no club since ...") is a problem, not an NPE
+            }
             Club own = run.game.getCurrentClub();
             int men = own.getPlayers().size();
             if (men < 14 || men > 60) {
@@ -55,9 +58,10 @@ class Argentina1965SmallClubBotTest extends BaseTest {
             levels.add(level());
         }
         run.playTo(END);
+        Club own = run.game.getCurrentClub();
         System.out.println(run.longReport("Argentina1965SmallClubBot") + ", levels " + levels + ", squad "
-                + run.game.getCurrentClub().getPlayers().size() + ", balance "
-                + run.game.getCurrentClub().getClubBalance() + ", insane " + insane);
+                + (own == null ? "-" : own.getPlayers().size()) + ", balance "
+                + (own == null ? "-" : own.getClubBalance()) + ", insane " + insane);
     }
 
     @AfterAll
